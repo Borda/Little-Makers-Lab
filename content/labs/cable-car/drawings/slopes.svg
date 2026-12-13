@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="144" viewBox="0 0 500 144">
+  <!-- Station heights from a common baseline, 3.5 units per centimetre. -->
+  <g fill="none" stroke="#1C62A4" stroke-width="3" stroke-linecap="round">
+    <path d="M14 139H146M184 139H316M354 139H486" stroke="#8296A1"/>
+    <path d="M28 104V139M204 76V139M389 48V139M133 111V139M303 111V139M473 111V139" stroke-dasharray="4 5"/>
+    <path d="M28 104L133 111M204 76L303 111M389 48L473 111" stroke="#153449" stroke-width="6"/>
+  </g>
+  <g fill="#FAC151" stroke="#153449" stroke-width="2.5">
+    <circle cx="28" cy="104" r="7"/><circle cx="133" cy="111" r="7"/>
+    <circle cx="204" cy="76" r="7"/><circle cx="303" cy="111" r="7"/>
+    <circle cx="389" cy="48" r="7"/><circle cx="473" cy="111" r="7"/>
+  </g>
+  <g fill="#1C62A4">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="35" y="84">10 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="205" y="57">18 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="375" y="31">26 cm</text>
+  </g>
+</svg>

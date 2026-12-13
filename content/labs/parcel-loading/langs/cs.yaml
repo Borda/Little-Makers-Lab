@@ -1,0 +1,46 @@
+title: Balíky v dodávce
+question: 🔮 Odhadni – Jak naložíš balíky, aby šly vyndat ve správném pořadí?
+materials:
+  - item: 📦 1 úzká krabička
+    detail: uvnitř asi 17 × 7 cm
+  - item: 📦 3 různé malé krabičky
+    alternative: kostky
+  - item: 🟨 Páska na hrany
+tools:
+  - item: ✂️ Nůžky pro dospělého
+  - item: ✏️ Fix
+steps:
+  - 🧑 U stolu popros dospělého, ať vystřihne krátké čelo krabičky a přelepí hrany.
+  - Označ balíky 1–3. Vejdou se do dodávky za sebe, ale žádné dva vedle sebe?
+  - Dej je od dveří v pořadí 1–2–3. Vysuň je po řadě 1, 2, 3. Nezvedej je. Když je balík za jiným, zastav.
+  - ✅ U každé nakládky zapiš tip i počet doručených. Vrať všechny a zkus 3–2–1 a 1–3–2.
+rows: [Od dveří, Můj tip, Doručeno]
+variants: [1–2–3, 3–2–1, 1–3–2]
+reason: Který balík patří ke dveřím? Ten, který vyndáš na první zastávce.
+help: Vystřihněte čelo, zakryjte ostré hrany a ukliďte nůžky. Při zaseknutí netlačte silou.
+challenges:
+  - Ukaž cestu balíku ven.
+  - Hraj si na kurýra. Ukaž, jak naložit balíky pro trasu 2, 3, 1.
+  - Navrhni širší dodávku se dvěma řadami. Co se změní?
+how: 🛠️ Nalož dodávku
+why: 💡 Pochop pořadí
+test: 🧪 Vyzkoušej tři nakládky
+improve: 🚀 Vylepši rozvoz
+gap: Šířka dveří
+construction:
+  - [
+      "Otevři dodávku",
+      "🧑 Vyber otevřenou krabičku s dnem asi 17 × 7 cm. Dospělý vystřihne jednu krátkou stěnu až ke dnu. Dno i obě dlouhé stěny zůstanou celé.",
+    ]
+  - [
+      "Zakryj hrany",
+      "🧑 Dospělý ohne pásku přes všechny řezané hrany a uklidí nůžky. Prohlédni si vjezd. Nikde nesmí trčet ostrý roh ani se odlepovat páska.",
+    ]
+  - [
+      "Připrav balíky",
+      "Postav tři různé krabičky na stůl. Na vršek každé napiš jiné číslo od 1 do 3. Zkus je po jedné zasunout do dveří. Každá musí projet bez tlačení.",
+    ]
+  - [
+      "Nalož jednu řadu",
+      "Zasuň trojku dozadu, za ní dvojku a ke dveřím jedničku. Vejdou se všechny za sebe? Zkus, zda by dvě projely vedle sebe. Pokud ano, vyber širší balíky.",
+    ]

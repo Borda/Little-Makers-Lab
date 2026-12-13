@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="740" height="500" viewBox="0 0 740 500">
+  <defs>
+    <!-- Side planes use x and height in millimetres. Each wheel has two 3 mm discs. -->
+    <g id="disc" stroke="#573c2b" stroke-width="1" stroke-linejoin="round">
+      <circle r="25" fill="#ae7041"/>
+      <circle r="23.8" fill="none" stroke="#db9f5e" stroke-width=".65"/>
+    </g>
+    <g id="wheel-face" stroke="#573c2b" stroke-linejoin="round" stroke-linecap="round">
+      <circle r="25" fill="#dfad76" stroke-width="1.15"/>
+      <path d="M-19 12A22.5 22.5 0 0 0 16 16" fill="none" stroke="#f8d5a1" stroke-width="1.1"/>
+      <path d="M-16 -16A23 23 0 0 1 17 -16" fill="none" stroke="#c28e59" stroke-width=".65"/>
+      <path d="M-16 7h6m-2 -2h4m18 -17h5" fill="none" stroke="#bf8d5c" stroke-width=".65"/>
+      <circle r="2.55" fill="#ad7441" stroke="none"/>
+      <circle r="1.5" fill="#ffe2aa" stroke-width=".5"/>
+    </g>
+    <!-- A strip lies across the full 60 mm width of each paper panel. -->
+    <path id="stripes" d="M0 18.5H1V23.5H0ZM0 36.5H1V41.5H0Z" fill="#fff0d5"/>
+    <g id="light">
+      <circle r="3.8" fill="#fff1aa" stroke="#a53b33" stroke-width=".8"/>
+      <circle cx="-.9" cy="1.1" r="1.3" fill="#fffce9"/>
+    </g>
+    <g id="assembly-marks">
+      <path d="M178 296l68 17 -6 15 -62 -15Z M247 313l56 -54v20l-53 53Z
+               M304 259l141 36 -4 25 -134 -34Z M446 296l56 82 -3 13 -50 -73Z
+               M502 378l102 26v18l-99 -26Z" fill="#ffdb64" stroke="#996319" stroke-width="2"/>
+      <path d="M314 347l29 -28 -5 16 15 13Z M485 104l-22 29 3 -18 -14 -11Z" fill="#1675bd"/>
+      <path d="M278 378l56 -50M506 79l-34 45" stroke="#1675bd" stroke-width="10"/>
+    </g>
+  </defs>
+
+  <path data-map="hide" d="M38 351 221 153 704 274 533 487Z" fill="#e1f1ec"/>
+  <path data-map="hide" d="M50 357 171 386m17 4 41 10m-126 -1 56 13" fill="none" stroke="#a2cdc4" stroke-width="4" stroke-linecap="round"/>
+  <path data-map="hide" d="M81 367c25 -24 108 -26 179 -5l259 73c53 15 38 41 -18 44-28 1 -76 -7 -119 -18L130 398c-44 -11 -63 -20 -49 -31Z" fill="#b9d8cd"/>
+
+  <!-- Far wheels, skewers and straw bearings sit beneath the deck. -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M111 316 288 98m164 304 177 -218" stroke="#573c2b" stroke-width="11"/>
+    <path d="M111 316 288 98m164 304 177 -218" stroke="#e8b675" stroke-width="7"/>
+    <path d="M131 291l48 -59m52 -64 41 -51m197 264 133 -164" stroke="#155457" stroke-width="21"/>
+    <path d="M131 291l48 -59m52 -64 41 -51m197 264 133 -164" stroke="#4aa5a0" stroke-width="15"/>
+    <path d="M201 205l87 23m-85 -26 83 22" stroke="#b74036" stroke-width="4"/>
+  </g>
+  <g transform="matrix(2.84 .72 0 -3.28 288.1 97.88)">
+    <use xlink:href="#disc" x="-3.74" y="-4.81"/>
+    <use xlink:href="#disc" x="-1.87" y="-2.40"/>
+    <use xlink:href="#wheel-face"/>
+  </g>
+  <g transform="matrix(2.84 .72 0 -3.28 628.9 184.28)">
+    <use xlink:href="#disc" x="-3.74" y="-4.81"/>
+    <use xlink:href="#disc" x="-1.87" y="-2.40"/>
+    <use xlink:href="#wheel-face"/>
+  </g>
+  <g stroke="#714b33" stroke-width="3" stroke-linejoin="round">
+    <!-- The notch opens at the rear edge so a child can reach the axle. -->
+    <path d="M116.25 205.5v9.84l113.6 28.8v-9.84Zm113.6 28.8v9.84l53.1 -65.4v-9.84Z" fill="#a96c43"/>
+    <path d="M72 260 526.4 375.2 668 200.8v9.84L526.4 385.04 72 269.84Z" fill="#b98251"/>
+    <path d="M72 260 526.4 375.2 668 200.8 213.6 85.6 169.35 140.1 282.95 168.9 229.85 234.3 116.25 205.5Z" fill="#edc58e"/>
+    <path d="M76 264l449 114 139 -172" fill="none" stroke="#e5b879" stroke-width="1.6"/>
+    <path d="M219 89l57 14m-197 154 33 -45m430 142 119 -152" fill="none" stroke="#ffe0a6" stroke-width="2.7" stroke-linecap="round"/>
+  </g>
+  <path d="M186 294l1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.7 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1 1.5 -4 5 1 1.6 5 5 1" fill="none" stroke="#925e3c" stroke-width="1.35" stroke-linejoin="round"/>
+
+  <!-- The shell is centred on the deck. Its transverse folds define the top planes. -->
+  <g id="wrap">
+  <g stroke="#8c2c31" stroke-width="3.1" stroke-linejoin="round">
+    <path d="M210.1 61.8 278.26 79.08 172.06 209.88 103.9 192.6Z" fill="#f25747"/>
+    <path d="M278.26 79.08 335.06 24.6 228.86 155.4 172.06 209.88Z" fill="#d23a37"/>
+    <path d="M335.06 24.6 477.06 60.6 370.86 191.4 228.86 155.4Z" fill="#fb6550"/>
+    <path d="M477.06 60.6 533.86 143.88 427.66 274.68 370.86 191.4Z" fill="#e64236"/>
+    <path d="M533.86 143.88 636.1 169.8 529.9 300.6 427.66 274.68Z" fill="#f25747"/>
+  </g>
+  <use xlink:href="#stripes" transform="matrix(68.16 17.28 1.77 -2.18 103.9 192.6)"/>
+  <use xlink:href="#stripes" transform="matrix(142 36 1.77 -2.18 228.86 155.4)"/>
+  <use xlink:href="#stripes" transform="matrix(102.24 25.92 1.77 -2.18 427.66 274.68)"/>
+
+  <g transform="matrix(2.84 .72 1.77 -2.18 228.86 155.4)">
+    <circle cx="25" cy="30" r="16" fill="#fff9ef"/>
+    <path d="M15 22V38L35 25" stroke="#153449" stroke-width="5" stroke-linejoin="round" fill="none"/>
+  </g>
+  <!-- Glazing follows the sloped front and rear paper folds. -->
+  <g transform="matrix(2.84 -2.724 1.77 -2.18 172.06 209.88)" stroke-linejoin="round">
+    <path d="M2.4 5H17.6V55H2.4Z" fill="#17344a" stroke="#fff0d5" stroke-width="1.1"/>
+    <path d="M5 8H11L9 29H5Zm7 0H15L12 23H10Z" fill="#82c7df"/>
+  </g>
+  <g transform="matrix(2.84 4.164 1.77 -2.18 370.86 191.4)" stroke-linejoin="round">
+    <path d="M2.4 6H17.6L18.3 54H2.4Z" fill="#18384d" stroke="#fff0d5" stroke-width="1.05"/>
+    <path d="M4.6 39 15.1 29v7L4.6 46Zm0 -7L12 25v3l-7.4 8Z" fill="#76c4df"/>
+    <path d="M14.4 9 16.3 8.8 16.8 51 15.5 50Z" fill="#2c5e74"/>
+  </g>
+
+  </g>
+  <g id="door" transform="matrix(2.84 .72 0 -3.28 103.9 241.8)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- The window pillar and roundel sit on the door, clear of the wheels. -->
+    <path d="M0 0V15H24L44 36H94L114 15H150V0Z" fill="#e64236" stroke="#8c2c31" stroke-width="1.1"/>
+    <path d="M1 1H149V3H1Z" fill="#b82b31"/>
+    <path d="M1 14h23m20 21h50m20 -21h34" fill="none" stroke="#ff8e72" stroke-width=".85"/>
+    <path d="M34 20 45 32H92L103 20Z" fill="#245271" stroke="#fff0d5" stroke-width="1.15"/>
+    <path d="M39 22 46 30H61L52 22ZM78 22 88 30H91L94 26 87 22Z" fill="#6fbfda"/>
+    <path d="M70 20V32" stroke="#fff0d5" stroke-width="1.65"/>
+    <path d="M54 15h6" stroke="#9e2931" stroke-width="1.25"/>
+    <circle cx="70" cy="10" r="9" fill="#fff8eb" stroke="#ac2c34" stroke-width=".75"/>
+    <path d="M66.3 14.7H73.5L68.7 5.2" fill="none" stroke="#153449" stroke-width="2"/>
+  </g>
+
+  <g id="nose" transform="matrix(1.77 -2.18 0 -3.28 529.9 349.8)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 0H60V15H0Z" fill="#c93434" stroke="#8c2c31" stroke-width="1.2"/>
+    <path d="M1 1h58v2.8H1Z" fill="#ad2c30"/>
+    <path d="M2 14h56" stroke="#ff8a6e" stroke-width=".9"/>
+    <use xlink:href="#light" x="9" y="8.7"/>
+    <use xlink:href="#light" x="51" y="8.7"/>
+    <path d="M18 9Q30 1 42 9L40 6Q30 -.4 20 6Z" fill="#153449"/>
+  </g>
+  <g transform="matrix(2.84 .72 0 -3.28 111.1 315.92)">
+    <use xlink:href="#disc" x="3.74" y="4.81"/>
+    <use xlink:href="#disc" x="1.87" y="2.40"/>
+    <use xlink:href="#wheel-face"/>
+  </g>
+  <g transform="matrix(2.84 .72 0 -3.28 451.9 402.32)">
+    <use xlink:href="#disc" x="3.74" y="4.81"/>
+    <use xlink:href="#disc" x="1.87" y="2.40"/>
+    <use xlink:href="#wheel-face"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="307" viewBox="0 0 740 307">
+  <!-- One straight pencil track, with the smaller lid parked clear of the rolling edge. -->
+  <g stroke="#153449" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M66 297H665L728 129H129Z" fill="#CBD5D9" stroke="none"/>
+    <path d="M68 292H662L725 124H131Z" fill="#FFFAEF"/>
+    <path d="M130 200H670M134 189L126 211M674 189L666 211" stroke-width="4" fill="none"/>
+    <g id="ruler">
+      <path d="M106 170H706L714 149H114Z" fill="#FFE0A2"/>
+      <path d="M106 170H706L714 149V156L706 177H106Z" fill="#D9A15B"/>
+      <path d="M106 170H706" stroke-width="2"/>
+      <path d="M126 165H704" stroke-dasharray="2 8" stroke-linecap="butt" stroke-width="7"/>
+      <path d="M206 166L210 154M306 166L310 154M406 166L410 154M506 166L510 154M606 166L610 154M706 166L710 154" stroke-width="3"/>
+    </g>
+    <g id="small">
+      <path d="M472 222V248A50 20 0 0 0 572 248V222Z" fill="#B83719"/>
+      <ellipse cx="522" cy="222" rx="50" ry="20" fill="#FC7344"/>
+      <path d="M482 218Q498 204 542 209" fill="none" stroke="#FFB697"/>
+      <path d="M512 222H532L525 240H505Z" fill="#FFE155" stroke-width="2.5"/>
+    </g>
+    <g id="large">
+      <ellipse cx="132" cy="121" rx="80" ry="73" fill="#144575"/>
+      <ellipse cx="128" cy="132" rx="80" ry="73" fill="#2469B4"/>
+      <path d="M63 111Q81 69 131 69" fill="none" stroke="#7BC5FC" stroke-width="6"/>
+      <path d="M118 132H138V201H118Z" fill="#FFE155" stroke-width="3"/>
+    </g>
+    <path d="M44 76C78 7 181 6 216 75M191 68L216 75L220 49M240 91H414M393 75L414 91L393 107"
+          fill="none" stroke="#066E69" stroke-width="8"/>
+  </g>
+  <g fill="none" stroke="#1C62A4" stroke-width="4" stroke-linejoin="round">
+    <path d="M126 217L114 249M666 217L654 249M133 233H243M383 233H457M149 224L133 233L149 242M587 233H643M627 224L643 233L627 242"/>
+  </g>
+  <text x="313" y="245" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">27 cm</text>
+</svg>

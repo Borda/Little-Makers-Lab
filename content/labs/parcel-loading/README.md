@@ -1,0 +1,19 @@
+# 📦 Parcels in a delivery van
+
+How should three differently shaped parcels go in a narrow van so each one can be delivered in order? Allow about 20 minutes for ages 6–12 with adult help. This test is about access in a single row. The chapter's bus activity instead counts how many passengers fit.
+
+## 🧪 Family trial
+
+Use an indoor table. Find an open box with about 17 × 7 cm of floor, such as a small packaging tray. An adult cuts away one short end, covers the cut edges with tape and puts the scissors away. Stop if a parcel jams or an edge comes loose. The [NHS baby and toddler safety guide](https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/) advises keeping scissors out of reach.
+
+Choose light empty boxes or blocks of different heights and lengths. Test that they fit behind one another, with enough room to slide them out using their tops, and that two can never pass side by side. Keep the same three parcels and tray throughout. At each stop, slide out only the matching parcel through the opening, without lifting it or moving another. Stop counting at the first blocked delivery. In door-to-back order 1–2–3, all three can be delivered. Order 3–2–1 is blocked at the first stop, and 1–3–2 at the second. When loading through the same door, the final delivery goes in first.
+
+The estimated extra cost is CZK 0–10 with reused packaging, a strip of tape and borrowed scissors and marker. No retail prices checked.
+
+## 📐 Geometry
+
+The [model](scripts/parcel_loading.py) uses the [dimensions](dimensions.yaml) to measure the 7 cm opening, confirm floor contact and check that each parcel fits through alone. Two cannot fit across the opening in their starting orientations. The longest parcel is 5 cm. The test only allows straight sliding in one row. The model checks clearance and the stated rules. Grip and handling need a physical family trial.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Parcels in a delivery van* with Czech and English instructions, printable illustrations and a 3D assembly model.

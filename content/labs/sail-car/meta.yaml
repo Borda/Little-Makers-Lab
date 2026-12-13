@@ -1,0 +1,12 @@
+model: sail-car
+views:
+  preview: { position: [-24, -45, 28], target: [0, 0, 5], scale: 33, size: [1440, 880] }
+  lab: { position: [-24, -45, 25], target: [0, 0, 5.5], scale: 38, size: [1440, 720] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/angles.svg

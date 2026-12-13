@@ -1,0 +1,43 @@
+title: Závod na různých površích
+question: 🔮 Odhadni – Dojede autíčko dál na koberci, nebo na hladké podlaze?
+materials:
+  - item: 🟨 Papírová páska na značky
+tools:
+  - item: 🛒 Malé autíčko bez pohonu, metr
+  - item: 🟫 Tenká pevná deska 30 × 15 cm
+  - item: 📚 Kniha silná asi 3 cm
+steps:
+  - 🧑 Podlož desku knihou na rovné podlaze. Přilep dolní hranu a označ ji 0 cm.
+  - Označ start přední nápravy. Pusť auto bez postrčení. Změř od 0 cm k zastavené přední nápravě.
+  - Upevni tutéž rampu na rovném koberci. Opakuj ze stejného startu.
+  - Na každém povrchu zkus ještě dvě jízdy. Náprava nedojela k hraně? Zapiš „na rampě“.
+rows: [Jízda, Podlaha (cm), Koberec (cm)]
+variants: [První, Druhá, Třetí]
+reason: Vlákna koberce se pod koly ohýbají. To může autíčko brzdit.
+help: Zajistěte volnou dráhu mimo chodbu. Stop, pokud se rampa či koberec hýbe.
+challenges:
+  - Ukaž, kde auto zastaví.
+  - Ukaž cíle prvních jízd. O kolik cm se liší? Čím to je?
+  - Zkus odhadnout a ověřit dojezd z nižšího startu.
+how: 🛠️ Postav rampu
+why: 💡 Pochop valení
+test: 🧪 Změř dojezd
+improve: 🚀 Vylepši porovnání
+gap: Výška rampy
+construction:
+  - [
+      "Nachystej dráhu",
+      "Najdi na rovné podlaze místo mimo chodbu. Za deskou 30 × 15 cm nech volno na dojezd. Zkus prstem, jestli se všechna kola autíčka volně točí.",
+    ]
+  - [
+      "Podepři desku",
+      "🧑 S dospělým polož knihu silnou asi 3 cm na podlahu. O její okraj opři krátký konec desky. Druhý konec leží na podlaze. Nekýve se deska?",
+    ]
+  - [
+      "Označ rampu",
+      "Přelep dolní hranu páskou až na podlahu. Tady bude nula. Postav auto čumákem dolů, všemi koly na desce. Vedle středu předního kola nalep kousek pásky.",
+    ]
+  - [
+      "Zkontroluj start",
+      "Přilož nulu metru k dolní hraně. Přední kola vrať ke značce. Až přesuneš desku s knihou na rovný koberec, znovu přilep spodní hranu. Vše drží? 💡 Brzda z plsti · Použij stejnou rampu i auto. Sundej celý brzdový proužek.",
+    ]

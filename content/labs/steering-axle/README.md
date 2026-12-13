@@ -1,0 +1,39 @@
+# 🛞 Steering with the front axle
+
+Can the same car miss a cup when you turn its front axle? The [rubber band car](../rubber-band-car/README.md) compares energy stored by winding. Here the child gives a single push and adjusts the direction of the front wheels between sets of runs.
+
+## 🧪 Family trial
+
+1. Print the final sheet at 100% on A4. Measure the 5 × 5 cm square in both directions. Choose four matching clean, straight-sided caps from small water bottles or larger milk bottles, 2.8–4.5 cm across and 1.1–1.5 cm tall. Check that the adult can pierce them without leaving sharp edges. Discard any cracked cap. Keep sharp tools and small parts away from younger siblings.
+2. On a clear, smooth indoor floor away from stairs, mark both front corners of the car. Place an empty, unbreakable cup directly ahead with its nearest base edge 20 cm from the front of the cardboard. The opening picture groups the parts for identification. Step 7 shows the starting distance.
+3. Try three runs with the parallel setting A. Turn the car over along its long edge. Peel off the front strips, hold the midpoint of the straw over the marked crossing, rotate to B and tape it down. Check for torn cardboard or loose caps. Repeat three times with the same car, surface, start marks, cup position and a similar short push at the rear centre.
+4. Record contact, passing on the left or right from the driver's perspective, or stopping short. A short run gives no evidence that the car cleared the obstacle. Compare the tally with the child's prediction. If the car stops early each time, check free rotation and repeat both sets with a slightly stronger push.
+
+Allow an estimated 45–60 minutes for ages 7–12 with an adult. The materials used should fit within CZK 50 with reclaimed caps and card and a share of household tape, straw, skewer and paper. This is a planning estimate. Borrow the adult's tools, mat, scissors, ruler, pencil and cup. No purchases or retail prices have been verified.
+
+## 📐 Fit and limits
+
+The [dimensions](dimensions.yaml) put the axle centres 2 cm from each end of a 14 × 4 cm chassis. Both front lines cross at the same point. Line B shifts by 0.5 cm at each long edge, so its angle from A is arctan(0.5 / 2), about 14°. The [drawing script](scripts/steering_diagrams.py) mirrors that angle between the underside and upright views. The intended turn at B is to the driver's left.
+
+Running `make model steering-axle` checked the [Blender assembly](scripts/steering_axle.py) with the rear axle fixed and the front at A and B. Each 11 cm skewer passes through an 8 cm straw. The 0.3 cm shaft fits the 0.5 cm bore. Across the four checked cap profiles, every cap face sits 0.50 cm beyond the straw end and all four rims meet the floor in each setting. The two tape strips on each sleeve reach the cardboard.
+
+| Cap diameter × height (cm) | Skewer tip recess (cm) | Smallest gap to board at A (cm) | Smallest gap to board at B (cm) |
+| -------------------------: | ---------------------: | ------------------------------: | ------------------------------: |
+|                  3.0 × 1.2 |                   0.20 |                           2.500 |                           2.002 |
+|                  2.8 × 1.1 |                   0.10 |                           2.500 |                           2.026 |
+|                  4.5 × 1.1 |                   0.10 |                           2.500 |                           1.820 |
+|                  4.5 × 1.5 |                   0.50 |                           2.500 |                           1.820 |
+
+The artwork shows the 3.0 × 1.2 cm example. Keep the same set of caps throughout the A and B runs.
+
+The model checks rigid fit. It assumes concentric holes, even caps and centred skewers. Real caps may have liners or tapered walls. Check for rubbing, slippage, wheel wobble and damage when peeling the tape. A hand push varies between runs. Print scale on paper, actual travel, assembly time and use by children await a family trial.
+
+## 📚 Sources and adaptations
+
+- [Science Buddies, Build a Wind-Powered Car](https://www.sciencebuddies.org/stem-activities/wind-powered-car) uses caps and skewers in straw bearings. This version replaces the sail with a hand push, adds two steering lines and reserves cutting hard parts and piercing for the adult.
+- [MIT, How a Differential Works](https://web.mit.edu/2.972/OldFiles/www/reports/differential/differential.html) explains why the outer wheel travels farther. Because two identical caps grip the same shaft, at least one must slip during a turn. A reproducible turning radius is uncertain.
+- [American Academy of Pediatrics, Choking Prevention](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx) supports keeping detachable small parts out of reach of young children.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Steering with the front axle* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="90" viewBox="0 0 360 90">
+  <!-- Top views at 5 units/cm. The belt lies between the tummy and the toes. -->
+  <defs>
+    <g id="wagon" stroke="#153449" stroke-width="2" stroke-linejoin="round">
+      <path d="M12 2h13v6H12zM72 2h13v6H72zM12 57h13v6H12zM72 57h13v6H72z" fill="#153449"/>
+      <rect x="2" y="5" width="96" height="55" rx="4" fill="#D6F1F4" stroke="#117995" stroke-width="4"/>
+      <g fill="#BC743B">
+        <ellipse cx="30" cy="24" rx="15" ry="7"/>
+        <ellipse cx="30" cy="41" rx="15" ry="7"/>
+        <ellipse cx="18" cy="15" rx="9" ry="6"/>
+        <ellipse cx="18" cy="50" rx="9" ry="6"/>
+        <ellipse cx="19" cy="32.5" rx="15" ry="16"/>
+      </g>
+      <ellipse cx="23" cy="32.5" rx="9" ry="11" fill="#F6D4A3" stroke="none"/>
+      <path d="M60 32H85M77 25L85 32L77 39" fill="none" stroke="#066E69" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="belt">
+      <path d="M15 9H0V56H15" fill="none" stroke="#B42919" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M8 5V14M8 51V60" stroke="#FAC151" stroke-width="7"/>
+    </g>
+  </defs>
+  <use xlink:href="#wagon" x="6"/>
+  <use xlink:href="#wagon" x="130"/>
+  <use xlink:href="#wagon" x="254"/>
+  <use xlink:href="#belt" x="175"/>
+  <use xlink:href="#belt" x="289"/>
+  <g stroke="#1C62A4" stroke-width="2" fill="none">
+    <path d="M165 47V67M175 58V67M158 64H182M289 58V67"/>
+  </g>
+  <g fill="#1C62A4">
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22" x="170" y="87">2 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22" x="289" y="87">0 cm</text>
+  </g>
+</svg>

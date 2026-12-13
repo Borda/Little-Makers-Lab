@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="337" viewBox="0 0 720 337">
+  <title>Cardboard off-road buggy with rolling cap wheels and a pivoting front axle</title>
+  <rect data-map="hide" x="1" y="1" width="718" height="335" rx="26" fill="#f3e4cb"/>
+  <path data-map="hide" d="M1 105L628 1M1 181L719 59M1 263L719 143M30 336L719 222M468 336L719 295M227 67l64 63M580 83l76 70M75 170l65 67M417 193l86 66M211 305l34 31" fill="none" stroke="#dac4a4" stroke-width="2"/>
+  <path data-map="hide" d="M126 241l61-86 309-55 126 86-17 73-295 55z" fill="#d9c4a4"/>
+  <defs>
+    <g id="wheel" stroke="#143e42" stroke-width="4">
+      <path d="M0-57h21c17 2 31 27 31 56S39 55 21 57H0z" fill="#296469"/>
+      <path d="M0-57a31 57 0 0 1 0 114 31 57 0 0 1 0-114z" fill="#397477"/>
+      <path d="M12-45l22-2M22-28l21-2M28-8l23-2M29 12l22-2M26 31l19-2M17 47l17-2" fill="none" stroke="#17464a" stroke-width="3"/>
+      <ellipse cx="-3" rx="15" ry="31" fill="#efa933" stroke="#153f43"/>
+      <ellipse cx="-3" rx="5" ry="10" fill="#edd6a3" stroke="#7f501e" stroke-width="2"/>
+    </g>
+  </defs>
+  <use href="#wheel" transform="translate(165 165) scale(.86)"/>
+  <use href="#wheel" transform="translate(485 129) scale(.86)"/>
+  <g stroke="#805437" stroke-width="5" stroke-linejoin="round">
+    <path d="M174 174l105 64 16-10-103-64zM487 130l93 73 17-11-94-75z" fill="#c18d54"/>
+    <path d="M174 174v15l105 63v-14zM487 130v15l93 72v-14z" fill="#98704d"/>
+  </g>
+  <path d="m179 176 97 64m217-105 91 71" stroke="#46a7bc" stroke-width="12" stroke-linecap="round"/>
+  <path d="m461 186 66-15" stroke="#e1ae4a" stroke-width="9" stroke-linecap="round"/>
+  <path d="m164 123 113 70 274-75-117-61z" fill="#e1b987" stroke="#805437" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m164 123 113 70 274-75v13l-274 78-113-72z" fill="#a87349" stroke="#805437" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m281 200 262-73m-368 5 88 55" fill="none" stroke="#ebab72" stroke-width="3" stroke-dasharray="4 5"/>
+  <g stroke="#77482a" stroke-width="4" stroke-linejoin="round">
+    <path d="m201 118 68 42 100-26-63-42z" fill="#9d6d49"/>
+    <path d="m201 118 68 42 1-66-69-42z" fill="#d28323"/>
+    <path d="m201 52 69 42 91-25-70-42z" fill="#f5bc4f"/>
+    <path d="m270 94 91-25 71 59-90 25z" fill="#edaa30"/>
+    <path d="m283 96 75-20 58 49-73 20z" fill="#204354"/>
+    <path d="m208 65 51 31v43l-51-31z" fill="#274b54"/>
+  </g>
+  <path d="m297 102 53-14m-44 24 33-9" stroke="#7195a0" stroke-width="3" stroke-linecap="round"/>
+  <path d="m366 151 97-25m-87 35 96-26" stroke="#e49e2c" stroke-width="6" stroke-linecap="round"/>
+  <path d="m517 119-14 4m-54 15-14 4" stroke="#fff1bc" stroke-width="7" stroke-linecap="round"/>
+  <path d="m556 249 44-12 36 18-44 14z" fill="#fea053" stroke="#925033" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m556 249v22l36 19 44-14v-21l-44 14z" fill="#db753c" stroke="#925033" stroke-width="4" stroke-linejoin="round"/>
+  <use href="#wheel" transform="translate(275 250)"/>
+  <use href="#wheel" transform="translate(587 201)"/>
+</svg>

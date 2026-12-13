@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <!-- Paired cardboard discs seen from the same corner as the car guide. -->
+    <g id="wheel" transform="matrix(1 .3333 0 1 0 0)" stroke-width="5">
+      <ellipse cx="12" cy="-12.4" rx="67.5" ry="72.5" fill="#AB6E38"/>
+      <ellipse cx="6" cy="-6.2" rx="67.5" ry="72.5" fill="#CB9453" stroke="#804B24" stroke-width="3"/>
+      <ellipse rx="67.5" ry="72.5" fill="#EDC184"/>
+      <ellipse rx="60" ry="65" fill="none" stroke="#FFDF9F" stroke-width="4"/>
+      <path d="M-46 -34A56 60 0 0 1 8 -59" fill="none" stroke="#FFF0C8" stroke-width="6"/>
+      <path d="M-32 31h18m-9 7h31m20 -55h15m-38 3h12" stroke="#CA8D4E" stroke-width="3"/>
+      <circle r="10" fill="#B56B36" stroke-width="3"/>
+      <circle r="5" fill="#FFE1A0" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <path d="M0 94H1000V332Q1000 360 972 360H28Q0 360 0 332Z" fill="#CEE7EE"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 78H1000V94H0" fill="#FFFFFF" stroke="#9BBFCF" stroke-width="3"/>
+    <path d="M0 146H1000M0 217H1000M0 302H1000M789 94L737 146M247 146L176 217M960 217L875 302M354 302L297 360" stroke="#AFD3DD" stroke-width="3"/>
+    <g stroke="#365E72" stroke-width="4">
+      <path d="M48 72H110V112H48Z" fill="#55D6C1"/>
+      <path d="M110 72L124 63V103L110 112Z" fill="#168F89"/>
+      <path d="M45 72L77 30L113 72Z" fill="#EF7953"/>
+      <path d="M77 30L91 23L127 64L113 72Z" fill="#C75539"/>
+      <path d="M134 90H182V126H134Z" fill="#FAC151"/>
+      <path d="M134 90L148 80H196L182 90Z" fill="#FFEDA4"/>
+      <path d="M196 80V116L182 126V90Z" fill="#E39A29"/>
+      <path d="M53 82H82M140 98H161" stroke="#FFF9E7" stroke-width="4"/>
+    </g>
+    <!-- A strip of coloured tape across the lane, level with the front of the deck. -->
+    <path d="M837 141L878 144L667 341L626 338Z" fill="#F36D42" stroke="#A74624" stroke-width="4"/>
+    <path d="M841 149L645 333" stroke="#FFB382" stroke-width="5"/>
+    <path d="M846 214L872 235L840 254M901 218L927 239L895 258" stroke="#066E69" stroke-width="13"/>
+    <path d="M51 176H125M28 202H97M52 228H90" stroke="#288895" stroke-width="7"/>
+    <path d="M801 53L826 30M828 69L868 58M839 95L862 101" stroke="#EE793E" stroke-width="8"/>
+    <g transform="matrix(1.075 -.204 0 .84 64 30)" stroke="#153449" stroke-width="5">
+      <path d="M72 343L293 181L678 311L461 472Z" fill="#96BEC8" stroke="none"/>
+      <use xlink:href="#wheel" x="297" y="144"/>
+      <use xlink:href="#wheel" x="621" y="252"/>
+      <path d="M303 140L115 272M627 248L439 380" stroke-width="13"/>
+      <path d="M303 140L115 272M627 248L439 380" stroke="#EFB75F" stroke-width="7"/>
+      <path d="M289 150L239 185M179 227L129 262M613 258L453 370" stroke-width="23"/>
+      <path d="M289 150L239 185M179 227L129 262M613 258L453 370" stroke="#168F89" stroke-width="16"/>
+      <path d="M204 207L478 290M210 202L482 286" stroke="#BC3B25" stroke-width="6"/>
+      <path d="M197 213L220 197" stroke="#FFCF22" stroke-width="13"/>
+      <path d="M196 210L206 215M203 205L213 210M210 200L220 205" stroke="#ED5226" stroke-width="6"/>
+      <path d="M235 112V121L185 156V147ZM293 183V192L233 234V225ZM125 189V198L75 233V224Z" fill="#AE7039"/>
+      <path d="M75 224L507 368L667 256V265L507 377L75 233Z" fill="#BA7D42"/>
+      <path d="M235 112L667 256L507 368L75 224L125 189L233 225L293 183L185 147Z" fill="#F3CF96"/>
+      <path d="M241 121L652 258M95 223L124 203" stroke="#FFF0C8"/>
+      <path d="M326 202l45 15m-22 -1 49 16m114 70 12 4m-224 -37 36 12m201 -35 26 9m-153 69 14 5" stroke="#D7A564" stroke-width="3"/>
+      <ellipse cx="479" cy="276" rx="12" ry="7" fill="#85522D" stroke-width="3"/>
+      <path d="M476 276Q466 251 482 257" stroke="#C13E1D" stroke-width="7"/>
+      <path d="M449 292L509 250" stroke-width="14"/>
+      <path d="M449 292L509 250" stroke="#ECAD58" stroke-width="7"/>
+      <path d="M482 257Q492 260 483 276" stroke="#F46224" stroke-width="7"/>
+      <path d="M426 281l13 -9 54 18 -13 9ZM470 251l13 -9 54 18 -13 9Z" fill="#FFDF36" fill-opacity=".8" stroke="#AE7707" stroke-width="2"/>
+      <use xlink:href="#wheel" x="109" y="276"/>
+      <use xlink:href="#wheel" x="433" y="384"/>
+      <path d="M109 214V233" stroke="#1C62A4" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

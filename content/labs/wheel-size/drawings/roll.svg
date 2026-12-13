@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="490" height="158" viewBox="-35 0 490 158">
+  <!-- The centres move one rim length. Each lighter middle view shows the tape halfway round. -->
+  <g transform="translate(30 0)" stroke="#153449" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+    <path fill="none" d="M-50 86H412M-50 148H412"/>
+    <path d="M48 86H299.3M48 148H205.1" stroke="#066E69" stroke-width="6"/>
+    <g id="large" transform="translate(48 46)">
+      <circle r="40" fill="#2469B4"/>
+      <path d="M-5 0H5V38H-5Z" fill="#FFE155" stroke-width="2.5"/>
+    </g>
+    <use xlink:href="#large" x="251.3"/>
+    <use xlink:href="#large" transform="translate(221.7 92) rotate(180)" opacity=".55"/>
+    <g id="small" transform="translate(48 123)">
+      <circle r="25" fill="#FC7344"/>
+      <path d="M-5 0H5V23H-5Z" fill="#FFE155" stroke-width="2.5"/>
+    </g>
+    <use xlink:href="#small" x="157.1"/>
+    <use xlink:href="#small" transform="translate(174.5 246) rotate(180)" opacity=".55"/>
+    <path d="M98 46H123M114 37L123 46L114 55M224 46H249M240 37L249 46L240 55M80 123H94M88 117L94 123L88 129M159 123H173M167 117L173 123L167 129"
+          fill="none" stroke="#066E69" stroke-width="4.5"/>
+  </g>
+</svg>

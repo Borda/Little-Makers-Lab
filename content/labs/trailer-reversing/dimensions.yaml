@@ -1,0 +1,17 @@
+# Centimetres. Vertical pivot is at x = 0, and the trailer extends in positive x.
+tongue: [8, 3, 0.18]
+platform: [4, 3, 0.18]
+pivot_inset: 0.6
+pin_radius: 0.14
+pivot_radius: 0.18
+axle_x: 6
+skewer: [6, 0.15]
+straw: [4, 0.23, 0.29]
+cap: [1.50, 0.73]
+car: [9, 3.8, 0.52]
+car_wheel: [0.73, 0.52]
+cargo_bed: [4, 3, 1]
+cargo_bed_front: 3.2
+cargo_card_thickness: 0.04
+start_offsets: [0, 1, -1]
+reverse_distance: 5

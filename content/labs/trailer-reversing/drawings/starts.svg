@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 180 62" role="img">
+  <title>Three trailer starts with an aligned, left or right axle dot</title>
+  <defs>
+    <g id="truck">
+      <path d="M-21-6h19v12h-19q-3 0-3-3v-6q0-3 3-3Z" fill="#54aeb3" stroke="#235967" stroke-width="1.5"/>
+      <path d="M-20-4h5v8h-5Z" fill="#205970"/>
+      <path d="M-8-3H0v6h-8Z" fill="#dfb67a" stroke="#805733" stroke-width="1"/>
+    </g>
+    <g id="trailer">
+      <path d="M0-3h27v6H0Z" fill="#e4b772" stroke="#805733" stroke-width="1"/>
+      <path d="M23-10v4m0 12v4" stroke="#be4734" stroke-width="3" stroke-linecap="round"/>
+      <rect x="14" y="-6" width="14" height="12" rx="1" fill="#f8a276" stroke="#99543c" stroke-width="1"/>
+      <circle cx="23" cy="0" r="2" fill="#174d71"/>
+    </g>
+  </defs>
+  <path d="M2 32h54m6 0h54m6 0h54" stroke="#8ca0a8" stroke-width="1.2" stroke-dasharray="3 2" fill="none"/>
+  <use xlink:href="#truck" transform="translate(25 32)"/>
+  <use xlink:href="#truck" transform="translate(85 32)"/>
+  <use xlink:href="#truck" transform="translate(145 32)"/>
+  <use xlink:href="#trailer" transform="translate(25 32)"/>
+  <use xlink:href="#trailer" transform="translate(85 32) rotate(-9.59)"/>
+  <use xlink:href="#trailer" transform="translate(145 32) rotate(9.59)"/>
+  <g fill="#f8d88a" stroke="#805733" stroke-width="1">
+    <circle cx="25" cy="32" r="2"/>
+    <circle cx="85" cy="32" r="2"/>
+    <circle cx="145" cy="32" r="2"/>
+  </g>
+  <path d="M107 14v10m60-10v12" fill="none" stroke="#416c86" stroke-width="1.5"/>
+  <g font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" fill="#26465e">
+    <text x="106" y="12" text-anchor="middle">1 cm</text>
+    <text x="163" y="12" text-anchor="middle">1 cm</text>
+  </g>
+</svg>

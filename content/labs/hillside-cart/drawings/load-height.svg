@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="142" viewBox="0 0 460 142">
+  <title>Measure the same raised board edge when the uphill wheels separate, first with the parcel low and then high</title>
+  <defs>
+    <g id="cart">
+      <path d="M58 67V27H124V67Z" fill="#83d0b1" stroke="#25584f" stroke-width="3"/>
+      <path d="M66 31H116V49H66Z" fill="#244d68" stroke="#f8e394" stroke-width="2"/>
+      <path d="M63 53h10v5H63zm46 0h10v5h-10z" fill="#f8e394"/>
+      <circle cx="66" cy="77" r="13" fill="#345770" stroke="#253d56" stroke-width="3"/>
+      <circle cx="116" cy="77" r="13" fill="#345770" stroke="#253d56" stroke-width="3"/>
+    </g>
+    <g id="test">
+      <path d="M8 121H213" fill="none" stroke="#7e6a56" stroke-width="4" stroke-linecap="round"/>
+      <path d="M15 116 163 74" fill="none" stroke="#b4855a" stroke-width="7" stroke-linecap="round"/>
+      <rect x="5" y="113" width="17" height="5" rx="2" fill="#6294b3"/>
+      <circle cx="54" cy="100" r="5" fill="#eba724" stroke="#805827" stroke-width="2"/>
+      <path d="M164 73H204M164 120H204" stroke="#2b6480" stroke-width="2" stroke-dasharray="4 3"/>
+      <path d="M204 74V119" stroke="#2b6480" stroke-width="3"/>
+      <path d="m204 72-5 9h10z m0 49-5-9h10z" fill="#2b6480"/>
+    </g>
+    <rect id="eraser" x="76" y="54" width="30" height="10" rx="2" fill="#df6c51" stroke="#7f3d37" stroke-width="2"/>
+    <g id="gap" fill="none" stroke="#1b6792" stroke-width="2" stroke-linecap="round">
+      <path d="M126 61v-9m0 0-4 4m4-4 4 4"/>
+    </g>
+  </defs>
+  <rect width="460" height="142" rx="12" fill="#edf7f6"/>
+  <path d="M230 12v118" stroke="#b0d1d6" stroke-width="2"/>
+  <g transform="translate(6)">
+    <use href="#test"/>
+    <g transform="translate(6 10) rotate(-23 66 90)">
+      <use href="#cart"/>
+      <use href="#eraser"/>
+    </g>
+    <use href="#gap"/>
+    <text x="178" y="103" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="26" fill="#204b63">cm</text>
+  </g>
+  <g transform="translate(232)">
+    <use href="#test"/>
+    <g transform="translate(6 10) rotate(-23 66 90)">
+      <use href="#cart"/>
+      <use href="#eraser" transform="translate(0 -38)"/>
+    </g>
+    <use href="#gap"/>
+    <text x="178" y="103" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="26" fill="#204b63">cm</text>
+  </g>
+</svg>

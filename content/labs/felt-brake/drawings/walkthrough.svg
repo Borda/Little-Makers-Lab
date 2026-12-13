@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225">
+  <title>Tape on the strip, release from the start mark, flip the strip and measure to the front axle</title>
+  <defs>
+    <g id="car" stroke="#263746" stroke-width="3" stroke-linejoin="round">
+      <path d="M-50 0h104v-18H-50zM-13-18L-1-40h26l14 22z" fill="#dd715e" />
+      <path d="M-6-20 4-36h17l10 16z" fill="#477a8b" />
+      <circle cx="-34" cy="-2" r="13" fill="#343746" /><circle cx="38" cy="-2" r="13" fill="#343746" />
+      <circle cx="-34" cy="-2" r="5" fill="#efd6af" /><circle cx="38" cy="-2" r="5" fill="#efd6af" />
+    </g>
+    <g id="up" stroke-width="2">
+      <path d="M-48-26h34v5h-34z" fill="#f7dea5" stroke="#786245" />
+      <path d="M-39-32h10v6h-10z" fill="#76ae48" stroke="#35643a" />
+      <path d="M-22-27h9v5h-9z" fill="#efbd57" stroke="#a47236" />
+    </g>
+    <g id="down" stroke-width="2">
+      <path d="M-48-26h34v5h-34z" fill="#f7dea5" stroke="#786245" />
+      <path d="M-39-21h10v6h-10z" fill="#76ae48" stroke="#35643a" />
+      <path d="M-22-27h9v5h-9z" fill="#efbd57" stroke="#a47236" />
+    </g>
+  </defs>
+  <g stroke="#cadce4" stroke-width="2">
+    <path d="M198 2v221M2 110h396" />
+  </g>
+  <g font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" fill="#1c637a">
+    <text x="9" y="28">1</text><text x="207" y="28">2</text>
+    <text x="9" y="139">3</text><text x="207" y="139">4</text>
+  </g>
+  <use href="#car" x="107" y="84" />
+  <use href="#up" x="107" y="62" />
+  <path d="M77 44v11m-5-5 5 5 5-5" fill="none" stroke="#196698" stroke-width="4" stroke-linecap="round" />
+  <g stroke="#263746" stroke-width="3" stroke-linejoin="round">
+    <path d="M213 66h40v29h-40z" fill="#dfba83" />
+    <path d="M213 62l132 33h14l-143-36z" fill="#b7e0ee" />
+    <path d="M209 95h185" stroke="#8ba6b7" />
+    <path d="M244 69l4-13" stroke="#196698" stroke-width="5" />
+  </g>
+  <g transform="translate(260 66) rotate(14) scale(.56)">
+    <use href="#car" /><use href="#up" />
+  </g>
+  <path d="M313 67l25 6m-5-6 5 6-7 3" fill="none" stroke="#196698" stroke-width="4" stroke-linecap="round" />
+  <g transform="translate(49 187) scale(.64)"><use href="#car" /><use href="#up" /></g>
+  <g transform="translate(148 187) scale(.64)"><use href="#car" /><use href="#down" /></g>
+  <g fill="none" stroke="#196698" stroke-width="3.5" stroke-linecap="round">
+    <path d="M35 173c3-37 70-41 90-7m-1-8 1 8-8-4" />
+    <path d="M244 205h111m-104-5-7 5 7 5m97-10 7 5-7 5" />
+    <path d="M244 191v24m111-26v26" stroke-dasharray="3 4" />
+  </g>
+  <path d="M204 167l40 23h148m-188-22v22h40" fill="#dbeaf3" stroke="#668895" stroke-width="3" />
+  <g transform="translate(329 182) scale(.68)">
+    <use href="#car" /><use href="#down" />
+  </g>
+</svg>

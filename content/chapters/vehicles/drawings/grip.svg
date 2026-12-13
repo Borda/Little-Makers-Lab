@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <!-- Both trials use the same rear wheel, tyre, chain and frame. -->
+    <g id="driven-wheel">
+      <path d="M92 177H276M184 85V269M119 112L249 242M119 242L249 112M100 142L268 212M100 212L268 142M149 93L219 261M149 261L219 93" stroke="#7695A2" stroke-width="3"/>
+      <circle cx="184" cy="177" r="95" stroke-width="20"/>
+      <circle cx="184" cy="177" r="91" stroke="#7C9CAC" stroke-width="3"/>
+      <circle cx="184" cy="177" r="84" stroke-width="4"/>
+      <path d="M103 126A96 96 0 0 1 165 83" stroke="#526F81" stroke-width="5"/>
+      <path d="M116 212L126 226" stroke="#F89B28" stroke-width="12"/>
+      <path d="M293 88L184 177L307 190" stroke-width="22"/>
+      <path d="M293 88L184 177L307 190" stroke="#25C3AF" stroke-width="13"/>
+      <path d="M306 173L220 164M236 131L288 89" stroke="#A3F5DF" stroke-width="3" transform="translate(0 13)"/>
+      <circle cx="184" cy="177" r="23" fill="#FAC151"/>
+      <circle cx="184" cy="177" r="10" fill="#FFFAEF"/>
+      <path d="M307 150L183 153A24 24 0 0 0 178 200L307 232" stroke-width="13"/>
+      <path d="M290 150h3M274 151h3M258 151h3M242 152h3M226 152h3M210 152h3M194 153h3M178 154l-3 1M165 162l-2 3M160 177v3M166 192l2 2M178 200l3 1M194 204l3 1M210 208l3 1M226 212l3 1M242 216l3 1M258 220l3 1M274 224l3 1M290 228l3 1" stroke="#FFF1D8" stroke-width="4"/>
+      <!-- Show where each cut-off part continues out of the detail. -->
+      <path d="M283 75q-1 6 6 6t6 7t7 7M314 139q-8 3 -5 11t-4 12M311 175q-7 3 -3 13t-4 15M313 222q-7 3 -4 11t-6 10" stroke-width="3"/>
+      <path d="M64 225A130 130 0 0 1 200 48L180 26M200 48L175 65" stroke="#066E69" stroke-width="11"/>
+    </g>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#E0F5EF"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="5">
+    <g>
+      <path d="M0 282H489V332Q489 360 461 360H28Q0 360 0 332Z" stroke="none" fill="#F5D4A1"/>
+      <path d="M6.5 291H482.5" stroke="#FFEDC4" stroke-width="13"/>
+      <path d="M2.5 282H486.5" stroke="#86582E"/>
+      <path d="M38 321H94M100 338H117M141 305H175M228 332H281M361 316H429M310 341H328M59 304H71" stroke="#C89254" stroke-width="6"/>
+      <path d="M395 275L381 251M408 275L406 240M420 275L436 255" stroke="#47897E" stroke-width="7"/>
+      <use xlink:href="#driven-wheel"/>
+      <path d="M345 171H455L428 144M455 171L428 198" stroke="#066E69" stroke-width="14"/>
+      <path d="M173 282H195" stroke-width="7"/>
+    </g>
+    <g transform="translate(511 0)">
+      <path d="M0 280Q24 265 48 276T103 277Q155 293 215 281T320 277Q351 295 409 278T489 279V332Q489 360 461 360H28Q0 360 0 332Z" fill="#B98460" stroke="none"/>
+      <use xlink:href="#driven-wheel"/>
+      <path d="M2.5 280Q24 264 48 276L81 287Q90 276 59 259Q81 253 111 272Q103 253 87 243Q116 239 138 268Q157 279 182 276T218 271Q246 254 259 274T295 279Q307 270 322 277Q352 295 409 278T486.5 279V312H2Z" fill="#B98460" stroke="none"/>
+      <path d="M2.5 280Q24 264 48 276L81 287Q90 276 59 259Q81 253 111 272Q103 253 87 243Q116 239 138 268Q157 279 182 276T218 271Q246 254 259 274T295 279Q307 270 322 277Q352 295 409 278T486.5 279" stroke="#744528"/>
+      <path d="M46 239Q28 237 25 225Q29 209 46 239ZM86 233Q73 229 75 218Q84 211 86 233ZM49 254Q26 255 31 246Q37 240 49 254Z" fill="#B98460" stroke="#744528" stroke-width="3"/>
+      <path d="M34 306Q51 301 75 307M168 300Q194 303 221 293M265 320Q305 311 335 321M399 298Q438 289 453 296M85 331Q123 324 142 331" stroke="#F6CE9F" stroke-width="6"/>
+      <path d="M107 299Q126 305 140 300M195 334Q223 326 236 331M370 340Q396 332 417 336" stroke="#916047" stroke-width="5"/>
+      <path d="M37 161Q43 101 87 66M101 55Q112 46 128 40" stroke="#47897E" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

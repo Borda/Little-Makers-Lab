@@ -1,0 +1,14 @@
+model: rocking-axle
+views:
+  preview: { position: [24, -23, 16], target: [0, 0, 2.3], scale: 22, size: [1440, 790] }
+  lab: { position: [21, -25, 16], target: [0, 0, 2.5], scale: 22.5, size: [1440, 680] }
+minutes: 45
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 cm
+comparison: drawings/contact.svg
+reuse: rubber-band-car
+extension: drawings/reuse.svg

@@ -1,0 +1,42 @@
+model: rubber-band-car
+generator: car-parts
+views:
+  preview: { position: [24, -25, 19], target: [8, 0, 0.8], scale: 23, size: [1500, 930] }
+  lab: { position: [24, -27, 14], target: [8, 0, 0.8], scale: 22, size: [1500, 1100] }
+minutes: 60–90
+age: 7–12
+difficulty: master
+verification: geometry
+layout: guide
+image: drawings/cover.svg
+illustrations:
+  - drawings/generated/cut.svg
+  - drawings/generated/base.svg
+  - drawings/generated/pair.svg
+  - drawings/cut-lengths.svg
+  - drawings/generated/straw.svg
+  - drawings/generated/axle.svg
+  - drawings/generated/parts.svg
+  - drawings/wheel-spacing.svg
+  - drawings/generated/roll.svg
+  - drawings/elastic-loop.svg
+  - drawings/generated/pin.svg
+  - drawings/generated/rear.svg
+  - drawings/generated/body-parts.svg
+  - drawings/generated/body-assembly.svg
+  - drawings/cover.svg
+  - drawings/generated/drive.svg
+  - drawings/wheel-turns.svg
+troubleshooting:
+  - { image: drawings/loose-wheel.svg, step: 8 }
+  - { image: drawings/slipping-band.svg, step: 12 }
+  - { image: drawings/roll-back.svg, step: 17 }
+  - { image: drawings/short-run.svg, step: 9 }
+trial_values: [1, 2]
+sheet:
+  image: drawings/generated/template.svg
+  # The body, eight wheel layers and one calibration square.
+  outlines_mm:
+    - [160, 80, 1]
+    - [50, 50, 9]
+craft: drawings/generated/body.svg

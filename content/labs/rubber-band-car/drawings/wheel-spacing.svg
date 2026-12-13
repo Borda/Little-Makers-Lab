@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="100mm" viewBox="0 0 160 100" fill="none" stroke="#153449" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Underside, rear notch at left. The ring marks the near end of the front axle. -->
+  <g transform="translate(5 46) scale(.38)" stroke-width="2.3">
+    <path d="M0 -40H160V40H0V15H40V-15H0Z" fill="#EBC38D"/>
+    <circle cx="120" cy="0" r="3" fill="white"/>
+    <path d="M20 -50V50M140 -50V50" stroke="#FFC971" stroke-width="3"/>
+    <path d="M20 -40V-15M20 15V40M140 -40V40" stroke="#00736D" stroke-width="7" stroke-linecap="butt"/>
+    <path d="M5 -27H35M5 27H35M125 -27H155M125 27H155" stroke="#FFE052" stroke-width="10" stroke-linecap="butt"/>
+    <path d="M-5 -50H45V-44H-5ZM115 -50H165V-44H115ZM-5 44H45V50H-5ZM115 44H165V50H115Z" fill="#EBC38D"/>
+  </g>
+  <!-- Keep full contrast only inside the locator. A white rim separates it from outlines. -->
+  <path d="M0 10H73V86H0Z M48.2 62a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z"
+        fill="white" fill-opacity=".55" fill-rule="evenodd" stroke="none"/>
+  <circle cx="58.2" cy="62" r="10" stroke="white" stroke-width="4"/>
+  <path d="M65.3 54.9L80 23M65.3 69.1L81 74" stroke="#1C62A4" stroke-width="1.15"/>
+  <circle cx="58.2" cy="62" r="10" stroke="#1C62A4" stroke-width="2.2"/>
+  <!-- Double wheel, exposed skewer, open end of straw. -->
+  <path d="M80 23C86 18 90 28 96 23S106 28 112 23S122 28 128 23S138 28 145 23C151 28 139 34 145 39S139 49 145 54H80C74 49 86 44 80 39S86 28 80 23Z" stroke-width=".72" fill="#EBC38D"/>
+  <path d="M80 54H145"/>
+  <rect x="124" y="52" width="6" height="22" fill="#FFC971"/>
+  <path d="M121 23Q125 26 128 23T133 22V54H121Z" fill="#00736D"/>
+  <path d="M124 25V52" stroke="white" stroke-opacity=".6"/>
+  <path d="M97 27H146C145 31 141 35 145 39Q147 41 146 43H97Z" fill="#FFE052" fill-opacity=".85" stroke="#9C6B0E"/>
+  <path d="M117 28H137V42H117Z" fill="#F1AF18" stroke="none"/>
+  <path d="M81 62H153C158 66 148 70 153 74H81C76 70 86 66 81 62Z" stroke-width=".72" fill="#EBC38D"/>
+  <path d="M81 62H153M81 74H153"/>
+  <path d="M81 68H153" stroke="#B97842"/>
+  <path d="M124 62V74H130V62" fill="#FFC971"/>
+  <g stroke="#1C62A4">
+    <path d="M85 54H118M85 62H118M94 44V54M94 62V79"/>
+    <path d="M91 48L94 54L97 48M91 68L94 62L97 68" fill="#1C62A4"/>
+    <path d="M116 76H138" stroke-dasharray="2 2"/>
+  </g>
+  <g fill="#1C62A4" stroke="none">
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10" x="94" y="91">0,4 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10" x="34" y="86">4×</text>
+  </g>
+</svg>

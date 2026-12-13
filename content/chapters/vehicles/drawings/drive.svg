@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="wheel">
+      <path d="M-91 0H91M0 -91V91M-64 -64L64 64M-64 64L64 -64M-84 -35L84 35M-84 35L84 -35M-35 -84L35 84M-35 84L35 -84" stroke="#7695A2" stroke-width="3"/>
+      <circle r="93" stroke-width="18"/>
+      <circle r="89" stroke="#7C9CAC" stroke-width="3"/>
+      <circle r="83" stroke-width="4"/>
+      <path d="M-79 -50A94 94 0 0 1 -18 -92" stroke="#526F81" stroke-width="5"/>
+      <path d="M-67 34L-57 48" stroke="#F89B28" stroke-width="12"/>
+    </g>
+    <path id="frame" d="M305 206L429 105L628 87L470 224L305 206M470 224L419 74M680 206L621 71"/>
+    <path id="chain" d="M302 183L469 178A46 46 0 1 1 459 269L299 228A23 23 0 0 1 302 183Z"/>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <circle cx="887" cy="58" r="32" fill="#FAC151"/>
+  <path d="M41 94Q33 74 61 74C64 37 117 35 127 69Q161 66 161 94ZM748 66Q747 49 767 49Q782 13 812 45Q837 46 839 66Z" fill="#FFFFFF"/>
+  <path d="M0 213Q115 136 248 200T514 194T755 196Q887 130 1000 193V329H0Z" fill="#C5E5D6"/>
+  <path d="M0 251Q105 213 282 250T647 241Q820 194 1000 254V307H0Z" fill="#99D1BD"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g stroke="#47897E" stroke-width="4">
+      <path d="M40 266Q17 264 21 240Q24 218 49 222C35 182 91 171 106 207Q150 183 153 229Q194 231 181 266Z" fill="#73B7A7"/>
+      <path d="M833 269Q821 245 847 234Q837 193 878 197Q892 163 928 181T952 227Q988 223 982 269Z" fill="#73B7A7"/>
+      <path d="M63 241L74 233L83 241M106 224L115 216L123 221M911 219L921 211L930 217M869 243L877 235L886 240"/>
+    </g>
+    <path d="M0 268H1000V332Q1000 360 972 360H28Q0 360 0 332Z" fill="#FFF1D8"/>
+    <path d="M0 268H1000" stroke="#74B19C" stroke-width="4"/>
+    <path d="M49 299H104M870 320H947M83 338H165M447 338H522M740 338H811" stroke="#E4BE88" stroke-width="6"/>
+    <path d="M192 308H409M588 308H793" stroke="#B19E7F" stroke-width="9"/>
+    <g stroke="#153449" stroke-width="5">
+      <use xlink:href="#wheel" x="305" y="206"/>
+      <use xlink:href="#wheel" x="680" y="206"/>
+      <path d="M470 224L443 169" stroke-width="12"/>
+      <rect x="421" y="162" width="43" height="13" rx="4" fill="#FAC151"/>
+      <path d="M430 109L410 51M633 99L605 36H654" stroke-width="15"/>
+      <path d="M430 109L410 51M633 99L605 36H654" stroke="#B4CFD6" stroke-width="6"/>
+      <path d="M376 38Q371 59 399 63L442 53Q460 52 447 41L390 33Q379 32 376 38Z" fill="#EF7953"/>
+      <path d="M386 40L428 45" stroke="#FFBE8C" stroke-width="4"/>
+      <path d="M648 36H685" stroke-width="19"/>
+      <path d="M648 36H683" stroke="#EF7953" stroke-width="10"/>
+      <path d="M650 47Q680 94 631 114" stroke-width="3"/>
+      <use xlink:href="#frame" stroke-width="21"/>
+      <use xlink:href="#frame" stroke="#25C3AF" stroke-width="12"/>
+      <path d="M443 101L591 88M503 192L573 132M644 115L671 177" stroke="#A3F5DF" stroke-width="3"/>
+      <circle cx="680" cy="206" r="11" fill="#E3F0FF"/>
+      <!-- The taut upper run pulls the rear sprocket towards the pedals. -->
+      <circle cx="305" cy="206" r="22" fill="#FAC151"/>
+      <circle cx="305" cy="206" r="10" fill="#FFFAEF"/>
+      <circle cx="470" cy="224" r="45" fill="#FAC151"/>
+      <circle cx="470" cy="224" r="32" fill="#FFF1D8"/>
+      <path d="M438 224H502M470 192V256" stroke-width="10"/>
+      <use xlink:href="#chain" stroke-width="12"/>
+      <path d="M301 183h3m12 0h3m107 -4h3m12 0h3m12 -1h3m12 0h3M487 181l3 2M501 190l2 2M511 203l1 3M516 218v3M515 234l-1 3M509 248l-2 3M498 261l-3 2M483 268l-3 1M465 270l-3 -1M449 266l-3 -1M433 262l-3 -1M417 258l-3 -1M401 254l-3 -1M385 250l-3 -1M369 246l-3 -1M353 242l-3 -1M337 238l-3 -1M321 234l-3 -1M305 230l-3 -1M290 224l-2 -2M282 211v-3M284 196l2 -3" stroke="#FFF1D8" stroke-width="4"/>
+      <path d="M470 224L497 279" stroke-width="17"/>
+      <path d="M470 224L497 279" stroke="#EF7953" stroke-width="8"/>
+      <circle cx="470" cy="224" r="10" fill="#E3F0FF"/>
+      <rect x="476" y="272" width="44" height="14" rx="4" fill="#EF7953"/>
+    </g>
+    <g stroke="#066E69" stroke-width="10">
+      <path d="M184 251A130 130 0 0 1 310 76L288 54M310 76L287 94"/>
+      <path d="M805 135H949L918 106M949 135L918 164" stroke-width="15"/>
+    </g>
+    <path d="M344 178L408 176L391 162M408 176L392 191" stroke="#FFFFFF" stroke-width="13"/>
+    <path d="M344 178L408 176L391 162M408 176L392 191" stroke="#BC3B25" stroke-width="8"/>
+    <path d="M544 182Q566 218 546 260L539 242M546 260L565 252" stroke="#BC3B25" stroke-width="9"/>
+  </g>
+</svg>

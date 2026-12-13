@@ -1,0 +1,24 @@
+# Centimetres.
+deck: [12, 6, 0.25]
+cab: [4, 3, 2, 3]
+wheel_brace: [1.3, 6, 0.25]
+wheelbase: 10
+wheel_radius: 2
+cap_depth: 0.65
+wheel_gap: 0.15
+axle_sleeve_length: 8
+pin_radius: 0.14
+straw_outer: 0.30
+straw_spacer: 0.40
+straw_inner: 0.19
+sleeve: [2.15, 4.15]
+pin: [1.9, 5.9]
+bump: [2.6, 2.5, 1]
+# Retained parts from rubber-band-car, with two board layers per wheel.
+reuse:
+  deck: [16, 8, 0.3]
+  inset: 2
+  axle_length: 10
+  axle_diameter: 0.3
+  straw_inner: 0.5
+  wheel_diameter: 5

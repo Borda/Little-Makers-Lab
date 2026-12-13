@@ -1,0 +1,19 @@
+length: 16
+width: 8
+board: 0.3
+notch_width: 3
+notch_depth: 4
+inset: 2
+axle_length: 10
+axle_diameter: 0.3
+straw_outer: 0.6
+straw_inner: 0.5
+wheel_diameter: 5
+anchor_x: 12
+anchor_diameter: 0.6
+pin_length: 3
+band_flat: 10
+# Rear to front, measured along the deck and up from it.
+body_profile: [[0, 0], [0, 1.5], [2.4, 1.5], [4.4, 3.6], [9.4, 3.6], [11.4, 1.5], [15, 1.5], [15, 0]]
+body_width: 6
+body_foot: 0.4

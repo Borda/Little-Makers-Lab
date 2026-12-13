@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="road" d="M25 260H134C330 260 360 91 624 91H975"/>
+    <g id="tree" stroke="#153449" stroke-width="6">
+      <path fill="#339279" d="M-65 10Q-91-30-49-42Q-35-79 7-64Q47-80 57-40Q90-21 69 14Q80 49 40 56Q20 88-16 63Q-62 72-60 39Q-85 28-65 10Z"/>
+      <path fill="#7DCC8E" d="M-48-2Q-72-32-37-43Q-16-76 9-51Q45-65 47-27Q70 1 36 16Q30 46-2 33Q-31 50-37 20Q-63 25-48-2Z"/>
+      <path d="M-37-21Q-31-38-16-36M4-28Q18-36 24-24" fill="none" stroke="#E7F5C7" stroke-width="9"/>
+    </g>
+    <g id="wheel" stroke="#153449" stroke-width="4">
+      <rect x="-20" y="-9" width="40" height="18" rx="6" fill="#466479"/>
+      <path d="M-7-8V8M7-8V8" stroke="#B2C7D3"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="30" fill="#E7F5C7"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#road" stroke="#A3C687" stroke-width="159" stroke-linecap="butt"/>
+    <use xlink:href="#road" stroke="#B5CDDD" stroke-width="145" stroke-linecap="butt"/>
+    <use xlink:href="#road" stroke="#F7FCFF" stroke-width="126" stroke-linecap="butt"/>
+    <use xlink:href="#road" stroke="#CCDDE8" stroke-width="115" stroke-linecap="butt"/>
+    <use xlink:href="#road" stroke="white" stroke-width="8" stroke-dasharray="34 23"/>
+    <path d="M276 250H454M421 226L454 250L421 274" stroke="#9A5A38" stroke-width="9" stroke-dasharray="12 15"/>
+    <path d="M314 200Q398 139 498 110L479 143M498 110L461 94M741 91H893L853 61M893 91L853 121" stroke="#066E69" stroke-width="14"/>
+    <path d="M235 163L203 74L190 113M203 74L239 95" stroke="#BC3B25" stroke-width="13"/>
+    <g transform="translate(217 245) rotate(-17)" stroke="#153449" stroke-width="6">
+      <path d="M-58-47V47M46-47L75 47" stroke-width="9"/>
+      <use xlink:href="#wheel" x="-58" y="-48"/><use xlink:href="#wheel" x="-58" y="48"/>
+      <use xlink:href="#wheel" transform="translate(46 -48) rotate(-17)"/><use xlink:href="#wheel" transform="translate(75 48) rotate(-17)"/>
+      <rect x="-89" y="-33" width="178" height="66" rx="10" fill="#FAC151"/>
+      <path d="M-58-31V31M50-31L70 31" stroke="#066E69" stroke-width="8"/>
+      <path d="M-19 0H25L6-15M25 0L6 15"/>
+    </g>
+    <use xlink:href="#tree" x="555" y="254"/>
+    <use xlink:href="#tree" transform="translate(81 77) scale(.71)"/>
+    <use xlink:href="#tree" transform="translate(900 262) scale(.83)"/>
+    <path stroke="#78AA6F" stroke-width="7" d="M677 239l9 13 7-19m56 75 10 11 3-16M300 58l8 13 7-21M66 138l6 9 8-11"/>
+  </g>
+</svg>

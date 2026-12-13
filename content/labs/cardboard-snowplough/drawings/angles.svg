@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270" height="89" viewBox="0 0 270 89">
+  <title>Keep the toy pointing forwards in all three blade positions</title>
+  <defs>
+    <g id="road">
+      <path d="M-16 4H16V59H-16Z" stroke="#397496" stroke-width="1.2" fill="#d5edf7"/>
+      <path d="M0 4V59" stroke="#397496" stroke-dasharray="2 3" stroke-width="1"/>
+      <g fill="#fff" stroke="#397496">
+        <circle cx="-9.6" cy="31" r="2.6"/>
+        <circle cy="31" r="2.6"/>
+        <circle cx="9.6" cy="31" r="2.6"/>
+      </g>
+      <path d="M27 29V11M23 15L27 11L31 15" fill="none" stroke="#1b6c66" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="car" stroke="#183848" stroke-width="1.2">
+      <path d="M-8 63V69M8 63V69M-8 77V83M8 77V83" stroke-width="4" stroke-linecap="round"/>
+      <rect x="-7" y="61" width="14" height="25" rx="2.5" fill="#26a291"/>
+      <path d="M-5 75H5V82H-5Z" fill="#d0e7e5"/>
+      <path d="M-3.5 68V57H3.5V68Z" fill="#b6804b"/>
+    </g>
+    <g id="blade" stroke="#183848" stroke-width="1.2">
+      <path d="M-4 3V-5H4V3" fill="#b6804b"/>
+      <rect x="-31" y="-7" width="62" height="4" rx=".7" fill="#efa33d"/>
+      <circle r="2" fill="#ffe2a1"/>
+    </g>
+  </defs>
+  <g transform="translate(45)">
+    <use xlink:href="#road"/>
+    <use xlink:href="#car"/>
+    <use xlink:href="#blade" transform="translate(0 59)"/>
+  </g>
+  <g transform="translate(135)">
+    <use xlink:href="#road"/>
+    <use xlink:href="#car"/>
+    <use xlink:href="#blade" transform="translate(0 59) rotate(35)"/>
+  </g>
+  <g transform="translate(225)">
+    <use xlink:href="#road"/>
+    <use xlink:href="#car"/>
+    <use xlink:href="#blade" transform="translate(0 59) rotate(-35)"/>
+  </g>
+</svg>

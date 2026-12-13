@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160mm" height="105mm" viewBox="0 0 160 105" fill="none" stroke="#153449" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+  <g id="side">
+
+    <path d="M11 25H117V28H11Z" fill="#EBC38D"/>
+    <path d="M24 32H91V25" stroke="#ED5226" stroke-width="2"/>
+    <rect x="89" y="22" width="4" height="3" fill="#FFC971"/>
+    <circle cx="24" cy="30" r="16.5" fill="#EBC38D"/>
+    <circle cx="104" cy="30" r="16.5" fill="#EBC38D"/>
+    <path d="M24 14V20" stroke="#1C62A4" stroke-width="3"/>
+    <circle cx="24" cy="30" r="1.5" fill="#FFC971"/>
+    <circle cx="104" cy="30" r="1.5" fill="#FFC971"/>
+  </g>
+  <path d="M47 47H125M37 101H159" stroke="#066E69"/>
+  <use xlink:href="#side" transform="translate(35 54)"/>
+  <g stroke="#066E69" stroke-width="2.5">
+    <path d="M40 17A21 21 0 1 0 42 41M33 43L42 41L44 49"/>
+    <path d="M111 10H54M61 4L54 10L61 16"/>
+    <path d="M88 59H148M141 53L148 59L141 65"/>
+  </g>
+  <text x="137" y="15" font-size="10" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" stroke="none" fill="#1C62A4">1×</text>
+</svg>

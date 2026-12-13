@@ -1,0 +1,274 @@
+"""Assemble the reversing car and its single-axle cardboard trailer.
+
+Purpose: Check the cap wheel and straw fit, the raised cardstock pivot and three release offsets for the trailer.
+Scope: Read centimetres from out/geometry.json and place a rigid toy car, coupled trailer and marked test line.
+    The model checks both offset signs and the straight start as fixed poses. It does not integrate the motion.
+Usage: Run make model trailer-reversing or make lab trailer-reversing from the repository root.
+Outputs: Add the car, trailer and line to the shared studio and report the axle fit and starting geometry.
+Failure: Raise ValueError if the axle cannot turn, the layers bind at the pivot, or a start pose touches the car.
+Used by: tools/studio.py during local model checks and illustrated opening builds.
+"""
+
+from math import asin, cos, degrees, isclose, pi, sin, tau
+
+import bpy
+from mathutils import Matrix, Vector
+from studio import box, dimensions, light, material
+
+
+def _tube(name, center, profile, finish, around_y=False):
+    """Sweep a stepped radial profile into a sleeve, cap or solid cylinder."""
+    count = 64
+    points = []
+    for r, height in profile:
+        for index in range(count):
+            turn = index * tau / count
+            x, y = r * cos(turn), r * sin(turn)
+            points.append((x, height, y) if around_y else (x, y, height))
+    faces = [
+        tuple(
+            ((ring + offset) % len(profile)) * count + (index + step) % count
+            for offset, step in ((0, 0), (0, 1), (1, 1), (1, 0))
+        )
+        for ring in range(len(profile))
+        for index in range(count)
+    ]
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(points, [], faces)
+    mesh.update()
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    obj.location = center
+    mesh.materials.append(finish)
+    return obj
+
+
+def _pivot_hole(plate, radius):
+    """Cut the same vertical pivot bore through either cardboard part."""
+    bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=radius, depth=2, location=(0, 0, plate.location.z))
+    cutter = bpy.context.object
+    opening = plate.modifiers.new("Pivot bore", "BOOLEAN")
+    opening.object = cutter
+    plate.modifiers.move(len(plate.modifiers) - 1, 0)
+    bpy.context.view_layer.objects.active = plate
+    bpy.ops.object.modifier_apply(modifier=opening.name)
+    bpy.data.objects.remove(cutter, do_unlink=True)
+
+
+def assemble() -> None:
+    """Check the hitch and cargo bed and show the toy at the left start."""
+    d = dimensions()
+    cap_radius, cap_depth = d["cap"]
+    shaft_length, shaft_radius = d["skewer"]
+    straw_length, straw_bore, straw_radius = d["straw"]
+    tongue_length, tongue_width, tongue_thickness = d["tongue"]
+    _, _, car_height = d["car"]
+    toy_radius, toy_width = d["car_wheel"]
+    bed_length, bed_width, bed_height = d["cargo_bed"]
+    bed_front = d["cargo_bed_front"]
+    card = d["cargo_card_thickness"]
+    teal = material("Turquoise toy paint", (0.015, 0.37, 0.40), (17, 17, 17), 0.003, 0.32)
+    cream = material("Cream toy trim", (0.96, 0.87, 0.64), (17, 17, 17), 0.004, 0.35)
+    glass = material("Dark toy windows", (0.028, 0.16, 0.23), (12, 12, 12), 0.003)
+    rubber = material("Dark rubber", (0.038, 0.045, 0.055), (24, 24, 24), 0.005)
+    cap_finish = material("Red bottle caps", (0.75, 0.068, 0.028), (20, 20, 20), 0.004)
+    kraft = material("Corrugated kraft", (0.77, 0.46, 0.24), (8, 29, 22), 0.024)
+    carton = material("Coral cardstock", (0.80, 0.18, 0.085), (17, 17, 17), 0.008)
+    blue = material("Blue straw", (0.04, 0.43, 0.73), (10, 10, 10), 0.004)
+    wood = material("Bamboo skewer", (0.64, 0.44, 0.24), (28, 4, 14), 0.018)
+    tape = material("Pale tape", (0.93, 0.78, 0.44), (25, 25, 25), 0.006)
+    line = material("Blue pencil line", (0.025, 0.17, 0.30), (19, 19, 19), 0.002)
+    floor = [
+        material("Maple plank", (0.65 * tint, 0.40 * tint, 0.25 * tint), (0.28, 16, 7), 0.02)
+        for tint in (0.94, 1.02, 0.86)
+    ]
+    paper = material("Pale blue paper", (0.67, 0.80, 0.85), (26, 26, 26), 0.002)
+    brass = material("Brass split pin", (0.63, 0.37, 0.07), (10, 10, 10), 0.002, 0.30)
+
+    base = 0.02
+    for row in range(-4, 5):
+        box("Floor plank", (0, 6 * row + 1, -0.4), (105, 5.995, 0.8), floor[row % len(floor)], 0.02)
+    box("Marked paper lane", (0, 0, base / 2), (25, 9.4, base), paper, 0.02)
+    green = material("Green wooden block paint", (0.18, 0.42, 0.20), (12, 16, 16), 0.008)
+    box("Green play block", (7.5, 6.7, 0.63), (2.1, 1.8, 1.26), green, 0.14).rotation_euler.z = -0.20
+    box("Wooden play block", (9.5, 5.7, 0.60), (1.7, 1.7, 1.2), wood, 0.13).rotation_euler.z = 0.35
+    box("Reverse line", (1.7, 0, base + 0.002), (21, 0.10, 0.004), line, 0)
+    for x in (0, d["reverse_distance"]):
+        box("Hitch start or finish", (x, 0, base + 0.004), (0.10, 2.1, 0.004), line, 0)
+    for offset in d["start_offsets"]:
+        box("Trailer axle start offset", (d["axle_x"], offset, base + 0.004), (0.52, 0.12, 0.004), line, 0)
+
+    axle_z = base + cap_radius
+    tongue_bottom = axle_z + straw_radius
+    car_x = -5.8
+    car_deck = tongue_bottom - d["platform"][2] - 0.06
+    box("Toy car chassis", (car_x, 0, car_deck - car_height / 2), d["car"], teal, 0.13)
+    box("Toy underframe", (car_x, 0, axle_z * 0.63), (7.8, 3.55, 0.58), rubber, 0.14)
+    bonnet = car_deck + 0.32
+    box("Rounded bonnet", (-8.61, 0, bonnet), (3.15, 3.60, 0.72), teal, 0.28)
+    box("Cab", (-5.85, 0, car_deck + 0.85), (3.1, 3.58, 1.75), teal, 0.37)
+    box("Cab roof", (-5.85, 0, car_deck + 1.72), (3.12, 3.62, 0.28), cream, 0.13)
+    windshield = box("Front windshield", (-7.37, 0, car_deck + 1.04), (0.18, 2.92, 0.77), glass, 0.075)
+    windshield.rotation_euler.y = -0.14
+    box("Front bumper", (-10.20, 0, car_deck - 0.19), (0.35, 3.62, 0.32), cream, 0.15)
+    box("Radiator grille", (-10.16, 0, bonnet - 0.025), (0.16, 1.32, 0.39), rubber, 0.07)
+    for grille_y in (-0.39, 0, 0.39):
+        box("Grille inset", (-10.25, grille_y, bonnet - 0.025), (0.05, 0.10, 0.24), cream, 0.025)
+    for side in (-1, 1):
+        box("Headlamp", (-10.12, side * 1.26, bonnet + 0.04), (0.23, 0.62, 0.54), cream, 0.11)
+        box("Door window", (-5.94, side * 1.77, car_deck + 1.07), (2.15, 0.10, 0.87), glass, 0.048)
+        box("Door handle", (-5.05, side * 1.78, car_deck + 0.44), (0.47, 0.12, 0.13), cream, 0.055)
+        box("Side stripe", (-6.10, side * 1.90, car_deck - 0.12), (4.38, 0.06, 0.14), cream, 0.027)
+        box("Rear deck rail", (-2.80, side * 1.68, car_deck + 0.16), (2.75, 0.22, 0.34), teal, 0.09)
+        box("Tail light", (-1.30, side * 1.35, car_deck - 0.13), (0.14, 0.44, 0.21), cap_finish, 0.06)
+    for x in (car_x - 2.6, car_x + 2.75):
+        for side in (-1, 1):
+            y = side * (d["car"][1] + toy_width) / 2
+            bpy.ops.mesh.primitive_cylinder_add(
+                radius=toy_radius, depth=toy_width, location=(x, y, base + toy_radius), rotation=(pi / 2, 0, 0)
+            )
+            tire = bpy.context.object
+            tire.name = "Toy truck tyre"
+            tire.data.materials.append(rubber)
+            bevel = tire.modifiers.new("Rounded tyre shoulder", "BEVEL")
+            bevel.width = 0.07
+            bevel.segments = 4
+            center = (x, y + side * toy_width / 2, base + toy_radius)
+            rim = toy_radius * 0.64
+            _tube("Cream wheel hub", center, [(0, 0), (rim, 0), (rim, side * 0.04), (0, side * 0.085)], cream, True)
+
+    pin_bore = d["pivot_radius"]
+    inset = d["pivot_inset"]
+    plate_top = car_deck + d["platform"][2]
+    platform = box(
+        "Car hitch platform",
+        (inset - d["platform"][0] / 2, 0, plate_top - d["platform"][2] / 2),
+        d["platform"],
+        kraft,
+        0.02,
+    )
+    _pivot_hole(platform, pin_bore)
+    box("Tape on rear deck", (-2.15, 0, plate_top + 0.012), (1, 3.15, 0.026), tape, 0.01)
+    pin = d["pin_radius"]
+    tongue_top = tongue_bottom + tongue_thickness
+    _tube(
+        "Pin head and shaft",
+        (0, 0, plate_top - 0.27),
+        [(0, 0), (pin, 0), (pin, 0.59), (0.31, 0.59), (0.31, 0.66), (0, 0.66)],
+        brass,
+    )
+
+    before = set(bpy.context.scene.objects)
+    tongue = box(
+        "Cardboard drawbar", (tongue_length / 2 - inset, 0, tongue_top - tongue_thickness / 2), d["tongue"], kraft, 0.04
+    )
+    _pivot_hole(tongue, pin_bore)
+    bed_x = bed_front + bed_length / 2
+    box("Paper cargo deck", (bed_x, 0, tongue_top + card / 2), (bed_length, bed_width, card), carton, 0.008)
+    wall_z = tongue_top + card + bed_height / 2
+    for side in (-1, 1):
+        box(
+            "Folded bed side",
+            (bed_x, side * (bed_width - card) / 2, wall_z),
+            (bed_length, card, bed_height),
+            carton,
+            0.008,
+        )
+        box(
+            "Folded bed end",
+            (bed_x + side * (bed_length - card) / 2, 0, wall_z),
+            (card, bed_width, bed_height),
+            carton,
+            0.008,
+        )
+    _tube(
+        "Blue axle centre dot",
+        (d["axle_x"], 0, tongue_top + card),
+        [(0, 0), (0.23, 0), (0.23, 0.005), (0, 0.005)],
+        line,
+    )
+    axle = (d["axle_x"], 0, axle_z)
+    shaft = _tube(
+        "Skewer axle",
+        axle,
+        [
+            (0, -shaft_length / 2),
+            (shaft_radius, -shaft_length / 2),
+            (shaft_radius, shaft_length / 2),
+            (0, shaft_length / 2),
+        ],
+        wood,
+        around_y=True,
+    )
+    sleeve = _tube(
+        "Straw sleeve",
+        axle,
+        [
+            (straw_bore, -straw_length / 2),
+            (straw_radius, -straw_length / 2),
+            (straw_radius, straw_length / 2),
+            (straw_bore, straw_length / 2),
+        ],
+        blue,
+        around_y=True,
+    )
+    for side in (-1, 1):
+        cap_inner = side * (shaft_length / 2 - cap_depth / 2)
+        profile = [
+            (cap_radius, cap_inner),
+            (cap_radius, cap_inner + side * cap_depth),
+            (0, cap_inner + side * cap_depth),
+            (0, cap_inner + side * (cap_depth - 0.11)),
+            (shaft_radius, cap_inner + side * (cap_depth - 0.11)),
+            (shaft_radius, cap_inner + side * 0.14),
+            (shaft_radius * 1.75, cap_inner + side * 0.14),
+            (shaft_radius * 1.75, cap_inner + side * (cap_depth - 0.11)),
+            (cap_radius - 0.16, cap_inner + side * (cap_depth - 0.11)),
+            (cap_radius - 0.16, cap_inner),
+        ]
+        cap = _tube("Bottle cap wheel", axle, profile, cap_finish, around_y=True)
+        if not isclose(min(v.co.z + cap.location.z for v in cap.data.vertices), base, abs_tol=0.0001):
+            raise ValueError("Both cap rims must meet the tabletop")
+    box("Tape over straw", (d["axle_x"], 0, axle_z + straw_radius - 0.15), (0.75, 3.2, 0.14), tape, 0.035)
+
+    bpy.context.view_layer.update()
+    gap = (shaft.dimensions.y - sleeve.dimensions.y - cap_depth) / 2
+    if not shaft_radius < straw_bore < straw_radius or gap <= 0 or cap_depth / 2 <= 0.11 or pin >= pin_bore:
+        raise ValueError("Provide rotational clearance in the sleeve and around the pin")
+    if inset <= pin_bore or tongue_width / 2 <= pin_bore or not plate_top < tongue_bottom:
+        raise ValueError("The pin needs material around the pivot and space between the card layers")
+    if (
+        not pin_bore < bed_front < d["axle_x"] < bed_front + bed_length <= tongue_length - inset
+        or bed_width > tongue_width
+    ):
+        raise ValueError("The cargo bed must fit on the tongue, clear the pivot and show the axle centre dot")
+    for plate in (platform, tongue):
+        corners = [plate.matrix_world @ vertex.co for vertex in plate.data.vertices]
+        mesh_bore = min(vertex.xy.length for vertex in corners)
+        if not isclose(mesh_bore, pin_bore, abs_tol=0.001):
+            raise ValueError(f"{plate.name} bore measured {mesh_bore:.3f} cm")
+    poses = []
+    moving_parts = set(bpy.context.scene.objects) - before
+    clearance = float("inf")
+    for offset in d["start_offsets"]:
+        angle = asin(offset / d["axle_x"])
+        transform = Matrix.Rotation(angle, 4, "Z")
+        leading_edge = min((transform @ (obj.matrix_world @ v.co)).x for obj in moving_parts for v in obj.data.vertices)
+        clearance = min(clearance, leading_edge - (car_x + d["car"][0] / 2 + 0.07))
+        axle_offset = (transform @ Vector((d["axle_x"], 0, axle_z))).y
+        if clearance <= 0 or not isclose(offset, axle_offset, abs_tol=0.0001):
+            raise ValueError("Each start must meet its axle offset while clearing the towing car")
+        poses.append(f"{degrees(angle):.2f}°")
+    for obj in moving_parts:
+        obj.matrix_world = Matrix.Rotation(asin(1 / d["axle_x"]), 4, "Z") @ obj.matrix_world
+    print(
+        f"Cargo bed {bed_length:g} × {bed_width:g} × {bed_height:g} cm. Minimum car clearance at starts {clearance:.2f} cm."
+    )
+    print(
+        f"Start angles {', '.join(poses)} at {d['axle_x']:g} cm lever arm. Hitch line marks {d['reverse_distance']:g} cm apart."
+    )
+    print(
+        f"Skewer {shaft_length:g} cm in {straw_length:g} cm sleeve. Wheel end gap {gap:.2f} cm. Pin allowance {pin_bore - pin:.2f} cm."
+    )
+    light((-12, -16, 22), (0, 0, 1), 5200, 15)
+    light((10, 13, 16), (0, 0, 1), 3300, 13)

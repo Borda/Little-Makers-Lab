@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170mm" height="215mm" viewBox="0 0 170 215" font-family="Noto Sans, sans-serif" font-weight="bold" fill="#153449">
+  <defs>
+    <!-- Short strokes preserve fold gaps in PDF readers that ignore SVG dash arrays. -->
+    <!-- From the rear bumper to the nose. The headlights face the same way on both panels. -->
+    <g id="side">
+      <path d="M0 0V-15H24L44 -36H94L114 -15H150V0Z" fill="#e64236"/>
+      <path d="M32 -16L46 -32H91L106 -16Z" fill="#12394f" stroke="#fff4dd" stroke-width="1.3" stroke-linejoin="round"/>
+      <path d="M39 -18L50 -30H61L49 -18ZM78 -18L89 -30L95 -23L90 -18Z" fill="#78d3e2"/>
+      <path d="M70 -33V-15" stroke="#fff4dd" stroke-width="3"/>
+      <path d="M1 -6H149" stroke="#ffca42" stroke-width="3"/>
+      <path d="M1 -11H9" stroke="#911729" stroke-width="4"/>
+      <path d="M142 -11H149" stroke="#fff2a3" stroke-width="4"/>
+      <path d="M42 -12H49" stroke="#912533" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="70" cy="-10" r="9" fill="#fff9ef"/>
+      <path d="M0 0V-15H24L44 -36H94L114 -15H150V0H118M97 0H55M34 0H0" fill="none" stroke="#ae211f" stroke-width=".58"/>
+    </g>
+    <path id="seven" d="M-4 -5H4L-1 5" fill="none" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+    <g id="glass">
+      <rect x="4" y="3" width="52" height="23" rx="3" fill="#12394f" stroke="#fff4dd" stroke-width="1.4"/>
+      <path d="M8 23L24 6H34L18 23ZM25 23L41 6H45L29 23Z" fill="#78d3e2"/>
+    </g>
+    <g id="tabs">
+      <path d="M0 0L-5 2V13L0 15L-5 17V37L0 39L-5 41V66L0 68L-5 70V116L0 118L-5 120V145L0 147L-5 149V181L0 183L-5 185V196L0 198" fill="#ffdb64" stroke="#ae211f" stroke-width=".58"/>
+      <path d="M0 0v2.376M0 3.96v2.376M0 7.92v2.376M0 11.88v2.376M0 15.84v2.376M0 19.8v2.376M0 23.76v2.376M0 27.72v2.376M0 31.68v2.376M0 35.64v2.376M0 39.6v2.376M0 43.56v2.376M0 47.52v2.376M0 51.48v2.376M0 55.44v2.376M0 59.4v2.376M0 63.36v2.376M0 67.32v2.376M0 71.28v2.376M0 75.24v2.376M0 79.2v2.376M0 83.16v2.376M0 87.12v2.376M0 91.08v2.376M0 95.04v2.376M0 99v2.376M0 102.96v2.376M0 106.92v2.376M0 110.88v2.376M0 114.84v2.376M0 118.8v2.376M0 122.76v2.376M0 126.72v2.376M0 130.68v2.376M0 134.64v2.376M0 138.6v2.376M0 142.56v2.376M0 146.52v2.376M0 150.48v2.376M0 154.44v2.376M0 158.4v2.376M0 162.36v2.376M0 166.32v2.376M0 170.28v2.376M0 174.24v2.376M0 178.2v2.376M0 182.16v2.376M0 186.12v2.376M0 190.08v2.376M0 194.04v2.376" stroke="#153449" stroke-width=".65" fill="none"/>
+    </g>
+  </defs>
+  <g id="parts">
+  <use href="#side" transform="translate(6 4) rotate(90)"/>
+  <use href="#seven" transform="translate(16 74) rotate(90)"/>
+  <use href="#side" transform="translate(165 4) rotate(90) scale(1 -1)"/>
+  <use href="#seven" transform="translate(155 74) rotate(-90)"/>
+  <!-- The two short feet at each side hold the shell on the deck with removable tape. -->
+  <g fill="#ffdf72" stroke="#ae211f" stroke-width=".58">
+    <path d="M6 38H2V59H6M6 101H2V122H6M165 38H169V59H165M165 101H169V122H165"/>
+  </g>
+  <path d="M6 38v2.52M6 42.2v2.52M6 46.4v2.52M6 50.6v2.52M6 54.8v2.52M6 101v2.52M6 105.2v2.52M6 109.4v2.52M6 113.6v2.52M6 117.8v2.52M165 38v2.52M165 42.2v2.52M165 46.4v2.52M165 50.6v2.52M165 54.8v2.52M165 101v2.52M165 105.2v2.52M165 109.4v2.52M165 113.6v2.52M165 117.8v2.52" stroke="#153449" stroke-width=".65" fill="none"/>
+  <g transform="translate(57 8)">
+    <rect width="60" height="198" fill="#e64236"/>
+    <path d="M21 15V183M39 15V183" stroke="#fff4dd" stroke-width="5"/>
+    <path d="M5 8H55" stroke="#9a1f2c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M5 8H14M46 8H55" stroke="#ffca42" stroke-width="3"/>
+    <use href="#glass" y="39"/>
+    <use href="#glass" y="118"/>
+    <path d="M0 68h2.4M4 68h2.4M8 68h2.4M12 68h2.4M16 68h2.4M20 68h2.4M24 68h2.4M28 68h2.4M32 68h2.4M36 68h2.4M40 68h2.4M44 68h2.4M48 68h2.4M52 68h2.4M56 68h2.4M0 118h2.4M4 118h2.4M8 118h2.4M12 118h2.4M16 118h2.4M20 118h2.4M24 118h2.4M28 118h2.4M32 118h2.4M36 118h2.4M40 118h2.4M44 118h2.4M48 118h2.4M52 118h2.4M56 118h2.4M59 68H60M59 118H60" stroke="#153449" stroke-width=".65" fill="none"/>
+    <circle cx="30" cy="93" r="16" fill="#fff9ef"/>
+    <use href="#seven" transform="translate(30 93) scale(1.9)"/>
+    <path d="M17 189Q30 199 43 189" stroke="#153449" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <g fill="#fff4b9" stroke="#faac23" stroke-width="1">
+      <circle cx="8" cy="190.5" r="5"/><circle cx="52" cy="190.5" r="5"/>
+    </g>
+    <path d="M0 15h2.4M4 15h2.4M8 15h2.4M12 15h2.4M16 15h2.4M20 15h2.4M24 15h2.4M28 15h2.4M32 15h2.4M36 15h2.4M40 15h2.4M44 15h2.4M48 15h2.4M52 15h2.4M56 15h2.4M0 39h2.4M4 39h2.4M8 39h2.4M12 39h2.4M16 39h2.4M20 39h2.4M24 39h2.4M28 39h2.4M32 39h2.4M36 39h2.4M40 39h2.4M44 39h2.4M48 39h2.4M52 39h2.4M56 39h2.4M0 147h2.4M4 147h2.4M8 147h2.4M12 147h2.4M16 147h2.4M20 147h2.4M24 147h2.4M28 147h2.4M32 147h2.4M36 147h2.4M40 147h2.4M44 147h2.4M48 147h2.4M52 147h2.4M56 147h2.4M0 183h2.4M4 183h2.4M8 183h2.4M12 183h2.4M16 183h2.4M20 183h2.4M24 183h2.4M28 183h2.4M32 183h2.4M36 183h2.4M40 183h2.4M44 183h2.4M48 183h2.4M52 183h2.4M56 183h2.4" stroke="#153449" stroke-width=".65" fill="none"/>
+    <path d="M0 0H60M0 198H60" stroke="#ae211f" stroke-width=".58"/>
+    <use href="#tabs"/><use href="#tabs" transform="translate(60 0) scale(-1 1)"/>
+  </g>
+  </g>
+  <rect x="1" y="161" width="50" height="50" fill="none" stroke="#1c62a4" stroke-width=".55"/>
+  <text x="26" y="189" text-anchor="middle" fill="#1c62a4" font-size="5">5 × 5 cm</text>
+  <!-- First glue the roof to the two straight top edges, then wrap the glass and bonnet. -->
+  <g font-size="5" text-anchor="middle">
+    <g fill="#153449">
+      <circle cx="40" cy="18" r="6"/><circle cx="139" cy="127" r="6"/><circle cx="132" cy="164" r="6"/>
+    </g>
+    <g fill="white"><text x="40" y="20">1</text><text x="139" y="129">2</text><text x="132" y="166">3</text></g>
+    <path d="M32 11H26M26 11L30 8M26 11L30 14" stroke="#bc3028" stroke-width="1.1" fill="none"/>
+    <path d="M50 89H44M124 89H128" stroke="#1c62a4" stroke-width="1.2"/>
+    <path d="M43 89L48 86V92ZM129 89L124 86V92Z" fill="#1c62a4"/>
+    <path d="M126 136Q149 143 138 152" stroke="#1c62a4" stroke-width="1.1" fill="none"/>
+    <path d="M136 154L137 147L142 152Z" fill="#1c62a4"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="100mm" viewBox="0 0 160 100" fill="none" stroke="#153449" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+  <!-- The left locator uses the same wheel-down plan and left-hand notch as steps 11 and 12. -->
+  <g transform="translate(6 53.5) scale(.3417)" stroke-width="2.5">
+    <path d="M20 -50V50M140 -50V50" stroke="#FFC971" stroke-width="4"/>
+    <path d="M0 -40H160V40H0V15H40V-15H0Z" fill="#EBC38D"/>
+    <path d="M-5 -50h50v6H-5ZM115 -50h50v6h-50ZM-5 44h50v6H-5ZM115 44h50v6h-50Z" fill="#EBC38D"/>
+    <circle cx="120" cy="0" r="4.3" fill="white"/>
+    <path d="M118 1q-2 -5 2 -5t2 5" stroke="#A63A16" stroke-width="3.1"/>
+    <path d="M118 1q-2 -5 2 -5t2 5" stroke="#FF7937" stroke-width="1.8"/>
+  </g>
+  <!-- Keep full contrast only inside the locator. A white rim separates it from outlines. -->
+  <path d="M0 10H73V86H0Z M37 53.5a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z"
+        fill="white" fill-opacity=".55" fill-rule="evenodd" stroke="none"/>
+  <circle cx="47" cy="53.5" r="10" stroke="white" stroke-width="4"/>
+  <path d="M54.1 46.4L94 57M54.1 60.6L78 80" stroke="#1C62A4" stroke-width="1.15"/>
+  <circle cx="47" cy="53.5" r="10" stroke="#1C62A4" stroke-width="2.2"/>
+  <circle cx="52" cy="39" r="6.3" stroke="#A63A16" stroke-width="1.4" fill="white"/>
+  <text x="52" y="42" text-anchor="middle" fill="#A63A16" stroke="none" font-family="Noto Sans, sans-serif" font-size="9" font-weight="bold">1</text>
+  <!-- The loop emerges through the deck. The pin crosses behind one strand and in front of the other. -->
+  <path d="M113 72V96M125 72V96" stroke="#A63A16" stroke-width="4.8"/>
+  <path d="M113 72V96M125 72V96" stroke="#FF7937" stroke-width="3"/>
+  <!-- Only the drilled hole has a real edge here. The board and band continue. -->
+  <g stroke-width=".72">
+    <path d="M78 78q4 4 0 7c5 -4 9 4 14 0s9 4 14 0s9 4 14 0s9 4 14 0q-4 -4 0 -7" fill="#B97842"/>
+    <path d="M134 78q-4 4 0 7c8 -1 3 -8 11 -9s4 -9 11 -11q-3 -4 0 -7" fill="#A2572D"/>
+    <path d="M78 78c8 -1 3 -8 11 -9s4 -10 11 -11c5 -4 9 4 14 0s9 4 14 0s9 4 14 0s9 4 14 0c-7 1 -3 10 -11 11s-3 8 -11 9c-5 4 -9 -4 -14 0s-9 -4 -14 0s-9 -4 -14 0s-9 -4 -14 0Z" fill="#EBC38D"/>
+    <path d="M108 94c4 -4 7 4 11 0s7 4 11 0v6h-22Z" stroke="none" fill="white"/>
+    <path d="M108 94c4 -4 7 4 11 0s7 4 11 0"/>
+  </g>
+  <ellipse cx="119" cy="68" rx="13" ry="5.6" fill="#633C24"/>
+  <path d="M111 70V38Q111 26 119 26T127 38V70" stroke="#A63A16" stroke-width="4.8"/>
+  <path d="M111 70V38Q111 26 119 26T127 38V70" stroke="#FF7937" stroke-width="3"/>
+  <path d="M96 56L141 22Q148 20 147 30L102 64Z" fill="#FFC971"/>
+  <path d="M100 56L143 24" stroke="#FFF1D8" stroke-width="2"/>
+  <ellipse cx="99" cy="60" rx="4" ry="5" transform="rotate(-36 99 60)" fill="#C88B47"/>
+  <path d="M127 33V53" stroke="#A63A16" stroke-width="4.8" stroke-linecap="butt"/>
+  <path d="M127 32V54" stroke="#FF7937" stroke-width="3" stroke-linecap="butt"/>
+  <g stroke="#066E69" stroke-width="2.6">
+    <path d="M95 97V73M90 79L95 73L100 79"/>
+    <path d="M158 9L145 19M146 12L145 19L152 20"/>
+  </g>
+  <text x="125" y="14" text-anchor="middle" fill="#1C62A4" stroke="none" font-family="Noto Sans, sans-serif" font-size="10" font-weight="bold">3 cm</text>
+</svg>

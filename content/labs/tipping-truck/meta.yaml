@@ -1,0 +1,12 @@
+model: tipping-truck
+views:
+  preview: { position: [18, -42, 52], target: [0, 0, 7.5], scale: 36, size: [1160, 680] }
+  lab: { position: [18, -42, 52], target: [0, 0, 7.5], scale: 42, size: [1160, 580] }
+minutes: 35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 15 cm
+comparison: drawings/tilt.svg

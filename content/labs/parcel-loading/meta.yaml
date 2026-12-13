@@ -1,0 +1,12 @@
+model: parcel-loading
+views:
+  preview: { position: [-7, -15, 42], target: [0, 0, 1], scale: 26, size: [1440, 880] }
+  lab: { position: [-2, -18, 43], target: [0, 0, 1], scale: 26, size: [1440, 650] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6–8 cm
+comparison: drawings/order.svg

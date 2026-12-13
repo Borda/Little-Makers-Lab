@@ -1,0 +1,31 @@
+# 🧸 A seat belt for Teddy
+
+How far does a toy passenger end up from the rear wall when the wagon stops? This card compares the passenger’s position relative to the wagon. The [rubber band car](../rubber-band-car/README.md) measures the journey of the vehicle itself.
+
+## 🧪 Family trial
+
+Use a free-rolling toy wagon with an open, smooth bed and a small soft bear that sits upright with room to slide. On a clear, level indoor floor, start the front of the wagon 30 cm from a soft cushion. The opening picture shows the wagon approaching the cushion. Seat the bear with its back touching the rear wall and its feet pointing towards the cushion.
+
+1. Try the wagon without a belt.
+2. With adult help, fold the ends of a short cloth strip forwards and tape them flat against the inside walls. Keep the strip straight across the bed, 2 cm ahead of the tummy, above the feet.
+3. Move both ends back until the strip just touches the tummy. Leave the seated pose unchanged.
+
+Before each run, predict the final gap, reset the wagon, bear and cushion, then use the same gentle push and let go. Measure along the bed from the inside rear wall to the bear’s back at belt height once everything stops. Enter zero for contact or a cross for a fall. A cross has no numerical value. Compare each reading with its prediction. The optional fourth run places the strip 1 cm ahead of the tummy.
+
+Hand pushes vary. Repeat the series if the results are close. If the wagon rolls short, move the start closer for the whole series and keep the push gentle. The final gap can miss a forward movement followed by a rebound. Friction or a soft stop might leave all three readings at zero. Record that result too.
+
+## 💡 Evidence and limits
+
+[NASA Glenn on inertia](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/) explains why the toy can keep moving as the wagon slows. The cloth can exert a force once it contacts the bear. These trials cannot establish how well a passenger restraint protects a person.
+
+[Health Canada’s toy safety guidance](https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html) informs the checks for loose parts, long cords and supervision. An adult checks the wheels, helps attach the short strip and removes it afterwards. Use it only across the toy’s tummy. Stop for loose parts or an obstructed path. Keep the trial on the floor, away from stairs.
+
+Estimated time is 20 minutes for ages 7–12. Reuse cloth offcuts and masking tape, allowing CZK 0–10 for the portion used. Borrow the toys, cushion and ruler if needed. No purchases or family trials are recorded.
+
+## 📐 Geometry
+
+With the [example dimensions](dimensions.yaml), the [Blender model](scripts/teddy_seat_belt.py) passed `make model teddy-seat-belt`. The unbelted bear’s body and feet touch the deck 3.2 cm above the floor, with zero initial clearance behind its back. Across the 10 cm bed, a 16 cm strip leaves a 3 cm fold at each end. The mesh checks confirmed clearance of 2 cm, 1 cm and 0 cm at the tummy, room above the feet and space to tape each fold. The saved model shows the touching position. Motion, tape adhesion, physical fit and child usability remain untested.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *A seat belt for Teddy* with Czech and English instructions, printable illustrations and a 3D assembly model.

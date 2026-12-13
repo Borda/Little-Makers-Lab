@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="154" viewBox="0 0 460 154">
+  <title>Release with the seam centred or one centimetre to either side</title>
+  <defs>
+    <g id="track">
+      <path d="M0 113H142" stroke="#87664b" stroke-width="4"/>
+      <path d="M31 113V74M111 113V74" stroke="#9e7034" stroke-width="6"/>
+      <path d="M71 66V108" stroke="#56747f" stroke-width="2" stroke-dasharray="4 4"/>
+    </g>
+    <g id="cups" stroke="#244b5b" stroke-width="2.5">
+      <path d="M4 35 71 26V80L4 71Z" fill="#45a4be"/>
+      <path d="M138 35 71 26V80L138 71Z" fill="#54ac94"/>
+      <path d="M69 26H74V80H69Z" fill="#ffc94e"/>
+    </g>
+  </defs>
+  <rect width="460" height="154" rx="12" fill="#edf7f6"/>
+  <g transform="translate(7)">
+    <use href="#track"/>
+    <use href="#cups" transform="translate(-10) rotate(2 71 80)"/>
+    <path d="m61 22 10 0m-10-4v8m10-8v8" stroke="#23566d" stroke-width="2"/>
+    <text x="66" y="146" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28" fill="#173f52">1 cm</text>
+  </g>
+  <g transform="translate(159)">
+    <use href="#track"/>
+    <use href="#cups"/>
+    <path d="M71 21V10" stroke="#23566d" stroke-width="2"/>
+    <text x="71" y="146" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28" fill="#173f52">0 cm</text>
+  </g>
+  <g transform="translate(311)">
+    <use href="#track"/>
+    <use href="#cups" transform="translate(10) rotate(-2 71 80)"/>
+    <path d="m71 22 10 0m-10-4v8m10-8v8" stroke="#23566d" stroke-width="2"/>
+    <text x="76" y="146" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28" fill="#173f52">1 cm</text>
+  </g>
+</svg>

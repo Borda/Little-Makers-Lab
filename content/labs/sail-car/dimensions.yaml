@@ -1,0 +1,10 @@
+# Centimetres except sail turns, which are in degrees from broadside.
+chassis: [12, 5, 1]
+wheel_diameter: 2.8
+hub_width: 0.9
+axle_spacing: 8
+mast_height: 9
+mast_radius: 0.3
+sail: [8, 0.05, 6]
+sail_turns: [0, 45, 90]
+fan_gap: 20

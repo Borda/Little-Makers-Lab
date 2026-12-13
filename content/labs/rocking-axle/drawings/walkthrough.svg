@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="304" viewBox="0 0 400 304">
+  <title>Build and test the buggy with the same wheel on a block</title>
+  <defs>
+    <g id="pair" stroke="#173c45" stroke-width="3">
+      <path d="M0-42v84" stroke="#b48146" stroke-width="5"/>
+      <path d="M0-27v54" stroke="#47a8bc" stroke-width="11"/>
+      <path d="M-23-30h46v-11h-46zM-23 30h46v11h-46z" fill="#3c7b7f"/>
+      <path d="M0-30v-11M0 30v11" stroke="#efb44d" stroke-width="5"/>
+    </g>
+    <g id="deck" stroke="#6b4a31" stroke-width="3">
+      <rect x="-55" y="-25" width="110" height="50" rx="3" fill="#dfb784"/>
+      <path d="M42-15h8m-8 30h8" stroke="#fff0b3" stroke-width="5"/>
+    </g>
+    <g id="brace">
+      <path d="M-7-23H7v46H-7z" fill="#b48656" stroke="#6b4a31" stroke-width="3"/>
+    </g>
+    <g id="block">
+      <path d="M0 0h34v11H0z" fill="#eb974e" stroke="#7d4730" stroke-width="3"/>
+    </g>
+  </defs>
+  <g fill="#f4f8fa">
+    <rect x="1" y="1" width="196" height="146" rx="10"/>
+    <rect x="203" y="1" width="196" height="146" rx="10"/>
+    <rect x="1" y="154" width="196" height="149" rx="10"/>
+    <rect x="203" y="154" width="196" height="149" rx="10"/>
+  </g>
+  <g fill="#216d9b">
+    <circle cx="23" cy="24" r="14"/><circle cx="225" cy="24" r="14"/>
+    <circle cx="23" cy="177" r="14"/><circle cx="225" cy="177" r="14"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="21">
+    <text x="23" y="31">1</text><text x="225" y="31">2</text>
+    <text x="23" y="184">3</text><text x="225" y="184">4</text>
+  </g>
+  <g transform="translate(98 69)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-69 0H63" stroke="#b48146" stroke-width="6"/>
+    <path d="M-44 0H44" stroke="#47a8bc" stroke-width="13"/>
+    <ellipse cx="-67" cy="0" rx="7" ry="25" fill="#3c7b7f" stroke="#173c45" stroke-width="3"/>
+    <ellipse cx="70" cy="0" rx="7" ry="25" fill="#3c7b7f" stroke="#173c45" stroke-width="3"/>
+    <circle cx="70" cy="0" r="3" fill="#173c45"/>
+    <path d="M72 34H50M-73 34h25" fill="none" stroke="#216d9b" stroke-width="3"/>
+    <path d="M47 34l9-5v10zM-45 34l-9-5v10z" fill="#216d9b"/>
+  </g>
+  <g transform="translate(303 83)">
+    <use href="#deck"/>
+    <use href="#pair" x="-39"/>
+    <use href="#brace" x="-39"/>
+    <path d="M-49-16h20v7h-20zM-49 10h20v7h-20z" fill="#f4cc63" stroke="#8c6327" stroke-width="2"/>
+    <use href="#pair" x="74"/>
+    <use href="#brace" x="74"/>
+    <path d="M62-16h24v7H62zM62 10h24v7H62z" fill="#f4cc63" stroke="#8c6327" stroke-width="2"/>
+  </g>
+  <g transform="translate(85 247) scale(.8)">
+    <use href="#deck"/>
+    <use href="#pair" x="-39"/>
+    <use href="#brace" x="-39"/>
+    <use href="#pair" x="40"/>
+    <use href="#brace" x="40"/>
+    <path d="M9 0H40" stroke="#b48146" stroke-width="6"/>
+    <path d="M13 0h15" stroke="#47a8bc" stroke-width="12"/>
+    <rect x="-58" y="-45" width="108" height="90" fill="#fff" opacity=".55"/>
+    <path d="M9 0H40" stroke="#b48146" stroke-width="6"/>
+    <path d="M13 0h15" stroke="#47a8bc" stroke-width="12"/>
+    <circle cx="22" cy="0" r="17" fill="none" stroke="#fff" stroke-width="6"/>
+    <circle cx="22" cy="0" r="17" fill="none" stroke="#216d9b" stroke-width="4"/>
+  </g>
+  <path d="M96 234l18-43m-2 57 77-39" fill="none" stroke="#216d9b" stroke-width="2"/>
+  <g transform="translate(149 195)" stroke-linejoin="round">
+    <path d="M-39-8h79V3h-79l-3-3 3-3-3-3z" fill="#dfb784" stroke="#6b4a31" stroke-width="2"/>
+    <path d="M-33 10h67" stroke="#b48146" stroke-width="5"/>
+    <path d="M-21 9h37" stroke="#47a8bc" stroke-width="11"/>
+    <path d="M-27 4v11m56-9v10" stroke="#edba46" stroke-width="6"/>
+    <path d="M29 18h10v10H29z" fill="#b48656" stroke="#6b4a31" stroke-width="2"/>
+  </g>
+  <g transform="translate(302 213)" stroke-linejoin="round">
+    <path d="M-64 4h128M-64 71h128" stroke="#927967" stroke-width="2"/>
+    <path d="M-41-22H42v7h-83zM-41 41H42v7h-83z" fill="#dfb784" stroke="#6b4a31" stroke-width="2"/>
+    <path d="M-19-22v-10h31l13 10M-19 41V31h31l13 10" fill="#edaa30" stroke="#6b4a31" stroke-width="2"/>
+    <path d="M0-15v7m0 56v9" stroke="#47a8bc" stroke-width="8"/>
+    <g stroke="#173c45" stroke-width="2" fill="#3c7b7f">
+      <path d="M-47-10h94v6h-94zM-47 57h94v6h-94z"/>
+      <path d="M-48-18h12V4h-12zM36-18h12V4H36zM-48 49h12v22h-12zM36 49h12v22H36z"/>
+    </g>
+    <path d="M-34-18h10v14h-10zM24-18h10v14H24z" fill="#f4cc63" stroke="#92631c" stroke-width="2"/>
+    <path d="M64 16v26" stroke="#216d9b" stroke-width="3"/>
+    <use href="#block" x="24" y="60"/>
+    <path d="M64 46l-5-9h10zM42 41l-5 9h10z" fill="#216d9b"/>
+    <path d="M42 54v-9" stroke="#216d9b" stroke-width="3"/>
+  </g>
+</svg>

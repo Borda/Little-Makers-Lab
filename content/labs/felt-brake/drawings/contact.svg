@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 174">
+  <title>The green felt faces up for free rolling and down to touch the rear wheel</title>
+  <defs>
+    <g id="car" stroke="#253646" stroke-width="4" stroke-linejoin="round">
+      <path d="M19 141h275v-29H19zM117 112l24-47h67l31 47z" fill="#df755f" />
+      <path d="M131 110l19-36h49l25 36z" fill="#537a8b" />
+      <circle cx="67" cy="138" r="25" fill="#2c3441" />
+      <circle cx="250" cy="138" r="25" fill="#2c3441" />
+      <circle cx="67" cy="138" r="10" fill="#efd6af" />
+      <circle cx="250" cy="138" r="10" fill="#efd6af" />
+    </g>
+  </defs>
+  <use href="#car" opacity=".56" />
+  <use href="#car" x="326" opacity=".56" />
+  <g fill="#333644" stroke="#222938" stroke-width="4">
+    <circle cx="67" cy="138" r="25" /><circle cx="393" cy="138" r="25" />
+    <circle cx="67" cy="138" r="10" fill="#efd6af" /><circle cx="393" cy="138" r="10" fill="#efd6af" />
+  </g>
+  <g fill="none" stroke-width="8">
+    <circle cx="67" cy="107" r="56" stroke="white" /><circle cx="393" cy="107" r="56" stroke="white" />
+    <circle cx="67" cy="107" r="56" stroke="#196698" stroke-width="4" /><circle cx="393" cy="107" r="56" stroke="#196698" stroke-width="4" />
+  </g>
+  <g stroke-linejoin="round" stroke-width="3">
+    <path d="M37 94h79v10H37zm326 0h79v10h-79z" fill="#f8dfa8" stroke="#786245" />
+    <path d="M60 83h18v11H60zm326 21h18v9h-18z" fill="#76ae48" stroke="#35643a" />
+    <path d="M96 91h28v8H96zm326 0h28v8h-28z" fill="#efbd57" stroke="#a47236" />
+  </g>
+  <path d="M284 55c0-23 45-23 45 0m-9-9 9 9 9-9" fill="none" stroke="#196698" stroke-width="6" stroke-linecap="round" />
+</svg>

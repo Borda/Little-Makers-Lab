@@ -1,0 +1,12 @@
+model: rubber-tyres
+views:
+  preview: { position: [-1, -35, 29], target: [0, 0, 7], scale: 38, size: [1440, 880] }
+  lab: { position: [0, -36, 20], target: [0, 0, 7], scale: 38, size: [1440, 680] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 4 cm
+comparison: drawings/turn.svg

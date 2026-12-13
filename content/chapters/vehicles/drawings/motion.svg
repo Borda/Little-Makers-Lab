@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="tyre-edge">
+      <rect x="-52" y="-8" width="104" height="16" rx="4" fill="#CE8D50"/>
+      <path d="M-50 0H50" stroke="#794522" stroke-width="2.5"/>
+      <path d="M-46 -4H45" stroke="#FFE4AF" stroke-width="3"/>
+    </g>
+    <!-- From below, the cross-pin lies on the hidden face of the deck. -->
+    <g id="underside">
+      <path d="M70 46H406V214H70V162H154V98H70Z" fill="#F3CF96"/>
+      <path d="M82 54H396M163 99V155M82 170H145" stroke="#FFF0C8" stroke-width="4"/>
+      <path d="M203 77H247M217 85H268M277 182H300M180 190H195" stroke="#D7A564" stroke-width="3"/>
+      <path d="M112 30V230M364 30V230" stroke-width="11"/>
+      <path d="M112 30V230M364 30V230" stroke="#FFC971" stroke-width="6"/>
+      <g fill="#24B7A7">
+        <rect x="103" y="46" width="18" height="52" rx="3"/>
+        <rect x="103" y="162" width="18" height="52" rx="3"/>
+        <rect x="355" y="46" width="18" height="168" rx="3"/>
+      </g>
+      <path d="M109 51V92M109 168V209M361 51V209" stroke="#A3F5DF" stroke-width="3"/>
+      <use xlink:href="#tyre-edge" x="112" y="30"/>
+      <use xlink:href="#tyre-edge" x="364" y="30"/>
+      <use xlink:href="#tyre-edge" x="112" y="230"/>
+      <use xlink:href="#tyre-edge" x="364" y="230"/>
+      <path d="M316 108V98H328V108M316 114V120M328 114V120M316 141V147M328 141V147M316 153V162H328V153" stroke="#80512F" stroke-width="3"/>
+      <circle cx="322" cy="130" r="13" fill="#6F4128"/>
+      <rect x="101" y="111" width="22" height="38" rx="3" fill="#FFDF36" stroke="#B57710" stroke-width="3"/>
+    </g>
+    <g id="side">
+      <path d="M58 338H419" stroke="#80AEB3"/>
+      <path d="M70 291H406V299H70Z" fill="#ECB778"/>
+      <path d="M112 305H322V289" fill="none" stroke="#BC3B25" stroke-width="6"/>
+      <rect x="312" y="284" width="20" height="6" rx="2" fill="#FFDF36" stroke-width="3"/>
+      <circle cx="112" cy="305" r="32" fill="#EDC184"/>
+      <circle cx="364" cy="305" r="32" fill="#EDC184"/>
+      <circle cx="112" cy="305" r="6" fill="#FFE3A0"/>
+      <circle cx="364" cy="305" r="6" fill="#FFE3A0"/>
+    </g>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#FFF1D8"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#E0F5EF"/>
+  <g stroke="#153449" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g transform="translate(6 0)">
+      <use xlink:href="#underside"/>
+      <path d="M115 121L321 125M115 139L321 135" stroke="#A63A16" stroke-width="9"/>
+      <path d="M115 121L321 125M115 139L321 135" stroke="#FF7937" stroke-width="4"/>
+      <path d="M98 116Q107 111 126 116L126 145Q107 150 98 144Z" fill="#FF7937" stroke="#A63A16" stroke-width="4"/>
+      <path d="M99 122L126 126M99 132L126 136" stroke="#A63A16" stroke-width="3"/>
+      <path d="M72 130H45M78 115L59 105M78 145L59 155" stroke="#BC3B25" stroke-width="6"/>
+      <use xlink:href="#side"/>
+      <path d="M112 277V290" stroke="#1C62A4" stroke-width="8"/>
+    </g>
+    <g transform="translate(517 0)">
+      <use xlink:href="#underside"/>
+      <path d="M321 125L113 123Q98 130 113 137L321 135" stroke="#A63A16" stroke-width="10"/>
+      <path d="M321 125L113 123Q98 130 113 137L321 135" stroke="#FF7937" stroke-width="5"/>
+      <path d="M119 118L105 122V138L119 142Z" fill="#FFDF36" stroke="#B57710" stroke-width="2.5"/>
+      <use xlink:href="#side"/>
+      <path d="M127 305H140" stroke="#1C62A4" stroke-width="8"/>
+      <g stroke="#066E69" stroke-width="8">
+        <path d="M63 326A53 53 0 0 1 151 269L151 250M151 269L132 269"/>
+        <path d="M179 266H283L264 251M283 266L264 281"/>
+        <path d="M427 130H461L445 114M461 130L445 146"/>
+      </g>
+    </g>
+  </g>
+</svg>

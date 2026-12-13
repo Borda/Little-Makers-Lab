@@ -1,0 +1,12 @@
+# Centimetres for the map and marker. All timetable quantities are in minutes.
+paper: [24, 11, 0.04]
+stops:
+  A: [-9, 0]
+  B: [0, -2.35]
+  C: [9, 0]
+direct_bends: [[-6, 3.6], [6, 3.6]]
+stop_radius: 0.53
+marker_radius: 2
+marker_height: 0.55
+rides: { direct: 20, first: 7, second: 8 }
+connections: [9, 12, 16]

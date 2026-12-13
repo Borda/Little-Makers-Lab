@@ -1,0 +1,48 @@
+title: Test velikosti kol
+question: 🔮 Odhadni – Které kolo ujede za jednu otáčku dál?
+materials:
+  - item: ⬜ 2 různě velká čistá plastová víčka
+    detail: kulatá, průměr 2,5–8 cm, hladký rovný bok
+    alternative: víčko z malé lahve od vody a větší víčko od mléka
+  - item: 📄 1 list papíru A4
+    alternative: starý výtisk
+  - item: 🟨 2 proužky barevné pásky
+tools:
+  - item: 📏 Pravítko
+    detail: 30 cm
+  - item: ✏️ Tužka
+steps:
+  - 🧑 Na vršek každého víčka nalep s dospělým proužek od středu k okraji.
+  - 📏 Na papír narýsuj čáru 27 cm. Na start postav velké víčko značkou dolů.
+  - 🔄 Veď víčko po čáře. Když páska znovu míří dolů, udělej pod ní čárku.
+  - Změř a zapiš vzdálenost od startu k čárce. Zkus totéž s malým víčkem. Obě jízdy ještě dvakrát zopakuj. Proklouzlo víčko? Zkus jízdu znovu.
+rows: [Jízda, Velké (cm), Malé (cm)]
+variants: ["1.", "2.", "3."]
+reason: Vyšel ti tip? Když kolo neklouže, ujede za otáčku délku svého obvodu. Ten je u většího kola delší.
+help: Doma u stolu vyřaďte prasklá či ostrá víčka. Boky nechte bez pásky.
+challenges:
+  - Kam míří páska po půl otáčce?
+  - Ukaž oba cíle. O kolik cm vyhrálo větší kolo?
+  - Tipni si dráhu za půl otáčky a ověř ji.
+how: 🛠️ Postav zkušební dráhu
+why: 💡 Pochop jednu otáčku
+test: 🧪 Vyzkoušej obě kola
+improve: 🚀 Vylepši měření
+gap: Délka dráhy
+construction:
+  - [
+      "Vyber dvě kola",
+      "🧑 S dospělým vyber dvě nepoškozená víčka s hladkými rovnými boky. Změř je přes střed. Zkus třeba 5 a 8 cm jako na obrázku nebo víčko z malé lahve od vody a větší víčko od mléka.",
+    ]
+  - [
+      "Přilep značky",
+      "🧑 Polož víčka vrškem nahoru. S dospělým přilep na každé proužek od středu až k okraji. Přejeď prstem po boku. Nikde na něm nesmí být páska.",
+    ]
+  - [
+      "Narýsuj dráhu",
+      "Polož papír A4 delší stranou k sobě. Podél pravítka veď tužku od 0 do 27 cm. Na obou koncích udělej krátkou čárku napříč.",
+    ]
+  - [
+      "Postav kolo na start",
+      "Malé víčko odlož stranou. Velké postav na bok na levou čárku. Vidíš celý proužek? Natoč ho svisle dolů. Jeho konec se má sejít s čárkou.",
+    ]

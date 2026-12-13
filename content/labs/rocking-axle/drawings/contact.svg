@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="121" viewBox="0 18 460 121">
+  <title>Front view of the same buggy free on the floor, free on the block and taped on the block</title>
+  <rect y="18" width="460" height="121" rx="12" fill="#edf7f6"/>
+  <defs>
+    <g id="brace">
+      <path d="M47 22V10H86L98 22" fill="#edaa30" stroke="#654c3d" stroke-width="3"/>
+      <path d="M52 20v-7h30l8 7z" fill="#25495b"/>
+      <path d="M21 22H121V29H21Z" fill="#dcad76" stroke="#654c3d" stroke-width="3"/>
+      <circle cx="71" cy="38" r="8" fill="#e4b638" stroke="#2b6574" stroke-width="4"/>
+    </g>
+    <g id="axle" stroke="#2e5b4b" stroke-width="3">
+      <path d="M22 44H120V51H22Z" fill="#47a8bc" stroke="#286278"/>
+      <rect x="20" y="28" width="13" height="42" rx="3" fill="#397477"/>
+      <rect x="109" y="28" width="13" height="42" rx="3" fill="#397477"/>
+    </g>
+    <path id="ground" d="M6 70H135" stroke="#745845" stroke-width="4" stroke-linecap="round"/>
+    <path id="bump" d="M99 70V56H131V70Z" fill="#e8854b" stroke="#794936" stroke-width="3"/>
+  </defs>
+  <g transform="translate(7 28)">
+    <use href="#brace"/>
+    <use href="#axle"/>
+    <use href="#ground"/>
+    <text x="71" y="103" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28" fill="#173f52">0 cm</text>
+  </g>
+  <g transform="translate(159 28)">
+    <use href="#brace" transform="translate(0 -7)"/>
+    <use href="#bump"/>
+    <use href="#axle" transform="translate(0 -7) rotate(-8 71 50)"/>
+    <use href="#ground"/>
+    <text x="71" y="103" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28" fill="#173f52">1 cm</text>
+  </g>
+  <g transform="translate(311 28)">
+    <use href="#brace" transform="translate(0 -14)"/>
+    <use href="#bump"/>
+    <use href="#axle" transform="translate(0 -14)"/>
+    <path d="m44 11 14-1 6 28-14 3z m41-1 13 1-6 30-14-3z" fill="#f7c74d" stroke="#795f29" stroke-width="2"/>
+    <use href="#ground"/>
+    <text x="71" y="103" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28" fill="#173f52">1 cm</text>
+  </g>
+</svg>

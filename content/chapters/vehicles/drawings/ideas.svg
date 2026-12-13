@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="444" viewBox="0 0 1000 444">
+  <rect width="1000" height="444" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <g id="sail-car">
+      <path d="M56 317H263L250 350H66Z" fill="#55D6C1"/>
+      <path d="M116 316V66" stroke="#153449" stroke-width="10"/>
+      <path d="M117 66L61 80L117 95Z" fill="#FAC151"/>
+      <path d="M126 94Q148 166 248 275Q185 306 126 279Z" fill="#FFF9E7"/>
+      <path d="M126 140Q139 146 150 148L170 183Q145 183 126 177ZM126 219Q165 230 195 210L219 241Q168 265 126 252Z" fill="#EF7953" stroke="none"/>
+      <circle cx="102" cy="351" r="31" fill="#153449"/><circle cx="219" cy="351" r="31" fill="#153449"/>
+      <circle cx="102" cy="351" r="20" fill="#EF7953"/><circle cx="219" cy="351" r="20" fill="#EF7953"/>
+      <path d="M27 171H85Q109 171 99 150Q89 135 75 150M43 198H81M72 225H96" fill="none" stroke="#066E69"/>
+    </g>
+    <g id="wheel-test">
+      <path d="M761 240L970 309L964 334L754 266Z" fill="#FAC151"/>
+      <circle cx="787" cy="299" r="83" fill="#153449"/>
+      <circle cx="787" cy="299" r="63" fill="#55D6C1"/>
+      <circle cx="787" cy="299" r="46" fill="#066E69" stroke="#FAC151"/>
+      <path d="M787 265V293" stroke="white" stroke-width="12"/>
+      <circle cx="787" cy="299" r="13" fill="#FFF9E7"/>
+      <circle cx="933" cy="343" r="39" fill="#153449"/>
+      <circle cx="933" cy="343" r="25" fill="#55D6C1"/>
+      <circle cx="933" cy="343" r="10" fill="#FFF9E7"/>
+    </g>
+  </g>
+</svg>

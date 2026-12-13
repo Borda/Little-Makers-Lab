@@ -1,0 +1,104 @@
+title: Vozidla a doprava
+question: Jak se celá třída dostane na výlet, když se nevejde do jednoho autobusu?
+preview: Na obrázku také vidíš plachtové auto a kola různých velikostí.
+invitation: Vezeš zmrzlinu přes kopec a most. Jak ji dostaneš domů dřív, než roztaje?
+lessons:
+  energy:
+    title: Kde se vzala energie na rozjezd?
+    principle: Ema couvne autíčkem k čáře. Tím napne gumičku a uloží do ní energii. Když autíčko pustí, část té energie se změní v pohyb.
+    cases:
+      rubber-band-car:
+        - Autíčko na gumičku
+        - Gumička pod autem se zkracuje. Táhne za zadní osu a roztáčí obě kola najednou.
+      cable-car:
+        - Lanovka
+        - Zvednout kabinku do horní stanice stojí námahu. Cestou dolů ji pak pohání gravitace.
+      scooter:
+        - Koloběžka
+        - Při odrazu tlačíš nohou na chodník dozadu. Chodník tě postrčí vpřed a ty se svezeš.
+    sketch: Nakresli, odkud se kabinka rozjede sama.
+  motion:
+    title: Proč auto jede i s volnou gumičkou?
+    principle: Gumička už netáhne, ale auto díky setrvačnosti jede dál. Co ho zabrzdí? Tření, odpor vzduchu a někdy i gumička, když se navine na osu opačně.
+    cases:
+      teddy-seat-belt:
+        - Medvídek ve vozíku
+        - Vozík se zarazí o polštář. Medvídek letí dál, pokud ho spolu s vozíkem nezastaví pásek.
+      tram:
+        - Rozjezd tramvaje
+        - Při rozjezdu tě sedadlo zatlačí do zad. Právě tím tě rozjede spolu s tramvají.
+      brakes:
+        - Brzdy na kole
+        - Brzdové špalíky sevřou ráfek. Třením ho zpomalí a přitom se trochu zahřejí.
+    sketch: Nakresli, kam se při brzdění pohne míč.
+  drive:
+    title: Jak pedály roztočí zadní kolo?
+    principle: Nohou tlačíš na pedál. Velké ozubené kolo u pedálů táhne řetěz. Ten zabírá do zubů malého kolečka vzadu a roztočí s ním zadní kolo.
+    cases:
+      gears:
+        - Do kopce
+        - Na větším zadním kolečku se ti šlape lehčeji. Na jednu otočku pedálů ale ujedeš kratší kus.
+      freewheel:
+        - Sjezd z kopce
+        - U kola s volnoběhem můžeš nechat pedály stát. Zadní kolo se otáčí dál a uvnitř náboje to může cvakat.
+      wheel-size:
+        - Dvě jízdní kola
+        - Při jedné otáčce bez prokluzu ujede kolo délku svého obvodu. O kolik dál dojede velké kolo než malé?
+    sketch: Nakresli, kudy putuje řetěz od pedálů.
+  direction:
+    title: Co tě vede do zatáčky?
+    principle: Cesta se stáčí kolem stromu. Kam by jelo auto bez zatáčení? V zatáčce tlačí cesta na pneumatiky i do strany, směrem dovnitř zatáčky.
+    cases:
+      steering-axle:
+        - Přední náprava
+        - Natočená kolečka vozíku se opřou o zem šikmo. Zem zatlačí do strany a vozík zatočí.
+      cardboard-snowplough:
+        - Sněžný pluh
+        - Pluh jede rovně, ale šikmá radlice tlačí sníh i do strany. Proto u kraje cesty roste val.
+      raft-rudder:
+        - Lodička s kormidlem
+        - Natočené kormidlo odkloní proud vody. Voda na oplátku odstrčí záď lodičky na opačnou stranu.
+    sketch: Nakresli, kam by auto jelo bez zatáčení.
+  grip:
+    title: Proč se kolo na místě protáčí?
+    principle: Na pevné cestě se zadní kolo díky tření opře o zem. V blátě se může stát, že plášť odhrne bláto dozadu a ty se skoro nehneš.
+    cases:
+      rubber-tyres:
+        - Vzorek pláště
+        - Vysoké výstupky se zaboří do měkké hlíny. Při záběru se pak můžou opřít i o ni.
+      shoes:
+        - Boty v tělocvičně
+        - Když se na podrážku nalepí prach, po podlaze kloužou drobná zrnka a bota hůř zabírá.
+      grit:
+        - Písek na ledu
+        - Zrnka písku vyčnívají nad hladký led. Podrážka se o ně zachytí a tolik neklouže.
+    sketch: Nakresli stopu kola, které v blátě klouže.
+  transport:
+    title: Kolikrát pojede autobus?
+    principle: Na zastávce čeká dvanáct dětí. Minibus má šest míst pro cestující. Odveze první skupinku a vrátí se pro druhou. Kolikrát pojede plný a kolikrát prázdný?
+    cases:
+      bus-capacity:
+        - Školní výlet
+        - V každém okně minibusu sedí jedno dítě. Kolik jízd s dětmi by bylo potřeba, kdyby byla volná jen čtyři místa?
+      transfer-timetable:
+        - Cesta s přestupem
+        - Přímý spoj jede 20 minut. S přestupem strávíš v autobusech 15 minut a 8 minut čekáš. Kterou cestou přijedeš dřív?
+      parcel-loading:
+        - Balíky v dodávce
+        - Řidička naloží balík pro první zastávku až nakonec. Hned u dveří ho najde, aniž by musela vyndat ostatní.
+    sketch: Nakresli cestu tam a prázdný autobus zpět.
+  wheel-contact:
+    title: Kdy se kolečko odlepí od země?
+    principle: Vozík na rovné desce stojí na čtyřech kolech. Desku pomalu nakloníš. Zkus si představit nit se závažím, která visí z těžiště vozíku. Když míří až za spodní kola, vozík se překlápí.
+    cases:
+      rail-wheels:
+        - Vlak na kolejích
+        - Kola vlaku nemají všude stejný průměr. Když se náprava vychýlí, jedno kolo může za otáčku urazit delší cestu.
+      rocking-axle:
+        - Kámen na cestě
+        - Výkyvná náprava se může naklonit podle cesty. Pomůže udržet obě kola na nerovném povrchu.
+      hillside-cart:
+        - Kufr na střeše
+        - Náklad vysoko nad koly zvedne těžiště. Na stejném svahu se pak vozík snáz překlopí.
+    sketch: Kam ukáže nit s kufrem na podlaze?
+    check: Nakresli oba vozíky na stejném svahu. Spusť z každé oranžové tečky svislici. Která míří mimo kola?

@@ -1,0 +1,12 @@
+model: rail-wheels
+views:
+  preview: { position: [24, -48, 39], target: [0, 0, 4], scale: 55, size: [1440, 800] }
+  lab: { position: [17, -48, 41], target: [0, 0, 4], scale: 55, size: [1440, 680] }
+minutes: 20
+age: 6–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 cm
+comparison: drawings/offsets.svg
