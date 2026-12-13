@@ -1,0 +1,17 @@
+# 🔦 Light inside a ruler
+
+Compare the same clear ruler with the torch off, on and on with its entry blocked. Observe the markings and the far end from the same place. The bowl and drop activities follow light through a change of material. This card follows light along a piece of plastic.
+
+## 🔎 Evidence and setup
+
+Some rays in clear plastic reflect at its boundary with air. At a smooth surface and a large enough incidence angle, all of the ray reflects back into the plastic. Marks and scratches can scatter some of the guided light. A light pipe can carry light to its far end. This card adapts the clear plastic light-pipe example to an existing ruler and diffuse LED. [University of Arizona light pipes](https://wp.optics.arizona.edu/oscoutreach/poptics-light-pipes/), [OpenStax on total internal reflection](https://openstax.org/books/college-physics/pages/25-4-total-internal-reflection)
+
+Work at an indoor table, keep the route around it visible, and watch from the side. Fold the dark paper over the connection to shade stray light. Use a cool, low-power, diffuse LED torch. End the trial if the light warms, dazzles or the setup shifts. Estimated cost is CZK 0–30 for card and dark paper. Borrow a clear ruler and use an ordinary household torch. A flat clear plastic strip with smooth, intact edges can stand in for the ruler. [Swiss Federal Office of Public Health on LED flashlights](https://www.bag.admin.ch/dam/en/sd-web/-wfBOcyhweZh/faktenblatt-led-taschenlampen.pdf)
+
+## 📐 Geometry
+
+The studio stages a clear 20 × 3 cm ruler, two rests, a paper hood and a removable card blocker. `make model light-guide` checked contact with both 1.5 cm rests and clearance for a 1 mm blocker in a 2 mm lens gap. Its lit exit face is illustrative. Actual brightness, print and family trials remain pending.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Light inside a ruler* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -1,0 +1,12 @@
+model: colour-mixing
+views:
+  preview: { position: [-5, -24, 42], target: [3.45, 0.8, 0], scale: 24.7, size: [1440, 880] }
+  lab: { position: [3.45, -24, 49], target: [3.45, 0.8, 0], scale: 24, size: [1440, 640] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 × 3 cm
+comparison: drawings/drops.svg

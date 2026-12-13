@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="292" viewBox="0 0 570 292">
+  <rect data-map="hide" x="2" y="2" width="566" height="288" rx="18" fill="#E0F2F7"/>
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <!-- The paper returns fold away from the torch. -->
+    <path d="M348 17L384 11V213L348 219Z" fill="#B2CED8"/>
+    <path d="M348 17L482 49V251L348 219Z" fill="#FFFAEF"/>
+    <path d="M482 49L518 43V245L482 251Z" fill="#BAD9E2"/>
+    <path d="M348 18V218M482 50V250" stroke="#1C62A4" stroke-dasharray="6 4"/>
+  </g>
+  <path d="M139 206L348 45L348 218L482 249L139 229Z" fill="#FFDA74" opacity=".47"/>
+  <path d="M349 45L480 77V249L349 218Z" fill="#FFF1B6"/>
+  <!-- The two ears line up in the beam when the bear faces sideways. -->
+  <path d="M397 230Q387 201 398 174Q378 135 403 116C401 91 417 91 418 118Q428 124 433 146Q449 155 434 169L425 178Q432 190 430 214Q444 221 445 241Z" fill="#465567"/>
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <g fill="#CE7639">
+      <ellipse cx="347" cy="210" rx="11" ry="17"/>
+      <ellipse cx="331" cy="213" rx="22" ry="25"/>
+      <ellipse cx="329" cy="231" rx="16" ry="11"/>
+      <ellipse cx="349" cy="227" rx="16" ry="11"/>
+      <ellipse cx="307" cy="211" rx="11" ry="17"/>
+      <ellipse cx="315" cy="156" rx="12" ry="13"/>
+      <ellipse cx="351" cy="153" rx="11" ry="13"/>
+    </g>
+    <path d="M314 186Q337 193 348 184L349 194Q335 203 312 195Z" fill="#1BA59B"/>
+    <ellipse cx="331" cy="172" rx="28" ry="24" fill="#CE7639"/>
+    <g fill="#FFDAA6" stroke="none">
+      <ellipse cx="341" cy="178" rx="13" ry="10"/>
+      <ellipse cx="339" cy="211" rx="11" ry="13"/>
+      <ellipse cx="339" cy="231" rx="7" ry="8"/>
+      <ellipse cx="359" cy="227" rx="6" ry="8"/>
+    </g>
+    <g fill="#153449" stroke="none">
+      <ellipse cx="345" cy="175" rx="5" ry="3.5"/>
+      <circle cx="330" cy="167" r="3"/>
+      <circle cx="348" cy="165" r="3"/>
+    </g>
+    <!-- Low, wide-beam battery torch. -->
+    <path d="M42 216L141 200L154 205L55 222Z" fill="#59C8CD"/>
+    <path d="M55 222L154 205V236L55 253Z" fill="#12858F"/>
+    <path d="M42 216L55 222V253L42 247Z" fill="#25495B"/>
+    <path d="M42 216L58 213L71 219V250L55 253V222ZM126 202L141 200L154 205V236L139 239V208Z" fill="#25495B"/>
+    <path d="M78 218V249M86 217V248M94 215V246M102 214V245M110 213V244" fill="none"/>
+    <path d="M103 208L120 205L127 208L110 211Z" fill="#FAC151"/>
+  </g>
+  <g stroke="#1C62A4" fill="none" stroke-width="2.5">
+    <path d="M331 246V283M415 241V283M307 267H331M415 267H439"/>
+    <path d="M321 262L331 267L321 272M425 262L415 267L425 272"/>
+  </g>
+  <text x="373" y="276" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-size="28" font-weight="bold">8 cm</text>
+</svg>

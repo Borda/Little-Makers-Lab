@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="post">
+      <path d="M0 141L42 95L84 141V331H0Z" fill="#F3C887"/>
+      <path d="M12 149L42 116M12 160V236" stroke="#FFF0C8"/>
+      <path d="M68 203V288M23 269V310" stroke="#CD9252" stroke-width="4"/>
+      <circle cx="42" cy="190" r="6" fill="#BACDD5"/>
+      <circle cx="42" cy="286" r="6" fill="#BACDD5"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 278Q188 178 468 292Q690 175 1000 248V332Q1000 360 972 360H28Q0 360 0 332Z" stroke="none" fill="#BDDEBD"/>
+    <path d="M0 291Q196 265 378 321Q684 256 1000 287V332Q1000 360 972 360H28Q0 360 0 332Z" stroke="none" fill="#8DCCB0"/>
+    <path d="M138 307l-12 -17m23 13 8 -20m53 35 6 -10m646 -3 -12 -15m25 14 9 -20" stroke="#438E79" stroke-width="6"/>
+    <path d="M52 150Q89 116 122 149Q167 166 173 121Q130 113 110 133" fill="#4AB287" stroke="#226A5A"/>
+    <path d="M111 67V253" stroke="#347956" stroke-width="8"/>
+    <path d="M109 78C61 114 47 80 74 64C25 44 61 10 92 32C95 1 133 12 131 37C174 11 193 64 151 68C166 109 122 112 109 78Z" fill="#F4784A"/>
+    <circle cx="112" cy="57" r="21" fill="#FAC151"/>
+    <path d="M44 210H180L164 312H61Z" fill="#DE714F"/>
+    <rect x="38" y="202" width="147" height="24" rx="8" fill="#FFAE73"/>
+    <path d="M203 176H438V216H203ZM203 265H438V305H203Z" fill="#CB9051"/>
+    <use xlink:href="#post" x="226"/>
+    <use xlink:href="#post" x="327"/>
+    <path d="M453 17H617V220H711V324H480V112H453Z" fill="#D6F8F3" stroke="#136C67" stroke-width="7"/>
+    <path d="M453 22V107M711 225V319" stroke="#D6F8F3" stroke-width="9"/>
+    <path d="M511 14L601 104L611 94L521 4ZM493 230L583 320L573 330L483 240Z" fill="#7DACC0"/>
+    <path d="M112 57H554V291H823" stroke="#FFFAEF" stroke-width="15"/>
+    <path d="M112 57H554V291H823M330 40l23 17 -23 17m207 95 17 23 17 -23m69 105 23 17 -23 17" stroke="#BC3B25" stroke-width="8"/>
+    <path d="M810 290Q873 207 959 278Q881 352 810 290Z" fill="#FFFFFF"/>
+    <ellipse cx="855" cy="282" rx="24" ry="29" fill="#40B8A1"/>
+    <circle cx="849" cy="282" r="13" fill="#153449"/>
+    <circle cx="854" cy="274" r="6" fill="#FFFFFF" stroke="none"/>
+    <path d="M812 225Q878 179 949 225" stroke="#88532B" stroke-width="13"/>
+  </g>
+</svg>

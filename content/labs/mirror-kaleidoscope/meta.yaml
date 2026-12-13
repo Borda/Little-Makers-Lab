@@ -1,0 +1,12 @@
+model: mirror-kaleidoscope
+views:
+  preview: { position: [9, -15, 11], target: [0, 0, 2], scale: 15, size: [1440, 880] }
+  lab: { position: [10, -16, 11], target: [0, 0, 2], scale: 18, size: [1440, 682] }
+minutes: 35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 cm
+comparison: drawings/compare.svg

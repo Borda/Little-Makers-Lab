@@ -1,0 +1,12 @@
+model: colour-filters
+views:
+  preview: { position: [-2, -11, 33], target: [0, 0, 0], scale: 17.8, size: [1440, 880] }
+  lab: { position: [1, -8, 35], target: [0, 0, 0], scale: 18.6, size: [1440, 760] }
+minutes: 15
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 cm
+comparison: drawings/compare.svg

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="drop" d="M0-34Q-8-17-20-4A26 26 0 1 0 20-4Q8-17 0-34Z" fill="#418bda" stroke="#153449" stroke-width="5"/>
+    <g id="pot" stroke="#153449" stroke-width="6">
+      <path d="M-83 0L-61 106Q0 130 61 106L83 0Z"/>
+      <ellipse rx="83" ry="27"/>
+      <path d="M-59 31L-49 85" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <path id="arrow" d="M-25 0H30M9-20L30 0 9 20" fill="none" stroke="#164966" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <rect x="4" y="12" width="992" height="336" rx="33" fill="#edf4fd"/>
+  <use xlink:href="#pot" x="170" y="158" fill="#ffd138"/>
+  <use xlink:href="#arrow" x="335" y="189"/>
+  <use xlink:href="#drop" x="335" y="103"/>
+  <use xlink:href="#pot" x="500" y="158" fill="#b3d64e"/>
+  <use xlink:href="#arrow" x="665" y="189"/>
+  <use xlink:href="#drop" x="665" y="103"/>
+  <use xlink:href="#pot" x="830" y="158" fill="#5bb867"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150">
+  <g stroke="#86533c" stroke-width="3">
+    <path d="M87 52h31v8H87zM231 52h31v8h-31zM375 52h31v8h-31z" fill="#f0af57"/>
+    <circle cx="53" cy="56" r="39" fill="#f0af57"/>
+    <circle cx="197" cy="56" r="39" fill="#f0af57"/>
+    <circle cx="341" cy="56" r="39" fill="#f0af57"/>
+  </g>
+  <g fill="#283b53">
+    <circle cx="53" cy="56" r="33"/>
+    <circle cx="197" cy="56" r="33"/>
+    <circle cx="341" cy="56" r="33"/>
+  </g>
+  <g fill="#86c8bc">
+    <path d="M21 53q29-13 65 1v9q-33-13-65 0z"/>
+    <path d="M165 61q29-13 64 1l-2 9q-34-12-60-1z"/>
+    <path d="M313 72q29-12 57 0l-7 9q-22-9-45-1z"/>
+  </g>
+  <g fill="#e6ab72">
+    <path d="M23 67q29-11 60 0l-6 10q-24-9-48 0z"/>
+    <path d="M170 73q25-9 54 1l-8 9q-20-7-39 0z"/>
+    <path d="M322 82q20-6 39 1-19 12-39-1z"/>
+  </g>
+  <path d="M126 54h20v-6l12 9-12 9v-6h-20zM270 54h20v-6l12 9-12 9v-6h-20z" fill="#1e6e75"/>
+  <text x="53" y="134" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#24354b">0 s</text>
+  <text x="197" y="134" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#24354b">5 s</text>
+  <text x="341" y="134" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#24354b">10 s</text>
+</svg>

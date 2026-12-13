@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="280" viewBox="0 0 550 280">
+  <rect data-map="hide" x="1" y="1" width="548" height="278" rx="18" fill="#E0F2F7"/>
+  <g stroke="#153449" stroke-width="2.8" stroke-linejoin="round">
+    <!-- The cards stand on their long edges, with both sets of wings pointing away from the torch. -->
+    <path d="M368 19L402 14V215L368 220Z" fill="#A4C0CF"/>
+    <path d="M368 19L472 47V248L368 220Z" fill="#FFFAEF"/>
+    <path d="M472 47L506 42V243L472 248Z" fill="#B5CCD6"/>
+    <path d="M368 20V220M472 47V247" stroke="#1C62A4" stroke-dasharray="6 5"/>
+    <ellipse cx="420" cy="138" rx="8" ry="15" fill="#FFF1B6" stroke="#F0A02D"/>
+    <ellipse cx="420" cy="138" rx="4" ry="8" fill="#FAC151" stroke="none"/>
+    <path d="M232 30L266 25V226L232 231Z" fill="#485162"/>
+    <path d="M232 30L336 58V259L232 231Z" fill="#222F42"/>
+    <path d="M336 58L370 53V254L336 259Z" fill="#455067"/>
+    <path d="M233 31V230M335 58V258" stroke="#9BB5C6" stroke-dasharray="6 5"/>
+    <ellipse cx="284" cy="149" rx="30" ry="61" fill="#6F6046" stroke="none"/>
+    <path d="M152 50L174 48V240L152 242Z" fill="#FAC151"/>
+    <path d="M173 58H166M173 67H166M173 77H166M173 86H166M173 96H158M173 106H166M173 115H166M173 125H166M173 134H166M173 144H158M173 154H166M173 163H166M173 173H166M173 182H166M173 192H158M173 202H166M173 211H166M173 221H166M173 230H166"/>
+    <path d="M148 145L284 88A30 61 0 0 1 284 210L148 175Z" stroke="none" fill="#FFD686" opacity=".54"/>
+    <path d="M148 160L284 149" stroke="#FFF1B6" stroke-width="4"/>
+    <ellipse cx="284" cy="149" rx="3" ry="5" stroke="#FAC151" fill="#FFFFFF"/>
+    <path d="M40 156L119 149V176L40 183Q28 172 40 156Z" fill="#239BC4"/>
+    <path d="M45 155Q35 168 45 183M52 155Q42 168 52 182M59 154Q49 168 59 181M66 154Q56 167 66 181M73 153Q63 167 73 180M80 153Q70 166 80 180M87 152Q77 166 87 179" fill="none" stroke-width="4"/>
+    <path d="M119 146L143 144Q133 159 143 176L119 178Q108 162 119 146Z" fill="#FAC151"/>
+    <path d="M143 144Q133 159 143 176L150 176Q140 160 150 144Z" fill="#153449"/>
+    <rect x="94" y="159" width="14" height="9" rx="4" fill="#FAC151"/>
+  </g>
+  <g stroke="#1C62A4" stroke-linecap="round" fill="none">
+    <path d="M148 189V255M284 214V255M420 168V255" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M150 250H282M158 244L150 250L158 256M274 244L282 250L274 256M286 250H418M294 244L286 250L294 256M410 244L418 250L410 256" stroke-width="3"/>
+  </g>
+  <g fill="#1C62A4">
+    <rect x="176" y="235" width="80" height="32" rx="8" fill="#FFFFFF"/>
+    <rect x="312" y="235" width="80" height="32" rx="8" fill="#FFFFFF"/>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27" x="179" y="259">15 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27" x="315" y="259">15 cm</text>
+  </g>
+  <path d="M122 91V50M115 57L122 49L129 57M122 199V235M115 228L122 236L129 228" stroke="#066E69" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg>

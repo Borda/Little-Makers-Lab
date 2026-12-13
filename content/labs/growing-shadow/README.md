@@ -1,0 +1,21 @@
+# 🔦 Changing the size of a shadow
+
+## 🧸 Family trial
+
+Tape A4 landscape against the wall at a stable indoor table. Keep the lens 60 cm from the wall and the beam aimed at the paper throughout. Start with a standing figure no more than 8 cm tall and 6 cm wide, facing the paper at 50 cm from the lens. Trace its outline, then trace at 40 and 30 cm. Keep the same figure, orientation and room lighting. Use the same edge of any soft shadow for each trace and measure the widest part horizontally.
+
+Allow 20 minutes. Estimated additional cost is CZK 0–10 with reused paper if available and a household figure, torch and tape measure. No purchases recorded. An existing building block can replace the figure.
+
+## 📐 Geometry
+
+The [model](scripts/growing_shadow.py) projects the vertices of a 6 cm wide flat fir-tree figure onto the [dimensioned](dimensions.yaml) A4 sheet. It checks clearance between the figure, lens and paper and records the modelled shadow width at each distance. The model shows the middle setting. At 50, 40 and 30 cm it measures widths of 7.21, 9.02 and 12.04 cm, with the top of each shadow 9.13, 10.82 and 13.64 cm above the table. Real penumbra, beam coverage and ease of tracing depend on the torch and room lighting.
+
+## 💡 Sources and precautions
+
+[Science Buddies’ shadow-size activity](https://www.sciencebuddies.org/stem-activities/change-the-size-of-a-shadow) relates light-to-object distance to projected size. This version fixes the light and paper and compares three traced widths against the first outline.
+
+Use a normal visible-light household torch. The adult braces the torch and checks where the light falls. Stop if dazzled or if the setup moves, and turn on the room lights before moving around. [Swiss Federal Office of Public Health guidance on LED torches](https://www.bag.admin.ch/en/light-lighting-and-screens).
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Changing the size of a shadow* with Czech and English instructions, printable illustrations and a 3D assembly model.

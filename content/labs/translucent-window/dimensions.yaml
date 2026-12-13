@@ -1,0 +1,15 @@
+# Centimetres. Mount both cardboard pieces upright at the table surface.
+frame: [16, 12]
+opening: [10, 6]
+screen: [12, 8]
+picture: [12, 10]
+gaps: [0, 4, 12]
+dot_radius: 1.15
+stripe_width: 0.12
+stripe_pitch: 0.44
+card_thickness: 0.1
+screen_thickness: 0.025
+picture_thickness: 0.035
+
+# Example book dimensions. A family can reuse stable books up to 2 cm thick.
+book: [13, 9.5, 1.8]

@@ -1,0 +1,12 @@
+model: ghost-box
+views:
+  preview: { position: [-62, -49, 26], target: [5, -2, 8], scale: 56, size: [1440, 880] }
+  lab: { position: [-61, -46, 26], target: [5, -2, 8], scale: 57, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 45°
+comparison: drawings/reflection.svg

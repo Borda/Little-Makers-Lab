@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+  <title>Water-drop magnifier</title>
+  <rect data-map="hide" x="3" y="3" width="794" height="414" rx="26" fill="#214952"/>
+  <path d="M108 322L610 366 710 163 226 122Z" fill="#102c34" opacity=".55"/>
+  <path d="M97 309L600 353 698 151 212 109Z" fill="#f3eddd" stroke="#d8cfbe" stroke-width="2"/>
+  <path d="M341 123L587 145M325 329L558 349" fill="none" stroke="#ddd3c4" stroke-width="2"/>
+  <!-- Flat sides of the matching pencils form the two supports. -->
+  <path d="M160 147L666 186 715 177 670 158 162 122 149 127 146 139Z" fill="#a44d16"/>
+  <path d="M149 127L162 122 670 158 666 168 160 134Z" fill="#f4b433"/>
+  <path d="M160 134L666 168 666 186 160 147Z" fill="#d87916"/>
+  <path d="M670 158L715 177 666 186 666 168Z" fill="#ecc88f"/>
+  <path d="M701 171L715 177 700 180Z" fill="#343a3e"/>
+  <path d="M117 281L621 326 670 315 625 297 119 252 107 258 104 271Z" fill="#944138"/>
+  <path d="M107 258L119 252 625 297 621 307 117 268Z" fill="#f4785e"/>
+  <path d="M117 268L621 307 621 326 117 281Z" fill="#cd4c3a"/>
+  <path d="M625 297L670 315 621 326 621 307Z" fill="#ecc88f"/>
+  <path d="M656 309L670 315 655 318Z" fill="#343a3e"/>
+  <!-- The identical o marks sit on the paper beneath the clear sheet. -->
+  <g fill="none" stroke="#20323a" stroke-width="4">
+    <ellipse cx="371" cy="220" rx="6.8" ry="5.1" transform="rotate(5 371 220)"/>
+    <ellipse cx="418" cy="224" rx="6.8" ry="5.1" transform="rotate(5 418 224)"/>
+  </g>
+  <path d="M254 275L481 295 551 152 329 134Z" fill="#9fe7ee" fill-opacity=".29" stroke="#a8e7ee" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M254 275L481 295 551 152 551 157 482 302 253 281Z" fill="#92d6de" fill-opacity=".72"/>
+  <path d="M263 268L335 140 374 144M477 288L541 157" fill="none" stroke="#e9fdff" stroke-width="3" stroke-linecap="round" opacity=".74"/>
+  <path d="M346 221C344 214 357 201 372 201 385 201 395 211 399 221 401 231 388 235 373 235 361 235 348 232 346 221Z" fill="#61cee6" fill-opacity=".42" stroke="#217d95" stroke-width="2.8"/>
+  <path d="M351 217Q358 208 369 207M377 231Q388 230 393 225" fill="none" stroke="#effeff" stroke-width="3.5" stroke-linecap="round" opacity=".87"/>
+</svg>

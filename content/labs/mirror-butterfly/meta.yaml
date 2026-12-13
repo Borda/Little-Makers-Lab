@@ -1,0 +1,12 @@
+model: mirror-butterfly
+views:
+  preview: { position: [-44, -15, 25], target: [-1, 0, 1.5], scale: 22, size: [1440, 880] }
+  lab: { position: [-44, -10, 25], target: [-1, 0, 1.5], scale: 23, size: [1440, 800] }
+minutes: 15
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/positions.svg

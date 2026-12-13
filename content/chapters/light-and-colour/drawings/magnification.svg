@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <!-- A printed round character, shown at two apparent sizes. -->
+    <path id="letter" d="M0 -15C9 -15 14 -9 14 0S9 15 0 15-14 9-14 0-9 -15 0 -15Z" fill="none" stroke="#153449" stroke-width="6"/>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#e5f4fc"/>
+  <rect x="36" y="29" width="390" height="302" rx="20" fill="#f3fbff"/>
+  <rect x="542" y="29" width="422" height="302" rx="20" fill="#fff3d4"/>
+  <g stroke="#153449" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Side view. The clear film is supported a short distance above the paper. -->
+    <rect x="73" y="254" width="316" height="21" rx="4" fill="#fff1d2" stroke-width="4"/>
+    <path d="M173 253h26m20 0h26m20 0h26" fill="none" stroke-width="5"/>
+    <path d="M99 254v-36m264 36v-36" fill="none" stroke="#668797" stroke-width="14"/>
+    <rect x="79" y="208" width="304" height="11" rx="5" fill="#b9e8f4" stroke="#2073a4" stroke-width="4"/>
+    <path d="M149 208C167 198 174 154 231 154S295 198 313 208Z" fill="#99d9fa" stroke="#2073a4" stroke-width="5"/>
+    <path d="M186 184q20-18 45-18" fill="none" stroke="#fff" stroke-width="7"/>
+    <path d="M189 94q42-42 84 0-42 42-84 0Z" fill="#fff" stroke-width="4"/>
+    <circle cx="231" cy="94" r="14" fill="#397f9a" stroke-width="4"/>
+    <circle cx="231" cy="94" r="5" fill="#153449" stroke="none"/>
+    <path d="M231 120v18m-8-9 8 9 8-9" fill="none" stroke="#2073a4" stroke-width="5"/>
+    <path d="M454 180h57m-20-17 20 17-20 17" fill="none" stroke="#2073a4" stroke-width="7"/>
+    <!-- View through the drop. Only the middle three characters are covered. -->
+    <circle cx="753" cy="180" r="118" fill="#c6eaff" stroke="#2073a4" stroke-width="6"/>
+    <path d="M674 127q27-39 69-49" fill="none" stroke="#fff" stroke-width="8"/>
+  </g>
+  <use xlink:href="#letter" transform="translate(589 180)"/>
+  <use xlink:href="#letter" transform="translate(686 180) scale(1.7)"/>
+  <use xlink:href="#letter" transform="translate(753 180) scale(1.7)"/>
+  <use xlink:href="#letter" transform="translate(820 180) scale(1.7)"/>
+  <use xlink:href="#letter" transform="translate(917 180)"/>
+</svg>

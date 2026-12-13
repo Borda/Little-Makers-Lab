@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="360" viewBox="0 0 720 360">
+  <defs>
+    <!-- One half in paper coordinates. Reflect its x axis at the upright face. -->
+    <g id="drawing">
+      <path d="M0 .75C-1.6 3.3 -5.1 5.2 -4.95 2.45C-4.9 .8 -4.25 .15 -3.15 -.15C-5 -1.65 -3.2 -4.25 -1.9 -3.4C-.8 -2.95 -.3 -1.85 0 -.55Z" fill="#153449"/>
+      <path d="M-.15 .55C-1.85 3.15 -4.8 4.65 -4.63 2.35C-4.45 .2 -3.3 -.25 -.15 .05Z" fill="#FC8032"/>
+      <path d="M-.18 -.18C-4.6 .1 -3.92 -2.85 -2.62 -3.18C-1.65 -3.55 -.62 -1.9 -.18 -.18Z" fill="#3AC4C4"/>
+      <path d="M-.55 -.53C-3.9 -.25 -2.9 -3.15 -2 -2.39C-1.47 -2.05 -1 -1.24 -.55 -.53Z" fill="#FFDB55"/>
+      <rect x="-.23" y="-2.75" width=".23" height="5.55" fill="#153449"/>
+      <g fill="#153449" stroke="#FFDB55" stroke-width=".13">
+        <circle cx="-3.6" cy="1.45" r=".51"/>
+        <circle cx="-1.6" cy="1.45" r=".51"/>
+      </g>
+    </g>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M100 291L172 140L623 190L549 345Z" fill="#C5D8E3"/>
+    <path d="M100 284L172 133L623 183L549 335Z" fill="#FFFAEF" stroke="#153449" stroke-width="4"/>
+    <path d="M180 217L180 26L545 66V258Z" fill="#C6EDFF" stroke="#1C62A4" stroke-width="4"/>
+    <path d="M180 26L187 19L552 59L545 66Z" fill="#83C9ED" stroke="#153449" stroke-width="3"/>
+    <path d="M545 66L552 59V249L545 258Z" fill="#1C62A4" stroke="#153449" stroke-width="3"/>
+    <path d="M180 137L545 177V258L180 217Z" fill="#F3FAFA"/>
+    <path d="M198 93L234 54M208 109L229 87M500 125L529 96" stroke="#FFFFFF" stroke-width="8"/>
+    <use xlink:href="#drawing" transform="matrix(-7 14.5 -30.4 -3.4 362.5 237.5)"/>
+    <use xlink:href="#drawing" transform="matrix(7 -14.5 -30.4 -3.4 362.5 237.5)"/>
+    <path d="M180 217L545 258" stroke="#1C62A4" stroke-width="2.4" stroke-dasharray="7 7"/>
+  </g>
+</svg>

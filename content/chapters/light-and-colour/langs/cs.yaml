@@ -1,0 +1,75 @@
+title: Světlo a barvy
+question: Jak z malého králíka uděláš na zdi obra?
+invitation: Ve výloze vidíš sebe i hračky za sklem. Jakými cestami se k tobě světlo dostalo?
+lessons:
+  shadows:
+    title: Kdy králíkovi narostou uši?
+    principle: Přiblížíš loutku k baterce a její stín na zdi vyroste. Světlo se od baterky rozbíhá do stran. Zblízka králík zachytí větší část paprsků.
+    cases:
+      shadow-theatre:
+        - Stínové divadlo
+        - Otoč medvídka bokem. Když se stíny uší překryjí, divák uvidí jen jedno ucho.
+      translucent-window:
+        - Záclona v okně
+        - Přes tenkou látku projde světlo, ale rozptýlí se do stran. Větev těsně za látkou poznáš snáz než vzdálený strom.
+      pinhole-camera:
+        - Mezera v závěsu
+        - Proužek světla dopadne přes škvíru na protější stěnu. Co uvidíš, když světlo projde jen malou dírkou?
+    sketch: Nakresli stín loutky těsně u zdi.
+  reflection:
+    title: Jak světlo zahne za roh?
+    principle: Přes plot nevidíš. V periskopu se světlo odrazí od horního zrcátka dolů. Druhé zrcátko ho pošle do tvých očí a ty uvidíš i za plot.
+    cases:
+      haircut:
+        - U kadeřnice
+        - Světlo od tvých vlasů se odrazí od zrcátka za hlavou a pak od zrcadla před tebou. Vidíš i svůj zátylek.
+      puddle:
+        - Louže po dešti
+        - Na klidné hladině vidíš okna domu. Vlnky odrážejí světlo pokaždé jinam, takže se obraz rozkmitá.
+      mirror-butterfly:
+        - Motýl u zrcátka
+        - K obrázku jednoho křídla přibude v zrcátku druhé. Každá tečka se zdá stejně daleko za sklem jako před ním.
+    sketch: Šipkami ukaž cestu světla do oka.
+  pigments:
+    title: Kde se v barvě vzala zelená?
+    principle: Ve žluté temperě rozmícháš kapku modré. Každá barva pohltí trochu jinou část světla. Když se zpátky odráží hlavně zelené světlo, uvidíš zelenou.
+    cases:
+      colour-mixing:
+        - Tráva na obrázku
+        - Na slunci a ve stínu má tráva různé odstíny. Namíchej si několik zelených a vyber, která se hodí kam.
+      paintbrush:
+        - Štětec po malování
+        - Ve štětci zůstalo trochu modré. Když ho ponoříš do čisté žluté, na papíře za ním může zůstat zelená stopa.
+      swatches:
+        - Vybírání barvy stěny
+        - Vezmi vzorník k oknu a pak pod lampu. Když se změní světlo, mohou i stejné vzorky vypadat trochu jinak.
+    sketch: Nakresli tři listy v různých odstínech zelené.
+  magnification:
+    title: Jak kapka zvětší písmeno?
+    principle: Nad drobný tisk dáš fólii s kapkou vody. Kapka je uprostřed silnější než u kraje a mění směr světla. Když je tisk dost blízko, kapka funguje jako lupa a písmena vypadají větší.
+    cases:
+      droplet-lens:
+        - Písmeno pod kapkou
+        - Podívej se na stejné písmeno pod kapkou a vedle ní. Kde se ti zdá větší?
+      reading-magnifier:
+        - Drobné písmo na obalu
+        - Podrž lupu blízko obalu. Trochu ji zvedni a sleduj, kdy se ti dobře čtou i nejmenší písmena.
+      bug-viewer:
+        - Hmyz pod lupou
+        - V kelímku s lupou ve víčku vidíš i drobné články na noze brouka. Co rozeznáš při pohledu ze strany bez lupy?
+    sketch: Nakresli stejné písmeno pod kapkou i vedle ní.
+  light-paths:
+    title: Jak se mince vrátí do zorného pole?
+    principle: V misce je mince. Za okrajem ji nevidíš. Když přiliješ vodu, světlo od mince při přechodu z vody do vzduchu změní směr. Některé paprsky teď přes okraj doletí až do tvého oka.
+    cases:
+      colour-filters:
+        - Barevné brýle
+        - Barevná fólie propustí některé barvy lépe než jiné. Červená čára tak může téměř splynout s bílým papírem.
+      coin-refraction:
+        - Dno bazénu
+        - Paprsky od dlaždic se na hladině lámou. Když se díváš shora, dno se ti zdá blíž.
+      spoon-mirror:
+        - Lesklá lžíce
+        - Zakřivený kov světlo odráží. Změň vzdálenost a sleduj svůj obraz na vnitřní straně lžíce.
+    sketch: Vyznač, kde se paprsek láme.
+    check: Přikresli do obrázku oko níž. Uvidí minci přes okraj prázdné misky? Zkus spojit oko s mincí rovnou čarou.

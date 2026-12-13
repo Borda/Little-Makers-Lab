@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="111" viewBox="0 0 500 111">
+  <!-- Overhead comparison. The eye and amber window are fixed at the same local coordinates. -->
+  <g fill="#e1eff0">
+    <rect x="3" y="2" width="159" height="64" rx="9"/>
+    <rect x="171" y="2" width="159" height="64" rx="9"/>
+    <rect x="339" y="2" width="159" height="64" rx="9"/>
+  </g>
+  <g fill="#fffdf3" stroke="#153449" stroke-width="3.5">
+    <path d="M16 33Q31 14 46 33Q31 52 16 33Z"/>
+    <path d="M184 33Q199 14 214 33Q199 52 184 33Z"/>
+    <path d="M352 33Q367 14 382 33Q367 52 352 33Z"/>
+  </g>
+  <g fill="#153449">
+    <circle cx="31" cy="33" r="6"/>
+    <circle cx="199" cy="33" r="6"/>
+    <circle cx="367" cy="33" r="6"/>
+  </g>
+  <g fill="#fac151" stroke="#583e36" stroke-width="3">
+    <path d="M66 10H73V56H66Z M234 10H241V56H234Z M402 10H409V56H402Z"/>
+  </g>
+  <g fill="#fffdf3" stroke="#315773" stroke-width="3">
+    <path d="M76 14H83V52H76Z M266 14H273V52H266Z M481 14H488V52H481Z"/>
+  </g>
+  <g fill="none" stroke="#066e69" stroke-width="2.5">
+    <path d="M243 33H264M247 29L243 33L247 37M260 29L264 33L260 37"/>
+    <path d="M411 33H479M417 27L411 33L417 39M473 27L479 33L473 39"/>
+  </g>
+  <g fill="#1c62a4">
+    <text x="83" y="104" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">0 cm</text>
+    <text x="251" y="104" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">4 cm</text>
+    <text x="419" y="104" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">12 cm</text>
+  </g>
+</svg>

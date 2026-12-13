@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210">
+  <rect data-map="hide" x="1" y="1" width="478" height="208" rx="14" fill="#355B72"/>
+  <g stroke="#203B50" stroke-width="2" stroke-linejoin="round">
+    <rect x="21" y="66" width="300" height="120" rx="2" fill="#233F52"/>
+    <rect x="19" y="62" width="300" height="120" rx="2" fill="#FFFDF8"/>
+    <circle cx="397" cy="127" r="60" fill="#233F52"/>
+    <circle cx="395" cy="122" r="60" fill="#F67854"/>
+    <circle cx="395" cy="122" r="54" fill="#FF8966" stroke="#AC4834"/>
+    <path d="M346 124a49 49 0 0 1 98 0" fill="none" stroke="#D85A43" stroke-width="4"/>
+    <path d="M369 118Q367 95 392 94C427 90 435 133 406 147C386 156 363 142 369 118Z" fill="#198354"/>
+    <path d="M377 115Q381 99 396 100M437 150Q425 169 404 172" fill="none" stroke="#FFFDF8" stroke-width="4" stroke-linecap="round"/>
+    <rect x="98" y="24" width="221" height="16" rx="8" fill="#EF623F"/>
+    <path d="M115 29H308" stroke="#FFA67E" stroke-width="3" stroke-linecap="round"/>
+    <path d="M19 19L72 20V44L19 45Z" fill="#CB8743"/>
+    <path d="M21 25L67 26M20 31H65M20 39L65 38" stroke="#885032" stroke-width="1.5"/>
+    <path d="M19 19L29 19Q40 23 32 29Q39 34 31 39L33 45H19Z" fill="#198354"/>
+    <path d="M63 18H86L104 24V40L86 46H63Z" fill="#C6D9E5"/>
+    <path d="M69 20V44M76 20V44" stroke="#8296A8"/>
+    <path d="M65 24H85L101 28" stroke="#FFFFFF" stroke-width="4" fill="none"/>
+  </g>
+  <g stroke-linejoin="round" stroke-width="1.4">
+    <path d="M49 81L62 82L78 80L99 81L109 82V142L91 141L77 142L62 141L49 142Z" fill="#FFCB12" stroke="#D59812"/>
+    <path d="M139 82L158 81L176 82L199 81V141L188 142L173 141L159 142L139 141Z" fill="#91BE38" stroke="#699421"/>
+    <path d="M229 81L249 82L270 81L289 82V142L272 141L254 142L239 141L229 142Z" fill="#198354" stroke="#0B6A40"/>
+    <path d="M55 86V136M59 85V134M96 85V128M146 86V136M153 87V130M190 87V137M237 87V136M241 88V133M277 86V132" stroke="#FFFFFF" opacity=".27" stroke-width="2"/>
+  </g>
+  <g fill="#203B50">
+    <text text-anchor="middle" x="79" y="174" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">0</text>
+    <text text-anchor="middle" x="169" y="174" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">1</text>
+    <text text-anchor="middle" x="259" y="174" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">2</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+model: light-guide
+views:
+  preview: { position: [4, -17, 26], target: [-4.3, 0, 1.5], scale: 34.5, size: [1440, 880] }
+  lab: { position: [4, -17, 23], target: [-4.4, 0, 1.5], scale: 35, size: [1440, 760] }
+minutes: 15
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/compare.svg

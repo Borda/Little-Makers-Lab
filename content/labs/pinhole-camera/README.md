@@ -1,0 +1,37 @@
+# 🔦 Indoor pinhole camera
+
+Can a spot on a screen move down as a torch moves up? In [Shadow theatre](../shadow-theatre/README.md) the child studies the outline a toy blocks. Here a small opening selects the light that reaches the screen. The child follows the position of a bright source in its image.
+
+## 🧪 Family trial
+
+Use a table in a room that can be darkened. Prepare the cards in good light. Start with an opaque black A4 sheet and a matte white one. An adult makes a single 2 mm opening in the black card on a cutting board and puts the skewer away. Stand both sheets on their long edges with the 4 cm folds pointing away from the torch.
+
+1. Draw a prediction for each height. Align the centres of the three parts. Leave 15 cm horizontally from the lens face to the mask and another 15 cm from the mask to the screen. Measure between the main faces, clear of the folded edges.
+2. Keep the same wide beam, brightness, room lighting and viewing position. An adult holds the torch level and raises it beside a vertical ruler. Keep the zero at the table. Check the lens centre at 5, 10 and 15 cm. The opening should stay lit at every height.
+3. Sit to the side and look only at the white screen. Sketch where the centre of the spot falls each time. If it disappears, record that. Check the room is dark enough and the beam covers the hole before repeating all three trials. Switch on the room lights before moving around.
+4. To measure travel, mark the first and last spot centres on the card and measure between the marks with the room lights on. For the final challenge, predict and check the spot position at a lens height of 12 cm.
+
+Allow about 20 minutes. Estimated additional cost is CZK 0 with leftover card and a skewer, plus an existing or borrowed torch with AA batteries, cutting board, ruler and pencil. No purchases, print tests, physical builds or child trials have been recorded.
+
+## 📐 Geometry
+
+The [Blender model](scripts/pinhole_camera.py) checks the [dimensions](dimensions.yaml) and keeps the 10 cm trial in the scene. Each folded face measured 21.70 cm across, with 4 cm on each side for a total of 29.70 cm. The circular cut measured 2 mm across at 10 cm above the table. Both horizontal gaps measured 15 cm. At each lens height the centre line cleared the opening and hit the white surface. The illustrative full beam angle of 48° covered the opening at all four heights.
+
+| Lens centre above table (cm) | Ideal centre on screen above table (cm) | Lowest torch edge above table (cm) |
+| ---------------------------: | --------------------------------------: | ---------------------------------: |
+|                            5 |                                      15 |                               3.40 |
+|                           10 |                                      10 |                               8.40 |
+|                           15 |                                       5 |                              13.40 |
+|                           12 |                                       8 |                              10.40 |
+
+These are geometry checks. With equal gaps, the centre line continues the same vertical distance beyond the hole as it travelled to reach it. The [side view](drawings/rays.svg) overlays three separate trials. The render leaves out hands for clarity. Beam shape, glare, room light and the steadiness of the cards and torch need a physical trial.
+
+## 💡 Science and precautions
+
+[University of Colorado Boulder’s pinhole demonstration](https://physicslabs.colorado.edu/demos/optics/geometrical-optics/pinhole/introducing-a-pinhole/) shows inverted images of vertically spaced LEDs. This adaptation moves one LED torch between heights. [University of Iowa’s demonstration](https://instructional-resources.physics.uiowa.edu/6a6121-pinhole-camera-pinhole-images) explains the importance of contrast in a dark room.
+
+Follow the [Smithsonian’s guidance on torch use](https://hirshhorn.si.edu/explore/mini-art-lesson-illumination-station/). Use only the LED torch indoors, never sunlight. Keep the light away from faces. Never look through the hole. Switch off if dazzled or if a card falls. Check that the battery cover is secure. Following the [Fenton History Center’s guidance on making holes in card](https://fentonhistorycenter.org/wp-content/uploads/2021/04/Fenton-Kids-Activity-Whirlygig-Instructions.pdf), only the adult uses the pointed skewer.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Indoor pinhole camera* with Czech and English instructions, printable illustrations and a 3D assembly model.

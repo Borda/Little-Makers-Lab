@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="126" viewBox="0 0 500 126">
+  <!-- One side view for each source position, superimposed at the same aperture. -->
+  <path d="M263 4V55M263 71V122" stroke="#153449" stroke-width="13"/>
+  <path d="M414 3V123" stroke="#153449" stroke-width="14"/>
+  <path d="M414 6V120" stroke="#FFFAEF" stroke-width="8"/>
+  <g fill="#2295AD" stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M35 10H81V5H109V23H81V18H35Z"/>
+    <path d="M35 59H81V54H109V72H81V67H35Z"/>
+    <path d="M35 108H81V103H109V121H81V116H35Z"/>
+  </g>
+  <g fill="none" stroke-width="5" stroke-linejoin="round">
+    <path d="M110 14L410 112M347 82L357 95L341 99" stroke="#C14D10"/>
+    <path d="M110 63H410" stroke="#066E69" stroke-dasharray="12 6"/>
+    <path d="M110 112L410 14M341 27L357 32L347 44" stroke="#1C62A4"/>
+  </g>
+  <path d="M106 4V24M106 53V73M106 102V122" stroke="#FAC151" stroke-width="6"/>
+  <circle cx="410" cy="14" r="9" fill="#1C62A4"/>
+  <circle cx="410" cy="63" r="9" fill="#066E69"/>
+  <circle cx="410" cy="112" r="9" fill="#C14D10"/>
+  <path d="M12 112V13M3 23L12 12L21 23M449 13V112M440 101L449 113L458 101" stroke="#153449" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg>

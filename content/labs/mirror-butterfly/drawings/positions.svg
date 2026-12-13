@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="120" viewBox="0 0 500 120">
+  <defs>
+    <!-- From above, the pale part of each wing is behind the mirror. -->
+    <g id="wing" stroke="#153449" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M75 53C15 -25 -9 36 36 60C-3 92 59 131 75 63Z" fill="#FC8032"/>
+      <path d="M75 59Q57 62 36 60C-3 92 59 131 75 63Z" fill="#3AC4C4"/>
+      <path d="M75 26V96" fill="none" stroke-width="6"/>
+      <g fill="#153449" stroke="#FFDB55" stroke-width="2.5">
+        <circle cx="32" cy="42" r="7"/>
+        <circle cx="56" cy="42" r="7"/>
+      </g>
+    </g>
+    <g id="mirror">
+      <path d="M0 5V114" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+      <path d="M0 5V114" stroke="#1C62A4" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-1 7V111" stroke="#BAEAFF" stroke-width="2.5"/>
+    </g>
+    <path id="next" d="M0 60H35M22 48L35 60L22 72" fill="none" stroke="#066E69" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  </defs>
+  <g transform="translate(24)">
+    <use xlink:href="#wing"/>
+    <use xlink:href="#mirror" x="77"/>
+  </g>
+  <use xlink:href="#next" x="137"/>
+  <g transform="translate(202)">
+    <use xlink:href="#wing"/>
+    <rect x="44" y="5" width="48" height="110" fill="#FFFFFF" fill-opacity="0.64"/>
+    <use xlink:href="#mirror" x="44"/>
+  </g>
+  <use xlink:href="#next" x="315"/>
+  <g transform="translate(380)">
+    <use xlink:href="#wing"/>
+    <rect x="20" y="5" width="74" height="110" fill="#FFFFFF" fill-opacity="0.64"/>
+    <use xlink:href="#mirror" x="20"/>
+  </g>
+</svg>
