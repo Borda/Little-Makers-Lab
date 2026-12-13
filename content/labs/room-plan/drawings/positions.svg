@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="128" viewBox="0 0 540 128">
+  <!-- Top views, 18 units per centimetre. Only the bed moves. -->
+  <defs>
+    <g id="room" stroke="#153449" stroke-width="3" stroke-linejoin="round">
+      <rect width="144" height="72" fill="#FFF9EC"/>
+      <rect x="100.8" width="43.2" height="21.6" fill="#289E98"/>
+      <rect x="108" y="4" width="13" height="14" fill="#FFF9EC" stroke-width="1.2"/>
+      <path d="M125 5v12" fill="none" stroke="#FAC151"/>
+    </g>
+    <g id="bed" stroke="#153449" stroke-width="2.5" stroke-linejoin="round">
+      <rect width="72" height="32.4" fill="#F16B47"/>
+      <rect x="3" y="5" width="11" height="22" rx="2" fill="#FFF9EC" stroke-width="1.5"/>
+      <path d="M18 1h6v30h-6zM28 4h41v2H28zM28 10h41v2H28zM28 16h41v2H28zM28 22h41v2H28zM28 28h41v2H28z" fill="#FAC151" stroke="none"/>
+    </g>
+  </defs>
+  <use xlink:href="#room" x="4" y="5"/>
+  <use xlink:href="#bed" x="4" y="5"/>
+  <use xlink:href="#room" x="198" y="5"/>
+  <use xlink:href="#bed" x="216" y="5"/>
+  <use xlink:href="#room" x="392" y="5"/>
+  <use xlink:href="#bed" x="428" y="5"/>
+  <path d="M158 40h29m-11-11 11 11-11 11M352 40h29m-11-11 11 11-11 11" fill="none" stroke="#066E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <g fill="#1C62A4">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34" x="38" y="117">0 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34" x="232" y="117">1 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34" x="426" y="117">2 cm</text>
+  </g>
+</svg>

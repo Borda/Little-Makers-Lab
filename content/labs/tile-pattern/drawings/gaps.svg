@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="106" viewBox="0 0 500 106">
+  <!-- After counting the spaces, separate four equal groups without changing the order. -->
+  <g stroke="#153449" stroke-width="2" stroke-linejoin="round">
+    <path d="M3 47h36v36H3z M130 47h36v36h-36z M384 47h36v36h-36z" fill="#FF982F"/>
+    <path d="M42 47h36v36H42z M81 47h36v36H81z M169 47h36v36h-36z M208 47h36v36h-36z M296 47h36v36h-36z M462 47h36v36h-36z" fill="#45C8BC"/>
+    <path d="M257 47h36v36h-36z M335 47h36v36h-36z M423 47h36v36h-36z" fill="#FFFFFF" stroke-dasharray="5 3"/>
+    <path d="M3 89v11h114V89 M130 89v11h114V89 M257 89v11h114V89 M384 89v11h114V89" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  </g>
+  <g fill="#152538">
+    <circle cx="21" cy="65" r="9.5"/>
+    <circle cx="148" cy="65" r="9.5"/>
+    <circle cx="402" cy="65" r="9.5"/>
+  </g>
+  <path d="M60 53v24m-12-12h24 M99 53v24m-12-12h24 M187 53v24m-12-12h24 M226 53v24m-12-12h24 M314 53v24m-12-12h24 M480 53v24m-12-12h24" stroke="#152538" stroke-width="5.5"/>
+  <g fill="#1C62A4">
+    <path d="M6 27h214m-12-10 12 10-12 10" stroke="#1C62A4" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="275" y="36">7</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="353" y="36">9</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="441" y="36">11</text>
+  </g>
+</svg>

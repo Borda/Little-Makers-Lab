@@ -1,0 +1,48 @@
+title: Kružítko z provázku
+question: 🔮 Odhadni – Co udělá poloviční délka provázku s průměrem?
+materials:
+  - item: 📄 1 list papíru A4
+  - item: 🧶 Tenký nepružný provázek
+    detail: asi 10 cm
+  - item: 🟨 Kousek pásky
+tools:
+  - item: ✏️ 2 tužky
+    detail: jedna s gumou na konci
+  - item: 📏 Pravítko
+    detail: aspoň 20 cm
+  - item: 🖊️ Fix na značky
+steps:
+  - Označ střed listu. Na provázku vyznač od konce 4, 6 a 8 cm. Zapiš tipy.
+  - 🧑 Dospělý drží konec gumou na středu. Značku 4 cm přilep nad druhý hrot.
+  - Drž tužku kolmo, napni provázek a opiš kružnici. Přelep na 6 a 8 cm. Střed neměň.
+  - 📏 Změř a zapiš průměry přes střed. Porovnej 4 a 8 cm. ✅ Vyšel tip?
+rows: [Provázek (cm), Odhad (cm), Průměr (cm)]
+variants: ["4", "6", "8"]
+reason: Napnutý provázek určuje poloměr. Průměr přes střed měří dva poloměry.
+help: U stolu držte gumu na tečce. Když se střed posune, zastavte a pokus zopakujte. Provázek uložte mimo dosah batolat.
+challenges:
+  - Ukaž společný střed všech kružnic.
+  - Změř stejný průměr i v jiném směru. Vyšel stejně?
+  - Vejde se kružnice i s 9 cm? Ověř tip.
+how: 🛠️ Sestav kružítko
+why: 💡 Pochop poloměr a průměr
+test: 🧪 Změř tři průměry
+improve: 🚀 Zkus víc
+gap: Značky
+construction:
+  - [
+      "Označ provázek",
+      "Polož asi 10 cm provázku podél pravítka. Jeden konec srovnej s nulou. Fixem udělej na provázku značky u 4, 6 a 8 cm. Pamatuj si, kde byla nula.",
+    ]
+  - [
+      "Přitlač konec gumou",
+      "Uprostřed listu udělej tečku. Polož na ni konec provázku od nuly. 🧑 Popros dospělého, ať ho na tečce přidrží gumou na konci první tužky.",
+    ]
+  - [
+      "Přilep první značku",
+      "Přilož značku 4 cm těsně nad hrot druhé tužky. Páskou ji přichyť k tužce. Hrot nech volný, aby mohl kreslit. Delší konec provázku nech volně stranou.",
+    ]
+  - [
+      "Napni provázek",
+      "Postav druhou tužku hrotem na papír. Táhni ji od gumy, až se provázek narovná. Zkontroluj, že obě tužky stojí kolmo a guma zůstala na tečce.",
+    ]

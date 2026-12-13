@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 193">
+  <rect x="2" y="2" width="636" height="189" rx="18" fill="#edf6fa"/>
+  <g stroke="#184555" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M22 129H198V171H22Z" fill="#f3c58a"/>
+    <path d="M232 129H287L340 171H408V129H340L287 171H232Z" fill="#f3c58a"/>
+    <path d="M287 129L340 171H408V129H340L287 171Z" fill="#d99a69"/>
+    <path d="M442 129H464L513 171H548L597 129H618V171H597L548 129H513L464 171H442Z" fill="#f3c58a"/>
+    <path d="M464 129L513 171H548L597 129L548 129H513L464 171Z" fill="#d99a69"/>
+  </g>
+  <g fill="#11495b">
+    <circle cx="31" cy="139" r="5"/>
+    <circle cx="189" cy="139" r="5"/>
+    <circle cx="241" cy="139" r="5"/>
+    <circle cx="399" cy="161" r="5"/>
+    <circle cx="451" cy="139" r="5"/>
+    <circle cx="609" cy="139" r="5"/>
+    <path d="M395 101L412 114L393 119Z"/>
+    <path d="M606 103L625 112L607 121Z"/>
+  </g>
+  <path d="M366 115C346 82 406 78 402 106M580 115C555 96 582 75 605 85C623 92 624 101 617 110" fill="none" stroke="#11495b" stroke-width="5" stroke-linecap="round"/>
+  <text x="109" y="57" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39" fill="#123548">A · 0°</text>
+  <text x="320" y="57" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39" fill="#123548">B · 180°</text>
+  <text x="531" y="57" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39" fill="#123548">C · 360°</text>
+</svg>

@@ -1,0 +1,75 @@
+title: Geometry and mathematics
+question: How can scale and repeating patterns help you plan a room?
+invitation: You are wrapping a gift. How can you find how much paper to use and where to fold before you cut?
+lessons:
+  scale:
+    title: Will the desk fit under the window?
+    principle: Each centimetre on your room plan stands for 50 cm in real life. Shrink the desk to the same scale and you can try out places for it.
+    cases:
+      room-plan:
+        - Paper desk
+        - The real top measures 120 × 60 cm. Divide both lengths by fifty. The top on the plan measures 2.4 × 1.2 cm.
+      string-compass:
+        - A round pond
+        - Stretch a string from the centre of a pond to its edge. How long should the string be for a drawing at half size?
+      measuring-pi:
+        - Toy train wheels
+        - A wheel a tenth as wide has a tenth of the distance around its rim. How many diameters fit around it?
+    sketch: Draw space for a chair on the plan.
+  area:
+    title: Same fence, bigger garden?
+    principle: Matt moved the corners of a fence. The garden still has a perimeter of 16 units. Has the number of squares inside changed? That count gives you the area.
+    cases:
+      bed:
+        - Long garden bed
+        - Two rows of six make room for twelve seedlings. Each seedling gets one square of the garden bed.
+      constant-perimeter:
+        - Rabbit run
+        - Three rows of five give the run 15 squares. The same length of fence surrounds three extra squares here.
+      tangram-cat:
+        - A cat from a square
+        - Use all seven pieces to make a cat without gaps or overlaps. Does the area change? What about the perimeter?
+    sketch: Draw a square with a perimeter of 16 units.
+  patterns:
+    title: Which tile is missing?
+    principle: In the hallway, two teal tiles follow each orange one. Find the shortest group that repeats. You can use it to work out what is hidden under the mat.
+    cases:
+      tile-pattern:
+        - On the floor
+        - Split the row into groups of three. Which colour starts each group? Which colour goes in tenth place?
+      beads:
+        - Beads on a string
+        - Thread two balls and a cube, then repeat. You can spot a mistake by feeling the shapes with your eyes closed.
+      border:
+        - Tablecloth border
+        - There is room for twelve pictures along the edge. How many whole groups of three will fit?
+    sketch: Draw your own pattern and hide one piece.
+  right-angles:
+    title: How can you check a corner?
+    principle: You want a rectangular garden bed. How do you make a square corner without a set square? Pull a loop of string into a triangle with sides of 3, 4 and 5 equal units. The two shorter sides meet at a right angle.
+    cases:
+      notebook:
+        - Notebook corner
+        - Line up a square corner of your notebook with a table corner. If both edges match, the table has a right angle there too.
+      string-triangle:
+        - By the fence
+        - Measure four units along the fence and three out into the garden from the corner. Where should the last peg go to put the ends five units apart?
+      tiles:
+        - Kitchen tiles
+        - The corners of four square tiles meet at one point. Four right angles add up to one full turn.
+    sketch: Draw two garden beds with right angles.
+  counting-dimensions:
+    title: How many cubes fit under the lid?
+    principle: A box holds three rows of four cubes. One layer has twelve cubes. Add another layer. The base is the same size, but there are twice as many cubes. How many in three layers?
+    cases:
+      palm-area:
+        - Floor tiles
+        - Cover an area in squares. If you have half a square at an edge, look for another half to pair with it.
+      clay-sections:
+        - Cucumber slices
+        - A cut through a cylinder gives a flat face. A square cut across makes a circle. A slanted cut can make an oval.
+      box-volume:
+        - Storage box
+        - Cubes fill space. Multiply the number in one layer by the number of equally full layers.
+    sketch: Draw another layer of cubes.
+    check: Take a row of four cubes off the top layer. Draw the new shape. How many cubes remain in total?

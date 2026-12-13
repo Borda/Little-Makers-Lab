@@ -1,0 +1,12 @@
+model: two-focus-ellipse
+views:
+  preview: { position: [-7, -52, 70], target: [0, 0, 2], scale: 37, size: [1440, 880] }
+  lab: { position: [-5, -57, 48], target: [0, 0, 2], scale: 39.5, size: [1600, 760] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 22 cm
+comparison: drawings/focus-gaps.svg

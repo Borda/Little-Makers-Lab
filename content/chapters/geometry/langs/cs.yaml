@@ -1,0 +1,75 @@
+title: Geometrie a matematika
+question: Jak ti měřítko a opakující se vzory pomohou zařídit pokoj?
+invitation: Balíš dárek do papíru. Jak zjistíš, kolik ho stačí a kde ho přehnout, než začneš stříhat?
+lessons:
+  scale:
+    title: Vejde se stůl pod okno?
+    principle: Na plánku pokoje znamená každý centimetr 50 cm ve skutečnosti. Když ve stejném měřítku zmenšíš i stůl, můžeš si vyzkoušet, kam se vejde.
+    cases:
+      room-plan:
+        - Papírový stůl
+        - Skutečná deska měří 120 × 60 cm. Obě délky vydělíš padesáti. Na plánku bude mít deska 2,4 × 1,2 cm.
+      string-compass:
+        - Kulaté jezírko
+        - Na zahradě napneš provázek od středu jezírka až k okraji. Jak dlouhý provázek budeš potřebovat na plánku v poloviční velikosti?
+      measuring-pi:
+        - Kola vláčku
+        - Když kolo zmenšíš desetkrát, zmenší se desetkrát i jeho obvod. Kolikrát se kolem něj vejde průměr?
+    sketch: Nakresli na plánku místo pro židli.
+  area:
+    title: Stejný plot, jinak velká zahrada?
+    principle: Matěj posunul rohy plotu. Obvod zahrady je pořád 16 dílků. Změnil se počet čtverečků uvnitř? Právě ten ti prozradí obsah zahrady.
+    cases:
+      bed:
+        - Dlouhý záhon
+        - Do dvou řad po šesti se vejde 12 sazenic. Na každý čtvereček záhonu připadá jedna.
+      constant-perimeter:
+        - Výběh pro králíka
+        - Výběh o třech řadách po pěti má 15 čtverečků. Stejně dlouhý plot tu ohraničí o tři čtverečky víc.
+      tangram-cat:
+        - Kočka ze čtverce
+        - Přeskládej všech sedm dílků na kočku bez mezer a překrytí. Změní se obsah? A co obvod?
+    sketch: Nakresli čtverec s obvodem 16 dílků.
+  patterns:
+    title: Která dlaždice chybí?
+    principle: Na chodbě se střídá jedna oranžová dlaždice se dvěma tyrkysovými. Najdi nejkratší skupinku, která se opakuje. Podle ní doplníš i zakryté místo.
+    cases:
+      tile-pattern:
+        - Na podlaze
+        - Rozděl řadu po třech. Která barva je v každé trojici první? Která barva patří na desáté místo?
+      beads:
+        - Korálky na niti
+        - Navlékej vždy dvě kuličky a kostku. I se zavřenýma očima můžeš podle tvaru poznat, kde je chyba.
+      border:
+        - Lem ubrusu
+        - Na kraj ubrusu se vejde dvanáct obrázků. Kolikrát se tam vejde skupinka tří, aby žádný obrázek nechyběl?
+    sketch: Nakresli vlastní vzor a zakryj jeden dílek.
+  right-angles:
+    title: Jak poznáš, že roh není nakřivo?
+    principle: Sázíš záhon do tvaru obdélníku. Jak uděláš přesný roh bez úhelníku? Napni provázek do trojúhelníku se stranami dlouhými 3, 4 a 5 stejných dílů. Dvě kratší strany svírají pravý úhel.
+    cases:
+      notebook:
+        - Roh sešitu
+        - Přilož roh sešitu k rohu stolu. Když obě hrany lícují a roh sešitu je pravoúhlý, je pravoúhlý i roh stolu.
+      string-triangle:
+        - Záhon u plotu
+        - Podél plotu odměř čtyři díly, od rohu do zahrady tři. Kam posuneš poslední kolík, aby mezi konci bylo pět dílů?
+      tiles:
+        - Dlažba v kuchyni
+        - V jednom místě se potkají rohy čtyř čtvercových dlaždic. Čtyři pravé úhly dohromady dají celou otočku.
+    sketch: Nakresli do zahrady dva záhony s pravými úhly.
+  counting-dimensions:
+    title: Kolik kostek se schová pod víkem?
+    principle: Na dně krabičky jsou tři řady po čtyřech kostkách. Jedna vrstva jich má dvanáct. Přidáš stejnou vrstvu. Plocha dna se nezměnila, ale kostek je dvakrát tolik. Kolik jich bude ve třech vrstvách?
+    cases:
+      palm-area:
+        - Dlaždice na podlaze
+        - Plochu pokryješ čtverci. Když je u kraje jen půl čtverce, zkus pro něj najít druhou polovinu.
+      clay-sections:
+        - Krájení okurky
+        - Řez válcem ukáže rovnou plochu. Kolmý řez je kruh, šikmý může být ovál.
+      box-volume:
+        - Krabice ve skladu
+        - Kostky vyplňují prostor. Počet v jedné vrstvě vynásob počtem stejně plných vrstev.
+    sketch: Dokresli další vrstvu kostek.
+    check: Vrchní vrstvu zmenši o jednu celou řadu čtyř kostek. Nakresli nový tvar. Kolik kostek teď zbývá dohromady?

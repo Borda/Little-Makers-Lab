@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="154" viewBox="0 0 510 154">
+  <!-- Top views of the roll. Red lines show where to place the taut floss. -->
+  <g fill="#e99c64" stroke="#844020" stroke-width="3">
+    <rect x="17" y="7" width="112" height="56" rx="8"/>
+    <rect x="199" y="7" width="112" height="56" rx="8"/>
+    <rect x="381" y="7" width="112" height="56" rx="8"/>
+  </g>
+  <g stroke="#c56f3c" stroke-width="3">
+    <path d="M25 51h96m86 0h96m86 0h96"/>
+  </g>
+  <g stroke="#82264c" stroke-width="5" stroke-linecap="round">
+    <path d="M73 1v68m164-68 36 68m130-68 68 68"/>
+  </g>
+  <g fill="#fabc75" stroke="#844020" stroke-width="3">
+    <circle cx="73" cy="111" r="24"/>
+    <ellipse cx="255" cy="111" rx="27" ry="24"/>
+    <ellipse cx="437" cy="111" rx="34" ry="24"/>
+  </g>
+  <g fill="#183c51">
+    <text text-anchor="start" x="114" y="122" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33">A</text>
+    <text text-anchor="start" x="301" y="122" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33">B</text>
+    <text text-anchor="start" x="483" y="122" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33">C</text>
+  </g>
+</svg>

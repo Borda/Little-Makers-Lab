@@ -1,0 +1,28 @@
+title: Měření výšky pomocí stínu
+question: 🔮 Odhadni – Jak vysoký je strom podle délky stínu?
+materials:
+  - item: 📄 Papír na zápis
+tools:
+  - item: 📏 Pásmo
+    alternative: delší metr
+  - item: 🪵 Rovná tyč
+    detail: 1 m
+  - item: ✏️ Tužka
+steps:
+  - 🧑 Na rovné zahradě vyber s dospělým rovný strom s ostrým stínem. Tipni výšku.
+  - 🧑 Popros dospělého, ať drží tyč svisle na zemi vedle stínu stromu.
+  - 📏 Hned změř oba stíny od paty po špičku. Zapiš v metrech tyč, pak strom.
+  - Vyděl stín stromu stínem tyče. ✅ Změř ještě dvakrát. Porovnej výšky s tipem.
+rows: [Pokus, Stíny (m), Výška (m)]
+variants: [První, Druhý, Třetí]
+reason: Stejný sklon paprsků, stejný poměr. Když je stín 4× delší, strom měří 4 m.
+help: Ověřte pravidla a počasí. Do Slunce se nedívejte. Bez stínu zkuste obrázek.
+challenges:
+  - Ukaž oba konce stínů.
+  - O kolik metrů se lišil tvůj tip?
+  - Zkus odhadnout výšku plotu. Ověř ji metrem.
+how: 🛠️ Připrav měření
+why: 💡 Pochop výšku ze stínu
+test: 🧪 Změř oba stíny
+improve: 🚀 Zpřesni odhad
+gap: Výška tyče

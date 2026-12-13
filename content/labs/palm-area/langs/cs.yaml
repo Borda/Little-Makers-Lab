@@ -1,0 +1,29 @@
+title: Plocha dlaně
+question: 🔮 Odhadni – Kolik čtverečků pokryje tvoje ruka až po zápěstí?
+materials:
+  - item: 📄 1 list čtverečkovaného papíru
+    detail: A4, čtverce 1 cm
+    alternative: čistý list s narýsovanou sítí
+tools:
+  - item: ✏️ Tužka
+    alternative: pastelka
+  - item: 📏 Pravítko
+    detail: aspoň 20 cm
+steps:
+  - ✏️ Obkresli ruku i prsty. Uzavři obrys čárou přes zápěstí. Zapiš tipy.
+  - ✅ Spočítej a zapiš celá políčka uvnitř obrysu.
+  - Odhadni, kolik celých složíš z dílků u obrysu. Přičti je a zapiš součet.
+  - Teď k celým přičti každý dílek jako 1 políčko. Zapiš součet.
+rows: [Jak počítáš, Tip (cm²), Výsledek (cm²)]
+variants: [Celá, Celá a složená, Celá a načatá]
+reason: Odhad z dílků leží mezi oběma počty. Každé celé políčko uvnitř má plochu 1 cm².
+help: U stolu pomozte obkreslit prsty. Když se ruka nevejde na síť, použijte větší list.
+challenges:
+  - Najdi jedno celé a jedno načaté políčko.
+  - Zkus odhadnout, kolik dílků doplní jeden čtverec.
+  - Rozděl krajní políčka na čtvrtiny. Změní se odhad?
+how: 🛠️ Obkresli ruku
+why: 💡 Pochop plochu
+test: 🧪 Porovnej tři počty
+improve: 🚀 Zpřesni odhad
+gap: Jedno políčko

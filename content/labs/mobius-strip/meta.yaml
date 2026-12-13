@@ -1,0 +1,12 @@
+model: mobius-strip
+views:
+  preview: { position: [1, -24, 19], target: [0, 0, 1.4], scale: 14.2, size: [1440, 880] }
+  lab: { position: [1, -24, 19], target: [0, 0, 1.4], scale: 16.8, size: [1600, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 28 × 3 cm
+comparison: drawings/turns.svg

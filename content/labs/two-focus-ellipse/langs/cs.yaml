@@ -1,0 +1,46 @@
+title: Elipsa z provázku
+question: 🔮 Odhadni – Jak se změní ovál, když se fixy přiblíží?
+materials:
+  - item: 📄 1 list papíru A4
+  - item: 🧶 Tenký nepružný provázek
+    detail: asi 30 cm
+tools:
+  - item: 🖊️ 2 tenké fixy s víčky
+    detail: stejné, do 1 cm
+  - item: ✏️ Tužka
+  - item: 📏 Pravítko
+steps:
+  - Na čáře vyznač dvojice bodů 8, 5 a 2 cm od sebe se stejným středem. Tipni tvar.
+  - Svaž smyčku 22 cm (11 cm naplocho). 🧑 Dospělý drží fixy svisle v rozestupu 8 cm.
+  - Navlékni smyčku na fixy, napni svislou tužkou a opiš ovál. Opakuj s dalšími dvojicemi.
+  - ✅ Změř ovál v nejširším místě podél čáry i napříč. Zapiš rozměry a ověř tip.
+rows: [Rozestup (cm), Podél (cm), Napříč (cm)]
+variants: ["8", "5", "2"]
+reason: Body pod fixy jsou ohniska. Blíž u sebe dají se stejnou smyčkou kulatější ovál.
+help: Fixy držte víčky nahoru. Při posunu zastavte. Smyčku uložte mimo dosah batolat.
+challenges:
+  - Najdi obrys, který je nejvíc jako kruh.
+  - Zjisti rozdíl rozměrů oválu s mezerou 8 cm.
+  - Tipni a ověř tvar s jedním fixem uprostřed.
+how: 🛠️ Připrav smyčku
+why: 💡 Odhal ohniska
+test: 🧪 Změř ovály
+improve: 🚀 Zkus víc
+gap: Obvod smyčky
+construction:
+  - [
+      "Odměř tři dvojice",
+      "Polož A4 na šířku. Uprostřed narýsuj vodorovnou čáru a označ její střed. Na každou stranu od něj vyznač body ve vzdálenosti 4 cm, 2,5 cm a 1 cm.",
+    ]
+  - [
+      "Svaž smyčku",
+      "Svaž konce provázku k sobě. Smyčku polož k pravítku a lehce ji napni naplocho. Mezi ohyby naměř 11 cm. Posuň uzlík, dokud délka nesedí. Obvod je 22 cm.",
+    ]
+  - [
+      "Navlékni smyčku",
+      "🧑 Dospělý postaví fixy víčky nahoru na krajní body 8 cm od sebe. Spusť kolem nich smyčku k papíru. Dospělý přidrží oba fixy svisle shora.",
+    ]
+  - [
+      "Napni provázek",
+      "Postav tužku do smyčky mezi fixy a táhni ji k sobě. Drž ji svisle. Vidíš tři napnuté strany těsně nad papírem? Když se některý fix posune, zastav.",
+    ]

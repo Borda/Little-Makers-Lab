@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="border">
+      <rect x="3" y="3" width="84" height="84" rx="8" fill="#F3E0BB" stroke="#BC986E" stroke-width="3"/>
+      <path d="M12 27V12H68" stroke="#FFFAEF" stroke-width="5"/>
+      <path d="M78 52V78H31M59 27h3M29 56h5" stroke="#D3B184" stroke-width="4"/>
+    </g>
+    <g id="row">
+      <use xlink:href="#border"/>
+      <use xlink:href="#border" x="90"/>
+      <use xlink:href="#border" x="180"/>
+      <use xlink:href="#border" x="270"/>
+      <use xlink:href="#border" x="360"/>
+      <use xlink:href="#border" x="450"/>
+      <use xlink:href="#border" x="540"/>
+      <use xlink:href="#border" x="630"/>
+      <use xlink:href="#border" x="720"/>
+      <use xlink:href="#border" x="810"/>
+    </g>
+    <g id="teal">
+      <rect x="3" y="3" width="84" height="84" rx="8" fill="#1B9991"/>
+      <path d="M12 27V12H68" stroke="#77E4D0"/>
+      <path d="M78 52V78H31" stroke="#066E69"/>
+      <path d="M29 29L61 61M61 29L29 61" fill="none" stroke="#F0FFF8" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <g id="unit">
+      <rect x="3" y="3" width="84" height="84" rx="8" fill="#FFA344"/>
+      <path d="M12 27V12H68" stroke="#FFDF96"/>
+      <path d="M78 52V78H31" stroke="#CB672D"/>
+      <circle cx="45" cy="45" r="17" fill="#FFF1D8" stroke="#AD4C1A" stroke-width="3"/>
+      <use xlink:href="#teal" x="90"/>
+      <use xlink:href="#teal" x="180"/>
+    </g>
+    <g id="grass">
+      <path d="M0 0Q-25 1 -29 -22Q-7 -21 0 0Q3 -34 22 -36Q26 -13 0 0Z" fill="#42977B" stroke="#287764" stroke-width="3"/>
+      <path d="M1 0Q11 -17 33 -12Q24 6 1 0Z" fill="#A4CE73" stroke="#3C8159" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#C5E5D6"/>
+  <g stroke="#153449" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" fill="none">
+    <rect x="42" y="45" width="916" height="278" rx="13" fill="#80B6A3" stroke="none"/>
+    <rect x="42" y="37" width="916" height="286" rx="13" fill="#BFA680" stroke="#876F55"/>
+    <rect x="42" y="37" width="916" height="278" rx="13" fill="#FFFAEF" stroke="#876F55"/>
+    <use xlink:href="#row" x="50" y="41"/>
+    <use xlink:href="#row" x="50" y="221"/>
+    <use xlink:href="#unit" x="50" y="131"/>
+    <use xlink:href="#unit" x="320" y="131"/>
+    <use xlink:href="#unit" x="590" y="131"/>
+    <rect x="863" y="134" width="84" height="84" rx="8" stroke-dasharray="9 9" fill="#FFFFFF"/>
+    <path d="M890 163C890 144 920 144 920 162C920 175 905 173 905 185" stroke-width="9"/>
+    <circle cx="905" cy="200" r="5" fill="#153449" stroke="none"/>
+    <rect x="47" y="120" width="276" height="112" rx="15" stroke="#FFFFFF" stroke-width="15"/>
+    <rect x="47" y="120" width="276" height="112" rx="15" stroke="#1C62A4" stroke-width="8"/>
+    <path d="M185 102Q320 15 455 102L428 103M455 102L445 78M486 101Q602 16 725 102L698 103M725 102L715 78" stroke="#1C62A4" stroke-width="8"/>
+    <use xlink:href="#grass" x="91" y="47"/>
+    <use xlink:href="#grass" x="906" y="45"/>
+    <use xlink:href="#grass" transform="translate(165 315) rotate(180)"/>
+    <use xlink:href="#grass" transform="translate(745 310) rotate(175)"/>
+    <use xlink:href="#grass" transform="translate(805 309) rotate(205)"/>
+  </g>
+</svg>

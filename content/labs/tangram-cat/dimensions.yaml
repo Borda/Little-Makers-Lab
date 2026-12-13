@@ -1,0 +1,28 @@
+# Lengths in cm. Vertices run anticlockwise from a lower-left grid origin.
+cell: 3
+thickness: 0.045
+square:
+  back: [[0, 0], [6, 6], [0, 12]]
+  chest: [[0, 12], [6, 6], [12, 12]]
+  haunch: [[6, 0], [12, 0], [12, 6]]
+  head: [[6, 6], [9, 3], [12, 6], [9, 9]]
+  left_ear: [[9, 9], [12, 6], [12, 12]]
+  right_ear: [[3, 3], [9, 3], [6, 6]]
+  tail: [[0, 0], [6, 0], [9, 3], [3, 3]]
+cat:
+  back: [[3, 6], [15, 6], [9, 12]]
+  chest: [[3, 6], [9, 0], [15, 6]]
+  haunch: [[9, 0], [15, 0], [15, 6]]
+  head: [[0, 9], [3, 6], [6, 9], [3, 12]]
+  left_ear: [[0, 9], [3, 12], [0, 15]]
+  right_ear: [[3, 12], [6, 9], [6, 15]]
+  tail: [[15, 0], [18, 3], [18, 9], [15, 6]]
+lowered_tail: [[15, 0], [18, -3], [18, 3], [15, 6]]
+colours:
+  back: "#00aaa3"
+  chest: "#1777bc"
+  haunch: "#7651ac"
+  head: "#ffbd41"
+  left_ear: "#fb7044"
+  right_ear: "#fb7044"
+  tail: "#db4064"

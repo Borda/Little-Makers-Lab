@@ -1,0 +1,27 @@
+title: Which well is closest?
+question: 🔮 Predict – Which well is closest to each house?
+materials:
+  - item: 📄 1 sheet of paper
+    detail: at least 14 × 8 cm
+tools:
+  - item: 📏 Millimetre ruler
+  - item: ✏️ Pencil
+  - item: 🖍️ 3 different crayons
+steps:
+  - 📏 🧑 Draw a 12 × 6 grid of 1 cm squares. Use the picture to add wells and houses with dots.
+  - 🖍️ Give each well a different colour. Guess A, B or C for each house.
+  - Measure straight from each house dot to all three well dots.
+  - ✅ Write the nearest well’s letter. Colour each house to match its result.
+rows: [House, My guess, Nearest]
+variants: ["1", "2", "3"]
+reason: A straight line gives the shortest path from dot to dot. For a tie, use all the closest colours.
+help: Help with the grid and millimetre readings at a table.
+challenges:
+  - Find the house with the same colour as well C.
+  - Which house is closest to its own well?
+  - Move well C 5 cm left. What do you measure from house 3?
+how: 🛠️ Draw the map
+why: 💡 Understand distance
+test: 🧪 Compare the wells
+improve: 🚀 Try more
+gap: Square side

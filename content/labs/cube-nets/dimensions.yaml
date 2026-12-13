@@ -1,0 +1,7 @@
+# Centimetres. Each trial has four squares in a row and two tabs in the positions below.
+side: 3
+paper_thickness: 0.018
+tabs:
+  A: [[1, -1], [1, 1]]
+  B: [[0, -1], [2, 1]]
+  C: [[0, 1], [2, 1]]

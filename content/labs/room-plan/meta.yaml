@@ -1,0 +1,12 @@
+model: room-plan
+views:
+  preview: { position: [2, -11, 18], target: [0, 0, 0], lens: 62, size: [1440, 880] }
+  lab: { position: [0.8, -11, 18], target: [0, 0, 0], lens: 62, size: [1440, 720] }
+minutes: 25
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: "1 : 50"
+comparison: drawings/positions.svg

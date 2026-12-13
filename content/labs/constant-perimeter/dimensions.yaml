@@ -1,0 +1,10 @@
+# Lengths in centimetres. Each pen uses the same start, one square in from the lower left.
+paper: [10, 8]
+thickness: 0.025
+cell: 1
+columns: 8
+rows: 6
+length: 16
+diameter: 0.14
+# Rows, columns. The last pen belongs to the single-row challenge.
+pens: [[2, 6], [3, 5], [4, 4], [1, 7]]

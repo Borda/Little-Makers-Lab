@@ -1,0 +1,28 @@
+title: Pravý úhel z provázku
+question: 🔮 Odhadni – Který tvar má pravý úhel?
+materials:
+  - item: 🧶 Tenký nepružný provázek
+    detail: asi 30 cm
+  - item: 📄 Papír s neohnutým rohem
+tools:
+  - item: 📏 Pravítko 30 cm
+    alternative: metr
+  - item: 🖊️ Fix
+steps:
+  - 📏 Vyznač 12 dílků po 2 cm. 🧑 Popros dospělého, ať sváže první a poslední značku k sobě.
+  - Zapiš tipy. Od uzlu odpočítej 4 dílky, pak další 4. 🧑 Lehce napněte smyčku v rozích.
+  - U prvního rohu srovnej hranu papíru se stranou k uzlu. ✅ Sedí i druhá? Zapiš ano či ne.
+  - Zkus 3, 4, 5 a pak 2, 5, 5 dílků. Vždy porovnej roh mezi prvními dvěma stranami.
+rows: [Dílky na stranách, Můj tip, "Sedí?"]
+variants: [4 / 4 / 4, 3 / 4 / 5, 2 / 5 / 5]
+reason: Platí 3² + 4² = 5². Mezi stranami 3 a 4 je proto pravý úhel jako u papíru.
+help: U stolu pomozte s uzlem a přidržte rohy. Smyčku při zamotání pusťte. Uložte ji mimo dosah malých dětí.
+challenges:
+  - Ukaž nejdelší stranu u každého tvaru.
+  - Kolik centimetrů měří strana s 5 dílky?
+  - Budou při dílcích po 1 cm rohy stejné? Ověř to.
+how: 🛠️ Vytvaruj trojúhelníky
+why: 💡 Pochop pravý úhel
+test: 🧪 Porovnej rohy
+improve: 🚀 Zkus víc
+gap: Délka smyčky

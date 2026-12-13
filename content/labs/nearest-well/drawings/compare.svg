@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="153" viewBox="0 0 440 153">
+  <title>Three straight distances start at the same dot</title>
+  <path d="M41 122L220 81L399 122M220 25V81" fill="none" stroke="#21789b" stroke-width="5" stroke-dasharray="11 5"/>
+  <circle cx="41" cy="122" r="15" fill="#6ec2ed" stroke="#155078" stroke-width="4"/>
+  <circle cx="399" cy="122" r="15" fill="#ffc28b" stroke="#924525" stroke-width="4"/>
+  <circle cx="220" cy="25" r="15" fill="#cfaae5" stroke="#633981" stroke-width="4"/>
+  <path d="M202 68L220 52L238 68H234V92H206V68Z" fill="#fff3d8" stroke="#283840" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M206 84L220 81L234 84M220 65V81" fill="none" stroke="#21789b" stroke-width="4"/>
+  <g fill="#283840">
+    <circle cx="41" cy="122" r="4"/>
+    <circle cx="399" cy="122" r="4"/>
+    <circle cx="220" cy="25" r="4"/>
+    <circle cx="220" cy="81" r="4"/>
+  </g>
+  <text x="16" y="104" text-anchor="middle" fill="#155078" font-size="27" font-weight="bold" font-family="Noto Sans, sans-serif">A</text>
+  <text x="424" y="104" text-anchor="middle" fill="#924525" font-size="27" font-weight="bold" font-family="Noto Sans, sans-serif">B</text>
+  <text x="253" y="32" text-anchor="middle" fill="#633981" font-size="27" font-weight="bold" font-family="Noto Sans, sans-serif">C</text>
+  <text x="220" y="121" text-anchor="middle" fill="#283840" font-size="27" font-weight="bold" font-family="Noto Sans, sans-serif">3</text>
+</svg>

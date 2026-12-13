@@ -1,0 +1,12 @@
+model: string-compass
+views:
+  preview: { position: [-5, -57, 66], target: [0, 0, 1.2], scale: 38, size: [1440, 880] }
+  lab: { position: [-5, -57, 66], target: [0, 0, 1.2], scale: 40, size: [1600, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 4 / 6 / 8 cm
+comparison: drawings/diameter.svg

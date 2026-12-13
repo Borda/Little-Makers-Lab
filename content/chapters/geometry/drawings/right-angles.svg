@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="peg" stroke="#573721" stroke-width="4">
+      <path d="M-17 -11V0a17 10 0 0 0 34 0V-11" fill="#BF8557"/>
+      <ellipse cy="-11" rx="17" ry="11" fill="#FFD38E"/>
+    </g>
+    <circle id="mark" r="8" fill="#FFFAEF" stroke="#153449" stroke-width="4"/>
+    <g id="sprout" stroke="#18594B" stroke-width="4" fill="#86C951" stroke-linejoin="round">
+      <path d="M0 0Q-34 0 -31 -27Q-4 -28 0 0Q0 -32 26 -36Q32 -8 0 0Z"/>
+    </g>
+  </defs>
+  <rect x="3" y="3" width="994" height="354" rx="28" fill="#E4F4CF"/>
+  <g transform="translate(40 43) rotate(-6 110 130)" stroke="#153449" stroke-width="5" stroke-linejoin="round">
+    <rect x="8" y="8" width="217" height="266" rx="8" fill="#FAC151"/>
+    <rect width="217" height="266" rx="8" fill="#FFFAEF"/>
+    <path d="M31 0V266M57 55H185M57 93H185M57 131H185M57 169H185" stroke="#80B6CF"/>
+    <path d="M153 266V202H217" fill="none" stroke="#1C62A4" stroke-width="9"/>
+    <path d="M-6 28H16M-6 72H16M-6 116H16M-6 160H16M-6 204H16M-6 248H16" stroke-linecap="round" stroke-width="10"/>
+  </g>
+  <rect x="370" y="60" width="320" height="240" rx="6" fill="#EBC593"/>
+  <use xlink:href="#sprout" x="555" y="126"/><use xlink:href="#sprout" x="639" y="126"/><use xlink:href="#sprout" x="639" y="212"/>
+  <path d="M370 60V300H690Z" stroke="#153449" stroke-width="14" fill="#FFF1D8" stroke-linejoin="round"/>
+  <path d="M370 60V300H690Z" stroke="#ED9732" stroke-width="6" fill="none"/>
+  <path d="M370 264H406V300" fill="none" stroke="#1C62A4" stroke-width="7"/>
+  <use xlink:href="#peg" x="370" y="60"/><use xlink:href="#peg" x="370" y="300"/><use xlink:href="#peg" x="690" y="300"/>
+  <use xlink:href="#mark" x="370" y="140"/><use xlink:href="#mark" x="370" y="220"/>
+  <use xlink:href="#mark" x="450" y="300"/><use xlink:href="#mark" x="530" y="300"/><use xlink:href="#mark" x="610" y="300"/>
+  <use xlink:href="#mark" x="434" y="108"/><use xlink:href="#mark" x="498" y="156"/><use xlink:href="#mark" x="562" y="204"/><use xlink:href="#mark" x="626" y="252"/>
+  <g fill="#153449" font-size="40">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="329" y="194">3</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="530" y="344">4</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="494" y="216">5</text>
+  </g>
+  <g stroke="#153449" stroke-width="5">
+    <rect x="750" y="72" width="108" height="108" fill="#FFFAEF"/>
+    <rect x="858" y="72" width="108" height="108" fill="#66C8B2"/>
+    <rect x="750" y="180" width="108" height="108" fill="#66C8B2"/>
+    <rect x="858" y="180" width="108" height="108" fill="#FFFAEF"/>
+    <rect x="824" y="146" width="68" height="68" fill="none" stroke="#1C62A4" stroke-width="7"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="106" viewBox="0 0 400 106">
+  <!-- One turn of each rim laid straight. The blue brackets repeat its diameter. -->
+  <g stroke="#153449" stroke-width="2">
+    <circle cx="25" cy="13" r="10" fill="#3AC8A6"/>
+    <circle cx="25" cy="45" r="14" fill="#FF8745"/>
+    <circle cx="25" cy="84" r="18" fill="#65ADEA"/>
+    <path d="M15 13h20M11 45h28M7 84h36" fill="none"/>
+    <path d="M60 8h327v10H60ZM60 40h327v10H60ZM60 79h327v10H60Z" fill="#FFFAEF"/>
+    <path d="M60 8h173v10H60ZM60 40h242v10H60ZM60 79h311v10H60Z" fill="#FFE275"/>
+    <path d="M233 4v18M302 36v18M371 75v18" stroke-width="4"/>
+  </g>
+  <g stroke="#1C62A4" stroke-width="3" fill="none">
+    <path d="M60 22v5h165v-5M115 22v5M170 22v5"/>
+    <path d="M60 54v5h231v-5M137 54v5M214 54v5"/>
+    <path d="M60 93v5h297v-5M159 93v5M258 93v5"/>
+  </g>
+</svg>

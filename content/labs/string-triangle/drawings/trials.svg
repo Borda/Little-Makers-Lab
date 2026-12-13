@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="89" viewBox="0 0 300 89">
+  <title>Paper-corner comparison for the three string triangles</title>
+  <rect width="300" height="89" rx="10" fill="#eff4f4"/>
+  <path d="M100 6v76m100-76v76" stroke="#c4d5d9" stroke-width="1.5"/>
+  <path d="M25 21h34v42H25zM127 21h34v42h-34zM215 21h34v42h-34z" fill="#ffebbc" stroke="#bf995e" stroke-width="1.5"/>
+  <path d="M25 63h48L49 21.43zM127 63h36l-36-48zM215 63h24l-12-58.79z" fill="none" stroke="#b65c24" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M25 63V49h12m90 14V49h12m76 14V49h12" fill="none" stroke="#284b66" stroke-width="2.5"/>
+  <circle cx="73" cy="63" r="3.6" fill="#284b66"/>
+  <circle cx="163" cy="63" r="3.6" fill="#284b66"/>
+  <circle cx="239" cy="63" r="3.6" fill="#284b66"/>
+  <text x="50" y="83" fill="#182d42" font-family="Noto Sans, sans-serif" font-weight="700" font-size="18" text-anchor="middle">4 / 4 / 4</text>
+  <text x="150" y="83" fill="#182d42" font-family="Noto Sans, sans-serif" font-weight="700" font-size="18" text-anchor="middle">3 / 4 / 5</text>
+  <text x="250" y="83" fill="#182d42" font-family="Noto Sans, sans-serif" font-weight="700" font-size="18" text-anchor="middle">2 / 5 / 5</text>
+</svg>

@@ -1,0 +1,12 @@
+model: gapless-mosaic
+views:
+  preview: { position: [-4, -26, 78], target: [0, 0, 0], scale: 24, size: [1440, 880] }
+  lab: { position: [1, -22, 79], target: [0, 0, 0], scale: 23, size: [1440, 850] }
+minutes: 25
+age: 5–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/arrangements.svg

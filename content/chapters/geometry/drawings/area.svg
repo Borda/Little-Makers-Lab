@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="grid" stroke="#A8C6D0" stroke-width="2.5">
+      <rect width="448" height="280" rx="5" fill="#FFFFFF"/>
+      <path d="M56 0V280M112 0V280M168 0V280M224 0V280M280 0V280M336 0V280M392 0V280M0 56H448M0 112H448M0 168H448M0 224H448"/>
+    </g>
+    <path id="five-posts" d="M0 0h0M56 0h0M112 0h0M168 0h0M224 0h0" stroke-width="15"/>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#FFF1D8"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#E0F5EF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <use xlink:href="#grid" x="21" y="40"/>
+    <use xlink:href="#grid" x="532" y="40"/>
+    <g transform="translate(77 96)">
+      <rect width="336" height="112" fill="#FFD16C"/>
+      <path d="M56 0V112M112 0V112M168 0V112M224 0V112M280 0V112M0 56H336" stroke="#AD641A" stroke-width="3"/>
+      <rect width="336" height="112" stroke-width="7"/>
+      <use xlink:href="#five-posts"/>
+      <use xlink:href="#five-posts" y="112"/>
+      <path d="M280 0h0M336 0h0M0 56h0M336 56h0M280 112h0M336 112h0" stroke-width="15"/>
+    </g>
+    <g transform="translate(644 96)">
+      <rect width="280" height="168" fill="#66D6C1"/>
+      <path d="M56 0V168M112 0V168M168 0V168M224 0V168M0 56H280M0 112H280" stroke="#137B70" stroke-width="3"/>
+      <rect width="280" height="168" stroke-width="7"/>
+      <use xlink:href="#five-posts"/>
+      <use xlink:href="#five-posts" y="168"/>
+      <path d="M280 0h0M0 56h0M280 56h0M0 112h0M280 112h0M280 168h0" stroke-width="15"/>
+    </g>
+  </g>
+</svg>

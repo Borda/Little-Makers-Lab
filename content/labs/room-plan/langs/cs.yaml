@@ -1,0 +1,47 @@
+title: Plán pokojíčku
+question: 🔮 Odhadni – Kolik polí dělí postel a stůl?
+materials:
+  - item: 📄 1 papír na plánek
+    detail: 10 × 5 cm
+    alternative: rub letáku
+  - item: 📄 1 barevný ústřižek
+    detail: aspoň 4 × 2 cm
+tools:
+  - item: 📏 Pravítko s milimetry
+  - item: ✏️ Tužka
+  - item: ✂️ Dětské nůžky
+steps:
+  - 📏 Nakresli naležato pokoj 8 × 4 cm. Vpravo nahoře přidej stůl 2,4 × 1,2 cm.
+  - Od stolu doleva nakresli podél horní stěny řadu 10 čtverečků o straně 2 mm.
+  - 🧑 Na ústřižek nakresli postel 4 × 1,8 cm. Pod dohledem ji vystřihni. Zapiš své tipy.
+  - ✅ Polož postel naležato do levého horního rohu. Posuň ji dvakrát o 1 cm doprava. Na začátku i po každém posunu zapiš počet polí ke stolu. Zakrývá postel kus stolu? Napiš křížek.
+rows: [Zleva, Můj tip, Volná pole]
+variants: [0 cm, 1 cm, 2 cm]
+reason: Seděl tvůj tip? Každé 2 mm na plánku znamenají 10 cm v pokoji. Jaká by byla mezera po prvním posunu?
+help: U stolu dohlédněte na stříhání vsedě. Když papír klouže, stříhání přerušte.
+challenges:
+  - Ukaž, kdy je u nohou nejvíc místa.
+  - Kolik polí měří postel na délku? Ověř to pravítkem.
+  - Při jakém posunu se postel dotkne stolu? Vypočti a ověř.
+how: 🛠️ Postav pokoj na papíře
+why: 💡 Pochop měřítko
+test: 🧪 Vyzkoušej tři polohy
+improve: 🚀 Vylepši plánek
+gap: Měřítko plánku
+construction:
+  - [
+      "Narýsuj pokoj",
+      "Polož papír 10 × 5 cm na šířku. Uvnitř narýsuj obdélník 8 × 4 cm. Zkontroluj, že obě delší stěny měří stejně a vedou vodorovně.",
+    ]
+  - [
+      "Přidej pevný stůl",
+      "Od pravého horního rohu pokoje odměř doleva 24 mm a dolů 12 mm. Dokresli obdélník stolu. Dvě jeho strany leží přímo na stěnách pokoje.",
+    ]
+  - [
+      "Vyznač měřítko",
+      "Od levého okraje stolu odměř podél horní stěny 20 mm doleva. Nakresli tam proužek široký 2 mm. Rozděl ho po 2 mm na deset stejných čtverečků.",
+    ]
+  - [
+      "Přilož postel",
+      "🧑 Na barevný papír narýsuj postel 40 × 18 mm. Pod dohledem ji vystřihni. Polož ji do levého horního rohu pokoje delší stranou podél čtverečků. Nelep ji.",
+    ]

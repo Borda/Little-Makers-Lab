@@ -1,0 +1,30 @@
+title: Hledání čísla pí
+question: 🔮 Odhadni – Kolikrát se průměr vejde do obvodu? U velkého víčka víckrát?
+materials:
+  - item: ⬜ 3 různě velká kulatá víčka
+    detail: z plastu, 5–9 cm, rovný hladký bok aspoň 6 mm
+  - item: 📄 1 list papíru A4
+    alternative: starý výtisk
+tools:
+  - item: 📏 Pravítko
+    detail: 30 cm
+  - item: ✏️ Tužka
+  - item: ✂️ Nůžky se zaoblenými hroty
+steps:
+  - 🧑 S dospělým ustřihni z delší strany listu tři proužky široké 6 mm.
+  - 📏 Změř největší šířku víčka přes střed od kraje ke kraji. Zapiš průměr.
+  - Oviň proužek těsně kolem víčka. Po jedné otočce udělej čárku u začátku proužku.
+  - Proužek narovnej. Změř a zapiš obvod po čárku. Vyděl ho průměrem. Výsledek napiš na proužek. Porovnej tak všechna víčka.
+rows: [Víčko, Průměr (cm), Obvod (cm)]
+variants: [Malé, Střední, Velké]
+reason: Vyšel ti odhad? U každého kruhu vyjde pí (π), asi 3,14. Volný proužek ukáže víc.
+help: Doma u stolu dohlédněte na stříhání a pomozte s dělením na setiny. Vyřaďte prasklá víčka.
+challenges:
+  - Srovnej začátky proužků. Která čárka je nejdál?
+  - O kolik se liší největší a nejmenší obvod?
+  - Co vyjde s volnějším proužkem? Tipni si a zkus to.
+how: 🛠️ Postav si papírový metr
+why: 💡 Pochop číslo pí
+test: 🧪 Vyzkoušej tři víčka
+improve: 🚀 Vylepši měření
+gap: Příklady průměrů

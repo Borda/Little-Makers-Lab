@@ -1,0 +1,6 @@
+# Centimetres. Example with two rows, two columns and three layers of large cubes.
+edge: 4
+grid: [2, 2, 3]
+inside: [8, 8, 12]
+wall: 0.18
+display_centres: [-6.4, 6.4]
