@@ -11,7 +11,7 @@ ifneq ($(wildcard /Library/TeX/texbin/xelatex),)
 export PATH := $(PATH):/Library/TeX/texbin
 endif
 
-.PHONY: install lint test cs en book list illustrated $(SELECT_TARGETS)
+.PHONY: install lint test docs docs-serve cs en book list illustrated $(SELECT_TARGETS)
 install:
 ifeq ($(OS),Windows_NT)
 	@echo Skipping installation on Windows.
@@ -28,6 +28,12 @@ lint:
 		git ls-files --others --exclude-standard -z | xargs -0 "$(PYTHON)" -m pre_commit run --files; \
 	fi
 
+docs:
+	@PYTHONPATH=tools "$(PYTHON)" -m mkdocs build --strict
+
+docs-serve:
+	@PYTHONPATH=tools "$(PYTHON)" -m mkdocs serve --watch-theme --watch templates/style.yaml --watch content/langs --watch content/project.yaml
+
 cs en:
 	@"$(PYTHON)" tools/build.py book --language $@ --pages "$$PAGES" $(ART_FLAGS)
 
@@ -42,7 +48,7 @@ ifneq ($(words $(MAKECMDGOALS)),2)
 $(error Choose one name after $(firstword $(MAKECMDGOALS)). See make list)
 endif
 export SELECTOR := $(word 2,$(MAKECMDGOALS))
-ifneq ($(filter install lint test cs en book list illustrated $(SELECT_TARGETS),$(SELECTOR)),)
+ifneq ($(filter install lint test docs docs-serve cs en book list illustrated $(SELECT_TARGETS),$(SELECTOR)),)
 $(error Reserved name. See make list)
 endif
 .PHONY: $(SELECTOR)

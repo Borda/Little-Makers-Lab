@@ -77,13 +77,14 @@ By default, the installer uses [uv.lock](uv.lock) to sync runtime dependencies a
 
 CI and local builds use the same installer. Run `make install` for the full authoring environment or select a smaller profile. For example, `DRY_RUN=1 make install INSTALL_PROFILE=illustrated` previews the packages needed to render a chapter.
 
-| Profile          | Installed tools                                    |
-| ---------------- | -------------------------------------------------- |
-| `lint`           | pre-commit and its Python dependencies             |
-| `test`           | Publishing dependencies, XeLaTeX, fonts and pytest |
-| `vector`         | Publishing dependencies, XeLaTeX and fonts         |
-| `illustrated`    | Vector build tools and Blender                     |
-| `full` (default) | All of the above and Inkscape                      |
+| Profile          | Installed tools                                                 |
+| ---------------- | --------------------------------------------------------------- |
+| `lint`           | pre-commit and its Python dependencies                          |
+| `test`           | Publishing dependencies, XeLaTeX, fonts and pytest              |
+| `vector`         | Publishing dependencies, XeLaTeX and fonts                      |
+| `illustrated`    | Vector build tools and Blender                                  |
+| `full` (default) | All of the above and Inkscape                                   |
+| `docs`           | Publishing dependencies and MkDocs for assembly and the website |
 
 Set `PYTHON_VERSION=3.11` when creating a fresh environment to match CI. Switching profiles keeps the existing interpreter and any extra installed tools.
 
@@ -155,20 +156,54 @@ Illustrated builds render each lab image at its authored resolution with 16 Cycl
 
 Each lab’s `build/models/<name>/render.json` records fingerprints of the scene inputs, Blender version and rendered PNGs. Changing translations or the printed version alone reuses the images. A change to a model, camera, dimension, relevant scene helper or texture triggers a fresh render. The shared studio settings affect every lab.
 
+### Illustrated books
+
+Choose the illustrated PDF for the 3D views of finished projects. Choose the smaller vector PDF for diagrams without rendered images. Both editions contain all activities, instructions and printable templates.
+
+To print from the original lossless renders, run these commands from the repository root. The first build can take a long time. The second language reuses the same verified Blender output.
+
+```bash
+make install
+make illustrated LANG_CODE=cs
+make illustrated LANG_CODE=en
+```
+
+Open `build/illustrated/cs/book.pdf` or `build/illustrated/en/book.pdf`. Run only the matching command if you need one language. The website editions use JPEG compression for rendered pictures and keep the diagrams, text and templates as vectors.
+
 ### Book builds on GitHub
 
 The [Build book workflow](.github/workflows/build-book.yaml) runs `make lint` in a dedicated job alongside pytest on pull requests and pushes to `main`. After tests and catalogue checks pass, the workflow builds the vector books. Illustrated chapters start once every vector book has built and uploaded successfully. A lint failure remains visible in the workflow and does not block PDF builds or uploads. Download the artifacts from the workflow run within one day.
 
-| Edition     | One job per                        | Download                           | Reproduce locally                    |
-| ----------- | ---------------------------------- | ---------------------------------- | ------------------------------------ |
-| Vector      | Language in `content/langs/*.yaml` | Complete book in that language     | `make book LANG_CODE=en VECTOR=1`    |
-| Illustrated | Chapter in `content/chapters/`     | Czech chapter with Blender renders | `make chapter vehicles LANG_CODE=cs` |
+| Edition     | One job per                        | Download                        | Reproduce locally                    |
+| ----------- | ---------------------------------- | ------------------------------- | ------------------------------------ |
+| Vector      | Language in `content/langs/*.yaml` | Complete book in that language  | `make book LANG_CODE=en VECTOR=1`    |
+| Illustrated | Chapter in `content/chapters/`     | Czech and English chapter PDFs  | `make chapter vehicles LANG_CODE=cs` |
+| Illustrated | All chapter parts together         | Both complete illustrated books | `make illustrated LANG_CODE=en`      |
 
 The workflow caches uv downloads and pre-commit environments. Illustrated jobs restore the latest available PNGs and manifests for their chapter, then verify each requested image before reuse. These caches exclude Blender scenes and published PDFs.
+
+For a full run, each chapter job renders once, then typesets Czech and English. The English pass requires the verified images from the Czech pass. Each job also saves the two chapter bodies before adding standalone page numbers and contents. One assembly job combines those bodies in publication order and adds the book cover, map, cross-chapter links, global page numbers and linked contents. It needs neither TeX nor Blender.
 
 Each build checks page size, artwork, lab bookmarks and links from the chapter map and contents. Up to ten illustrated chapters render at once. Each vector job checks all the chapter exports while assembling the book and uploads only the book.
 
 For a focused run, open **Actions → Build book → Run workflow**. Enter a language code such as `en` for one vector book or a chapter slug such as `vehicles` for one illustrated chapter without building the vector books. Leave both fields empty to build everything. Use `make list` to see valid chapter names.
+
+### Bilingual download site
+
+The [MkDocs site](mkdocs.yml) serves Czech at the root and English at `/en/`. Edit the short introductions and interface text in [docs/pages](docs/pages/) and the shared layout in [docs/theme](docs/theme/). The [site builder](tools/website.py) reads the book palette, translated chapter titles and questions, then generates a cover, chapter map and first experiment preview for every chapter. Full workflow builds publish both languages, with a choice of illustrated or vector books and separate illustrated chapter PDFs. A local preview also works with just the vector books and Czech chapters. In that case English previews open the corresponding pages of the English book.
+
+With both vector books and the Czech illustrated chapters already built, run the following from the repository root.
+
+```bash
+make install INSTALL_PROFILE=docs
+make docs-serve
+```
+
+Open [the Czech site](http://127.0.0.1:8000/Little-Makers-Lab/) or [the English site](http://127.0.0.1:8000/Little-Makers-Lab/en/). MkDocs refreshes the browser when you save a page, theme file, shared translation, project settings or the book palette. Restart the server after rebuilding PDFs or changing chapter metadata. Stop it with Ctrl+C.
+
+Use `make docs` for a strict static build in `build/site/`. The docs profile needs no Blender or TeX. To use extracted workflow artifacts instead, run `make docs ARTIFACTS=build/artifacts` with each artifact in its own named directory. Missing inputs stop the build.
+
+Full workflow runs assemble the website from the same run’s PDF artifacts. Only pushes to `main` deploy the result. Select **GitHub Actions** as the source in **Settings → Pages** before the first deployment. Pull requests and complete manual runs build the Pages artifact for inspection. Filtered runs skip the site.
 
 ## 🗂️ Where to edit
 

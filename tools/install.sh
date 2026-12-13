@@ -24,8 +24,9 @@ esac
 
 profile=${INSTALL_PROFILE:-full}
 case "$profile" in
-    full|lint|test|vector|illustrated) ;;
-    *) fail "Unknown INSTALL_PROFILE. Choose full, lint, test, vector or illustrated." ;;
+    docs|lint) needs_tex=no ;;
+    full|test|vector|illustrated) needs_tex=yes ;;
+    *) fail "Unknown INSTALL_PROFILE. Choose full, docs, lint, test, vector or illustrated." ;;
 esac
 
 # Never recreate an existing environment or install into a system interpreter.
@@ -45,7 +46,7 @@ if [ "$platform" = Darwin ]; then
     if { [ "$profile" = full ] || [ "$profile" = lint ]; } && ! command -v python3.11 >/dev/null; then
         run brew install python@3.11
     fi
-    if [ "$profile" != lint ] && ! command -v xelatex >/dev/null && [ ! -x /Library/TeX/texbin/xelatex ]; then
+    if [ "$needs_tex" = yes ] && ! command -v xelatex >/dev/null && [ ! -x /Library/TeX/texbin/xelatex ]; then
         run brew install --cask basictex
     fi
     if [ "$profile" = full ] && ! command -v inkscape >/dev/null && [ ! -x /Applications/Inkscape.app/Contents/MacOS/inkscape ]; then
@@ -54,7 +55,7 @@ if [ "$platform" = Darwin ]; then
     if { [ "$profile" = full ] || [ "$profile" = illustrated ]; } && ! command -v blender >/dev/null && [ ! -x /Applications/Blender.app/Contents/MacOS/Blender ]; then
         run brew install --cask blender
     fi
-    if [ "$profile" != lint ] && {
+    if [ "$needs_tex" = yes ] && {
         [ ! -f "$HOME/Library/Fonts/NotoSans-Regular.ttf" ] || [ ! -f "$HOME/Library/Fonts/NotoSans-Bold.ttf" ]
     }; then
         run brew install --cask font-noto-sans
@@ -63,7 +64,7 @@ if [ "$platform" = Darwin ]; then
 else
     default_python=python3
     export PATH="$PATH:$HOME/.local/bin"
-    if [ "$profile" != lint ] || ! command -v uv >/dev/null; then
+    if [ "$needs_tex" = yes ] || ! command -v uv >/dev/null; then
         command -v apt-get >/dev/null || fail "Linux installation requires apt-get."
         set -- apt-get
         if [ "$(id -u)" != 0 ]; then
@@ -75,7 +76,7 @@ else
             run "$@" install -y pipx
             run pipx install uv
         fi
-        if [ "$profile" != lint ]; then
+        if [ "$needs_tex" = yes ]; then
             set -- "$@" install -y
             if [ "$profile" != full ]; then
                 set -- "$@" --no-install-recommends
@@ -97,6 +98,7 @@ fi
 set -- uv sync --locked --inexact --python "$python"
 case "$profile" in
     full) set -- "$@" --group test --group lint ;;
+    docs) set -- "$@" --group docs ;;
     lint) set -- "$@" --only-group lint ;;
     test) set -- "$@" --group test ;;
 esac

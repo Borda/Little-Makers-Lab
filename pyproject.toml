@@ -5,11 +5,12 @@ description = "Local publishing tools for the Little Makers Lab family workshop 
 readme = "README.md"
 authors = [{ name = "Borovec et al." }]
 requires-python = ">=3.10"
-dependencies = ["PyYAML>=6,<7", "PyMuPDF>=1.24,<2"]
+dependencies = ["PyYAML>=6,<7", "PyMuPDF>=1.26.1,<2"]
 
 [dependency-groups]
 test = ["pytest>=8,<10"]
 lint = ["pre-commit>=4,<5"]
+docs = ["mkdocs>=1.6,<2"]
 
 # The build scripts use the checkout's content and templates. Only install dependencies.
 [tool.uv]

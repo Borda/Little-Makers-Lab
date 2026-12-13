@@ -1,0 +1,124 @@
+{% set ui = page.meta %} {% set lang = ui.language %} {% set edition = editions[lang] %} {% set text = edition.labels %}
+{% set downloads = base_url ~ '/downloads/' ~ lang %} {% set vector = downloads ~ '/book.pdf' %} {% set illustrated =
+edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.pdf' if illustrated else vector %}
+<!doctype html>
+<html lang="{{ lang }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ text.book_name }} · {{ text.slogan }}</title>
+    <meta name="description" content="{{ page.content | striptags | trim | e }}" />
+    <link rel="icon" href="{{ base_url }}/plane.svg" />
+    <link rel="stylesheet" href="{{ base_url }}/style.css" />
+    <script defer src="{{ base_url }}/gallery.js"></script>
+  </head>
+  <body style="{% for name, value in colors.items() %}--{{ name }}:#{{ value }};{% endfor %}">
+    <header>
+      <div class="wrap">
+        <a class="brand" href="./"><img src="{{ base_url }}/plane.svg" width="46" alt="" />{{ text.book_name }}</a>
+        <nav>
+          <a href="#chapters">{{ ui.chapters }}</a>
+          <a href="https://github.com/Borda/Little-Makers-Lab">GitHub ↗</a>
+          <div class="languages">
+            <a
+              href="{{ base_url }}/"
+              lang="cs"
+              aria-label="Česky"
+              aria-current="{{ 'page' if lang == 'cs' else 'false' }}"
+              >CS</a
+            >
+            <a
+              href="{{ base_url }}/en/"
+              lang="en"
+              aria-label="English"
+              aria-current="{{ 'page' if lang == 'en' else 'false' }}"
+              >EN</a
+            >
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="intro">
+        <div class="wrap">
+          <div>
+            <strong class="ages">{{ ui.ages }}</strong>
+            <h1>{{ text.slogan.split('. ')[0] }}.<br /><span>{{ text.slogan.split('. ')[1] }}</span></h1>
+            {{ page.content }}
+            <div class="actions">
+              <a class="button" download href="{{ book }}">{{ ui.illustrated if illustrated else ui.vector }} ↓</a>
+              <small
+                >PDF{% if not illustrated %} {{ ui.no_renders }}{% endif %} · {{ edition.illustrated_size if illustrated
+                else edition.size }} MB</small
+              >
+            </div>
+            {% if illustrated %}
+            <a class="alternative" download href="{{ vector }}"
+              >{{ ui.smaller }} {{ ui.no_renders }} · {{ edition.size }} MB ↓</a
+            >
+            {% endif %}
+            <a class="print-guide" href="https://github.com/Borda/Little-Makers-Lab#illustrated-books"
+              >{{ ui.print_guide }} ↗</a
+            >
+          </div>
+          <div class="collage" aria-hidden="true">
+            <img src="{{ base_url }}/images/structures.jpg" alt="" />
+            <img src="{{ base_url }}/images/space.jpg" alt="" />
+            <img src="{{ base_url }}/images/vehicles.jpg" alt="" />
+            <b>✦</b>
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="chapters">
+        <div class="heading">
+          <div>
+            <h2>{{ ui.browse }} <small>{{ total }} {{ ui.count }}</small></h2>
+            <p>{{ ui.note }}</p>
+          </div>
+          <input type="search" aria-label="{{ ui.search }}" placeholder="{{ ui.search }}…" hidden />
+        </div>
+        <p id="empty" role="status" hidden>{{ ui.empty }}</p>
+        <div class="grid">
+          {% for card in edition.cards %} {% set pdf = downloads ~ '/chapter-' ~ card.slug ~ '.pdf' %} {% set target =
+          pdf if card.standalone else book ~ '#page=' ~ card.page %}
+          <article>
+            <a class="sample" href="{{ target }}" data-image="{{ base_url }}/images/{{ card.slug }}-{{ lang }}">
+              <img loading="lazy" src="{{ base_url }}/images/{{ card.slug }}.jpg" alt="" />
+              <span>{{ '%02d' | format(card.number) }}</span>
+              <h3>{{ card.title | e }}</h3>
+            </a>
+            <p>{{ card.question | e }}</p>
+            <div class="links">
+              <a class="sample" href="{{ target }}">{{ ui.preview }} ↗</a>
+              {% if card.standalone %}
+              <a download href="{{ pdf }}" hreflang="{{ lang }}">{{ ui.chapter_pdf }} ↓</a>
+              {% else %}
+              <a href="{{ target }}">{{ ui.open }} ↗</a>
+              {% endif %}
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+    </main>
+    <dialog aria-labelledby="title">
+      <div class="bar">
+        <strong id="title"></strong>
+        <form method="dialog"><button aria-label="{{ ui.close }}">×</button></form>
+      </div>
+      <div class="tabs">
+        {% for kind in ['cover', 'map', 'lab'] %}
+        <button data-kind="{{ kind }}">{{ ui.samples[loop.index0] }}</button>
+        {% endfor %}
+      </div>
+      <div class="sheet"><img alt="" /></div>
+      <a id="open">{{ ui.open }} ↗</a>
+    </dialog>
+    <footer>
+      <div class="wrap">
+        <strong>{{ text.book_name }}</strong>
+        <span>{{ project.credit }} · <a href="{{ project.license_url }}">{{ project.license }}</a></span>
+      </div>
+    </footer>
+  </body>
+</html>

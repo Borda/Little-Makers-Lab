@@ -1,0 +1,10 @@
+site_name: Little Makers Lab
+site_url: https://borda.github.io/Little-Makers-Lab/
+docs_dir: docs/pages
+site_dir: build/site
+theme:
+  name: null
+  custom_dir: docs/theme
+plugins: []
+hooks:
+  - tools/website.py

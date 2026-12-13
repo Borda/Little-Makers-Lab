@@ -138,7 +138,7 @@ jobs:
     if: >-
       ${{ !cancelled() && !inputs.language && needs.checks.result == 'success' &&
           (needs.vector.result == 'success' || (inputs.chapter && needs.vector.result == 'skipped')) }}
-    name: ${{ matrix.chapter }} · cs (illustrated)
+    name: ${{ matrix.chapter }} (illustrated)
     # The bubble material uses the newer Principled BSDF thin film input.
     runs-on: ubuntu-26.04
     timeout-minutes: 60
@@ -171,11 +171,25 @@ jobs:
           path: |
             build/models/*/*.png
             build/models/*/render.json
-          key: renders-${{ runner.os }}-${{ matrix.chapter }}-${{ steps.renders.outputs.digest }}
+          key: renders-${{ runner.os }}-${{ matrix.chapter }}-${{ steps.renders.outputs.digest }}-${{ inputs.chapter && 'chapter' || hashFiles('content/project.yaml') }}
           # The build checks each restored lab against its own fingerprint.
           restore-keys: renders-${{ runner.os }}-${{ matrix.chapter }}-
       - name: Build and verify the Czech chapter
+        if: inputs.chapter
         run: make chapter "$CHAPTER" LANG_CODE=cs
+      - name: Build both chapter translations with the same renders
+        if: ${{ !inputs.chapter }}
+        run: |
+          make chapter "$CHAPTER" LANG_CODE=cs BOOK_PARTS=build/book-parts
+          make chapter "$CHAPTER" LANG_CODE=en BOOK_PARTS=build/book-parts REUSE_RENDERS=1
+      - name: Upload chapter parts for book assembly
+        if: ${{ !inputs.chapter }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: parts-${{ matrix.chapter }}
+          path: build/book-parts/
+          if-no-files-found: error
+          retention-days: 1
       - name: Upload the illustrated PDF
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
@@ -183,3 +197,100 @@ jobs:
           path: build/chapters/cs/chapter-${{ matrix.chapter }}.pdf
           if-no-files-found: error
           retention-days: 1
+
+      - name: Upload the English illustrated PDF
+        if: ${{ !inputs.chapter }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: chapter-${{ matrix.chapter }}-en-illustrated
+          path: build/chapters/en/chapter-${{ matrix.chapter }}.pdf
+          if-no-files-found: error
+          retention-days: 1
+
+  assemble:
+    name: Assemble illustrated books
+    needs: illustrated
+    if: ${{ !inputs.language && !inputs.chapter }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - name: Install PDF assembly dependencies
+        run: make install INSTALL_PROFILE=docs
+      - name: Download all chapter parts
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          path: build/book-parts
+          pattern: parts-*
+          merge-multiple: true
+      - name: Assemble and verify both illustrated books
+        run: |
+          make illustrated BOOK_PARTS=build/book-parts LANG_CODE=cs
+          make illustrated BOOK_PARTS=build/book-parts LANG_CODE=en
+      - name: Upload the Czech illustrated book
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: book-cs-illustrated
+          path: build/illustrated/cs/book.pdf
+          if-no-files-found: error
+          retention-days: 1
+      - name: Upload the English illustrated book
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: book-en-illustrated
+          path: build/illustrated/en/book.pdf
+          if-no-files-found: error
+          retention-days: 1
+
+  docs:
+    name: Build the download site
+    needs: [vector, illustrated, assemble]
+    if: ${{ !inputs.language && !inputs.chapter }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - name: Install site dependencies
+        run: make install INSTALL_PROFILE=docs
+      - name: Download the books and chapters from this run
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          path: build/artifacts
+          pattern: "{book-*-vector,book-*-illustrated,chapter-*-illustrated}"
+          merge-multiple: false
+      - name: Build the site from the verified PDFs
+        run: make docs ARTIFACTS=build/artifacts
+      - name: Upload the GitHub Pages artifact
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: build/site
+
+  deploy:
+    name: Publish to GitHub Pages
+    needs: docs
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0

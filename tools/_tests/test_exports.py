@@ -138,3 +138,18 @@ def test_chapter_navigation(tmp_path: Path, fault: str | None) -> None:
             build.validate_chapter(path, {"example": ("Lab", 3)})
     else:
         build.validate_chapter(path, {"example": ("Lab", 3)})
+
+
+def test_book_parts_require_localized_lab_order(tmp_path: Path):
+    section_path = tmp_path / "vehicles-en.pdf"
+    with pymupdf.open() as section:
+        for _ in range(5):
+            section.new_page()
+        section.set_toc([[1, "Vehicles", 1], [2, "Car", 3], [3, "Assembly", 4], [2, "Bus", 5]])
+        section.save(section_path)
+    with pymupdf.open(section_path) as section:
+        assert build.part_bookmarks(section, "Vehicles", ["Car", "Bus"])[2] == [3, "Assembly", 4]
+        with pytest.raises(ValueError, match="vehicles-en"):
+            build.part_bookmarks(section, "Vehicles", ["Bus", "Car"])
+        with pytest.raises(ValueError, match="vehicles-en"):
+            build.part_bookmarks(section, "Vozidla", ["Car", "Bus"])

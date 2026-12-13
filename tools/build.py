@@ -186,6 +186,8 @@ def render_views(source: Path, *, preview: bool = False) -> Path:
             )
         ):
             return target
+    if os.environ.get("REUSE_RENDERS") == "1":
+        raise SystemExit(f"Missing or invalid render for {source.name}. Build the first language again.")
     build_model(source, render=True, preview=preview)
     return target
 
@@ -298,6 +300,8 @@ def catalogue() -> tuple[dict[str, Path], dict[str, Path]]:
     chapters = {p.parent.name: p for p in CHAPTERS.glob("*/chapter.yaml")}
     reserved = {
         "install",
+        "docs",
+        "docs-serve",
         "lint",
         "test",
         "cs",
@@ -334,6 +338,15 @@ def ordered_chapters(chapters: dict[str, Path], name: str | None = None) -> list
     return selected
 
 
+def part_bookmarks(section: pymupdf.Document, title: str, labs: list[str]) -> list[list]:
+    """Reject standalone exports, wrong translations and reordered chapters before merging."""
+    toc = section.get_toc()
+    headings = [(level, name) for level, name, _ in toc if level <= 2]
+    if headings != [(1, title), *((2, lab) for lab in labs)] or toc[0][2] != 1:
+        raise ValueError(f"{section.name}: unexpected chapter or lab bookmarks")
+    return toc
+
+
 def build(scope: str, name: str | None, language: str, work: Path, illustrated: bool) -> None:
     """Follow explicit chapter order and reuse a lab PDF when several chapters reference it."""
     labs, chapters = catalogue()
@@ -353,11 +366,16 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
     if scope == "chapter" and name not in chapters:
         raise SystemExit(f"Unknown chapter: {name}. Run make list.")
 
+    parts = Path(os.environ["BOOK_PARTS"]) if os.environ.get("BOOK_PARTS") else None
+    if parts and (not illustrated or scope not in {"chapter", "illustrated"}):
+        raise SystemExit("BOOK_PARTS requires an illustrated chapter or book-only build.")
     selected = ordered_chapters(chapters, name)
     chapter_covers = {slug: cover_labs(ch["labs"], ch.get("cover", [])) for slug, ch in selected}
     book_cover = []
-    if scope != "chapter":
-        ordered = dict.fromkeys(ref for _, chapter in selected for ref in chapter["labs"])
+    if scope != "chapter" or parts:
+        # A book cover can feature a lab that is absent from the chapter collage.
+        all_chapters = ordered_chapters(chapters) if scope == "chapter" else selected
+        ordered = dict.fromkeys(ref for _, chapter in all_chapters for ref in chapter["labs"])
         book_cover = cover_labs(ordered, project.get("cover", []))
     # A lab may appear in several chapters, but its guide is assembled only on first use.
     previews = set(book_cover).union(*chapter_covers.values())
@@ -371,6 +389,20 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
         versions: dict[str, str] = {}
         destinations: dict[str, tuple[str, int]] = {}
         related = []
+
+        def append_section(section, toc, chapter, drawing, chapter_ages):
+            """Rebase local destinations identically for live and previously typeset sections."""
+            offset = len(book)
+            openings = [(title, page + offset) for level, title, page in toc if level == 2]
+            for ref, destination in zip(chapter["labs"], openings, strict=True):
+                destinations.setdefault(ref, destination)
+            if "related_lab" in chapter:
+                # The last reading immediately precedes the first lab. Page indices start at zero.
+                related.append((openings[0][1] - 2, chapter["related_lab"]))
+            book_cards.append((chapter["number"], toc[0][1], offset + 1, drawing, chapter_ages))
+            bookmarks.extend([level, title, page + offset] for level, title, page in toc)
+            book.insert_pdf(section)
+
         for slug, chapter in selected:
             refs = chapter["labs"]
             if not isinstance(refs, list) or not refs or len(set(refs)) != len(refs):
@@ -386,17 +418,22 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
                     except ValueError as error:
                         raise SystemExit(f"Invalid metadata in {ref}: {error}") from error
             copy = read(CHAPTERS / slug / f"langs/{language}.yaml")
+            chapter_ages = [ages[r] for r in refs]
+            if parts and scope == "illustrated":
+                # These sections carry all internal links, but no standalone folios or contents.
+                with pymupdf.open(parts / f"{slug}-{language}.pdf") as section:
+                    titles = [read(labs[ref] / f"langs/{language}.yaml")["title"] for ref in refs]
+                    toc = part_bookmarks(section, copy["title"], titles)
+                    append_section(section, toc, chapter, parts / f"{slug}.svg", chapter_ages)
+                continue
             with pymupdf.open() as section:
                 front = section.new_page(width=publication.A4[0], height=publication.A4[1])
-                chapter_ages = [ages[r] for r in refs]
                 publication.cover(front, project, labels, chapter_ages, (chapter["number"], copy))
                 section.new_page(width=publication.A4[0], height=publication.A4[1])
                 cases = publication.introduction(section, chapter, copy, labels, project, CHAPTERS / slug / "drawings")
                 local_labs = {}
                 last_pages = {}
                 toc = [[1, copy["title"], 1]]
-                if "related_lab" in chapter:
-                    related.append((len(book) + len(section) - 1, chapter["related_lab"]))
                 for ref in refs:
                     guide_path = render_lab(
                         labs[ref], work, language, labels, project, illustrated, preview=ref in previews
@@ -405,7 +442,6 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
                     offset = len(section)
                     toc.append([2, title, offset + 1])
                     local_labs[ref] = (title, offset + 1)
-                    destinations.setdefault(ref, (title, len(book) + offset + 1))
                     with pymupdf.open(guide_path) as guide:
                         toc.extend([3, name, offset + page] for _, name, page in guide.get_toc()[1:])
                         section.insert_pdf(guide)
@@ -448,11 +484,18 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
                     # insert_pdf reads the cached link list while this page is still referenced.
                     # Reload after adding the link so the book includes the last case as well.
                     section.reload_page(page)
+                if parts:
+                    # Recompress the renders once for both downloads, keeping text and drawings vector.
+                    parts.mkdir(parents=True, exist_ok=True)
+                    section.set_toc(toc)
+                    section.rewrite_images(quality=90)
+                    section.save(parts / f"{slug}-{language}.pdf", garbage=4, deflate=True)
+                    if os.environ.get("REUSE_RENDERS") != "1":
+                        shutil.copyfile(tiles[0][3], parts / f"{slug}.svg")
+                        for ref in set(book_cover).intersection(refs):
+                            shutil.copyfile(MODELS / ref / "preview.png", parts / f"{ref}.png")
                 if scope != "chapter":
-                    book_cards.append((chapter["number"], copy["title"], len(book) + 1, tiles[0][3], chapter_ages))
-                    bookmarks.extend([level, title, page + len(book)] for level, title, page in toc)
-                    # Copy only the chapter body. Local folios and contents belong to its own export.
-                    book.insert_pdf(section)
+                    append_section(section, toc, chapter, tiles[0][3], chapter_ages)
                 if scope != "illustrated":
                     publication.finish(section, toc, project, labels)
                     chapter_pdf = work / f"chapter-{slug}.pdf"
@@ -460,7 +503,12 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
                     validate_chapter(chapter_pdf, local_labs)
         if scope != "chapter":
             publication.cover(book[0], project, labels, list(ages.values()))
-            cover_art(book[0], destinations, book_cover, illustrated, work, book=True)
+            if parts:
+                publication.collage(
+                    book[0], [(parts / f"{ref}.png", *destinations[ref]) for ref in book_cover], book=True
+                )
+            else:
+                cover_art(book[0], destinations, book_cover, illustrated, work, book=True)
             publication.book_map(book[1], book_cards, labels, project)
             for page_index, target in related:
                 if target in destinations:

@@ -128,3 +128,12 @@ def test_cover_selection() -> None:
     assert build.cover_labs(labs, list("gbcad")) == list("gbcad")
     with pytest.raises(ValueError, match="Unknown cover"):
         build.cover_labs(labs, ["x"])
+
+
+def test_second_language_never_starts_blender(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
+    monkeypatch.setenv("REUSE_RENDERS", "1")
+    monkeypatch.setattr(build, "MODELS", tmp_path)
+    with patch.object(build, "build_model", autospec=True) as blender:
+        with pytest.raises(SystemExit, match="rubber-band-car"):
+            build.render_views(build.LABS / "rubber-band-car", preview=True)
+        blender.assert_not_called()
