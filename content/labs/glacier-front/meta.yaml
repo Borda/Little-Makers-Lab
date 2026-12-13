@@ -1,0 +1,12 @@
+model: glacier-front
+views:
+  preview: { position: [4, -18, 50], target: [0, 0, 1], scale: 36, size: [1440, 880] }
+  lab: { position: [0, -19, 50], target: [0, 0, 1], scale: 36, size: [1440, 620] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 cm
+comparison: drawings/trials.svg

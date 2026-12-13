@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="135" viewBox="0 0 500 135">
+  <!-- Plan views use the same scale. Only the right box moves. -->
+  <g fill="#e8c68f" stroke="#875736" stroke-width="2">
+    <rect x="22" y="33" width="48" height="60"/>
+    <rect x="70" y="33" width="48" height="60"/>
+    <rect x="199" y="33" width="48" height="60"/>
+    <rect x="247" y="21" width="48" height="60"/>
+    <rect x="376" y="33" width="48" height="60"/>
+    <rect x="424" y="9" width="48" height="60"/>
+  </g>
+  <path d="M22 63H118M199 63H247M247 51H295M376 63H424M424 39H472" fill="none" stroke="#263f47" stroke-width="8"/>
+  <path d="M22 63H118M199 63H247M247 51H295M376 63H424M424 39H472" fill="none" stroke="#fff3d4" stroke-width="1.7" stroke-dasharray="4 5"/>
+  <path d="M70 33V93M247 21V93M424 9V93" fill="none" stroke="#4b352a" stroke-width="2"/>
+  <path d="M312 56V31M305 38L312 31L319 38M489 56V19M482 26L489 19L496 26" fill="none" stroke="#066e69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#1c62a4">
+    <text x="70" y="125" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">A</text>
+    <text x="247" y="125" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">B</text>
+    <text x="424" y="125" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">C</text>
+  </g>
+</svg>

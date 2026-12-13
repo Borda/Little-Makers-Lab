@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 25 600 270">
+  <title>Layered clay block and three cores in clear tubes</title>
+  <rect data-map="hide" x="4" y="25" width="592" height="270" rx="22" fill="#dbe8eb"/>
+  <path d="M56 207 129 62 550 92 481 280Z" fill="#9ab4ba" opacity=".55"/>
+  <path d="M42 194 125 48 548 83 481 268Z" fill="#fffcf4" stroke="#b7c9c8" stroke-width="2"/>
+  <path d="M121 135 406 155 459 103 173 83Z" fill="#1e74a2"/>
+  <g stroke="#423c38" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M121 135 406 155 406 173 121 153Z" fill="#a95942"/>
+    <path d="M406 155 459 103 459 121 406 173Z" fill="#764234"/>
+    <path d="M121 117 406 137 406 155 121 135Z" fill="#e1ae47"/>
+    <path d="M216 124 311 130 311 149 216 142Z" fill="#4a8f54"/>
+    <path d="M406 137 459 85 459 103 406 155Z" fill="#b7812e"/>
+    <path d="M121 99 406 119 406 137 121 117Z" fill="#288bb9"/>
+    <path d="M406 119 459 67 459 85 406 137Z" fill="#17688e"/>
+    <path d="M121 99 174 47 459 67 406 119Z" fill="#56b2d8"/>
+  </g>
+  <g fill="#205570" stroke="#acdaed" stroke-width="3">
+    <ellipse cx="187" cy="77" rx="15" ry="9"/>
+    <ellipse cx="282" cy="84" rx="15" ry="9"/>
+    <ellipse cx="377" cy="91" rx="15" ry="9"/>
+  </g>
+  <g stroke="#493e3a" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M138 206 150 192 168 204 156 218Z" fill="#a95942"/>
+    <path d="M127 220 138 206 156 218 145 232Z" fill="#e1ae47"/>
+    <path d="M115 234 127 220 145 232 133 246Z" fill="#56b2d8"/>
+    <ellipse cx="124" cy="240" rx="10.8" ry="8" transform="rotate(32 124 240)" fill="#288bb9"/>
+    <path d="M235 213 247 199 265 211 253 225Z" fill="#a95942"/>
+    <path d="M224 227 235 213 253 225 242 239Z" fill="#4a8f54"/>
+    <path d="M212 241 224 227 242 239 230 253Z" fill="#56b2d8"/>
+    <ellipse cx="221" cy="247" rx="10.8" ry="8" transform="rotate(32 221 247)" fill="#288bb9"/>
+    <path d="M332 220 344 206 362 218 350 232Z" fill="#a95942"/>
+    <path d="M321 234 332 220 350 232 339 246Z" fill="#e1ae47"/>
+    <path d="M309 248 321 234 339 246 327 260Z" fill="#56b2d8"/>
+    <ellipse cx="318" cy="254" rx="10.8" ry="8" transform="rotate(32 318 254)" fill="#288bb9"/>
+  </g>
+  <g fill="#e1f4f4" fill-opacity=".29" stroke="#54848c" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M150 192 168 204 111 272 93 260Z"/>
+    <path d="M247 199 265 211 208 279 190 267Z"/>
+    <path d="M344 206 362 218 305 286 287 274Z"/>
+  </g>
+  <g fill="#e5f6f7" fill-opacity=".45" stroke="#61949a" stroke-width="2">
+    <ellipse cx="102" cy="266" rx="11" ry="8" transform="rotate(32 102 266)"/>
+    <ellipse cx="199" cy="273" rx="11" ry="8" transform="rotate(32 199 273)"/>
+    <ellipse cx="296" cy="280" rx="11" ry="8" transform="rotate(32 296 280)"/>
+  </g>
+</svg>

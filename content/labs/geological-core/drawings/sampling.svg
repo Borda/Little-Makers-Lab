@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="112" viewBox="0 0 156 56">
+  <title>Three sampling positions and the direction to press the straw</title>
+  <rect x="2" y="2" width="152" height="52" rx="7" fill="#f3f8fa"/>
+  <g transform="scale(1 .73)">
+    <path d="M17 37 39 21 135 21 113 37Z" fill="#62b8db" stroke="#185979" stroke-linejoin="round"/>
+    <path d="M17 37h96v11H17Z" fill="#248bb7" stroke="#185979" stroke-linejoin="round"/>
+    <path d="M113 37 135 21v11l-22 16Z" fill="#1d729a" stroke="#185979" stroke-linejoin="round"/>
+    <path d="M17 48h96v16H17Z" fill="#b68e64" stroke="#5d4637" stroke-linejoin="round"/>
+    <path d="M113 48 135 32v16l-22 16Z" fill="#936c4e" stroke="#5d4637" stroke-linejoin="round"/>
+    <g stroke="#12394a" stroke-width="1.25" fill="#f6fbfd">
+      <ellipse cx="41" cy="29" rx="5" ry="3"/>
+      <ellipse cx="73" cy="29" rx="5" ry="3"/>
+      <ellipse cx="105" cy="29" rx="5" ry="3"/>
+    </g>
+    <path d="M69 8h8v18c0 3-8 3-8 0Z" fill="#c1e8e7" stroke="#255960" stroke-width="1.25"/>
+    <ellipse cx="73" cy="8" rx="4" ry="2.2" fill="#578286" stroke="#255960" stroke-width="1"/>
+    <path d="M84 9v14m-3-4 3 4 3-4" fill="none" stroke="#095681" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M41 32v18m32-18v18m32-18v18" fill="none" stroke="#133d4b" stroke-width="1" stroke-dasharray="2 2"/>
+  </g>
+  <g fill="#2b241f">
+    <text x="41" y="44" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="10" font-weight="700">A</text>
+    <text x="73" y="44" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="10" font-weight="700">B</text>
+    <text x="105" y="44" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="10" font-weight="700">C</text>
+  </g>
+</svg>

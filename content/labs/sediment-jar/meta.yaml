@@ -1,0 +1,12 @@
+model: sediment-jar
+views:
+  preview: { position: [8, -54, 18], target: [0, 0, 4.8], scale: 21, size: [1440, 880] }
+  lab: { position: [5, -56, 14], target: [0, 0, 4.8], scale: 22.5, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 250 ml
+comparison: drawings/settling.svg

@@ -1,0 +1,12 @@
+model: geological-core
+views:
+  preview: { position: [7, -27, 16], target: [0.2, -2.2, 0.5], scale: 17.5, size: [1440, 880] }
+  lab: { position: [4, -26, 14], target: [0, -2.2, 0.62], scale: 18.5, size: [1440, 620] }
+minutes: 25
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 9 × 3 cm
+comparison: drawings/sampling.svg

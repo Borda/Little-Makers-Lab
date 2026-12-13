@@ -1,0 +1,22 @@
+# 🍂 Erosion on a slope
+
+How much soil moves when rain hits a bare, partly covered or covered slope? Compare the visible deposits in three white trays. The river model asks where a channel loses sand at a bend. This activity isolates the effect of leaf cover on rainfall-driven erosion.
+
+## 🧪 Family trial
+
+Use a level indoor table. Divide clean, damp bagged topsoil without added fertiliser into three equal portions from the same bag. Build the three slopes with the same width, length, heights and packing. Lay a single overlapping layer of clean fallen leaves over the lower half of B and all of C. Hold the same small sieve just above each slope and sweep it down the slope at the same pace while the adult pours an equal dose through it. Observe each basin one minute after its pour. The three deposit categories describe visible deposits. Soil still suspended in cloudy water and soil trapped by leaves can change the ranking, and a dry basin is a result worth recording.
+
+For the upper-half challenge, build fresh slopes with the same starting moisture and repeat B with the same amount of cover moved uphill. Stop and dry spills, empty the trays afterwards, keep soil out of the drain and wash hands. Allow about 25 minutes for ages 7–12. Estimated material cost is under CZK 30 using a small portion of bagged topsoil and collected leaves. Borrow the trays, ruler, measuring cup and sieve. Purchase prices and family timings are unverified.
+
+## 📐 Geometry
+
+The [model](scripts/soil_erosion.py) measured three identical 10 × 12 cm soil wedges descending from 4 to 2 cm above the tray floor. Each wedge holds 360 cm³ of soil. The 10 × 8 cm basin could hold the entire 120 ml dose at a depth of 1.5 cm, below the 2 cm toe. Leaf positions cover 0, 6 and 12 cm along the slope. Rainfall, visible sediment, print and family trials remain unverified.
+
+## 💡 Sources
+
+- USDA Natural Resources Conservation Service explains how leaf litter shields soil from raindrop impact and movement. [Soil health on forestland](https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-on-forestland)
+- CDC guidance informs the use of clean bagged soil and handwashing. Early Learning Victoria informs the adult's tabletop water role and emptying trays after use. [soilSHOP guide](https://stacks.cdc.gov/view/cdc/111387/cdc_111387_DS1.pdf#page=15), [Water safety policy](https://www.earlylearning.vic.gov.au/water-safety-policy)
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Erosion on a slope* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -1,0 +1,43 @@
+title: Silnice na zlomu
+question: 🔮 Odhadni – O kolik se minou konce silnice, když krabička popojede?
+materials:
+  - item: 📦 2 stejné krabičky
+    detail: rovné boky, délka aspoň 8 cm
+tools:
+  - item: 📏 Pravítko
+  - item: 🖊️ Fix na kreslení
+steps:
+  - Na stole přilož krabičky dlouhými boky k sobě a srovnej jejich konce.
+  - Přes spoj narýsuj silnici kolmo k okrajům. Uprostřed vyznač osu.
+  - Levou krabičku nech stát. Pravou suň podél ní o 0, 2 a 4 cm od startu.
+  - ✅ Kolik cm dělí konce osy podél spoje? Zapiš každý výsledek.
+rows: [Pokus, Můj tip (cm), Odsazení (cm)]
+variants: [A · 0 cm, B · 2 cm, C · 4 cm]
+reason: Na posuvném zlomu se kusy zemské kůry míjejí. Silnice přes zlom se může posunout stejně jako ta tvoje.
+help: Pomozte s prvním měřením. Pokud se krabička naklání, vraťte ji na stůl a srovnejte boky.
+challenges:
+  - Vrať silnici zpět do jedné čáry.
+  - Jak se liší odsazení v B a C?
+  - Posuň levou krabičku opačně. Co se změní?
+how: 🛠️ Nakresli silnici
+why: 💡 Pochop zlom
+test: 🧪 Změř odsazení
+improve: 🚀 Změň směr
+gap: Tři polohy
+construction:
+  - [
+      "Přisuň krabičky",
+      "Polož dvě stejné krabičky naplocho na stůl. Dlouhé boky přisuň k sobě. Přejeď prstem přes spoj. Jsou víčka stejně vysoko a bližší konce v jedné řadě?",
+    ]
+  - [
+      "Narýsuj první okraj",
+      "Polož pravítko přes obě víčka kousek od středu. Změř, jestli je na obou koncích stejně daleko od bližšího kraje. Podél pravítka veď fix přes spoj.",
+    ]
+  - [
+      "Přidej druhý okraj",
+      "Od první čáry odměř na obou koncích 1 cm k sobě. Udělej dvě tečky. Spoj je podle pravítka přes obě krabičky. Je silnice všude stejně široká?",
+    ]
+  - [
+      "Spoj obě poloviny",
+      "Uprostřed mezi okraji narýsuj osu silnice. U spoje musí její konce mířit přesně na sebe. Tohle je start. Po každé jízdě sem pravou krabičku vrať.",
+    ]

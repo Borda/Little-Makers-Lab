@@ -1,0 +1,12 @@
+model: cave-collapse
+views:
+  preview: { position: [11, -51, 37], target: [0, -2, 2.5], scale: 36, size: [1440, 880] }
+  lab: { position: [8, -52, 33], target: [0, -2, 2.5], scale: 38, size: [1440, 670] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 cm
+comparison: drawings/roof.svg

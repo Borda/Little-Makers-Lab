@@ -1,0 +1,44 @@
+title: Dva lávové proudy
+question: 🔮 Odhadni – Který proud poteče dál?
+materials:
+  - item: 🥄 Po 3 lžičkách tekutého medu a kečupu
+  - item: 🟨 Páska na značky
+tools:
+  - item: 🍽️ Plech a hladké prkénko (asi 30 × 20 cm)
+  - item: 📚 Kniha silná asi 5 cm a 2 stejné lžičky
+  - item: 📏 Pravítko a ⏳ stopky
+steps:
+  - Dej prkénko do plechu. Na okraji označ start 3 cm od konce a vesnici o 10 cm dál.
+  - Na start dej vedle sebe po lžičce medu a kečupu, obojí pokojové teploty.
+  - 🧑 Podlož start knihou. Po 30 s změř od startu vzdálenost k čelu obou proudů.
+  - ✅ Zapiš délky v cm. Zasáhl proud vesnici? Omyj a osuš prkénko. Zkus ještě dvakrát a střídej strany.
+rows: [Pokus, Med (cm), Kečup (cm)]
+variants: [První, Druhý, Třetí]
+reason: Tekutější láva může na stejném svahu za stejný čas urazit delší cestu. Skutečná láva přitom chladne a tuhne.
+help: Na stole zajistěte svah. Nic neohřívejte. Rozlití hned utřete.
+challenges:
+  - Ukaž čelo každého proudu.
+  - O kolik cm byl delší proud v druhém pokusu?
+  - Posuň vesnici. Tipni, co k ní doteče, a ověř to.
+how: 🛠️ Připrav studené proudy
+why: 💡 Pochop pohyb lávy
+test: 🧪 Změř čelo proudu
+improve: 🚀 Vylepši mapu
+gap: Od startu k vesnici
+construction:
+  - [
+      "Nech místo pro knihu",
+      "Na rovný stůl dej plech. Polož do něj prkénko asi 30 × 20 cm delší stranou k sobě. Vlevo nech místo pro knihu silnou asi 5 cm. Prkénko zatím leží naplocho.",
+    ]
+  - [
+      "Vyznač start a vesnici",
+      "Od levého konce odměř na obou dlouhých okrajích 3 cm a nalep malé značky startu. O 10 cm dál vpravo vyznač vesnici. Mezi okraji nech volnou cestu.",
+    ]
+  - [
+      "Připrav dva proudy",
+      "Na rovné prkénko dej proti značkám startu jednu lžičku kečupu a jednu medu. Nech mezi nimi mezeru. Použij stejné lžičky a suroviny pokojové teploty.",
+    ]
+  - [
+      "Zvedni start",
+      "🧑 S dospělým zvedni levý konec. Dospělý pod něj zasune knihu asi 4 cm a přidrží svah. Pravý konec zůstane na plechu. Při zvednutí spusť stopky na 30 s.",
+    ]

@@ -1,0 +1,13 @@
+# 🐚 Fossils in cliffs
+
+Compare two drawings of rock layers indoors at a table. Use colour for the first guess, then hold the drawings fixed while switching to the fossil shapes as evidence. Three left bands pair in order with right bands 2, 3 and 4. Every fossil-based pair differs in colour. The top right band has no fossil marker, so the activity leaves it unpaired.
+
+## 🔎 Evidence and limits
+
+- An index fossil identifies a species with a short time range and a wide geographic distribution. Fossils can correlate layers of similar age where the rock type differs. The spiral, ribbed shell and leaf are invented markers for distinct species. Their broad shapes alone would be insufficient to identify actual index fossils. An empty band in this exercise gives no fossil evidence for its age. [Geologic Time, South Carolina Department of Natural Resources](https://www.dnr.sc.gov/geology/pdfs/education/Geologic%20Time.pdf) · [North American Stratigraphic Code, Article 49](https://ngmdb.usgs.gov/Info/NACSN/)
+- The static model verified 8 cm wide bands on a landscape A4 sheet, a 6 cm drawing gap and three fossil pairs in the same order. Every label and fossil mark fits within its band. The two columns each span 9 cm, with differently sized bands and a separate marker-free cap on the right. Physical and child trials are pending.
+- Estimated materials cost is CZK 0–10 for a reused sheet or a new sheet and pencil wear. Borrow ordinary pencils and three coloured pencils. An adult can help with copying while the child does the matching.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Fossils in cliffs* with Czech and English instructions, printable illustrations and a 3D assembly model.

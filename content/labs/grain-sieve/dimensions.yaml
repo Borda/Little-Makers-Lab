@@ -1,0 +1,11 @@
+# Centimetres. Particle dimensions are illustrative working examples.
+tray: [33, 23]
+screens:
+  - { center: [-7, 2.5], radius: 5.7, opening: 1, wire: 0.10 }
+  - { center: [6.8, 2.5], radius: 4.65, opening: 0.4, wire: 0.065 }
+bowls: [[-9.5, -7.2], [0, -7.2], [9.5, -7.2]]
+bowl_radius: 3.4
+samples:
+  - { kind: pebble, count: 6, sizes: [1.75, 1.49, 1.33] }
+  - { kind: bean, count: 5, sizes: [0.92, 0.68, 0.51] }
+  - { kind: rice, count: 4, sizes: [0.62, 0.24, 0.19] }

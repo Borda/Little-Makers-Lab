@@ -1,0 +1,12 @@
+model: drifting-continents
+views:
+  preview: { position: [1, -8, 24], target: [0, 0, 0], scale: 13.5, size: [1440, 880] }
+  lab: { position: [0, -7, 24], target: [0, 0, 0], scale: 12.7, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: ""
+comparison: drawings/compare.svg

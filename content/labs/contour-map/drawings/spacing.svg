@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="130" viewBox="0 0 500 130">
+  <!-- Map lines are shown at 8 units per centimetre. The three pairs are named from the outside inward. -->
+  <g fill="none" stroke="#835035" stroke-width="3">
+    <rect x="24" y="9" width="112" height="112"/>
+    <rect x="40" y="21" width="88" height="88"/>
+    <rect x="56" y="33" width="64" height="64"/>
+    <rect x="72" y="45" width="40" height="40"/>
+  </g>
+  <path d="M29 77L166 91M45 61L166 65M61 45L166 39" fill="none" stroke="#066e69" stroke-width="2"/>
+  <g fill="#066e69">
+    <circle cx="32" cy="77" r="3"/>
+    <circle cx="48" cy="61" r="3"/>
+    <circle cx="64" cy="45" r="3"/>
+    <text x="181" y="101" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">A</text>
+    <text x="181" y="75" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">B</text>
+    <text x="181" y="49" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">C</text>
+  </g>
+  <!-- Starting at the largest outline, the four marks register the lower-right corners. -->
+  <path d="M397 103H375V78H353V53H331V28" fill="none" stroke="#1c62a4" stroke-width="3"/>
+  <g fill="#1c62a4">
+    <circle cx="397" cy="103" r="5"/>
+    <circle cx="375" cy="78" r="5"/>
+    <circle cx="353" cy="53" r="5"/>
+    <circle cx="331" cy="28" r="5"/>
+    <text x="418" y="125" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">1 cm</text>
+    <text x="407" y="65" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">1,5 cm</text>
+  </g>
+</svg>

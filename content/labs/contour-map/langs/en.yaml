@@ -1,0 +1,29 @@
+title: Cardboard contour map
+question: 🔮 Predict – On which side of the hill will the map lines be closest?
+materials:
+  - item: 📦 Cardboard of equal thickness
+    detail: enough for 4 squares
+  - item: 📄 Graph paper
+    detail: at least 16 × 16 cm
+tools:
+  - item: 📏 Ruler
+  - item: ✏️ Pencil
+  - item: ✂️ Scissors for an adult
+steps:
+  - 🧑 Draw squares with sides of 14, 11, 8 and 5 cm. Ask an adult to cut them out.
+  - Stack them from largest to smallest. Leave a 1 cm step on the right and a 1.5 cm step at the front.
+  - Mark the bottom right corners on paper. From the largest, move 1 cm left and 1.5 cm up each time.
+  - Trace from the marks. ✅ Measure gaps A, B and C on the left and right.
+rows: [Line pair, Left (cm), Right (cm)]
+variants: [A, B, C]
+reason: Contours join places at the same height. Closer lines mark a steeper slope.
+help: Cut the cardboard. Line the layers up again on a flat table if they shift.
+challenges:
+  - Point to the highest layer on the map.
+  - How much wider is the step on the left?
+  - Centre the layers and redraw the map.
+how: 🛠️ Stack the hill
+why: 💡 Understand the map
+test: 🧪 Compare the gaps
+improve: 🚀 Change the slope
+gap: Gaps between lines

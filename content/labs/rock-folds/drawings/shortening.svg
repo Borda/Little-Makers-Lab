@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="125" viewBox="0 0 500 125">
+  <title>End spacing from the side, with the highest point of the yellow strip marked</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#153449" stroke-width="2">
+      <path d="M5 78H160M175 78H330M341 78H495"/>
+    </g>
+    <g stroke-width="6">
+      <path stroke="#42589F" d="M17 74H149 M198 74C220 74 226 41 253 41S286 74 308 74 M374 74C390 74 399 28 418 28S446 74 462 74"/>
+      <path stroke="#FFDC45" d="M17 68H149 M198 68C220 68 226 35 253 35S286 68 308 68 M374 68C390 68 399 22 418 22S446 68 462 68"/>
+      <path stroke="#D95436" d="M17 62H149 M198 62C220 62 226 29 253 29S286 62 308 62 M374 62C390 62 399 16 418 16S446 62 462 62"/>
+    </g>
+    <g stroke="#066E69" stroke-width="4">
+      <path d="M165 65H189M180 57L189 65L180 73M337 65H317M325 57L317 65L325 73"/>
+      <path d="M346 65H365M357 57L365 65L357 73M483 65H469M477 57L469 65L477 73"/>
+    </g>
+    <path stroke="#153449" stroke-width="2.5" stroke-dasharray="4 5" d="M418 19H492"/>
+    <path stroke="#153449" stroke-width="3" d="M492 20V77 M487 26L492 20L497 26 M487 71L492 77L497 71"/>
+  </g>
+  <g fill="#1C62A4" text-anchor="middle">
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="83" y="113">12 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="253" y="113">10 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="418" y="113">8 cm</text>
+  </g>
+</svg>

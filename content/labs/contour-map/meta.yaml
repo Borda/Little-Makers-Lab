@@ -1,0 +1,12 @@
+model: contour-map
+views:
+  preview: { position: [0, -28, 62], target: [0, 0, 0.4], scale: 38, size: [1440, 880] }
+  lab: { position: [0, -22, 65], target: [0, 0, 0.4], scale: 39, size: [1440, 760] }
+minutes: 35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B · C
+comparison: drawings/spacing.svg

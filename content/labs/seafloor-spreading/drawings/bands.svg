@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="125" viewBox="0 0 500 125">
+  <!-- Symmetric plans show one, two or three exposed bands per strip. -->
+  <g fill="#e1eff5" stroke="#80adbc" stroke-width="2">
+    <rect x="7" y="28" width="150" height="52" rx="4"/>
+    <rect x="175" y="28" width="150" height="52" rx="4"/>
+    <rect x="343" y="28" width="150" height="52" rx="4"/>
+  </g>
+  <path d="M82 31V77M250 31V77M418 31V77" stroke="#1b4c69" stroke-width="5"/>
+  <path d="M400 39H415V69H400ZM421 39H436V69H421Z" fill="#baa4dc" stroke="#6b5690" stroke-width="1.5"/>
+  <path d="M232 39H247V69H232ZM253 39H268V69H253ZM385 39H400V69H385ZM436 39H451V69H436Z" fill="#ed9678" stroke="#a15448" stroke-width="1.5"/>
+  <path d="M64 39H79V69H64ZM85 39H100V69H85ZM217 39H232V69H217ZM268 39H283V69H268ZM370 39H385V69H370ZM451 39H466V69H451Z" fill="#f4c968" stroke="#946c34" stroke-width="1.5"/>
+  <path d="M72 17H42M50 11L42 17L50 23M92 17H122M114 11L122 17L114 23M240 17H210M218 11L210 17L218 23M260 17H290M282 11L290 17L282 23M408 17H378M386 11L378 17L386 23M428 17H458M450 11L458 17L450 23" fill="none" stroke="#066e69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#1c62a4">
+    <text x="82" y="113" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">A</text>
+    <text x="250" y="113" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">B</text>
+    <text x="418" y="113" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">C</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+# Centimetres. X is the shake direction; the paper is drawn towards negative Y.
+board: [32, 24, 0.7]
+box: [20, 14, 17]
+box_center_y: 4.5
+wall: 0.24
+marker_y: -1.1
+marker_length: 12.5
+marker_radius: 0.52
+nib_length: 0.45
+nib_radius: 0.28
+weight_radius: 1.15
+strip: [5, 20, 0.025]
+strip_center_y: 1
+guide_length: 8
+guide_gap: 5.3
+pull: 10
+shake_amplitudes: [0, 0.5, 1]

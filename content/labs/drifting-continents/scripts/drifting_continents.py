@@ -1,0 +1,129 @@
+"""Check three arrangements of paper cutouts of two continents.
+
+Purpose: Illustrate the mainland outlines and check the coast-to-coast gaps.
+Scope: Measure a simplified flat model in centimetres from out/geometry.json.
+Usage: Run make model drifting-continents from the repository root.
+Outputs: Add the paper cutouts and the marked coastline points to the Blender scene.
+Failure: Raise if a fit overlaps or the expected count of nearby marks changes.
+Used by: The drifting-continents lab and print opening.
+"""
+
+from math import dist, isclose, radians
+
+import bpy
+from studio import box, dimensions, light, material
+
+
+def _piece(name: str, coast: list, thickness: float, colour: bpy.types.Material) -> bpy.types.Object:
+    """Give the traced coast a flat surface and a visible paper edge."""
+    count = len(coast)
+    vertices = [(x, y, z) for z in (0, thickness) for x, y in coast]
+    faces = [tuple(range(count)), tuple(range(2 * count - 1, count - 1, -1))]
+    for i in range(count):
+        j = (i + 1) % count
+        faces.append((j, i, count + i, count + j))
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(vertices, [], faces)
+    mesh.update()
+    paper = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(paper)
+    mesh.materials.append(colour)
+    return paper
+
+
+def _coast(piece: bpy.types.Object) -> list[tuple[float, float]]:
+    """Read the ocean-facing outline vertices from the assembled object."""
+    bpy.context.view_layer.update()
+    evaluated = piece.evaluated_get(bpy.context.evaluated_depsgraph_get())
+    return [
+        (v.x, v.y)
+        for v in (
+            evaluated.matrix_world @ point.co for point in evaluated.data.vertices[: len(evaluated.data.vertices) // 2]
+        )
+    ]
+
+
+def _crossings(coast: list[tuple[float, float]], y: float) -> list[float]:
+    """Return horizontal slice intersections, including endpoints at the slice."""
+    points: list[float] = []
+    for (x0, y0), (x1, y1) in zip(coast, coast[1:] + coast[:1]):
+        if min(y0, y1) <= y <= max(y0, y1):
+            if y0 == y1:
+                points.extend((x0, x1))
+            else:
+                points.append(x0 + (x1 - x0) * (y - y0) / (y1 - y0))
+    return points
+
+
+def _clearance(west: list[tuple[float, float]], east: list[tuple[float, float]]) -> float:
+    """Find the smallest west-to-east clearance between the two polygon outlines."""
+    # Slice at every vertex height from either piece. Between these heights
+    # the outer edges are linear, so a smaller gap cannot occur inside a band.
+    clearances = []
+    for y in {y for _, y in west + east}:
+        left, right = _crossings(west, y), _crossings(east, y)
+        if left and right:
+            clearances.append(min(right) - max(left))
+    return min(clearances)
+
+
+def _check_trials(america: bpy.types.Object, africa: bpy.types.Object, d: dict) -> None:
+    """Verify no overlap and three coastal gaps in every trial."""
+    east = _coast(africa)
+    for name, angle, extra, expected in (
+        ("apart", 0, d["open_extra_gap"], 0),
+        ("slid", 0, 0, 0),
+        ("turned", d["turn_degrees"], 0, 2),
+    ):
+        america.location = (0, d["trial_y"], 0)
+        america.rotation_euler.z = radians(angle)
+        initial = _coast(america)
+        required = d["coast_clearance"] + extra
+        america.location.x = _clearance(initial, east) - required
+        west = _coast(america)
+        clearance = _clearance(west, east)
+        gaps = [dist(west[i], east[j]) for i, j in zip(d["america"]["markers"], d["africa"]["markers"])]
+        if not isclose(clearance, required, abs_tol=0.00001) or sum(gap <= d["near_gap"] for gap in gaps) != expected:
+            raise ValueError(f"{name}: wrong coastline clearance or marker gaps: {clearance:g}, {gaps}")
+        print(f"{name}: minimum shoreline gap {clearance:g} cm; mark gaps {[round(gap, 3) for gap in gaps]} cm")
+
+
+def _ink_marks(coast: list, indices: list, side: int, thickness: float, ink: bpy.types.Material) -> None:
+    """Mark each measurement endpoint on the coast with a dot and a numeral."""
+    for number, index in enumerate(indices, start=1):
+        x, y = coast[index]
+        z = thickness + 0.006
+        bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.050, depth=0.012, location=(x, y, z))
+        bpy.context.object.name = f"Coast dot {number}"
+        bpy.context.object.data.materials.append(ink)
+        label = bpy.data.curves.new(f"Coast label {number}", "FONT")
+        label.body = str(number)
+        label.size = 0.37
+        label.align_x = "CENTER"
+        label.align_y = "CENTER"
+        label.materials.append(ink)
+        obj = bpy.data.objects.new(label.name, label)
+        bpy.context.collection.objects.link(obj)
+        inset_y = {(-1, 1): -0.13, (1, 3): 0.16}.get((side, number), 0)
+        obj.location = (x + side * 0.34, y + inset_y, z)
+
+
+def assemble() -> None:
+    """Check all three positions and show the two separated paper cutouts."""
+    d = dimensions()
+    thickness = d["paper_thickness"]
+    gold = material("Apricot paper", (0.85, 0.31, 0.066), (22, 23, 5), 0.009)
+    green = material("Lime paper", (0.34, 0.60, 0.15), (22, 23, 5), 0.009)
+    ink = material("Graphite marks", (0.016, 0.021, 0.019), (14, 14, 8), 0.001)
+    america = _piece("South America", d["america"]["coast"], thickness, gold)
+    africa = _piece("Africa", d["africa"]["coast"], thickness, green)
+    _check_trials(america, africa, d)
+    america.rotation_euler.z = 0
+    america.location = (-d["opening_spread"], 0, 0)
+    africa.location = (d["opening_spread"], 0, 0)
+    _ink_marks(_coast(america), d["america"]["markers"], -1, thickness, ink)
+    _ink_marks(_coast(africa), d["africa"]["markers"], 1, thickness, ink)
+    table = material("Ocean blue tabletop", (0.09, 0.25, 0.40), (12, 12, 8), 0.018)
+    box("Table", (0, 0, -0.5), (70, 60, 1), table, 0.12)
+    light((-8, -4, 13), (0, 0, 0), 1800, 11)
+    light((8, 6, 9), (0, 0, 0), 620, 12)

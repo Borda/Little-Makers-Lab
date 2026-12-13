@@ -1,0 +1,28 @@
+title: Duna v závětří
+question: 🔮 Odhadni – Zůstane za překážkou víc, nebo míň papírků?
+materials:
+  - item: 📄 20 papírků
+    detail: asi 5 × 5 mm
+  - item: 🟨 Páska a 📦 karton 15 × 15 cm
+tools:
+  - item: 🧱 Hranolek asi 5 cm široký a 2 cm vysoký
+  - item: 🍽️ Tác asi 40 × 25 cm
+  - item: 📏 Pravítko a ✂️ nůžky
+steps:
+  - Nastříhej papírky a seřaď je na tácu. O 10 cm dál vyznač páskou čtverec 5 × 5 cm.
+  - Mávni kartonem 5× k řadě z 10 cm. Spočítej papírky ve čtverci.
+  - ✅ Vrať papírky do řady. Těsně před čtverec dej hranolek a zkus totéž.
+  - Zapiš oba počty. Zkus další dvě dvojice. Směr, místo a sílu mávnutí zachovej.
+rows: [Pokus, Bez hranolku, S hranolkem]
+variants: ["1.", "2.", "3."]
+reason: Vítr přenáší zrna. Kde zeslábne, může se písek ukládat, třeba u překážky.
+help: Zkuste mávnout bez průvanu tak, aby se papírky pohnuly. Při úletu zastavte a ukliďte je.
+challenges:
+  - Ukaž místo, kde papírky přistály.
+  - Kdy se jich ve čtverci sešlo nejvíc?
+  - Zkus nižší překážku. Změní se počet za ní?
+how: 🛠️ Připrav papírová zrna
+why: 💡 Pochop závětří
+test: 🧪 Porovnej závětří
+improve: 🚀 Vylepši model duny
+gap: Vzdálenost řady od čtverce
