@@ -2,6 +2,12 @@
 
 # 🧪 Little Makers Lab
 
+**Česky** · [Kniha a kapitoly zdarma](https://borda.github.io/Little-Makers-Lab/) · [Most z jednoho listu na 20 minut](https://borda.github.io/Little-Makers-Lab/labs/paper-bridge/) · [Podělte se o zkušenost](https://borda.github.io/Little-Makers-Lab/community/)
+
+**English** · [Free book and chapters](https://borda.github.io/Little-Makers-Lab/en/) · [Try a one-sheet bridge in 20 minutes](https://borda.github.io/Little-Makers-Lab/en/labs/paper-bridge/) · [Share your experience](https://borda.github.io/Little-Makers-Lab/en/community/)
+
+[Find an activity](https://borda.github.io/Little-Makers-Lab/en/labs/) by chapter, age, time, difficulty or supplies. The catalogue includes tips for families, teachers, clubs and home educators.
+
 A family workshop book for children who want to build and test their own ideas. Adults lend a hand with specific tasks. Predict what will happen, build something from everyday materials, then measure the result indoors or outside. Read the [field, water and fire guidance](content/guide/langs/en.md) before choosing a site. The [Czech outline](content/langs/outline.cs.md) and its [English translation](OUTLINE.md) contain 435 ideas across 20 chapters. Run `make list` to see the available guides. The expanded selection has 402 projects, with 20 in each of the first 19 chapters and 22 in Outdoor survival skills. The other 33 ideas remain available for future editions. The 402 activities include 222 cards with a large illustrated assembly page, 172 compact cards, one bridge card with an extra challenge and seven longer construction guides. The chapters also include 108 illustrated readings.
 
 > [!NOTE]
@@ -52,6 +58,12 @@ What would you show a friend? Let them predict where the snow will go or which w
 ### Family trials
 
 Use the latest PDF and follow the trial notes for the [car](content/labs/rubber-band-car/README.md#-first-family-trial) or [bridge](content/labs/paper-bridge/README.md#-family-trial). Record the trial date, guide revision, elapsed time and any step that needed more explanation. Compare predictions with measurements and change one thing at a time. Advance verification only when the evidence supports it. Estimate difficulty separately.
+
+## 🤝 Help improve a guide
+
+Adults can [ask questions and exchange ideas](https://github.com/Borda/Little-Makers-Lab/discussions) or [report a confusing step or request a feature](https://github.com/Borda/Little-Makers-Lab/issues/new/choose) in Czech or English. A single observation helps. Which fold was hard to follow? What changed when you tried it again? GitHub posts are public. Leave out names, photos, schools and other identifying details about children.
+
+See [support](SUPPORT.md), [community standards](CODE_OF_CONDUCT.md), [security reporting](SECURITY.md) and [how to contribute](CONTRIBUTING.md) for examples, translation and credit. The [sharing guide](docs/outreach.md) includes Czech and English invitations for families, teachers and clubs.
 
 ## 🖨️ Build a PDF
 
@@ -192,6 +204,8 @@ For a focused run, open **Actions → Build book → Run workflow**. Enter a lan
 
 The [MkDocs site](mkdocs.yml) serves Czech at the root and English at `/en/`. Edit the short introductions and interface text in [docs/pages](docs/pages/) and the shared layout in [docs/theme](docs/theme/). The [site builder](tools/website.py) reads the book palette, translated chapter titles and questions, then generates a cover, chapter map and first experiment preview for every chapter. Full workflow builds publish both languages, with a choice of illustrated or vector books and separate illustrated chapter PDFs. A local preview also works with just the vector books and Czech chapters. In that case English previews open the corresponding pages of the English book.
 
+The [lab finder](https://borda.github.io/Little-Makers-Lab/en/labs/) works from the same age, duration and supply fields as the book. [Discovery hooks](tools/discovery.py) generate chapter and guide pages, [catalogue filters](docs/langs/), translated URLs, search metadata, linked breadcrumbs and social previews. Update both language files together. The quick and lesson shortcuts set the maximum time to 20 or 45 minutes. Themed links select a collection in the same catalogue. Shared links retain dropdown selections and omit free-text searches. Allow extra time for setup and cleanup. Budgets use the longer time estimate. Review age, adult help and preparation for the actual group.
+
 With both vector books and the Czech illustrated chapters already built, run the following from the repository root.
 
 ```bash
@@ -199,7 +213,7 @@ make install INSTALL_PROFILE=docs
 make docs-serve
 ```
 
-Open [the Czech site](http://127.0.0.1:8000/Little-Makers-Lab/) or [the English site](http://127.0.0.1:8000/Little-Makers-Lab/en/). MkDocs refreshes the browser when you save a page, theme file, shared translation, project settings or the book palette. Restart the server after rebuilding PDFs or changing chapter metadata. Stop it with Ctrl+C.
+Open [the Czech site](http://127.0.0.1:8000/Little-Makers-Lab/) or [the English site](http://127.0.0.1:8000/Little-Makers-Lab/en/). MkDocs refreshes the browser when you save a page, theme file, shared translation, project settings or the book palette. Restart the server after rebuilding PDFs or changing guide or chapter metadata. The first build extracts the illustrated guide sheets. Live reload keeps a temporary copy until the server stops. Stop it with Ctrl+C.
 
 Use `make docs` for a strict static build in `build/site/`. The docs profile needs no Blender or TeX. To use extracted workflow artifacts instead, run `make docs ARTIFACTS=build/artifacts` with each artifact in its own named directory. Missing inputs stop the build.
 
@@ -291,6 +305,8 @@ Each lab page shows a small version next to the title. New labs inherit `v1.0` f
 Each lab README has a changelog for committed revisions. Follow the [project guidelines](AGENTS.md) to consolidate edits at commit time. Git records the timestamp. For example, run `git log --format='%cI %s' -- content/labs/paper-bridge/` to see the bridge history.
 
 ## 📜 Credits and licenses
+
+The [source and credit guide](docs/provenance.md) explains how to document design choices, AI assistance and third-party material.
 
 Original texts, illustrations, models and PDFs © **Borovec et al.** are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the authors, link the license and the source when available, and describe any changes. For example, an adapted card could carry this credit.
 

@@ -1,0 +1,24 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Adults only. This discussion is public. Leave out names, photos, schools, locations and contact details.
+        Píše dospělý. Diskuse je veřejná. Vynechte jména, fotky, školy, místa a kontakty.
+  - type: input
+    id: guide
+    attributes:
+      label: Which guide did you try? / Který návod jste zkusili?
+      description: Activity title or link / Název pokusu nebo odkaz
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: What happened? / Co se stalo?
+      description: What worked and what did you change? / Co se povedlo a co jste změnili?
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to ask others? / Na co se chcete zeptat ostatních?

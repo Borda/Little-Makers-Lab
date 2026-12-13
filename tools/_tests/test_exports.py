@@ -48,6 +48,8 @@ def test_export_tree(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, arguments:
             with pymupdf.open() as doc:
                 for _ in range(3):
                     doc.new_page(width=595.276, height=841.89)
+                if stem == "chapter-vehicles":
+                    doc.set_toc([[1, "Vozidla" if language == "cs" else "Vehicles", 1]])
                 if illustrated and stem in {"rubber-band-car", "book"}:
                     pixel = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 1, 1), False)
                     pixel.clear_with(255)
@@ -59,14 +61,11 @@ def test_export_tree(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, arguments:
     content = tmp_path / "content"
     lab = content / "labs/rubber-band-car"
     (lab / "langs").mkdir(parents=True)
-    (content / "langs").mkdir()
-    (content / "project.yaml").write_text("initial_lab_version: v1.0")
-    for language in ("cs", "en"):
-        (content / f"langs/{language}.yaml").write_text("book_name: Workshop")
-        (lab / f"langs/{language}.yaml").write_text("title: Test car")
+    english = "en" in arguments
+    language = "en" if english else "cs"
+    (lab / f"langs/{language}.yaml").write_text("title: Test car")
     override = arguments[0] == "chapter"
     (lab / "meta.yaml").write_text("version: v2.10" if override else "{}")
-    monkeypatch.setattr(build, "CONTENT", content)
     monkeypatch.setattr(build, "LABS", content / "labs")
     monkeypatch.setattr(build, "ROOT", tmp_path)
     monkeypatch.setattr(build, "build", stage)
@@ -74,6 +73,23 @@ def test_export_tree(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, arguments:
     build.main()
     root = tmp_path / "build"
     assert {p.relative_to(root).as_posix() for p in root.rglob("*.pdf")} == expected
+    book = "Little Makers Lab" if english else "Dílna malých kutilů"
+    illustrated = "Illustrated edition" if english else "Ilustrované vydání"
+    edition = "Vektorové vydání" if "--vector" in arguments else illustrated
+    titles = {
+        "book": book,
+        "chapter-vehicles": f"{book} · Vehicles" if english else f"{book} · Vozidla",
+        "rubber-band-car": f"{book} · Test car",
+        "rubber-band-car-template": f"{book} · Test car · " + ("Template" if english else "Šablona"),
+        "rubber-band-car-2-3": f"{book} · Test car · str. 2–3",
+    }
+    for path in root.rglob("*.pdf"):
+        with pymupdf.open(path) as pdf:
+            assert pdf.metadata["title"] == f"{titles[path.stem]} · {edition}"
+            assert pdf.metadata["author"] == "Borovec et al."
+            assert "CC BY 4.0" in pdf.metadata["subject"]
+            assert "https://creativecommons.org/licenses/by/4.0/" in pdf.metadata["subject"]
+            assert ("Family Workshop" if english else "Rodinná dílna") in pdf.metadata["keywords"]
     for path in (root / "labs").rglob("*.pdf"):
         with pymupdf.open(path) as guide:
             for page in guide:

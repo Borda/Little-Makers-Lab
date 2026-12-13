@@ -1,0 +1,73 @@
+.lab-page { overflow-wrap:anywhere; padding-block:1.5rem 3rem; line-height:1.65 }
+.lab-page h3 { line-height:1.3; margin-bottom:.4rem }
+.lab-page p + p, .lab-page p + h3 { margin-top:.75rem }
+.lab-hero, .lab-stage, .lab-supplies, .lab-fixes, .lab-challenges {
+  display:grid; gap:1.5rem; grid-template-columns:repeat(2,minmax(0,1fr));
+}
+.lab-hero { align-items:center; gap:4%; margin-bottom:2rem }
+.lab-hero h1 { font-size:clamp(2rem,4.6vw,3.8rem) }
+.lab-hero p:first-of-type { font-size:1.23rem; font-weight:650 }
+.lab-hero img { display:block; width:100%; border-radius:20px; box-shadow:0 5px 0 var(--mint) }
+.lab-hero .actions { margin-bottom:.35rem }
+.lab-hero button { border:2px solid var(--teal); border-radius:14px; padding:.7rem 1rem }
+.lab-facts { display:flex; flex-wrap:wrap; gap:.5rem }
+.lab-facts strong { font-size:.9rem; padding:.25em .85em; border-radius:2rem; background:var(--mint) }
+.lab-facts strong:nth-child(2) { background:var(--time) }
+.lab-facts strong:last-child { background:var(--explain) }
+.lab-adult, .lab-supplies section, .lab-template, .lab-science, .lab-fixes div, .lab-challenges li {
+  padding:clamp(1rem,2.4vw,1.7rem); border-radius:18px;
+}
+.lab-adult, .lab-stop { background:var(--peach); border-left:5px solid var(--caution) }
+.lab-adult h2, .lab-supplies h2, .lab-template h2 { font-size:1.45rem }
+.lab-adult h2 { color:var(--caution) }
+.lab-supplies { margin-block:1.5rem }
+.lab-supplies section, .lab-tip { background:var(--sun) }
+.lab-supplies section + section { background:var(--mint) }
+.lab-supplies ul, .lab-challenges { list-style:none; margin:0; padding:0 }
+.lab-supplies li { margin-top:.5rem }
+.lab-template { border:2px dashed var(--sketch) }
+.lab-stage, .lab-section { margin-top:2.4rem }
+.lab-stage { grid-template-columns:minmax(0,1fr) min(37%,390px); gap:5%; align-items:start }
+.lab-stage > div:only-child { grid-column:1/-1 }
+.lab-stage p, .lab-steps { max-width:76ch }
+.lab-preview { display:block; text-align:center; font-size:.95rem; cursor:zoom-in }
+.lab-preview img { width:100%; aspect-ratio:210/297; display:block; border:1px solid var(--frame); margin-bottom:.6rem; box-shadow:0 4px 12px #15344917 }
+.lab-preview:hover img { border-color:var(--teal) }
+.lab-steps { padding-left:2.2rem }
+.lab-steps li { padding:.85rem 0 .85rem .5rem; border-bottom:1px solid var(--mint); scroll-margin-top:2rem }
+.lab-steps li::marker { font-weight:900; color:var(--teal); font-size:1.2em }
+.lab-steps li:target { background:var(--sun) }
+.lab-tip, .lab-stop, .lab-check { border-radius:10px; padding:.75rem 1rem }
+.lab-check { background:var(--check) }
+.lab-page table { border-collapse:collapse; width:100%; margin-top:1rem; table-layout:fixed }
+.lab-page th, .lab-page td { padding:.65rem; border:1px solid var(--sketch); height:2.9rem }
+.lab-page th { background:var(--sky) }
+.lab-page tbody th { background:var(--paper); text-align:left }
+.lab-science { background:var(--explain) }
+.lab-fixes, .lab-challenges { margin-top:1.2rem; gap:1rem }
+.lab-fixes div { background:var(--labrow) }
+.lab-fixes a { display:inline-block; margin-top:.5rem }
+.lab-challenges { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.lab-challenges strong { display:block; margin-bottom:.4rem }
+.lab-related a { font-size:1.15rem }
+.lab-related img { display:block; width:100%; aspect-ratio:1.6; object-fit:cover; border-radius:14px; margin-bottom:.6rem }
+@media (max-width:780px) {
+  .lab-hero, .lab-stage, .lab-supplies, .lab-fixes, .lab-challenges { grid-template-columns:1fr; gap:1rem }
+  .lab-preview { width:min(100%,420px); margin:auto }
+  .lab-page th, .lab-page td { font-size:.87rem; padding:.3rem }
+}
+@media print {
+  .lab-page { width:100%; font-size:10pt; padding:0; line-height:1.35 }
+  .lab-page .actions, .lab-hero img, .lab-related, .lab-preview { display:none }
+  .lab-hero, .lab-stage, .lab-supplies, .lab-fixes, .lab-challenges { display:block; margin-block:1rem }
+  .lab-page h1 { font-size:21pt }
+  .lab-page h2 { font-size:14pt }
+  .lab-page h2, .lab-page h3 { break-after:avoid }
+  .lab-page table, .lab-page li, .lab-adult, .lab-template, .lab-fixes div { break-inside:avoid }
+  .lab-page section, .lab-page li, .lab-fixes div { padding:.3rem }
+}
+.lab-patterns { display:flex; text-align:center; gap:1rem }
+.lab-patterns > div { max-width:225px; margin:auto }
+@media print {
+  .lab-patterns, .lab-template a { display:none }
+}

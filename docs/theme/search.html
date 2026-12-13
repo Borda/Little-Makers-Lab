@@ -1,0 +1,130 @@
+{% set cs = lang == 'cs' %} {% macro supplies(items) -%} {% for part in items %}{{ part.item | e }} {{ part.detail |
+default('') | e }} {{ part.alternative | default('') | e }} {% endfor %} {%- endmacro %}
+<div class="finder" id="results">
+  {% if route == 'labs/' %}
+  <details>
+    <summary>{{ ui.audience }}</summary>
+    {% for slug in audiences %}
+    <details>
+      <summary>{{ edition.topics[slug].title | e }}</summary>
+      <p>{{ edition.topics[slug].intro | e }}</p>
+      {% for tip in edition.topics[slug].tips %}
+      <p>{{ tip | e }}</p>
+      {% endfor %}
+    </details>
+    {% endfor %}
+  </details>
+  {% endif %}
+  <form role="search" hidden>
+    <label class="finder-query">
+      {{ 'Hledat pokus' if cs else 'Find a lab' }}
+      <input
+        type="search"
+        name="query"
+        placeholder="{{ 'Název, kapitola, materiál nebo pomůcka' if cs else 'Title, chapter, material or tool' }}"
+      />
+    </label>
+    {% if route == 'labs/' %}
+    <label>
+      {{ text.chapter }}
+      <select name="chapter">
+        <option value="">{{ ui.chapters }} · {{ 'všechny' if cs else 'all' }}</option>
+        {% for chapter in edition.cards %}
+        <option value="{{ chapter.slug | e }}">{{ chapter.title | e }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>
+      {{ ui.sets }}
+      <select name="collection">
+        <option value="">{{ 'Všechny pokusy' if cs else 'All experiments' }}</option>
+        {% for slug in collections %}
+        <option value="{{ slug }}">{{ edition.topics[slug].title | e }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    {% endif %}
+    <label class="finder-material">
+      {{ 'Materiál' if cs else 'Material' }}
+      <input type="search" name="material" placeholder="{{ 'Třeba karton' if cs else 'Try cardboard' }}" />
+    </label>
+    <label>
+      {{ 'Věk dítěte' if cs else 'Child’s age' }}
+      <select name="age">
+        <option value="">{{ 'Jakýkoli' if cs else 'Any age' }}</option>
+        {% if labs %} {% for age in range(labs | map(attribute='age_min') | min, (labs | map(attribute='age_max') | max)
+        + 1) %}
+        <option value="{{ age }}">{{ age }} {{ 'roky' if cs and age == 4 else text.years | e }}</option>
+        {% endfor %} {% endif %}
+      </select>
+    </label>
+    <label>
+      {{ 'Nejvýš' if cs else 'Maximum time' }}
+      <select name="minutes">
+        <option value="">{{ 'Bez omezení' if cs else 'Any duration' }}</option>
+        {% for minutes in labs | map(attribute='minutes_max') | unique | sort %}
+        <option value="{{ minutes | e }}">{{ minutes | e }} min</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>
+      {{ text.difficulty_heading | e }}
+      <select name="difficulty">
+        <option value="">{{ 'Všechny' if cs else 'All levels' }}</option>
+        {% for key, name in text.difficulty_names.items() %}
+        <option value="{{ key | e }}">{{ name | e }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <button type="reset">{{ 'Zrušit filtry' if cs else 'Clear filters' }}</button>
+  </form>
+  {% if route == 'labs/' %} {% for slug in time_filters | list + collections | list %}
+  <details hidden data-selection="{{ time_filters.get(slug, slug) }}">
+    <summary>
+      {{ edition.topics[slug].title | e }}{% if slug in time_filters %} · {{ time_filters[slug] }} min{% endif %}
+    </summary>
+    <p>{{ edition.topics[slug].intro | e }}</p>
+    {% for tip in edition.topics[slug].tips %}
+    <p>{{ tip | e }}</p>
+    {% endfor %}
+  </details>
+  {% endfor %} {% endif %}
+  <p class="finder-count" role="status" aria-atomic="true">
+    {% if card or key == 'community' %} {{ 'Ve výběru' if cs else 'In this selection' }} {% else %} {{ 'V celém
+    katalogu' if cs else 'In the full catalogue' }} {% endif %}
+    <strong>{{ labs | length }}</strong> {{ 'z' if cs else 'of' }} {{ labs | length }} {% if card or key == 'community'
+    %} ·
+    <a href="{{ base_url }}/{{ prefix }}labs/"
+      >{{ 'Celý katalog' if cs else 'Full catalogue' }} ({{ edition.labs | length }})</a
+    >
+    {% endif %}
+    <span {% if labs %}hidden{% endif %}>
+      {{ 'Zkus kratší slovo nebo zruš některý filtr.' if cs else 'Try a shorter word or clear a filter.' }}
+    </span>
+  </p>
+  <ul class="finder-grid">
+    {% for lab in labs %}
+    <li
+      data-chapter="{{ lab.chapter_slug | e }}"
+      data-collections="{{ lab.collections | join(' ') }}"
+      data-age-min="{{ lab.age_min | e }}"
+      data-age-max="{{ lab.age_max | e }}"
+      data-minutes="{{ lab.minutes_max | e }}"
+      data-difficulty="{{ lab.meta.difficulty | e }}"
+      data-material="{{ supplies(lab.text.materials) }}"
+      data-tools="{{ supplies(lab.text.tools) }}"
+    >
+      <a href="{{ base_url | e }}/{{ lab.url | e }}">
+        <img loading="lazy" src="{{ base_url | e }}/{{ lab.image | e }}" alt="" />
+        <small>{{ lab.chapter_title | e }}</small>
+        <strong>{{ lab.title | e }}</strong>
+        <div class="finder-details">
+          <span>{{ lab.meta.age | e }} {{ text.years | e }}</span>
+          <span>{{ lab.meta.minutes | e }} min</span>
+          <span>{{ text.difficulty_names[lab.meta.difficulty] | e }}</span>
+        </div>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</div>

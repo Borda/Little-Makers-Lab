@@ -75,3 +75,43 @@ button { cursor:pointer; font:inherit; font-weight:700; color:var(--teal); backg
   input { width:100% }
   #chapters { padding-top:32px }
 }
+.share,.response div,.crumbs { display:flex; flex-wrap:wrap; align-items:center; gap:1rem }
+.crumbs { justify-content:flex-start; font-size:.93rem; gap:.6rem; padding:1.2rem 0; border-top:1px solid var(--frame) }
+.crumbs>a { display:block }
+.opening,.topics { display:grid; align-items:center; gap:2rem; margin-bottom:2rem; background:var(--paper); padding:clamp(1.3rem,4vw,3rem); border-radius:24px }
+.opening:has(img) { grid-template-columns:1.2fr 1fr }
+.opening img { width:100%; border-radius:14px; box-shadow:0 6px 0 var(--gold) }
+.opening h1 { font-size:clamp(2rem,4vw,3.3rem); max-width:27ch; overflow-wrap:anywhere }
+.opening p { max-width:65ch; margin-top:.8rem; font-size:1.1rem }
+.opening a { display:inline-block; margin-top:1.3rem }
+.tips,.topics { display:grid; gap:1rem; grid-template-columns:repeat(3,minmax(0,1fr)); padding:0; list-style:none; margin-bottom:2rem }
+.tips li,.topics div,.response { padding:1.5rem; border-radius:18px; background:var(--mint) }
+.tips li:nth-child(2) { background:var(--sun) }
+.tips li:last-child { background:var(--sky) }
+.topics { align-items:stretch; grid-template-columns:repeat(2,minmax(0,1fr)); background:none }
+.topics div { background:var(--paper) }
+.topics a { display:block; padding:.45rem 0 }
+.topics h2,.response h2 { font-size:1.4rem }
+.response { margin-bottom:1.5rem; background:var(--sky) }
+.response div { margin-block:1rem }
+.share { padding:2rem 0 }
+.share button,.response div a,.share a { background:var(--mint); font-size:.92rem; padding:.65rem 1rem; border-radius:12px }
+.response div a { background:white }
+@media(max-width:980px) {
+  header nav>a:not(.find) { display:none }
+  footer .wrap { flex-wrap:wrap }
+}
+@media(max-width:780px) {
+  .opening:has(img),.topics,.tips { grid-template-columns:1fr }
+  header .wrap { flex-wrap:wrap; gap:.6rem }
+  header nav { gap:.6rem }
+  header nav .find { display:block; font-size:.84rem }
+  .languages a { padding:.28rem .55rem }
+  .opening img { max-width:400px }
+}
+@media print {
+  header,.crumbs,.response,.topics,.share { display:none }
+  footer { background:none; color:var(--ink); padding:0 }
+  footer a { display:none }
+  footer span a { display:inline; color:inherit }
+}

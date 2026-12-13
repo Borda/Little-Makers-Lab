@@ -8,3 +8,4 @@ theme:
 plugins: []
 hooks:
   - tools/website.py
+  - tools/discovery.py

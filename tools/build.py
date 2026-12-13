@@ -582,18 +582,39 @@ def main() -> None:
         work = Path(temp)
         build(args.scope, args.name, args.language, work, not args.vector)
         files = sorted(work.glob("*.pdf"))
-        book_name = read(CONTENT / f"langs/{args.language}.yaml")["book_name"] if files else ""
-        initial = read(CONTENT / "project.yaml")["initial_lab_version"] if files else ""
+        if not files:
+            return
+        labels = read(CONTENT / f"langs/{args.language}.yaml")
+        project = read(CONTENT / "project.yaml")
+        book_name = labels["book_name"]
+        edition_name = labels["vector_edition" if args.vector else "illustrated_edition"]
         for path in files:
             with pymupdf.open(path) as pdf:
-                # A loose PDF can belong to several chapters. Give it a neutral heading.
-                if path.stem != "book" and not path.stem.startswith("chapter-"):
+                names = [book_name]
+                if path.stem.startswith("chapter-"):
+                    names.append(pdf.get_toc()[0][1])
+                elif path.stem != "book":
+                    # A loose PDF can belong to several chapters. Give it a neutral heading.
                     ref = path.stem.removesuffix("-template")
                     title = read(LABS / ref / f"langs/{args.language}.yaml")["title"]
-                    version = lab_version(read(LABS / ref / "meta.yaml"), initial)
+                    names.append(title)
+                    if path.stem.endswith("-template"):
+                        names.append(labels["sheet_link"])
+                    elif args.pages:
+                        names.append(f"{labels['pages_abbr']} {args.pages.replace('-', '–')}")
+                    version = lab_version(read(LABS / ref / "meta.yaml"), project["initial_lab_version"])
                     for page in pdf:
                         publication.lab_header(page, book_name, title, 1, version=version, in_chapter=False)
-                    pdf.saveIncr()
+                pdf.set_metadata(
+                    {
+                        **pdf.metadata,
+                        "title": " · ".join([*names, edition_name]),
+                        "author": project["credit"],
+                        "subject": f"{labels['slogan']} · {project['license']} · {project['license_url']}",
+                        "keywords": ", ".join([labels["workshop"], *names, edition_name]),
+                    }
+                )
+                pdf.saveIncr()
                 if not len(pdf) or any(
                     abs(p.rect.width - 595.276) > 0.5 or abs(p.rect.height - 841.89) > 0.5 for p in pdf
                 ):
@@ -627,6 +648,7 @@ def main() -> None:
                 if not first <= last <= len(guide):
                     parser.error(f"Choose pages between 1 and {len(guide)} in order.")
                 part.insert_pdf(guide, from_page=first - 1, to_page=last - 1)
+                part.set_metadata(guide.metadata)
                 name = f"{args.name}-{args.pages}.pdf"
                 part.save(work / name, garbage=4, deflate=True)
                 files = [work / name]

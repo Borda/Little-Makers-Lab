@@ -7,6 +7,7 @@ Start with the [Czech outline](../content/langs/outline.cs.md) and `make list`. 
 - Compare the closest ideas in every relevant chapter. A different material, size or number of turns usually belongs in 🚀 Improve. A shake table tests a tower, while a seismograph records the shaking. Those give children different questions to answer.
 - Write down the prediction, the one change to make, what stays fixed and how to recognise the outcome. Include the unit or a visible sign. Leave the answer open until the test.
 - In the lab’s own `README.md`, link each non-obvious claim or borrowed idea to a reliable source and describe what you adapted. Check task-specific risks against authoritative guidance before writing the steps. Mark design choices and estimates separately from measurements. For the [bridge](../content/labs/paper-bridge/README.md), equal support follows from the sheet length and span. The number of blocks it can carry needs a physical trial.
+- Follow the [source and credit guide](provenance.md) for borrowed material, translations, generated content and original design records.
 
 ### Design for an audience
 

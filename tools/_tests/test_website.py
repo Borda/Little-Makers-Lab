@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pymupdf
 import pytest
-from website import chapter_pages, pdf_source, standalone_chapter, write_previews
+from website import chapter_pages, lab_data, lab_ranges, pdf_source, standalone_chapter, write_previews
 
 
 def test_artifacts_never_fall_back_to_local_build(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
@@ -105,3 +105,22 @@ def test_partial_local_chapter_is_never_offered_as_a_complete_download(tmp_path:
     chapter.rename(folder / chapter.name)
     with pytest.raises(ValueError, match="chapter-space"):
         standalone_chapter("en", "space", ["Sundial", "Eclipse"])
+
+
+def test_lab_pages_exclude_contents_and_keep_templates():
+    """Page ranges must include every guide page up to the next lab or chapter."""
+    toc = [[1, "Sound", 1], [2, "Whistle", 4], [3, "Template", 6], [2, "Echo", 7], [1, "Contents", 9]]
+    assert lab_ranges(toc, 1, 10) == [("Whistle", 4, 7), ("Echo", 7, 9)]
+    assert lab_ranges(toc, 1, 9) == [("Whistle", 4, 7), ("Echo", 7, 9)]
+
+
+def test_lab_data_preserves_ranges_and_guide_instructions():
+    """Keep title and detail for multistep guides, including adult help."""
+    car = lab_data("rubber-band-car", "en")
+    assert (car["age_min"], car["age_max"], car["minutes_max"]) == (7, 12, 90)
+    assert "Trace part A" in car["steps"][0] and "test square" in car["steps"][0]
+    assert car["url"] == "en/labs/rubber-band-car/"
+    bridge = lab_data("paper-bridge", "cs")
+    assert bridge["minutes_max"] == 20
+    assert "15" in bridge["steps"][0]
+    assert bridge["url"] == "labs/paper-bridge/"

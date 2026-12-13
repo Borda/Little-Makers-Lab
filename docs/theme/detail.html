@@ -1,0 +1,63 @@
+<nav class="wrap crumbs" aria-label="{{ text.contents | e }}">
+  {% if lab %}<a href="{{ base_url }}/{{ prefix }}labs/#results"
+    >← {{ 'Zpět na pokusy' if lang == 'cs' else 'Back to experiments' }}</a
+  >{% endif %} {% for label, url in crumbs %} {% if loop.last %}<span aria-current="location">{{ label | e }}</span> {%
+  else %}<a href="{{ base_url }}/{{ url }}">{{ label | e }}</a>
+  / {% endif %} {% endfor %}
+</nav>
+{% if lab %} {% include "lab.html" %}
+<section class="wrap response">
+  <h2>{{ ui.feedback }}</h2>
+  <p>{{ ui.privacy | e }}</p>
+  <div>{% for label, url in feedback %}<a href="{{ url | e }}">{{ label | e }} ↗</a>{% endfor %}</div>
+  <a href="{{ repo }}/blob/main/content/labs/{{ lab.slug }}/README.md"
+    >{{ 'Zdroje a ověření' if lang == 'cs' else 'Sources and verification' }} ↗</a
+  >
+  · <a href="{{ base_url }}/{{ prefix }}community/">{{ edition.topics.community.title | e }}</a>
+</section>
+{% else %}
+<div class="wrap listing">
+  <section class="opening">
+    <div>
+      {% if card %}<strong class="ages">{{ text.chapter }} {{ card.number }}</strong>{% endif %}
+      <h1>{{ title | e }}</h1>
+      <p>{{ description | e }}</p>
+      {% if card %}
+      <p>{{ card.invitation | e }}</p>
+      <a class="button" href="{{ base_url }}/{{ card.pdf }}{% if not card.standalone %}#page={{ card.page }}{% endif %}"
+        >{{ ui.open }} · PDF ↗</a
+      >
+      {% endif %}
+    </div>
+    {% if card %}<img src="{{ base_url }}/{{ card.image }}" alt="" />{% endif %}
+  </section>
+  {% if topic %}
+  <ul class="tips">
+    {% for tip in topic.tips %}
+    <li>{{ tip | e }}</li>
+    {% endfor %}
+  </ul>
+  {% if key in ['community','contributors'] %}
+  <div class="response">
+    <h2>{{ ui.credits }}</h2>
+    <p>{{ project.credit }} · {{ project.license }}</p>
+    <div>
+      <a href="{{ repo }}/issues/new/choose">{{ ui.feedback }} ↗</a>
+      <a href="{{ repo }}/blob/main/CONTRIBUTING.md">{{ edition.topics.contributors.title | e }} ↗</a>
+      <a href="{{ repo }}/graphs/contributors">GitHub ↗</a>
+    </div>
+  </div>
+  {% endif %} {% endif %} {% if key == 'community' %}
+  <h2>{{ ui.pending }}</h2>
+  {% endif %} {% if labs %}{% include "search.html" %}{% endif %}
+</div>
+{% endif %}
+<section class="wrap response">
+  <h2>{{ ui.discussion }}</h2>
+  <p>{{ ui.discussion_hint | e }} {% if not lab %}{{ ui.privacy | e }}{% endif %}</p>
+  <div>
+    {% if lab or card %}<a href="{{ discussion_search | e }}">{{ ui.discuss }} ↗</a>{% endif %}
+    <a href="{{ repo }}/discussions">{{ ui.discussion }} ↗</a>
+    <a href="{{ repo }}/discussions/new/choose">{{ ui.start_thread }} ↗</a>
+  </div>
+</section>

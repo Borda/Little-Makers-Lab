@@ -1,0 +1,230 @@
+{% set t = lab.text %} {% set guide = lab.meta.layout == 'guide' %} {% set cs = lang == 'cs' %} {% set pdf = base_url ~
+'/' ~ lab.pdf %} {% macro preview(index) %} {% if lab.sheets[index] is defined %}
+<a class="lab-preview" href="{{ base_url }}/{{ lab.sheets[index] | e }}">
+  <img loading="lazy" src="{{ base_url }}/{{ lab.sheets[index] | e }}" alt="" />
+  {{ 'Zvětšit stranu' if cs else 'Enlarge page' }} {{ index + 1 }} ↗
+</a>
+{% endif %} {% endmacro %} {% macro sequence(steps, offset=0, checkpoints=[]) %}
+<ol class="lab-steps" start="{{ offset + 1 }}">
+  {% for step in steps %} {% set index = offset + loop.index0 %}
+  <li id="step-{{ index + 1 }}">
+    {% if step is string %} {{ step | e }} {% else %}
+    <strong>{{ step[0] | e }}</strong>
+    <p>{{ step[1] | e }}</p>
+    {% if checkpoints[index] %}
+    <p class="lab-check">✅ {{ checkpoints[index] | e }}</p>
+    {% endif %} {% endif %}
+  </li>
+  {% endfor %}
+</ol>
+{% endmacro %}
+<div class="wrap lab-page">
+  <div class="lab-hero">
+    <div>
+      <div class="lab-facts">
+        <strong>{{ lab.meta.age | e }} {{ text.years | e }}</strong>
+        <strong>◷ {{ lab.meta.minutes | e }} min</strong>
+        <strong>{{ text.difficulty_heading | e }} · {{ text.difficulty_names[lab.meta.difficulty] | e }}</strong>
+        <small>{{ lab.version | e }}</small>
+      </div>
+      <h1>{{ lab.title | e }}</h1>
+      <p>{{ (t.subtitle if guide else t.question) | e }}</p>
+      {% if t.young_task %}
+      <p>{{ t.young_task | e }}</p>
+      {% endif %}
+      <div class="actions">
+        <a class="button" href="{{ pdf | e }}">{{ 'Otevřít v PDF' if cs else 'Open in PDF' }} ↗</a>
+        <button type="button" data-print hidden>{{ 'Vytisknout návod' if cs else 'Print guide' }}</button>
+      </div>
+    </div>
+    <img src="{{ base_url }}/{{ lab.image | e }}" alt="{{ lab.title | e }}" />
+  </div>
+  <section class="lab-adult">
+    <h2>{{ text.adult | e }}</h2>
+    <p>{{ t.help | e }}</p>
+    {% if t.safe %}
+    <p>{{ t.safe | e }}</p>
+    {% endif %}
+  </section>
+  <div class="lab-supplies">
+    {% for heading, supplies in [(text.materials_heading, t.materials), (text.tools_heading, t.tools)] %}
+    <section>
+      <h2>{{ heading | e }}</h2>
+      <ul>
+        {% for item in supplies %}
+        <li>
+          <strong>{{ item.item | e }}</strong>
+          {% if item.detail %} · {{ item.detail | e }}{% endif %} {% if item.alternative %} ({{ item.alternative | e
+          }}){% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+  {% if lab.meta.sheet or t.craft_title %}
+  <section class="lab-template lab-stage">
+    <div>
+      <h2>{{ text.guide.print | e }}</h2>
+      <p>{{ 'Šablony tiskni z PDF.' if cs else 'Print templates from the PDF.' }} {{ text.guide.scale | e }}</p>
+      {% if t.legend %}
+      <p>{{ t.legend | e }}</p>
+      {% endif %} {% if t.craft_title %}
+      <p><strong>{{ t.craft_title | e }}</strong> · {{ t.craft_hint | e }}</p>
+      {% endif %} {% if guide %}<a href="{{ base_url }}/{{ lab.sheets[0] | e }}"
+        >{{ 'Zvětšit úvodní stranu' if cs else 'Enlarge opening page' }} ↗</a
+      >{% endif %}
+    </div>
+    <div class="lab-patterns">
+      {% for index in range(lab.sheets | length - (2 if guide and t.craft_title else 1), lab.sheets | length) %}
+      <div>
+        {{ preview(index) }}
+        <a href="{{ pdf.rsplit('#page=', 1)[0] | e }}#page={{ pdf.rsplit('#page=', 1)[1] | int + index }}"
+          >{{ (t.craft_link if loop.last and t.craft_title else text.sheet_link) | e }} · PDF ↗</a
+        >
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %} {% if guide %} {% for title, description in t.pages %} {% set offset = loop.index0 * 3 %}
+  <section class="lab-stage">
+    <div>
+      <h2>{{ title | e }}</h2>
+      <p>{{ description | e }}</p>
+      {{ sequence(t.steps[offset:offset+3], offset, t.checkpoints) }}
+      <p class="lab-tip">{{ t.tips[loop.index0] | e }}</p>
+    </div>
+    {{ preview(loop.index) }}
+  </section>
+  {% endfor %} {% else %} {% if t.construction %}
+  <section class="lab-stage">
+    <div>
+      <h2>{{ text.construction_title | e }}</h2>
+      <ol class="lab-steps">
+        {% for title, detail in t.construction %}
+        <li>
+          <strong>{{ title | e }}</strong>
+          <p>{{ detail | e }}</p>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+    {{ preview(1) }}
+  </section>
+  {% endif %}
+  <section class="lab-stage">
+    <div>
+      <h2>{{ t.how | e }}</h2>
+      {{ sequence(t.steps) }}
+    </div>
+    {{ preview(0) }}
+  </section>
+  {% endif %}
+  <section class="lab-stage">
+    <div>
+      <h2>{{ (t.run if guide else t.test) | e }}</h2>
+      {% if guide %}
+      <p>{{ t.runsub | e }}</p>
+      <p class="lab-stop">{{ t.stop | e }}</p>
+      {{ sequence(t.trial_steps, t.steps | length) }}
+      <h3>{{ t.log | e }}</h3>
+      <p>{{ t.measure | e }}</p>
+      <p>{{ t.trial_hint | e }}</p>
+      {% endif %} {% set columns = t.columns if guide else t.rows %}
+      <table>
+        <thead>
+          <tr>
+            {% for column in columns %}
+            <th scope="col">{{ column | e }}</th>
+            {% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for variant in (lab.meta.trial_values if guide else t.variants) %}
+          <tr>
+            <th scope="row">{{ variant | e }}</th>
+            {% for column in columns[1:] %}
+            <td></td>
+            {% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% if guide %}{{ preview(t.pages | length + 1) }}{% endif %}
+  </section>
+  <section class="lab-stage lab-science">
+    <div>
+      <h2>{{ (t.science if guide else t.why) | e }}</h2>
+      <p>{{ (t.explain if guide else t.reason) | e }}</p>
+      {% if t.principle_hint %}
+      <p>{{ t.principle_hint | e }}</p>
+      {% endif %} {% if guide %}
+      <h3>{{ t.everyday_title | e }}</h3>
+      <p>{{ t.everyday | e }}</p>
+      {% endif %}
+    </div>
+    {% if guide %}{{ preview(t.pages | length + 2) }}{% endif %}
+  </section>
+  {% if t.checks %}
+  <section class="lab-section">
+    <h2>{{ t.fix | e }}</h2>
+    <div class="lab-fixes">
+      {% for problem, solution in t.checks %} {% set step = lab.meta.troubleshooting[loop.index0].step %}
+      <div>
+        <h3>{{ problem | e }}</h3>
+        <p>{{ solution | e }}</p>
+        <a href="#step-{{ step }}">{{ text.step_link | e }} {{ step }} ↑</a>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+  <section class="lab-section">
+    <h2>{{ (t.tasks if guide else t.improve) | e }}</h2>
+    {% if guide %}
+    <p>{{ t.improve | e }}</p>
+    {% endif %}
+    <ul class="lab-challenges">
+      {% for challenge in t.challenges %}
+      <li style="background:#{{ project.age_groups[loop.index0].color | e }}">
+        <strong
+          >{{ project.age_groups[loop.index0].min }}–{{ project.age_groups[loop.index0].max }} {{ text.years | e
+          }}</strong
+        >{{ challenge | e }}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% if t.extension_title %}
+  <section class="lab-stage">
+    <div>
+      <h2>{{ t.extension_title | e }}</h2>
+      <p>{{ t.extension_question | e }}</p>
+      <p>{{ t.extension_supplies | e }}</p>
+      <p>{{ t.extension_skill | e }}</p>
+      <ol class="lab-steps">
+        {% for step in [t.extension_step1, t.extension_step2, t.extension_step3] %}
+        <li>{{ step | e }}</li>
+        {% endfor %}
+      </ol>
+      <p>{{ t.extension_test | e }}</p>
+      <p>{{ t.extension_prompt | e }}</p>
+      <p>{{ t.extension_reason | e }}</p>
+    </div>
+    {{ preview(lab.sheets | length - 1) }}
+  </section>
+  {% endif %} {% if lab.related %}
+  <section class="lab-section lab-related">
+    <h2>{{ 'Zkus také' if cs else 'Try next' }}</h2>
+    <div class="grid">
+      {% for other in lab.related %}
+      <a href="{{ base_url }}/{{ other.url | e }}">
+        <img loading="lazy" src="{{ base_url }}/{{ other.image | e }}" alt="" />
+        {{ other.title | e }} →
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</div>

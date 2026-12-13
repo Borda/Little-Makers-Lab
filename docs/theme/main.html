@@ -1,4 +1,3 @@
-{% set ui = page.meta %} {% set lang = ui.language %} {% set edition = editions[lang] %} {% set text = edition.labels %}
 {% set downloads = base_url ~ '/downloads/' ~ lang %} {% set vector = downloads ~ '/book.pdf' %} {% set illustrated =
 edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.pdf' if illustrated else vector %}
 <!doctype html>
@@ -6,29 +5,63 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{{ text.book_name }} · {{ text.slogan }}</title>
-    <meta name="description" content="{{ page.content | striptags | trim | e }}" />
+    <title>{{ title | e }} · {{ text.book_name | e }}</title>
+    <link rel="canonical" href="{{ canonical | e }}" />
+    <link rel="alternate" hreflang="cs" href="{{ domain }}{{ route }}" />
+    <link rel="alternate" hreflang="en" href="{{ domain }}en/{{ route }}" />
+    <link rel="alternate" hreflang="x-default" href="{{ domain }}{{ route }}" />
+    {% if not route and lang == 'cs' %} {% if google %}
+    <meta name="google-site-verification" content="{{ google | e }}" />
+    {% endif %} {% if bing %}
+    <meta name="msvalidate.01" content="{{ bing | e }}" />
+    {% endif %} {% endif %}
+    <meta property="og:type" content="{{ 'article' if lab else 'website' }}" />
+    <meta property="og:locale" content="{{ 'cs_CZ' if lang == 'cs' else 'en_US' }}" />
+    <meta property="og:site_name" content="{{ text.book_name | e }}" />
+    <meta property="og:title" content="{{ title | e }}" />
+    <meta property="og:description" content="{{ description | e }}" />
+    <meta property="og:url" content="{{ canonical | e }}" />
+    <meta property="og:image" content="{{ domain }}{{ share }}" />
+    <meta property="og:image:alt" content="{{ title | e }} · {{ text.book_name | e }}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {{ graph | tojson }}
+    </script>
+    <meta name="description" content="{{ description | e }}" />
     <link rel="icon" href="{{ base_url }}/plane.svg" />
     <link rel="stylesheet" href="{{ base_url }}/style.css" />
+    {% if not route %}
     <script defer src="{{ base_url }}/gallery.js"></script>
+    {% endif %} {% if labs %}
+    <link rel="stylesheet" href="{{ base_url }}/search.css" />
+    <script defer src="{{ base_url }}/search.js"></script>
+    {% endif %} {% if lab %}
+    <link rel="stylesheet" href="{{ base_url }}/lab.css" />
+    {% endif %}
+    <script defer src="{{ base_url }}/share.js"></script>
   </head>
   <body style="{% for name, value in colors.items() %}--{{ name }}:#{{ value }};{% endfor %}">
     <header>
       <div class="wrap">
-        <a class="brand" href="./"><img src="{{ base_url }}/plane.svg" width="46" alt="" />{{ text.book_name }}</a>
+        <a class="brand" href="{{ base_url }}/{{ prefix }}"
+          ><img src="{{ base_url }}/plane.svg" width="46" alt="" />{{ text.book_name }}</a
+        >
         <nav>
-          <a href="#chapters">{{ ui.chapters }}</a>
-          <a href="https://github.com/Borda/Little-Makers-Lab">GitHub ↗</a>
+          <a class="find" href="{{ base_url }}/{{ prefix }}labs/">{{ ui.find }}</a>
+          <a href="{{ base_url }}/{{ prefix }}#chapters">{{ ui.chapters }}</a>
+          <a href="{{ base_url }}/{{ prefix }}community/">{{ ui.feedback }}</a>
           <div class="languages">
             <a
-              href="{{ base_url }}/"
+              href="{{ base_url }}/{{ route }}"
               lang="cs"
               aria-label="Česky"
               aria-current="{{ 'page' if lang == 'cs' else 'false' }}"
               >CS</a
             >
             <a
-              href="{{ base_url }}/en/"
+              href="{{ base_url }}/en/{{ route }}"
               lang="en"
               aria-label="English"
               aria-current="{{ 'page' if lang == 'en' else 'false' }}"
@@ -39,6 +72,7 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
       </div>
     </header>
     <main>
+      {% if route %} {% include "detail.html" %} {% else %}
       <section class="intro">
         <div class="wrap">
           <div>
@@ -82,8 +116,8 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
           {% for card in edition.cards %} {% set pdf = downloads ~ '/chapter-' ~ card.slug ~ '.pdf' %} {% set target =
           pdf if card.standalone else book ~ '#page=' ~ card.page %}
           <article>
-            <a class="sample" href="{{ target }}" data-image="{{ base_url }}/images/{{ card.slug }}-{{ lang }}">
-              <img loading="lazy" src="{{ base_url }}/images/{{ card.slug }}.jpg" alt="" />
+            <a href="{{ base_url }}/{{ card.url }}" data-image="{{ base_url }}/images/{{ card.slug }}-{{ lang }}">
+              <img loading="lazy" src="{{ base_url }}/images/{{ card.slug }}.jpg" alt="{{ card.title | e }}" />
               <span>{{ '%02d' | format(card.number) }}</span>
               <h3>{{ card.title | e }}</h3>
             </a>
@@ -100,23 +134,53 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
           {% endfor %}
         </div>
       </section>
+      <dialog aria-labelledby="title">
+        <div class="bar">
+          <strong id="title"></strong>
+          <form method="dialog"><button aria-label="{{ ui.close }}">×</button></form>
+        </div>
+        <div class="tabs">
+          {% for kind in ['cover', 'map', 'lab'] %}
+          <button data-kind="{{ kind }}">{{ ui.samples[loop.index0] }}</button>
+          {% endfor %}
+        </div>
+        <div class="sheet"><img alt="" /></div>
+        <a id="open">{{ ui.open }} ↗</a>
+      </dialog>
+      {% endif %}
+      <section class="wrap share">
+        <a href="{{ base_url }}/{{ share }}" download>{{ ui.poster }} ↓</a>
+        <button hidden data-copy data-done="{{ ui.copied }}">{{ ui.copy }}</button>
+        <button hidden data-share>{{ ui.share }} ↗</button>
+        <input hidden readonly value="{{ canonical | e }}" aria-label="URL" />
+      </section>
+      <aside class="wrap topics">
+        <div>
+          <h2>{{ ui.sets }}</h2>
+          {% for link, minutes in time_filters.items() %}
+          <a data-preset href="{{ base_url }}/{{ edition.topics[link].url }}#results"
+            >{{ edition.topics[link].title | e }} · {{ minutes }} min →</a
+          >
+          {% endfor %} {% for link in collections %}<a
+            data-preset
+            href="{{ base_url }}/{{ edition.topics[link].url }}#results"
+            >{{ edition.topics[link].title | e }} →</a
+          >{% endfor %}
+        </div>
+        <div>
+          <h2>{{ ui.find }}</h2>
+          <p>{{ ui.find_hint | e }}</p>
+          <a href="{{ base_url }}/{{ prefix }}labs/">{{ ui.finder }} →</a>
+        </div>
+      </aside>
     </main>
-    <dialog aria-labelledby="title">
-      <div class="bar">
-        <strong id="title"></strong>
-        <form method="dialog"><button aria-label="{{ ui.close }}">×</button></form>
-      </div>
-      <div class="tabs">
-        {% for kind in ['cover', 'map', 'lab'] %}
-        <button data-kind="{{ kind }}">{{ ui.samples[loop.index0] }}</button>
-        {% endfor %}
-      </div>
-      <div class="sheet"><img alt="" /></div>
-      <a id="open">{{ ui.open }} ↗</a>
-    </dialog>
     <footer>
       <div class="wrap">
         <strong>{{ text.book_name }}</strong>
+        <a href="{{ base_url }}/{{ prefix }}community/">{{ ui.feedback }}</a>
+        <a href="{{ base_url }}/{{ prefix }}contributors/">{{ ui.credits }}</a>
+        <a href="{{ repo }}/discussions">{{ ui.discussion }} ↗</a>
+        <a href="{{ repo }}">GitHub ↗</a>
         <span>{{ project.credit }} · <a href="{{ project.license_url }}">{{ project.license }}</a></span>
       </div>
     </footer>

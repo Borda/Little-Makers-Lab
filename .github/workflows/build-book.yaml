@@ -144,7 +144,6 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 10
       matrix:
         chapter: ${{ fromJSON(needs.checks.outputs.chapters) }}
     env:
@@ -271,6 +270,9 @@ jobs:
           pattern: "{book-*-vector,book-*-illustrated,chapter-*-illustrated}"
           merge-multiple: false
       - name: Build the site from the verified PDFs
+        env:
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
+          BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
         run: make docs ARTIFACTS=build/artifacts
       - name: Upload the GitHub Pages artifact
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0

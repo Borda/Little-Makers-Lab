@@ -11,9 +11,12 @@ Used by: The MkDocs theme through the on_env hook.
 import logging
 import os
 import shutil
+import tempfile
 from pathlib import Path
 
 import pymupdf
+from social_cards import write_card
+from typeset import age_range
 
 from build import CONTENT, ROOT, catalogue, ordered_chapters, read
 
@@ -115,54 +118,163 @@ def standalone_chapter(language: str, slug: str, titles: list[str]) -> Path | No
     raise ValueError(f"{source}: chapter does not match the book")
 
 
+def lab_ranges(toc: list[list], start: int, end: int) -> list[tuple[str, int, int]]:
+    """Return one-based, end-exclusive guide ranges within the selected PDF chapter."""
+    end = next((p for level, _, p in toc if level == 1 and start < p < end), end)
+    openings = [(title, page) for level, title, page in toc if level == 2 and start < page < end]
+    return [(title, first, last) for (title, first), (_, last) in zip(openings, openings[1:] + [("", end)])]
+
+
+def lab_data(slug: str, language: str) -> dict:
+    """Expose the same instructions and numeric filter boundaries as the printed activity."""
+    folder = CONTENT / "labs" / slug
+    meta = read(folder / "meta.yaml")
+    copy = read(folder / "langs" / f"{language}.yaml")
+    ages = age_range(meta["age"])
+    prefix = "" if language == "cs" else "en/"
+    return {
+        "slug": slug,
+        "title": copy["title"],
+        "text": copy,
+        "meta": meta,
+        "url": f"{prefix}labs/{slug}/",
+        "image": f"images/lab-{slug}.jpg",
+        "age_min": ages.start,
+        "age_max": ages.stop - 1,
+        "minutes_max": int(str(meta["minutes"]).replace("–", "-").split("-")[-1]),
+        "steps": [" ".join(step) if isinstance(step, list) else step for step in copy["steps"]],
+    }
+
+
+def chapter_labs(pdf, start, end, refs, card, language, site, labels):
+    """Match guide slugs to bookmarks in the actual download, including all template sheets."""
+    ranges = lab_ranges(pdf.get_toc(), start, end)
+    result = []
+    for ref, (title, first, stop) in zip(refs, ranges, strict=True):
+        lab = lab_data(ref, language)
+        if lab["title"] != title:
+            raise ValueError(f"{pdf.name}: wrong lab at page {first}, expected {ref}")
+        lab.update(chapter_title=card["title"], chapter_url=card["url"], pdf=f"{card['pdf']}#page={first}")
+        lab["sheets"] = [f"images/{ref}-{language}-{i}.jpg" for i in range(1, stop - first + 1)]
+        if language == "cs":
+            artwork = pdf[first - 1].get_images()
+            if len(artwork) != 1:
+                raise ValueError(f"{ref}: expected one rendered opening image")
+            picture = pymupdf.Pixmap(pdf, artwork[0][0])
+            if picture.width > 1200:
+                picture.shrink(1)
+            picture.save(site / lab["image"], jpg_quality=88)
+        for index, name in enumerate(lab["sheets"], start=first - 1):
+            pdf[index].get_pixmap(matrix=pymupdf.Matrix(1.6, 1.6)).save(site / name, jpg_quality=84)
+        meta = lab["meta"]
+        subtitle = f"{meta['age']} {labels['years']} · {meta['minutes']} min · {labels['difficulty_names'][meta['difficulty']]}"
+        lab["share"] = f"images/share-{language}-{ref}.jpg"
+        write_card(site / lab["share"], site / lab["image"], title, subtitle, labels["book_name"])
+        result.append(lab)
+    for index, lab in enumerate(result):
+        others = result[index + 1 :] + result[:index]
+        reuse = lab["meta"].get("reuse")
+        lab["related"] = sorted(others, key=lambda other: other["slug"] != reuse)[:3]
+    return result
+
+
+def chapter_cards(site, language, chapters, paths, labels, book, full):
+    """Use chapter-local bookmarks for standalone PDFs and global bookmarks for book fallbacks."""
+    prefix = "" if language == "cs" else "en/"
+    cards = []
+    for slug, chapter in chapters:
+        copy = read(paths[slug].parent / "langs" / f"{language}.yaml")
+        cards.append(
+            {
+                "slug": slug,
+                "number": chapter["number"],
+                "title": copy["title"],
+                "question": copy["question"],
+                "invitation": copy.get("invitation", ""),
+                "url": f"{prefix}chapters/{slug}/",
+            }
+        )
+    with pymupdf.open(full or book) as pdf:
+        pages = chapter_pages(pdf, [card["title"] for card in cards])
+        toc = pdf.get_toc()
+        for card, (_, chapter), page, end in zip(cards, chapters, pages, pages[1:] + [len(pdf) + 1], strict=True):
+            slug = card["slug"]
+            titles = [title for level, title, number in toc if level == 2 and page <= number < end]
+            source = standalone_chapter(language, slug, titles)
+            card.update(page=page, standalone=source is not None, image=f"images/{slug}.jpg")
+            name = source.name if source else "illustrated.pdf" if full else "book.pdf"
+            card["pdf"] = f"downloads/{language}/{name}"
+            if source:
+                shutil.copyfile(source, site / card["pdf"])
+                with pymupdf.open(source) as illustrated:
+                    chapter_pages(illustrated, [card["title"]])
+                    artwork = illustrated[0].get_images()
+                    if not artwork:
+                        raise ValueError(f"{source}: missing illustrated cover")
+                    if language == "cs":
+                        picture = pymupdf.Pixmap(illustrated, artwork[0][0])
+                        if picture.width > 1000:
+                            picture.shrink(1)
+                        picture.save(site / card["image"], jpg_quality=90)
+                    write_previews(illustrated, 1, site / "images", f"{slug}-{language}")
+                    card["labs"] = chapter_labs(
+                        illustrated, 1, len(illustrated) + 1, chapter["labs"], card, language, site, labels
+                    )
+            else:
+                write_previews(pdf, page, site / "images", f"{slug}-{language}")
+                card["labs"] = chapter_labs(pdf, page, end, chapter["labs"], card, language, site, labels)
+            card["share"] = f"images/share-chapter-{language}-{slug}.jpg"
+            write_card(
+                site / card["share"],
+                site / card["image"],
+                card["title"],
+                f"{labels['chapter']} {card['number']}",
+                labels["book_name"],
+            )
+    return cards
+
+
+# Live reload cleans its output directory on every edit. Only the server keeps a private
+# snapshot of the PDF-derived files. An ordinary build always reads its own inputs.
+_preview_dir: tempfile.TemporaryDirectory | None = None
+_preview_editions: dict = {}
+
+
+def on_startup(*, command: str, dirty: bool) -> None:
+    """Keep generated sheets outside the live server's disposable output directory."""
+    global _preview_dir
+    if command == "serve":
+        _preview_dir = tempfile.TemporaryDirectory(prefix="makers-preview-")
+
+
+def on_shutdown() -> None:
+    """Release the live preview snapshot after the server stops."""
+    global _preview_dir
+    if _preview_dir:
+        _preview_dir.cleanup()
+        _preview_dir = None
+        _preview_editions.clear()
+
+
 def on_env(env, *, config, files):
     """Populate localized cards after MkDocs has cleaned its output directory."""
-    site = Path(config.site_dir)
+    site = Path(_preview_dir.name) if _preview_dir else Path(config.site_dir)
     images = site / "images"
     images.mkdir(parents=True, exist_ok=True)
     _labs, paths = catalogue()
     chapters = ordered_chapters(paths)
-    editions = {}
+    editions = _preview_editions if _preview_dir else {}
     for language in ("cs", "en"):
         downloads = site / "downloads" / language
         downloads.mkdir(parents=True, exist_ok=True)
         labels = read(CONTENT / "langs" / f"{language}.yaml")
-        cards = []
-        for slug, chapter in chapters:
-            text = read(paths[slug].parent / "langs" / f"{language}.yaml")
-            cards.append(
-                {"slug": slug, "number": chapter["number"], "title": text["title"], "question": text["question"]}
-            )
         book = pdf_source(language)
         full = illustrated_book(language, book)
+        if language in editions and labels == editions[language]["labels"]:
+            continue
         if full:
             shutil.copyfile(full, downloads / "illustrated.pdf")
-        with pymupdf.open(full or book) as pdf:
-            pages = chapter_pages(pdf, [card["title"] for card in cards])
-            toc = pdf.get_toc()
-            ends = pages[1:] + [len(pdf) + 1]
-            for card, page, end in zip(cards, pages, ends, strict=True):
-                card["page"] = page
-                slug = card["slug"]
-                titles = [title for level, title, number in toc if level == 2 and page <= number < end]
-                source = standalone_chapter(language, slug, titles)
-                card["standalone"] = source is not None
-                if source:
-                    with pymupdf.open(source) as illustrated:
-                        chapter_pages(illustrated, [card["title"]])
-                        cover = illustrated[0]
-                        artwork = cover.get_images()
-                        if not artwork:
-                            raise ValueError(f"{source}: missing illustrated cover")
-                        if language == "cs":
-                            picture = pymupdf.Pixmap(illustrated, artwork[0][0])
-                            if picture.width > 1000:
-                                picture.shrink(1)
-                            picture.save(images / f"{slug}.jpg", jpg_quality=90)
-                        write_previews(illustrated, 1, images, f"{slug}-{language}")
-                    shutil.copyfile(source, downloads / source.name)
-                else:
-                    write_previews(pdf, page, images, f"{slug}-en")
+        cards = chapter_cards(site, language, chapters, paths, labels, book, full)
         shutil.copyfile(book, downloads / "book.pdf")
         editions[language] = {
             "labels": labels,
@@ -170,6 +282,8 @@ def on_env(env, *, config, files):
             "size": round(book.stat().st_size / 1_000_000),
             "illustrated_size": round(full.stat().st_size / 1_000_000) if full else None,
         }
+    if _preview_dir:
+        shutil.copytree(site, config.site_dir, dirs_exist_ok=True)
     env.globals.update(
         editions=editions,
         total=len({lab for _, data in chapters for lab in data["labs"]}),
