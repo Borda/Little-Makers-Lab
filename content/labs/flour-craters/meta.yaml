@@ -1,0 +1,12 @@
+model: flour-craters
+views:
+  preview: { position: [-16, -55, 55], target: [0, -1.7, 2.4], scale: 52, size: [1440, 880] }
+  lab: { position: [-7, -56, 48], target: [0, -1.7, 2.4], scale: 53, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 cm
+comparison: drawings/heights.svg

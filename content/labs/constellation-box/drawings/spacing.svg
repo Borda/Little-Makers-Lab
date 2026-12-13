@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96">
+  <title>Identify the horizontal pair on the box and compare it on a nearby and a more distant wall</title>
+  <path d="M4 4h80v67H4Z" fill="#efcfaa" stroke="#573e2e" stroke-width="2"/>
+  <path d="M116 4h80v67h-80ZM232 4h80v67h-80Z" fill="#203044" stroke="#152336" stroke-width="2"/>
+  <path d="M94 37h12m101 0h15" stroke="#2c5e70" stroke-width="3"/>
+  <path d="m104 32 7 5-7 5Zm115 0 7 5-7 5Z" fill="#2c5e70"/>
+  <g fill="#563921">
+    <circle cx="35" cy="42" r="2.8"/><circle cx="55" cy="42" r="2.8"/><circle cx="35" cy="22" r="2.8"/>
+  </g>
+  <g fill="#ffe0a2" stroke="#dfa950" stroke-width="1">
+    <circle cx="142" cy="47" r="3.5"/><circle cx="170" cy="47" r="3.5"/><circle cx="142" cy="19" r="3.5"/>
+    <circle cx="248" cy="55" r="4.5"/><circle cx="294" cy="55" r="4.5"/><circle cx="248" cy="9" r="4.5"/>
+  </g>
+  <path d="M35 49v10m20-10v10M36 55h18" fill="none" stroke="#573e2e" stroke-width="1.8"/>
+  <path d="M142 54v10m28-10v10m-27-4h26m79 1v7m46-7v7m-45-3h44" fill="none" stroke="#faf2db" stroke-width="1.8"/>
+  <text x="44" y="91" fill="#203044" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle">3 cm</text>
+  <text x="156" y="91" fill="#203044" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle">10 cm</text>
+  <text x="272" y="91" fill="#203044" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle">30 cm</text>
+</svg>

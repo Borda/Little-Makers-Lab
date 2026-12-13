@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="150" viewBox="0 0 460 150">
+  <title>A · B · C</title>
+  <rect x="1" y="1" width="458" height="148" rx="13" fill="#eef2f4"/>
+  <path d="M102 69H397" stroke="#728694" stroke-width="2" stroke-dasharray="7 7"/>
+  <rect x="19" y="48" width="82" height="44" rx="10" fill="#da782f" stroke="#673a37" stroke-width="2.5"/>
+  <path d="M35 48v44m44-44v44" stroke="#314253" stroke-width="8"/>
+  <rect x="94" y="45" width="13" height="50" rx="4" fill="#384866"/>
+  <path d="M107 53v34" stroke="#ffce72" stroke-width="4" stroke-linecap="round"/>
+  <rect x="158" y="14" width="89" height="114" rx="5" fill="#fbf8eb" stroke="#c1bba7" stroke-width="2"/>
+  <path d="M224 33h23m-23 37h23m-23 37h23" stroke="#665d65" stroke-width="2"/>
+  <path d="M213 33v74" stroke="#657682" stroke-width="2" stroke-dasharray="5 6"/>
+  <g fill="#b9ad9d" stroke="#6c6057" stroke-width="2">
+    <circle cx="213" cy="33" r="14" opacity=".45"/>
+    <circle cx="213" cy="70" r="14"/>
+    <circle cx="213" cy="107" r="14" opacity=".45"/>
+  </g>
+  <text x="179" y="42" text-anchor="middle" fill="#253544" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">A</text>
+  <text x="179" y="79" text-anchor="middle" fill="#253544" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">B</text>
+  <text x="179" y="116" text-anchor="middle" fill="#253544" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">C</text>
+  <path d="M258 36v31m0 6v31m-4-63 4-5 4 5m-8 21 4 5 4-5m-8 16 4-5 4 5m-8 21 4 5 4-5" fill="none" stroke="#28628a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="269" y="61" fill="#245678" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">5 cm</text>
+  <text x="269" y="98" fill="#245678" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">5 cm</text>
+  <circle cx="388" cy="70" r="52" fill="#99c8dc" stroke="#397387" stroke-width="2.5"/>
+  <path d="M370 22q-14 46 0 95m23-99q20 53 1 104m-52-64q47-22 92 0m-93 23q48 23 93 0" fill="none" stroke="#4f8d9f" stroke-width="1.5" opacity=".64"/>
+  <path d="M213 128v15m123-73v73" stroke="#28628a" stroke-width="1.8"/>
+  <path d="M219 136h18m76 0h16m-105-4-5 4 5 4m100-8 5 4-5 4" fill="none" stroke="#28628a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="274" y="145" text-anchor="middle" fill="#245678" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">6 cm</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="stars" stroke="#BAD8FB" stroke-width="4">
+      <path d="M37 33H53M45 25V41M138 305H154M146 297V313M190 57H200M195 52V62"/>
+      <circle cx="102" cy="63" r="3" fill="#FFFFFF" stroke="none"/>
+      <circle cx="52" cy="283" r="4" fill="#FFFFFF" stroke="none"/>
+      <circle cx="215" cy="316" r="3" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <circle id="night" r="89" fill="#365274" stroke="#BCD6EA" stroke-width="4"/>
+    <g id="east" fill="#E0BD80" stroke="none">
+      <circle cx="66" cy="-22" r="8"/>
+      <circle cx="64" cy="31" r="6"/>
+    </g>
+    <g id="centre" fill="#E0BD80" stroke="none">
+      <circle cx="32" cy="-37" r="16"/>
+      <circle cx="17" cy="-10" r="8"/>
+      <circle cx="14" cy="56" r="9"/>
+      <circle cx="33" cy="50" r="5"/>
+    </g>
+    <g id="west" fill="#E0BD80" stroke="none">
+      <circle cx="-36" cy="-29" r="11"/>
+      <circle cx="-25" cy="25" r="19"/>
+      <circle cx="-13" cy="-55" r="8"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#173653"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <use xlink:href="#stars"/>
+    <use xlink:href="#stars" x="241"/>
+    <use xlink:href="#stars" x="482"/>
+    <use xlink:href="#stars" x="723"/>
+    <g transform="translate(133 180)">
+      <use xlink:href="#night"/>
+      <path d="M0 -87A87 87 0 0 1 0 87A58 87 0 0 0 0 -87Z" fill="#FFE9AD" stroke="none"/>
+      <use xlink:href="#east"/>
+    </g>
+    <g transform="translate(378 180)">
+      <use xlink:href="#night"/>
+      <path d="M0 -87A87 87 0 0 1 0 87Z" fill="#FFE9AD" stroke="none"/>
+      <use xlink:href="#east"/>
+      <use xlink:href="#centre"/>
+    </g>
+    <g transform="translate(623 180)">
+      <use xlink:href="#night"/>
+      <path d="M0 -87A87 87 0 0 1 0 87A58 87 0 0 1 0 -87Z" fill="#FFE9AD" stroke="none"/>
+      <use xlink:href="#east"/>
+      <use xlink:href="#centre"/>
+      <use xlink:href="#west"/>
+    </g>
+    <g transform="translate(868 180)">
+      <use xlink:href="#night"/>
+      <circle r="87" fill="#FFE9AD" stroke="none"/>
+      <use xlink:href="#east"/>
+      <use xlink:href="#centre"/>
+      <use xlink:href="#west"/>
+      <circle cx="-66" cy="-6" r="10" fill="#E0BD80" stroke="none"/>
+    </g>
+    <path d="M237 180H273L260 166M273 180L260 194M482 180H518L505 166M518 180L505 194M727 180H763L750 166M763 180L750 194" stroke="#FFFFFF" stroke-width="7"/>
+  </g>
+</svg>

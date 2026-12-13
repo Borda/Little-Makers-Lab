@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="16" y="24" width="368" height="160" rx="2" fill="#F3EDDF" stroke="#153449" stroke-width="3"/>
+  <path d="M81 104h14m-7 -7v14" fill="none" stroke="#153449" stroke-width="3"/>
+  <text x="88" y="211" font-family="Noto Sans, sans-serif" font-size="26" text-anchor="middle" font-weight="bold" fill="#153449">A</text>
+  <path d="M193 104h14m-7 -7v14" fill="none" stroke="#153449" stroke-width="3"/>
+  <text x="200" y="211" font-family="Noto Sans, sans-serif" font-size="26" text-anchor="middle" font-weight="bold" fill="#153449">B</text>
+  <path d="M305 104h14m-7 -7v14" fill="none" stroke="#153449" stroke-width="3"/>
+  <text x="312" y="211" font-family="Noto Sans, sans-serif" font-size="26" text-anchor="middle" font-weight="bold" fill="#153449">C</text>
+  <ellipse cx="56" cy="72" rx="24" ry="24" fill="#BAA69C" stroke="#544B5C" stroke-width="3"/>
+  <ellipse cx="120" cy="136" rx="24" ry="24" fill="#BAA69C" stroke="#544B5C" stroke-width="3"/>
+  <ellipse cx="232" cy="72" rx="24" ry="24" fill="#BAA69C" stroke="#544B5C" stroke-width="3"/>
+  <g transform="translate(32 48) rotate(0) scale(0.8)">
+  <rect x="0" y="0" width="140" height="140" rx="2" fill="none" stroke="#06736C" stroke-width="3"/>
+  <path d="M30 30H110V110H30Z" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M63 70h14m-7 -7v14" fill="none" stroke="#06736C" stroke-width="3"/>
+  <ellipse cx="30" cy="30" rx="20" ry="20" fill="none" stroke="#06736C" stroke-width="4"/>
+  <ellipse cx="30" cy="110" rx="20" ry="20" fill="none" stroke="#06736C" stroke-width="4"/>
+  <ellipse cx="110" cy="30" rx="20" ry="20" fill="none" stroke="#06736C" stroke-width="4"/>
+  <ellipse cx="110" cy="110" rx="20" ry="20" fill="none" stroke="#06736C" stroke-width="4"/>
+  </g>
+  <path d="M200 104H232V72M88 104H56V72M88 104H120V136" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="4 4"/>
+  <g transform="translate(255 66) rotate(-25) scale(1)">
+  <path d="M0 0L20 -6H86V6H20Z" fill="#FAC151" stroke="#153449" stroke-width="2"/>
+  <path d="M0 0L9 -3V3Z" fill="#153449" stroke="#153449" stroke-width="3"/>
+  <path d="M20 -6V6M72 -6V6" fill="none" stroke="#153449" stroke-width="3"/>
+  </g>
+  <text x="302" y="152" font-family="Noto Sans, sans-serif" font-size="26" text-anchor="middle" font-weight="bold" fill="#153449">3 cm</text>
+  <path d="M251 89L272 129" fill="none" stroke="#06736C" stroke-width="3"/>
+  <path d="M153 144L191 144" fill="none" stroke="#1C62A4" stroke-width="5"/>
+  <g transform="translate(191 144) rotate(0.0) scale(1)">
+  <path d="M0 0L-13 7V-7Z" fill="#1C62A4" stroke="#1C62A4" stroke-width="2"/>
+  </g>
+</svg>

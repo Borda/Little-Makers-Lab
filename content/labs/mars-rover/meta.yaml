@@ -1,0 +1,12 @@
+model: mars-rover
+views:
+  preview: { position: [-11, -32, 54], target: [0, 0.4, 0], scale: 66, size: [1440, 640] }
+  lab: { position: [-11, -32, 54], target: [0, 0.4, 0], scale: 66, size: [1440, 640] }
+minutes: 20
+age: 7–13
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/commands.svg

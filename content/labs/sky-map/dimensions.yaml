@@ -1,0 +1,11 @@
+# Centimetres. Each row has an outer guide star and two nearby inner stars.
+wheel_radius: 10
+paper_thickness: 0.04
+horizon_offset: 5
+card_width: 20
+card_depth: 8
+card_thickness: 0.16
+sky_groups:
+  - [[-2, 0], [-1, 0.7], [-0.8, -0.9]]
+  - [[0, 4], [-0.7, 3.2], [0.8, 2.8]]
+  - [[5.6, -4.2], [4, -4.2], [3.8, -2.6]]

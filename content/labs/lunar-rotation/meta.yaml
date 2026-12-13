@@ -1,0 +1,12 @@
+model: lunar-rotation
+views:
+  preview: { position: [108, -179, 143], target: [0, 8, 29], scale: 241, size: [1440, 880] }
+  lab: { position: [108, -179, 143], target: [0, 8, 29], scale: 241, size: [1440, 760] }
+minutes: 15
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 75 cm
+comparison: drawings/orbit.svg

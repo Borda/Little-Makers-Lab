@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="164" viewBox="0 0 510 164">
+  <title>Table plan for three positions around the lens</title>
+  <path d="M155 134a100 100 0 0 1 200 0" fill="none" stroke="#9eb4c3" stroke-width="4" stroke-dasharray="8 7"/>
+  <path d="M183 134H229M281 134H327M255 108V62" fill="none" stroke="#a77421" stroke-width="4"/>
+  <path d="m178 134 14-7v14Zm154 0-14-7v14ZM255 57l-7 14h14Z" fill="#a77421"/>
+  <circle cx="255" cy="134" r="22" fill="#edb646" stroke="#77500b" stroke-width="4"/>
+  <path d="M247 134h16m-8-8v16" stroke="#77500b" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#8bced2" stroke="#1c62a4" stroke-width="4">
+    <circle cx="155" cy="134" r="21"/>
+    <circle cx="255" cy="34" r="21"/>
+    <circle cx="355" cy="134" r="21"/>
+  </g>
+  <path d="M147 134h21m79-100h21m79 100h21" stroke="#153449" stroke-width="4"/>
+  <path d="m175 134-13-8v16ZM275 34l-13-8v16Zm100 100-13-8v16Z" fill="#153449"/>
+  <text x="109" y="146" font-size="37" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" fill="#153449">A</text>
+  <text x="207" y="47" font-size="37" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" fill="#153449">B</text>
+  <text x="399" y="146" font-size="37" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" fill="#153449">C</text>
+  <text x="109" y="85" font-size="32" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" fill="#153449">30 cm</text>
+  <path d="M145 79h42l18 43" fill="none" stroke="#153449" stroke-width="3"/>
+</svg>

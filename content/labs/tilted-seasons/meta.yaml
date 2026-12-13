@@ -1,0 +1,12 @@
+model: tilted-seasons
+views:
+  preview: { position: [10, -63, 48], target: [18, 0, 3.8], scale: 56, size: [1440, 880] }
+  lab: { position: [10, -63, 48], target: [18, 0, 3.8], scale: 56, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 cm
+comparison: drawings/positions.svg

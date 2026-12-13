@@ -1,0 +1,12 @@
+# Centimetres. Tray dimensions are internal. Drop height starts at the ball's underside.
+tray: [30, 20, 7]
+tray_wall: 0.5
+sand_depth: 3
+ball_diameter: 5
+ball_after_drop: [8, 3]
+release_heights: [10, 20, 30]
+ruler: [30, 2.7, 0.22]
+
+# Illustrative surface after one drop. These dimensions depict a measurable example.
+example_radius: 3.2
+example_depth: 1.1

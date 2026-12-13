@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="148" viewBox="0 0 510 148">
+  <defs>
+    <g id="ball" stroke-linejoin="round">
+      <path d="M-83 -23 L-32 -36 V36 L-83 23 Z" fill="#FFF2AE"/>
+      <path d="M-79 -12 H-46 M-79 0 H-46 M-79 12 H-46" fill="none" stroke="#DB8016" stroke-width="4"/>
+      <circle r="43" fill="#274265"/>
+      <path d="M-8 -42 A43 43 0 0 0 -8 42 Q-1 0 -8 -42" fill="#FFE898"/>
+      <circle r="43" fill="none" stroke="#132C4C" stroke-width="3"/>
+    </g>
+    <g id="dot">
+      <rect x="-45" y="-13" width="21" height="26" rx="4" fill="#FFCD33" stroke="#FFF" stroke-width="2"/>
+      <circle cx="-35" r="7" fill="#102442"/>
+    </g>
+  </defs>
+  <g transform="translate(85 74)">
+    <use href="#ball"/><use href="#dot"/>
+  </g>
+  <g transform="translate(255 74)">
+    <use href="#ball"/><use href="#dot" transform="rotate(180)"/>
+  </g>
+  <g transform="translate(425 74)">
+    <use href="#ball"/><use href="#dot"/>
+  </g>
+  <g stroke="#1C62A4" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M196 93 C214 153 300 153 314 93 L297 103 M314 93 L320 114"/>
+    <path d="M484 55 C466 -5 380 -5 366 55 L383 45 M366 55 L360 34"/>
+  </g>
+</svg>

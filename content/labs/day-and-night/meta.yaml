@@ -1,0 +1,12 @@
+model: day-and-night
+views:
+  preview: { position: [-70, -75, 43], target: [-8, 0, 10], scale: 34, size: [1440, 940] }
+  lab: { position: [-66, -86, 29], target: [-9, 0, 9.5], scale: 36, size: [1440, 800] }
+minutes: 15
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/turns.svg

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="106" viewBox="0 0 500 106">
+  <g fill="none" stroke="#1C62A4" stroke-width="3">
+    <path d="M35 41V68M145 41V68M255 41V68M365 41V68"/>
+    <path d="M42 55H358"/>
+    <path d="M55 48L42 55L55 62M345 48L358 55L345 62" stroke-linejoin="round"/>
+  </g>
+  <g fill="#153449">
+    <circle cx="35" cy="85" r="10"/>
+    <circle cx="145" cy="85" r="10"/>
+    <circle cx="255" cy="85" r="10"/>
+    <circle cx="365" cy="85" r="10"/>
+  </g>
+  <g fill="#1C62A4">
+    <text x="26" y="32" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">0</text>
+    <text x="127" y="32" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">10</text>
+    <text x="237" y="32" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">20</text>
+    <text x="347" y="32" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">30</text>
+    <text x="409" y="32" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">min</text>
+    <text x="409" y="94" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">mm</text>
+  </g>
+</svg>

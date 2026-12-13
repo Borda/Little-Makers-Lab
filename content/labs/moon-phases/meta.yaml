@@ -1,0 +1,12 @@
+model: moon-phases
+views:
+  preview: { position: [51, -131, 57], target: [-33, 26, 13.8], scale: 86, size: [1440, 880] }
+  lab: { position: [49, -138, 48], target: [-33, 26, 13.8], scale: 86, size: [1440, 730] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/positions.svg

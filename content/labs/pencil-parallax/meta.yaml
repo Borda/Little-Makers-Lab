@@ -1,0 +1,12 @@
+model: pencil-parallax
+views:
+  preview: { position: [78, -55, 60], target: [0, 63, 12], scale: 91, size: [1440, 880] }
+  lab: { position: [78, -55, 60], target: [0, 63, 12], scale: 91, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 90 cm
+comparison: drawings/sightlines.svg

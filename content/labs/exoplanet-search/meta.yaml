@@ -1,0 +1,12 @@
+model: exoplanet-search
+views:
+  preview: { position: [-2, -11, 42], target: [0, 0, 0], scale: 30, size: [1440, 690] }
+  lab: { position: [-2, -11, 42], target: [0, 0, 0], scale: 30, size: [1440, 690] }
+minutes: 20
+age: 7–13
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: "7"
+comparison: drawings/records.svg

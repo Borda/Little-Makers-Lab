@@ -1,0 +1,12 @@
+model: spacesuit-gloves
+views:
+  preview: { position: [-3, -45, 54], target: [0, -3, 0.6], scale: 50, size: [1440, 880] }
+  lab: { position: [0, -37, 58], target: [0, -3, 0.6], scale: 50, size: [1440, 760] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 × Ø 5 cm
+comparison: drawings/transfer.svg

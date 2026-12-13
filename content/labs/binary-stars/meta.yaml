@@ -1,0 +1,12 @@
+model: binary-stars
+views:
+  preview: { position: [10, -29, 23], target: [0, 0, 4], scale: 24, size: [1440, 880] }
+  lab: { position: [8, -29, 22], target: [0, 0, 4.7], scale: 28, size: [1440, 760] }
+minutes: 25
+age: 6–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 16 cm
+comparison: drawings/balance.svg

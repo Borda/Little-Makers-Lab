@@ -1,0 +1,12 @@
+model: saturn-rings
+views:
+  preview: { position: [-10, -26, 19], target: [0, 0, 3], scale: 19, size: [1440, 880] }
+  lab: { position: [1, -28, 17], target: [0, 0, 3], scale: 19, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 14 cm
+comparison: drawings/views.svg

@@ -1,0 +1,9 @@
+# Centimetres. Position the crosses along the long axis.
+map: [23, 10, 0.035]
+sheet: [7, 7, 0.05]
+foot_spacing: 4
+foot_diameter: 2
+site_centres: [-7, 0, 7]
+craters: [[-9, 2], [-5, -2], [2, 2]]
+crater_diameter: 3
+expected_contacts: [2, 1, 0]

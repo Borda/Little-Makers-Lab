@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="star" d="M0 -14Q2 -2 14 0Q2 2 0 14Q-2 2 -14 0Q-2 -2 0 -14Z" fill="#FFF0A3"/>
+    <g id="dot">
+      <circle r="8" fill="#FFE48B"/>
+      <circle r="3" fill="#FFF8D6"/>
+    </g>
+  </defs>
+  <rect x="4" y="4" width="626" height="352" rx="29" fill="#173653"/>
+  <rect x="666" y="4" width="330" height="352" rx="29" fill="#173653"/>
+  <path d="M240 113L349 93V240L240 265Z" fill="#244763" stroke="#8BABCA" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M68 230L422 64M68 230L500 146M68 230L581 217" fill="none" stroke="#A7CEE6" stroke-width="3" stroke-dasharray="8 8"/>
+  <path d="M278 131L330 179L304 224Z" fill="none" stroke="#FFE48B" stroke-width="3" stroke-linejoin="round"/>
+  <use xlink:href="#dot" x="278" y="131"/>
+  <use xlink:href="#dot" x="330" y="179"/>
+  <use xlink:href="#dot" x="304" y="224"/>
+  <use xlink:href="#star" x="422" y="64"/>
+  <use xlink:href="#star" x="500" y="146"/>
+  <use xlink:href="#star" x="581" y="217"/>
+  <path d="M29 230Q49 202 77 230Q49 258 29 230Z" fill="#EAF7FF" stroke="#96CADF" stroke-width="4"/>
+  <circle cx="61" cy="230" r="9" fill="#24546C"/>
+  <circle cx="64" cy="228" r="3" fill="#FFFFFF"/>
+  <g fill="#9EC6EA">
+    <circle cx="143" cy="69" r="4"/><circle cx="192" cy="114" r="3"/><circle cx="378" cy="55" r="3"/>
+    <circle cx="563" cy="59" r="4"/><circle cx="463" cy="239" r="3"/><circle cx="540" cy="303" r="4"/>
+    <circle cx="206" cy="315" r="3"/><circle cx="360" cy="287" r="4"/>
+    <circle cx="723" cy="81" r="4"/><circle cx="926" cy="66" r="3"/><circle cx="959" cy="136" r="4"/>
+    <circle cx="918" cy="279" r="3"/><circle cx="725" cy="257" r="3"/><circle cx="782" cy="310" r="4"/>
+  </g>
+  <path d="M611 180H688M665 161L688 180L665 199" fill="none" stroke="#9ED7ED" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M778 107L888 180L833 243Z" fill="none" stroke="#FFE48B" stroke-width="4" stroke-linejoin="round"/>
+  <use xlink:href="#star" x="778" y="107"/>
+  <use xlink:href="#star" x="888" y="180"/>
+  <use xlink:href="#star" x="833" y="243"/>
+</svg>

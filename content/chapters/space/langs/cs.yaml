@@ -1,0 +1,75 @@
+title: Vesmír a hvězdy
+question: Proč nám Slunce svítí tak jasně a ostatní hvězdy jsou jen tečky?
+invitation: Stín se během dne otáčí a Měsíc mění tvar. Co bys viděl, kdybys mohl pozorovat Zemi z dálky?
+lessons:
+  rotation:
+    title: Kam se večer schová Slunce?
+    principle: Na zahradě se stmívá. Země se otáčí kolem své osy a unáší tě s sebou. Když se tvoje část Země odvrátí od Slunce, začne u tebe noc.
+    cases:
+      day-and-night:
+        - Ráno u okna
+        - Otáčením Země se tvoje město zase dostane na osvětlenou stranu. Nad východním obzorem se objeví Slunce.
+      pencil-sundial:
+        - Sluneční hodiny
+        - Jak se Země otáčí, dopadá na tyčku světlo z jiného směru. Stín se během dne posouvá od značky ke značce.
+      picnic:
+        - Deka pod stromem
+        - Odpoledne svítí Slunce z jiné strany než ráno. Stín stromu se tak může z deky přesunout až za ni.
+    sketch: Označ na Zemi, kde se právě rozednívá.
+  phases:
+    title: Proč Měsíc dorůstá?
+    principle: Včera úzký srpek, dnes o kousek širší. Slunce osvětluje polovinu Měsíce. Jak Měsíc obíhá kolem Země, mění se, kolik z té světlé poloviny vidíš.
+    cases:
+      eclipse-model:
+        - Zatmění Slunce
+        - Při novu se Měsíc někdy dostane přesně mezi Slunce a Zemi. Kam na Zemi pak dopadne jeho stín?
+      moon-phases:
+        - První čtvrť
+        - Po čtvrtině oběhu od novu vidíš osvětlenou polovinu měsíčního kotouče. Druhá polovina zůstává ve tmě.
+      full-moon:
+        - Úplněk
+        - Když je Měsíc na obloze naproti Slunci, ukazuje nám celou osvětlenou tvář. Vidíš kulatý kotouč.
+    sketch: Nakresli Měsíc mezi první čtvrtí a úplňkem.
+  starlight:
+    title: Proč hvězdy svítí různě jasně?
+    principle: Na večerní obloze září dvě hvězdy. Jasnější z nich může vydávat víc světla, nebo je k nám blíž. Čím dál světlo putuje, tím větší plochu osvítí.
+    cases:
+      our-star:
+        - Slunce za oknem
+        - Slunce je naše nejbližší hvězda. Vyrábí si vlastní světlo. Měsíc k nám sluneční světlo jen odráží.
+      star-brightness:
+        - Baterka na výletě
+        - Posviť na papír. Vzdaluj ho od baterky. Když se světelná skvrna zvětší, na každý čtvereček zbude méně světla.
+      beam:
+        - Čtyři políčka
+        - Na obrázku dopadá stejný svazek paprsků ve dvojnásobné vzdálenosti na čtyřikrát větší plochu.
+    sketch: Nakresli, kam paprsky poletí dál.
+  star-patterns:
+    title: Jsou hvězdy v souhvězdí u sebe?
+    principle: Z okna vidíš dva stromy zdánlivě vedle sebe. Venku zjistíš, že jeden roste o hodně dál. Také hvězdy v souhvězdí mohou být od nás různě daleko. Ze Země vidíme jejich obrazec tak, jak se nám z našeho místa promítá na oblohu.
+    cases:
+      trees-from-a-window:
+        - Stromy za oknem
+        - Rozhlédni se z různých míst u okna. Sleduj, jestli blízký kmen někdy zakryje ten vzdálený.
+      pencils-on-a-table:
+        - Tužky na stole
+        - Polož na stůl dvě tužky v různých vzdálenostech a podívej se na ně shora a z boku. Kdy se ti v pohledu překryjí?
+      constellation-box:
+        - Hvězdy na stěně
+        - Světlo ze tří dírek v krabici vytvoří na stěně obrazec. Tak si můžeš promítnout vlastní souhvězdí.
+    sketch: Nakresli obrazec, který bys čekal při pohledu z boku.
+  changing-viewpoint:
+    title: Co se změní, když obejdeš lampu?
+    principle: Uprostřed pokoje svítí lampa. Díváš se na ni z jedné strany a vidíš za ní okno. Obejdeš ji a najednou je za ní skříň. Lampa stojí pořád stejně. Změnilo se místo, odkud ji pozoruješ.
+    cases:
+      tilted-seasons:
+        - Nakloněná Země
+        - Osa Země během roku míří téměř stále stejně. Na opačných stranách oběžné dráhy je ke Slunci přikloněná jiná polokoule.
+      pencil-parallax:
+        - Tužka u okna
+        - Každé oko vidí tužku trochu odjinud. Čím blíž ji držíš, tím víc se vůči vzdálenému pozadí zdánlivě posune.
+      lunar-rotation:
+        - Cesta kolem židle
+        - Když se při obcházení stále díváš na židli, otočíš se i kolem sebe. Měsíc nám podobně ukazuje stejnou stranu.
+    sketch: Co uvidíš za lampou po půl okruhu?
+    check: Nakresli lampu mezi dvě děti. Za jedním je okno, za druhým skříň. Kdo uvidí za lampou okno?
