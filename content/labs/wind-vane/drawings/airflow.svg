@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 107" role="img">
+  <title>Two starting positions seen from above with equal strokes from opposite sides</title>
+  <rect width="320" height="107" rx="9" fill="#edf6f5"/>
+  <path d="M160 12v83" stroke="#b5cccc" stroke-width="2"/>
+  <defs>
+    <g id="vane">
+      <ellipse cx="0" cy="53" rx="18" ry="17" fill="#9baec0" stroke="#47678c" stroke-width="2"/>
+      <path d="M0 22v66" stroke="#237976" stroke-width="5" stroke-linecap="round"/>
+      <path d="M0 13l-6 14H6z" fill="#f3a05f" stroke="#9e4d32" stroke-width="1.7"/>
+      <path d="M0 69v24" stroke="#a56a24" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="0" cy="53" r="3.8" fill="#f1f2eb" stroke="#325668" stroke-width="1.7"/>
+    </g>
+    <g id="fan">
+      <path d="M16 27l16 5v45l-16 5z" fill="#d4ae7c" stroke="#8f6c49" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M23 33v42" stroke="#f2dcb9" stroke-width="2"/>
+      <path d="M42 55h37m-30-10h21m-21 20h21" stroke="#216485" stroke-width="2.7" stroke-linecap="round"/>
+      <path d="M83 55l-10-6v12z" fill="#216485"/>
+    </g>
+  </defs>
+  <use href="#vane" x="111"/>
+  <use href="#fan"/>
+  <use href="#vane" x="209"/>
+  <use href="#fan" transform="translate(320 0) scale(-1 1)"/>
+</svg>

@@ -1,0 +1,12 @@
+model: rain-streaks
+views:
+  preview: { position: [24, -77, 54], target: [0, 0, 4], scale: 44, size: [1440, 880] }
+  lab: { position: [16, -80, 55], target: [0, 0, 4], scale: 45, size: [1440, 760] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/tracks.svg

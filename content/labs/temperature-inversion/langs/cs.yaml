@@ -1,0 +1,26 @@
+title: Teplotní inverze
+question: 🔮 Odhadni – Kde je výš tepleji než o kousek níž?
+materials:
+  - item: 📄 Papír na zápis
+tools:
+  - item: ✏️ Tužka
+  - item: 📏 Pravítko
+    alternative: okraj kartonu
+steps:
+  - Najdi v obrázku tři vymyšlené profily A, B a C. Dole je výška 0 m.
+  - Projdi A odspodu nahoru. U každé dvojice sousedních údajů zkus říct, jestli je výš tepleji.
+  - ✅ Zapiš rozmezí výšek, kde teplota stoupá, a rozdíl ve °C. Když nestoupá nikde, dej pomlčku.
+  - Stejně přečti B a C. Sousední stoupající úseky spoj do jednoho rozmezí.
+rows: [Profil, Rozmezí (m), Nárůst (°C)]
+variants: [A, B, C]
+reason: V inverzi je ve vyšším místě tepleji než o kousek níž.
+help: U stolu ukažte, jak sledovat sloupec pravítkem.
+challenges:
+  - Ukaž nejchladnější místo v B.
+  - Porovnej nárůst teplot v B a C.
+  - Změň jediný údaj, ať má A inverzi.
+how: 🛠️ Připrav zápis
+why: 💡 Pochop, co je inverze
+test: 🧪 Porovnej profily
+improve: 🚀 Vylepši porovnání
+gap: Výškový krok

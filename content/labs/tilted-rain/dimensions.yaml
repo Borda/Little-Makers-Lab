@@ -1,0 +1,7 @@
+# Centimetres. Towns and the rain band share the same local origin in each frame.
+frame_size: [10, 7]
+frame_gap: 1
+band_centres: [-3, 0, 3]
+band_radius: [0.85, 2.85]
+towns: [[-3, 0], [0, 0], [3, 0], [2, 2.55]]
+cover_size: [10.4, 7.4]

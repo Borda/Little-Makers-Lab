@@ -1,0 +1,12 @@
+model: pressure-map
+views:
+  preview: { position: [4, -26, 49], target: [0, 0, 0], scale: 26.5, size: [1440, 880] }
+  lab: { position: [1, -24, 58], target: [0, 0, 0], scale: 26.5, size: [1440, 760] }
+minutes: 20
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B · C
+comparison: drawings/isobars.svg

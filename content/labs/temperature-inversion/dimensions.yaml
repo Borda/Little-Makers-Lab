@@ -1,0 +1,15 @@
+# Physical dimensions in centimetres. The heights and temperatures are model data in metres and degrees Celsius.
+page_width: 16
+page_depth: 9
+column_pitch: 3.1
+row_pitch: 1.45
+heights: [0, 100, 200, 300]
+profiles:
+  A: [14, 12, 10, 8]
+  B: [8, 10, 12, 10]
+  C: [12, 10, 11, 12]
+# Dry runs check the expected intervals and rises against all displayed profiles.
+intervals:
+  A: []
+  B: [[0, 200, 4]]
+  C: [[100, 300, 2]]

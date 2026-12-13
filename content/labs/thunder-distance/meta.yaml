@@ -1,0 +1,12 @@
+model: thunder-distance
+views:
+  preview: { position: [-4, -26, 42], target: [0, 0, 0], scale: 17.4, size: [1440, 880] }
+  lab: { position: [-3, -19, 45], target: [0, 0, 0], scale: 17.9, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 0 · 3 · 6 · 9 s
+comparison: drawings/trials.svg

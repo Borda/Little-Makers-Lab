@@ -1,0 +1,43 @@
+title: Tlak vzduchu na mapě
+question: 🔮 Odhadni – Na které mapce bude tlak směrem do středu stoupat?
+materials:
+  - item: 📄 1 papírový čtverec
+    detail: asi 3 × 3 cm
+tools:
+  - item: ✏️ 1 tužka
+    alternative: pastelka
+steps:
+  - Tipni si, zda tlak směrem do středu roste, nebo klesá.
+  - ↪️ Přehni papírový čtverec po úhlopříčce. Špička trojúhelníku bude ukazovátko.
+  - Špičkou sleduj čáry od vnější dovnitř. Čti čísla v hPa. Stoupají, nebo klesají?
+  - ✅ Zapiš směr změny tlaku. Postup zopakuj na všech mapkách a porovnej s tipem.
+rows: [Mapka, Můj tip, Tlak]
+variants: [A, B, C]
+reason: Izobara spojuje místa se stejným tlakem. Když tlak ke středu roste, je tam tlaková výše. Když klesá, je tam tlaková níže.
+help: U stolu ukažte dítěti vnější čáru na mapce A. Nechte ho samostatně najít další dvě.
+challenges:
+  - Objeď jednu čáru. Změní se na ní tlak?
+  - O kolik hPa se liší vnitřní a vnější čára v A?
+  - Přičti ke všem číslům v C 10 hPa. Co se změní?
+how: 🛠️ Slož papírové ukazovátko
+why: 💡 Pochop tlakové mapy
+test: 🧪 Porovnej tři mapky
+improve: 🚀 Vylepši čtení mapy
+gap: Mapky tlaku vzduchu
+construction:
+  - [
+      "Připrav čtverec",
+      "Polož před sebe papírový čtverec asi 3 × 3 cm. Zkus na něj přiložit tužku podél jedné strany. Otoč čtverec o čtvrt otáčky. Jsou strany stejně dlouhé?",
+    ]
+  - [
+      "Spoj protější rohy",
+      "Nech dolní pravý roh na stole. Zvedni levý horní roh a polož ho přesně na ten pravý dolní. Podrž oba rohy u sebe, aby ti papír neujel.",
+    ]
+  - [
+      "Uhlaď přehyb",
+      "Srovnej okraje obou vrstev. Prstem přejeď po šikmém přehybu od jednoho konce k druhému. Vyber si jeden z jeho ostrých konců jako špičku.",
+    ]
+  - [
+      "Přilož ukazovátko",
+      "Chyť trojúhelník za široký konec. Polož špičku na vnější čáru mapky A ze strany, kde nejsou čísla. Vidíš současně špičku, čáru i její číslo?",
+    ]

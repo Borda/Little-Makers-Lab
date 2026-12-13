@@ -1,0 +1,12 @@
+model: drying-wind
+views:
+  preview: { position: [10, -31, 41], target: [-3, 0, 2], scale: 58, size: [1440, 760] }
+  lab: { position: [7, -29, 47], target: [-3, 0, 2], scale: 58, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 cm
+comparison: drawings/compare.svg

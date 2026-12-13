@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="262" viewBox="0 0 510 262">
+  <defs>
+    <g id="grass" fill="#49853e">
+      <path d="M0 0 Q-3 -7 -8 -9 Q-3 -8 0 -4 Q1 -12 5 -14 L3 -4 Q9 -10 12 -9 L5 0Z"/>
+    </g>
+    <g id="patch">
+      <ellipse rx="25" ry="9" stroke="#ffffff" stroke-width="7" fill="#B5DA73"/>
+      <ellipse rx="25" ry="9" stroke="#17629A" stroke-width="3" fill="none"/>
+      <use href="#grass" x="-4" y="3"/>
+    </g>
+    <g id="foot" stroke="#153449" stroke-width="3" stroke-linejoin="round">
+      <path fill="#196e7b" d="M0 0h17v148H0Z"/>
+      <path fill="#124959" d="M17 0l8 -4v148l-8 4Z"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="508" height="260" rx="26" fill="#E2F3F9"/>
+  <path d="M1 154Q80 125 205 135T509 128V235Q509 261 483 261H27Q1 261 1 235Z" fill="#C5E493"/>
+  <path fill="#a2c973" d="M62 205L133 142H485L413 205Z"/>
+  <use href="#grass" x="30" y="179"/>
+  <use href="#grass" x="50" y="237"/>
+  <use href="#grass" x="67" y="245"/>
+  <use href="#grass" x="476" y="216"/>
+  <use href="#grass" x="455" y="221"/>
+  <use href="#grass" x="470" y="165"/>
+  <use href="#grass" x="280" y="251"/>
+  <use href="#foot" x="111" y="12"/>
+  <use href="#foot" x="418" y="12"/>
+  <use href="#foot" x="65" y="58"/>
+  <use href="#foot" x="372" y="58"/>
+  <g stroke="#153449" stroke-linejoin="round" stroke-width="3">
+    <path d="M82 61H373V84H82Z" fill="#198494"/>
+    <path d="M45 51L108 8H465L402 51Z" fill="#FFCA71"/>
+    <path d="M45 51H402V65H45Z" fill="#EBA449"/>
+    <path d="M402 51L465 8V22L402 65Z" fill="#C77B34"/>
+  </g>
+  <g fill="none" stroke="#BA6E31" stroke-width="2.5" stroke-linecap="round">
+    <path d="M106 36Q130 30 180 33T272 32M280 39Q316 38 339 40T383 40M184 21Q239 18 252 21T385 19"/>
+    <ellipse cx="149" cy="21" rx="13" ry="2"/>
+  </g>
+  <g stroke="#17629A" stroke-width="3" stroke-dasharray="5 5">
+    <path d="M150 189L115 228M245 189L210 228M340 189L305 228"/>
+  </g>
+  <use href="#patch" x="150" y="189"/>
+  <use href="#patch" x="245" y="189"/>
+  <use href="#patch" x="340" y="189"/>
+  <use href="#patch" x="115" y="228"/>
+  <use href="#patch" x="210" y="228"/>
+  <use href="#patch" x="305" y="228"/>
+</svg>

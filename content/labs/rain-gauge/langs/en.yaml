@@ -1,0 +1,45 @@
+title: Bottle rain gauge
+question: 🔮 Predict – Will equal doses give equal rises?
+materials:
+  - item: 🍼 Clear cylindrical drinks bottle
+    detail: about 8 cm across
+  - item: 🟨 Tape, 💧 water
+tools:
+  - item: ✂️ Scissors for an adult
+  - item: 🥛 Measuring cup with 25 and 50 ml marks
+  - item: 📏 Ruler, 🖊️ marker
+steps:
+  - 🧑 An adult cuts away the neck at the straight wall and tapes the edge. Stand the bottle upright.
+  - Stick on a vertical tape strip. Cover the entire uneven base with water and mark the level as zero.
+  - Add 50 ml three times. After each dose, mark the still surface from the side.
+  - 📏 Measure the three gaps between neighbouring marks in mm. Compare them with your prediction.
+rows: [Dose, Guess (mm), Gap (mm)]
+variants: [First, Second, Third]
+reason: Inside a cylinder, each layer has the same area. Equal doses therefore make layers of equal height.
+help: Cut the bottle and tape over the full edge. Help with the water. Wipe up spills.
+challenges:
+  - Point to zero and the last mark.
+  - What is the difference between the largest and smallest values?
+  - Predict the rise for 25 ml. Check it the same way.
+how: 🛠️ Prepare the gauge
+why: 💡 Understand the marks
+test: 🧪 Compare the gaps
+improve: 🚀 Refine the scale
+gap: One dose of water
+construction:
+  - [
+      "Find the straight sides",
+      "Choose a clear bottle about 8 cm across. Point to where the sides are still straight. 🧑 An adult cuts off the top there, leaving a container about 11 cm tall.",
+    ]
+  - [
+      "Cover the rim",
+      "🧑 An adult tapes over the whole cut edge, folding the tape inside too. Once they hand you the container, stand it on a level table. Does it stand without tilting?",
+    ]
+  - [
+      "Prepare the scale",
+      "Stick a vertical strip of tape down the dry side almost to the base. 🧑 With an adult, add a little water until even the highest bump on the bottom is under water.",
+    ]
+  - [
+      "Mark zero",
+      "Wait for the water to settle. Look from the side at water level. Draw a fine line on the tape at that height and write zero beside it. Leave space above for more marks.",
+    ]

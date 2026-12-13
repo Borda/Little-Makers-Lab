@@ -1,0 +1,45 @@
+title: Srážkoměr z lahve
+question: 🔮 Odhadni – Zvednou stejné dávky hladinu stejně?
+materials:
+  - item: 🍼 Čirá válcová PET lahev
+    detail: Ø asi 8 cm
+  - item: 🟨 Páska, 💧 voda
+tools:
+  - item: ✂️ Nůžky pro dospělého
+  - item: 🥛 Odměrka s ryskami 25 a 50 ml
+  - item: 📏 Pravítko, 🖊️ fix
+steps:
+  - 🧑 Dospělý odřízne hrdlo v rovné části a přelepí řez. Postav lahev rovně.
+  - Přelep bok svislým pruhem pásky. Zakryj vodou nerovné dno. Označ hladinu jako nulu.
+  - Třikrát přilij 50 ml. Po každé dávce označ z boku klidnou hladinu.
+  - 📏 Změř tři sousední mezery v mm. Porovnej je s tipem.
+rows: [Dávka, Tip (mm), Mezera (mm)]
+variants: [První, Druhá, Třetí]
+reason: Válec je stejně široký ve všech výškách. Stejné dávky utvoří stejně vysoké vrstvy.
+help: Odřízněte hrdlo a celý řez zakryjte páskou. Pomozte s vodou. Utřete kapky.
+challenges:
+  - Ukaž nulu a poslední rysku.
+  - O kolik mm se liší maximum a minimum?
+  - Tipni výšku vrstvy pro 25 ml. Ověř ji stejně.
+how: 🛠️ Připrav srážkoměr
+why: 💡 Pochop rysky
+test: 🧪 Porovnej mezery
+improve: 🚀 Vylepši stupnici
+gap: Jedna dávka vody
+construction:
+  - [
+      "Najdi rovné stěny",
+      "Vyber čirou lahev širokou asi 8 cm. Ukaž místo, kde jsou boky ještě rovné. 🧑 Dospělý tam odřízne vršek tak, aby zbyla nádoba vysoká asi 11 cm.",
+    ]
+  - [
+      "Zakryj okraj",
+      "🧑 Dospělý oblepí celý řez páskou a přehne ji i dovnitř. Až ti nádobu předá, postav ji na rovný stůl. Stojí pevně a bez naklánění?",
+    ]
+  - [
+      "Připrav stupnici",
+      "Na suchý bok nalep svislý proužek pásky skoro až ke dnu. 🧑 S dospělým nalij trochu vody, aby i nejvyšší hrbolek na dně zmizel pod hladinou.",
+    ]
+  - [
+      "Vyznač nulu",
+      "Počkej, až se voda uklidní. Dívej se z boku ve výšce hladiny. Na pásku v té výšce udělej tenkou čárku a napiš k ní nulu. Nad ní nech místo pro další rysky.",
+    ]

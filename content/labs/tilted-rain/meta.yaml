@@ -1,0 +1,12 @@
+model: tilted-rain
+views:
+  preview: { position: [3, -18, 60], target: [0, 0, 0], scale: 37, size: [1440, 880] }
+  lab: { position: [0, -8, 60], target: [0, 0, 0], scale: 38, size: [1440, 368] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 min
+comparison: drawings/frames.svg

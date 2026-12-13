@@ -1,0 +1,12 @@
+model: temperature-inversion
+views:
+  preview: { position: [3, -17, 34], target: [0, 0, 0], scale: 23, size: [1440, 760] }
+  lab: { position: [2, -13, 37], target: [0, 0, 0], scale: 23, size: [1440, 760] }
+minutes: 15
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 100 m
+comparison: drawings/compare.svg

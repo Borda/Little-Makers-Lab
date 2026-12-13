@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="dew">
+      <path d="M-41 -1C-54 -61 37 -73 42 -11Q43 10 0 11Q-36 11 -41 -1Z" fill="#7BDBF4"/>
+      <path d="M-24 -20Q-21 -31 -10 -34" stroke="#FFFFFF" stroke-width="10"/>
+      <path d="M-13 0Q15 4 28 -9" stroke="#1C75AF"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="130" cy="106" r="52" fill="#FAC151" stroke="#BC6C29"/>
+    <path d="M130 20V35M45 106H59M199 106H218M72 45L83 57M178 56L190 43M57 157L73 146M183 150L196 162" stroke="#CB7D30" stroke-width="8"/>
+    <path d="M0 155Q171 112 325 159T683 147Q828 107 1000 147V297H0Z" fill="#B5D9C1" stroke="none"/>
+    <path d="M0 206Q169 165 354 216T698 205Q888 165 1000 198V332Q1000 360 972 360H28Q0 360 0 332Z" fill="#7DB88E" stroke="none"/>
+    <path d="M48 357Q42 289 6 223Q70 256 124 355Q118 234 75 188Q154 218 184 357M242 357Q225 221 194 204Q281 256 302 357M493 357Q532 242 610 214Q566 265 562 357M795 357Q821 257 896 219Q875 265 846 357M878 357Q923 249 984 238Q949 295 941 357" fill="#A6D65F" stroke="#29664D"/>
+    <path d="M321 357Q301 144 233 59Q363 122 390 357" fill="#67BF72"/>
+    <path d="M365 357Q434 61 813 67Q561 117 474 357" fill="#8CCE53"/>
+    <path d="M393 335Q501 115 733 79M349 319Q332 199 281 128" stroke="#368158" stroke-width="6"/>
+    <path d="M653 357Q699 193 960 150Q801 218 734 357" fill="#87CB60"/>
+    <path d="M686 339Q769 210 910 166" stroke="#32815B" stroke-width="6"/>
+    <g>
+      <use xlink:href="#dew" transform="translate(475 157) rotate(-35) scale(1.12)"/>
+      <use xlink:href="#dew" transform="translate(618 81) rotate(-12) scale(.8)"/>
+      <use xlink:href="#dew" transform="translate(689 66) rotate(-6) scale(.49)"/>
+      <use xlink:href="#dew" transform="translate(819 176) rotate(-22) scale(1.28)"/>
+      <use xlink:href="#dew" transform="translate(901 155) rotate(-16) scale(.46)"/>
+      <use xlink:href="#dew" transform="translate(282 160) rotate(63) scale(.72)"/>
+      <use xlink:href="#dew" transform="translate(328 216) rotate(66) scale(.52)"/>
+      <use xlink:href="#dew" transform="translate(100 263) rotate(55) scale(.55)"/>
+    </g>
+  </g>
+</svg>

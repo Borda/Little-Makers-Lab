@@ -1,0 +1,12 @@
+model: frost-patterns
+views:
+  preview: { position: [14, -66, 66], target: [0, -0.5, 3.1], scale: 39, size: [1440, 880] }
+  lab: { position: [10, -64, 65], target: [0, -0.5, 3.1], scale: 42, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 min
+comparison: drawings/deposits.svg

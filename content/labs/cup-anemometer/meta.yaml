@@ -1,0 +1,12 @@
+model: cup-anemometer
+views:
+  preview: { position: [20, -45, 28], target: [0, 0, 9.6], scale: 43, size: [1440, 880] }
+  lab: { position: [20, -45, 26], target: [0, 0, 9.6], scale: 55, size: [1440, 680] }
+minutes: 30
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 min
+comparison: drawings/rotor.svg

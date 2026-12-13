@@ -1,0 +1,12 @@
+model: fog-visibility
+views:
+  preview: { position: [-42, -72, 32], target: [0, 5, 7.3], scale: 43, size: [1440, 880] }
+  lab: { position: [-41, -80, 37], target: [0, 5, 7.3], scale: 48, size: [1440, 760] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 15 cm
+comparison: drawings/layers.svg

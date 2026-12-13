@@ -1,0 +1,12 @@
+model: weather-forecast
+views:
+  preview: { position: [-5, -29, 49], target: [0, -0.5, 0], scale: 24.7, size: [1440, 880] }
+  lab: { position: [-2, -16, 58], target: [0, -0.5, 0], scale: 25.9, size: [1440, 760] }
+minutes: 20
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: °C
+comparison: drawings/temperature-table.svg

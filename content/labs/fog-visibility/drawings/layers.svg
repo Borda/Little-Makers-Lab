@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="112" viewBox="0 0 500 112">
+  <title>View through zero, one or three tracing-paper layers</title>
+  <path d="M10 40Q30 15 50 40Q30 65 10 40ZM177 40Q197 15 217 40Q197 65 177 40ZM344 40Q364 15 384 40Q364 65 344 40Z" fill="#f2f7f7" stroke="#153449" stroke-width="4"/>
+  <path d="M54 40H112M221 40H279M388 40H446" fill="none" stroke="#527985" stroke-width="3" stroke-dasharray="6 4"/>
+  <path d="M130 16V67M297 16V67M464 16V67" stroke="#173c57" stroke-width="8"/>
+  <path d="M250 16V67M408 16V67M418 16V67M428 16V67" stroke="#5d9bb4" stroke-width="5"/>
+  <circle cx="30" cy="40" r="6" fill="#153449"/>
+  <circle cx="197" cy="40" r="6" fill="#153449"/>
+  <circle cx="364" cy="40" r="6" fill="#153449"/>
+  <g fill="#174569">
+    <text x="80" y="101" text-anchor="middle" font-size="35" font-family="Noto Sans, sans-serif" font-weight="bold">0</text>
+    <text x="247" y="101" text-anchor="middle" font-size="35" font-family="Noto Sans, sans-serif" font-weight="bold">1</text>
+    <text x="414" y="101" text-anchor="middle" font-size="35" font-family="Noto Sans, sans-serif" font-weight="bold">3</text>
+  </g>
+</svg>

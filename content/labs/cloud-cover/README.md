@@ -1,0 +1,15 @@
+# ☁️ How much sky do clouds cover
+
+Work at an indoor table with three imaginary skies. The child predicts a cloud count, moves a folded paper guide one row at a time and uses the same sixteen centre points and rule for all three pictures. The point count estimates the share of the illustrated area, with an answer in sixteenths. Cloud tracing in the same chapter follows a single actual cloud over time.
+
+- [GLOBE cloud observations](https://www.globe.gov/web/s-cool/home/contrail-investigation/how-to-participate/how-to-submit-cloud-observations-using-the-globe-observer-app) define total cloud cover as the share of the sky covered by clouds. Here the sky is a drawing and equal spacing makes the count a simple area estimate. Near a cloud edge the estimate can change when the grid shifts.
+- [NASA safe solar observing](https://nightsky.jpl.nasa.gov/media/documents/resources/ExploreSunCards2.pdf#page=18) explains the risk of looking directly at the Sun. The exercise can be completed entirely on paper indoors.
+- Estimated consumables are under CZK 5 with scrap paper and an existing copy of the page. A reusable pencil is estimated at CZK 10–30. Prices are planning estimates.
+
+## 📐 Geometry
+
+The model shows a sheet with three square skies and a folded guide. Dimensions describe the tabletop model. Print diagrams can be counted directly at any page scale. The model checks contact, picture spacing and the fit of the strip below all four rows without covering their dots. The model reported 0.16 cm from the guide edge to the centre of each dot row. The artwork places 4, 8 and 13 of the sixteen points in cloud in A, B and C respectively. Print and family trials are pending.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *How much sky do clouds cover* with Czech and English instructions, printable illustrations and a 3D assembly model.

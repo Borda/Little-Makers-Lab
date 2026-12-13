@@ -1,0 +1,12 @@
+model: windbreak-gap
+views:
+  preview: { position: [38, -25, 30], target: [0, 0, 5], scale: 46, size: [1440, 760] }
+  lab: { position: [40, -24, 29], target: [0, 0, 5], scale: 46, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 cm
+comparison: drawings/compare.svg

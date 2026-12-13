@@ -1,0 +1,12 @@
+model: cloud-cover
+views:
+  preview: { position: [-3, -23, 55], target: [0, 0, 0], scale: 24, size: [1440, 880] }
+  lab: { position: [0, -14, 58], target: [0, 0, 0], scale: 24, size: [1440, 760] }
+minutes: 15
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B · C
+comparison: drawings/sample-skies.svg

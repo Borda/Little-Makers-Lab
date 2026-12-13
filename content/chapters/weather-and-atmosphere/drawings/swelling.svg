@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="drop" d="M0 -22C-6 -11 -15 0 -15 9C-15 29 15 29 15 9C15 0 6 -11 0 -22Z" fill="#6FC5E8" stroke="#286885" stroke-width="4"/>
+    <g id="open-scale" stroke="#573726" stroke-width="4" stroke-linejoin="round">
+      <path d="M0 13C28 4 25 -31 56 -49C66 -46 78 -40 83 -27C61 -20 55 -5 43 7C30 19 14 21 0 13Z" fill="#B77446"/>
+      <path d="M35 9Q56 -7 67 -29L83 -27Q62 -9 53 4Q45 11 35 9Z" fill="#E8B681"/>
+    </g>
+    <g id="closed-scale" stroke="#573726" stroke-width="4" stroke-linejoin="round">
+      <path d="M0 19C13 15 18 2 17 -16L36 -28L50 -15C47 8 28 24 0 19Z" fill="#A66640"/>
+      <path d="M17 -16L36 -28L50 -15L31 -9Z" fill="#D6A36B"/>
+    </g>
+  </defs>
+  <rect x="2" y="2" width="996" height="356" rx="38" fill="#EFF6E7"/>
+  <ellipse cx="273" cy="320" rx="120" ry="15" fill="#D8E9CC"/>
+  <ellipse cx="736" cy="320" rx="99" ry="15" fill="#D8E9CC"/>
+  <g transform="translate(143 89)" stroke="#A15C17" stroke-width="5" stroke-linecap="round">
+    <circle r="26" fill="#F9C660"/>
+    <path d="M0 -49V-39M0 39V49M-49 0H-39M39 0H49M-35 -35L-28 -28M-35 35L-28 28M35 -35L28 -28M35 35L28 28" fill="none"/>
+  </g>
+  <path d="M820 86H915C939 86 939 53 917 53C914 25 873 23 862 47C844 35 825 44 823 57C801 54 798 86 820 86Z" fill="#C5E0EB" stroke="#286885" stroke-width="5"/>
+  <use xlink:href="#drop" transform="translate(846 124) scale(.65)"/>
+  <use xlink:href="#drop" transform="translate(887 135) scale(.82)"/>
+  <use xlink:href="#drop" transform="translate(916 114) scale(.5)"/>
+  <g transform="translate(273 41)">
+    <path d="M0 243V273" stroke="#573726" stroke-width="15" stroke-linecap="round"/>
+    <path d="M0 13C-42 41 -64 146 -60 197C-56 239 -36 257 0 257C36 257 56 239 60 197C64 146 42 41 0 13Z" fill="#754630" stroke="#573726" stroke-width="5"/>
+    <use xlink:href="#open-scale" transform="translate(4 60) scale(.48) rotate(-13)"/>
+    <use xlink:href="#open-scale" transform="translate(-4 62) scale(-.48 .48) rotate(-13)"/>
+    <use xlink:href="#open-scale" transform="translate(17 105) scale(.7) rotate(-4)"/>
+    <use xlink:href="#open-scale" transform="translate(-19 111) scale(-.7 .7) rotate(-4)"/>
+    <use xlink:href="#open-scale" transform="translate(20 151) scale(.95)"/>
+    <use xlink:href="#open-scale" transform="translate(-20 163) scale(-.95 .95)"/>
+    <use xlink:href="#open-scale" transform="translate(23 199) rotate(10)"/>
+    <use xlink:href="#open-scale" transform="translate(-23 205) scale(-1 1) rotate(10)"/>
+    <use xlink:href="#open-scale" transform="translate(21 238) scale(.8) rotate(21)"/>
+    <use xlink:href="#open-scale" transform="translate(-19 241) scale(-.8 .8) rotate(21)"/>
+    <use xlink:href="#open-scale" transform="translate(-28 222) rotate(-18) scale(.76)"/>
+    <use xlink:href="#open-scale" transform="translate(26 184) scale(-.8 .8) rotate(-14)"/>
+    <use xlink:href="#open-scale" transform="translate(-22 139) rotate(-23) scale(.7)"/>
+    <use xlink:href="#open-scale" transform="translate(20 102) scale(-.6 .6) rotate(-28)"/>
+  </g>
+  <path d="M443 167H553L530 148M553 167L530 186M557 209H447L470 190M447 209L470 228" fill="none" stroke="#287F72" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(736 41)">
+    <path d="M0 242V273" stroke="#573726" stroke-width="15" stroke-linecap="round"/>
+    <path d="M0 13C-38 33 -64 120 -64 181C-64 231 -37 257 0 257C37 257 64 231 64 181C64 120 38 33 0 13Z" fill="#754630" stroke="#573726" stroke-width="5"/>
+    <use xlink:href="#closed-scale" x="-14" y="230"/>
+    <use xlink:href="#closed-scale" transform="translate(6 224) scale(-1 1)"/>
+    <use xlink:href="#closed-scale" x="13" y="193"/>
+    <use xlink:href="#closed-scale" transform="translate(-13 192) scale(-1 1)"/>
+    <use xlink:href="#closed-scale" x="-22" y="205"/>
+    <use xlink:href="#closed-scale" x="14" y="153"/>
+    <use xlink:href="#closed-scale" transform="translate(-12 152) scale(-1 1)"/>
+    <use xlink:href="#closed-scale" transform="translate(16 176) scale(-1 1)"/>
+    <use xlink:href="#closed-scale" x="9" y="113"/>
+    <use xlink:href="#closed-scale" transform="translate(-8 111) scale(-1 1)"/>
+    <use xlink:href="#closed-scale" x="-24" y="133"/>
+    <use xlink:href="#closed-scale" transform="translate(5 81) scale(.78)"/>
+    <use xlink:href="#closed-scale" transform="translate(-4 79) scale(-.78 .78)"/>
+    <use xlink:href="#closed-scale" transform="translate(22 99) scale(-.8 .8)"/>
+    <use xlink:href="#closed-scale" transform="translate(-14 57) scale(.68)"/>
+    <use xlink:href="#closed-scale" transform="translate(11 43) scale(-.45 .45)"/>
+  </g>
+  <use xlink:href="#drop" transform="translate(798 208) scale(.55)"/>
+  <use xlink:href="#drop" transform="translate(680 248) scale(.65)"/>
+</svg>

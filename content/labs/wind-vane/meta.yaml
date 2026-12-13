@@ -1,0 +1,12 @@
+model: wind-vane
+views:
+  preview: { position: [8, -49, 26], target: [0, 0, 7.5], scale: 35, size: [1440, 880] }
+  lab: { position: [7, -50, 22], target: [0, 0, 8], scale: 43, size: [1440, 680] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 25 cm
+comparison: drawings/airflow.svg

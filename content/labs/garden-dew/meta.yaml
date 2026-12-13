@@ -1,0 +1,12 @@
+model: garden-dew
+views:
+  preview: { position: [100, -310, 127], target: [0, -6, 26], scale: 200, size: [1440, 880] }
+  lab: { position: [46, -340, 127], target: [0, -6, 27], scale: 220, size: [1440, 760] }
+minutes: 15
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: "3"
+comparison: drawings/map.svg

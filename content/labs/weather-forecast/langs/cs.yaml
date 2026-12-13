@@ -1,0 +1,26 @@
+title: Souboj předpovědí
+question: 🔮 Odhadni – Která předpověď bude nejčastěji nejvýš 2 °C od měření?
+materials:
+  - item: 📄 1 proužek papíru
+    detail: na zakrytí řádku
+tools:
+  - item: ✏️ 1 tužka
+    alternative: pastelka
+steps:
+  - Přehni proužek. Zakryj spodní řádek s nejvyššími teplotami každého dne.
+  - Tipni 0 až 3 body pro každou cvičnou předpověď A, B a C.
+  - Odkryj měření. V každém sloupci spočítej rozdíly mezi předpověďmi a měřením.
+  - ✅ Dej 1 bod za rozdíl nejvýš 2 °C. Sečti body ze tří dnů zvlášť pro A, B a C.
+rows: [Předpověď, Tip bodů, Body z 3]
+variants: [A, B, C]
+reason: Předpověď porovnávej s měřením pro stejný den a místo. Která vyhrála?
+help: U stolu pomozte s prvním rozdílem. Od většího čísla odečtěte menší.
+challenges:
+  - Ukaž dvě stejná čísla v jednom sloupci.
+  - Kde se předpověď spletla nejvíc? O kolik?
+  - Zkus přísnější hranici 1 °C. Kdo získá nejvíc bodů?
+how: 🛠️ Zakryj měření
+why: 💡 Pochop pořadí
+test: 🧪 Porovnej tipy
+improve: 🚀 Vylepši bodování
+gap: Denní maxima
