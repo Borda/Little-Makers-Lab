@@ -1,0 +1,17 @@
+# 🕒 Sound-muffling box
+
+Does a folded towel lining change the ticking heard outside the same closed shoebox? The [damped bell](../damped-bell/README.md) touches the vibrating source. Here the lining stays clear of the clock. The child tests changes on the route between the source and listener.
+
+## 🧪 Family trial
+
+Use one reused box with its lid, a 45 × 90 cm towel and a borrowed household clock under 9 cm tall that ticks without its alarm. Plan CZK 0 with reuse. Choose a quiet indoor table. Keep the clock centred and facing the same way, the listener's ears in the same position 30 cm from the front wall, and the lid seated fully on both closed runs. First listen with the lid off so the child knows which sound is the tick. Compare the next two runs to isolate the towel. Fold the towel into a strip about 8 cm high. Tuck the strip against the walls below the rim with the clock on the bare floor and clear of the towel. Record the three observations as 0 inaudible, 1 faint or 2 clear. Pause if background noise masks the tick. An equal score is valid.
+
+This adapts Science Buddies' classroom sound insulation investigation to one lining and a quiet, constant source. Sound hitting material can be transmitted, reflected or absorbed. The towel can absorb some sound before it reaches the walls. The result also depends on the clock, the box, any air gaps and the listening position. The ratings compare how audible the clock is in these setups. They do not measure isolation or absorption coefficients. [Science Buddies, Block That Noise!](https://www.sciencebuddies.org/teacher-resources/lesson-plans/sound-insulation)
+
+## 📐 Model
+
+`make model quiet-box` checked 84.4 cm of folded towel around the walls and the clock on the bare floor. The lid clears the clock by 1.10 cm and the liner by 1.70 cm. The clock stands at least 5.74 cm clear of the towel, and the lid has 0.14 cm play per side and 1.50 cm of skirt overlap. The opening picture shows the lid set aside to reveal the parts. A family build and child trial remain pending.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Sound-muffling box* with Czech and English instructions, printable illustrations and a 3D assembly model.

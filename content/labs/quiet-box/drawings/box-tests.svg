@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="106" viewBox="0 0 500 106">
+  <rect x="2" y="3" width="153" height="99" rx="11" fill="#F4F7F9"/>
+  <rect x="174" y="3" width="152" height="99" rx="11" fill="#F4F7F9"/>
+  <rect x="345" y="3" width="153" height="99" rx="11" fill="#F4F7F9"/>
+  <defs>
+    <path id="box" d="M-59 31V88H59V31" fill="#F5D6A9" stroke="#153449" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="lid" d="M-65 41V29H65V41" fill="none" stroke="#A6503A" stroke-width="9" stroke-linejoin="round"/>
+    <g id="clock" stroke="#153449" stroke-width="4">
+      <path d="M-10 83V87M10 83V87" fill="none" stroke-linecap="round"/>
+      <circle cy="66" r="17" fill="#FFF2CD"/>
+      <path d="M-6 59L0 66 8 62" fill="none" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#box" x="78"/>
+  <use href="#box" x="250"/>
+  <use href="#box" x="422"/>
+  <use href="#lid" x="78" y="-13"/>
+  <use href="#lid" x="250"/>
+  <use href="#lid" x="422"/>
+  <path d="M374 44V80M470 44V80" fill="none" stroke="#066E69" stroke-width="13" stroke-linecap="round"/>
+  <path d="M371 49L377 55M371 61L377 67M371 73L377 79M467 49L473 55M467 61L473 67M467 73L473 79" fill="none" stroke="#B4E6CB" stroke-width="3" stroke-linecap="round"/>
+  <use href="#clock" x="78"/>
+  <use href="#clock" x="250"/>
+  <use href="#clock" x="422"/>
+</svg>

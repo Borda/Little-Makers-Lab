@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="148" viewBox="0 0 600 148">
+  <!-- Look straight at the paper for the three listening positions. -->
+  <g stroke="#153449" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+    <g id="membrane">
+      <path d="M20 24L65 14L88 20L122 8L138 50L133 80L143 115L99 133L68 127L31 140L15 94L22 72L7 39Z" fill="#F3E2C3"/>
+      <circle cx="74" cy="74" r="58" fill="#EA5429"/>
+      <circle cx="74" cy="74" r="49" fill="#FFFDF2"/>
+      <path d="M45 51Q31 76 48 99" stroke="#E3D3B7" stroke-width="8" fill="none"/>
+    </g>
+    <use href="#membrane" x="226"/>
+    <use href="#membrane" x="452"/>
+    <path d="M281 74Q280 51 300 51Q321 51 319 75L320 103Q342 101 352 115L361 139H263L249 120Q240 105 251 99Q263 93 281 111Z" fill="#EFAE77"/>
+    <rect x="289" y="60" width="22" height="25" rx="9" stroke="#935235" stroke-width="3" fill="#FFDAC1"/>
+    <path d="M280 48L270 38M320 48L330 38M300 40V26" fill="none" stroke="#1C62A4"/>
+    <path d="M165 74H211M193 57L211 74L193 91M391 74H437M419 57L437 74L419 91" fill="none" stroke="#066E69" stroke-width="8"/>
+  </g>
+</svg>

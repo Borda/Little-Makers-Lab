@@ -1,0 +1,46 @@
+title: Vodní xylofon
+question: 🔮 Odhadni – Která sklenička zahraje nejhlubší tón?
+materials:
+  - item: 💧 225 ml vody
+tools:
+  - item: 🥛 3 stejné pevné sklenice
+    detail: min. 200 ml
+  - item: 🥄 1 dřevěná lžička
+  - item: 🥛 1 odměrka
+    alternative: kuchyňská váha
+  - item: ✏️ 1 tužka
+steps:
+  - 🧑 Na stole zlehka ťukni do boku každé prázdné skleničky. Znějí podobně?
+  - Do skleniček odměř 0, 75 a 150 ml vody. Na váze je to 0, 75 a 150 g.
+  - Zapiš tipy (1 je nejhlubší). Zlehka ťukni do každé skleničky na stejném místě.
+  - Nech tóny doznít. Ke každému objemu zapiš pořadí tónu, od nejhlubšího.
+rows: [Voda (ml), Můj tip, Pořadí tónu]
+variants: ["0", "75", "150"]
+reason: Když ťukneš, sklo se chvěje. S vodou se chvěje pomaleji a tón zní hlouběji.
+help: U stolu pomozte s vodou. Použijte sklo bez vad. Při rozlití zastavte a utřete vodu.
+challenges:
+  - Zabroukej nejhlubší tón.
+  - Zahraj skleničky v opačném pořadí. Vyjde stejné srovnání?
+  - Kam patří tón při 100 ml? Tipni si a zkus ho místo 75 ml.
+how: 🛠️ Sestav xylofon
+why: 💡 Pochop výšku tónu
+test: 🧪 Seřaď tóny
+improve: 🚀 Vylaď xylofon
+gap: Voda ve skleničce
+construction:
+  - [
+      "Stejné skleničky",
+      "🧑 S dospělým vyber tři stejné skleničky bez vad. Na stole mezi nimi nech mezery. Do každé prázdné zlehka ťukni dřevěnou lžičkou. Znějí podobně?",
+    ]
+  - [
+      "První hladina",
+      "🧑 Levou skleničku nech prázdnou. S dospělým odměř 75 ml vody a nalij ji do prostřední. Když se voda rozlije, zastav a utři ji.",
+    ]
+  - [
+      "Druhá hladina",
+      "🧑 S dospělým nalij do pravé skleničky 150 ml vody. Používáš váhu? S každou prázdnou skleničkou ji vynuluj. Odvaž 75 g doprostřed a 150 g vpravo.",
+    ]
+  - [
+      "Kde budeš ťukat?",
+      "Podívej se na skleničky z boku. Stoupají hladiny směrem doprava? Na boku každé skleničky si vyber místo stejně daleko pod okrajem. Sklo při hraní nedrž.",
+    ]

@@ -1,0 +1,12 @@
+model: wall-echo
+views:
+  preview: { position: [2720, -3100, 2250], target: [2040, 0, 65], scale: 4920, size: [1440, 590] }
+  lab: { position: [2720, -3100, 2250], target: [2040, 0, 65], scale: 4920, size: [1440, 590] }
+minutes: 25
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 / 20 / 40 m
+comparison: drawings/return-paths.svg

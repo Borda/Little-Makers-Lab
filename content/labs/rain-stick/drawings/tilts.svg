@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="119" viewBox="0 0 506 119">
+  <title>Raise the marked cap from horizontal to 30, 60 or 90 degrees</title>
+  <g fill="none" stroke="#9ab0bb" stroke-width="3" stroke-dasharray="7 5">
+    <path d="M29 81h109m61 0h109m61 0h109"/>
+  </g>
+  <g fill="#c99562" stroke="#67472f" stroke-width="3">
+    <rect x="36" y="64" width="74" height="15" rx="3" transform="rotate(-30 36 79)"/>
+    <rect x="220" y="64" width="74" height="15" rx="3" transform="rotate(-60 220 79)"/>
+    <rect x="422" y="64" width="74" height="15" rx="3" transform="rotate(-90 422 79)"/>
+  </g>
+  <g fill="#2f879c" stroke="#236278" stroke-width="2">
+    <path d="M102 64h8v15h-8z" transform="rotate(-30 36 79)"/>
+    <path d="M286 64h8v15h-8z" transform="rotate(-60 220 79)"/>
+    <path d="M488 64h8v15h-8z" transform="rotate(-90 422 79)"/>
+  </g>
+  <g fill="none" stroke="#236278" stroke-width="3" stroke-linecap="round">
+    <path d="M116 74q0-12-5-21m170 23q0-29-14-42m195 42q0-34-21-60"/>
+  </g>
+  <path d="M105 55l-1-11 10 6m146-13-3-11 12 4m166-13-2-12 11 5" fill="#236278"/>
+  <text x="81" y="115" font-family="Noto Sans, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#214760">30°</text>
+  <text x="251" y="115" font-family="Noto Sans, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#214760">60°</text>
+  <text x="421" y="115" font-family="Noto Sans, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#214760">90°</text>
+</svg>

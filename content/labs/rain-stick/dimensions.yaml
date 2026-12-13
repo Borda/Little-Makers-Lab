@@ -1,0 +1,12 @@
+# Centimetres. Each tilt is in degrees. The rice amount is its loose bulk volume in millilitres.
+length: 25
+outer_radius: 2.2
+wall: 0.1
+foil_sheet_length: 60
+foil_cap_square: 9
+coil_radius: 1.68
+coil_wire_radius: 0.30
+coil_turns: 5
+rice_ml: 15
+grain: [0.66, 0.23, 0.18]
+tilts: [30, 60, 90]

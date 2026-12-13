@@ -1,0 +1,12 @@
+model: paper-kazoo
+views:
+  preview: { position: [18, -35, 14], target: [0.25, 0, 2.1], lens: 103, size: [1440, 880] }
+  lab: { position: [18, -41, 12], target: [0.2, 0, 2.05], lens: 117, size: [1440, 760] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/touch.svg

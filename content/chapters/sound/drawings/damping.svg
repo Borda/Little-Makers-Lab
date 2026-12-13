@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="desk">
+      <rect x="57" y="221" width="66" height="119" rx="6" fill="#D59358"/>
+      <path d="M60 252H120V272H60Z" fill="#BB743C" stroke="none"/>
+      <path d="M76 287V307M94 295V325" stroke="#BC7741" stroke-width="4"/>
+      <rect x="13" y="208" width="175" height="45" rx="7" fill="#EDB570"/>
+      <path d="M24 220H173" stroke="#FFE0A6" stroke-width="6"/>
+      <path d="M30 239h36m-8 -7h24m50 6h27" stroke="#CB8947" stroke-width="4"/>
+      <rect x="24" y="133" width="154" height="49" rx="8" fill="#168F89"/>
+      <path d="M173 145H55Q42 145 42 157Q42 170 55 170H173Z" fill="#FFFAEF" stroke-width="4"/>
+      <path d="M58 157H168" stroke="#C9B89A" stroke-width="3"/>
+      <rect x="33" y="85" width="134" height="48" rx="7" fill="#F47B53"/>
+      <path d="M38 96H141Q153 96 153 109Q153 122 141 122H38Z" fill="#FFFAEF" stroke-width="4"/>
+      <path d="M44 108H134" stroke="#C9B89A" stroke-width="3"/>
+    </g>
+    <g id="ruler">
+      <rect x="26" y="182" width="382" height="26" rx="4" fill="#FAC151"/>
+      <path d="M39 184v13m12 -13v6m12 -6v6m12 -6v6m12 -6v6m12 -6v13m12 -13v6m12 -6v6m12 -6v6m12 -6v6m12 -6v13m12 -13v6m12 -6v6m12 -6v6m12 -6v6m12 -6v13m12 -13v6m12 -6v6m12 -6v6m12 -6v6m12 -6v13m12 -13v6m12 -6v6m12 -6v6m12 -6v6m12 -6v13m12 -13v6m12 -6v6m12 -6v6m12 -6v6m12 -6v13" stroke-width="3"/>
+      <circle cx="394" cy="195" r="5" fill="#FFFAEF" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#E1F4F2"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <use xlink:href="#desk"/>
+    <g stroke="#BC3B25" stroke-width="4" stroke-dasharray="10 8" fill="#FFDFC0">
+      <path d="M188 182Q282 182 376 77L395 95Q293 208 188 208Z"/>
+      <path d="M188 208Q282 208 376 313L395 295Q293 182 188 182Z"/>
+    </g>
+    <use xlink:href="#ruler"/>
+    <path d="M430 93Q473 195 430 297M422 119L430 93L454 105M422 271L430 297L454 285" stroke="#066E69" stroke-width="9"/>
+    <path d="M263 95Q294 85 313 59M260 67Q279 60 290 44M263 295Q294 305 313 331M260 323Q279 330 290 346" stroke="#066E69" stroke-width="7"/>
+    <g transform="translate(511 0)">
+      <use xlink:href="#desk"/>
+      <path d="M188 182Q300 182 405 158L408 184M188 208Q300 208 405 232L408 206" stroke="#BC3B25" stroke-width="4" stroke-dasharray="10 8" fill="#FFDFC0"/>
+      <use xlink:href="#ruler"/>
+      <path d="M440 163V227M425 178L440 163L455 178M425 212L440 227L455 212" stroke="#066E69" stroke-width="8"/>
+      <path d="M228 80L272 54Q296 40 321 59L360 106Q367 117 362 137L350 171Q344 186 329 179Q318 174 322 159L331 124L312 107L309 127Q308 141 292 139Q277 155 262 141Q245 146 236 131L219 113Z" fill="#F6BE90"/>
+      <path d="M292 139L294 111M262 141L265 117M312 107L305 101M337 150L350 154" stroke="#A95837" stroke-width="4"/>
+      <path d="M192 54L222 38L258 116L228 131Z" fill="#48CAB6"/>
+      <path d="M207 58L214 72M217 79L229 105" stroke="#C0FFF1" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

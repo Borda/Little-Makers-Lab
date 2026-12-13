@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="116" viewBox="0 0 500 116">
+  <g stroke="#153449" stroke-linejoin="round" stroke-width="3.5">
+    <g id="surface">
+      <path d="M9 96H233q4 4 0 8t0 8H9q-4-4 0-8t0-8" fill="#8CC8DA" stroke-width="1.6"/>
+      <path d="M9 96H233M9 112H233"/>
+      <path d="M11 70Q21 60 43 67C66 75 58 96 43 96H11" fill="#F5BC93"/>
+      <path d="M11 70q-5 7 0 13t0 13" stroke-width="1.6" fill="none"/>
+      <path d="M33 67Q46 66 51 77Q46 82 32 77Z" fill="#FFDECB" stroke="#BC7857" stroke-width="2"/>
+    </g>
+    <g id="tap">
+      <rect x="98" y="68" width="112" height="28" fill="#F1B269"/>
+      <rect x="96" y="60" width="116" height="10" fill="#44B8B4"/>
+      <path d="M154 32V54M143 43L154 54L165 43" stroke="#066E69" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+    <use href="#surface" x="254"/>
+    <rect x="338" y="68" width="140" height="28" rx="3" fill="#FFD16C"/>
+    <path d="M351 80h1m17 6h1m16-9h1m16 7h1m15-5h1m16 7h1m17-10h1m11 10h1" stroke="#B76B14" stroke-width="6" stroke-linecap="round"/>
+    <use href="#tap" x="254" y="-28"/>
+  </g>
+</svg>

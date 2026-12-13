@@ -1,0 +1,20 @@
+# 🌀 Whispers round a corner
+
+Compare how many words a partner can repeat with a hose routed around a large carton and with the hose removed. The paper amplifier compares loudness through a paper cone. Here the child compares intelligibility across a bend around a barrier.
+
+## 🔎 Evidence and safety
+
+- An open tube guides part of a sound wave along its air column. This adapts the speaking-tube exhibits at [Science Center Spectrum](https://old.technikmuseum.berlin/en/spectrum/world-of-experiments/music-and-sound/) and [The Lancaster Science Factory](https://lancastersciencefactory.org/plan-your-visit/exhibits/acoustics/). Airborne sound can travel around the carton without the hose too. Speech clarity depends on the hose, the room and the speakers.
+- Use six different two-syllable words to prevent the listener recognizing a repeat. Alternate the order in each of three pairs. Keep the two people and carton in place with unchanged speaking direction and whisper level. Put a 1 in the relevant column for each exact word and a 0 for each miss.
+- Set up on a stable low table in a quiet indoor nook with an adult. Use clean, dry hose with smooth ends and keep the path off the floor and out of traffic. Keep mouths and ears back, use only a whisper and pause if the room gets noisy. The [WHO safe listening advice](https://www.who.int/activities/making-listening-safe) supports keeping sound levels low. Borrow a clean hose or use a clean, disconnected vacuum hose without fittings that block the opening.
+- Estimated materials CZK 0–10 for reused paper and tools CZK 0 if borrowed or owned.
+
+## 📐 Proof
+
+- Blender checked a 200.00 cm hose route around the carton with 25.40 cm minimum clearance and open ends with a 3.6 cm bore. The straight line between the openings crosses the interior of the 60 cm carton at about 25 cm from both faces.
+- One A4 page in each Czech PDF at `build/labs/cs/corner-whisper.pdf` and `build/labs/vector/cs/corner-whisper.pdf`. The English source matches instructions, quantities and precautions.
+- Acoustic performance, physical handling, printing and child trials remain pending. A quieter room or a different hose can change the result.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Whispers round a corner* with Czech and English instructions, printable illustrations and a 3D assembly model.

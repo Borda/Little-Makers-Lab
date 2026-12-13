@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="114" viewBox="0 0 540 114">
+  <g stroke="#153449" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="tap">
+      <path d="M40 89L82 76H134L176 89Z" fill="#D9E7F0"/>
+      <rect x="36" y="88" width="144" height="8" rx="4" fill="#95B5CB"/>
+      <path d="M85 76V51H131V76H122V61H94V76Z" fill="#159D91"/>
+      <path d="M115 49V12M115 62C115 71 101 71 101 62V12" fill="none" stroke="#C25216" stroke-width="5"/>
+      <path d="M91 11Q96 6 101 11T111 11T121 11L125 11" stroke-width="2" fill="none"/>
+      <path d="M180 87H246L258 92L246 97H180Z" fill="#FAC151"/>
+      <path d="M192 70H231M201 63L192 70L201 77" fill="none" stroke="#066E69" stroke-width="5"/>
+    </g>
+    <use xlink:href="#tap" x="276"/>
+    <path d="M277 87L291 83Q311 79 312 92Q312 102 295 102H277" fill="#F2B68B"/>
+    <path d="M290 84Q304 81 306 88Q299 94 290 91Z" fill="#FFE3C4" stroke-width="2"/>
+    <path d="M277 80Q271 85 277 90T277 100T277 108" fill="none" stroke-width="2"/>
+    <path d="M303 63L310 76M321 67L317 77" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  </g>
+</svg>

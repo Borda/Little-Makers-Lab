@@ -1,0 +1,12 @@
+model: comb-siren
+views:
+  preview: { position: [-2, -20, 38], target: [-2, -2.3, 0], scale: 21, size: [1440, 710] }
+  lab: { position: [1, -18, 33], target: [-2, -2.3, 0], scale: 21, size: [1440, 710] }
+minutes: 15
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 cm
+comparison: drawings/clicks.svg

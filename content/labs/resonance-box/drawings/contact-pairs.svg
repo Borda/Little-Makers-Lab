@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="138" viewBox="0 0 500 138">
+  <rect x="2" y="3" width="240" height="132" rx="13" fill="#F4F7F9"/>
+  <rect x="258" y="3" width="240" height="132" rx="13" fill="#F4F7F9"/>
+  <defs>
+    <g id="box">
+      <path d="M14 83H119V126H14Z" fill="#DDA765" stroke="#153449" stroke-width="4"/>
+      <path d="M9 83H124V94H9Z" fill="#398E90" stroke="#153449" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <path id="ruler" d="M62 65 212 43 213 50 63 72Z" fill="#FAC151" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+    <path id="grip" d="M125 54Q123 48 130 45L140 44Q145 43 148 47L143 51 136 52M131 60Q130 65 136 65L147 63Q151 62 151 57" fill="#EDBB94" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <use href="#box" x="5"/>
+  <use href="#box" x="261"/>
+  <use href="#ruler" x="5"/>
+  <use href="#ruler" x="261" y="11"/>
+  <use href="#grip" x="5"/>
+  <use href="#grip" x="261" y="11"/>
+  <path d="M68 73V83" fill="none" stroke="#1C62A4" stroke-width="4" stroke-dasharray="3 3"/>
+  <circle cx="324" cy="83" r="5" fill="#FFFFFF" stroke="#1C62A4" stroke-width="3"/>
+  <path d="M214 54V79M206 70L214 80 222 70M470 65V90M462 81L470 91 478 81" fill="none" stroke="#066E69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="192" y="31" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31" text-anchor="middle">1 cm</text>
+  <text x="448" y="31" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31" text-anchor="middle">1 cm</text>
+</svg>

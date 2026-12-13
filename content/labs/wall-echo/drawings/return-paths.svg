@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="100" viewBox="0 0 500 100">
+  <!-- One wall and two of the three departure points on the same axis. -->
+  <path d="M8 5H40V95H8Z" fill="#b86548" stroke="#6b4139" stroke-width="3"/>
+  <path d="M8 27H40M8 51H40M8 75H40M20 5V27M30 27V51M20 51V75M30 75V95" fill="none" stroke="#ebbf99" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M130 14H43m8-6-8 6 8 6m349 42H43m8-6-8 6 8 6" stroke="#066e69"/>
+    <path d="M43 32h85m-85 48h355" stroke="#1c62a4" stroke-dasharray="6 6"/>
+    <path d="m120 26 8 6-8 6m270 36 8 6-8 6" stroke="#1c62a4"/>
+  </g>
+  <g fill="#fac151" stroke="#153449" stroke-width="2.5">
+    <circle cx="130" cy="23" r="5"/>
+    <circle cx="400" cy="71" r="5"/>
+  </g>
+  <g fill="#153449">
+    <text x="142" y="34" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31" text-anchor="start">10 m</text>
+    <text x="412" y="82" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31" text-anchor="start">40 m</text>
+  </g>
+</svg>

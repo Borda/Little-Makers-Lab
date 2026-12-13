@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="154" viewBox="0 0 500 154">
+  <!-- Top view, with the three band widths exaggerated for comparison at A4 size. -->
+  <rect x="52" y="7" width="350" height="140" rx="9" fill="#edb574" stroke="#6b4533" stroke-width="3"/>
+  <rect x="63" y="17" width="328" height="120" rx="4" fill="#cc9a70" stroke="#6b4533" stroke-width="3"/>
+  <path d="M66 21H389M67 21V132" fill="none" stroke="#a36d50" stroke-width="5"/>
+  <path d="M50 41H403" stroke="#174681" stroke-width="5" stroke-linecap="round"/>
+  <path d="M50 77H403" stroke="#16604f" stroke-width="9" stroke-linecap="round"/>
+  <path d="M50 113H403" stroke="#aa3b29" stroke-width="14" stroke-linecap="round"/>
+  <g fill="#153449">
+    <text x="424" y="53" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">A</text>
+    <text x="424" y="89" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">B</text>
+    <text x="424" y="125" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">C</text>
+  </g>
+</svg>

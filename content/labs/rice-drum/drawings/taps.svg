@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="151" viewBox="0 0 480 151">
+  <defs>
+    <g id="drum" stroke="#153449" stroke-width="3" stroke-linejoin="round">
+      <path d="M0 0H224V59Q224 84 196 84H28Q0 84 0 59Z" fill="#13789c"/>
+      <path d="M0 0H224L226 56L201 61L176 55L147 60L98 55L57 62L42 57L-2 56Z" fill="#8fcadd" stroke="#286c8d" stroke-width="2"/>
+      <path d="M14 4L20 52L26 54ZM57 5L46 53L54 56ZM185 4L196 53L201 53ZM213 4L207 51L213 48Z" fill="#e4faff" stroke="none"/>
+      <path d="M0 0H224" stroke="#153449" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#fff4be" stroke="#795029" stroke-width="1.7">
+        <ellipse cx="84" cy="-5" rx="6" ry="3"/>
+        <ellipse cx="98" cy="-5" rx="6" ry="3"/>
+        <ellipse cx="112" cy="-5" rx="6" ry="3"/>
+        <ellipse cx="126" cy="-5" rx="6" ry="3"/>
+        <ellipse cx="140" cy="-5" rx="6" ry="3"/>
+      </g>
+    </g>
+    <path id="tap" d="M0 4V42M-10 30L0 42L10 30" fill="none" stroke="#b74019" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <use xlink:href="#drum" x="8" y="58"/>
+  <use xlink:href="#drum" x="248" y="58"/>
+  <use xlink:href="#tap" x="232"/>
+  <use xlink:href="#tap" x="444"/>
+  <path d="M444 58V108M472 58V108M444 95H472M450 90L444 95L450 100M466 90L472 95L466 100" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <rect x="348" y="77" width="87" height="35" rx="6" fill="#ffffff"/>
+  <text x="354" y="105" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30" fill="#1c62a4">2 cm</text>
+</svg>

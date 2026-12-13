@@ -1,0 +1,33 @@
+# 🎵 Vibrating ruler
+
+Which edge setting gives the highest note? This 15-minute card for ages 7–12 compares pitch by ear. A ruler seesaw explores balance, while a resonance box changes how loudly a vibration is heard.
+
+## 🧪 Family trial
+
+Use one intact, flexible plastic ruler at a sturdy table in a quiet room. Borrow one pair of properly fitting safety glasses per person. Estimated additional cost is CZK 0 with a household ruler, table, pencil and borrowed glasses. No purchase or actual expenditure has been recorded.
+
+1. Predict the order from low to high. Put the zero end over the edge and align the 12 cm mark with the edge. An adult presses firmly just inside the edge for every trial. Keep faces clear and stop if the ruler slips or cracks.
+2. With glasses on, press the same tip down about 2 mm with a finger and release it. Repeat at 10 and 8 cm. Keep the same grip and small movement. If the note is unclear, record a question mark and try again in quiet surroundings. Do not bend the ruler further.
+3. Compare the pitch order with the prediction, then try the 9 cm mark. The curves in the [comparison](drawings/notes.svg) show more or fewer cycles in the same time. They illustrate relative rates only. Without glasses, use the picture to hum low and high notes together and defer the ruler test.
+
+## 📐 Geometry
+
+The [model](scripts/vibrating_ruler.py) checks the printed ticks against the table edge and the underside against the tabletop. The [example ruler](dimensions.yaml) extends 0.3 cm beyond each end of its 30 cm scale. The card gives scale readings so rulers with different margins can be used.
+
+| Mark at edge (cm) | Free length (cm) | Supported length (cm) |
+| ----------------- | ---------------- | --------------------- |
+| 12                | 12.3             | 18.3                  |
+| 10                | 10.3             | 20.3                  |
+| 8                 | 8.3              | 22.3                  |
+| 9                 | 9.3              | 21.3                  |
+
+All four settings passed the static mesh checks. Both opening views show the 10 cm mark. The model leaves pitch, audibility, safe handling and the suggested duration for a family trial.
+
+## 📚 Sources
+
+- The [National Science Teaching Association’s Sound All Around guide, p. 27](https://static.nsta.org/pdfs/EbookTeachersGuideSample-SoundAllAround.pdf#page=27) links a shorter projecting length to faster vibration and higher pitch and calls for eye protection.
+- [Sensational Science, Good Vibrations, p. 26](https://www.scdi.org.uk/wp-content/uploads/Sensational-Science.pdf#page=26) warns about slipping and snapping. Here an adult holds the ruler directly, following the hand placement in [Cal Poly Pomona’s sound lesson, p. 10](https://www.cpp.edu/respect/resources/documents_1st/sound/gr1.sound_lesson1a.pdf#page=10). The selected marks and small fingertip movement are design choices.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Ruler on the table edge* with Czech and English instructions, printable illustrations and a 3D assembly model.

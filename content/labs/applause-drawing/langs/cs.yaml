@@ -1,0 +1,42 @@
+title: Kresba potlesku
+question: 🔮 Odhadni – Který výkyv je největší?
+materials:
+  - item: 📄 Graf na této stránce
+tools:
+  - item: 📏 Pravítko
+  - item: ✏️ Tužka
+steps:
+  - U stolu si prohlédni A, B a C. Tipni si, které tlesknutí bylo nejsilnější.
+  - 📏 Změř u každého největší výkyv od středové čáry nahoru nebo dolů.
+  - ✅ Zapiš pořadí od nejmenšího výkyvu (1) po největší (3). Sedí s tipem?
+  - 🧑 Vlastní graf? Tleskni 3× různě silně s pauzami z jednoho místa. Telefon nech ležet.
+rows: [Tlesknutí, Můj tip, Pořadí]
+variants: [A, B, C]
+reason: U podobných tlesknutí větší výkyv obvykle patří silnějšímu zvuku.
+help: V tichu spusťte volitelný záznam s grafem. Tleskejte jemně a dál od uší. Pokud zvuk ruší, přestaňte.
+challenges:
+  - Ukaž tiché mezery mezi tlesknutími.
+  - O kolik mm se liší výkyvy A a C?
+  - Nakresli čtvrté tlesknutí s výkyvem mezi A a C.
+how: 🛠️ Připrav si graf
+why: 💡 Pochop zvukovou vlnu
+test: 🧪 Seřaď tlesknutí
+improve: 🚀 Zkoumej graf dál
+gap: Tři tlesknutí
+construction:
+  - [
+      "Najdi tři tlesknutí",
+      "Otevři stránku s tabulkou pro zápis. Polož ji rovně na stůl. Najdi nad písmeny A, B a C tři skupiny špiček. Připrav si tužku a pravítko.",
+    ]
+  - [
+      "Najdi středovou čáru",
+      "Podívej se do mezer mezi tlesknutími. Tam vede záznam rovně. Sleduj tuhle čáru očima i přes špičky. Odtud budeš měřit každý výkyv.",
+    ]
+  - [
+      "Přilož nulu",
+      "U A otoč pravítko kolmo ke středové čáře. Rysku 0 polož přesně na čáru. Stupnice míří nahoru. Posuň pravítko k horní špičce tak, aby zůstala vidět.",
+    ]
+  - [
+      "Otoč pravítko",
+      "Teď otoč pravítko stupnicí dolů. Vrať nulu na stejnou čáru a hranu posuň k dolní špičce. U každého písmene hledej delší z obou vzdáleností.",
+    ]

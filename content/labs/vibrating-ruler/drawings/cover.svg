@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="255" viewBox="0 0 560 255">
+  <g stroke="#153449" stroke-linejoin="round">
+    <!-- The table continues beyond the three wavy breaks. Its left edge is the reference. -->
+    <path d="M209 24 Q226 19 246 24 T288 24 T331 24 T374 24 T418 24 T461 24 T504 24 T546 24 Q554 40 548 60 T548 96 T548 133 T548 170 T548 209 Q522 216 498 209 T450 209 T402 209 T354 209 T305 209 T258 209 T211 209 T165 209 Q150 204 142 209Z" fill="#9adbd4" stroke-width="1.8"/>
+    <path d="M209 24L142 209 Q139 219 142 230 T142 251 L209 66 Q206 55 209 45 T209 24Z" fill="#338582" stroke-width="1.8"/>
+    <path d="M209 24L142 209M142 251L209 66" fill="none" stroke-width="3"/>
+    <path d="M167 145H473L462 157H161Z" fill="#066E69" stroke="none" opacity=".3"/>
+    <path d="M30 90H489L469 145H10Z" fill="#ffd24e" stroke-width="3.5"/>
+    <path d="M10 145H469V151H10Z" fill="#ef9326" stroke-width="3"/>
+    <g transform="translate(35 90) skewX(-20)" fill="none">
+      <path d="M0 0v19M15 0v12M30 0v12M45 0v12M60 0v12M75 0v19M90 0v12M105 0v12M120 0v12M135 0v12M150 0v19M165 0v12M180 0v12M195 0v12M210 0v12M225 0v19M240 0v12M255 0v12M270 0v12M285 0v12M300 0v19M315 0v12M330 0v12M345 0v12M360 0v12M375 0v19M390 0v12M405 0v12M420 0v12M435 0v12M450 0v19" stroke-width="3"/>
+      <path d="M150 0V55" stroke="#1C62A4" stroke-width="5"/>
+    </g>
+  </g>
+  <g fill="#1C62A4">
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold" x="48" y="136">0</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold" x="110" y="49">10 cm</text>
+    <path d="M125 57L185 86" stroke="#1C62A4" stroke-width="3"/>
+    <circle cx="185" cy="90" r="5"/>
+  </g>
+  <!-- A light fingertip action at zero and a firm hold just inside the edge. -->
+  <path d="M33 21V73M19 58L33 73L47 58" stroke="#066E69" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M223 38H250V60H263L236 85L209 60H223Z" fill="#ee7d35" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M13 163Q30 172 55 169M11 174Q30 183 49 181" fill="none" stroke="#066E69" stroke-width="4" stroke-linecap="round"/>
+</svg>

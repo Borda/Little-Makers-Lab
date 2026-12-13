@@ -1,0 +1,12 @@
+model: rice-drum
+views:
+  preview: { position: [0, -40, 26], target: [0, 0, 2.5], lens: 64, size: [1440, 880] }
+  lab: { position: [0, -42, 24], target: [0, 0, 2.5], lens: 58, size: [1440, 760] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 16 cm
+comparison: drawings/taps.svg

@@ -1,0 +1,12 @@
+model: applause-drawing
+views:
+  preview: { position: [0, -9, 22], target: [0, -0.68, 0], scale: 21, size: [1440, 880] }
+  lab: { position: [0, -11, 25], target: [0, -0.68, 0], scale: 23, size: [1440, 576] }
+minutes: 15
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B · C
+comparison: drawings/wave.svg

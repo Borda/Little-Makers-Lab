@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="cloud" d="M0 57Q4 28 43 33C54 -15 120 -12 130 30Q164 22 179 57Z" fill="#FFFFFF" stroke="none"/>
+    <g id="hand">
+      <path d="M-47 70C-40 28 -88 9 -78 -55Q-74 -68 -62 -60L-48 -32V-93Q-40 -113 -26 -94V-43V-111Q-13 -133 -1 -111V-46V-100Q13 -120 24 -100V-36V-78Q35 -97 47 -78V8Q39 35 41 70Z"/>
+      <path d="M-48 -32Q-21 -23 -21 3" stroke="#AD5F44" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 278Q188 178 468 292Q690 175 1000 248V332Q1000 360 972 360H28Q0 360 0 332Z" stroke="none" fill="#BDDEBD"/>
+    <path d="M0 291Q196 265 378 321Q684 256 1000 287V332Q1000 360 972 360H28Q0 360 0 332Z" stroke="none" fill="#8DCCB0"/>
+    <path d="M138 307l-12 -17m23 13 8 -20m53 35 6 -10m646 -3 -12 -15m25 14 9 -20" stroke="#438E79" stroke-width="6"/>
+    <use xlink:href="#cloud" x="336" y="23"/>
+    <path d="M0 271H1000V332Q1000 360 972 360H28Q0 360 0 332Z" stroke="none" fill="#E9C587"/>
+    <path d="M52 347H698L803 271M400 271L339 347" stroke="#FFF8E6" stroke-width="6"/>
+    <path d="M806 23H957V294H806Z" fill="#E18A64"/>
+    <path d="M957 23L981 41V309L957 294Z" fill="#B96750"/>
+    <path d="M810 68H953M810 113H953M810 158H953M810 203H953M810 248H953M880 26V67M880 114V157M880 204V247M843 68V112M920 68V112M843 158V203M920 158V203M843 248V291M920 248V291" stroke="#FFDCAB" stroke-width="6"/>
+    <path d="M350 112H760l-26 -21m26 21 -26 21M634 219H350l26 -21m-26 21 26 21" stroke="#066E69" stroke-width="10"/>
+    <path d="M277 84Q312 115 277 146M304 65Q355 114 304 165M730 186Q699 217 730 249M698 172Q653 218 698 264" stroke="#1C62A4" stroke-width="8"/>
+    <g transform="translate(134 167) rotate(-23)">
+      <use xlink:href="#hand" transform="translate(24 -19) scale(-1 1)" fill="#DA865A"/>
+      <use xlink:href="#hand" fill="#F4B37C"/>
+      <path d="M-59 70H59V124H-59Z" fill="#4BC2AD"/>
+      <path d="M-47 84H47" stroke="#A2EFDF" stroke-width="7"/>
+    </g>
+    <path d="M190 48l15 -26M221 75l31 -17M233 112l27 4" stroke="#D95929" stroke-width="8"/>
+  </g>
+</svg>
