@@ -1,0 +1,15 @@
+# 🦌 Wildlife crossing
+
+Compare three positions of the same paper crossing on a model motorway. Draw eight continuous trails first, including across the future road. Lay the road strip from long-edge end to long-edge end so it cuts every trail. Measure from the road centre to mark A on the left and C on the right, each 9 cm from B. Align the 5 cm side of the bridge along the road and put its centre over each mark. Count a trail only if the crossing reaches both of its ends. Use the same map and road each time.
+
+## 📐 Evidence and preparation
+
+[The Nature Conservation Agency of the Czech Republic’s wildlife crossing project](https://aopk.gov.cz/ta-cr-tripass-ekodukty) maps existing crossing structures and studies their effectiveness. This card uses connected trail pairs as a simple measure of access between habitats. Real siting involves habitat, species, likely movement and more than a count of trail lines.
+
+Use two reused A4 sheets, a pencil, scissors and a ruler. Estimated incremental materials cost is CZK 0–10; purchases and tool prices were not checked. Work at an indoor table, with help cutting as needed. Reposition the paper road if it slides. No road visit or wildlife contact is part of the test.
+
+The Blender model measures 1 cm of overlap on each verge with the 5 × 6 cm bridge across the 4 cm road. The drawn trail pairs give A = 1, B = 3 and C = 2. A hand-drawn map can give other counts when approach positions differ. Prototype, print and child trials are pending.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Wildlife crossing* with Czech and English instructions, printable illustrations and a 3D assembly model.

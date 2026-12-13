@@ -1,0 +1,12 @@
+model: cabbage-veins
+views:
+  preview: { position: [-4, -38, 17], target: [0, 0, 9.1], scale: 35, size: [1440, 880] }
+  lab: { position: [0, -38, 15], target: [0, 0, 9.2], scale: 41, size: [1440, 760] }
+minutes: 20
+age: 5–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A / B
+comparison: drawings/trace.svg

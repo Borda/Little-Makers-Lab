@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs>
+    <g id="flower" fill="#9460b2" stroke="#67438c" stroke-width="2">
+      <circle cx="23" cy="0" r="20"/>
+      <circle cx="11" cy="20" r="20"/>
+      <circle cx="-11" cy="20" r="20"/>
+      <circle cx="-23" cy="0" r="20"/>
+      <circle cx="-11" cy="-20" r="20"/>
+      <circle cx="11" cy="-20" r="20"/>
+      <circle r="15" fill="#fff9e6" stroke="#6b478b" stroke-width="2.5"/>
+    </g>
+    <path id="hatch" d="M25-1l10-4m-10 10l10 4M9 29l2 5m-18-6l-4 6M-27 4l-10 4m9-14l-8-3M-13-29l-4-4M7-26l7-9"/>
+  </defs>
+  <rect data-map="hide" width="720" height="380" fill="#348c87"/>
+  <rect x="30" y="62" width="663" height="268" rx="4" fill="#296761"/>
+  <rect x="26" y="54" width="663" height="268" rx="4" fill="#fff8e6"/>
+  <g transform="translate(126 140) scale(1.47)">
+    <use href="#flower"/>
+    <use href="#hatch" fill="none" stroke="#b48aca" stroke-width="2" stroke-linecap="round"/>
+    <circle r="10" fill="#f3b718" stroke="#aa7316" stroke-width="2"/>
+    <path d="M-5-3Q-3-7 2-7" fill="none" stroke="#fff1a0" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(281 140) scale(1.47)">
+    <use href="#flower"/>
+    <use href="#hatch" fill="none" stroke="#b48aca" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(437 140) scale(1.47)">
+    <use href="#flower"/>
+    <use href="#hatch" fill="none" stroke="#b48aca" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(592 140) scale(1.47)">
+    <use href="#flower"/>
+    <use href="#hatch" fill="none" stroke="#b48aca" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <path d="M287 235L505 238Q518 239 518 245Q518 251 505 252L286 254Z" fill="#bc721e" stroke="#83460e" stroke-width="2"/>
+  <path d="M251 236Q271 233 290 235V254Q267 255 251 252Z" fill="#a9b5b8" stroke="#586b75" stroke-width="2"/>
+  <path d="M254 237L229 242Q222 245 228 249L254 252Z" fill="#734019" stroke="#51301d" stroke-width="2"/>
+  <path d="M262 239Q271 238 285 239" fill="none" stroke="#edf0ef" stroke-width="2" stroke-linecap="round"/>
+</svg>

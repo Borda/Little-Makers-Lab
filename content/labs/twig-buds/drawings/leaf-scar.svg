@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="257" viewBox="0 0 640 257">
+  <title>One side bud magnified with the horseshoe-shaped leaf scar below it</title>
+  <defs>
+    <path id="twig" d="M5-14L209-10C211-21 233-20 249-14C259-10 266-4 276 0C263 6 249 14 219 9L5 14Z"/>
+    <path id="bud" d="M-7 3C-12-9 4-21 26-17L47-12C40-9 37-6 32-1C20 11 2 14-7 3Z"/>
+    <clipPath id="focus"><circle cx="146" cy="127" r="35"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="634" height="251" rx="22" fill="#edf6f5"/>
+  <path d="M167 98L265 29M166 155l99 73" fill="none" stroke="#286b97" stroke-width="2.6"/>
+  <g transform="translate(30 159) rotate(-15) scale(.77)">
+    <use href="#twig" fill="#d2c0ad" stroke="#b19e8e" stroke-width="2"/>
+    <use href="#bud" transform="translate(53 -8) scale(.63)" fill="#be9d8b"/>
+    <use href="#bud" transform="translate(142 -8) scale(.66)" fill="#be9d8b"/>
+    <use href="#bud" transform="translate(213 -7) scale(.60)" fill="#be9d8b"/>
+  </g>
+  <g clip-path="url(#focus)">
+    <g transform="translate(30 159) rotate(-15) scale(.77)">
+      <use href="#twig" fill="#9b7255" stroke="#624231" stroke-width="2"/>
+      <use href="#bud" transform="translate(142 -8) scale(.66)" fill="#713d2d"/>
+      <path d="M115-7q6 5 12 2q-2 8-7 7q-5-3-5-9Z" fill="#e6bb8c"/>
+    </g>
+  </g>
+  <circle cx="146" cy="127" r="35" fill="none" stroke="#fff" stroke-width="9"/>
+  <circle cx="146" cy="127" r="35" fill="none" stroke="#286b97" stroke-width="5.6"/>
+  <rect x="265" y="29" width="353" height="199" rx="16" fill="#fffdf7" stroke="#286b97" stroke-width="2.6"/>
+  <g transform="translate(299 177) rotate(-12)">
+    <path d="M0-30C89-30 186-27 284-26L284 26C182 30 88 34 0 33Z"
+          fill="#9b7255" stroke="#624231" stroke-width="2.5"/>
+    <path d="M8-21C82-22 190-17 273-19M12 26Q71 28 103 25M180 20l94-3"
+          fill="none" stroke="#cb9c77" opacity=".78" stroke-width="4" stroke-linecap="round"/>
+    <path d="M18-30q9 11 0 21t0 20q9 10 0 22m248-59q8 9 0 18t0 17q8 9 0 18"
+          fill="none" stroke="#493124" stroke-width="2.3"/>
+    <path d="M138-4C121-19 139-44 168-57C190-67 217-66 233-61Q251-55 261-56C254-47 244-38 231-25C212-4 188 13 167 15C155 15 145 9 138-4Z"
+          fill="#8c4a35" stroke="#522d21" stroke-width="3.6"/>
+    <path d="M141-31Q145-17 170-9Q158 3 158 12M171-59Q166-42 191-32Q177-25 170-9Q184-6 188 9M199-64Q198-51 220-47Q205-40 191-32Q201-20 215-16M226-62Q228-53 243-49Q237-45 220-47Q223-36 232-26"
+          fill="none" stroke="#542c24" stroke-width="3" stroke-linecap="round"/>
+    <path d="M143-32q12-15 22-18m10-4q12-6 20-6m9 1 15-1"
+          fill="none" stroke="#cf795a" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M113-24C120-25 126-23 131-21C125-14 125-4 133 6C126 12 116 14 106 11C92 7 81-3 82-10C83-15 94-23 104-24Z"
+          fill="#efc799" stroke="#56352a" stroke-width="3.2"/>
+    <g fill="#69432c">
+      <circle cx="119" cy="-19" r="2.8"/><circle cx="109" cy="-18" r="2.8"/><circle cx="101" cy="-15" r="2.8"/>
+      <circle cx="94" cy="-9" r="2.8"/><circle cx="101" cy="-2" r="2.8"/><circle cx="110" cy="3" r="2.8"/>
+      <circle cx="120" cy="5" r="2.8"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+# Centimetres. Card centres and the available length of yarn.
+card: [5, 5, 0.045]
+string_length: 60
+positions:
+  grass: [-11.5, 0]
+  grasshopper: [0, 4]
+  mouse: [0, -4]
+  owl: [11.5, 0]
+links:
+  - [grass, grasshopper]
+  - [grass, mouse]
+  - [grasshopper, mouse]
+  - [grasshopper, owl]
+  - [mouse, owl]

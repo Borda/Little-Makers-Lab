@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="126" viewBox="0 0 500 126">
+  <g fill="#e1ead5" stroke="#517149" stroke-width="2">
+    <rect x="22" y="23" width="112" height="53" rx="5"/>
+    <rect x="194" y="23" width="112" height="53" rx="5"/>
+    <rect x="366" y="23" width="112" height="53" rx="5"/>
+  </g>
+  <g transform="translate(0 99) scale(1 -1)">
+  <path d="M34 14L122 14L78 85ZM250 14L206 85L294 85Z" fill="none" stroke="#1c62a4" stroke-width="3"/>
+  <path d="M378 85H466" stroke="#1c62a4" stroke-width="3"/>
+  <g fill="#ffffff" stroke="#6b7280" stroke-width="2">
+    <circle cx="78" cy="14" r="6"/><circle cx="34" cy="85" r="6"/><circle cx="122" cy="85" r="6"/>
+    <circle cx="206" cy="14" r="6"/><circle cx="294" cy="14" r="6"/><circle cx="250" cy="85" r="6"/>
+    <circle cx="378" cy="14" r="6"/><circle cx="422" cy="14" r="6"/><circle cx="466" cy="14" r="6"/>
+  </g>
+  <g fill="#1c62a4">
+    <circle cx="34" cy="14" r="7"/><circle cx="122" cy="14" r="7"/><circle cx="78" cy="85" r="7"/>
+    <circle cx="250" cy="14" r="7"/><circle cx="206" cy="85" r="7"/><circle cx="294" cy="85" r="7"/>
+    <circle cx="378" cy="85" r="7"/><circle cx="422" cy="85" r="7"/><circle cx="466" cy="85" r="7"/>
+  </g>
+  <path d="M72 50H84M78 44V56M244 50H256M250 44V56M416 50H428M422 44V56" stroke="#153449" stroke-width="2"/>
+  </g>
+  <text x="78" y="120" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" fill="#153449">A</text>
+  <text x="250" y="120" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" fill="#153449">B</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="252" viewBox="0 0 500 252">
+  <defs>
+    <g id="tray" stroke="#153449" stroke-width="4" stroke-linejoin="round">
+      <path d="M37 200L46 237Q47 242 56 242H195Q202 242 204 237L214 200" fill="#087D82"/>
+      <path d="M70 9H181Q188 9 189 16L215 199Q216 207 206 207H44Q34 207 35 199L62 16Q63 9 70 9Z" fill="#88DBD0"/>
+      <path d="M72 18H179L205 197H45Z" fill="#168E96" stroke-width="3"/>
+      <path d="M82 34H169L191 196H59Z" fill="#43B8B8" stroke="#087D82" stroke-width="2"/>
+      <path d="M74 29H177L185 130H65Z" fill="#F4C077" stroke="#885325" stroke-width="3"/>
+      <g fill="#B07031" stroke="none">
+        <circle cx="92" cy="40" r="2"/><circle cx="103" cy="46" r="1.5"/><circle cx="158" cy="48" r="2"/>
+        <circle cx="150" cy="65" r="1.5"/><circle cx="82" cy="76" r="2"/><circle cx="110" cy="102" r="2"/>
+        <circle cx="157" cy="121" r="2"/><circle cx="168" cy="80" r="2"/><circle cx="134" cy="85" r="1.5"/>
+        <circle cx="116" cy="58" r="2"/><circle cx="94" cy="112" r="1.5"/><circle cx="176" cy="105" r="2"/>
+      </g>
+      <path d="M80 52l5 -1M93 70l3 1M150 40l4 1M103 89l3 -1M120 113l5 -1M141 100l6 1M78 120h5M166 90l3 -1" stroke="#FFE4AD" stroke-width="3" stroke-linecap="round"/>
+      <path d="M76 217H174" stroke="#48AFAF" stroke-linecap="round"/>
+      <path d="M53 88l8 1M190 89l8 -1" stroke="#FFFFFF" stroke-width="5"/>
+    </g>
+  </defs>
+  <use xlink:href="#tray"/>
+  <use xlink:href="#tray" x="250"/>
+  <path d="M368 35L334 91M372 35L354 97M376 35L376 103M380 35L396 97M384 35L416 91" stroke="#A01945" stroke-width="5" stroke-linecap="round"/>
+</svg>

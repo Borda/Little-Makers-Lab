@@ -1,0 +1,46 @@
+title: Hmyzí krok
+question: 🔮 Odhadni – Na kterých třech nohách bude brouk stát rovně?
+materials:
+  - item: 📦 Karton 10 × 6 cm
+  - item: 📄 6 papírových proužků
+    detail: 6 × 1 cm
+  - item: 🟨 Páska
+tools:
+  - item: ✂️ Nůžky
+  - item: 📏 Pravítko
+  - item: ✏️ Tužka
+steps:
+  - 🧑 Z kartonu vystřihni tělo. Pod každý dlouhý okraj přilep 3 nohy, jak ukazuje obrázek.
+  - ↪️ Za hranou ohni každou nohu 1 cm ven, 3 cm dolů a zbytek ven jako chodidlo.
+  - Vždy ohni tři nohy nahoru. Na rovném stole brouka pusť. Která trojice ho udrží rovně?
+  - ✅ Nech dole postupně A, B a tři nohy na jedné straně. Pro každou zapiš tip a výsledek ano/ne.
+rows: [Nohy dole, Můj tip, Výsledek]
+variants: [Trojice A, Trojice B, Jedna strana]
+reason: Při chůzi některé druhy hmyzu střídají dvě trojice. Tělo modelu udrží rovně opory rozložené kolem středu.
+help: Podle potřeby přidržte karton při stříhání a pomozte s prvními ohyby.
+challenges:
+  - Ukaž, které nohy zůstaly ve vzduchu.
+  - Nakresli trojúhelník mezi chodidly A a pak B.
+  - Posuň jednu nohu A blíž ke středu. Zůstane stát?
+how: 🛠️ Postav brouka
+why: 💡 Pochop oporu
+test: 🧪 Vyzkoušej rovnováhu
+improve: 🚀 Vylepši krok
+gap: Počet nohou
+construction:
+  - [
+      "Vystřihni tělo a nohy",
+      "🧑 S pomocí dospělého vystřihni tělo z kartonu 10 × 6 cm a šest papírových nohou 6 × 1 cm. Na pravý konec těla nakresli dvě oči.",
+    ]
+  - [
+      "Rozměř každou nohu",
+      "Od stejného konce každého proužku odměř 1, 2 a 5 cm. Udělej tam čárky napříč. První dílek patří pod tělo. Poslední centimetr bude chodidlo.",
+    ]
+  - [
+      "Přilep nohy zespodu",
+      "Otoč tělo očima dolů. Podél obou dlouhých hran si vyznač středy nohou 1, 5 a 9 cm od levého kraje. Přilep první centimetr každé nohy až po první čárku.",
+    ]
+  - [
+      "Ohni šest chodidel",
+      "🧑 Otoč brouka očima nahoru. S dospělým nech za hranou 1 cm rovně, ohni 3 cm dolů a chodidlo ven. Opakuj u všech nohou. Na stole se musí opírat všech šest chodidel.",
+    ]

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="202" viewBox="0 0 560 202">
+  <!-- Unobstructed practice surface. Each closed curve meets the three trial rays at the model boundaries. -->
+  <g transform="translate(116 101)" stroke-linejoin="round">
+    <path d="M94 0Q99 21 86 43L84 51Q61 86 20 94L12 92Q-10 101 -32 92L-39 93Q-72 80 -89 46L-87 42Q-105 13 -97 -6L-99 -12Q-93 -44 -74 -61L-70 -69Q-42 -94 -8 -95L4 -97Q39 -95 60 -76L64 -68Q93 -46 94 0Z" fill="#B98A63" stroke="#432F28" stroke-width="3"/>
+    <g stroke="#713516" stroke-width="3">
+      <path d="M84.5 0C86 47 47 86.5 0 86.5S-88.5 51 -88.5 0S-51 -86.5 0 -86.5S84.5 -44 84.5 0Z" fill="#F3C57B"/>
+      <path d="M68.5 0C68.5 32 31 50.5 0 50.5S-52.5 33 -52.5 0S-35 -70.5 0 -70.5S68.5 -34 68.5 0Z" fill="#FFE3A6"/>
+      <path d="M50.5 0C50.5 28 24 38.5 0 38.5S-22.5 17 -22.5 0S-17 -34.5 0 -34.5S50.5 -26 50.5 0Z" fill="#F3C57B"/>
+      <circle r="14.5" fill="#FFDF9F"/>
+    </g>
+    <circle r="4" fill="#153449"/>
+  </g>
+  <!-- Three directions, then a completed strip with the spans measured between consecutive ticks. -->
+  <g stroke="#1C62A4" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" fill="none">
+    <path d="M275 88V21M260 36L275 21L290 36M275 88H228L242 74M228 88L242 102M275 88H322L308 74M322 88L308 102"/>
+    <circle cx="275" cy="88" r="6" fill="#1C62A4"/>
+  </g>
+  <g transform="translate(234 151)">
+    <path d="M0 0H320V40H0Z" fill="#FFF9DF" stroke="#153449" stroke-width="3"/>
+    <path d="M32 0V21M104 0V21M140 0V21M172 0V21" stroke="#153449" stroke-width="3"/>
+    <path d="M32 -8V-21M104 -8V-21M33 -15H103M43 -21L33 -15L43 -9M93 -21L103 -15L93 -9" stroke="#1C62A4" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+    <path d="M170 -4L181 -35L289 -115L305 -94L196 -14Z" fill="#FFD260" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M170 -4L181 -35L196 -14Z" fill="#F6D6AD" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M170 -4L175 -18L182 -9Z" fill="#153449"/>
+    <path d="M189 -29L292 -105" fill="none" stroke="#FFF4BA" stroke-width="5"/>
+    <path d="M283 -111L299 -90L313 -101Q318 -105 313 -111L305 -122Q301 -126 296 -122Z" fill="#E58561" stroke="#153449" stroke-width="3"/>
+  </g>
+</svg>

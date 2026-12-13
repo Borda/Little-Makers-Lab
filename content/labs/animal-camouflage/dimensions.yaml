@@ -1,0 +1,10 @@
+leaf: [8.4, 4.8]
+caterpillar: [4, 1.2]
+# One illustrative shuffle. Each entry is x, y, leaf rotation in degrees.
+leaves:
+  - [-9.1, 3.4, 14]
+  - [0, 3.4, -10]
+  - [9.1, 3.4, 7]
+  - [-9.1, -3.4, -13]
+  - [0, -3.4, 17]
+  - [9.1, -3.4, -12]

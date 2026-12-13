@@ -1,0 +1,12 @@
+model: insect-walk
+views:
+  preview: { position: [-3, -34, 18], target: [0, 0, 2.6], scale: 19, size: [1440, 880] }
+  lab: { position: [-2, -34, 18], target: [0, 0, 2.6], scale: 19, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: "6"
+comparison: drawings/tripods.svg

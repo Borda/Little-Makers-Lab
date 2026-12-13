@@ -1,0 +1,12 @@
+model: leaf-prints
+views:
+  preview: { position: [8, -16, 45], target: [0, 0, 0], scale: 28, size: [1440, 880] }
+  lab: { position: [0, -9, 45], target: [0, 0, 0], scale: 23, size: [1440, 760] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: ""
+comparison: drawings/veins.svg

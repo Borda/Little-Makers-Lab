@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="528" viewBox="0 0 1000 528">
+  <defs>
+    <g id="grass">
+      <path d="M1 0Q-25-26-26-65-5-42 6-4 5-49 14-74 27-48 12-5 34-40 48-40 33-5 13 3z" fill="#728d39" stroke="#334d30" stroke-width="3"/>
+      <path d="M6 4Q-4-38-16-53M11-2q3-28 4-47" fill="none" stroke="#b3bf68" stroke-width="2"/>
+    </g>
+    <g id="broad">
+      <path d="M3 32C-31 13-38-41-4-69 29-54 42-11 3 32zM5 33C30 10 54 3 69 14 64 40 36 51 5 33z" fill="#549047" stroke="#2d5635" stroke-width="4"/>
+      <path d="M3 32q-14-55-8-86m8 55-17-20m15 17 10-19M5 34q33-11 52-14" fill="none" stroke="#b6cb6e" stroke-width="3"/>
+    </g>
+    <g id="round">
+      <path d="M0 23v-55M0 23l-35-9M0 23l34-13" stroke="#457742" stroke-width="4"/>
+      <path d="M0-8c-53-14-30-68-5-35 22-38 54 14 5 35zm-23 23C-49 38-79 14-49 2c-15-30 41-15 26 13zm46-1C18-21 73-25 55 2c30 17-11 39-32 12z" fill="#adc35e" stroke="#4d7534" stroke-width="4"/>
+    </g>
+  </defs>
+  <path d="M53 51h387l33 418H26z" fill="#cedb9d"/>
+  <path d="M542 51h387l45 418H524z" fill="#caa37c"/>
+  <path d="M548 319l83-3 62 22 47-13 51 26 53-18 83 11 19 74-392 5z" fill="#b08b68"/>
+  <g>
+    <use href="#grass" x="130" y="188"/><use href="#grass" x="284" y="196"/><use href="#grass" x="370" y="148"/>
+    <use href="#grass" x="89" y="372"/><use href="#grass" x="222" y="393"/><use href="#grass" x="392" y="402"/>
+    <use href="#broad" x="286" y="290"/><use href="#broad" x="187" y="230"/>
+    <use href="#round" x="139" y="312"/><use href="#round" x="368" y="231"/><use href="#round" x="325" y="399"/>
+    <use href="#grass" x="639" y="163"/><use href="#grass" x="843" y="257"/><use href="#grass" x="750" y="406"/>
+    <use href="#broad" x="727" y="215"/><use href="#broad" x="611" y="347"/><use href="#broad" x="887" y="395"/>
+  </g>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M53 51h387l33 418H26zM542 51h387l45 418H524z" stroke="#814834" stroke-width="18"/>
+    <path d="M53 51h387l33 418H26zM542 51h387l45 418H524z" stroke="#eb784b" stroke-width="10"/>
+  </g>
+  <g fill="#e79562" stroke="#814834" stroke-width="3">
+    <ellipse cx="432" cy="468" rx="14" ry="9"/>
+    <ellipse cx="932" cy="468" rx="14" ry="9"/>
+  </g>
+</svg>

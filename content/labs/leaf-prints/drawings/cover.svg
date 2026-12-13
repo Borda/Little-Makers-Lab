@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs>
+    <path id="blade" d="M0 113C-4 93-23 84-41 64C-85 17-70-53-16-95L0-108C14-96 40-76 54-45C88 23 43 70 12 94Z"/>
+    <path id="ribs" d="M-1 135Q4 45 0-101M1 73Q-37 52-55 18M2 50Q-42 28-62-5M2 28Q-40 7-57-33M2 1Q-26-18-43-56M0-32Q-16-41-22-75M2 71Q44 48 52 15M2 48Q40 30 63-4M2 25Q38 8 56-32M1-2Q26-17 42-54M1-30Q18-44 24-76"/>
+  </defs>
+  <rect data-map="hide" width="720" height="380" fill="#c48979"/>
+  <rect x="34" y="33" width="651" height="315" rx="4" fill="#82534b"/>
+  <rect x="29" y="27" width="651" height="315" rx="4" fill="#fff5e3"/>
+  <g transform="translate(145 177)">
+    <use href="#blade" fill="#b9dac7"/>
+    <use href="#ribs" fill="none" stroke="#438272" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(338 177)">
+    <use href="#blade" fill="#a2cbb8"/>
+    <use href="#ribs" fill="none" stroke="#155c4a" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(511 177)">
+    <use href="#blade" fill="#366e32" stroke="#24512d" stroke-width="4"/>
+    <use href="#ribs" fill="none" stroke="#b3c76e" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M622 60Q631 52 640 60L644 200H618Z" fill="#ad642d"/>
+  <rect x="616" y="188" width="30" height="42" rx="5" fill="#8f9ca0"/>
+  <path d="M618 226H644V248Q639 261 620 257Z" fill="#1e5c4d"/>
+</svg>

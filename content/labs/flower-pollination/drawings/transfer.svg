@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 95">
+  <defs>
+    <g id="bloom" fill="#ac82c4" stroke="#714b8f" stroke-width="2">
+      <path d="M0-13C-15-33-30-14-19-4C-39 6-26 24-10 19C-6 39 15 34 15 15C34 17 42-7 20-11C22-31 6-29 0-13Z"/>
+      <circle r="10" fill="#fff9e7"/>
+    </g>
+    <path id="arrow" d="M0 0H19V-6L28 1L19 8V3H0Z" fill="#235c95"/>
+  </defs>
+  <use href="#bloom" x="35" y="53"/>
+  <circle cx="35" cy="53" r="6.5" fill="#edb819"/>
+  <use href="#bloom" x="130" y="53"/>
+  <use href="#bloom" x="227" y="53"/>
+  <use href="#bloom" x="321" y="53"/>
+  <use href="#arrow" x="71" y="53"/>
+  <use href="#arrow" x="168" y="53"/>
+  <use href="#arrow" x="264" y="53"/>
+  <path d="M25 14L67 6Q73 6 72 11L31 21L25 20Z" fill="#ac631c" stroke="#71431a" stroke-width="2"/>
+  <path d="M25 14L16 17L15 23L28 22Z" fill="#a3aeb3" stroke="#526479" stroke-width="2"/>
+  <path d="M16 17L6 23L9 26L16 23Z" fill="#694326"/>
+</svg>

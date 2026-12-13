@@ -1,0 +1,12 @@
+model: web-threads
+views:
+  preview: { position: [-4, -26, 44], target: [0, 0, 2.5], scale: 44, size: [1440, 880] }
+  lab: { position: [-2, -26, 44], target: [0, 0, 2.5], scale: 50, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: "3"
+comparison: drawings/pluck.svg

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 94">
+  <defs>
+    <g id="leaf">
+      <path d="M-65 0C-50-22-21-27 6-29C30-31 50-17 65-1C52 19 25 31 1 30C-25 29-52 19-65 0Z" fill="#77a14e" stroke="#426f32" stroke-width="2.3"/>
+      <path d="M-63 2L64-1M-35 2L-15-16M-12 1L12-22M15 0L40-17M-35 2L-11 20M-12 1L14 23M15 0L42 15" fill="none" stroke="#c1d69b" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <path id="caterpillar" d="M-34 0Q-30-8-23-6Q-17-15-8-7Q0-14 8-7Q17-14 23-6Q32-10 34-1Q36 7 28 9Q22 10 16 8Q8 14 2 9Q-6 13-14 8Q-21 11-27 5Q-35 6-34 0Z"/>
+  </defs>
+  <g transform="translate(84 45)">
+    <use href="#leaf"/>
+    <use href="#caterpillar" y="6" fill="#80a452" stroke="#567e37" stroke-width="2"/>
+  </g>
+  <g transform="translate(276 45)">
+    <use href="#leaf"/>
+    <use href="#caterpillar" y="6" fill="#c1392b" stroke="#99251e" stroke-width="2"/>
+  </g>
+</svg>

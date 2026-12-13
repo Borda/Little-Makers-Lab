@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330">
+  <title>Winter horse chestnut twig with three numbered side buds</title>
+  <rect data-map="hide" x="3" y="3" width="714" height="324" rx="24" fill="#e1eeec"/>
+  <defs>
+    <g id="side-bud">
+      <path d="M-21 0C-22-20 1-28 25-28C33-28 45-25 51-21C41-17 37-9 24-1C10 10-13 13-21 0Z" fill="#82462f" stroke="#482821" stroke-width="2.6"/>
+      <path d="M-19-3C-6 2 6-1 16-9M-2-22C0-16 7-13 16-9C20-17 30-22 39-23M16-9C20-7 24-6 28-5" fill="none" stroke="#542d23" stroke-width="2"/>
+      <path d="M1-18C10-22 17-22 24-22" fill="none" stroke="#d78461" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="mark">
+      <path d="M0-10C6-6 10-5 17-8C19-2 17 7 11 11C3 16-9 10-13 1C-14-3-13-7-10-10C-6-7-3-7 0-10Z" fill="#d0a276" stroke="#805537" stroke-width="1.7"/>
+      <path d="M-9-3h.1M-6 3h.1M-2 6h.1M3 8h.1M8 7h.1M12 3h.1M14-2h.1" fill="none" stroke="#794832" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g transform="translate(49 253) rotate(-17)">
+    <path d="M-12-29C119-27 228-24 353-20L574-14Q586 0 575 14C480 18 347 21 242 24C136 27 61 26-12 30Z"
+          fill="#926a4d" stroke="#653f2d" stroke-width="2.5"/>
+    <path d="M-9-19C106-20 236-15 368-13L559-9M5 18C139 18 237 15 311 15M346 10l164-3"
+          fill="none" stroke="#c89a6f" opacity=".65" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M60-10l11 1m21 19 10-1m122-16 11 1m12 13 7 1m88-5 9 2m103-14 8 1m52 13 9-1"
+          fill="none" stroke="#5d3b2b" stroke-width="2.7" stroke-linecap="round"/>
+    <use href="#side-bud" transform="translate(145 -17) scale(.92)"/>
+    <use href="#side-bud" transform="translate(306 -17) scale(.80)"/>
+    <use href="#side-bud" transform="translate(469 -15) scale(.84)"/>
+    <use href="#side-bud" transform="translate(304 18) scale(.68 -.68)"/>
+    <use href="#mark" transform="translate(126 5) rotate(-90) scale(.70)"/>
+    <use href="#mark" transform="translate(287 4) rotate(-90) scale(.72)"/>
+    <use href="#mark" transform="translate(450 2) rotate(-90) scale(.72)"/>
+    <path d="M573 13C555 9 556-13 570-20C594-30 623-23 639-10Q651-2 655 3C638 6 627 21 605 23C593 24 580 20 573 13Z"
+          fill="#82462f" stroke="#482821" stroke-width="3"/>
+    <path d="M566-16Q570-1 590 5Q585 10 573 13M589-23Q589-7 609-4Q605 4 590 5Q597 12 604 22M609-19Q616-10 626-10Q623-3 609-4Q611 5 623 12M634-11Q635-3 646 3"
+          fill="none" stroke="#542d23" stroke-width="2.6"/>
+    <path d="M578-14Q586-20 601-17M612-15q9 1 16 6" fill="none" stroke="#d78461" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M-11-29q9 8 2 18t0 19q8 11-2 22" fill="none" stroke="#5a382a" stroke-width="2.3"/>
+  </g>
+  <path d="M503 75l-11 20M315 120l7 23M133 174l16 16" stroke="#26648b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <g fill="#f8fcfb" stroke="#26648b" stroke-width="2.8">
+    <circle cx="513" cy="58" r="22"/><circle cx="309" cy="103" r="22"/><circle cx="118" cy="161" r="22"/>
+  </g>
+  <g fill="#17476d">
+    <text x="513" y="70" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="700">1</text>
+    <text x="309" y="115" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="700">2</text>
+    <text x="118" y="173" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="700">3</text>
+  </g>
+</svg>

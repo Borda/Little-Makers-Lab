@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="twig" stroke="#573721" stroke-width="5" stroke-linejoin="round">
+      <path d="M-39 329Q-16 197 -30 24L12 24Q22 112 27 124Q48 138 33 175L13 329Z" fill="#BA7951"/>
+      <path d="M-21 307Q-8 180 -17 44M-6 267L-4 231" stroke="#EAB17A" fill="none" stroke-linecap="round" stroke-width="8"/>
+      <path d="M-30 24q10 -10 21 0t21 0M-39 329q13 -10 26 0t26 0" fill="none" stroke-width="3"/>
+      <path d="M14 69l-10 3M5 210l-9 2M-18 134l9 -2M-5 291l10 -2" stroke-linecap="round"/>
+    </g>
+    <g id="bud" stroke="#573721" stroke-width="5" stroke-linejoin="round">
+      <path d="M15 130Q-2 86 55 58Q76 123 15 130Z" fill="#B9472D"/>
+      <path d="M15 130Q17 104 57 90Q55 126 15 130Z" fill="#E48146"/>
+      <path d="M21 98L32 83" stroke="#FFC587" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g id="scar">
+      <path d="M-4 145Q15 135 38 141C31 180 -2 176 -4 145Z" fill="#FFE3A0" stroke="#573721" stroke-width="4"/>
+      <g fill="#573721"><circle cx="6" cy="151" r="3.5"/><circle cx="16" cy="157" r="3.5"/><circle cx="27" cy="150" r="3.5"/></g>
+    </g>
+    <g id="leaf" stroke="#15554B" stroke-width="5" stroke-linejoin="round">
+      <path d="M0 0C-51 -31 10 -109 122 -117C127 -18 50 63 0 0Z" fill="#82C96A"/>
+      <path d="M0 0Q78 -54 122 -117M32 -24L38 -66M66 -53L70 -91M32 -24L74 -23M66 -53L100 -55" fill="none"/>
+    </g>
+    <path id="arrow" d="M0 0H63M42 -21L63 0L42 21" stroke="#066E69" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <rect x="4" y="4" width="294" height="352" rx="32" fill="#E0F5E9"/>
+  <rect x="354" y="4" width="292" height="352" rx="32" fill="#DDF1FA"/>
+  <rect x="702" y="4" width="294" height="352" rx="32" fill="#FFF1D8"/>
+  <g transform="translate(78 0)">
+    <use xlink:href="#twig"/><use xlink:href="#bud"/>
+    <path d="M16 150Q63 147 84 164" stroke="#15554B" stroke-width="10" fill="none"/>
+    <use xlink:href="#leaf" transform="translate(84 164) rotate(33) scale(.73)"/>
+  </g>
+  <use xlink:href="#arrow" x="289" y="180"/>
+  <g transform="translate(488 0)">
+    <use xlink:href="#twig"/><use xlink:href="#bud"/><use xlink:href="#scar"/>
+    <circle cx="17" cy="153" r="36" fill="none" stroke="white" stroke-width="11"/>
+    <circle cx="17" cy="153" r="36" fill="none" stroke="#1C62A4" stroke-width="6"/>
+  </g>
+  <use xlink:href="#arrow" x="648" y="180"/>
+  <g transform="translate(781 0)">
+    <use xlink:href="#twig"/><use xlink:href="#scar"/>
+    <path d="M16 126Q45 101 92 104" stroke="#15554B" stroke-width="10" fill="none"/>
+    <use xlink:href="#leaf" transform="translate(62 105) rotate(-35) scale(.54)"/>
+    <use xlink:href="#leaf" transform="translate(89 106) rotate(55) scale(.64)"/>
+    <path d="M16 132Q8 102 20 85L32 114L60 118Q44 137 16 132Z" fill="#D37440" stroke="#573721" stroke-width="4"/>
+  </g>
+</svg>

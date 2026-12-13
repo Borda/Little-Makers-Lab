@@ -1,0 +1,12 @@
+model: tree-rings
+views:
+  preview: { position: [1, -22, 24], target: [0.9, 0, 1.4], scale: 17.5, size: [1440, 880] }
+  lab: { position: [0, -20, 23], target: [0.8, 0, 1.5], scale: 18.8, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 × 1 cm
+comparison: drawings/directions.svg

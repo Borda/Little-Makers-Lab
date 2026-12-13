@@ -1,0 +1,10 @@
+# Centimetres for the illustrated samples. Use the actual shape of each real leaf.
+card_width: 5.2
+card_height: 7.4
+card_spacing: 6
+card_thickness: 0.028
+# Blade length and maximum width.
+leaves:
+  rosemary: [2.4, 0.28]
+  mint: [4.5, 1.8]
+  basil: [5.1, 3.2]

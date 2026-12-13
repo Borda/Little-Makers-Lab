@@ -1,0 +1,17 @@
+# Centimetres. An example snack-sized fruit and three separated segments.
+fruit_radius: 2.85
+fruit_height: 4.6
+fruit_segments: 10
+segment_size: [4.6, 1.6, 1.42]
+plate_radius: 7.4
+plate_center: [-3.6, 0]
+plate_thickness: 0.48
+segment_positions:
+  - [-0.95, 3.65]
+  - [0.2, 1.42]
+  - [-0.15, -1.92]
+fruit_center: [-6.6, 0.5]
+napkin_size: [6.9, 6.1, 0.14]
+napkin_center: [7.6, 0]
+sac_length: 0.49
+sac_width: 0.18

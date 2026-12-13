@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="282" viewBox="0 0 600 282">
+  <defs>
+    <g id="pot" stroke="#153449" stroke-width="3">
+      <ellipse cx="9" cy="237" rx="89" ry="33" fill="#E3ECEE" stroke="none"/>
+      <path d="M-83 160L-65 239C-47 279 47 279 65 239L83 160Z"/>
+      <path d="M-71 219C-48 257 48 257 71 219" stroke="#FFFFFF" stroke-width="5" fill="none"/>
+      <ellipse cy="168" rx="86" ry="55"/>
+      <ellipse cy="168" rx="73" ry="44" fill="#684633"/>
+      <path d="M-48 154l9 -3M30 176l8 3M-19 190l6 3M43 149l-6 -4M-40 179l-7 3M8 143l8 2" stroke="#AB8263" stroke-width="5"/>
+      <path d="M0 168V32" stroke="#28573E" stroke-width="9"/>
+      <path d="M0 168V32" stroke="#9CC653" stroke-width="4"/>
+    </g>
+    <g id="mint" stroke="#104936" stroke-width="2.8">
+      <path d="M0 0H19" stroke-width="5"/>
+      <path d="M14 0Q20 -25 36 -25L34 -31L52 -29L51 -35L68 -31L66 -36L84 -29L84 -33L100 -23L101 -27L113 -16L112 -20L120 0L107 18L107 14L93 27L93 23L76 32L76 28L58 34L59 29L40 31L42 26Q19 27 14 0Z"/>
+      <path d="M15 0H115M30 0L45 -19M48 0L65 -23M69 0L85 -18M32 0L47 18M50 0L68 19M73 0L88 14" stroke="#CEF092" stroke-width="2.5" fill="none"/>
+    </g>
+    <g id="basil" stroke="#245630" stroke-width="2.8">
+      <path d="M0 0H20" stroke-width="5"/>
+      <path d="M14 0C27 -56 80 -42 120 0C87 36 29 59 14 0Z"/>
+      <path d="M15 0H116M29 0Q38 -19 50 -26M49 0Q62 -19 73 -21M73 0L92 -12M29 0Q41 22 54 26M49 0Q64 20 73 20M73 0L91 12" stroke="#E1F7A4" stroke-width="2.5" fill="none"/>
+    </g>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(152 0)" fill="#D47649">
+      <use xlink:href="#pot"/>
+      <g transform="translate(0 128)" fill="#288457">
+        <use xlink:href="#mint"/>
+        <use xlink:href="#mint" transform="scale(-1 1)"/>
+      </g>
+      <g transform="translate(0 88) scale(.78 .66)" fill="#3B9C60">
+        <use xlink:href="#mint" transform="rotate(-90)"/>
+        <use xlink:href="#mint" transform="rotate(90)"/>
+      </g>
+      <g transform="translate(0 36) scale(.48)" fill="#58B96B">
+        <use xlink:href="#mint"/>
+        <use xlink:href="#mint" transform="scale(-1 1)"/>
+        <circle r="7" fill="#CDF178" stroke="#28573E" stroke-width="3"/>
+      </g>
+    </g>
+    <g transform="translate(448 0)" fill="#4894BD">
+      <use xlink:href="#pot"/>
+      <g transform="translate(0 128)" fill="#76AD3C">
+        <use xlink:href="#basil"/>
+        <use xlink:href="#basil" transform="scale(-1 1)"/>
+      </g>
+      <g transform="translate(0 88) scale(.78 .66)" fill="#8AC04A">
+        <use xlink:href="#basil" transform="rotate(-90)"/>
+        <use xlink:href="#basil" transform="rotate(90)"/>
+      </g>
+      <g transform="translate(0 36) scale(.48)" fill="#A4D355">
+        <use xlink:href="#basil"/>
+        <use xlink:href="#basil" transform="scale(-1 1)"/>
+        <circle r="7" fill="#CDF178" stroke="#28573E" stroke-width="3"/>
+      </g>
+    </g>
+  </g>
+</svg>

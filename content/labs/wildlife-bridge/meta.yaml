@@ -1,0 +1,12 @@
+model: wildlife-bridge
+views:
+  preview: { position: [-4, -18, 45], target: [0, 0, 0], scale: 43, size: [1440, 880] }
+  lab: { position: [-2, -20, 45], target: [0, 0, 0], scale: 46, size: [1440, 760] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/trails.svg

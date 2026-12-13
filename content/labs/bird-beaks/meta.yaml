@@ -1,0 +1,12 @@
+model: bird-beaks
+views:
+  preview: { position: [10, -44, 58], target: [0, -1.5, 0], scale: 55, size: [1440, 640] }
+  lab: { position: [3, -44, 63], target: [0, -1.5, 0], scale: 56, size: [1440, 640] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 s
+comparison: drawings/grip-and-scoop.svg

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="115" viewBox="0 0 480 115">
+  <defs>
+    <g id="pair" stroke="#205134" stroke-linejoin="round">
+      <path d="M-50 0Q-16 -32 -6 0Q-16 32 -50 0ZM50 0Q16 -32 6 0Q16 32 50 0Z" fill="#9CCD62" stroke-width="4"/>
+      <path d="M-39 0H39" stroke-width="4" stroke-linecap="round"/>
+      <circle r="6" fill="#FAC151" stroke-width="3"/>
+    </g>
+  </defs>
+  <use xlink:href="#pair" transform="translate(92 57) scale(.8)"/>
+  <use xlink:href="#pair" transform="translate(253 57) rotate(90)"/>
+  <use xlink:href="#pair" transform="translate(415 57) scale(1.14)"/>
+  <g fill="#1C62A4">
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="22" y="69">1</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="199" y="69">2</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="332" y="69">3</text>
+  </g>
+</svg>

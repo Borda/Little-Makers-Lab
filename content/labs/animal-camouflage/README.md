@@ -1,0 +1,21 @@
+# 🐛 Camouflage in nature
+
+Find paper caterpillars on green lettuce. The child compares what is spotted first with which colour they predicted. Bird Beaks compares tools for catching already visible prey. This card asks how a background affects detection before capture.
+
+## 🧪 Family trial
+
+Use an indoor table with even light. Choose green paper that resembles the lettuce and red paper of a similar thickness. Draw a 4 cm caterpillar, cut it out, and trace it for five matching pieces. Make three of each colour. Place one cutout on each of six separate flat leaves with its whole outline exposed. While the searcher looks away, shuffle positions before each of three trials. Keep the same searcher, viewing position and light. Stop each search at the first three distinct finds. Record how many are green and red, then compare the counts with the prediction. Reposition a cutout before searching if a leaf curls over it. A helper can sort found pieces if the searcher has trouble naming the colours.
+
+Allow about 20 minutes for ages 6–12. Estimate CZK 10–30 for part of a head of lettuce and two paper scraps. Borrow scissors, a pencil and a ruler. Use kitchen lettuce indoors without collecting plants or disturbing wildlife. An adult supervises cutting. Store the paper cutouts away from younger siblings. No purchase, physical test, printed proof or child trial is recorded.
+
+## 🌱 Evidence
+
+[Research on optimal background matching](https://pmc.ncbi.nlm.nih.gov/articles/PMC5524497/) documents how colour and texture matching can affect detection by predators. This game adapts that principle to a human locating coloured paper forms. Human searches depend on individual vision, and the two pieces can differ in lightness as well as hue. Rounded scissors and adult supervision follow [Gateshead Health's scissor skills guidance](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/).
+
+## 📐 Geometry
+
+The [model](scripts/animal_camouflage.py) uses 8.4 × 4.8 cm illustrative leaves and six matching 4 × 1.2 cm paper outlines. Running `make model animal-camouflage` measured a minimum 0.94 cm margin to the sides for each paper outline and confirmed that the leaf footprints were separate. Sizes other than the cutout length are illustrative.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Camouflage in nature* with Czech and English instructions, printable illustrations and a 3D assembly model.
