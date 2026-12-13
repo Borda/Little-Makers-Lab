@@ -22,4 +22,5 @@ The [model](scripts/cardboard_dome.py) builds an 18 cm square footprint, a 12 cm
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cardboard dome* with Czech and English instructions, printable illustrations and a 3D assembly model.

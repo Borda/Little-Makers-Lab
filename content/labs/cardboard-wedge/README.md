@@ -18,4 +18,5 @@ Ideal folds and rigid surfaces determine the model gaps. Actual card stiffness, 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Wedge under a book* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -5,7 +5,7 @@ Scope: Blender runs this module in an isolated copy of the lab. A selected model
     YAML controls camera framing. Dimensions come from the same prepared geometry used to generate the print illustrations. One
     scene unit is one centimetre.
 Usage: Use make model or make render followed by the lab name at the repository root.
-Outputs: Write out/model.blend and, with --render, out/preview.png and out/lab.png. The saved scene resolves its
+Outputs: Write out/model.blend and, with --render, out/lab.png. Add --preview for out/preview.png. The saved scene resolves its
     image path relative to the model so that it can be moved.
 Failure: Propagate geometry, setup and rendering errors to the build command.
 Used by: tools/build.py, lab models in content/labs/<slug>/scripts/ and chapter compositions in tools/scenes/.
@@ -174,7 +174,15 @@ def main() -> None:
     if "--render" in sys.argv:
         # Select the local accelerator only after saving a portable scene.
         select_device(scene)
-        bpy.ops.render.render(write_still=True)
+        if "--preview" in sys.argv:
+            # Keep at least 300 ppi when fitted to the largest cover slot (191 × 101 pt).
+            width, height = scene.render.resolution_x, scene.render.resolution_y
+            scale = min(1.0, max(0.5, min(796 / width, 421 / height)))
+            scene.render.resolution_x = round(width * scale)
+            scene.render.resolution_y = round(height * scale)
+            bpy.ops.render.render(write_still=True)
+            scene.render.resolution_x, scene.render.resolution_y = width, height
+        scene.cycles.samples = 16
         # Reframe the same checked meshes for the lab without moving any parts.
         frame(scene, **views["lab"])
         scene.render.filepath = "//lab.png"

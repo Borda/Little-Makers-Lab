@@ -107,3 +107,34 @@ def test_invalid_revision(value: object) -> None:
     """Reject ambiguous versions before printing them."""
     with pytest.raises(ValueError, match="version"):
         build.lab_version({"version": value}, "v1.0")
+
+
+@pytest.mark.parametrize(
+    "fault",
+    [
+        pytest.param(None, id="complete-navigation"),
+        pytest.param("bookmark", id="wrong-bookmark"),
+        pytest.param("map", id="missing-map-link"),
+        pytest.param("map label", id="wrong-map-label"),
+        pytest.param("contents", id="missing-contents-link"),
+    ],
+)
+def test_chapter_navigation(tmp_path: Path, fault: str | None) -> None:
+    """Require a reachable lab from both navigation pages even when a footer points to that lab."""
+    path = tmp_path / "chapter-example.pdf"
+    with pymupdf.open() as pdf:
+        for _ in range(4):
+            pdf.new_page()
+        pdf.set_toc([[1, "Chapter", 1], [2, "Lab", 2 if fault == "bookmark" else 3], [1, "Contents", 4]])
+        for index, role in [(1, "map"), (3, "contents")]:
+            page = pdf[index]
+            build.publication.jump(page, (20, 803, 60, 824), 3)
+            page.insert_text((22, 115), "Other" if fault == role + " label" else "Lab")
+            if fault != role:
+                build.publication.jump(page, (20, 100, 60, 120), 3)
+        pdf.save(path)
+    if fault:
+        with pytest.raises(ValueError, match=fault):
+            build.validate_chapter(path, {"example": ("Lab", 3)})
+    else:
+        build.validate_chapter(path, {"example": ("Lab", 3)})

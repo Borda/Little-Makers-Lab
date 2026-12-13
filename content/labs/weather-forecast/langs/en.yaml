@@ -1,24 +1,24 @@
 title: Checking temperature forecasts
-question: 🔮 Predict – Which forecast most often comes within 2 °C of the observed temperature?
+question: 🔮 Predict – Which forecast is within 2 °C of the reading most often?
 materials:
   - item: 📄 1 paper strip
-    detail: wide enough to cover one row
+    detail: covers one row
 tools:
   - item: ✏️ 1 pencil
     alternative: coloured pencil
 steps:
-  - Fold the strip. Cover the bottom row of each day’s highest temperatures.
-  - Guess a score from 0 to 3 for each practice forecast A, B and C.
-  - Uncover the observations. In each column, work out the differences between the forecasts and the observation.
-  - ✅ Give 1 point for each difference of 2 °C or less. Add the three days' points separately for A, B and C.
+  - Fold the strip. Cover the bottom row with each day’s high.
+  - Guess 0 to 3 points for each practice forecast, A, B and C.
+  - Uncover the readings. In each column, find each forecast’s difference from the reading.
+  - ✅ Score 1 point for each gap of 2 °C or less. Total each forecast’s points for 3 days.
 rows: [Forecast, Guess, Score out of 3]
 variants: [A, B, C]
-reason: Compare a forecast with the observation for the same day and place. Which one won?
+reason: Match forecasts and readings by day and place. Who won?
 help: At the table, help with the first difference. Subtract the smaller number from the larger.
 challenges:
-  - Point to two matching numbers in one column.
-  - Where was a forecast furthest off? By how much?
-  - Try a stricter 1 °C limit. Who scores highest?
+  - Find two equal numbers in a column.
+  - Which missed by most? How far off?
+  - Try a 1 °C limit. Who wins?
 how: 🛠️ Hide the readings
 why: 💡 Understand the score
 test: 🧪 Compare forecasts

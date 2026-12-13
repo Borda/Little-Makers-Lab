@@ -11,7 +11,7 @@ steps:
   - Draw the ball at YES. At NO write “Is it a cube?” and add arrows to the cube (YES) and long block (NO).
   - A player picks a piece in secret. Guess the question count. Ask from the top and follow the YES or NO arrows.
   - ✅ Point to the answer, check it and record the question count. Try the other two pieces.
-rows: [Secret piece, My question guess, Question count]
+rows: [Secret piece, My guess, Questions]
 variants: [Ball, Cube, Long block]
 reason: Each answer sends you along one branch. At the end, one possibility remains.
 help: Choose large pieces without loose parts. Help write the questions.

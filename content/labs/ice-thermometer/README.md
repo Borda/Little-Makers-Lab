@@ -14,4 +14,5 @@ The model checks 50 mL of starting water and 65 mL after the 15 g of ice melts, 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Thermometer in crushed ice* with Czech and English instructions, printable illustrations and a 3D assembly model.

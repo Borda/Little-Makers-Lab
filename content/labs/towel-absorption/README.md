@@ -15,4 +15,5 @@ The [local model](scripts/towel_absorption.py) measured a 5.00 cm cup opening an
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Towel absorbency* with Czech and English instructions, printable illustrations and a 3D assembly model.

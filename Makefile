@@ -3,6 +3,7 @@
 PYTHON ?= .venv/bin/python
 LANG_CODE ?= cs
 export LANG_CODE PAGES
+SELECT_TARGETS := chapter lab model render fingerprint
 ART_FLAGS := $(if $(filter 1,$(VECTOR)),--vector)
 
 # A newly installed BasicTeX may not be on the current shell's PATH yet.
@@ -10,7 +11,7 @@ ifneq ($(wildcard /Library/TeX/texbin/xelatex),)
 export PATH := $(PATH):/Library/TeX/texbin
 endif
 
-.PHONY: install lint test cs en book chapter lab list model render illustrated
+.PHONY: install lint test cs en book list illustrated $(SELECT_TARGETS)
 install:
 ifeq ($(OS),Windows_NT)
 	@echo Skipping installation on Windows.
@@ -22,26 +23,32 @@ test:
 	@"$(PYTHON)" -m pytest -q
 
 lint:
-	@git ls-files --cached --others --exclude-standard -z | xargs -0 pre-commit run --files
+	@"$(PYTHON)" -m pre_commit run --all-files --show-diff-on-failure
+	@if test -n "$$(git ls-files --others --exclude-standard | head -n 1)"; then \
+		git ls-files --others --exclude-standard -z | xargs -0 "$(PYTHON)" -m pre_commit run --files; \
+	fi
 
 cs en:
 	@"$(PYTHON)" tools/build.py book --language $@ --pages "$$PAGES" $(ART_FLAGS)
 
-book list illustrated:
+book illustrated:
 	@"$(PYTHON)" tools/build.py $@ --language "$$LANG_CODE" --pages "$$PAGES" $(ART_FLAGS)
 
-ifneq ($(filter chapter lab model render,$(firstword $(MAKECMDGOALS))),)
+list:
+	@"$(PYTHON)" tools/build.py list $(if $(filter json,$(FORMAT)),--json)
+
+ifneq ($(filter $(SELECT_TARGETS),$(firstword $(MAKECMDGOALS))),)
 ifneq ($(words $(MAKECMDGOALS)),2)
-$(error Choose one name after chapter, lab, model or render. See make list)
+$(error Choose one name after $(firstword $(MAKECMDGOALS)). See make list)
 endif
 export SELECTOR := $(word 2,$(MAKECMDGOALS))
-ifneq ($(filter install lint test cs en book chapter lab list model render illustrated,$(SELECTOR)),)
+ifneq ($(filter install lint test cs en book list illustrated $(SELECT_TARGETS),$(SELECTOR)),)
 $(error Reserved name. See make list)
 endif
 .PHONY: $(SELECTOR)
 $(SELECTOR): ; @:
-chapter lab model render:
+$(SELECT_TARGETS):
 	@"$(PYTHON)" tools/build.py $@ "$$SELECTOR" --language "$$LANG_CODE" --pages "$$PAGES" $(ART_FLAGS)
-else ifneq ($(filter chapter lab model render,$(MAKECMDGOALS)),)
+else ifneq ($(filter $(SELECT_TARGETS),$(MAKECMDGOALS)),)
 $(error Use one selection per invocation)
 endif

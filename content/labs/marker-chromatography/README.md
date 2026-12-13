@@ -16,4 +16,5 @@ The model shows the paper at the start. `make model marker-chromatography` measu
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Felt-tip pen chromatography* with Czech and English instructions, printable illustrations and a 3D assembly model.

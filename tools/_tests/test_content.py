@@ -1,5 +1,8 @@
 """Verify that the checked-in lab and chapter sources can be used in either edition."""
 
+import hashlib
+import json
+import sys
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -67,6 +70,37 @@ def test_young_cards_have_renderable_vector_walkthrough(source: Path) -> None:
 def chapters() -> dict[Path, dict]:
     """Read each manifest once for checks involving multiple chapters."""
     return {path: build.read(path) for path in CHAPTERS}
+
+
+def test_list_json_preserves_publication_order(
+    chapters: dict[Path, dict], monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """Expose all languages and ordered chapter contents to automated builds."""
+    monkeypatch.setattr(sys, "argv", ["build.py", "list", "--json"])
+    build.main()
+    result = json.loads(capsys.readouterr().out)
+    ordered = sorted(chapters, key=lambda path: chapters[path]["number"])
+    assert sorted(result) == ["chapters", "languages"]
+    assert result["languages"] == sorted(path.stem for path in (build.CONTENT / "langs").glob("*.yaml"))
+    assert list(result["chapters"].items()) == [(path.parent.name, chapters[path]["labs"]) for path in ordered]
+
+
+def test_chapter_fingerprint_tracks_manifest_and_ordered_render_inputs(
+    chapters: dict[Path, dict], monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """Invalidate the chapter cache when even the final lab's render inputs change."""
+    manifest = CHAPTERS[0]
+    labs = chapters[manifest]["labs"]
+    inputs = {build.LABS / slug: hashlib.sha256(slug.encode()).hexdigest() for slug in labs}
+    monkeypatch.setattr(build, "render_fingerprint", inputs.__getitem__)
+    monkeypatch.setattr(sys, "argv", ["build.py", "fingerprint", manifest.parent.name])
+    build.main()
+    original = capsys.readouterr().out.strip()
+    assert original == hashlib.sha256(manifest.read_bytes() + "".join(inputs.values()).encode()).hexdigest()
+
+    inputs[build.LABS / labs[-1]] = hashlib.sha256(b"changed").hexdigest()
+    build.main()
+    assert capsys.readouterr().out.strip() != original
 
 
 def test_chapter_numbers_are_positive_and_unique(chapters: dict[Path, dict]) -> None:

@@ -27,4 +27,5 @@ The geometry check covers placement only. Charge, jumping, print usability and a
 
 ## 📝 Changelog
 
+- **v1.1** — Use regular spaces in the English title so PDF bookmarks display it correctly.
 - **v1.0** — Introduce *Static electricity with a comb* with Czech and English instructions, printable illustrations and a 3D assembly model.

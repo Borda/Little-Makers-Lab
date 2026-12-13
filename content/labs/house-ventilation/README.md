@@ -12,4 +12,5 @@ The assembled meshes give a 6 × 6 cm door, two 4 × 3 cm windows, 2 cm fringes 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Ventilating a model house* with Czech and English instructions, printable illustrations and a 3D assembly model.

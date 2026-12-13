@@ -16,4 +16,5 @@ Sweep a card along one row of fine comb teeth at three speeds and listen for the
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Comb siren* with Czech and English instructions, printable illustrations and a 3D assembly model.

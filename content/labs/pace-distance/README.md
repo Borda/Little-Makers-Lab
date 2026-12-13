@@ -17,4 +17,5 @@ The [model](scripts/pace_distance.py) includes two lanes scaled 1:20. Start and 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Distance by footsteps* with Czech and English instructions, printable illustrations and a 3D assembly model.

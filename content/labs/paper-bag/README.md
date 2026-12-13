@@ -18,4 +18,5 @@ Use a lightweight clean paper bag and two short strips of tape. Estimated materi
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Paper bag in one breath* with Czech and English instructions, printable illustrations and a 3D assembly model.

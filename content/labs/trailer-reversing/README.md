@@ -20,4 +20,5 @@ The model checks a 6 cm skewer through a 4 cm straw, a vertical pivot with a 0.0
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Reversing with a trailer* with Czech and English instructions, printable illustrations and a 3D assembly model.

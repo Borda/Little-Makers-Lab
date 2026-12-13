@@ -14,4 +14,5 @@ Compare the effort of holding a hanging paper cup when the same string makes one
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *String round a wooden spoon* with Czech and English instructions, printable illustrations and a 3D assembly model.

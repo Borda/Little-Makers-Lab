@@ -16,4 +16,5 @@ Sand packing, moisture, temperature gradients and differences in heat loss can a
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Heat stores* with Czech and English instructions, printable illustrations and a 3D assembly model.

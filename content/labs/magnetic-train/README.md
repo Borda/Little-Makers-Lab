@@ -20,4 +20,5 @@ The [model](scripts/magnetic_train.py) checked all three configurations at a 1.0
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Carriages without a coupling* with Czech and English instructions, printable illustrations and a 3D assembly model.

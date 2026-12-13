@@ -15,4 +15,5 @@ Follow the first coloured trail from a melting cube. Compare cold tap, room-temp
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Currents in coloured water* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -19,6 +19,8 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from functools import cache
+from hashlib import sha256
 from pathlib import Path
 
 import publication
@@ -67,12 +69,23 @@ def prepare(source: Path, folder: Path, meta: dict) -> None:
         subprocess.run([sys.executable, generator], cwd=folder, check=True)
 
 
-def run_blender(folder: Path, *options: str) -> None:
-    """Run the studio with isolated preferences and output files."""
+def blender_executable() -> str:
+    """Find the Blender installation used for rendering and cache validation."""
     blender = shutil.which("blender") or "/Applications/Blender.app/Contents/MacOS/Blender"
     if not Path(blender).is_file():
         raise SystemExit("Install Blender via make install or use VECTOR=1 for PDF builds.")
-    args = [blender, "--background", "--factory-startup"]
+    return blender
+
+
+@cache
+def blender_version() -> str:
+    """Identify the installed Blender build once per illustrated build."""
+    return subprocess.check_output([blender_executable(), "--version"], text=True).strip()
+
+
+def run_blender(folder: Path, *options: str) -> None:
+    """Run the studio with isolated preferences and output files."""
+    args = [blender_executable(), "--background", "--factory-startup"]
     # Concurrent authors can share CPU capacity without changing a solo render.
     threads = os.environ.get("BLENDER_THREADS")
     if threads is not None:
@@ -85,8 +98,9 @@ def run_blender(folder: Path, *options: str) -> None:
     subprocess.run(args, cwd=folder, env=env, check=True)
 
 
-def build_model(source: Path, render: bool) -> None:
+def build_model(source: Path, render: bool, *, preview: bool = True) -> None:
     """Check a lab’s dimensions and build the 3D scene in a clean working copy."""
+    fingerprint = render_fingerprint(source) if render else None
     meta = read(source / "meta.yaml")
     model = artwork_tool(source / "scripts", meta.get("model", ""))
     if not (source / "dimensions.yaml").is_file():
@@ -101,48 +115,84 @@ def build_model(source: Path, render: bool) -> None:
         options = ["--model", str(model)]
         if render:
             options.append("--render")
+            if preview:
+                options.append("--preview")
         run_blender(folder, *options)
         outputs = ["model.blend"]
         if render:
-            outputs.extend(["preview.png", "lab.png"])
+            outputs.append("lab.png")
+            if preview:
+                outputs.append("preview.png")
             for image in outputs[1:]:
-                with pymupdf.open(out / image) as preview:
-                    if preview[0].rect.is_empty:
+                with pymupdf.open(out / image) as rendered:
+                    if rendered[0].rect.is_empty:
                         raise SystemExit(f"Empty render for {source.name}.")
         for name in outputs:
             if not (out / name).stat().st_size:
                 raise SystemExit(f"Empty {name} for {source.name}.")
+        if render:
+            # Publish the manifest last. An old preview must never certify a new lab-only render.
+            if fingerprint != render_fingerprint(source):
+                raise SystemExit(f"Inputs for {source.name} changed during rendering. Rebuild the lab.")
+            manifest = {"inputs": fingerprint}
+            for image in outputs[1:]:
+                manifest[image] = sha256((out / image).read_bytes()).hexdigest()
+            (out / "render.json").write_text(json.dumps(manifest), encoding="utf-8")
+            outputs.append("render.json")
         for name in outputs:
             (out / name).replace(target / name)
             print((target / name).relative_to(ROOT))
 
 
-def render_views(source: Path) -> Path:
-    """Refresh the chapter and lab angles together when the geometry or lighting changes."""
-    target = MODELS / source.name
+def render_fingerprint(source: Path) -> str:
+    """Hash the inputs that affect the scene, independent of checkout times and translations."""
     meta = read(source / "meta.yaml")
-    model = artwork_tool(source / "scripts", meta.get("model", ""))
-    inputs = [source / "dimensions.yaml", source / "meta.yaml", model, ROOT / "tools/studio.py"]
-    # Refresh only the models using the changed scene helpers.
-    script = model.read_text(encoding="utf-8")
+    settings = {key: meta.get(key) for key in ("model", "views", "generator", "craft")}
+    digest = sha256(json.dumps([blender_version(), settings], sort_keys=True).encode())
+    scripts = sorted((source / "scripts").glob("*.py"))
+    inputs = [source / "dimensions.yaml", ROOT / "tools/studio.py", *scripts]
+    code = "\n".join(script.read_text(encoding="utf-8") for script in scripts)
     for module in ("playroom", "basin", "liquids", "garden"):
-        if f"from {module} import " in script:
+        if f"from {module} import " in code:
             inputs.append(ROOT / f"tools/{module}.py")
-    if "generator" in meta:
-        inputs.append(artwork_tool(source / "scripts", meta["generator"]))
     if "craft" in meta:
-        # The printed artwork can also supply the folded model's packed texture.
         inputs.append(source / "drawings/craft.svg")
-    newest = max(p.stat().st_mtime_ns for p in inputs)
-    if any(
-        not view.is_file() or view.stat().st_mtime_ns < newest
-        for view in (target / "preview.png", target / "lab.png", target / "model.blend")
-    ):
-        build_model(source, render=True)
+    if "import pymupdf" in code:
+        digest.update(json.dumps(pymupdf.version).encode())
+    if "drawings/cover.svg" in code:
+        inputs.append(source / "drawings/cover.svg")
+    for path in inputs:
+        digest.update(path.name.encode())
+        digest.update(sha256(path.read_bytes()).digest())
+    return digest.hexdigest()
+
+
+def render_views(source: Path, *, preview: bool = False) -> Path:
+    """Reuse verified renders even when CI restored only the PNGs and their manifest."""
+    target = MODELS / source.name
+    manifest = target / "render.json"
+    required = ["lab.png", "preview.png"] if preview else ["lab.png"]
+    if manifest.is_file():
+        try:
+            saved = json.loads(manifest.read_bytes())
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            saved = None
+        if (
+            isinstance(saved, dict)
+            and saved.get("inputs") == render_fingerprint(source)
+            and all(
+                (target / name).is_file() and saved.get(name) == sha256((target / name).read_bytes()).hexdigest()
+                for name in required
+            )
+        ):
+            return target
+    build_model(source, render=True, preview=preview)
     return target
 
 
-def render_lab(source: Path, work: Path, language: str, labels: dict, project: dict, illustrated: bool) -> Path:
+def render_lab(
+    source: Path, work: Path, language: str, labels: dict, project: dict, illustrated: bool, *, preview: bool = False
+) -> Path:
     """Run a lab in isolation and collect only the freshly generated guide and optional template."""
     target = work / f"{source.name}.pdf"
     if target.exists():
@@ -158,7 +208,7 @@ def render_lab(source: Path, work: Path, language: str, labels: dict, project: d
     prepare(source, folder, meta)
     try:
         if illustrated:
-            shutil.copyfile(render_views(source) / "lab.png", folder / "out/lab.png")
+            shutil.copyfile(render_views(source, preview=preview) / "lab.png", folder / "out/lab.png")
         typeset(folder, meta, text, labels, project, illustrated)
     except (KeyError, ValueError, TypeError) as error:
         raise SystemExit(f"Invalid {source.name} ({language}) data: {error}") from error
@@ -169,7 +219,7 @@ def render_lab(source: Path, work: Path, language: str, labels: dict, project: d
     return target
 
 
-def cover_art(page, guides, selection, illustrated, work, *, book=False):
+def cover_labs(guides, selection) -> list[str]:
     """Choose real guides in this edition, keeping the editor's favourites first."""
     if not isinstance(selection, list) or not all(isinstance(item, str) for item in selection):
         raise ValueError("Cover selections must be a list of lab names.")
@@ -185,11 +235,16 @@ def cover_art(page, guides, selection, illustrated, work, *, book=False):
             break
         if ref not in chosen:
             chosen.append(ref)
+    return chosen
+
+
+def cover_art(page, guides, chosen, illustrated, work, *, book=False):
+    """Place the views requested when building the selected guides."""
     pictures = []
     for ref in chosen:
         source = LABS / ref if illustrated else work.resolve() / ref
         if illustrated:
-            image = render_views(source) / "preview.png"
+            image = MODELS / ref / "preview.png"
         else:
             image = (source / read(source / "meta.yaml")["image"]).resolve()
             if not image.is_relative_to(source / "drawings") or image.suffix != ".svg" or not image.is_file():
@@ -206,8 +261,39 @@ def lab_version(meta: dict, initial: str) -> str:
     return value
 
 
-def build(scope: str, name: str | None, language: str, work: Path, illustrated: bool) -> None:
-    """Follow explicit chapter order and reuse a lab PDF when several chapters reference it."""
+def validate_chapter(path: Path, labs: dict[str, tuple[str, int]]) -> None:
+    """Check that the saved chapter still links to every lab from both printed indexes."""
+    with pymupdf.open(path) as pdf:
+        toc = pdf.get_toc()
+        if not toc or [(title, page) for level, title, page in toc if level == 2] != list(labs.values()):
+            raise ValueError(f"{path.name}: lab bookmarks differ from the chapter manifest.")
+        contents = toc[-1][2]
+        targets = {page: title for title, page in labs.values()}
+        if toc[-1][0] != 1 or not targets or not 2 < min(targets) <= max(targets) < contents <= len(pdf):
+            raise ValueError(f"{path.name}: invalid contents or lab destination.")
+        for label, pages in (("map", [1]), ("contents", range(contents - 1, len(pdf)))):
+            # Footer arrows can reach a neighbouring lab even when its card or contents entry is missing.
+            linked = set()
+            for index in pages:
+                page = pdf[index]
+                # Expand font ligatures and ignore line wrapping when matching a card to its bookmark.
+                text = page.get_textpage(flags=0)
+                for link in page.get_links():
+                    if link["kind"] != pymupdf.LINK_GOTO or link["from"].y0 >= 800:
+                        continue
+                    target = link["page"] + 1
+                    if label == "contents" and target == 1:
+                        continue
+                    caption = page.get_textbox(link["from"], textpage=text)
+                    if target not in targets or "".join(targets[target].split()) not in "".join(caption.split()):
+                        raise ValueError(f"{path.name}: {label} label does not match page {target}.")
+                    linked.add(target)
+            if missing := targets.keys() - linked:
+                raise ValueError(f"{path.name}: {label} missing links to pages {sorted(missing)}.")
+
+
+def catalogue() -> tuple[dict[str, Path], dict[str, Path]]:
+    """Validate all Make selectors before listing, fingerprinting or building content."""
     labs = {p.parent.name: p.parent for p in LABS.glob("*/meta.yaml")}
     chapters = {p.parent.name: p for p in CHAPTERS.glob("*/chapter.yaml")}
     reserved = {
@@ -220,6 +306,7 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
         "chapter",
         "lab",
         "list",
+        "fingerprint",
         "model",
         "render",
         "illustrated",
@@ -232,11 +319,24 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
             raise SystemExit(f"Use at least two hyphen-separated English words for the lab name: {slug}")
         if slug.startswith("chapter-") or slug.endswith("-template"):
             raise SystemExit(f"Lab name conflicts with generated file names: {slug}")
-    if scope == "list":
-        for slug, path in sorted(chapters.items()):
-            print(f"{slug} -> {', '.join(read(path)['labs'])}")
-        print("Labs:", ", ".join(sorted(labs)))
-        return
+    return labs, chapters
+
+
+def ordered_chapters(chapters: dict[str, Path], name: str | None = None) -> list[tuple[str, dict]]:
+    """Use the same publication order for automation and printed editions."""
+    selected = [(slug, read(path)) for slug, path in chapters.items() if not name or slug == name]
+    if not selected:
+        raise SystemExit("No chapters found.")
+    numbers = [chapter["number"] for _, chapter in selected]
+    if any(type(n) is not int or n < 1 for n in numbers) or len(set(numbers)) != len(numbers):
+        raise SystemExit("Each chapter needs a unique positive integer number.")
+    selected.sort(key=lambda pair: pair[1]["number"])
+    return selected
+
+
+def build(scope: str, name: str | None, language: str, work: Path, illustrated: bool) -> None:
+    """Follow explicit chapter order and reuse a lab PDF when several chapters reference it."""
+    labs, chapters = catalogue()
     if scope in {"model", "render"}:
         if name not in labs:
             raise SystemExit(f"Unknown lab: {name}. Run make list.")
@@ -253,12 +353,14 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
     if scope == "chapter" and name not in chapters:
         raise SystemExit(f"Unknown chapter: {name}. Run make list.")
 
-    selected = [(slug, read(path)) for slug, path in chapters.items() if not name or slug == name]
-    if not selected:
-        raise SystemExit("No chapters found.")
-    numbers = [chapter["number"] for _, chapter in selected]
-    if any(type(n) is not int or n < 1 for n in numbers) or len(set(numbers)) != len(numbers):
-        raise SystemExit("Each chapter needs a unique positive integer number.")
+    selected = ordered_chapters(chapters, name)
+    chapter_covers = {slug: cover_labs(ch["labs"], ch.get("cover", [])) for slug, ch in selected}
+    book_cover = []
+    if scope != "chapter":
+        ordered = dict.fromkeys(ref for _, chapter in selected for ref in chapter["labs"])
+        book_cover = cover_labs(ordered, project.get("cover", []))
+    # A lab may appear in several chapters, but its guide is assembled only on first use.
+    previews = set(book_cover).union(*chapter_covers.values())
     with pymupdf.open() as book:
         book_cards = []
         if scope != "chapter":
@@ -269,7 +371,7 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
         versions: dict[str, str] = {}
         destinations: dict[str, tuple[str, int]] = {}
         related = []
-        for slug, chapter in sorted(selected, key=lambda pair: pair[1]["number"]):
+        for slug, chapter in selected:
             refs = chapter["labs"]
             if not isinstance(refs, list) or not refs or len(set(refs)) != len(refs):
                 raise SystemExit(f"{slug} needs a nonempty list of distinct labs.")
@@ -296,7 +398,9 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
                 if "related_lab" in chapter:
                     related.append((len(book) + len(section) - 1, chapter["related_lab"]))
                 for ref in refs:
-                    guide_path = render_lab(labs[ref], work, language, labels, project, illustrated)
+                    guide_path = render_lab(
+                        labs[ref], work, language, labels, project, illustrated, preview=ref in previews
+                    )
                     title = read(labs[ref] / f"langs/{language}.yaml")["title"]
                     offset = len(section)
                     toc.append([2, title, offset + 1])
@@ -316,7 +420,7 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
                             version=versions[ref],
                             in_chapter=True,
                         )
-                cover_art(section[0], local_labs, chapter.get("cover", []), illustrated, work)
+                cover_art(section[0], local_labs, chapter_covers[slug], illustrated, work)
                 tiles = []
                 for ref, (title, destination) in local_labs.items():
                     source = work.resolve() / ref
@@ -351,10 +455,12 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
                     book.insert_pdf(section)
                 if scope != "illustrated":
                     publication.finish(section, toc, project, labels)
-                    section.save(work / f"chapter-{slug}.pdf", garbage=4, deflate=True)
+                    chapter_pdf = work / f"chapter-{slug}.pdf"
+                    section.save(chapter_pdf, garbage=4, deflate=True)
+                    validate_chapter(chapter_pdf, local_labs)
         if scope != "chapter":
             publication.cover(book[0], project, labels, list(ages.values()))
-            cover_art(book[0], destinations, project.get("cover", []), illustrated, work, book=True)
+            cover_art(book[0], destinations, book_cover, illustrated, work, book=True)
             publication.book_map(book[1], book_cards, labels, project)
             for page_index, target in related:
                 if target in destinations:
@@ -375,20 +481,48 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
 def main() -> None:
     """Validate a Make selection and publish the completed files from a temporary build."""
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("scope", choices=("book", "chapter", "lab", "list", "model", "render", "illustrated"))
+    parser.add_argument(
+        "scope", choices=("book", "chapter", "lab", "list", "model", "render", "illustrated", "fingerprint")
+    )
     parser.add_argument("name", nargs="?")
     parser.add_argument("--language", default="cs")
     parser.add_argument("--pages", help="Export one lab page or a range, e.g. 2-4.")
     parser.add_argument("--vector", action="store_true", help="Use SVG covers and skip Blender.")
+    parser.add_argument("--json", action="store_true", help="List languages and ordered chapter contents as JSON.")
     args = parser.parse_args()
+    if args.json and args.scope != "list":
+        parser.error("--json requires list.")
     if args.vector and args.scope in {"render", "model", "illustrated"}:
         parser.error("Choose a book, chapter or lab for a vector edition.")
     if args.pages and (args.scope != "lab" or not re.fullmatch(r"[1-9][0-9]{0,3}(-[1-9][0-9]{0,3})?", args.pages)):
         parser.error("Use PAGES=2 or PAGES=2-4 with a lab.")
     if not re.fullmatch("[a-z][a-z0-9-]*", args.language):
         parser.error("Expected a language code such as cs or en.")
-    if (args.scope in {"chapter", "lab", "model", "render"}) != bool(args.name):
-        parser.error("Specify one name for chapter, lab, model or render.")
+    if (args.scope in {"chapter", "lab", "model", "render", "fingerprint"}) != bool(args.name):
+        parser.error("Specify one name for chapter, lab, model, render or fingerprint.")
+    if args.scope == "list":
+        labs, chapters = catalogue()
+        if args.json:
+            languages = sorted(path.stem for path in (CONTENT / "langs").glob("*.yaml"))
+            contents = {slug: chapter["labs"] for slug, chapter in ordered_chapters(chapters)}
+            print(json.dumps({"languages": languages, "chapters": contents}))
+        else:
+            for slug, path in sorted(chapters.items()):
+                print(f"{slug} -> {', '.join(read(path)['labs'])}")
+            print("Labs:", ", ".join(sorted(labs)))
+        return
+    if args.scope == "fingerprint":
+        labs, chapters = catalogue()
+        if args.name not in chapters:
+            parser.error(f"Unknown chapter: {args.name}. Run make list.")
+        manifest = chapters[args.name]
+        digest = sha256(manifest.read_bytes())
+        for slug in read(manifest)["labs"]:
+            if slug not in labs:
+                parser.error(f"Unknown lab in {args.name}: {slug}")
+            digest.update(render_fingerprint(labs[slug]).encode())
+        print(digest.hexdigest())
+        return
     output = ROOT / "build"
     edition = Path(args.language)
     if args.vector:

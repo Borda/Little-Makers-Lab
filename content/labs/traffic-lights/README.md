@@ -14,4 +14,5 @@ For ages 10 and up, a borrowed micro:bit can show state numbers 1–4 on its LED
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Paper traffic lights* with Czech and English instructions, printable illustrations and a 3D assembly model.

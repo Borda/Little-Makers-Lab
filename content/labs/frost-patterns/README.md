@@ -10,4 +10,5 @@ The fit check measured two 8.10 cm single-wall mugs with 4.80 cm ice depth in ea
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Frost on a mug* with Czech and English instructions, printable illustrations and a 3D assembly model.

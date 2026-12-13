@@ -22,6 +22,12 @@ case "$platform" in
     *) fail "Installation requires macOS or apt-based Linux." ;;
 esac
 
+profile=${INSTALL_PROFILE:-full}
+case "$profile" in
+    full|lint|test|vector|illustrated) ;;
+    *) fail "Unknown INSTALL_PROFILE. Choose full, lint, test, vector or illustrated." ;;
+esac
+
 # Never recreate an existing environment or install into a system interpreter.
 python=.venv/bin/python
 if [ -e .venv ] || [ -L .venv ]; then
@@ -36,47 +42,62 @@ if [ "$platform" = Darwin ]; then
     if ! command -v uv >/dev/null; then
         run brew install uv
     fi
-    if ! command -v pre-commit >/dev/null; then
-        run brew install pre-commit
-    fi
-    if ! command -v python3.11 >/dev/null; then
+    if { [ "$profile" = full ] || [ "$profile" = lint ]; } && ! command -v python3.11 >/dev/null; then
         run brew install python@3.11
     fi
-    if ! command -v xelatex >/dev/null && [ ! -x /Library/TeX/texbin/xelatex ]; then
+    if [ "$profile" != lint ] && ! command -v xelatex >/dev/null && [ ! -x /Library/TeX/texbin/xelatex ]; then
         run brew install --cask basictex
     fi
-    if ! command -v inkscape >/dev/null && [ ! -x /Applications/Inkscape.app/Contents/MacOS/inkscape ]; then
+    if [ "$profile" = full ] && ! command -v inkscape >/dev/null && [ ! -x /Applications/Inkscape.app/Contents/MacOS/inkscape ]; then
         run brew install --cask inkscape
     fi
-    if ! command -v blender >/dev/null && [ ! -x /Applications/Blender.app/Contents/MacOS/Blender ]; then
+    if { [ "$profile" = full ] || [ "$profile" = illustrated ]; } && ! command -v blender >/dev/null && [ ! -x /Applications/Blender.app/Contents/MacOS/Blender ]; then
         run brew install --cask blender
     fi
-    if [ ! -f "$HOME/Library/Fonts/NotoSans-Regular.ttf" ] || [ ! -f "$HOME/Library/Fonts/NotoSans-Bold.ttf" ]; then
+    if [ "$profile" != lint ] && {
+        [ ! -f "$HOME/Library/Fonts/NotoSans-Regular.ttf" ] || [ ! -f "$HOME/Library/Fonts/NotoSans-Bold.ttf" ]
+    }; then
         run brew install --cask font-noto-sans
     fi
-    if [ ! -x "$python" ]; then
-        run uv venv --python 3.13 .venv
-    fi
+    default_python=3.13
 else
-    command -v apt-get >/dev/null || fail "Linux installation requires apt-get."
-    set -- apt-get
-    if [ "$(id -u)" != 0 ]; then
-        command -v sudo >/dev/null || fail "Installing system packages requires sudo."
-        set -- sudo apt-get
-    fi
-    run "$@" update
-    run "$@" install -y python3 python3-venv texlive-xetex lmodern fonts-noto-core inkscape blender pre-commit
-    if [ ! -x "$python" ]; then
-        run python3 -c 'import sys; sys.version_info >= (3, 10) or sys.exit("Python 3.10+ required")'
-        run python3 -m venv .venv
+    default_python=python3
+    export PATH="$PATH:$HOME/.local/bin"
+    if [ "$profile" != lint ] || ! command -v uv >/dev/null; then
+        command -v apt-get >/dev/null || fail "Linux installation requires apt-get."
+        set -- apt-get
+        if [ "$(id -u)" != 0 ]; then
+            command -v sudo >/dev/null || fail "Installing system packages requires sudo."
+            set -- sudo apt-get
+        fi
+        run "$@" update
+        if ! command -v uv >/dev/null; then
+            run "$@" install -y pipx
+            run pipx install uv
+        fi
+        if [ "$profile" != lint ]; then
+            set -- "$@" install -y
+            if [ "$profile" != full ]; then
+                set -- "$@" --no-install-recommends
+            fi
+            set -- "$@" python3 texlive-xetex lmodern fonts-noto-core
+            case "$profile" in
+                full) set -- "$@" inkscape blender ;;
+                illustrated) set -- "$@" blender ;;
+            esac
+            run "$@"
+        fi
     fi
 fi
 
-if [ "$platform" = Darwin ] || command -v uv >/dev/null; then
-    run uv pip install --python "$python" --extra test -r pyproject.toml
-else
-    if [ -x "$python" ] && ! "$python" -m pip --version >/dev/null 2>&1; then
-        run "$python" -m ensurepip
-    fi
-    run "$python" -m pip install '.[test]'
+if [ ! -x "$python" ]; then
+    python=${PYTHON_VERSION:-$default_python}
 fi
+# Keep extra tools when switching profiles in an existing developer environment.
+set -- uv sync --locked --inexact --python "$python"
+case "$profile" in
+    full) set -- "$@" --group test --group lint ;;
+    lint) set -- "$@" --only-group lint ;;
+    test) set -- "$@" --group test ;;
+esac
+run "$@"

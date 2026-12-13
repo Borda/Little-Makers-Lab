@@ -12,4 +12,5 @@ The model measured a 7.00 cm flat inner base and a 1.25 ml dose mesh sitting 2.2
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Bicarbonate and vinegar bubbles* with Czech and English instructions, printable illustrations and a 3D assembly model.

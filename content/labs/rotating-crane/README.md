@@ -24,4 +24,5 @@ The load radius is the horizontal distance from the pivot to the hoist line. A f
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rotating crane* with Czech and English instructions, printable illustrations and a 3D assembly model.

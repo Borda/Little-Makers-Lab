@@ -1,7 +1,3 @@
-[build-system]
-requires = ["setuptools>=65"]
-build-backend = "setuptools.build_meta"
-
 [project]
 name = "little-makers-lab"
 version = "0.0.0"
@@ -11,12 +7,13 @@ authors = [{ name = "Borovec et al." }]
 requires-python = ">=3.10"
 dependencies = ["PyYAML>=6,<7", "PyMuPDF>=1.24,<2"]
 
-[project.optional-dependencies]
+[dependency-groups]
 test = ["pytest>=8,<10"]
+lint = ["pre-commit>=4,<5"]
 
 # The build scripts use the checkout's content and templates. Only install dependencies.
-[tool.setuptools]
-packages = []
+[tool.uv]
+package = false
 
 [tool.pytest.ini_options]
 testpaths = ["tools/_tests"]
@@ -24,7 +21,12 @@ pythonpath = ["tools"]
 addopts = "--strict-markers --strict-config"
 
 [tool.ruff]
+target-version = "py310"
 line-length = 120
+
+[tool.ruff.lint.isort]
+# Keep tools/build.py first-party even when a clean checkout has no build/ directory.
+known-first-party = ["build"]
 
 [tool.docformatter]
 wrap-summaries = 120

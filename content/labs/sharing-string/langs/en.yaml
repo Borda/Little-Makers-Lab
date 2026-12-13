@@ -13,17 +13,17 @@ steps:
   - 📏 Lay the strings straight on paper. 🧑 ✂️ Cut paper gauges 4, 6 and 9 cm long.
   - Guess which gauge fits both. Move it along from one end with no gaps. Mark the ends on the paper.
   - 📏 Measure both leftovers. Try the other gauges from the same end and record the results.
-  - ✅ Mark the pieces with the gauge that left zero on both strings. 🧑 ✂️ Cut the strings at the marks and compare the pieces.
+  - ✅ Mark both strings with the gauge that fits exactly. 🧑 ✂️ Cut at the marks and compare pieces.
 rows: [Gauge, Guess for both, Leftovers (cm)]
 variants: [4 cm, 6 cm, 9 cm]
 reason: A length that fits both strings exactly is their common divisor.
 help: Supervise the cutting and hold the strings on the table to keep them from slipping.
 challenges:
   - Point to a piece left over.
-  - How many equal pieces did you make in all?
-  - The lengths differ by 6 cm. Why would a longer piece fail on at least one?
+  - Count all the equal pieces you made.
+  - The lengths differ by 6 cm. Why can't a longer piece fit both?
 how: 🛠️ Make paper gauges
-why: 💡 Understand the common piece
+why: 💡 Understand the fit
 test: 🧪 Compare leftovers
 improve: 🚀 Improve the division
 gap: String lengths

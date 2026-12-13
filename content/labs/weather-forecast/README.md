@@ -12,4 +12,5 @@ The model shows a printed worksheet and an opaque paper strip. The check confirm
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Checking temperature forecasts* with Czech and English instructions, printable illustrations and a 3D assembly model.

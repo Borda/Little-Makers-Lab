@@ -16,4 +16,5 @@ The [Blender model](scripts/bird_beaks.py) checked 30 non-overlapping 5 × 1 cm 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Model bird beaks* with Czech and English instructions, printable illustrations and a 3D assembly model.

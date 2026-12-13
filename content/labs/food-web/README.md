@@ -18,4 +18,5 @@ The [model](scripts/food_web.py) builds the card-and-string setup from its [cent
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Food web made of string* with Czech and English instructions, printable illustrations and a 3D assembly model.

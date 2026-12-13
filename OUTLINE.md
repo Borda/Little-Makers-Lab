@@ -61,7 +61,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Cardboard ratchet** – Rest a strip of card against a toothed wheel and see which way the wheel can still turn.
 - ✓ **Forwards and backwards** – Slip a third gear between two others and see if the last gear now turns the same way as the first.
 - ✓ **Marble turntable** – Rest a tray on a ring of marbles in a box lid and see how easily it turns with and without the marbles.
-- ✓ **String round a wooden spoon** – Wrap the string of a hanging cup round a horizontal wooden spoon once and then three times and compare how easily you can hold the load.
+- ✓ **String and spoon** – Wrap the string of a hanging cup round a horizontal wooden spoon once and then three times and compare how easily you can hold the load.
 - ✓ **Cable round a corner** – Thread string through a bent straw and try pulling it to raise a barrier round the corner of a box.
 - ✓ **Swing-out shelf** – Hang a shelf from two equal strips of card and see if it stays level as you swing it out.
 - **Bottle cap clutch** – Press the flat sides of two bottle caps together and find out how firmly you need to press for one to turn the other.
@@ -178,7 +178,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 **Why does it matter?** How can you see the back of your new haircut? Light from your hair bounces off a small mirror behind your head, then off the large mirror in front of you and into your eyes.
 
 - ✓ **Shadow theatre** – Turn a toy behind the screen and see if the audience can recognise it from its shadow.
-- ✓ **Changing the size of a shadow** – Move a figure closer to the torch and compare its shadow with the original outline on the wall.
+- ✓ **Growing shadows** – Move a figure closer to the torch and compare its shadow with the original outline on the wall.
 - ✓ **Cardboard periscope** – Hide behind a box and see if you can read a message on the other side through your periscope.
 - ✓ **Mirror symmetry** – Draw half a butterfly and find the spot where a mirror adds the missing wing.
 - ✓ **Colour filters** – Look at a drawing through red film and see which lines almost disappear.
@@ -286,7 +286,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 
 - ✓ **Energy in a bounce** – Drop a ball beside an upright metre stick and record how high it rises on the first three bounces.
 - ✓ **Melting ice on metal and wood** – Put an ice cube on a metal tray and another on a wooden board and watch for the first puddle.
-- ✓ **Comparing dark and light surfaces** – Use two thermometers to compare the temperatures under black and white paper in sunshine.
+- ✓ **Dark and light paper** – Use two thermometers to compare the temperatures under black and white paper in sunshine.
 - ✓ **Evaporative cooling** – Wrap one of two thermometers in a damp cloth and watch both readings as you fan them.
 - ✓ **Mixing lukewarm and cold water** – Predict the temperature of equal parts lukewarm and cold water mixed together and check with a thermometer.
 - ✓ **Homemade insulated flask** – Wrap a scarf round one of two bottles of cold water and measure which warms up more slowly.
@@ -367,7 +367,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 
 - ✓ **Model river in a baking tray** – Carve a winding channel in sand and watch where the water eats away at the bank.
 - ✓ **Erosion on a slope** – Sprinkle water on a bare slope and a leaf-covered slope and compare how much soil washes away.
-- ✓ **Comparing soil permeability** – Pour equal amounts of water onto sand and clay and see which lets the first drop through.
+- ✓ **Water through soil** – Pour equal amounts of water onto sand and clay and see which lets the first drop through.
 - ✓ **Sediment settling in a jar** – Stir sand and soil into water and watch which settles on the bottom first.
 - ✓ **Model of rock folding** – Push layers of coloured modelling clay together from both ends and look at the folds from the side.
 - ✓ **Cardboard contour map** – Trace each layer of your cardboard hill and find the steepest slope on your map.
@@ -400,7 +400,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Transferring pollen between paper flowers with a brush** – Pick up yellow paint from the first flower with a brush and count how many more flowers you can mark with pollen.
 - ✓ **Camouflage in nature** – Hide green and red paper caterpillars among leaves and see which ones a friend spots first.
 - ✓ **Model bird beaks** – Count how many paper worms you can pick up in half a minute with a clothes peg, then try a spoon.
-- ✓ **Food web made of string** – Link pictures of plants and animals to show who eats what, then follow the strings from the grass.
+- ✓ **String food web** – Link pictures of plants and animals to show who eats what, then follow the strings from the grass.
 - ✓ **Tree rings on a stump** – Lay a paper strip on a stump, mark the rings from the centre to the edge and find the widest growth ring.
 - ✓ **Buds on a twig** – Examine a twig from a deciduous tree and look for the scar left by a leaf below each side bud.
 - ✓ **Peas in a pod** – Open a pea pod and find the spot where each pea attaches to the pod wall.
@@ -437,7 +437,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Missing object on a tray** – Study the objects on a tray, turn away and then look back to spot which one a friend has hidden.
 - ✓ **Colour words** – Write colour names in mismatched colours and compare how long it takes to read the words and to name the ink colours.
 - ✓ **Two noses** – Cross your index and middle fingers, touch the tip of your nose with both and compare how it feels with your fingers side by side.
-- ✓ **Food travelling down the gullet** – Squeeze a sock just behind a soft ball in a series of steps and see if you can move it uphill.
+- ✓ **Food in the oesophagus** – Squeeze a sock just behind a soft ball in a series of steps and see if you can move it uphill.
 - **Pulse and footsteps** – Feel your pulse at your wrist and compare the number of beats in half a minute before and after marching on the spot.
 - ✓ **Jaw in motion** – Rest your fingers just in front of your ears and compare how your jaw moves when you open your mouth and when you slide your chin forwards.
 - ✓ **Folds inside the intestine** – Line a paper tube with pleated paper, unfold the lining and compare its width with the distance round the tube.

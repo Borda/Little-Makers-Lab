@@ -14,4 +14,5 @@ The 2.5 cm eraser fits the 7.70 cm open rear. The 3 cm wheels clear the tabletop
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Tipper lorry* with Czech and English instructions, printable illustrations and a 3D assembly model.

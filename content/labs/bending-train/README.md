@@ -20,4 +20,5 @@ The Czech illustrated and vector exports each include two A4 pages at `build/lab
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Train on a bend* with Czech and English instructions, printable illustrations and a 3D assembly model.

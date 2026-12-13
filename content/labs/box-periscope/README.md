@@ -20,4 +20,5 @@ The adult cuts cardboard and secures intact mirrors. Use plastic mirrors when av
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cardboard periscope* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -12,4 +12,5 @@ The [model](scripts/trail_bends.py) checks matching endpoints, available thread 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Length of a winding trail* with Czech and English instructions, printable illustrations and a 3D assembly model.

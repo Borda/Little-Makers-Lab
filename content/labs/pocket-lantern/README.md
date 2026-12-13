@@ -11,4 +11,5 @@ Make a model tent from a shoebox. Count the crosses visible on its side walls an
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Model tent lantern* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -15,4 +15,5 @@ The drilled mesh has a 2 mm open bore. The four model levels give illustrative g
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Water clock* with Czech and English instructions, printable illustrations and a 3D assembly model.

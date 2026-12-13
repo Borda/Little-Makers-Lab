@@ -20,4 +20,5 @@ The [centimetre model](dimensions.yaml) places a 3.80 cm needle on the 5.20 cm c
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Current and a compass* with Czech and English instructions, printable illustrations and a 3D assembly model.

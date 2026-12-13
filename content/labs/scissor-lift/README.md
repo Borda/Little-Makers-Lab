@@ -24,4 +24,5 @@ The cross pin joins the two strips halfway up. The horizontal distance and the h
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cardboard scissor lift* with Czech and English instructions, printable illustrations and a 3D assembly model.

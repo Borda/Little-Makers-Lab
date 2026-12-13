@@ -14,4 +14,5 @@ The [geometry check](scripts/evaporative_cooling.py) measured two matching 6 cm 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Evaporative cooling* with Czech and English instructions, printable illustrations and a 3D assembly model.

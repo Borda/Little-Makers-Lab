@@ -14,4 +14,5 @@ The [scene](scripts/rebound_energy.py) checks the scale zero against the floor a
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Energy in a bounce* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -14,4 +14,5 @@ The model samples represent 17.6, 31.7 and 52.5 ml. The tallest stone has 2.8 cm
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Overflow measure* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -1,5 +1,5 @@
 title: Binary counting card
-question: 🔮 Predict – Which numbers will you leave visible to make ten?
+question: 🔮 Predict – Which numbers add to ten?
 materials:
   - item: 📄 1 cardboard card
     detail: 24 × 8 cm
@@ -10,18 +10,18 @@ tools:
   - item: 📏 1 ruler
   - item: ✏️ 1 pencil
 steps:
-  - At a table, divide the card into four equally wide spaces. Write 8, 4, 2, 1 from left to right.
-  - For each target, first write down which numbers you think should stay visible.
-  - Cover the other numbers with the paper scraps. Add the visible numbers and record the sum.
-  - ✅ Does the sum differ from your target? Change the covers and try again. Uncover everything before the next target.
+  - At a table, divide the card into four equal spaces. Write 8, 4, 2, 1 from the left.
+  - For each target, write which numbers you’d leave visible.
+  - Cover the others with scraps. Add the visible numbers and write the sum.
+  - ✅ Missed the target? Move the covers and retry. Uncover all before the next target.
 rows: [Target, My guess, Sum]
 variants: ["10", "7", "0"]
-reason: Each space adds its value when visible. A covered space adds zero.
+reason: Visible spaces add their value. Covered ones add zero.
 help: Prepare the scraps. If one slips, help cover the whole number again.
 challenges:
-  - Cover just the eight. How much does the sum fall?
-  - Show 5, 6 and 7 on the card in order.
-  - Write 1 for a visible space and 0 for a covered one. How do you write 9?
+  - Cover only 8. How much does the sum fall?
+  - Show 5, 6 and 7 in order.
+  - Write 1 for visible and 0 for covered. How do you write 9?
 how: 🛠️ Make a counting card
 why: 💡 Understand the sum
 test: 🧪 Try three sums

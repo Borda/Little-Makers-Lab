@@ -10,4 +10,5 @@ Change the airflow over one damp cotton square. Compare the visible wet widths a
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Drying in the wind* with Czech and English instructions, printable illustrations and a 3D assembly model.

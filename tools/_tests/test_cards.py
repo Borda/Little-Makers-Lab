@@ -27,6 +27,14 @@ def card(tmp_path: Path) -> Path:
 
 
 @pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
+def test_negative_temperature_preserves_minus(tmp_path: Path) -> None:
+    """Keep the sign on negative readings even with fonts that lack a Unicode minus."""
+    with pymupdf.open(render_card(build.LABS / "negative-bridge", tmp_path / "out")) as doc:
+        text = "".join(doc[0].get_text().split())
+        assert "−1až−5" in text
+
+
+@pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
 def test_walkthrough_prints_next_to_steps(card: Path, tmp_path: Path) -> None:
     """Check that the new visual actually appears between supplies and the trial, at a readable scale."""
     (card / "drawings/walkthrough.svg").write_text(

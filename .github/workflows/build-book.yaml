@@ -1,0 +1,185 @@
+name: Build book
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      language:
+        description: Build only one vector book (language code, e.g. en)
+        type: string
+        required: false
+      chapter:
+        description: Build only one Czech illustrated chapter (slug, e.g. vehicles)
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+env:
+  PYTHON_VERSION: "3.11"
+
+concurrency:
+  group: build-book-${{ github.event_name }}-${{ github.ref }}-${{ inputs.language }}-${{ inputs.chapter }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - name: Install pre-commit
+        run: |
+          make install INSTALL_PROFILE=lint
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - name: Cache pre-commit hook environments
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
+        with:
+          path: ~/.cache/pre-commit
+          key: pre-commit-${{ runner.os }}-${{ env.PYTHON_VERSION }}-${{ hashFiles('.pre-commit-config.yaml') }}
+      - name: Run pre-commit on all tracked files
+        run: |
+          make lint
+          git diff --exit-code
+
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      languages: ${{ steps.discover.outputs.languages }}
+      chapters: ${{ steps.discover.outputs.chapters }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - name: Install test and typesetting dependencies
+        run: |
+          make install INSTALL_PROFILE=test
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+          xelatex --version
+      - name: Run tests including real PDF layouts
+        run: make test
+      - name: Select vector languages and illustrated chapters
+        id: discover
+        shell: python
+        env:
+          LANGUAGE: ${{ inputs.language }}
+          CHAPTER: ${{ inputs.chapter }}
+        run: |
+          import json
+          import os
+          import subprocess
+
+          catalogue = json.loads(subprocess.check_output(["make", "list", "FORMAT=json"]))
+          languages = catalogue["languages"]
+          chapters = catalogue["chapters"]
+          language = os.environ["LANGUAGE"]
+          requested = os.environ["CHAPTER"]
+          if language and requested:
+              raise SystemExit("Select a language or a chapter. Leave both empty for the full build.")
+          if not languages or (language and language not in languages):
+              raise SystemExit(f"Select a vector language from {languages}.")
+          selected = [slug for slug in chapters if not requested or slug == requested]
+          if not selected:
+              raise SystemExit("No matching chapter. Run make list for chapter names.")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              print("languages=" + json.dumps([language] if language else languages), file=output)
+              print("chapters=" + json.dumps(selected), file=output)
+
+  vector:
+    needs: checks
+    if: ${{ !inputs.chapter }}
+    name: Book · ${{ matrix.language }} (vector)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        language: ${{ fromJSON(needs.checks.outputs.languages) }}
+    env:
+      LANG_CODE: ${{ matrix.language }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - name: Install vector dependencies
+        run: make install INSTALL_PROFILE=vector
+      - name: Build and verify the book and all standalone chapters
+        run: make book VECTOR=1 LANG_CODE="$LANG_CODE"
+      - name: Upload the complete book
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: book-${{ matrix.language }}-vector
+          path: build/vector/${{ matrix.language }}/book.pdf
+          if-no-files-found: error
+          retention-days: 1
+
+  illustrated:
+    needs: [checks, vector]
+    # A chapter-only dispatch deliberately skips the vector matrix.
+    if: >-
+      ${{ !cancelled() && !inputs.language && needs.checks.result == 'success' &&
+          (needs.vector.result == 'success' || (inputs.chapter && needs.vector.result == 'skipped')) }}
+    name: ${{ matrix.chapter }} · cs (illustrated)
+    # The bubble material uses the newer Principled BSDF thin film input.
+    runs-on: ubuntu-26.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        chapter: ${{ fromJSON(needs.checks.outputs.chapters) }}
+    env:
+      CHAPTER: ${{ matrix.chapter }}
+      BLENDER_DEVICE: CPU
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - name: Install illustrated dependencies
+        run: make install INSTALL_PROFILE=illustrated
+      - name: Fingerprint the chapter and its Blender inputs
+        id: renders
+        run: |
+          digest=$(make fingerprint "$CHAPTER")
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+      - name: Cache chapter renders
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
+        with:
+          path: |
+            build/models/*/*.png
+            build/models/*/render.json
+          key: renders-${{ runner.os }}-${{ matrix.chapter }}-${{ steps.renders.outputs.digest }}
+          # The build checks each restored lab against its own fingerprint.
+          restore-keys: renders-${{ runner.os }}-${{ matrix.chapter }}-
+      - name: Build and verify the Czech chapter
+        run: make chapter "$CHAPTER" LANG_CODE=cs
+      - name: Upload the illustrated PDF
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: chapter-${{ matrix.chapter }}-cs-illustrated
+          path: build/chapters/cs/chapter-${{ matrix.chapter }}.pdf
+          if-no-files-found: error
+          retention-days: 1

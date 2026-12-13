@@ -18,4 +18,5 @@ Use a normal visible-light household torch. The adult braces the torch and check
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Changing the size of a shadow* with Czech and English instructions, printable illustrations and a 3D assembly model.

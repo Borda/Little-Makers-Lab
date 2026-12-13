@@ -248,7 +248,8 @@ def _compile(folder: Path, tex: str) -> None:
 
 def _escape(value: object) -> str:
     """Quote ordinary text for use in a TeX paragraph."""
-    special = {"\\": r"\textbackslash{}", "^": r"\textasciicircum{}", "~": r"\textasciitilde{}"}
+    # Ubuntu 24.04's Noto Sans lacks U+2212. Use the math font for the actual minus sign.
+    special = {"\\": r"\textbackslash{}", "^": r"\textasciicircum{}", "~": r"\textasciitilde{}", "−": r"\ensuremath{-}"}
     return "".join(special.get(c, "\\" + c if c in "#%&_${}" else c) for c in str(value))
 
 

@@ -39,4 +39,5 @@ The [flat pattern](drawings/craft.svg) supplies the packed Blender texture. The 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rubber band car* with Czech and English instructions, printable illustrations and a 3D assembly model.

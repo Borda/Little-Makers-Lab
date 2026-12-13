@@ -68,10 +68,24 @@ make cs
 ```
 
 - **macOS** requires [Homebrew](https://brew.sh/). The installer checks for uv, [BasicTeX](https://formulae.brew.sh/cask/basictex) or another XeLaTeX installation, Inkscape, Blender and Noto Sans. It uses uv to prepare Python 3.13 for a new environment.
-- **Linux** requires APT, Python 3.10+ in the distribution and sudo access for non-root users. The installer updates the package index, installs Python and venv, XeTeX, Latin Modern, Noto Sans, Inkscape and Blender, then uses uv if available or the virtual environment’s pip.
+- **Linux** requires APT, Python 3.10+ in the distribution and sudo access for non-root users. The installer updates the package index, installs Python, XeTeX, Latin Modern, Noto Sans, Inkscape and Blender, and uses pipx to install uv if needed.
 - **Windows** skips installation. Other systems without a supported package manager receive a diagnostic.
 
-An existing compatible environment is reused. An incomplete or incompatible one stops setup before any package installation. Run the installer as your usual user. The system package manager may request administrator approval.
+By default, the installer uses [uv.lock](uv.lock) to sync runtime dependencies and the `test` and `lint` groups. An existing compatible environment is reused. An incomplete or incompatible one stops setup before any package installation. Run the installer as your usual user. The system package manager may request administrator approval.
+
+### Focused installation
+
+CI and local builds use the same installer. Run `make install` for the full authoring environment or select a smaller profile. For example, `DRY_RUN=1 make install INSTALL_PROFILE=illustrated` previews the packages needed to render a chapter.
+
+| Profile          | Installed tools                                    |
+| ---------------- | -------------------------------------------------- |
+| `lint`           | pre-commit and its Python dependencies             |
+| `test`           | Publishing dependencies, XeLaTeX, fonts and pytest |
+| `vector`         | Publishing dependencies, XeLaTeX and fonts         |
+| `illustrated`    | Vector build tools and Blender                     |
+| `full` (default) | All of the above and Inkscape                      |
+
+Set `PYTHON_VERSION=3.11` when creating a fresh environment to match CI. Switching profiles keeps the existing interpreter and any extra installed tools.
 
 ### Tools and dependencies
 
@@ -115,6 +129,8 @@ Use `PAGES=3` for one lab page or a contiguous range for a section. The original
 > [!TIP]
 > For a quick lab proof without Blender, run `make lab paper-bridge VECTOR=1`. The same option works for a chapter or the whole book and keeps the illustrated PDFs intact.
 
+Use `make list FORMAT=json` for the languages and lab lists in book order. Run `make fingerprint vehicles` to print the same chapter cache key digest used by CI. This checks Blender’s version and reads the scene inputs without rendering.
+
 ### PDF checks
 
 The [builder](tools/build.py) compiles in temporary copies, checks A4 dimensions and restricts bitmaps to the book, chapter and lab openings in illustrated editions. Step diagrams and cutting sheets stay vector-only. The builder replaces the selected PDFs only after the checks pass.
@@ -125,13 +141,34 @@ After editing a lab, proof its Czech A4 PDF in both editions. Check for clipped 
 
 ### Source checks
 
-Run `make test` for the [pytest suite](tools/_tests/). The [project configuration](pyproject.toml) defines the Python requirements, test extra and tool settings. For a focused check, run `.venv/bin/python -m pytest -p no:xdist tools/_tests/test_cards.py`.
+Run `make test` for the [pytest suite](tools/_tests/). The [project configuration](pyproject.toml) defines the Python requirements, dependency groups and tool settings. Run `make install INSTALL_PROFILE=test` to install the test dependencies and typesetting tools. For a focused check, run `.venv/bin/python -m pytest -p no:xdist tools/_tests/test_cards.py`.
 
-Run `make lint` to check tracked files and new, non-ignored sources. Run `pre-commit install` once per checkout to enable the same rules on staged changes. The first run may download hook environments. Formatters can update files in place. Inspect the changes and rerun the checks.
+Run `make lint` to run `pre-commit run --all-files` on tracked files and check any new, non-ignored sources separately. Run `.venv/bin/pre-commit install` once per checkout to enable the same rules on staged changes. The first run may download hook environments. Formatters can update files in place. Inspect the changes and rerun the checks.
 
 For [parallel authoring](docs/authoring.md#parallel-authoring), assign distinct lab directories. Reserve repository-wide lint and combined builds for the person integrating the finished labs.
 
 The [pinned hooks](.pre-commit-config.yaml) check YAML, XML including SVG, JSON, TOML, spelling, file hygiene, Python and Markdown. English spelling checks skip Czech content. The installer includes pre-commit. Two hooks use Python 3.11. Homebrew setup includes this interpreter. On Linux, ensure `python3.11` is on PATH for linting.
+
+### Blender render cache
+
+Illustrated builds render each lab image at its authored resolution with 16 Cycles samples and denoising. Only labs selected for the requested covers also need a second camera view. These previews use 32 samples and roughly half the original width and height, with a minimum size for 300 ppi cover placement. The maps use SVG artwork. Run `make render <name>` to regenerate both views and the editable Blender scene explicitly.
+
+Each lab’s `build/models/<name>/render.json` records fingerprints of the scene inputs, Blender version and rendered PNGs. Changing translations or the printed version alone reuses the images. A change to a model, camera, dimension, relevant scene helper or texture triggers a fresh render. The shared studio settings affect every lab.
+
+### Book builds on GitHub
+
+The [Build book workflow](.github/workflows/build-book.yaml) runs `make lint` in a dedicated job alongside pytest on pull requests and pushes to `main`. After tests and catalogue checks pass, the workflow builds the vector books. Illustrated chapters start once every vector book has built and uploaded successfully. A lint failure remains visible in the workflow and does not block PDF builds or uploads. Download the artifacts from the workflow run within one day.
+
+| Edition     | One job per                        | Download                           | Reproduce locally                    |
+| ----------- | ---------------------------------- | ---------------------------------- | ------------------------------------ |
+| Vector      | Language in `content/langs/*.yaml` | Complete book in that language     | `make book LANG_CODE=en VECTOR=1`    |
+| Illustrated | Chapter in `content/chapters/`     | Czech chapter with Blender renders | `make chapter vehicles LANG_CODE=cs` |
+
+The workflow caches uv downloads and pre-commit environments. Illustrated jobs restore the latest available PNGs and manifests for their chapter, then verify each requested image before reuse. These caches exclude Blender scenes and published PDFs.
+
+Each build checks page size, artwork, lab bookmarks and links from the chapter map and contents. Up to ten illustrated chapters render at once. Each vector job checks all the chapter exports while assembling the book and uploads only the book.
+
+For a focused run, open **Actions → Build book → Run workflow**. Enter a language code such as `en` for one vector book or a chapter slug such as `vehicles` for one illustrated chapter without building the vector books. Leave both fields empty to build everything. Use `make list` to see valid chapter names.
 
 ## 🗂️ Where to edit
 

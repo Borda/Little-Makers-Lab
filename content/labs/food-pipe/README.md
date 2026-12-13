@@ -15,4 +15,5 @@ This dry model asks whether a linked series of gentle squeezes can move a soft b
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Food through the Oesophagus* with Czech and English instructions, printable illustrations and a 3D assembly model.

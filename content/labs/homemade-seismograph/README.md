@@ -14,4 +14,5 @@ Run `make model homemade-seismograph` to check the marker reaches the paper and 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Homemade seismograph* with Czech and English instructions, printable illustrations and a 3D assembly model.

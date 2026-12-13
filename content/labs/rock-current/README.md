@@ -15,4 +15,5 @@ The 32 × 20 cm molded plastic tray leaves at least 6.76 cm open on each side of
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Current behind a rock* with Czech and English instructions, printable illustrations and a 3D assembly model.

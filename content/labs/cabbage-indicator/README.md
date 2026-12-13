@@ -18,4 +18,5 @@ The [scene](scripts/cabbage_indicator.py) lines up three 4 cm inside diameter cu
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cabbage pH indicator* with Czech and English instructions, printable illustrations and a 3D assembly model.

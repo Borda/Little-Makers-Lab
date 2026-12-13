@@ -16,4 +16,5 @@ The [geometry](dimensions.yaml) represents a pair of matching cups and a 298 cm 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cup telephone* with Czech and English instructions, printable illustrations and a 3D assembly model.

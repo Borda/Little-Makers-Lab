@@ -16,4 +16,5 @@ The model shows the centred start. `make model rail-wheels` measured an 8 cm gau
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Wheels on rails* with Czech and English instructions, printable illustrations and a 3D assembly model.

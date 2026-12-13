@@ -9,10 +9,10 @@ tools:
   - item: 📏 1 ruler
   - item: ✏️ 1 pencil
 steps:
-  - At a table, draw a scale with ticks 1 cm apart. Write +1 through +5 above 0 and −1 through −5 below it.
-  - Draw an arrow on the scrap and place its tip at +3 °C.
-  - Guess the end reading for each drop. Slide the pointer down and count the spaces between ticks.
-  - ✅ Write the temperature with a minus sign if needed and compare with your guess. Reset the arrow to +3 °C.
+  - At a table, mark ticks 1 cm apart. Above 0 write +1 to +5, below it −1 to −5.
+  - Draw an arrow on the scrap. Set its tip at +3 °C.
+  - Guess each result. Slide the pointer down and count the spaces.
+  - ✅ Write the result, using − if needed. Compare it with your guess. Reset to +3 °C.
 rows: [Drop (°C), Guess (°C), Result (°C)]
 variants: ["2", "3", "5"]
 reason: Use a minus sign below zero. One space down from 0 °C leads to −1 °C.
@@ -21,7 +21,7 @@ challenges:
   - Put your finger on zero. Point towards colder temperatures.
   - Move down from +3 °C to −3 °C. How many spaces was that?
   - It gets 4 °C warmer from −2 °C. Guess the result and check it.
-how: 🛠️ Make a thermometer
+how: 🛠️ Draw the scale
 why: 💡 Understand minus
 test: 🧪 Try three drops
 improve: 🚀 Improve the thermometer

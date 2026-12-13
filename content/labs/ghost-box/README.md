@@ -20,4 +20,5 @@ Use a clean plastic lid and check its edges. The adult steadies it. Keep the vis
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Ghost in a box* with Czech and English instructions, printable illustrations and a 3D assembly model.

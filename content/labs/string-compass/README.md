@@ -22,4 +22,5 @@ The model represents ideal traces and a stationary pivot. The family trial still
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Drawing compass made from string* with Czech and English instructions, printable illustrations and a 3D assembly model.

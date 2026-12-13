@@ -14,4 +14,5 @@ The model checks 30 mL in each of three matching cups, a liquid depth of 2.39 cm
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Colour from paprika* with Czech and English instructions, printable illustrations and a 3D assembly model.

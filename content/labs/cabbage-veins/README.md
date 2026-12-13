@@ -18,4 +18,5 @@ The [model](scripts/cabbage_veins.py) uses the [illustrative dimensions](dimensi
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Tracing water through Chinese cabbage* with Czech and English instructions, printable illustrations and a 3D assembly model.

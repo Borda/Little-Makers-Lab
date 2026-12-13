@@ -16,4 +16,5 @@ Send a small squeeze along a toy spring. Compare a launch from the left with one
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Sound wave in a spring* with Czech and English instructions, printable illustrations and a 3D assembly model.

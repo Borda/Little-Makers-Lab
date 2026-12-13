@@ -12,4 +12,5 @@ The model checks the three along-path gaps, the fixed offsets on the board, the 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Markers around a bend* with Czech and English instructions, printable illustrations and a 3D assembly model.

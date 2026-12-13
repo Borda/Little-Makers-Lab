@@ -33,7 +33,9 @@
     \ageprompt{@@color2@@}{@@band2@@}{@@challenge2@@}
   \end{tabular}\par\endgroup}\vskip\panelpadding}
 \newcommand{\alternative}[1]{\textcolor{labteal}{(#1)}}
-\newcommand{\supply}[2]{\par\hangindent=6mm\textbf{#1} #2\par\vspace{1mm}}
+% Start each item with \par but leave the last line open for the table's
+% final strut. Closing it here adds a blank line on TeX Live 2023.
+\newcommand{\supply}[2]{\par\hangindent=6mm\textbf{#1} #2\vspace{1mm}}
 \newcommand{\adultbox}[1]{%
   \begingroup\setlength\fboxsep{\panelpadding}%
   \colorbox{labpeach}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep}\raggedright
@@ -63,6 +65,6 @@
   \begin{tabular}{*{2}{>{\raggedright\arraybackslash}p{\dimexpr\linewidth/2-2\tabcolsep}}}
     \cellcolor{labmaterials}\large\bfseries @@materials_heading@@\rule[-\panelpadding]{0pt}{\panelpadding}&
     \cellcolor{labtools}\large\bfseries @@tools_heading@@\rule[-\panelpadding]{0pt}{\panelpadding}\\
-    \cellcolor{labsun}#1 @@materials@@\vspace{1.5mm}&
-    \cellcolor{labmint}#1 @@tools@@\vspace{1.5mm}
+    \cellcolor{labsun}#1 @@materials@@&
+    \cellcolor{labmint}#1 @@tools@@
   \end{tabular}\par\endgroup\vspace{2mm}}

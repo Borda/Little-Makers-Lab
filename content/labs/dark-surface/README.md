@@ -20,4 +20,5 @@ The [geometry check](scripts/dark_surface.py) measured two 10 cm squares spaced 
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Comparing dark and light surfaces* with Czech and English instructions, printable illustrations and a 3D assembly model.

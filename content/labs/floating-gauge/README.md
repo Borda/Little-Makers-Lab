@@ -29,4 +29,5 @@ Both measured gaps are 2.456 cm. The water mesh approximates a cylinder with a r
 
 ## 📝 Changelog
 
+- **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Float gauge* with Czech and English instructions, printable illustrations and a 3D assembly model.
