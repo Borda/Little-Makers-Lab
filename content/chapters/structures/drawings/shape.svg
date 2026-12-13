@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" rx="28" fill="#FFF1D8"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="bakery">
+      <path d="M24 24H976V44Q942 104 908 44Q876 104 840 44Q806 104 772 44Q738 104 704 44Q670 104 636 44Q602 104 568 44Q534 104 500 44Q466 104 432 44Q398 104 364 44Q330 104 296 44Q262 104 228 44Q194 104 160 44Q126 104 92 44Q58 104 24 44Z" fill="#FFFAEF"/>
+      <path d="M24 24H92V44Q58 104 24 44ZM160 24H228V44Q194 104 160 44ZM296 24H364V44Q330 104 296 44ZM432 24H500V44Q466 104 432 44ZM568 24H636V44Q602 104 568 44ZM704 24H772V44Q738 104 704 44ZM840 24H908V44Q874 104 840 44Z" fill="#EF9675"/>
+      <path d="M24 150H976V336H24Z" fill="#EDBB89"/>
+      <path d="M24 184H976M24 251H976M24 314H976M59 202H126M857 231H946M912 271H961M774 288H902M69 321H258" stroke="#D39262" stroke-width="5"/>
+      <path d="M106 312L282 165H915L752 312Z" fill="#C68B60"/>
+      <path d="M42 133H175M89 103H204M889 108H948" stroke="#F5D3B4" stroke-width="9"/>
+    </g>
+    <g stroke="#153449" stroke-width="6">
+      <g id="tray">
+        <path d="M281 78H884V137H281Z" fill="#E5A129"/>
+        <path d="M126 232L281 78V137L126 291Z" fill="#FAC151"/>
+        <path d="M126 291L281 137H884L729 291Z" fill="#FFE79D"/>
+        <path d="M169 202L276 95M294 89H861" stroke="#FFF1BF" stroke-width="5"/>
+      </g>
+      <g id="kolache" stroke-width="5">
+        <ellipse cx="361" cy="169" rx="90" ry="38" fill="#DFA344" stroke="none"/>
+        <path d="M269 139V156C272 210 442 210 445 156V139Z" fill="#C76F35"/>
+        <ellipse cx="357" cy="139" rx="88" ry="43" fill="#F2AC51"/>
+        <path d="M285 132C301 99 401 98 426 129" fill="none" stroke="#FFD98B" stroke-width="7"/>
+        <ellipse cx="357" cy="139" rx="62" ry="27" fill="#FFFAEF"/>
+        <path d="M327 134L335 130M391 145L395 141M371 122L376 124M341 154L346 156" stroke="#E3AE66"/>
+        <ellipse cx="358" cy="139" rx="18" ry="11" fill="#BD4051" stroke-width="4"/>
+        <path d="M351 137L357 135" stroke="#FFBEAB" stroke-width="4"/>
+      </g>
+      <g id="plum-kolache">
+        <use xlink:href="#kolache" x="195"/>
+        <ellipse cx="552" cy="139" rx="62" ry="27" fill="#75405E" stroke-width="5"/>
+        <path d="M513 136L522 130M535 148L540 152M559 127L565 127M552 139L560 143M580 150L585 146M586 131L592 134" stroke="#FFE5B5" stroke-width="7"/>
+      </g>
+      <use xlink:href="#kolache" x="390"/>
+      <use xlink:href="#plum-kolache" x="-280" y="82"/>
+      <use xlink:href="#kolache" x="110" y="82"/>
+      <use xlink:href="#plum-kolache" x="110" y="82"/>
+      <g id="folded-rims">
+        <path d="M729 232L884 78V137L729 291Z" fill="#E5A129"/>
+        <path d="M126 232H729V291H126Z" fill="#FAC151"/>
+        <path d="M139 245H713M748 229L870 108" stroke="#FFF1BF" stroke-width="7"/>
+        <path d="M137 280H717" stroke="#E5A129" stroke-width="7"/>
+        <path d="M126 232L180 291M729 232L675 291M884 78L832 188" fill="none" stroke-width="4"/>
+      </g>
+    </g>
+  </g>
+</svg>

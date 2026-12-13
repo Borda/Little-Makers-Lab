@@ -1,0 +1,47 @@
+title: Balkon bez sloupů
+question: 🔮 Odhadni – Jak daleko může balkon vyčnívat s figurkou na kraji?
+materials:
+  - item: 📦 Karton 25 × 6 cm
+    alternative: z krabice od cereálií
+  - item: 🟤 Kousek plastelíny
+tools:
+  - item: 📚 2 pevné knihy
+    detail: asi 18 × 12 cm
+  - item: 📏 Pravítko
+  - item: ✂️ Nůžky s kulatou špičkou
+steps:
+  - 🧑 Vystřihni karton. Vymodeluj 2 cm vysokou figurku s plochým spodkem. Zapiš tip v cm.
+  - Na stole sevři karton mezi knihy. Hrany srovnej. Vysuň 5 cm. Změř výšku konce nad stolem.
+  - Dej figurku na kraj. Po 3 s změř, o kolik konec klesl. Drží figurka a je pokles do 1 cm? Zapiš.
+  - Zopakuj měření při 10 a 15 cm se stejnou figurkou. Najdi nejdelší vyhovující přesah.
+rows: [Přesah, Pokles (cm), "Drží?"]
+variants: [5 cm, 10 cm, 15 cm]
+reason: Čím dál je figurka od knih, tím víc stejnou vahou ohýbá karton u jejich hrany.
+help: Dohlédněte na střih. Zastavte, pokud figurka klouže nebo se karton zalomí.
+challenges:
+  - Ukaž, co drží balkon.
+  - Porovnej nejmenší a největší pokles.
+  - Zkus mezi dvěma délkami najít hranici.
+how: 🛠️ Postav balkon
+why: 💡 Pochop ohyb
+test: 🧪 Vyzkoušej přesah
+improve: 🚀 Vylepši balkon
+gap: Přesah na obrázku
+
+construction:
+  - [
+      "Připrav balkon a zátěž",
+      "🧑 Pod dohledem vystřihni z kartonu pruh 25 × 6 cm. Vymodeluj malou figurku vysokou 2 cm. Postav ji na stůl a uprav spodní stranu, aby stála rovně.",
+    ]
+  - [
+      "Sevři karton knihami",
+      "Polož jednu knihu na stůl a doprostřed na ni polož pruh podél dlouhých hran. Přiklop druhou knihou. Krátké hrany obou knih na konci balkonu srovnej.",
+    ]
+  - [
+      "Vysuň prvních 5 cm",
+      "Pruh vysuň směrem do středu stolu. Podél kartonu od společné krátké hrany knih odměř 5 cm. Přesah srovnej a ověř, že se knihy nepohnuly.",
+    ]
+  - [
+      "Postav měřítko k okraji",
+      "Přilož pravítko svisle vedle volného konce, nulou na stůl. Karton se ho nemá dotýkat. Figurku nech zatím vedle. Připravil sis místo, kam ji postavíš celou spodní plochou?",
+    ]

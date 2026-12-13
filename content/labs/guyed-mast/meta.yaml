@@ -1,0 +1,12 @@
+model: guyed-mast
+views:
+  preview: { position: [15, -33, 25], target: [0, 0, 5], scale: 37, size: [1440, 900] }
+  lab: { position: [12, -32, 21], target: [0, 0, 5], scale: 43, size: [1440, 690] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/anchors.svg

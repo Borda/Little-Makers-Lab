@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="123" viewBox="0 0 500 123">
+  <!-- One scale for all three flat strips. Each arrow ends at a top view of the taped seam. -->
+  <g stroke="#153449" stroke-width="3" fill="#6CD8CF">
+    <rect x="23" y="5" width="24" height="72"/>
+    <rect x="181" y="5" width="40" height="72"/>
+    <rect x="345" y="5" width="56" height="72"/>
+  </g>
+  <g stroke="#066E69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M56 42Q68 22 85 42M71 41L85 42L84 28"/>
+    <path d="M230 42Q242 22 259 42M245 41L259 42L258 28"/>
+    <path d="M407 42Q416 26 426 42M416 41L426 42L427 32"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#153449" stroke-width="6">
+    <circle cx="109" cy="40" r="13"/>
+    <circle cx="291" cy="40" r="21.66"/>
+    <circle cx="464" cy="40" r="30.33"/>
+  </g>
+  <path d="M102 51Q109 55 116 51M284 60Q291 63 298 60M457 69Q464 71 471 69" fill="none" stroke="#FAC151" stroke-width="8"/>
+  <g fill="#1C62A4">
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="68" y="112">6 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="247" y="112">10 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="414" y="112">14 cm</text>
+  </g>
+</svg>

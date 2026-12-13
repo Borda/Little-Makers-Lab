@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="274" viewBox="0 55 520 274">
+  <!-- Front elevation. The book faces touch both outside feet of the arch. -->
+  <path d="M25 218H495" stroke="#B6CED5" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M48 177H161V215H48Q35 215 35 203V190Q35 177 48 177Z" fill="#258F88"/>
+    <path d="M487 177H359V215H487V207H370V185H487Z" fill="#258F88"/>
+    <path d="M48 185H161V207H48Q43 207 43 202V190Q43 185 48 185Z" fill="#FFF0CF"/>
+    <path d="M371 185H487V207H371Z" fill="#FFF0CF"/>
+    <path d="M52 191H147M54 199H142M377 191H479M377 199H473" fill="none" stroke="#BB9E72" stroke-width="1.5"/>
+    <path d="M161 215L210.5 129.3 235.25 172.1 210.5 215Z" fill="#61B5ED"/>
+    <path d="M210.5 129.3H309.5L284.75 172.1H235.25Z" fill="#FBC75A"/>
+    <path d="M309.5 129.3L359 215H309.5L284.75 172.1Z" fill="#61B5ED"/>
+    <path d="M210.5 215L235.25 172.1H284.75L309.5 215" fill="none" stroke="#3576AB" stroke-width="4"/>
+    <path d="M211 215H309L348 244H172Z" fill="#D9EDF4" stroke="#3576AB" stroke-width="2.5"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M171 207L209 141M220 137H299M313 141L348 205" stroke="#FFFFFF" stroke-opacity=".66" stroke-width="4"/>
+    <path d="M260 219V256M251 247L260 256L269 247" stroke="#066E69" stroke-width="4"/>
+  </g>
+</svg>

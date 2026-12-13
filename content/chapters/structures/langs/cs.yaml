@@ -1,0 +1,76 @@
+title: Stavby
+question: Jak může jeden list papíru unést víc kostek?
+preview: Na obrázku také vidíš papírové sloupy a oblouk z kostek.
+invitation: Z papíru složíš most i střechu. Jak může jediný ohyb změnit, co papír unese?
+lessons:
+  loads:
+    title: Kde se most nejvíc prohne?
+    principle: Matěj položil přes dvě knihy list papíru. Kostka tlačí na most dolů, knihy ho u obou konců podpírají. Co se změní, když kostku posuneš ke kraji?
+    cases:
+      paper-bridge:
+        - Papírový most
+        - Kostka uprostřed má k oběma podpěrám daleko. Právě tam proto ohne papír nejsnáze.
+      sand-tunnel:
+        - Tunel v písku
+        - Písek tlačí na strop tunelu. Klenutá trubka přenese část tlaku do stran a udrží průjezd volný.
+      bookshelf:
+        - Police na knihy
+        - Když na polici přibývají knihy, dřevo se mezi podpěrami pomalu prohýbá. Uprostřed to uvidíš nejlíp.
+    sketch: Nakresli most s kostkou blízko knihy.
+  stiffness:
+    title: Co dokáže jediný ohyb?
+    principle: Stejný papír, stejná kostka. Proč teď most tolik neklesne? Vysoký okraj se ohýbá hůř, protože by se nahoře musel zkrátit a dole natáhnout.
+    cases:
+      triangle-brace:
+        - Branka na zahradě
+        - Šikmá příčka rozdělí rám na dva trojúhelníky. Aby se branka zkřivila, musela by se změnit délka některé strany.
+      spaghetti-tower:
+        - Věž ze špaget
+        - Tři nožky se opírají o stůl. Když je roztáhneš, víc se nakloní a vršek věže klesne.
+      box:
+        - Krabice od bot
+        - Víko obepne horní rohy krabice. Drží je od sebe ve stejné vzdálenosti, takže se stěny tolik nekývají.
+    sketch: Nakresli z boku průhyb obou mostů.
+  shape:
+    title: K čemu jsou okraje tácu?
+    principle: Neseš koláče na tenkém tácu. Zvednuté boky tác zpevní a zachytí i koláč, který sklouzne. Jeden tvar tak zvládne dvě práce.
+    cases:
+      roof-tiles:
+        - Střešní tašky
+        - Horní taška překrývá okraj té pod ní. Déšť díky tomu přeskočí spáru a steče po střeše dolů.
+      gutter:
+        - Okapový žlab
+        - Zahnuté okraje žlab zpevňují a drží vodu uvnitř. Stačí mírný sklon a voda teče ke svodu.
+      egg-carton:
+        - Plato na vejce
+        - Důlky drží vajíčka od sebe. Hřebínky mezi nimi zpevní tenké plato, aby se při přenášení méně ohýbalo.
+    sketch: Nakresli, kudy po taškách steče kapka.
+  supports:
+    title: Kdo nese lávku přes potok?
+    principle: Uprostřed lávky máš pod nohama jen prkna a pod nimi vodu. Prkna tlačí na dlouhé nosníky. Ty se na koncích opírají o oba břehy.
+    cases:
+      plumb-line:
+        - Olovnice
+        - Závaží napne nit svisle dolů. Podle mezery mezi ní a sloupem zedník pozná, jestli se sloup naklání.
+      foundation:
+        - Základy domu
+        - Široký základ rozloží tíhu zdi na větší plochu. Zemina pod ním se pak méně stlačí.
+      paper-columns:
+        - Sloup pod střechou
+        - Střecha tlačí na sloup shora. Když je sloup dlouhý a štíhlý, může pod tíhou střechy vybočit do strany.
+    sketch: Šipkami ukaž cestu síly od bot až do země.
+  sharing-loads:
+    title: Kudy putuje tíha věže?
+    principle: Na procházce projdeš pod kamennou branou. Nad hlavou máš těžké kameny. Každý se opírá o sousední a ty tlačí dál až do pilířů. Co by se stalo, kdyby se pilíře rozjely od sebe?
+    cases:
+      block-arch:
+        - Klenba brány
+        - Kameny v oblouku tlačí na pilíře dolů i do stran. Proto mívá brána silné opěry.
+      staggered-wall:
+        - Cihly ve zdi
+        - Cihla přes spáru leží na dvou cihlách pod ní. Pomáhá spojit obě části zdi.
+      sand-foundation:
+        - Stopy v písku
+        - Široká podrážka rozloží tvoji tíhu na větší plochu než úzký podpatek.
+    sketch: Vyznač dvě cesty od horního kamene až k zemi.
+    check: Kterým směrem se budou pilíře rozjíždět? Nakresli k nim z obou stran opěry tak, aby oblouk vydržel.

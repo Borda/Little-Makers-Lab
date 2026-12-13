@@ -1,0 +1,41 @@
+title: Most z jednoho listu
+question: 🔮 Odhadni – Kolik kostek unese papír, když mu ohneš okraje?
+materials:
+  - item: 📄 3 listy papíru A4
+  - item: 🟨 Páska
+    detail: když papír klouže
+tools:
+  - item: 📚 2 stejně vysoké knihy
+    alternative: pevné krabice
+  - item: 📏 Pravítko
+    alternative: metr
+  - item: 🧱 Stejné lehké kostky
+    alternative: pěnové kostky
+steps:
+  - 📏 Knihy dej 15 cm od sebe. Na obou nech stejně dlouhý kus rovného listu.
+  - ↪️ U dalších listů ohni oba dlouhé okraje kolmo nahoru. U druhého o 2 cm, u třetího o 4 cm.
+  - Tipni si počet. Přidávej kostky doprostřed po jedné. ⏳ Po každé počkej 3 s.
+  - ✅ Zapiš poslední počet, který most unesl. Stejně zkus další listy. Knihy neposouvej.
+rows: [Tvar mostu, Můj tip, Výsledek]
+variants: [Rovný list, Okraje 2 cm, Okraje 4 cm]
+reason: Který tvar unesl nejvíc? Ohnuté okraje fungují jako dva nosníky. List se díky nim méně prohýbá.
+help: Nabídněte velké kostky. Klouže papír? 🟨 Pomozte přilepit každý list stejně.
+challenges:
+  - Ukaž, který most se nejvíc prohnul.
+  - Nech kamaráda tipnout nosnost. O kolik kostek se lišil tvůj nejlepší tip?
+  - Pomůže podpěra uprostřed? Zkus to na další straně.
+how: 🛠️ Postav most
+why: 💡 Pochop, proč most drží
+test: 🧪 Vyzkoušej nosnost
+improve: 🚀 Vylepši most
+gap: Mezera mezi knihami
+extension_title: Most se střední podpěrou
+extension_question: 🔮 Odhadni – Prohne se stejný most pod stejnou zátěží méně s podpěrou uprostřed?
+extension_supplies: Asi 10 min navíc · kousky kartonu, páska, pravítko a lehké kostky
+extension_skill: Změříš průhyb v mm. 🧑 Popros dospělého, ať drží pravítko svisle vedle mostu.
+extension_step1: A · Na stole postav most s ohyby 2 cm a mezerou 15 cm. Doprostřed dej 1–2 lehké kostky.
+extension_step2: Po 3 s odečti výšku v mm od stolu po vršek zátěže. Pak kostky sundej.
+extension_step3: B · Slep karton na výšku knih. Vsuň ho pod střed. Změř výšku se stejnou zátěží.
+extension_test: I v B počkej 3 s. Když se list trvale ohne, oba pokusy zopakuj s novým listem a lehčí zátěží.
+extension_reason: Podpěra přenese část zatížení ze středu mostu přímo na stůl.
+extension_prompt: Zapiš obě výšky v mm. Nakresli, kudy se zatížení přenáší z kostek na stůl.

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="255" viewBox="0 0 520 255">
+  <rect data-map="hide" x="1" y="1" width="518" height="253" rx="18" fill="#F0F6FA"/>
+  <!-- The tinted footprint is open space between the three feet. -->
+  <path d="M92 205L242 121L392 205Z" fill="#D9EEE9"/>
+  <g fill="#B2CEC9">
+    <ellipse cx="248" cy="130" rx="21" ry="5"/>
+    <ellipse cx="98" cy="214" rx="21" ry="5"/>
+    <ellipse cx="398" cy="214" rx="21" ry="5"/>
+  </g>
+  <g stroke-linejoin="round" fill="none">
+    <path d="M92 205L242 25L392 205M242 25V121" stroke="#654120" stroke-width="7"/>
+    <path d="M92 205L242 25L392 205M242 25V121" stroke="#FAC151" stroke-width="4"/>
+  </g>
+  <g fill="#38C2B2" stroke="#153449" stroke-width="2.5">
+    <circle cx="92" cy="205" r="11"/>
+    <circle cx="242" cy="121" r="11"/>
+    <circle cx="392" cy="205" r="11"/>
+    <circle cx="242" cy="25" r="11" fill="#FF755C"/>
+  </g>
+  <path d="M85 204Q86 199 91 198M235 120Q236 115 241 114M385 204Q386 199 391 198M235 24Q236 19 241 18" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Measure vertically to the tabletop directly below the crown. -->
+  <g stroke="#1C62A4" stroke-width="2.4" fill="none">
+    <path d="M257 14h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10M242 186h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m28 0h10m9 0h10m9 0h10"/>
+    <path d="M437 17V183M430 28L437 17L444 28M430 172L437 183L444 172"/>
+    <path d="M92 220V246M392 220V246M94 235H193M291 235H390M105 228L94 235L105 242M379 228L390 235L379 242"/>
+  </g>
+  <g fill="#1C62A4">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" x="205" y="244">30 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30" x="461" y="107">?</text>
+  </g>
+</svg>

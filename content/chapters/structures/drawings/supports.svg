@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="valley">
+      <path d="M259 63Q264 44 290 47C298 13 347 19 353 47Q376 47 381 63ZM638 88Q647 68 670 72C675 34 731 37 741 65Q771 63 774 88Z" fill="#FFFFFF"/>
+      <path d="M21 136Q151 53 311 141Q442 94 569 164Q679 107 746 123Q900 73 979 120V236H21Z" fill="#B1DACC"/>
+      <path d="M21 174Q202 97 386 169Q457 190 535 209Q699 141 847 165L979 141V289H21Z" fill="#76BEAB"/>
+      <path d="M512 211C642 223 431 241 678 260L767 338H223L349 276C524 251 421 214 512 211Z" fill="#5BB8DB"/>
+      <path d="M472 235H520M438 262H470M501 278H583M406 305H512M340 320H376M560 320H624" fill="none" stroke="#E4FAFF" stroke-width="6"/>
+      <path d="M21 187H202L309 274L357 293L403 338H21ZM979 187H798L691 274L643 293L597 338H979Z" fill="#D9A475"/>
+      <path d="M21 180H199L330 283L371 291L387 311L316 302L190 231L21 225ZM979 180H801L670 283L629 291L613 311L684 302L810 231L979 225Z" fill="#6ABB83"/>
+      <path d="M21 205H191L272 257M979 205H809L728 257" fill="none" stroke="#A8D98A" stroke-width="10"/>
+      <path d="M34 268H104M114 311H192M170 275H209M892 284H940M813 307H857" stroke="#BB8159" stroke-width="7"/>
+      <g id="tree" stroke="#285B56" stroke-width="5">
+        <path d="M91 191V95H111V191" fill="#BC8150"/>
+        <path d="M55 143C18 131 25 86 55 82C38 34 123 7 135 71C179 69 189 134 147 145Q103 161 55 143Z" fill="#449E77"/>
+        <path d="M100 169V84M100 120L78 102M100 131L132 99" fill="none"/>
+        <path d="M69 70Q74 55 90 55" stroke="#97D88A" fill="none" stroke-width="8"/>
+      </g>
+      <use xlink:href="#tree" x="798"/>
+      <path d="M42 191Q40 164 56 181Q62 144 73 188M127 187Q134 158 142 175Q163 149 161 187M923 190Q930 163 941 182Q951 162 956 190" fill="#338460"/>
+    </g>
+    <g stroke="#153449" stroke-width="5">
+      <g id="stone-pier">
+        <path d="M194 203H282L293 282H183Z" fill="#C5D5DC"/>
+        <path d="M192 226H284M189 254H288M213 228V252M262 256V281" fill="none" stroke="#829FAE" stroke-width="4"/>
+        <rect x="174" y="280" width="128" height="17" rx="3" fill="#89A8B9"/>
+      </g>
+      <use xlink:href="#stone-pier" x="524"/>
+      <g id="timber-footbridge">
+        <path d="M188 184V113H200V184ZM316 184V113H328V184ZM444 184V113H456V184ZM572 184V113H584V184ZM700 184V113H712V184ZM800 184V113H812V184Z" fill="#AB7346"/>
+        <rect x="177" y="108" width="646" height="12" rx="5" fill="#EDBB89"/>
+        <rect x="162" y="182" width="676" height="27" rx="4" fill="#EDBB89"/>
+        <path d="M171 202H827" stroke="#CE8652"/>
+        <path d="M209 185V192M257 185V192M305 185V192M353 185V192M401 185V192M449 185V192M497 185V192M545 185V192M593 185V192M641 185V192M689 185V192M737 185V192M785 185V192" stroke-width="4"/>
+      </g>
+      <g id="walker" stroke-width="5">
+        <path d="M435 119L419 146L398 165L410 174L438 153L453 133Z" fill="#2B769C"/>
+        <path d="M428 125L454 150L470 175L484 168L466 136L450 117Z" fill="#55B9F5"/>
+        <path d="M399 160L391 167L403 181H425Q426 173 412 172ZM467 167V181H501Q503 170 486 169L481 163Z" fill="#EF7953"/>
+        <path d="M433 80Q406 76 402 97L399 120Q397 129 419 127L437 113Z" fill="#EF7953"/>
+        <path d="M417 121L422 95Q425 77 440 77Q456 75 461 91L464 121Q443 130 417 121Z" fill="#FAC151"/>
+        <circle cx="478" cy="104" r="8" fill="#D99D71" stroke-width="4"/>
+        <path d="M438 91L455 111L468 107" fill="none" stroke-width="17"/>
+        <path d="M438 91L455 111L468 107" fill="none" stroke="#FFD16C" stroke-width="8"/>
+        <path d="M424 49Q458 33 464 54L466 62L471 68L465 71Q462 87 439 79L424 68Z" fill="#D99D71"/>
+        <path d="M423 69C404 56 419 27 440 34Q462 26 464 49Q457 58 438 52L436 64L427 61Z" fill="#774D3F"/>
+        <circle cx="455" cy="61" r="3" stroke="none" fill="#153449"/>
+        <path d="M452 69Q455 74 461 71" fill="none" stroke-width="3"/>
+      </g>
+      <g id="load" fill="#1C62A4" stroke="#FFFFFF" stroke-width="4">
+        <path d="M498 83H518V143H535L508 173L481 143H498Z"/>
+        <path d="M228 201H248V247H265L238 277L211 247H228Z"/>
+        <path d="M752 201H772V247H789L762 277L735 247H752Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

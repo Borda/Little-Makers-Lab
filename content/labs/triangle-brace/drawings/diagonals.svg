@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="150" viewBox="0 0 480 150">
+  <!-- Plan views in trial order. The hatched front stays fixed. -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <g id="frame">
+      <path d="M12 15H136M25 5 12 15 25 25M123 5 136 15 123 25" stroke="#1C62A4" stroke-width="7"/>
+      <path d="M44 145 54 133M60 145 70 133M76 145 86 133M92 145 102 133" stroke="#153449" stroke-width="4"/>
+      <rect x="28" y="38" width="92" height="92" fill="#FFFAEF" stroke="#153449" stroke-width="12"/>
+      <rect x="28" y="38" width="92" height="92" stroke="#46B4AB" stroke-width="5"/>
+    </g>
+    <g id="single" transform="translate(166 0)">
+      <use xlink:href="#frame"/>
+      <path d="M24 134V119L109 34H124V49L39 134Z" fill="#FFDA55" stroke="#153449" stroke-width="4"/>
+    </g>
+    <use xlink:href="#single" x="166"/>
+    <path d="M356 34V49L441 134H456V119L371 34Z" fill="#FFDA55" stroke="#153449" stroke-width="4"/>
+  </g>
+</svg>

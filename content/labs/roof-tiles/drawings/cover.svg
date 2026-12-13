@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="450" viewBox="-100 0 1050 450">
+  <g stroke="#153449" stroke-width="5" stroke-linejoin="round">
+    <path d="M66 242H186V418H66Z" fill="#FAC151"/>
+    <path d="M186 242L330 122V298L186 418Z" fill="#D88C38"/>
+    <path d="M66 242L210 122H330L186 242Z" fill="#FDE3A1"/>
+    <path d="M82 301Q138 310 168 292M82 312Q129 323 168 308M84 372Q131 360 167 378" stroke="#D88C38" stroke-width="3" fill="none"/>
+    <g transform="translate(110 217)">
+      <path d="M0 0L180 -150L818 48L638 198Z" fill="#68C3BD"/>
+      <path d="M180 -150V-180L818 18V48Z" fill="#258884"/>
+      <path d="M0 0V-30L180 -180V-150Z" fill="#066E69"/>
+      <path d="M0 -30L180 -180L818 18L807 27L180 -168L12 -26Z" fill="#9EE4DE" stroke-width="3"/>
+      <!-- The two 12 by 8 cm sheets meet across the slope. The hidden edge lies 2 cm uphill. -->
+      <path d="M308 75L452 -45L684 27L540 147Z" fill="#91A7B9"/>
+      <path d="M134 21L278 -99L510 -27L366 93Z" fill="#E0EAF3"/>
+      <path d="M230 34L345 -62M253 41L368 -55M444 100L556 7" fill="none" stroke="#FFFFFF" stroke-width="10" opacity=".8"/>
+      <path d="M308 75L452 -45" fill="none" stroke="#153449" stroke-width="3" stroke-dasharray="9 7"/>
+      <path d="M0 0V-30L638 168V198Z" fill="#066E69"/>
+      <path d="M638 198V168L818 18V48Z" fill="#065656"/>
+      <path d="M0 -30L12 -40L638 155L806 14L818 18L638 168Z" fill="#9EE4DE" stroke-width="3"/>
+      <ellipse cx="293" cy="-12" rx="29" ry="13" fill="#D9F3FF" stroke="#1C62A4"/>
+    </g>
+    <g fill="#56C7F3" stroke="#1C62A4">
+      <path d="M403 119Q367 174 403 174Q439 174 403 119Z"/>
+      <path d="M403 46Q377 86 403 86Q429 86 403 46Z"/>
+    </g>
+    <path d="M185 84L289 147M316 178L289 147M403 205L375 174M289 147L375 174M303 144L289 147L298 158M366 163L375 174L361 178" stroke="#1C62A4" stroke-width="5" fill="none"/>
+    <path d="M39 245V416M27 259L39 245L51 259M27 402L39 416L51 402" stroke="#1C62A4" fill="none"/>
+  </g>
+  <g fill="#1C62A4">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="53" x="50" y="87">3 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="53" x="-93" y="348">6 cm</text>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" rx="28" fill="#F0F5F9"/>
+  <path d="M500 34V326" stroke="#C1D5DD" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#153449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="supports">
+      <g id="book">
+        <path d="M26 220L94 127H183L115 220Z" fill="#55D6C1"/>
+        <path d="M115 220L183 127V212L115 305Z" fill="#218B87"/>
+        <path d="M115 232L179 145V203L115 291Z" fill="#E8C597"/>
+        <rect x="28" y="229" width="87" height="67" fill="#FFFAEF"/>
+        <path d="M44 249H89M70 270H114M123 253L160 202" fill="none" stroke="#D3AC78" stroke-width="4"/>
+        <path d="M115 220H35Q22 220 22 233V292Q22 305 35 305H115V294H43Q35 294 35 286V239Q35 231 43 231H115Z" fill="#298E88"/>
+      </g>
+      <use xlink:href="#book" x="293"/>
+    </g>
+    <use xlink:href="#supports" x="500"/>
+    <g id="flat">
+      <path d="M64 211H121C149 211 148 259 183 259H249C284 259 285 211 313 211H370L424 137H367C339 137 338 185 303 185H237C202 185 203 137 175 137H118Z" fill="#FFD16C"/>
+      <path d="M86 200H127C159 200 156 248 191 248H255M335 200H368" stroke="#FFF1BF" fill="none"/>
+      <g id="block">
+        <rect x="197" y="176" width="65" height="65" rx="2" fill="#55B9F5"/>
+        <path d="M197 176L221 143H286L262 176Z" fill="#B2E7FD"/>
+        <path d="M262 176L286 143V208L262 241Z" fill="#1C62A4"/>
+        <path d="M208 200V187H238" fill="none" stroke="#B2E7FD"/>
+      </g>
+      <path d="M195 129L175 105M233 116V86M271 116L288 92" fill="none" stroke="#1C62A4" stroke-width="6"/>
+    </g>
+    <g id="folded">
+      <path d="M610 105H916V149H610Z" fill="#E6AB22"/>
+      <path d="M620 116H904" stroke="#FFF1BF"/>
+      <path d="M574 199L610 149H916L880 199Z" fill="#FFE59A"/>
+      <use xlink:href="#block" x="500" y="-51"/>
+      <path d="M574 155H880V199H574Z" fill="#FAC151"/>
+      <path d="M584 165H868" stroke="#FFF1BF"/>
+      <path d="M584 190H869" stroke="#E6AB22"/>
+      <path d="M697 160V164M697 172V176M697 184V188M762 160V164M762 172V176M762 184V188" fill="none" stroke-width="3"/>
+      <path d="M584 139V81M569 98L584 81L599 98M899 87V29M884 46L899 29L914 46" fill="none" stroke="#1C62A4" stroke-width="7"/>
+    </g>
+  </g>
+</svg>

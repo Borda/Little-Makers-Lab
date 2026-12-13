@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="100" viewBox="0 0 500 100">
+  <!-- End views at 6 units per centimetre. Dashed extensions mark the flat edges. -->
+  <g fill="none" stroke-linejoin="round">
+    <path d="M187 44H199M301 44H313M359 44H383M461 44H485" stroke="#153449" stroke-width="3" stroke-dasharray="5 3"/>
+    <path d="M15 44H141M199 32V44H301V32M383 20V44H461V20" stroke="#153449" stroke-width="9"/>
+    <path d="M15 44H141M199 32V44H301V32M383 20V44H461V20" stroke="#FAC151" stroke-width="5"/>
+    <g stroke="#066E69" stroke-width="4" stroke-linecap="round">
+      <path d="M174 40Q174 22 192 22M185 15L192 22L185 29M326 40Q326 22 308 22M315 15L308 22L315 29"/>
+      <path d="M350 39Q350 11 376 11M369 4L376 11L369 18M494 39Q494 11 468 11M475 4L468 11L475 18"/>
+    </g>
+  </g>
+  <g fill="#1C62A4">
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="78" y="88">0 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="250" y="88">2 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="422" y="88">4 cm</text>
+  </g>
+</svg>

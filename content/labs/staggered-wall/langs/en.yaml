@@ -1,0 +1,44 @@
+title: Staggered brickwork
+question: 🔮 Predict – Which wall will lose more top blocks?
+materials:
+  - item: 🧽 Firm packing foam
+    detail: 12 × 8 × 2 cm
+  - item: 📄 1 sheet of A4 paper
+tools:
+  - item: 📏 Ruler and pencil
+  - item: ✂️ Craft knife and mat for an adult
+steps:
+  - 🧑 Mark out 12 blocks, each 4 × 2 cm. An adult cuts them out and halves one.
+  - 🧱 Build 2 walls with 3 rows each. Put the halves in the second wall as shown.
+  - 📏 Mark a line 15 mm behind the bottom left block. Push it slowly from the front to the line.
+  - ✅ Count how many fall from the top row. Push the other wall the same way. Rebuild for 3 trials in all.
+rows: [Trial, Aligned joints, Offset joints]
+variants: [First, Second, Third]
+reason: An offset block rests on two below. Which supports it after the push?
+help: Cut the foam on a mat. Test away from the table edge. Stop pushing as soon as any block falls.
+challenges:
+  - Point to the joints in both walls.
+  - Did the same number of blocks fall each time?
+  - Predict what happens with half the push distance and try it.
+how: 🛠️ Build two walls
+why: 💡 Understand offset joints
+test: 🧪 Count the blocks that fall
+improve: 🚀 Improve the wall
+gap: How far to push the bottom left block
+construction:
+  - [
+      "Twelve blocks",
+      "🧑 On the 12 × 8 × 2 cm foam, draw four rows of three 4 × 2 cm pieces. An adult cuts them out on a mat and halves one to make two cubes with sides of 2 cm.",
+    ]
+  - [
+      "Bases on paper",
+      "Away from the table edge, lay two pairs of blocks on A4 paper, leaving 3 cm between pairs. Trace the back edge of each left block and draw another line 15 mm behind it.",
+    ]
+  - [
+      "Where do the halves go?",
+      "Stack two whole blocks on the first pair to match. Centre one whole block over the joint in the second pair. Fill the ends with halves. Do the ends line up?",
+    ]
+  - [
+      "Finish the walls",
+      "Top each wall with two whole blocks. Only the first has a continuous vertical joint. Find the bottom left block. You will push its front face away from you. Stop when a block falls.",
+    ]

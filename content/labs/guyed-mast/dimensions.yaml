@@ -1,0 +1,14 @@
+# Centimetres. Each anchor is an offset from the centre of the base card.
+base_side: 20
+base_thickness: 0.3
+straw_height: 12
+straw_radius: 0.32
+straw_wall: 0.04
+joint_from_top: 1
+anchors: [[0, 8], [-7, -4], [7, -4]]
+clay_radius: 1.15
+clay_height: 0.6
+dimple_depth: 0.22
+string_length: 16
+relaxed_tie: 3
+tie_extension: 0.3

@@ -1,0 +1,12 @@
+model: plumb-line
+views:
+  preview: { position: [-22, -85, 24], target: [1, 0, 7.6], scale: 31, size: [1440, 880] }
+  lab: { position: [-20, -90, 22], target: [1, 0, 7.6], scale: 38, size: [1440, 702] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 4 cm
+comparison: drawings/tilt.svg

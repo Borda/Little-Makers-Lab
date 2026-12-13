@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="125" viewBox="0 26 500 125">
+  <title>Three stop marks on the same line. The dashed line shows the closed door and the blue arrows mark the gaps.</title>
+  <!-- All three plans use the same scale: 9 units per centimetre. -->
+  <g fill="#218481" stroke="#153449" stroke-width="2">
+    <path d="M14 109H37V85H14ZM178 109H201V85H178ZM342 109H365V85H342Z"/>
+  </g>
+  <path d="M37 109H145M201 109H309M365 109H473" stroke="#153449" stroke-width="2.5" stroke-dasharray="5 4" fill="none"/>
+  <path d="M37 109V73H145M201 109V73H309M365 109V73H473" stroke="#82968C" stroke-width="2" fill="none"/>
+  <g fill="#5FA1CA" stroke="#153449" stroke-width="2">
+    <path d="M64 55H82V73H64ZM255 55H273V73H255ZM446 55H464V73H446Z"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M37 109L121 42M201 109L298 61M365 109L466 72" stroke="#153449" stroke-width="7"/>
+    <path d="M37 109L121 42M201 109L298 61M365 109L466 72" stroke="#E8914D" stroke-width="4"/>
+    <path d="M121 49V102M298 67V102M466 78V102" stroke="#1C62A4" stroke-width="2.5"/>
+  </g>
+  <path d="M121 48L116 56H126ZM121 104L116 96H126ZM298 66L293 74H303ZM298 104L293 96H303ZM466 77L461 85H471ZM466 104L461 96H471Z" fill="#1C62A4"/>
+  <path d="M82 106V116M273 106V116M464 106V116" stroke="#153449" stroke-width="2"/>
+  <g fill="#153449">
+    <text x="82" y="144" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">5 cm</text>
+    <text x="246" y="144" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">8 cm</text>
+    <text x="410" y="144" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">11 cm</text>
+  </g>
+</svg>

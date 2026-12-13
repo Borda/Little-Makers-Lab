@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="444" viewBox="0 0 1000 444">
+  <rect width="1000" height="444" rx="28" fill="#F0F5F9"/>
+  <g stroke="#153449" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g id="paper-columns">
+      <path d="M54 190H105V312Q80 330 54 312Z" fill="#EF7953"/>
+      <path d="M141 190H192V312Q166 330 141 312Z" fill="#FAC151"/>
+      <path d="M68 203V302M155 203V302" stroke="#FFF1D8"/>
+      <path d="M30 166H213V190H30Z" fill="#EDC089"/>
+      <path d="M83 166V94H155V166Z" fill="#55B9F5"/>
+      <path d="M83 94L103 79H175L155 94Z" fill="#B2E7FD"/>
+      <path d="M155 94L175 79V151L155 166Z" fill="#1C62A4"/>
+    </g>
+    <g id="block-arch">
+      <path d="M772 325V218H826V325ZM914 325V218H968V325Z" fill="#55D6C1"/>
+      <path d="M772 218A98 98 0 0 1 968 218H914A44 44 0 0 0 826 218Z" fill="#FAC151"/>
+      <path d="M772 218A98 98 0 0 1 801 149L839 187A44 44 0 0 0 826 218ZM968 218A98 98 0 0 0 939 149L901 187A44 44 0 0 1 914 218Z" fill="#EF7953"/>
+      <path d="M839 125Q870 115 901 125L884 176Q870 171 856 176Z" fill="#55B9F5"/>
+      <path d="M772 271H826M914 271H968"/>
+    </g>
+  </g>
+</svg>

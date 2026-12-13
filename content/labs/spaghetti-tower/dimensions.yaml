@@ -1,0 +1,9 @@
+# Centimetres. Each spacing is measured between the centres of two feet.
+spacings: [10, 20, 30]
+challenge_spacing: 15
+strand_length: 25
+strand_radius: 0.1
+clay_radius: 1
+# Flatten the bottoms of the feet. Keep three tips separate inside the top ball.
+flat_depth: 0.12
+tip_offset: 0.2

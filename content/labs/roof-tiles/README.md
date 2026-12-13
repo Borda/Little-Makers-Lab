@@ -1,0 +1,28 @@
+# 🏠 Tiled roof
+
+Which way should roof tiles overlap to keep the paper underneath dry? This card for ages 7–12 tests the direction of a joint. The [paper bridge](../paper-bridge/) tests load capacity. Here the strips stay the same shape and the child looks for a wet patch.
+
+## 💧 Family trial
+
+Use a rimmed tray on a stable indoor table. Prepare two smooth, unbroken 12 × 8 cm foil strips and six dry 6 × 6 cm paper towel squares. Ask an adult to steady the tray and hold the sides of the tiles clear of the water path. Follow the [family water guidance](../../guide/langs/en.md) and [HSE advice on spills](https://www.hse.gov.uk/cleaning/topics/slips.htm). Stop and dry spills immediately.
+
+1. Prop up the same short end of the tray with a 6 cm block. Set the 12 cm edges across the slope. Centre the joint over one paper square. Predict which arrangement will keep it dry.
+2. In each of three rounds, try the uphill tile over the downhill one (A) and underneath it (B). Keep a 2 cm overlap, the same slope and the same dropper. A slowly tipped teaspoon is an alternative if it delivers separate drops. Use one tool throughout.
+3. Place ten drops at the centreline, 3 cm downhill from the top of the roof. After ten seconds lift the foil without spilling onto the paper. Record wet or dry. Wipe both faces of the foil and the tray and replace the paper for every test.
+4. Count dry squares for each arrangement. If the drops miss the joint, the tiles slip or water enters from the sides, reset and repeat with fresh paper. Identical results are possible. For the optional 3 cm overlap, centre the new joint and repeat with additional water and paper.
+
+The [Building America Solution Center](https://basc.pnnl.gov/resource-guides/metal-roofs) explains how overlapping an upper panel over the lower panel directs water out. The foil, paper indicator, dimensions, drop count and timing are our own tabletop design. Creases, surface wetting and drop size may affect the result.
+
+## 📐 Geometry
+
+The [model](scripts/roof_tiles.py) uses [centimetres](dimensions.yaml). Running `make model roof-tiles` passed the tray and block contact checks with a 6 cm support. Both layer orders passed at 2 cm and 3 cm overlaps. The two 12 × 8 cm tiles clear the rim on the 22 × 15 cm tray. The joint lies within the 6 × 6 cm paper. The drop site is 3 cm above the start of the overlap for the main trial and 2 cm above it for the challenge.
+
+The saved scene shows A at 2 cm. Foil thickness and shading aid visibility. The model checks flat layers at the joint and ignores sag elsewhere. Blue drops mark the target. Water flow, physical assembly, print and child trials remain unverified.
+
+## 🧰 Planning estimates
+
+Allow 25 minutes, about CZK 5–15 for foil, paper and water, and no new tools if a tray, block or box, ruler and dropper or spoon are available to share. These are estimates for household reuse. No purchases or timed trials have been recorded.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Tiled roof* with Czech and English instructions, printable illustrations and a 3D assembly model.

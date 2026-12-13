@@ -1,0 +1,12 @@
+model: earthquake-table
+views:
+  preview: { position: [31, -42, 34], target: [0, 0, 8], scale: 53, size: [1440, 880] }
+  lab: { position: [31, -42, 30], target: [0, 0, 8], scale: 60, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 9 / 18 cm
+comparison: drawings/stroke.svg

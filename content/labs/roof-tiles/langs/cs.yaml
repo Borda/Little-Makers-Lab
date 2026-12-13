@@ -1,0 +1,51 @@
+title: Střecha z tašek
+question: 🔮 Odhadni – U kterého spoje zůstane papír suchý?
+materials:
+  - item: 🩶 2 pruhy alobalu
+    detail: 12 × 8 cm
+  - item: 📄 6 kousků papírové utěrky
+    detail: 6 × 6 cm
+  - item: 💧 60 kapek vody
+tools:
+  - item: 🍽️ Tác s okrajem
+    detail: asi 22 × 15 cm
+  - item: 🧱 Kostka vysoká 6 cm
+    alternative: pevná krabička
+  - item: 🧴 Plastové kapátko
+    alternative: lžička po kapkách
+  - item: 📏 Pravítko
+steps:
+  - Na stole podlož kratší stranu tácu kostkou. Doprostřed dej suchý papír.
+  - Přes papír dej tašky z alobalu. Horní polož 2 cm přes dolní (A) nebo pod ni (B).
+  - 🧑 Dospělý přidrží tašky. Kápni 10 kapek na střed 3 cm od horního okraje střechy.
+  - ⏳ Po 10 s tašky zvedni. Je papír suchý, nebo mokrý? Zapiš to. Vše osuš a vyměň papír. V každém kole zkus A i B.
+rows: [Kolo, Spoj A, Spoj B]
+variants: ["1.", "2.", "3."]
+reason: Vyšel ti tip? Když horní taška kryje dolní, voda po ní steče dál. Opačně může vtéct do spáry.
+help: S vodou určitě pomozte. Přidržte tác i tašky. Při rozlití zastavte pokus a vodu hned utřete.
+challenges:
+  - Ukaž prstem, kudy kapky stékaly.
+  - Kolikrát bylo pod A a B sucho?
+  - Pomůže přesah 3 cm? Zkus to.
+how: 🛠️ Postav střechu
+why: 💡 Pochop cestu vody
+test: 🧪 Vyzkoušej oba spoje
+improve: 🚀 Vylepši střechu
+gap: Přesah tašek
+construction:
+  - [
+      "Zvedni kraj tácu",
+      "Na stole zasuň kostku vysokou 6 cm pod střed jedné kratší strany tácu. Druhý konec nech na stole. Zkus, jestli se tác nekýve.",
+    ]
+  - [
+      "Polož suchý papír",
+      "Doprostřed tácu polož suchý čtvereček utěrky 6 × 6 cm. Uhlaď ho a podívej se, jestli jsou jeho strany rovnoběžné s okraji tácu.",
+    ]
+  - [
+      "Přikryj dolní část",
+      "Polož první tašku napříč svahem. Delší strana měří 12 cm. Horní hranu posuň 1 cm nad střed papíru. Nahoře z papíru ještě vykukuje proužek široký 2 cm.",
+    ]
+  - [
+      "Vyměň pořadí tašek",
+      "🧑 Dospělý drží tác i tašky. Horní tašku polož 2 cm přes dolní (A). Pro spoj B ji zasuň stejně daleko pod dolní. Papír musí být celý schovaný.",
+    ]

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="107" viewBox="0 0 540 107" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Front views at five units per centimetre. Each book overlaps the base by ten units. -->
+  <path stroke="#99C4C4" stroke-width="2.5" d="M8 100H150M166 100H356M373 100H533"/>
+  <g fill="#066E69" stroke="#153449" stroke-width="2">
+    <path d="M166 89H231V99H166Z M466 89H531V99H466Z"/>
+    <path d="M169 94H227M470 94H528" stroke="#FFFAEF" stroke-width="4"/>
+  </g>
+  <g stroke="#153449" stroke-width="2.2" fill="#EABA79">
+    <g>
+      <rect x="16" y="24" width="100" height="75"/>
+      <path d="M56 99V69H76V99M31 38H49V56H31ZM83 38H101V56H83Z" fill="none"/>
+      <path d="M36 22H136" stroke="#066E69" stroke-width="5"/>
+    </g>
+    <g transform="rotate(6.38 320 99)">
+      <rect x="220" y="24" width="100" height="75"/>
+      <path d="M260 99V69H280V99M235 38H253V56H235ZM287 38H305V56H287Z" fill="none"/>
+      <path d="M240 22H340" stroke="#066E69" stroke-width="5"/>
+    </g>
+    <g transform="rotate(-6.38 377 99)">
+      <rect x="377" y="24" width="100" height="75"/>
+      <path d="M417 99V69H437V99M392 38H410V56H392ZM444 38H462V56H444Z" fill="none"/>
+      <path d="M397 22H497" stroke="#066E69" stroke-width="5"/>
+    </g>
+    <path stroke-width="2.8" d="M136 22V79M348.2 24.7V81.7M487.9 9.1V66.1"/>
+    <g fill="#DF4F38">
+      <circle cx="136" cy="79" r="5"/>
+      <circle cx="348.2" cy="81.7" r="5"/>
+      <circle cx="487.9" cy="66.1" r="5"/>
+    </g>
+  </g>
+  <path stroke="#1C62A4" stroke-width="4" d="M119 34H133M119 69H133M330 36H345M326 71H345M471 20H485M475 56H485"/>
+</svg>

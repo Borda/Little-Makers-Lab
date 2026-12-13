@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="780" height="300" viewBox="0 0 780 300">
+  <!-- The front elevations share a scale of 8 units per centimetre. The right inset enlarges the contact. -->
+  <defs>
+    <g id="book" fill="none" stroke="#153449" stroke-width="2.5" stroke-linejoin="round">
+      <rect x="3" y="4" width="75" height="24" rx="3" fill="#FFF5DF"/>
+      <path d="M8 11H69M12 17H74M10 23H63" stroke="#C9AB77" stroke-width="2"/>
+      <path d="M80 0H7Q0 0 0 7V25Q0 32 7 32H80V28H8Q5 28 5 24V8Q5 4 8 4H80Z" fill="#298E88"/>
+    </g>
+    <g id="bridge">
+      <use xlink:href="#book" x="46" y="144"/>
+      <use xlink:href="#book" x="246" y="144"/>
+      <rect x="174" y="120" width="24" height="24" rx="2" fill="#61B5ED" stroke="#153449" stroke-width="2.5"/>
+      <path d="M178 125H194" stroke="#BCE6FF" stroke-width="2" stroke-linecap="round"/>
+      <path d="M67.2 128H304.8V144H67.2Z" fill="#FFDA55" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M72 132H300" stroke="#FFF0A8" stroke-width="2"/>
+      <path d="M174 131V134M174 137V140M198 131V134M198 137V140" stroke="#153449" stroke-width="1.5"/>
+    </g>
+    <g id="ruler" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linejoin="round">
+      <path d="M156 120H173" stroke-dasharray="3 3"/>
+      <rect x="140" y="112" width="16" height="64" rx="2" fill="#FFFFFF"/>
+      <path d="M146 120H156M150 128H156M146 136H156M150 144H156M146 152H156M150 160H156M146 168H156"/>
+      <circle cx="155" cy="120" r="3" fill="#1C62A4"/>
+    </g>
+    <g id="stack" stroke="#153449" stroke-width="2.5" stroke-linejoin="round">
+      <rect width="40" height="32" rx="1" fill="#E7BB82"/>
+      <path d="M0 8H40M0 16H40M0 24H40"/>
+      <rect x="10" y="1" width="8" height="30" fill="#FFF0A8" stroke="none"/>
+    </g>
+  </defs>
+  <rect x="2" y="2" width="378" height="296" rx="13" fill="#F2F9FC"/>
+  <rect x="400" y="2" width="378" height="296" rx="13" fill="#F2FAF7"/>
+  <g stroke="#1C62A4" stroke-width="2">
+    <circle cx="38" cy="41" r="21" fill="#FFFFFF"/>
+    <circle cx="436" cy="41" r="21" fill="#FFFFFF"/>
+  </g>
+  <text x="38" y="50" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold">A</text>
+  <text x="436" y="50" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold">B</text>
+  <path d="M28 178H344M426 178H742" stroke="#153449" stroke-width="2" stroke-linecap="round"/>
+  <use xlink:href="#bridge"/>
+  <g fill="none" stroke="#1C62A4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M126 184V240M246 184V240" stroke-width="1.5"/>
+    <path d="M131 226H241M140 218L131 226L140 234M232 218L241 226L232 234" stroke-width="3"/>
+  </g>
+  <text x="186" y="268" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">15 cm</text>
+  <use xlink:href="#ruler"/>
+  <g transform="translate(398 0)">
+    <use xlink:href="#bridge" opacity="0.57"/>
+    <use xlink:href="#ruler"/>
+    <use xlink:href="#stack" x="166" y="144"/>
+    <path d="M159 170L129 224M213 170L243 224" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <circle cx="186" cy="156" r="30" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+    <circle cx="186" cy="156" r="30" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <rect x="124" y="222" width="124" height="62" rx="9" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2.5"/>
+    <use xlink:href="#stack" transform="translate(151 235) scale(1.75 1.28)"/>
+    <!-- Short breaks mark that the paper continues past the enlarged contact. -->
+    <path d="M135 227H237Q232 231 237 235H135Q140 231 135 227Z" fill="#FFDA55" stroke="#153449" stroke-width="2"/>
+    <path d="M136 276H236" stroke="#153449" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

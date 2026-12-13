@@ -1,0 +1,44 @@
+title: Střecha jako stan
+question: 🔮 Odhadni – Vyjede míček z důlku, když snížíš jeden roh střechy?
+materials:
+  - item: 🧵 Pružná látka z trička 22 × 22 cm
+  - item: 🧻 4 ruličky od toaletního papíru (10 cm) a 🟨 páska
+tools:
+  - item: ⚽ Pěnový míček
+    detail: průměr 5 cm
+  - item: 📏 Pravítko a ✏️ tužka
+steps:
+  - 📏 Přilep ruličky nastojato na stůl. Vyznač vnitřní úchyty do čtverce 18 × 18 cm.
+  - 🧑 Přilep rohy nahoře. Nech mělký důlek a tipni, kam míček dojede.
+  - Polož míček do středu bez strčení. ⏳ Po 5 s zapiš, kam dojel.
+  - ✅ Míček sundej. Sniž stejný roh po ruličce vždy o 3 cm a zopakuj měření.
+rows: [Snížení rohu, Můj tip, Kde je míček]
+variants: [0 cm, 3 cm, 6 cm]
+reason: Nižší roh může vytvořit svah z důlku až k okraji.
+help: Pomozte přilepit látku. Při posunu ruličky zastavte.
+challenges:
+  - Ukaž roh, který byl dole.
+  - Předveď únik míčku. O kolik klesl roh, když míček vyjel?
+  - Zkus i snížení o 4 cm. Co čekáš?
+how: 🛠️ Napni střechu
+why: 💡 Najdi cestu z kopce
+test: 🧪 Sleduj míček
+improve: 🚀 Vylepši sklon
+gap: Rozteč úchytů
+construction:
+  - [
+      "Postav čtyři sloupky",
+      "Na rovný stůl postav čtyři stejně vysoké ruličky. Nachystej ke každé dva kousky pásky. Zatím je nech volné, ať můžeš sloupky posouvat.",
+    ]
+  - [
+      "Vyměř čtverec",
+      "Na horním okraji každé ruličky udělej tečku směrem ke středu střechy. Mezi sousedními tečkami nech 18 cm. Pásku ohni ze stěny ruličky na stůl a přitlač.",
+    ]
+  - [
+      "Přichyť rohy",
+      "🧑 S dospělým přilož rohy látky 22 × 22 cm k tečkám. Páskou přichyť k ruličkám nejdřív dva protější rohy, pak zbylé dva. Uprostřed nech mělký důlek.",
+    ]
+  - [
+      "Připrav nižší úchyty",
+      "Na jedné ruličce udělej značky 3 a 6 cm pod tečkou. Nejdřív nech roh nahoře. Zkus, zda míček v důlku zůstane nad stolem. Pokud se rulička pohne, zastav.",
+    ]

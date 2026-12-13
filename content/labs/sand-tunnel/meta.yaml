@@ -1,0 +1,12 @@
+model: sand-tunnel
+views:
+  preview: { position: [39, -27, 16], target: [-3, 0, 1.8], lens: 71, size: [1440, 880] }
+  lab: { position: [46, -22, 16], target: [-3, 0, 1.9], lens: 77, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 cm
+comparison: drawings/entrance.svg

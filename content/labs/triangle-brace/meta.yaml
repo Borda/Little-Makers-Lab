@@ -1,0 +1,12 @@
+model: triangle-brace
+views:
+  preview: { position: [10, -21, 21], target: [0, 0, 1.6], scale: 12.5, size: [1440, 920] }
+  lab: { position: [10, -21, 16], target: [0, 0, 1.6], scale: 15.6, size: [1440, 660] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 cm
+comparison: drawings/diagonals.svg

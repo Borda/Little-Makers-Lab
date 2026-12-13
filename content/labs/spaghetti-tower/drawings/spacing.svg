@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="162" viewBox="0 0 500 162">
+  <!-- Top views. Each patch marks the triangle between the three clay feet. -->
+  <g fill="#C4E4DF">
+    <path d="M62 110L81 77.1L100 110Z"/>
+    <path d="M212 110L250 44.2L288 110Z"/>
+    <path d="M362 110L419 11.3L476 110Z"/>
+  </g>
+  <g fill="#38C2B2" stroke="#153449" stroke-width="2.5">
+    <circle cx="62" cy="110" r="8"/><circle cx="81" cy="77.1" r="8"/><circle cx="100" cy="110" r="8"/>
+    <circle cx="212" cy="110" r="8"/><circle cx="250" cy="44.2" r="8"/><circle cx="288" cy="110" r="8"/>
+    <circle cx="362" cy="110" r="8"/><circle cx="419" cy="11.3" r="8"/><circle cx="476" cy="110" r="8"/>
+  </g>
+  <g fill="#1C62A4">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="36" y="154">10 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="205" y="154">20 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="374" y="154">30 cm</text>
+  </g>
+</svg>

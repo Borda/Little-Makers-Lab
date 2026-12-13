@@ -1,0 +1,12 @@
+model: door-stop
+views:
+  preview: { position: [14, 43, 26], target: [5.0, 3.4, 2.8], scale: 28, size: [1440, 880] }
+  lab: { position: [14, 43, 26], target: [5.0, 3.4, 2.8], scale: 28, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/positions.svg

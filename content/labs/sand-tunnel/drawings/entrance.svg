@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="104" viewBox="0 0 500 104">
+  <!-- Side view. The dashed edges show the tube inside the sand before the pull. -->
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M8 96H484" fill="none" stroke="#207D9F" stroke-width="6"/>
+    <path d="M101 32H251V93H101Z" fill="#CF9158"/>
+    <path d="M131 17H221V93H131Z" fill="#F3C472"/>
+    <path d="M131 32H221" fill="none" stroke-dasharray="6 5"/>
+    <path d="M331 32H481V93H331Z" fill="#CF9158"/>
+    <path d="M107 41H125M227 41H245M337 41H475" stroke="#F5CD97"/>
+    <path d="M106 83H126M226 83H246M336 83H476" stroke="#9D5A36" stroke-width="7"/>
+    <path d="M264 63H317M302 49L317 63 302 77" stroke="#066E69" stroke-linecap="round" stroke-width="7" fill="none"/>
+    <path d="M101 28V8M131 13H101M131 14V8M116 13H58V27" stroke="#1C62A4" stroke-width="3" fill="none"/>
+  </g>
+  <text x="5" y="65" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#1C62A4">2 cm</text>
+</svg>

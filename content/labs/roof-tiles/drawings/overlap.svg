@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="114" viewBox="0 0 500 114">
+  <!-- Whole side profiles. Exaggerate layer thickness to make the two edges legible. -->
+  <g stroke="#153449" stroke-width="4" stroke-linejoin="round">
+    <g transform="translate(36 36) rotate(17)">
+      <rect x="60" y="22" width="90" height="10" fill="#FFF2CC"/>
+      <rect x="90" y="10" width="120" height="12" fill="#819DB2"/>
+      <rect x="0" y="-2" width="120" height="12" fill="#ECF4F7"/>
+      <path d="M38 -21H97L85 -31M97 -21L85 -11" stroke="#1C62A4" stroke-width="6" fill="none"/>
+    </g>
+    <g transform="translate(288 36) rotate(17)">
+      <rect x="60" y="22" width="90" height="10" fill="#FFF2CC"/>
+      <rect x="0" y="10" width="120" height="12" fill="#ECF4F7"/>
+      <rect x="90" y="-2" width="120" height="12" fill="#819DB2"/>
+      <path d="M38 -9H78L66 -19M78 -9L66 1" stroke="#1C62A4" stroke-width="6" fill="none"/>
+    </g>
+    <path d="M69 4Q45 41 69 41Q93 41 69 4ZM321 16Q297 53 321 53Q345 53 321 16Z" fill="#56C7F3" stroke="#1C62A4"/>
+  </g>
+  <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34" fill="#153449" x="4" y="48">A</text>
+  <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34" fill="#153449" x="256" y="48">B</text>
+</svg>

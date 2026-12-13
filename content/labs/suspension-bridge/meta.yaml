@@ -1,0 +1,12 @@
+model: suspension-bridge
+views:
+  preview: { position: [-31, -71, 38], target: [0, 0, 4], lens: 55, size: [1440, 880] }
+  lab: { position: [-29, -76, 35], target: [0, 0, 4], lens: 57, size: [1440, 760] }
+minutes: 35
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/sag.svg

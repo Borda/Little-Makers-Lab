@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336">
+  <title>Cardboard door taped to a box. A cube stops the swing at the marked corner and a figure waits by the gap.</title>
+  <rect x="4" y="12" width="632" height="310" rx="26" fill="#E8E1D2" data-map="hide"/>
+  <path d="M37 181L502 127 622 245 154 301Z" fill="#F6EDD9" stroke="#C9B89A" stroke-width="2" data-map="hide"/>
+  <!-- The dashed line traces the closed door. The solid line is parallel to it, 4 cm away. -->
+  <path d="M250 130L550 178" stroke="#1C62A4" stroke-width="3" stroke-dasharray="8 6" fill="none"/>
+  <path d="M250 130L198 182 498 230M318 192L311 201M398 205L391 214M475 217L468 226" stroke="#153449" stroke-width="2.5" fill="none"/>
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M125 110L250 130 195 185 70 165Z" fill="#196768"/>
+    <path d="M70 63L195 83 195 185 70 165Z" fill="#166163"/>
+    <path d="M195 83L250 28 250 130 195 185Z" fill="#115050"/>
+    <path d="M70 63L125 8 250 28 195 83Z" fill="#24918C"/>
+    <path d="M250 18L448 131 448 243 250 130Z" fill="#DE713A"/>
+    <path d="M250 18L255 16 453 129 448 131Z" fill="#F2B583"/>
+    <path d="M448 131L453 129 453 241 448 243Z" fill="#A64A29"/>
+  </g>
+  <path d="M238 55L250 44 263 51V122L250 115 238 127Z" fill="#F1C15D" stroke="#805D31" stroke-width="2"/>
+  <!-- Corner closest to the moving door sits on the marked track. -->
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M372 165L422 173 396 199 346 191Z" fill="#4B95C4"/>
+    <path d="M346 191L396 199V231L346 223Z" fill="#2C6F9F"/>
+    <path d="M396 199L422 173V205L396 231Z" fill="#244F79"/>
+  </g>
+  <circle cx="422" cy="205" r="6" fill="#F1C15D" stroke="#153449" stroke-width="2"/>
+  <path d="M453 241L523 171" stroke="#1C62A4" stroke-width="4" fill="none"/>
+  <path d="M453 241L458 225 469 236ZM523 171L507 176 518 187Z" fill="#1C62A4"/>
+  <path d="M523 171L534 173 527 181" fill="none" stroke="#1C62A4" stroke-width="2"/>
+  <g stroke="#153449" stroke-width="3">
+    <ellipse cx="574" cy="240" rx="34" ry="17" fill="#4083AD"/>
+    <rect x="561" y="190" width="26" height="47" rx="10" fill="#EFBD52"/>
+    <circle cx="574" cy="181" r="16" fill="#FFD378"/>
+  </g>
+  <path d="M239 152L194 197M233 156L198 191" stroke="#1C62A4" stroke-width="3" fill="none"/>
+  <text x="179" y="224" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">4 cm</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="canyon">
+      <circle cx="756" cy="74" r="44" fill="#FFD16C"/>
+      <path d="M66 74Q71 55 95 59C97 22 161 17 166 53Q205 46 209 74ZM807 94Q810 76 833 79C837 44 888 46 894 73Q926 70 928 94Z" fill="#FFFFFF"/>
+      <path d="M22 182L131 109H204L261 47H323L381 128L421 138L508 88L594 149L655 124L709 91H763L838 146L925 123L978 162V311H22Z" fill="#ACCBD8"/>
+      <path d="M24 208L115 122H208L272 87H336L378 168L437 186L475 265H543L594 193L643 184L690 135L778 131L835 99H885L968 199V311H24Z" fill="#EDB08A"/>
+      <path d="M33 251L250 127L345 150L383 236L416 240L458 313H559L613 224L665 218L755 132L964 206V327H33Z" fill="#CD8064"/>
+      <path d="M26 303L346 271L437 296L538 280L667 292L841 253L976 307V334H26Z" fill="#F8DDAF"/>
+      <path d="M454 267Q571 269 509 287Q443 305 625 334H371Q353 307 473 284Q504 276 454 267Z" fill="#58B8D7"/>
+      <path d="M422 320Q426 315 451 311M507 317L543 324" stroke="#FFFFFF" stroke-width="5" fill="none"/>
+      <path d="M599 59Q612 58 621 72Q626 56 643 54M656 35Q664 34 672 44Q677 32 687 31" fill="none" stroke="#456D82" stroke-width="5"/>
+    </g>
+    <g stroke="#153449" stroke-width="6">
+      <g id="book">
+        <path d="M68 184L146 124H384L306 184Z" fill="#55D6C1"/>
+        <path d="M306 184L384 124V241L306 301Z" fill="#218B87"/>
+        <path d="M306 198L378 143V230L306 287Z" fill="#E8C597"/>
+        <rect x="69" y="194" width="237" height="95" rx="3" fill="#FFFAEF"/>
+        <path d="M103 220H230M181 242H210M258 242H301M113 261H210M312 266L365 224M322 209L372 170" fill="none" stroke="#D3AC78" stroke-width="4"/>
+        <path d="M306 184H73Q57 184 57 202V283Q57 301 73 301H306V287H85Q76 287 76 277V208Q76 198 85 198H306Z" fill="#298E88"/>
+        <path d="M100 175L151 135" stroke="#ADFAE8" stroke-width="6"/>
+      </g>
+      <use xlink:href="#book" x="583"/>
+      <path d="M214 232H253V315L233 301L214 315Z" fill="#EF7953"/>
+      <g id="sheet">
+        <path d="M142 180H306C351 180 373 247 421 247H509C531 247 617 180 647 180H811L863 140H699C669 140 583 207 561 207H473C425 207 403 140 358 140H194Z" fill="#FFD16C"/>
+        <path d="M178 169H317C364 169 390 236 434 236H519M674 169H808" fill="none" stroke="#FFF1BF" stroke-width="7"/>
+      </g>
+      <g id="block">
+        <path d="M445 226L485 195H569L529 226Z" fill="#C68E22" stroke="none"/>
+        <rect x="442" y="142" width="84" height="87" rx="3" fill="#55B9F5"/>
+        <path d="M442 142L478 114H562L526 142Z" fill="#B2E7FD"/>
+        <path d="M526 142L562 114V201L526 229Z" fill="#1C62A4"/>
+        <path d="M455 176V155H492" fill="none" stroke="#B2E7FD"/>
+        <path d="M463 107L447 87M504 94L506 68M545 94L560 74" stroke="#BC3B25"/>
+      </g>
+    </g>
+  </g>
+</svg>

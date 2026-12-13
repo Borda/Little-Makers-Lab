@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330">
+  <!-- Oblique view of the folded 6 cm square. The far left corner closes the strip. -->
+  <g stroke="#153449" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M170 144 290 12 540 73 420 205Z" fill="#FFF5DF"/>
+    <path d="M290 12 540 73V189L290 128Z" fill="#277E7B"/>
+    <path d="M170 144 290 12V128L170 260Z" fill="#299693"/>
+    <path d="M170 144 420 205V321L170 260Z" fill="#72D4C8"/>
+    <path d="M420 205 540 73V189L420 321Z" fill="#46B4AB"/>
+    <g fill="#FFDA55">
+      <path d="M170 144 184 128 510 66 540 73 526 89 200 151Z"/>
+      <path d="M290 12 320 19 434 189 420 205 390 198 276 28Z"/>
+      <path d="M170 144 200 151V219L170 212Z"/>
+      <path d="M390 198 420 205V273L390 266Z"/>
+    </g>
+    <path d="M420 205 434 189V257L420 273ZM526 89 540 73V141L526 157Z" fill="#F2B239"/>
+    <path d="M296 24 407 190M209 131 315 111M386 97 501 76" stroke="#FFF1AE" stroke-width="6"/>
+  </g>
+  <g fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M159 144H113M159 260H113M132 149V255M124 164 132 149 140 164M124 240 132 255 140 240"/>
+    <path d="M551 189H595M431 321H475M580 194 470 316M563 200 580 194 576 211M474 299 470 316 487 310"/>
+  </g>
+  <text x="12" y="214" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold" fill="#1C62A4">3 cm</text>
+  <text x="565" y="273" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold" fill="#1C62A4">6 cm</text>
+</svg>

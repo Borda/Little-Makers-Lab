@@ -1,0 +1,48 @@
+title: Výztuhy z trojúhelníků
+question: 🔮 Odhadni – Na kterou stranu se rám pohne, když spojíš dva protější rohy?
+materials:
+  - item: 📦 Tenký karton
+    detail: 24 × 3 cm
+    alternative: z krabice
+  - item: 🟨 Papírová páska
+    detail: 27 × 1 cm
+tools:
+  - item: 📏 Pravítko
+    detail: 30 cm
+  - item: ✏️ Tužka
+  - item: ✂️ Nůžky s kulatou špičkou
+steps:
+  - 🧑 Vystřihni proužek kartonu 24 × 3 cm. Od jednoho konce vyznač 6, 12 a 18 cm.
+  - ↪️ V každé značce přehni proužek přes pravítko. Postav ho na stůl jako čtverec. Dole v rohu spoj konce 3 cm pásky.
+  - Přidrž přední stěnu. Jde zadní stěna jemně posunout doleva? A doprava? Začni vždy čtvercem. Zapiš ano či ne pro každý směr.
+  - 🟨 Na čtverci napni 12 cm pásky z levého předního rohu k pravému zadnímu. Konce přitiskni zvenku. Zopakuj test. Na čtverec přidej 12 cm do kříže a test opakuj.
+rows: [Výztuhy, Doleva, Doprava]
+variants: [Žádná, Jedna, Kříž]
+reason: Páska tvoří stranu dvou trojúhelníků. Brání rohům vzdálit se. Když se přiblíží, povolí.
+help: Dohlédněte na stříhání. Když se karton začne bortit, pokus zastavte.
+challenges:
+  - Ukaž, kdy se páska zvlní.
+  - Kam se rám hýbe s jednou páskou?
+  - Zkus jen druhou pásku. Co čekáš?
+how: 🛠️ Postav rám
+why: 💡 Pochop výztuhu
+test: 🧪 Vyzkoušej pohyb
+improve: 🚀 Vylepši rám
+gap: Strana čtverce
+construction:
+  - [
+      "Čtyři stěny",
+      "🧑 Pod dohledem dospělého vystřihni karton 24 × 3 cm. Od stejného konce odměř 6, 12 a 18 cm. Přes každou značku narýsuj čáru napříč proužkem.",
+    ]
+  - [
+      "Tři ohyby",
+      "Přilož pravítko podél první čáry a přehni přes něj karton do pravého úhlu. Stejně ohni další dvě čáry na stejnou stranu. Postav rám a přibliž k sobě volné konce.",
+    ]
+  - [
+      "Spoj roh",
+      "Otoč spoj k sobě. Konce přilož hranami k sobě. Dole zvenku oblep roh 3 cm pásky, půlku na každou stěnu. Vrať spoj vlevo dozadu. Nejdřív zkus rám bez výztuh.",
+    ]
+  - [
+      "Napni pásku",
+      "Srovnej čtverec. Napni 12 cm pásky zleva zepředu doprava dozadu. Oba konce zahni dolů a přitiskni zvenku. Po testu rám srovnej a stejně přidej 12 cm do kříže.",
+    ]

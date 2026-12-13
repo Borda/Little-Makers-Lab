@@ -1,0 +1,12 @@
+model: sand-foundation
+views:
+  preview: { position: [12, -45, 18], target: [0, 0, 8], scale: 38, size: [1440, 880] }
+  lab: { position: [11, -45, 16], target: [0, 0, 8], scale: 48, size: [1440, 654] }
+minutes: 25
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 4 cm
+comparison: drawings/bases.svg

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="200" viewBox="-20 0 410 200" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Front elevation at ten units per centimetre, with the left panel receding. -->
+  <path fill="#E3F0FF" d="M17 169L245 169L300 187L55 187Z"/>
+  <g stroke="#153449" stroke-width="1.8">
+    <path d="M34 14H234L254 28H54Z" fill="#F8D997"/>
+    <path d="M34 14L54 28V178L34 164Z" fill="#C68B51"/>
+    <path d="M54 28H254V178H54Z" fill="#EABA79"/>
+    <path d="M134 178V118H174V178M163 150H168" stroke-width="2.2" fill="none"/>
+    <g fill="#F1CB8C">
+      <rect x="77" y="54" width="38" height="38"/>
+      <rect x="135" y="54" width="38" height="38"/>
+      <rect x="193" y="54" width="38" height="38"/>
+      <rect x="77" y="119" width="38" height="38"/>
+      <rect x="193" y="119" width="38" height="38"/>
+    </g>
+    <path d="M96 54V92M77 73H115M154 54V92M135 73H173M212 54V92M193 73H231M96 119V157M77 138H115M212 119V157M193 138H231" fill="none"/>
+    <rect x="90" y="19" width="201" height="6" rx="2" fill="#1CABA0"/>
+    <ellipse cx="91" cy="22" rx="1.5" ry="3" fill="#066E69"/>
+    <path fill="#FFD16C" stroke-width="1.2" d="M100 18H116L120 27H104ZM220 18H236L240 27H224Z"/>
+    <path stroke-width="2.8" fill="none" d="M288 18Q286 22 289 25L290 135M291 18V24"/>
+    <circle cx="290" cy="135" r="10" fill="#DF4F38"/>
+    <path d="M284 133Q285 130 289 129" fill="none" stroke="#FFA077" stroke-width="2.4"/>
+  </g>
+  <g stroke="#1C62A4" stroke-width="1.5" fill="none">
+    <path d="M272 44L296 12H308M254 34V51M254 44H290M260 41L254 44L260 47M284 41L290 44L284 47"/>
+    <path d="M300 25H313M304 25V135M301 31L304 25L307 31M301 129L304 135L307 129M300 135H313"/>
+  </g>
+  <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" fill="#1C62A4" x="312" y="19">4 cm</text>
+  <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" fill="#1C62A4" x="311" y="86">11 cm</text>
+</svg>
