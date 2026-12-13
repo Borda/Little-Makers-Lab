@@ -1,0 +1,30 @@
+# 🧶 Cardboard loom
+
+What changes when the weft misses one dip? In this 30-minute estimate for ages 7–12, count the longest run of blue strands crossed on top by a single orange strand. A change to one crossing can join separate visible stretches. The hook-and-loop card in this chapter explores a different mechanism, the grip of paired surfaces.
+
+## 🧪 Family trial
+
+Use an indoor table. An adult cuts the cardboard, yarn and tape. Keep the short strands loose while handling them and put away offcuts. Stop if the tape lifts. Secure it before continuing.
+
+1. Position the seven blue warp strands 2 cm apart, starting 2 cm from the left edge. Tape the top ends together on the card. Straighten the strands gently and tape the bottom ends. Leave enough give to lift each strand with a fingertip.
+2. Read the row instructions and predict each maximum before weaving. Keep the same face up, the same blue spacing and three equal orange wefts. Work each row from the left and leave the rows separate.
+3. Compare the top and bottom rows. They start the same way and differ only at the fourth strand. The middle row shows the ordinary reversal between adjacent rows. Count consecutive crossings where orange is on top, excluding the loose ends. Repair the bottom row by passing under the fourth strand and recount.
+
+The family trial is pending. Check whether a child can lift the taped warp, tell which yarn is on top and count a stretch without counting the gaps. Record any help needed. No strength or durability claim follows from the count.
+
+## 📐 Model
+
+The [model](scripts/cardboard_loom.py) uses the [cut lengths](dimensions.yaml) and allows for yarn bending at the crossings. The card measures 16 × 10 cm. Seven 10 cm blue strands and three 16 cm orange strands are shown with an illustrative diameter of 0.3 cm. Two 15 cm tape strips follow the blue strands at the ends.
+
+`make model cardboard-loom` checked 2 cm between warp centres, contact at all 21 crossings and tape coverage at 14 ends. The orange strand passes above blue positions 1, 3, 5 and 7 in the top row, 2, 4 and 6 in the middle, and 1, 3, 4, 5 and 7 at the bottom. The corresponding longest runs are 1, 1 and 3 strands. The static scene leaves yarn stretch, grip and handling untested.
+
+## 🧰 Supplies and sources
+
+Allow an estimated CZK 0–20 in consumed materials with a reused box, leftover yarn and household tape. Borrow scissors, a ruler and a pencil. No purchase or local price check is recorded.
+
+- The [Utah Museum of Fine Arts rug activity](https://umfa.utah.edu/third-saturday-online/rug-weaving/) explains the alternating warp and weft. This version uses three individual lengths and taped ends to isolate a single change without a needle or notches.
+- The [Hirshhorn Museum’s cardboard loom](https://hirshhorn.si.edu/explore/make-a-cardboard-loom/) highlights the difficulty of cutting stiff cardboard. Here an adult makes all cuts.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Cardboard loom* with Czech and English instructions, printable illustrations and a 3D assembly model.

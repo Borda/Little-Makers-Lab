@@ -1,0 +1,12 @@
+model: elastic-strips
+views:
+  preview: { position: [-6, -29, 38], target: [0, 0, 0], scale: 20.5, size: [1440, 880] }
+  lab: { position: [0, -23, 38], target: [0, 0, 0], scale: 19, size: [1440, 720] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 cm
+comparison: drawings/stretch.svg

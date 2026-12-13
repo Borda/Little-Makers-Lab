@@ -1,0 +1,12 @@
+model: layered-cardboard
+views:
+  preview: { position: [11, -32, 39], target: [0, 0, 0.2], scale: 33, size: [1440, 880] }
+  lab: { position: [11, -32, 39], target: [0, 0, 0.2], scale: 33, size: [1440, 760] }
+minutes: 40
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 cm
+comparison: drawings/flutes.svg

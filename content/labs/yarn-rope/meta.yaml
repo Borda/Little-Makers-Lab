@@ -1,0 +1,12 @@
+model: yarn-rope
+views:
+  preview: { position: [4, -26, 48], target: [0, 0, 0], scale: 31, size: [1440, 880] }
+  lab: { position: [0, -21, 54], target: [0, 0, 0], scale: 28, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/turns.svg

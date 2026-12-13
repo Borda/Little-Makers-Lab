@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="103" viewBox="0 0 320 103" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="318" height="101" rx="11" fill="#EBF4F4"/>
+  <!-- Edge-on detail exaggerates sheet thickness to show one leaf at a time. -->
+  <g stroke-width="4" fill="none">
+    <path d="M18 61H97L113 55H207M18 57H97L113 45H207M18 53H97L113 35H207M18 49H97L113 25H207" stroke="#237E93"/>
+    <path d="M302 61H223L207 50H113M302 57H223L207 40H113M302 53H223L207 30H113M302 49H223L207 20H113" stroke="#BC6D34"/>
+  </g>
+  <g fill="#1B668D">
+    <path d="M76 28H40V22L25 32L40 42V36H76Z"/>
+    <path d="M244 28H280V22L295 32L280 42V36H244Z"/>
+  </g>
+  <path d="M113 63V77M207 58V77M117 72H203" fill="none" stroke="#1B668D" stroke-width="2"/>
+  <path d="M113 72 120 68V76ZM207 72 200 68V76Z" fill="#1B668D"/>
+  <text x="160" y="93" fill="#1B668D" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">8 cm</text>
+</svg>

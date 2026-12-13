@@ -1,0 +1,46 @@
+title: Papírový tlumič nárazů
+question: 🔮 Odhadni – Z jaké výšky kostka nejvíc stlačí harmoniku?
+materials:
+  - item: 📄 3 proužky z listu A4
+    detail: po 6 × 16 cm
+  - item: 📦 Karton 7 × 6 cm
+  - item: 🟨 Papírová páska
+tools:
+  - item: 🧱 Lehká dřevěná kostka
+    detail: hrana asi 3 cm
+  - item: 📏 Pravítko
+steps:
+  - 🧑 Slož proužky střídavě po 2 cm. První a poslední díl nech jako patky.
+  - Přilep patky 6 cm od sebe. Nahoru dej karton a změř výšku od stolu.
+  - Polož kostku doprostřed kartonu. Na nové harmoniky ji pusť z 3 a 6 cm nad kartonem.
+  - ✅ Nech kostku ležet. Změř výšku kartonu znovu a zapiš rozdíl v mm. Při pádu mimo karton zastav.
+rows: [Pád (cm), Tip (mm), Stlačení (mm)]
+variants: ["0", "3", "6"]
+reason: Záhyby se při nárazu mohou zploštit. Podobně se může zmáčknout papírová výplň v balíku.
+help: Nastříhejte díly. Zkoušejte uprostřed stolu a držte prsty mimo dráhu kostky.
+challenges:
+  - Ukaž, které záhyby se zploštily.
+  - Porovnej stlačení při pádu z 0 a 6 cm.
+  - Zkus silnější papír ze stejné výšky. Změní se stlačení?
+how: 🛠️ Slož harmoniku
+why: 💡 Prohlédni si záhyby
+test: 🧪 Změř stlačení
+improve: 🚀 Vylepši tlumič
+gap: Šířka jednoho dílu
+construction:
+  - [
+      "Rozděl pruh na osm dílů",
+      "🧑 Dospělý nastříhá tři pruhy 6 × 16 cm a karton 7 × 6 cm. Podél delší hrany každého pruhu odměřuj po 2 cm. Vyjde ti osm stejných dílů.",
+    ]
+  - [
+      "Slož tři vrcholky",
+      "První díl nech na stole. Druhý zvedni, třetí sklop zpět ke stolu. Střídej směr přehybů, až uvidíš z boku tři špičky a dvě ploché patky mířící ven.",
+    ]
+  - [
+      "Přilep obě patky",
+      "Na stole rozsuň vnitřní hrany patek na 6 cm. Přes každou patku polož pásku tak, aby na obou koncích držela na stole. Šikmé díly nech volné.",
+    ]
+  - [
+      "Usaď karton",
+      "Polož karton volně přes všechny tři vrcholky. Stranu dlouhou 7 cm veď od patky k patce. Srovnej přesahy a změř výšku od stolu k horní straně kartonu.",
+    ]

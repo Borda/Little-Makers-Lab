@@ -1,0 +1,12 @@
+model: glued-joints
+views:
+  preview: { position: [3, -29, 48], target: [0, 0, 0], scale: 20, size: [1440, 880] }
+  lab: { position: [3, -29, 48], target: [0, 0, 0], scale: 20, size: [1440, 760] }
+minutes: 35
+age: 6–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/overlaps.svg

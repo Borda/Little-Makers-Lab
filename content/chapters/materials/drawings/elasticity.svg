@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <ellipse id="shadow" cy="52" rx="172" ry="20" fill="#C5DADA" stroke="none"/>
+    <g id="peg">
+      <circle r="23" fill="#F6C772"/>
+      <path d="M-11 -7Q-8 -13 1 -13" stroke="#FFF2BC" stroke-width="6"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E1F4F2"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 180H1000" stroke="#FFFFFF" stroke-width="10"/>
+    <use xlink:href="#shadow" x="500" y="87"/>
+    <path d="M389 36H611A51 51 0 0 1 611 138H389A51 51 0 0 1 389 36Z" stroke="#9D361F" stroke-width="32"/>
+    <path d="M389 36H611A51 51 0 0 1 611 138H389A51 51 0 0 1 389 36Z" stroke="#F97943" stroke-width="22"/>
+    <path d="M357 57Q372 39 395 39H554M598 137H613" stroke="#FFD096" stroke-width="6"/>
+    <path d="M460 26V46M500 26V46M540 26V46" stroke="#FFF2BC" stroke-width="9"/>
+    <ellipse cx="500" cy="314" rx="359" ry="15" fill="#C5DADA" stroke="none"/>
+    <path d="M182 236H818A33 33 0 0 1 818 302H182A33 33 0 0 1 182 236Z" stroke="#9D361F" stroke-width="23"/>
+    <path d="M182 236H818A33 33 0 0 1 818 302H182A33 33 0 0 1 182 236Z" stroke="#F97943" stroke-width="14"/>
+    <path d="M398 231V241M500 231V241M602 231V241" stroke="#FFF2BC" stroke-width="14"/>
+    <use xlink:href="#peg" x="184" y="269"/>
+    <use xlink:href="#peg" x="816" y="269"/>
+    <path d="M107 268H30l25 -19m-25 19 25 19M893 268H970l-25 -19m25 19 -25 19" stroke="#066E69" stroke-width="10"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+model: foil-tear
+views:
+  preview: { position: [1.2, -7, 24], target: [0, 0, 0], lens: 38, size: [1440, 860] }
+  lab: { position: [0.8, -5, 24], target: [0, 0, 0], lens: 33, size: [1440, 740] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 × 3 cm
+comparison: drawings/notches.svg

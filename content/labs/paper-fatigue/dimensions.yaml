@@ -1,0 +1,7 @@
+# Centimetres. Nominal thicknesses represent example papers for the static scene.
+length: 12
+width: 2
+thicknesses: [0.010, 0.008, 0.014]
+spacing: 4.8
+# Degrees from flat in the scene. The family brings the ends all the way together.
+poses: [0, 48, -48]

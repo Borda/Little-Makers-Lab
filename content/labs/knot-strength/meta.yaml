@@ -1,0 +1,12 @@
+model: knot-strength
+views:
+  preview: { position: [2, -13, 30], target: [0, 0, 0.3], scale: 26, size: [1440, 880] }
+  lab: { position: [0, -7, 31], target: [0, 0, 0.3], scale: 26, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 25 cm
+comparison: drawings/knots.svg

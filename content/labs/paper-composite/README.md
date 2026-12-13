@@ -1,0 +1,17 @@
+# 🧵 Paper and thread composite
+
+Compare a plain paper laminate with two laminates that enclose two cotton threads. A has no threads, B has two across the starting tear and C has the same two running along either side of it. Follow the slit in each pair and describe whether the tear runs straight, turns, pauses or leaves a thread spanning the gap. A thread might also pull loose. Keep the two paper layers, orientation to the original sheet, light glue coat, pressure, drying time, slit geometry and pull method common across the tests.
+
+## 📐 Geometry
+
+The three pairs measure 8 × 8 cm. Each starts with a 2 cm centred slit through both sheets. B and C each contain two 6 cm threads placed symmetrically 2 cm apart. The measured clearance between the starter slit and the closest thread is 0.987 cm in B and 0.953 cm in C, accounting for the visible model slit and thread widths. The mesh checks that each thread lies within the paired sheets and contacts both. The apparent slit width and material thicknesses are model estimates. The scene leaves thread adhesion, tear paths and ease of use for the family trial.
+
+## 🧰 Sources and supplies
+
+- Fibres can reinforce a surrounding material and their arrangement affects how the composite responds. Paper and cotton make a simple way to watch whether a thread spans or redirects a tear. [TeachEngineering on matrix and reinforcement](https://www.teachengineering.org/activities/uoh_matlsci_lesson01_activity1)
+- Use labelled school glue at an indoor table, keep the short threads loose and discard offcuts. An adult makes the starter slits. Pull slowly away from faces and stop before jerking. [CPSC Art and Craft Safety Guide](https://www.cpsc.gov/s3fs-public/5015.pdf#page=5)
+- Estimated consumables are CZK 30–45 if buying a whole glue stick and using scrap thread. Reuse an uncreased sheet and borrow scissors and a ruler. [Koh-i-Noor school glue](https://eshop.koh-i-noor.cz/cs/%70rodukt/lepici-tycinka-36g)
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Paper and thread composite* with Czech and English instructions, printable illustrations and a 3D assembly model.

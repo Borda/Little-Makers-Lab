@@ -1,0 +1,12 @@
+model: cardboard-loom
+views:
+  preview: { position: [6, -20, 34], target: [0, 0, 0.4], scale: 22, size: [1440, 880] }
+  lab: { position: [0, -22, 32], target: [0, 0, 0.4], scale: 19, size: [1440, 708] }
+minutes: 30
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/crossings.svg

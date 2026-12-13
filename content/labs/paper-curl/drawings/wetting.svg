@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="110" viewBox="0 0 330 110" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="328" height="108" rx="10" fill="#E6F3F4"/>
+  <path d="M110 12V98M220 12V98" stroke="#B8D7DB" stroke-width="2"/>
+  <!-- Side views keep the dot on the right, with blue strokes marking the brush side. -->
+  <g fill="none" stroke="#233D4A" stroke-width="6">
+    <path d="M55 23V89"/>
+    <path d="M174 23V41Q172 71 133 87"/>
+    <path d="M263 23V41Q266 72 303 87"/>
+  </g>
+  <g fill="#233D4A">
+    <circle cx="64" cy="26" r="3.5"/>
+    <circle cx="183" cy="26" r="3.5"/>
+    <circle cx="272" cy="26" r="3.5"/>
+  </g>
+  <path d="M180 48Q176 66 158 78M257 48Q260 66 278 78" fill="none" stroke="#268DB1" stroke-width="4" stroke-dasharray="4 5"/>
+  <g fill="#268DB1">
+    <path d="M195 42Q184 55 189 60Q195 66 200 60Q204 55 195 42Z"/>
+    <path d="M243 42Q231 55 237 60Q243 66 248 60Q253 55 243 42Z"/>
+  </g>
+</svg>

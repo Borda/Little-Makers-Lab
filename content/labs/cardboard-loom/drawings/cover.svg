@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect x="96" y="13" width="448" height="280" rx="5" fill="#94613D" stroke="#153449" stroke-width="3"/>
+  <rect x="96" y="6" width="448" height="280" rx="5" fill="#E9C394" stroke="#153449" stroke-width="3"/>
+  <path d="M108 19H532V273H108Z" stroke="#D7A574" stroke-width="2" fill="none"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M152 11V281M208 11V281M264 11V281M320 11V281M376 11V281M432 11V281M488 11V281" stroke="#102F55" stroke-width="12"/>
+    <path d="M152 11V281M208 11V281M264 11V281M320 11V281M376 11V281M432 11V281M488 11V281" stroke="#175F9F" stroke-width="8"/>
+    <path d="M150 11V281M206 11V281M262 11V281M318 11V281M374 11V281M430 11V281M486 11V281" stroke="#79B0DF" stroke-width="2" stroke-dasharray="4 5"/>
+    <path d="M103 90H537M101 146H539M105 202H535" stroke="#813110" stroke-width="13"/>
+    <path d="M103 90H537M101 146H539M105 202H535" stroke="#FF7933" stroke-width="9"/>
+    <path d="M103 88H537M101 144H539M105 200H535" stroke="#FFCD83" stroke-width="3" stroke-dasharray="6 4"/>
+    <g stroke-linecap="butt">
+      <path d="M208 78V102M320 78V102M432 78V102M152 134V158M264 134V158M376 134V158M488 134V158M208 190V214M432 190V214" stroke="#102F55" stroke-width="12"/>
+      <path d="M208 78V102M320 78V102M432 78V102M152 134V158M264 134V158M376 134V158M488 134V158M208 190V214M432 190V214" stroke="#175F9F" stroke-width="8"/>
+      <path d="M206 78V102M318 78V102M430 78V102M150 134V158M262 134V158M374 134V158M486 134V158M206 190V214M430 190V214" stroke="#79B0DF" stroke-width="2" stroke-dasharray="4 5"/>
+    </g>
+  </g>
+  <g fill="#FFDA58" fill-opacity="0.87" stroke="#A37614" stroke-width="2">
+    <path d="M117 12H523L520 23L524 38L521 54H118L121 42L116 26Z"/>
+    <path d="M119 238H522L519 251L524 267L521 280H117L120 264L116 254Z"/>
+  </g>
+  <g stroke="#066E69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M46 90H80L70 80M80 90L70 100M46 146H80L70 136M80 146L70 156M46 202H80L70 192M80 202L70 212"/>
+  </g>
+  <g fill="#066E69">
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="32" font-weight="bold" x="23" y="100">1</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="32" font-weight="bold" x="23" y="156">2</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="32" font-weight="bold" x="23" y="212">3</text>
+  </g>
+  <path d="M552 7H592M552 286H592M580 7V286M571 22L580 7L589 22M571 271L580 286L589 271" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
+  <text font-family="Noto Sans, sans-serif" font-size="32" font-weight="bold" x="0" y="0" text-anchor="middle" transform="translate(618 146) rotate(-90)" fill="#1C62A4">10 cm</text>
+</svg>

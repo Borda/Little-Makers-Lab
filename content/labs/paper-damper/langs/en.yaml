@@ -1,0 +1,46 @@
+title: Paper shock absorber
+question: 🔮 Predict – At which drop height will the block flatten the concertina most?
+materials:
+  - item: 📄 3 strips cut from A4 paper
+    detail: each 6 × 16 cm
+  - item: 📦 Card 7 × 6 cm
+  - item: 🟨 Masking tape
+tools:
+  - item: 🧱 Light wooden block
+    detail: about 3 cm on a side
+  - item: 📏 Ruler
+steps:
+  - 🧑 Fold the strips back and forth every 2 cm. Leave the first and last panels as feet.
+  - Tape the feet 6 cm apart. Put the card on top and measure its height from the table.
+  - Set the block down in the centre of the card. With fresh concertinas, drop it from 3 and 6 cm above the card.
+  - ✅ Leave the block in place. Measure the card height again and record the difference in mm. Stop if the block misses the card.
+rows: [Drop (cm), Guess (mm), Crush (mm)]
+variants: ["0", "3", "6"]
+reason: Folds can flatten on impact. Paper packing inside a parcel can crush in a similar way.
+help: Cut the pieces. Test in the middle of the table and keep fingers clear of the block's path.
+challenges:
+  - Point to the folds that flattened.
+  - Compare the compression at 0 and 6 cm.
+  - Try thicker paper at the same height. Does it crush differently?
+how: 🛠️ Fold the concertina
+why: 💡 Look at the folds
+test: 🧪 Measure the compression
+improve: 🚀 Improve the cushion
+gap: Width of one panel
+construction:
+  - [
+      "Divide into eight panels",
+      "🧑 An adult cuts three 6 × 16 cm strips and a 7 × 6 cm card. Measure along the long edge of each strip in 2 cm steps. You should get eight equal panels.",
+    ]
+  - [
+      "Fold three peaks",
+      "Leave the first panel flat. Lift the second, then fold the third back down to the table. Alternate the folds until you see three peaks and two flat feet pointing outwards.",
+    ]
+  - [
+      "Tape down the feet",
+      "Space the inside edges of the feet 6 cm apart. Lay tape across each foot so both ends stick to the table. Leave the sloping panels free to move.",
+    ]
+  - [
+      "Balance the card",
+      "Rest the card loosely on all three peaks with its 7 cm side running from foot to foot. Centre the card and measure from the table to its top surface.",
+    ]

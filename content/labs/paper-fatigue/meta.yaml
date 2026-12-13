@@ -1,0 +1,12 @@
+model: paper-fatigue
+views:
+  preview: { position: [-8, -20, 61], target: [0, 0, 1.1], lens: 73, size: [1440, 880] }
+  lab: { position: [-8, -20, 61], target: [0, 0, 1.1], lens: 73, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 × 2 cm
+comparison: drawings/reverse-fold.svg

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="fastener" stroke-width="14">
+      <path d="M0 245V204C0 144 61 144 61 200V245" stroke="#066E69"/>
+      <path d="M-12 115V188Q-12 225 18 225Q38 225 38 185" stroke="#C14C28"/>
+      <path d="M0 238V195Q2 170 20 165" stroke="#066E69"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <ellipse cx="273" cy="298" rx="232" ry="20" fill="#AEC9D1" stroke="none"/>
+    <g>
+      <path d="M56 259Q38 235 62 176L69 89Q72 64 96 76Q169 123 217 74L244 49Q265 33 279 63L323 156Q364 207 435 209Q511 215 499 260Z" fill="#32B2AC"/>
+      <path d="M148 255Q133 172 64 177L56 249M355 252Q387 201 439 210Q507 218 499 265" fill="#FAC151"/>
+      <path d="M62 112Q144 182 211 116M173 187L224 242M150 204L185 242" stroke="#E8FFF9" stroke-width="14"/>
+      <path d="M48 251H508V273Q506 300 474 300H68Q32 295 48 251Z" fill="#FFFFFF"/>
+      <path d="M55 271H494M93 287h57m32 0h62m32 0h64m32 0h68" stroke="#667F97" stroke-width="7"/>
+      <path d="M229 174L318 139L341 172L257 211Q226 211 229 174Z" fill="#FC7244"/>
+      <path d="M195 127L298 87L315 122L209 162Q183 159 195 127Z" fill="#EC6941"/>
+      <path d="M28 0H972Q1000 0 1000 28V332Q1000 360 972 360H28Q0 360 0 332V28Q0 0 28 0Z M241 139a52 52 0 1 0 104 0a52 52 0 1 0 -104 0Z" fill="#FFFFFF" fill-opacity=".55" stroke="none"/>
+    </g>
+    <path d="M309 89L627 35M319 184L627 325" stroke="#1C62A4" stroke-width="4"/>
+    <circle cx="293" cy="139" r="52" stroke="#FFFFFF" stroke-width="16"/>
+    <circle cx="293" cy="139" r="52" stroke="#1C62A4" stroke-width="9"/>
+    <rect x="578" y="34" width="374" height="292" rx="48" fill="#FFFAEF" stroke="#1C62A4" stroke-width="6"/>
+    <rect x="604" y="68" width="322" height="45" rx="12" fill="#FC7948"/>
+    <rect x="604" y="250" width="322" height="45" rx="12" fill="#54D6BD"/>
+    <path d="M626 90H899M626 273H899" stroke="#FFFADF" stroke-width="7"/>
+    <use xlink:href="#fastener" x="642"/>
+    <use xlink:href="#fastener" x="742"/>
+    <use xlink:href="#fastener" x="842"/>
+  </g>
+</svg>

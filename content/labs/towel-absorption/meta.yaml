@@ -1,0 +1,12 @@
+model: towel-absorption
+views:
+  preview: { position: [10, -27, 24], target: [0, 0, 5], scale: 27, size: [1440, 880] }
+  lab: { position: [9, -31, 24], target: [0, 0, 5.2], scale: 29, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/compare.svg

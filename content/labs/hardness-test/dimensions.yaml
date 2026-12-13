@@ -1,0 +1,12 @@
+# Centimetres except the coin tilt in degrees. Match the scratch distance and clear ends.
+stroke: 2
+minimum_end_clearance: 0.5
+coin_radius: 1.18
+coin_thickness: 0.18
+coin_tilt: 63
+# Length, width and height of the illustrative household samples.
+soap: [5.2, 4.0, 1.65]
+wax: [5.1, 3.8, 1.2]
+chalk: [4.1, 3.1, 1.55]
+centres: [-6, 0, 6]
+board: [20, 8, 0.85]

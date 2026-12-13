@@ -1,0 +1,49 @@
+title: Tkalcovský stav
+question: 🔮 Odhadni – Přes kolik modrých nití v kuse povede oranžová vrchem?
+materials:
+  - item: 📦 1 karton
+    detail: 16 × 10 cm
+    alternative: z krabice
+  - item: 🧶 Příze
+    detail: modrá 7×10 cm, oranžová 3×16 cm
+  - item: 🟨 2 proužky pásky
+    detail: po 15 cm
+tools:
+  - item: ✂️ Jedny nůžky pro dospělého
+  - item: 📏 1 pravítko
+  - item: ✏️ 1 tužka
+steps:
+  - 🧑 Odměř díly. Popros dospělého, ať je nastříhá. Karton polož na stůl na šířku.
+  - 🟨 Modré nitě napni svisle po 2 cm od levého kraje. Přelep konce nahoře i dole.
+  - Zapiš tři tipy. Zleva proplétej oranžovou nit střídavě vrchem a spodem. Druhou řadu začni spodem. Třetí udělej jako první, jen čtvrtou modrou nit přejdi vrchem.
+  - ✅ V každé řadě najdi nejdelší úsek, kde je oranžová nit nahoře. Spočítej pod ní modré nitě. Zapiš jejich počet a porovnej ho s tipem.
+rows: [Řada, Můj tip, Počet nití]
+variants: [Horní, Prostřední, Dolní]
+reason: Porovnej horní a dolní řadu. Když oranžová nit nezajede pod modrou, spojí dva úseky v jeden.
+help: Stříhejte vy. Odlepenou pásku před tkaním znovu přitiskněte.
+challenges:
+  - Ukaž, kde oranžová nit mizí pod modrou.
+  - O kolik se liší počet nahoře a dole?
+  - Co změní oprava vzoru? Zkus to.
+how: 🛠️ Postav stav a proplétej
+why: 💡 Pochop vzor
+test: 🧪 Vyzkoušej tři řady
+improve: 🚀 Vylepši vzor
+gap: Rozestup modrých nití
+construction:
+  - [
+      "Odměř přízi",
+      "🧑 Dospělý nastříhá podle tvých značek karton 16 × 10 cm, sedm modrých nití po 10 cm, tři oranžové po 16 cm a dvě pásky po 15 cm. Srovnej nitě podle barvy.",
+    ]
+  - [
+      "Vyznač rozestupy",
+      "Polož karton delší stranou k sobě. Nahoře i dole vyznač od levého kraje body po 2 cm až do 14 cm. Na každé hraně spočítej sedm značek.",
+    ]
+  - [
+      "Upevni horní konce",
+      "Polož na každou horní značku konec modré nitě. Přelep všech sedm konců jedním proužkem pásky podél horního okraje. Volné konce natáhni dolů.",
+    ]
+  - [
+      "Dopni modré nitě",
+      "Srovnej nitě k dolním značkám. Přelep je druhou páskou. Zkus jednu uprostřed lehce nadzvednout. Vejde se pod ni oranžová nit? Povolí-li páska, přitiskni ji.",
+    ]

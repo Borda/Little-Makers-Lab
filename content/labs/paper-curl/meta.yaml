@@ -1,0 +1,12 @@
+model: paper-curl
+views:
+  preview: { position: [4, -39, 29], target: [0, 0, 1], lens: 56, size: [1440, 880] }
+  lab: { position: [4, -43, 31], target: [0, 0, 1], lens: 55, size: [1440, 690] }
+minutes: 15
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 × 12 cm
+comparison: drawings/wetting.svg

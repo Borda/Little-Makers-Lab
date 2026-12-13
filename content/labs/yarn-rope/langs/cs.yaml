@@ -1,0 +1,42 @@
+title: Stočený provázek
+question: 🔮 Odhadni – O kolik se příze při stáčení zkrátí?
+materials:
+  - item: 🧶 3 kusy silné příze po 22 cm
+  - item: 🟨 Papírová páska
+tools:
+  - item: 📏 Pravítko
+steps:
+  - 🧑 Levé konce přilep ke stolu a pravé slep k sobě. Nech mezi páskami 20 cm.
+  - 📏 Tipni délky. Nulu pravítka přilož k vnitřnímu okraji levé pásky.
+  - Otoč pravou páskou 5× v jednom směru. Prameny lehce napínej.
+  - ✅ Drž pásku a zapiš délku. Přidej 5 otáček a měř znovu. Při smyčce přestaň.
+rows: [Otáčky, Tip (cm), Délka (cm)]
+variants: ["0", "5", "10"]
+reason: Pramen obíhá střed jako točité schody. Přímá cesta od pásky k pásce je kratší.
+help: Nastříhejte přízi. Nechte ji na stole, mimo dosah krku.
+challenges:
+  - Ukaž, kde se prameny střídají.
+  - O kolik cm se provázek zkrátil po 5 otáčkách?
+  - Zkus stejné otáčky opačně. Změní se zkrácení?
+how: 🛠️ Stoč provázek
+why: 💡 Sleduj cestu pramene
+test: 🧪 Změř délku provázku
+improve: 🚀 Zkus další stočení
+gap: Délka před stočením
+construction:
+  - [
+      "Srovnej tři prameny",
+      "🧑 Dospělý nastříhá tři kusy příze po 22 cm. Polož je vedle sebe na stůl dál od krku. Srovnej levé konce a podívej se, jestli pravé končí stejně daleko.",
+    ]
+  - [
+      "Upevni levou stranu",
+      "Posuň levé konce těsně k sobě. Přes poslední 1 cm všech tří polož pásku napříč. Oba konce pásky přitlač ke stolu. Zkus, jestli žádná nit neklouže.",
+    ]
+  - [
+      "Spoj pravé konce",
+      "Urovnej přízi bez křížení. Kolem posledního 1 cm pravých konců přehni pásku a slep ji k sobě. Vznikne ouško, kterým můžeš otáčet. Ke stolu ho nelep.",
+    ]
+  - [
+      "Přilož pravítko",
+      "Lehce napni prameny. Srovnej nulu s vnitřní hranou levé pásky. Vnitřní hrana pravé pásky má být u 20 cm. Při otáčení ji nech posouvat podél pravítka.",
+    ]

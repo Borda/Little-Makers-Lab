@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100">
+  <title>Fold the same strip both ways</title>
+  <rect width="300" height="100" rx="8" fill="#edf5f5"/>
+  <!-- The gold face stays above the flat strip and alternates inside and outside the crease. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 33l20 48 20-48M120 59h60M234 81l20-48 20 48" stroke="#285868" stroke-width="8"/>
+    <path d="M27 32l17 42 17-42M120 55h60M231 80l23-53 23 53" stroke="#f4b64d" stroke-width="4"/>
+    <path d="M145 60h10" stroke="#edf5f5" stroke-width="3"/>
+    <path d="M111 47q-17-12-34 0M190 47q17-12 34 0" stroke="#2b72a3" stroke-width="3.5"/>
+  </g>
+  <path d="M76 38l-6 15 16-2zm148 0l6 15-16-2z" fill="#2b72a3"/>
+</svg>

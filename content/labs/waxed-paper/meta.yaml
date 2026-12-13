@@ -1,0 +1,12 @@
+model: waxed-paper
+views:
+  preview: { position: [-4, -26, 33], target: [0.8, 0, 0], scale: 19, size: [1440, 880] }
+  lab: { position: [0.8, -29, 34], target: [0.8, 0, 0], scale: 18.5, size: [1440, 760] }
+minutes: 15
+age: 5–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 s
+comparison: drawings/drops.svg

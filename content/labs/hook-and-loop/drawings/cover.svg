@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="160" viewBox="0 0 360 160">
+  <defs>
+    <g id="hooks" fill="none" stroke="#812F28" stroke-width="1.9" stroke-linecap="round">
+      <path id="crooks" d="M5 0v-6a3 3 0 0 1 6 0v2m6 4v-6a3 3 0 0 1 6 0v2m6 4v-6a3 3 0 0 1 6 0v2m6 4v-6a3 3 0 0 1 6 0v2"/>
+      <use xlink:href="#crooks" x="48"/>
+      <use xlink:href="#crooks" x="96"/>
+    </g>
+    <g id="loops" fill="none" stroke="#045658" stroke-width="1.9" stroke-linecap="round">
+      <path id="arches" d="M3 0v-5a4 4 0 0 1 8 0v5m4 0v-5a4 4 0 0 1 8 0v5m4 0v-5a4 4 0 0 1 8 0v5m4 0v-5a4 4 0 0 1 8 0v5"/>
+      <use xlink:href="#arches" x="48"/>
+      <use xlink:href="#arches" x="96"/>
+    </g>
+    <g id="soft">
+      <path d="M0 0h144l16-30H16Z" fill="#67CDC4" stroke="#153449" stroke-width="1.8"/>
+      <path d="M0 0h144l16-30v5L144 5H0Z" fill="#087D79" stroke="#153449" stroke-width="1.8"/>
+      <use xlink:href="#loops" x="13" y="-25"/>
+      <use xlink:href="#loops" x="8" y="-15"/>
+      <use xlink:href="#loops" x="3" y="-5"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round">
+    <g transform="translate(9 45)">
+      <path d="M0 0h144l16-30H16Z" fill="#FFAD86" stroke="#153449" stroke-width="1.8"/>
+      <path d="M0 0h144l16-30v5L144 5H0Z" fill="#CC5B3F" stroke="#153449" stroke-width="1.8"/>
+      <use xlink:href="#hooks" x="13" y="-25"/>
+      <use xlink:href="#hooks" x="8" y="-15"/>
+      <use xlink:href="#hooks" x="3" y="-5"/>
+    </g>
+    <use xlink:href="#soft" x="190" y="45"/>
+    <use xlink:href="#soft" x="52" y="120"/>
+    <g transform="translate(148 101)">
+      <use xlink:href="#hooks" transform="translate(0 5) scale(1 -1)"/>
+      <path d="M0 0h144l16-30H16Z" fill="#FF9B71" stroke="#153449" stroke-width="1.8"/>
+      <path d="M0 0h144l16-30v5L144 5H0Z" fill="#CC5B3F" stroke="#153449" stroke-width="1.8"/>
+      <path d="M5-3h136M18-27h136" stroke="#9D412D" stroke-width="1.8" stroke-dasharray="4 3"/>
+      <path d="M48 0l16-30" fill="none" stroke="#153449" stroke-dasharray="4 3" stroke-width="1.5"/>
+    </g>
+    <path d="M148 102v48M196 102v48M119 141h29m48 0h29" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <path d="M148 141l-10-5v10ZM196 141l10-5v10Z" fill="#1C62A4"/>
+    <text font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1C62A4" x="172" y="148">2 cm</text>
+    <path d="M275 88V57m-9 10 9-10 9 10" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M275 88V57m-9 10 9-10 9 10" stroke="#066E69" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

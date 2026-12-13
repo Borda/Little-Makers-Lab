@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="52" viewBox="0 0 360 52">
+  <defs>
+    <g id="hook">
+      <rect x="1" y="1" width="66" height="7" rx="1" fill="#FF9169" stroke="#153449" stroke-width="2"/>
+      <path d="M4 8v9a4 4 0 0 0 8 0v-2m6-7v9a4 4 0 0 0 8 0v-2m6-7v9a4 4 0 0 0 8 0v-2m6-7v9a4 4 0 0 0 8 0v-2m5-7v9q0 7 6 3" stroke="#913525" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="loop">
+      <rect x="1" y="1" width="66" height="7" rx="1" fill="#67CDC4" stroke="#153449" stroke-width="2"/>
+      <path d="M3 8v8a5 5 0 0 0 10 0V8m3 0v8a5 5 0 0 0 10 0V8m3 0v8a5 5 0 0 0 10 0V8m3 0v8a5 5 0 0 0 10 0V8m3 0v8a5 5 0 0 0 10 0V8" stroke="#055659" stroke-width="2.7" fill="none"/>
+    </g>
+  </defs>
+  <use xlink:href="#hook" x="45" y="1"/>
+  <use xlink:href="#hook" transform="translate(1 51) scale(1 -1)"/>
+  <use xlink:href="#loop" x="168" y="1"/>
+  <use xlink:href="#loop" transform="translate(124 51) scale(1 -1)"/>
+  <use xlink:href="#hook" x="291" y="1"/>
+  <use xlink:href="#loop" transform="translate(247 51) scale(1 -1)"/>
+</svg>

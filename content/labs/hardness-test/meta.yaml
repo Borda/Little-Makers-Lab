@@ -1,0 +1,12 @@
+model: hardness-test
+views:
+  preview: { position: [-4, -22, 38], target: [0, 0, 0.4], scale: 24, size: [1440, 880] }
+  lab: { position: [1, -22, 47], target: [0, 0, 0.35], scale: 23, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/stroke.svg

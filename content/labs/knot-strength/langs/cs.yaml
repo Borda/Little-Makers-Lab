@@ -1,0 +1,42 @@
+title: Pevnost uzlů
+question: 🔮 Odhadni – Který uzel se rozváže, když jemně zatáhneš za oba konce?
+materials:
+  - item: 🧶 3 stejné nepružné provázky
+    detail: po 25 cm
+tools:
+  - item: 📏 Pravítko
+steps:
+  - 🧑 Popros dospělého o tři stejně dlouhé kusy. Z prvního udělej očko a provlékni jím konec (1).
+  - U druhého provlékni očkem jen přehyb konce (2). Třetí uvaž stejně jako druhý.
+  - Na stole ber vždy oba volné konce. Stejně jemně táhni od sebe. Jakmile se uzel rozváže nebo napne, přestaň.
+  - ✅ Zapiš, který uzel drží a který povolil. Dopadly oba pokusy s přehybem stejně?
+rows: [Provlékni, Můj tip, "Drží?"]
+variants: [Konec, Přehyb, Přehyb znovu]
+reason: Provlékl jsi konec, nebo přehyb? Zatáhnutím za volný konec můžeš přehyb vytáhnout z očka.
+help: Připravte krátké kusy. Dohlédněte na jemný tah na stole. Provázek držte dál od krku.
+challenges:
+  - Ukaž na přehyb v uzlu.
+  - Porovnej výsledek dvou stejných uzlů.
+  - Uvaž uzly silnějším provázkem. Povolí stejně?
+how: 🛠️ Uvaž uzly
+why: 💡 Pochop, jak uzel povolí
+test: 🧪 Zkus, který drží
+improve: 🚀 Vyzkoušej další uzly
+gap: Délka provázku
+construction:
+  - [
+      "Překřiž konce",
+      "🧑 Dospělý připraví tři provázky po 25 cm. Na stole ohni první do oblouku. Pravý konec veď přes levý směrem doleva. Uprostřed nech velké očko.",
+    ]
+  - [
+      "Provlékni celý konec",
+      "Konec, který je na křížení nahoře, zasuň pod levý bok očka. Vytáhni ho očkem nahoru celý. Uzel zatím neutahuj. Oba konce zůstaly volné.",
+    ]
+  - [
+      "Prostrč jen přehyb",
+      "Na druhém provázku začni stejně. Horní konec přehni zpět. Pod levý bok očka a nahoru do něj prostrč jen ohyb. Špičku nech venku vedle druhého konce.",
+    ]
+  - [
+      "Porovnej tři uzly",
+      "Třetí uzel uvaž s přehybem jako druhý. Polož je vedle sebe. U prvního vyčnívá z očka konec, u dalších dvou smyčka. Najdi vždy oba volné konce, za které budeš tahat.",
+    ]

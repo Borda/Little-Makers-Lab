@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="74" viewBox="0 0 300 74">
+  <!-- Repeat the same strip at 14 units per centimetre. Only the space between the marks changes. -->
+  <g fill="#53D9CB" stroke="#153449" stroke-width="2">
+    <rect x="3" y="3" width="196" height="28" rx="2"/>
+    <rect x="3" y="43" width="210" height="28" rx="2"/>
+    <path d="M31 6V28M171 6V28M31 46V68M185 46V68" stroke-width="3.5"/>
+  </g>
+  <g stroke="#1C62A4" stroke-width="2" fill="none">
+    <path d="M36 17H66M136 17H166M43 13L36 17L43 21M159 13L166 17L159 21"/>
+    <path d="M36 57H73M143 57H180M43 53L36 57L43 61M173 53L180 57L173 61"/>
+    <path d="M171 29V44" stroke-dasharray="3 2"/>
+  </g>
+  <path d="M180 31Q180 40 192 40H227M218 32L227 40L218 48" stroke="#066E69" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" fill="none"/>
+  <g fill="#1C62A4">
+    <text text-anchor="middle" x="101" y="24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">10 cm</text>
+    <text text-anchor="middle" x="108" y="64" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">11 cm</text>
+    <text text-anchor="middle" x="265" y="47" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">+1 cm</text>
+  </g>
+</svg>

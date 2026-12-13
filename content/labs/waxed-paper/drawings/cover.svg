@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="270" viewBox="0 0 540 270">
+  <defs>
+    <g id="bead">
+      <ellipse cx="2" cy="5" rx="14" ry="8" fill="#153449" opacity=".21"/>
+      <path d="M-12 1C-11-15 10-16 12 0C14 14-14 14-12 1Z" fill="#53bde4" stroke="#155779" stroke-width="2.4"/>
+      <path d="M-7-2Q-6-6-2-6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect data-map="hide" x="1" y="1" width="538" height="268" rx="19" fill="#e1f1f3"/>
+  <path d="M62 26H416L446 220H35Z" fill="#3c7286" opacity=".26"/>
+  <path d="M56 19H410L440 212H26Z" fill="#fffcf5"/>
+  <path d="M233 19H410L440 212H233L235 185L232 160L235 116L232 78Z" fill="#fba746"/>
+  <g stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M243 24L240 203M261 36L258 191M280 24L282 205M298 42L300 199M316 26L321 200M334 40L345 205M351 31L366 192M371 32L388 203M392 24L413 204M407 33L430 199" stroke="#ffe293" opacity=".38"/>
+    <path d="M248 33L247 192M265 24L267 206M289 53L290 187M308 24L314 206M325 26L333 196M343 28L355 205M359 37L377 198M381 23L400 190M399 36L420 201" stroke="#eb7927" opacity=".24"/>
+  </g>
+  <path d="M56 19H410L440 212H26Z" fill="none" stroke="#153449" stroke-width="3.5" stroke-linejoin="round"/>
+  <use href="#bead" x="142" y="55"/>
+  <use href="#bead" x="324" y="55"/>
+  <use href="#bead" x="137" y="112"/>
+  <use href="#bead" x="329" y="112"/>
+  <use href="#bead" x="132" y="169"/>
+  <use href="#bead" x="334" y="169"/>
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M476 36Q489 29 502 36V179L492 201H486L476 179Z" fill="#fc902b"/>
+    <path d="M476 36Q489 42 502 36M476 179Q489 184 502 179" fill="none"/>
+    <path d="M475 55Q489 61 503 55V162Q489 168 475 162Z" fill="#ffdc90"/>
+    <path d="M476 65Q489 71 502 65M476 151Q489 157 502 151" stroke-width="5" fill="none"/>
+  </g>
+  <g stroke="#256491" fill="none" stroke-width="2.5">
+    <path d="M26 222V256M440 222V256M29 240H177M289 240H437"/>
+    <path d="M43 235L29 240L43 245M423 235L437 240L423 245" stroke-linecap="round"/>
+  </g>
+  <text x="233" y="250" text-anchor="middle" fill="#195880" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">15 cm</text>
+</svg>

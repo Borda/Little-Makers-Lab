@@ -1,0 +1,12 @@
+model: paper-damper
+views:
+  preview: { position: [8, -15, 11], target: [0, 0, 3.2], scale: 18, size: [1440, 880] }
+  lab: { position: [7, -16, 10], target: [0, 0, 3.0], scale: 21, size: [1440, 760] }
+minutes: 30
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/height.svg

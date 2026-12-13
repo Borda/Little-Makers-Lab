@@ -1,0 +1,12 @@
+model: woven-notebooks
+views:
+  preview: { position: [10, -83, 34], target: [0, -0.5, 0.6], lens: 55, size: [1440, 880] }
+  lab: { position: [12, -86, 35], target: [0, -1.5, 0.6], lens: 55, size: [1440, 690] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 cm
+comparison: drawings/alternating-sheets.svg
