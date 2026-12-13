@@ -1,0 +1,61 @@
+# PDF colours use six hex digits. Age bands and their colours live in content/project.yaml.
+colors:
+  ink: "153449"
+  teal: "066E69"
+  gold: "FAC151"
+  materials: "FFD16C"
+  tools: "84D9CF"
+  sun: "FFF2D1"
+  mint: "E4F3EF"
+  peach: "FFF1D8"
+  caution: "964020"
+  mist: "EFF1F4"
+  sky: "E3F0FF"
+  paper: "FFFAEF"
+  time: "E4EBFA"
+  tip: "FFF8B8"
+  surprise: "FFDDEA"
+  symptom: "FFDDD8"
+  remedy: "D7F3DA"
+  check: "DAF5F9"
+  observe: "DFF1FC"
+  explain: "EEE8FB"
+  everyday: "F3EFE4"
+  starter: "F4FADE"
+  skill: "ECE8DF"
+  chapterrow: "DBE8ED"
+  labrow: "F4F7F9"
+  blue: "1C62A4"
+  red: "BC3B25"
+  credit: "294759"
+  frame: "C7CFCC"
+  pending: "858E98"
+  sketch: "99C4C4"
+
+# Type sizes in points. Keep the two title sizes for short and long chapter names.
+sizes:
+  lab_title: 24
+  section: 15
+  fact: 16
+  footer: 8
+  navigation: 10
+  book_title: 49
+  slogan: 26
+  chapter_title: 51
+  chapter_long: 34
+  cover_heading: 18
+  cover_caption: 11
+  cover_credit: 17
+  cover_key: 10.5
+  count: 44
+  count_large: 36
+  caption: 12
+  heading: 16
+  label: 14
+  story: 22
+  explanation: 15
+  prompt: 13
+  contents_title: 28
+  contents_hint: 11
+  contents_chapter: 12
+  contents_lab: 10.5

@@ -1,0 +1,58 @@
+# Private coordination, working documents, uploads and downloaded references
+/.private/
+/.references/
+/.refences/
+
+# Local tools, scratch space and verification reports
+.idea/
+.temp/
+.reports/
+.cache/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+
+# Generated books, chapters, lab PDFs, cut sheets and archived pilot editions
+/build/
+*.[pP][dD][fF]
+/content/labs/*/samples/
+
+# Generated vector diagrams and Blender scenes (recreated from Python)
+# Keep editable SVGs directly in each lab’s drawings/ directory.
+/content/labs/*/drawings/generated/
+/content/labs/rubber-band-car/art/
+*.blend
+*.blend[0-9]*
+
+# Typesetting intermediates, generated TeX, geometry data and logs
+/content/labs/*/out/
+/content/labs/*/bridges-*.tex
+*.aux
+*.log
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.xdv
+
+# Raster previews, photos and render passes are local, including uppercase extensions
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[aA][vV][iI][fF]
+*.[eE][xX][rR]
+*.[hH][dD][rR]
+*.[tT][gG][aA]
+
+# Local Python distribution metadata from the pip installer
+*.egg-info/

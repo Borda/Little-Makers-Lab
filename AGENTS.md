@@ -1,0 +1,165 @@
+# Resuming the project
+
+Read `.private/MASTER.md` for context when available. Treat historical proposals and unverified assumptions as background. Update the handoff after significant project changes.
+
+- Communicate with the family in Czech unless they request another language. Preserve the family credit **Borovec et al.**
+- Use English for project documentation, code, file names and directory names.
+- Start each H1 and H2 in reader-facing Markdown with a relevant emoji. Preserve working heading links. Use GitHub alerts sparingly in READMEs. Put the marker such as `> [!NOTE]` on its own line, then start the next line with `>`. Structure agent instructions with headings, lists and fenced examples.
+- Write activities, worksheets and the book outline in Czech first. Treat `langs/cs.yaml` as the source and `langs/en.yaml` as the English translation. Keep activity identifiers stable across languages.
+- Keep `OUTLINE.md` as the English translation of `content/langs/outline.cs.md`. Preserve the numbered chapter symbols. Show actual distinct guide counts from each chapter manifest in both summary tables. Keep selection targets in the introductory prose.
+- List experiments in the same order in both outlines. Give each experiment one bullet with its **bold name** followed by one sentence describing what the child will try or observe.
+- Keep 20–30 distinct ideas per chapter. Select 20 guides per chapter, with 22 for Outdoor survival skills. Check neighbouring chapters before adding an idea. A change of size or material alone belongs in 🚀 Improve. Keep the outline totals, README and private appendix in sync. After the standalone proofs pass and the lab joins its chapter, place a plain ✓ before its bold name in both outlines, as in `- ✓ **Ruler seesaw** – …`. Keep pending ideas unmarked. This denotes implementation only.
+- Keep coordination and working documents in `.private/`, and uploads and downloaded references in `.references/`. Keep both directories out of version control. Maintain ignore rules in `.gitignore` only.
+
+> Do not commit without an explicit user instruction.
+
+## Setup and builds
+
+Follow the setup in `README.md`. Preview system dependencies before installation.
+
+```bash
+DRY_RUN=1 make install
+```
+
+The family runs `make install` on macOS or APT-based Linux. Windows setup is skipped.
+
+- Run `make list` for names. Use `make lab <name>` or `make chapter <name>` for focused builds.
+- Run `make cs` for the whole Czech book. Use `make en` when producing an English edition. Routine render validation uses Czech only.
+- Keep Python dependencies, package metadata and tool settings in `pyproject.toml`. Run focused pytest cases in `tools/_tests/` while editing and `make test` before handoff.
+- Run `make lint` for the project's pre-commit checks.
+- Inspect the generated A4 book in `build/<language>/`, chapters in `build/chapters/<language>/` and labs, templates and page extracts in `build/labs/<language>/` and preserve original samples. Verify that clean builds use only versionable sources.
+
+### Print editions
+
+- **Default** — Use realistic, locally rendered opening images for books, chapters and labs. Show one render of the finished object on each lab opening. Give book and chapter covers a collage of five to eight different experiments. Keep everything else vector-only.
+- **Vector** — Add `VECTOR=1` to a book, chapter or lab build to use SVG artwork throughout. Insert `vector/` before the language in each output path. The vector edition must contain no embedded bitmaps.
+- **Illustrated book only** — Use `make illustrated` as an alternative to produce just the illustrated book in `build/illustrated/<language>/`.
+
+For example, compare the same lab in the default and vector editions.
+
+```bash
+make lab rubber-band-car
+make lab rubber-band-car VECTOR=1
+```
+
+### Publication layout
+
+- Edit shared PDF colours and type sizes in `templates/style.yaml`, common lab panels and spacing in `templates/common.tex`, and cover, introduction and contents layout in `tools/publication.py`. Never restyle an individual lab to fit extra text.
+- Follow [the visual guide](docs/brand/README.md) for page design, child-led wording, illustration and proofing. Update that guide when shared conventions change. Verify the one-page card and the construction guide before applying a layout change to a larger batch.
+- Alternative materials and mechanisms are welcome when they preserve the learning goal and a fair test. Compare the rendered lab side by side with the matching pilot using the [authoring checks](docs/authoring.md#-proof-and-hand-off). Keep the layout and illustration style consistent and show the actual parts used.
+- Give the book and every chapter a cover. Show one total per age group. Count a lab once in every group that overlaps the suggested ages of the full activity. Keep a separate task for younger readers out of that count. Read age groups, colours and face symbols from `content/project.yaml` for covers and the three improvement columns. Show the age range on the cover and lab opening. Wrap each progressively harder challenge around its face at the top left. Use the matching age colour and omit repeated age labels.
+- End the book or standalone chapter with one linked contents section listing chapters and labs only. Keep guide subsections in the PDF bookmarks. Link mentions of the printed template in supplies and instructions to the full-size sheet. Check the bookmarks, physical page numbers, inline links, template return and relevant step links. Leave writing and drawing areas completely unruled. Keep the lab title, opening image and sidebar together at the top. Balance spare space below them. Review full-width gaps exceeding 20% of printable height in total, preserving useful response areas and smaller translation buffers. Anchor the whole 🚀 Improve section immediately above the footer.
+
+## Lab authoring
+
+Follow [Write a lab](docs/authoring.md) before drafting. Compare the matching pilot, state the distinct learning goal and check the sources, risks, location, budget and evidence. When delegating, give each lab one owner. The parent integrates shared changes and chapter references, then checks the assembled editions. Use the brief at the end of the guide.
+
+- For parallel labs follow [parallel authoring](docs/authoring.md#parallel-authoring). Each worker edits only the assigned lab, runs only that lab’s builds and checks only owned paths. The parent owns shared files, the handoff, chapter and book assembly and repository-wide lint. Use a settled set of sources for each combined build.
+
+### Design for a second demonstration
+
+- Apply [craftsmanship children can reproduce](docs/authoring.md#craftsmanship-children-can-reproduce) to working models. Choose a recognisable silhouette made with simple cuts, folds and joints. Show the finished build in the opening and the last assembly picture. Test recognition without the title, then match every part to a pictured action, supply and model check. Keep reusable mechanisms accessible.
+
+- Start from a question the child can answer by showing someone what changes. Favour a working toy, instrument or model worth keeping when it makes the principle easier to see. Give the child a meaningful choice and a way to reset it. Keep a bare mechanism when a body would hide a joint, affect the measurement or add disproportionate work. For a temporary observation, a sketch, pattern or result can be the exhibit.
+
+- Review the [play and demonstration criteria](docs/authoring.md#design-for-an-audience) before building and again on the printed page. Check whether a child can repeat the test alone with the specified adult help, invite a friend to predict, demonstrate one change and explain the result from visible evidence. Preserve solo use and all five phases. A toy, a second child and an extra panel are optional.
+
+- Match the opening render to the actual test site. Check the support surface, scale, contacts, clearance, visible action and contrast against the instructions. Keep the model, materials and drawings consistent. Show a floor run on a floor, tabletop work on a suitable table and water in the specified container. Never move a controlled water test to open water for scenery.
+
+### Keep verification proportional to the change
+
+Start at the smallest affected level. After a shared change, proof the matching pilots before expanding the batch. Keep the same source revision, language and edition throughout each comparison.
+
+1. Proof each changed lab as a standalone Czech PDF in both editions first. Correct the source and verify the affected pages. Record the edition, proof path, checks and unresolved limits once. Reuse unchanged pilot and lab proofs.
+2. When a chapter is ready, build that chapter and check its map, age counts, readings, navigation and integration with its labs. Check only affected pages visually. If a defect appears, isolate the smallest failing lab or section, correct and proof it, then repeat the containing check.
+3. Build the whole book for final assembly or changes that affect the book itself. Check the book map, chapter boundaries, contents, page numbers and cross-links. Verify that lab bodies agree across standalone, chapter and book exports, allowing for contextual navigation.
+4. Reuse an existing proof only when the lab, its drawings and renders, shared templates, labels and build inputs still match. Keep logs and previews local. Pass concise results and failing page references between workers. Avoid repeated whole-book builds, scans and model input for individual lab edits. Recheck a prior result when its source, shared dependencies or assembly context change.
+
+### Blind feasibility check
+
+1. Give a fresh low-effort agent only anonymous, numbered pictures from the changed pages in reading order and the youngest age for the full activity. Use GPT-6 Luna for this diagnostic. Withhold titles, captions, paths, source files, previous reviews and expected outcomes. Keep measurements, part marks and safety symbols visible. Have the agent record the setup, action, change and observation before revealing the text.
+
+2. Reveal the reader-facing page with supplies, instructions and adult help. Ask the agent to simulate building and testing it, flag the first point where it gets stuck and identify any unsafe action or missing part. Have the reviewer describe what they would show a friend, how they would reset it and which observation supports the explanation. Judge by the youngest intended reader. Ages 4–6 need the picture sequence to carry the action. Ages 7–9 follow pictures with short written cues. Ages 10+ can use written steps for routine actions. Show difficult joints, flips, moving parts and measurement points at every age.
+
+3. Record the page, first guess and outcome locally. Distinguish a clear action, one short cue and a blocked or unsafe step. Check each apparent blocker against the actual printed page. Correct confirmed gaps at the source, then repeat the affected check with fresh eyes before assembling the chapter. Never award a verification stamp from a simulated walkthrough.
+
+4. Test reconstruction separately. Start from the listed loose parts, with the hero, title and explanation hidden. Require the reviewer to locate each operation on the printed page and account for every joint, orientation, fastening, clearance and adult handoff. Have them point to the fixed and moving parts, distinguish front and rear, demonstrate both settings and explain the reset and measurement. Reopen the check whenever the build, parts or orientation change. An inferred missing operation, extra hint supplying essential information or unsafe action blocks acceptance even when they guessed the outcome. Recheck corrected pages with a fresh reader.
+
+5. Keep separate outcomes for reconstruction, fair test, geometry, layout and navigation. Record the [handoff evidence](docs/authoring.md#reconstruction-record) for each changed lab. Treat unreviewed pages as pending. Neither page fit nor an attractive finished render establishes buildability.
+
+### Authoring assignments and constraints
+
+- Use GPT-6.2 Sol at medium effort for ordinary lab work. For demanding mechanisms, evidence checks or unresolved issues, increase effort or use GPT-6.3 Astra. Reserve GPT-6.1 Terra for very simple, bounded tasks such as checking an existing page for clipping. Use only these models for authoring. Reserve the low-effort exception above for blind diagnostics. Give each worker a concise brief and preserve the same quality checks.
+- Design for indoor or outdoor use. Name the test site, check local rules and weather, and specify when to stop. Require direct adult assistance for fire, strongly recommend adult help with water and require continuous close adult supervision at open water or pools. Repeat the relevant precautions in each standalone guide.
+- Consider [alternative builds and printable parts](docs/authoring.md#optional-builds-and-printable-parts) when a familiar toy or reused part makes the experiment easier to try or share. Check the fit and keep the basic route available without decoration.
+- Prefer reused supplies, including clean drink bottle parts and dry cardboard toilet roll cores for suitable craft structures. Plan CZK 50–200 in materials per experiment and up to CZK 500 per reusable tool. Keep specialist equipment optional or borrowed with a low-cost, accessible alternative. Keep budget exceptions rare and spread across chapters. Ask the family about uncertain supplies or tools before requiring them.
+- Keep each experiment in `content/labs/<slug>/`. Use the descriptive English directory name as the stable lab identifier in every language and chapter. Keep short codes and versions out of names, slugs and links. Follow the lab revision policy below.
+- Choose at least two descriptive English words separated by hyphens for each lab identifier, such as `paper-windsock`. Use at least two words in every localized lab title and outline entry. Check for collisions in the outlines, existing directories and outstanding assignments before reserving a name.
+- Refer to experiments by their localized titles in the book. Keep lab headings independent of chapter membership. Use readable names for files, illustrations and sample editions.
+- Keep emoji and labels paired according to `content/guide/langs/cs.md` and its English translation. Include 🔮 Predict, 🛠️ Build, 🧪 Test, 💡 Understand and 🚀 Improve in every project.
+- Use the shared [five-segment difficulty scale](content/guide/difficulty.svg) beside the label. Fill from the left in progressively darker shades of purple. Show four independent verification stamps without text below adult help. Place the single-line key only on chapter covers, including chapters inside the book. Use a filled stamp for each documented check and a grey outline while pending. In activity instructions reserve the green tick for the Check action. Keep the verification state independent of difficulty. Advance verification only when the relevant evidence is available.
+
+### Lab files
+
+Keep each experiment’s unique Python scripts in its own `scripts/` directory. Keep shared build, typesetting and rendering code in `tools/`.
+
+- Put the layout choice and illustration references in `meta.yaml`. Select the local model with `model`. Use the optional `generator` key only for drawings calculated from measurements. Both names resolve within that lab’s `scripts/` directory, replacing hyphens with underscores and adding `.py`.
+- Give each lab one short `layout.tex` to arrange reusable sections. Keep the body language-neutral and all translatable text in the language files under `langs/`. Use the existing `card` or `guide` layout where it fits. Keep the three age challenges on the base page. Use the [picture guide](docs/authoring.md#picture-guide) for essential assembly or a spatial setup that is unclear at card size, including simple experiments. Reserve the optional extension for an additional activity or [validated conversion](docs/authoring.md#reusing-a-build). Check for reusable equipment and earlier builds before adding parts. Keep the standalone route complete. Add a shared layout only when the existing formats cannot express the content.
+- For cards whose full activity includes ages 4–6, include `drawings/walkthrough.svg`. Add it for older readers when a transition is unclear. The shared card template picks it up by name. Check it alongside the written steps and the comparison at actual print size.
+- Keep editable SVGs in `drawings/` and reserve `drawings/generated/` for local output. Use only numbers, unit symbols, part marks and visual symbols in lab SVGs.
+- Keep unique trial notes, sources and committed changes in the lab README.
+
+### Chapters and shared files
+
+- Use `content/chapters/<slug>/chapter.yaml` for chapter order, artwork and ordered lab references. Keep chapter numbers for ordering.
+- Select five to eight distinct labs for each cover using the ordered `cover` list in `content/project.yaml` or the chapter manifest. Default to the first six labs. In a draft with fewer than five labs, show each available lab once. Overlap picture borders only. Keep the captions legible and the link regions separate. Verify links in standalone chapters and in the book.
+- Put a single linked map immediately after each cover. The book map links to chapter covers and repeats each chapter’s three age counts with the same faces and age colours. A chapter map links to every local lab, ordered by difficulty and duration. Fit the full set on one page. Show age faces and range, clock and duration, and the five-part purple scale on the right of each card. Keep faces and clocks equal in size across that map and centre the icons and their value together.
+- Use transparent artwork on map cards. Keep water, shadow, night sky or another surface only when it explains the experiment or preserves essential contrast. For a decorative backdrop needed on the lab page or cover collage, mark each self-closing SVG rectangle or path with `data-map="hide"`. Check the thumbnail against the card colour and keep all meaningful parts visible.
+- Begin each chapter’s reading section with a short `invitation` that connects familiar situations and sparks curiosity. Write 2–20 illustrated readings in the chapter’s language files. Pair short readings on A4 and enlarge an unpaired reading. Show a principle through a question, story, explanation and three everyday cases. Let ideas connect multiple activities or subjects. Link selected cases using a local lab slug as the key. Use `related_lab` for a useful connection elsewhere in the full book. Only the map needs to include every lab.
+- Add a `check` only when drawing, predicting or explaining a new situation tests understanding. Give that topic a full page and use the spare space for an unruled response area. Omit answer boxes on reading-only pages. Keep chapter illustrations in `content/chapters/<slug>/drawings/` and follow the [chapter layout](docs/brand/README.md#chapter-introduction).
+- Use `langs/` for translations in labs, chapters and shared content. Keep common labels in `content/langs/<language>.yaml` and symbols in `content/guide/`. Store each reusable symbol in its group as an individual SVG, such as `phases/predict.svg`. Link it directly in Markdown, use its emoji in translations and use `\labicon{phases/predict}` in TeX.
+- Keep shared credit and content licensing in `content/project.yaml` and the MIT license at the repository root.
+- Maintain shared templates in `templates/` and a single build entry point in `tools/build.py`.
+
+## Models and visual checks
+
+Use editable SVGs and geometry scripts as the primary artwork. Keep generated diagrams, scenes, renders, PDFs, Blender exports, photos and raster previews local, including intermediate bitmaps.
+
+### Geometry and illustrations
+
+- Build an internal 3D model for every experiment. Store its dimensions in centimetres in `dimensions.yaml` and its unique geometry and fit checks in a Python script in the lab’s `scripts/` directory. Share scene setup and rendering in `tools/studio.py`.
+- Run `make model <name>` to measure the assembled geometry, including the variants children compare. Record the measurements in the lab README and mark `geometry` only after a pass. Recheck after changes to dimensions, the assembly or its model. Keep unchecked concepts out of published guides. Run `make render <name>` to inspect the finished object. Choose a background that contrasts with the object.
+- Use schematic SVGs for building steps, measurements and cutting sheets. Prefer editable SVG for fixed illustrations. A static illustration needs no generator.
+- Follow the [building step guide](docs/brand/README.md#building-steps). Pair cropped details with a marked whole assembly, show both sides of a flip and use a model-checked oblique view for depth. Check the sequence with the paragraphs covered.
+- In the small whole-model view, keep one target in full colour inside a blue ring with a white rim. Fade the surrounding assembly and connect the ring to its detail with two thin blue lines. Apply the same rule to hand-drawn and generated SVGs. Verify the focus in colour and greyscale at A4 size.
+- In enlarged or partial views, mark continuing material with a thin wavy break line. Preserve actual edges and corners. Keep break lines off cutting templates.
+- Use Python for geometry that depends on measurements. When dimensions change, check calculated drawings, hand-edited SVGs, captions, translations and printed scale together.
+
+> A static render cannot establish physical performance.
+
+### A4 page checks
+
+- Make the child the builder and experimenter. Put instructions in light panels. Place adult guidance in a pale box directly below difficulty in the right column. Mark adult-only operations in the relevant steps and return the next action to the child.
+- Use the shared vertical stack for age, time and difficulty with verification separate. Use the shared two-row preparation table for materials on the left and reusable tools on the right. Keep the darker headers and lighter lists in the shared palette. Give each item an icon, the item name and any necessary dimensions. Put suitable alternatives in parentheses when available.
+- Give every troubleshooting symptom its own schematic of the visible fault above the title and a remedy below. Verify each rendered box in both Czech editions. Hide the text and check that the fault is recognizable and matches the remedy. Confirm the step link. Recheck the affected boxes in the chapter and book at assembly. Allow different widths in a row and align the dividers and bottoms.
+- Use the localized book name from `content/langs/<language>.yaml` throughout the PDF. Set the 8 pt footer with the book name on the left and `Borovec et al. / CC BY 4.0` on the right. Keep navigation between them. On lab pages link the chapter number and title on the left to the chapter map and the lab name on the right to its opening. Use the book name for a standalone lab.
+- Use Noto Sans with a sans-serif fallback. Aim for bold 14 pt dimension labels and verify at least 13 pt at final print size.
+- Check fitting, contrast and the 1:1 calibration square on the Czech illustrated and vector pages. Use `make lab <name> PAGES=2-3` to inspect selected pages. Keep the English translation complete and check matching keys, list lengths, measurements and safety guidance from source. Report the edition actually proofed.
+
+## Lab changelogs and versions
+
+Keep process decisions in this file as the workflow evolves. Keep a `## 📝 Changelog` section in each lab README for committed changes only. During drafting, leave it unchanged. Keep pending notes in `.private/` if needed.
+
+Use the fixed `initial_lab_version` from `content/project.yaml` for every new lab. Keep one version across languages and editions. Print it in small type beside the linked lab title on every lab page, including templates.
+
+When the user explicitly authorizes a commit, follow these steps.
+
+1. Review the complete lab changes since the previous commit, including new files.
+2. Consolidate all edits to each affected lab into one concise English entry describing the net changes. Omit intermediate revisions, reverted work and changes with no remaining effect.
+3. For an existing lab, set `version: vX.y` in its `meta.yaml` once for the combined reader-facing changes. Increment X and reset y to zero for a new feature or extension. Increment y for fixes alone. Leave the version unchanged for drafts, rebuilds and shared presentation changes. Include the version in the entry and check the rebuilt header.
+4. Keep earlier entries intact and list the newest first. Include the entry in the same commit as the lab changes.
+5. If a commit is cancelled or fails, keep the proposed entry and version in private notes until retrying. Restore the previous published version and do not increment twice.
+
+Use Git's committer timestamp as the sole time record. Use `git log --format='%cI %s' -- content/labs/<slug>/` with the actual directory name to look up committed versions. Do not timestamp drafts, invent release dates or add a separate commit to record a timestamp.
+
+> This process never grants permission to commit.

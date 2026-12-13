@@ -1,0 +1,67 @@
+default_language_version:
+  python: python3
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: check-case-conflict
+      - id: check-yaml
+      - id: check-json
+      - id: check-toml
+      - id: check-xml
+        types: [file]
+        files: \.(xml|svg)$
+      - id: check-added-large-files
+        args: ["--maxkb=450", "--enforce-all"]
+      - id: check-docstring-first
+      - id: detect-private-key
+
+  - repo: https://github.com/rbubley/mirrors-prettier
+    rev: v3.9.9
+    hooks:
+      - id: prettier
+        files: \.(html|yml|yaml)$
+        args: ["--print-width=120"]
+
+  - repo: https://github.com/codespell-project/codespell
+    rev: v2.4.3
+    hooks:
+      - id: codespell
+        additional_dependencies: [tomli]
+        exclude: /langs/(outline\.)?cs\.(yaml|md)$|/test\.csv$
+
+  - repo: https://github.com/PyCQA/docformatter
+    rev: v1.7.8
+    hooks:
+      - id: docformatter
+        language_version: python3.11
+        additional_dependencies: [tomli]
+        args: ["--in-place", "--config", "pyproject.toml"]
+        exclude: ^tools/_tests/
+
+  - repo: https://github.com/pre-commit/mirrors-mypy
+    rev: v2.4.0
+    hooks:
+      - id: mypy
+        name: typing
+        language_version: python3.11
+        # Blender loads each model and composition as a separate script.
+        files: ^(tools/|content/labs/[^/]+/scripts/)
+
+  - repo: https://github.com/executablebooks/mdformat
+    rev: 1.0.0
+    hooks:
+      - id: mdformat
+        args: ["--number", "--wrap=keep"]
+        # Preserve the line break between a GitHub alert marker and its message.
+        additional_dependencies: [mdformat-gfm, mdformat-ruff, mdformat_frontmatter]
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.16.10
+    hooks:
+      - id: ruff-check
+        args: ["--fix"]
+      - id: ruff-format

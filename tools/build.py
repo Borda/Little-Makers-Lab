@@ -1,0 +1,469 @@
+"""Publish individual experiments, chapters and complete editions from source.
+
+Purpose: Let editors assemble the same activity in several chapters without duplicating files.
+Scope: Resolve chapter membership and translations, render both shared layouts in disposable working directories,
+    typeset the learning introductions and assemble bookmarked A4 PDFs.
+Usage: Use make cs, make chapter vehicles, make lab paper-bridge or make list at the repository root.
+Outputs: Publish books under build/, chapters under build/chapters/ and activities under build/labs/.
+    Separate editions by language and rendering mode. Keep scenes under build/models/<lab>/.
+Failure: Reject unknown selections, missing translations and broken references. Surface failed lab commands and
+    keep previously published PDFs when a source cannot be built.
+Used by: The root Makefile. The same lab metadata drives every selection.
+"""
+
+import argparse
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+import publication
+import pymupdf
+import yaml
+from typeset import SIZES, age_range, typeset
+
+ROOT = Path(__file__).resolve().parents[1]
+CONTENT = ROOT / "content"
+LABS = CONTENT / "labs"
+CHAPTERS = CONTENT / "chapters"
+MODELS = ROOT / "build/models"
+IGNORE = shutil.ignore_patterns(
+    "out", "samples", "art", "generated", "__pycache__", "*.blend", "*.pdf", "*.log", "*.aux"
+)
+
+
+def read(path: Path) -> dict:
+    """Load a single metadata or translation file with a useful missing-file error."""
+    if not path.is_file():
+        raise SystemExit(f"Missing source: {path.relative_to(ROOT)}")
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+def artwork_tool(directory: Path, name: str) -> Path:
+    """Resolve a YAML name within the owning lab’s scripts or the chapter scene directory."""
+    if not isinstance(name, str) or not re.fullmatch(r"[a-z][a-z0-9-]*", name):
+        raise SystemExit(f"Invalid script name in {directory}: {name}")
+    path = (directory / (name.replace("-", "_") + ".py")).resolve()
+    if path.parent != directory or not path.is_file():
+        raise SystemExit(f"Unknown script in {directory}: {name}")
+    return path
+
+
+def prepare(source: Path, folder: Path, meta: dict) -> None:
+    """Isolate authored inputs and share one set of measurements between drawings and Blender."""
+    shutil.copytree(source, folder, ignore=IGNORE)
+    out = folder / "out"
+    out.mkdir()
+    dimensions = source / "dimensions.yaml"
+    if dimensions.is_file():
+        data = read(dimensions)
+        (out / "geometry.json").write_text(json.dumps(data), encoding="utf-8")
+    if "generator" in meta:
+        generator = artwork_tool(source / "scripts", meta["generator"])
+        subprocess.run([sys.executable, generator], cwd=folder, check=True)
+
+
+def run_blender(folder: Path, *options: str) -> None:
+    """Run the studio with isolated preferences and output files."""
+    blender = shutil.which("blender") or "/Applications/Blender.app/Contents/MacOS/Blender"
+    if not Path(blender).is_file():
+        raise SystemExit("Install Blender via make install or use VECTOR=1 for PDF builds.")
+    args = [blender, "--background", "--factory-startup"]
+    # Concurrent authors can share CPU capacity without changing a solo render.
+    threads = os.environ.get("BLENDER_THREADS")
+    if threads is not None:
+        if not re.fullmatch(r"[0-9]{1,4}", threads) or int(threads) > 1024:
+            raise SystemExit("BLENDER_THREADS must be an integer from 0 to 1024.")
+        args.extend(["--threads", threads])
+    args.extend(["--python-exit-code", "1", "-P", str(ROOT / "tools/studio.py"), "--", *options])
+    env = os.environ.copy()
+    env.update(HOME=str(folder), BLENDER_USER_RESOURCES=str(folder / "out/blender"))
+    subprocess.run(args, cwd=folder, env=env, check=True)
+
+
+def build_model(source: Path, render: bool) -> None:
+    """Check a lab’s dimensions and build the 3D scene in a clean working copy."""
+    meta = read(source / "meta.yaml")
+    model = artwork_tool(source / "scripts", meta.get("model", ""))
+    if not (source / "dimensions.yaml").is_file():
+        raise SystemExit(f"Missing dimensions.yaml for {source.name}.")
+    target = MODELS / source.name
+    target.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=target) as temp:
+        folder = Path(temp) / source.name
+        prepare(source, folder, meta)
+        out = folder / "out"
+        (out / "views.json").write_text(json.dumps(meta["views"]), encoding="utf-8")
+        options = ["--model", str(model)]
+        if render:
+            options.append("--render")
+        run_blender(folder, *options)
+        outputs = ["model.blend"]
+        if render:
+            outputs.extend(["preview.png", "lab.png"])
+            for image in outputs[1:]:
+                with pymupdf.open(out / image) as preview:
+                    if preview[0].rect.is_empty:
+                        raise SystemExit(f"Empty render for {source.name}.")
+        for name in outputs:
+            if not (out / name).stat().st_size:
+                raise SystemExit(f"Empty {name} for {source.name}.")
+        for name in outputs:
+            (out / name).replace(target / name)
+            print((target / name).relative_to(ROOT))
+
+
+def render_views(source: Path) -> Path:
+    """Refresh the chapter and lab angles together when the geometry or lighting changes."""
+    target = MODELS / source.name
+    meta = read(source / "meta.yaml")
+    model = artwork_tool(source / "scripts", meta.get("model", ""))
+    inputs = [source / "dimensions.yaml", source / "meta.yaml", model, ROOT / "tools/studio.py"]
+    # Refresh only the models using the changed scene helpers.
+    script = model.read_text(encoding="utf-8")
+    for module in ("playroom", "basin", "liquids", "garden"):
+        if f"from {module} import " in script:
+            inputs.append(ROOT / f"tools/{module}.py")
+    if "generator" in meta:
+        inputs.append(artwork_tool(source / "scripts", meta["generator"]))
+    if "craft" in meta:
+        # The printed artwork can also supply the folded model's packed texture.
+        inputs.append(source / "drawings/craft.svg")
+    newest = max(p.stat().st_mtime_ns for p in inputs)
+    if any(
+        not view.is_file() or view.stat().st_mtime_ns < newest
+        for view in (target / "preview.png", target / "lab.png", target / "model.blend")
+    ):
+        build_model(source, render=True)
+    return target
+
+
+def render_lab(source: Path, work: Path, language: str, labels: dict, project: dict, illustrated: bool) -> Path:
+    """Run a lab in isolation and collect only the freshly generated guide and optional template."""
+    target = work / f"{source.name}.pdf"
+    if target.exists():
+        return target
+
+    text = read(source / f"langs/{language}.yaml")
+    title = text.get("title")
+    if not isinstance(title, str) or sum(any(char.isalpha() for char in word) for word in title.split()) < 2:
+        raise SystemExit(f"Use at least two words for the {language} title of {source.name}.")
+    print(f"Building {source.name} ({language})", flush=True)
+    folder = work / source.name
+    meta = read(source / "meta.yaml")
+    prepare(source, folder, meta)
+    try:
+        if illustrated:
+            shutil.copyfile(render_views(source) / "lab.png", folder / "out/lab.png")
+        typeset(folder, meta, text, labels, project, illustrated)
+    except (KeyError, ValueError, TypeError) as error:
+        raise SystemExit(f"Invalid {source.name} ({language}) data: {error}") from error
+    (folder / "guide.pdf").replace(target)
+    template = folder / "out/template.pdf"
+    if template.exists():
+        template.replace(work / f"{source.name}-template.pdf")
+    return target
+
+
+def cover_art(page, guides, selection, illustrated, work, *, book=False):
+    """Choose real guides in this edition, keeping the editor's favourites first."""
+    if not isinstance(selection, list) or not all(isinstance(item, str) for item in selection):
+        raise ValueError("Cover selections must be a list of lab names.")
+    if len(selection) > 8 or len(set(selection)) != len(selection):
+        raise ValueError("Choose up to eight distinct cover labs.")
+    missing = set(selection).difference(guides)
+    if missing:
+        raise ValueError(f"Unknown cover labs: {sorted(missing)}")
+    chosen = selection.copy()
+    limit = len(selection) if len(selection) >= 5 else 6
+    for ref in guides:
+        if len(chosen) >= limit:
+            break
+        if ref not in chosen:
+            chosen.append(ref)
+    pictures = []
+    for ref in chosen:
+        source = LABS / ref if illustrated else work.resolve() / ref
+        if illustrated:
+            image = render_views(source) / "preview.png"
+        else:
+            image = (source / read(source / "meta.yaml")["image"]).resolve()
+            if not image.is_relative_to(source / "drawings") or image.suffix != ".svg" or not image.is_file():
+                raise SystemExit(f"Invalid cover for {ref}.")
+        pictures.append((image, *guides[ref]))
+    publication.collage(page, pictures, book=book)
+
+
+def lab_version(meta: dict, initial: str) -> str:
+    """Resolve the printed feature and fix numbers without decimal conversion."""
+    value = meta.get("version", initial)
+    if not isinstance(value, str) or not re.fullmatch(r"v(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)", value):
+        raise ValueError(f"Expected lab version vX.y, got {value!r}")
+    return value
+
+
+def build(scope: str, name: str | None, language: str, work: Path, illustrated: bool) -> None:
+    """Follow explicit chapter order and reuse a lab PDF when several chapters reference it."""
+    labs = {p.parent.name: p.parent for p in LABS.glob("*/meta.yaml")}
+    chapters = {p.parent.name: p for p in CHAPTERS.glob("*/chapter.yaml")}
+    reserved = {
+        "install",
+        "lint",
+        "test",
+        "cs",
+        "en",
+        "book",
+        "chapter",
+        "lab",
+        "list",
+        "model",
+        "render",
+        "illustrated",
+    }
+    for slug in labs.keys() | chapters.keys():
+        if not re.fullmatch("[a-z][a-z0-9-]*", slug) or slug in reserved:
+            raise SystemExit(f"Invalid or reserved name: {slug}")
+    for slug in labs:
+        if not re.fullmatch(r"[a-z][a-z0-9]*(?:-[a-z][a-z0-9]*)+", slug):
+            raise SystemExit(f"Use at least two hyphen-separated English words for the lab name: {slug}")
+        if slug.startswith("chapter-") or slug.endswith("-template"):
+            raise SystemExit(f"Lab name conflicts with generated file names: {slug}")
+    if scope == "list":
+        for slug, path in sorted(chapters.items()):
+            print(f"{slug} -> {', '.join(read(path)['labs'])}")
+        print("Labs:", ", ".join(sorted(labs)))
+        return
+    if scope in {"model", "render"}:
+        if name not in labs:
+            raise SystemExit(f"Unknown lab: {name}. Run make list.")
+        build_model(labs[name], render=scope == "render")
+        return
+    project = read(CONTENT / "project.yaml")
+    labels = read(CONTENT / f"langs/{language}.yaml")
+    project["name"] = labels["book_name"]
+    if scope == "lab":
+        if name not in labs:
+            raise SystemExit(f"Unknown lab: {name}. Run make list.")
+        render_lab(labs[name], work, language, labels, project, illustrated)
+        return
+    if scope == "chapter" and name not in chapters:
+        raise SystemExit(f"Unknown chapter: {name}. Run make list.")
+
+    selected = [(slug, read(path)) for slug, path in chapters.items() if not name or slug == name]
+    if not selected:
+        raise SystemExit("No chapters found.")
+    numbers = [chapter["number"] for _, chapter in selected]
+    if any(type(n) is not int or n < 1 for n in numbers) or len(set(numbers)) != len(numbers):
+        raise SystemExit("Each chapter needs a unique positive integer number.")
+    with pymupdf.open() as book:
+        book_cards = []
+        if scope != "chapter":
+            book.new_page(width=publication.A4[0], height=publication.A4[1])
+            book.new_page(width=publication.A4[0], height=publication.A4[1])
+        bookmarks: list[list] = []
+        ages: dict[str, range] = {}
+        versions: dict[str, str] = {}
+        destinations: dict[str, tuple[str, int]] = {}
+        related = []
+        for slug, chapter in sorted(selected, key=lambda pair: pair[1]["number"]):
+            refs = chapter["labs"]
+            if not isinstance(refs, list) or not refs or len(set(refs)) != len(refs):
+                raise SystemExit(f"{slug} needs a nonempty list of distinct labs.")
+            for ref in refs:
+                if ref not in labs:
+                    raise SystemExit(f"Unknown lab in {slug}: {ref}")
+                if ref not in ages:
+                    try:
+                        meta = read(labs[ref] / "meta.yaml")
+                        ages[ref] = age_range(meta.get("age"))
+                        versions[ref] = lab_version(meta, project["initial_lab_version"])
+                    except ValueError as error:
+                        raise SystemExit(f"Invalid metadata in {ref}: {error}") from error
+            copy = read(CHAPTERS / slug / f"langs/{language}.yaml")
+            with pymupdf.open() as section:
+                front = section.new_page(width=publication.A4[0], height=publication.A4[1])
+                chapter_ages = [ages[r] for r in refs]
+                publication.cover(front, project, labels, chapter_ages, (chapter["number"], copy))
+                section.new_page(width=publication.A4[0], height=publication.A4[1])
+                cases = publication.introduction(section, chapter, copy, labels, project, CHAPTERS / slug / "drawings")
+                local_labs = {}
+                last_pages = {}
+                toc = [[1, copy["title"], 1]]
+                if "related_lab" in chapter:
+                    related.append((len(book) + len(section) - 1, chapter["related_lab"]))
+                for ref in refs:
+                    guide_path = render_lab(labs[ref], work, language, labels, project, illustrated)
+                    title = read(labs[ref] / f"langs/{language}.yaml")["title"]
+                    offset = len(section)
+                    toc.append([2, title, offset + 1])
+                    local_labs[ref] = (title, offset + 1)
+                    destinations.setdefault(ref, (title, len(book) + offset + 1))
+                    with pymupdf.open(guide_path) as guide:
+                        toc.extend([3, name, offset + page] for _, name, page in guide.get_toc()[1:])
+                        section.insert_pdf(guide)
+                    last_pages[ref] = len(section) - 1
+                    chapter_label = f"{labels['chapter']} {chapter['number']:02}  /  {copy['title']}"
+                    for page_index in range(offset, len(section)):
+                        publication.lab_header(
+                            section[page_index],
+                            chapter_label,
+                            title,
+                            offset + 1,
+                            version=versions[ref],
+                            in_chapter=True,
+                        )
+                cover_art(section[0], local_labs, chapter.get("cover", []), illustrated, work)
+                tiles = []
+                for ref, (title, destination) in local_labs.items():
+                    source = work.resolve() / ref
+                    meta = read(source / "meta.yaml")
+                    if "reuse" in meta:
+                        reused = meta["reuse"]
+                        if reused == ref or reused not in local_labs:
+                            raise ValueError(f"{ref} needs a different lab in this chapter to reuse.")
+                        source_title, _ = local_labs[reused]
+                        # An optional printable net follows the conversion instructions.
+                        page_index = last_pages[ref] - int("craft" in meta)
+                        (bounds,) = section[page_index].search_for(source_title)
+                        cases.append((page_index, bounds, reused))
+                    drawing = (source / meta["image"]).resolve()
+                    if not drawing.is_relative_to(source / "drawings") or drawing.suffix != ".svg":
+                        raise ValueError(f"Invalid map image for {ref}.")
+                    tiles.append((meta, title, destination, drawing, source / "out/difficulty.pdf"))
+                publication.chapter_map(section[1], copy["title"], tiles, labels, project)
+                # Resolve cases against this chapter before copying it into the book. A repeated
+                # lab must open at its local occurrence in both the book and standalone export.
+                for page_index, bounds, ref in cases:
+                    _, destination = local_labs[ref]
+                    page = section[page_index]
+                    publication.jump(page, bounds, destination)
+                    # insert_pdf reads the cached link list while this page is still referenced.
+                    # Reload after adding the link so the book includes the last case as well.
+                    section.reload_page(page)
+                if scope != "chapter":
+                    book_cards.append((chapter["number"], copy["title"], len(book) + 1, tiles[0][3], chapter_ages))
+                    bookmarks.extend([level, title, page + len(book)] for level, title, page in toc)
+                    # Copy only the chapter body. Local folios and contents belong to its own export.
+                    book.insert_pdf(section)
+                if scope != "illustrated":
+                    publication.finish(section, toc, project, labels)
+                    section.save(work / f"chapter-{slug}.pdf", garbage=4, deflate=True)
+        if scope != "chapter":
+            publication.cover(book[0], project, labels, list(ages.values()))
+            cover_art(book[0], destinations, project.get("cover", []), illustrated, work, book=True)
+            publication.book_map(book[1], book_cards, labels, project)
+            for page_index, target in related:
+                if target in destinations:
+                    title, page_number = destinations[target]
+                    bounds = (44, 756, 550, 793)
+                    publication.text(
+                        book[page_index],
+                        bounds,
+                        labels["related"] + "   →   " + title,
+                        SIZES["prompt"],
+                        publication.TEAL,
+                    )
+                    publication.jump(book[page_index], bounds, page_number)
+            publication.finish(book, bookmarks, project, labels)
+            book.save(work / "book.pdf", garbage=4, deflate=True)
+
+
+def main() -> None:
+    """Validate a Make selection and publish the completed files from a temporary build."""
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("scope", choices=("book", "chapter", "lab", "list", "model", "render", "illustrated"))
+    parser.add_argument("name", nargs="?")
+    parser.add_argument("--language", default="cs")
+    parser.add_argument("--pages", help="Export one lab page or a range, e.g. 2-4.")
+    parser.add_argument("--vector", action="store_true", help="Use SVG covers and skip Blender.")
+    args = parser.parse_args()
+    if args.vector and args.scope in {"render", "model", "illustrated"}:
+        parser.error("Choose a book, chapter or lab for a vector edition.")
+    if args.pages and (args.scope != "lab" or not re.fullmatch(r"[1-9][0-9]{0,3}(-[1-9][0-9]{0,3})?", args.pages)):
+        parser.error("Use PAGES=2 or PAGES=2-4 with a lab.")
+    if not re.fullmatch("[a-z][a-z0-9-]*", args.language):
+        parser.error("Expected a language code such as cs or en.")
+    if (args.scope in {"chapter", "lab", "model", "render"}) != bool(args.name):
+        parser.error("Specify one name for chapter, lab, model or render.")
+    output = ROOT / "build"
+    edition = Path(args.language)
+    if args.vector:
+        edition = "vector" / edition
+    elif args.scope == "illustrated":
+        edition = "illustrated" / edition
+    output.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=output) as temp:
+        work = Path(temp)
+        build(args.scope, args.name, args.language, work, not args.vector)
+        files = sorted(work.glob("*.pdf"))
+        book_name = read(CONTENT / f"langs/{args.language}.yaml")["book_name"] if files else ""
+        initial = read(CONTENT / "project.yaml")["initial_lab_version"] if files else ""
+        for path in files:
+            with pymupdf.open(path) as pdf:
+                # A loose PDF can belong to several chapters. Give it a neutral heading.
+                if path.stem != "book" and not path.stem.startswith("chapter-"):
+                    ref = path.stem.removesuffix("-template")
+                    title = read(LABS / ref / f"langs/{args.language}.yaml")["title"]
+                    version = lab_version(read(LABS / ref / "meta.yaml"), initial)
+                    for page in pdf:
+                        publication.lab_header(page, book_name, title, 1, version=version, in_chapter=False)
+                    pdf.saveIncr()
+                if not len(pdf) or any(
+                    abs(p.rect.width - 595.276) > 0.5 or abs(p.rect.height - 841.89) > 0.5 for p in pdf
+                ):
+                    raise SystemExit(f"Expected A4 pages in {path.name}.")
+                openings: dict[int, int] = {}
+                if not args.vector and not path.stem.endswith("-template"):
+                    if path.stem == "book" or path.stem.startswith("chapter-"):
+                        # The last bookmark opens the printed contents. Guide subsections stay vector-only.
+                        openings = {index - 1: level for level, _, index in pdf.get_toc()[:-1] if level <= 2}
+                        if path.stem == "book":
+                            openings[0] = 1
+                    else:
+                        openings = {0: 2}
+                for page in pdf:
+                    images = page.get_image_info()
+                    if page.number in openings:
+                        expected = 1
+                        if openings[page.number] == 1:
+                            # Each card has one local link. Footer navigation sits below the collage.
+                            expected = sum(
+                                link["kind"] == pymupdf.LINK_GOTO and link["from"].y0 < 560 for link in page.get_links()
+                            )
+                        if not 1 <= expected <= 8 or len(images) != expected:
+                            raise SystemExit(f"Unexpected image count on opening page {page.number + 1}.")
+                    elif images:
+                        raise SystemExit(f"Bitmap in {path.name}, page {page.number + 1}. Use vector artwork.")
+        if args.pages:
+            start, _, end = args.pages.partition("-")
+            first, last = int(start), int(end or start)
+            with pymupdf.open(work / f"{args.name}.pdf") as guide, pymupdf.open() as part:
+                if not first <= last <= len(guide):
+                    parser.error(f"Choose pages between 1 and {len(guide)} in order.")
+                part.insert_pdf(guide, from_page=first - 1, to_page=last - 1)
+                name = f"{args.name}-{args.pages}.pdf"
+                part.save(work / name, garbage=4, deflate=True)
+                files = [work / name]
+        # A book or chapter produces a mixed batch. Keep staging flat until every PDF passes validation.
+        for path in files:
+            if path.name == "book.pdf":
+                folder = output / edition
+            elif args.scope == "illustrated":
+                continue
+            elif path.stem.startswith("chapter-"):
+                folder = output / "chapters" / edition
+            else:
+                folder = output / "labs" / edition
+                if args.pages:
+                    folder /= "parts"
+            folder.mkdir(parents=True, exist_ok=True)
+            published = path.replace(folder / path.name)
+            print(published.relative_to(ROOT))
+
+
+if __name__ == "__main__":
+    main()

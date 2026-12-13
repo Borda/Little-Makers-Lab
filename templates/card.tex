@@ -1,0 +1,52 @@
+@@common@@
+\geometry{top=13mm}
+\newcommand{\head}[1]{\par{\labsection #1\par}\vspace{1.5mm}}
+\newcommand{\step}[2]{\par\noindent\hangindent=6mm\makebox[6mm][l]{\color{labteal}\bfseries #1.}#2\par\vspace{1mm}}
+\newcommand{\cardintro}{%
+\begin{minipage}[t]{\artwidth}\vspace{0pt}\raggedright
+\labtitle{@@title@@}
+\vspace{2mm}{\large @@question@@\par}
+\par\vspace{2mm}
+\includegraphics[width=\linewidth]{@@imagepath@@}\par
+\centering\large\bfseries\textcolor{labblue}{@@gap@@ @@caption@@}
+\end{minipage}\hfill
+\labsidebar{}\par\vspace{2mm minus .7mm}\vfill\nointerlineskip%
+}
+% The facts column and supply table use a slightly smaller inset on a single sheet.
+\setlength{\panelpadding}{2.4mm}
+\renewcommand{\supplystretch}{1.3}
+\newcommand{\writtensteps}{%
+\raggedright
+\step{1}{@@steps0@@}
+\step{2}{@@steps1@@}
+\step{3}{@@steps2@@}
+\step{4}{@@steps3@@}
+}
+\newcommand{\instructions}{%
+\vfill\nointerlineskip
+\if\relax\detokenize{@@walkthrough@@}\relax
+  {\head{@@how@@}\writtensteps}%
+\else
+  \begin{minipage}{.36\linewidth}\raggedright\head{@@how@@}\includegraphics[width=\linewidth]{@@walkthrough@@}\end{minipage}\hfill
+  \begin{minipage}{.62\linewidth}\small\writtensteps\end{minipage}\par
+\fi
+\vspace{2mm minus .7mm}\vfill\nointerlineskip%
+}
+\newcommand{\compare}[1]{%
+\begin{minipage}[t]{.49\linewidth}\head{@@test@@}
+\small\renewcommand\arraystretch{1.85}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcc@{}}
+\bfseries @@rows0@@&\bfseries @@rows1@@&\bfseries @@rows2@@\\\hline
+@@variants0@@&&\\\hline
+@@variants1@@&&\\\hline
+@@variants2@@&&\\\hline
+\end{tabular*}
+\end{minipage}\hfill
+\begin{minipage}[t]{.45\linewidth}\raggedright\head{@@why@@}\small @@reason@@\par\vspace{2mm}
+\includegraphics[width=\linewidth]{#1}\end{minipage}\par
+\vspace{1.5mm minus .6mm}%
+}
+\newcommand{\challenges}{\agechallenges{\head{@@improve@@}}}
+\begin{document}\raggedright\color{labink}
+@@layout@@
+\end{document}

@@ -1,0 +1,15 @@
+\newpage
+\labtitle{🛠️ @@construction_title@@}
+\newcommand{\buildstage}[4]{%
+  \vfill\nointerlineskip
+  \begin{minipage}{.49\linewidth}\includegraphics[width=\linewidth]{#2}\end{minipage}\hfill
+  \begin{minipage}{.48\linewidth}\raggedright
+  \head{#1. #3}\small #4\par\end{minipage}\par
+}
+\buildstage{1}{@@build_image1@@}{@@build_title1@@}{@@build_text1@@}
+\buildstage{2}{@@build_image2@@}{@@build_title2@@}{@@build_text2@@}
+\buildstage{3}{@@build_image3@@}{@@build_title3@@}{@@build_text3@@}
+\buildstage{4}{@@build_image4@@}{@@build_title4@@}{@@build_text4@@}
+\vfill
+{\color{labblue}\bfseries\underline{@@construction_return@@}}\par
+\footrulebar

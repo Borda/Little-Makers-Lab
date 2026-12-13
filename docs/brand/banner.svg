@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title description">
+  <title id="title">Little Makers Lab — Small hands. Big discoveries.</title>
+  <desc id="description">A cardboard car rolls along a folded paper bridge between two stacks of books. A paper plane loops above the hand-lettered name.</desc>
+  <defs>
+    <g id="spark">
+      <path d="M0 -16Q2 -2 14 0Q2 2 0 16Q-2 2 -14 0Q-2 -2 0 -16Z"/>
+    </g>
+    <g id="wheel" stroke="#153449" stroke-width="4">
+      <circle cx="7" cy="-4" r="44" fill="#ad6b37"/>
+      <circle r="44" fill="#edc184"/>
+      <circle r="36" stroke="#fff1d8" stroke-width="2.5" fill="none"/>
+      <path d="M-31 -18Q-22 -35 -3 -36M14 33Q24 29 30 19" fill="none" stroke="#fffaf0" stroke-width="4"/>
+      <path d="M-19 18h14m-8 5h16M8 -19h12" stroke="#c88845" stroke-width="2.5"/>
+      <circle r="10" fill="#fff1d8"/>
+      <circle r="4" fill="#153449" stroke="none"/>
+    </g>
+    <g id="book" stroke="#153449" stroke-width="3">
+      <path d="M10 0H120L142 -14H32Z" fill="#fff" fill-opacity=".72"/>
+      <path d="M119 0L141 -14V10L119 24Z" fill="#fffae9"/>
+      <path d="M120 8L138 -4M120 15L138 3" stroke="#d4ae7f" stroke-width="2"/>
+      <path d="M120 0H12Q0 0 0 12T12 24H120Z"/>
+      <path d="M16 7H84M16 13H40" opacity=".5" stroke="white" stroke-width="3"/>
+      <path d="M101 1V23M109 1V23" opacity=".75" stroke="#153449" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <rect width="1280" height="360" rx="26" fill="#fffaef"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M813 283C751 240 793 164 851 131S935 19 1052 28C1172 37 1243 136 1204 219S1035 316 946 317Q864 316 813 283Z" fill="#d9f1e9"/>
+    <path d="M820 285C876 302 1183 301 1225 284L1204 308Q1095 340 810 306Z" fill="#b9e3da"/>
+    <path d="M363 77C448 33 514 103 560 77S556 30 540 55S584 113 653 58" stroke="#419b94" stroke-width="3" stroke-dasharray="7 9" fill="none"/>
+    <g stroke="#153449" stroke-width="3">
+      <path d="M650 47L741 26L693 97L681 68Z" fill="#fff"/>
+      <path d="M650 47L741 26L670 61Z" fill="#9adbd3"/>
+      <path d="M670 61L673 84L686 71L741 26Z" fill="#066e69"/>
+      <path d="M673 84L681 68L741 26Z" fill="#fac151"/>
+    </g>
+    <use xlink:href="#spark" transform="translate(85 72) scale(1.05)" fill="#fac151"/>
+    <use xlink:href="#spark" transform="translate(115 55) scale(.5)" fill="#e87443"/>
+    <use xlink:href="#spark" transform="translate(1206 72) scale(1.1)" fill="#066e69"/>
+    <use xlink:href="#spark" transform="translate(1179 48) scale(.55)" fill="#fac151"/>
+    <use xlink:href="#spark" transform="translate(808 82) scale(.72)" fill="#e87443"/>
+
+    <!-- Rounded, hand-lettered wordmark. The orange dot is the i in Little. -->
+    <g id="wordmark" transform="translate(73 117) scale(.94)" stroke="#153449" fill="none" stroke-width="14">
+      <path d="M0 1V67H36M56 26V67"/>
+      <circle cx="56" cy="3" r="8" fill="#e87443" stroke="none"/>
+      <path d="M88 8V54Q88 71 104 66M75 26H102M130 8V54Q130 71 146 66M117 26H144M165 0V67"/>
+      <path d="M188 47H228C228 18 189 15 187 45S216 71 224 63"/>
+      <path d="M270 67V1L300 42L330 1V67"/>
+      <path d="M390 25V67M390 45C390 16 349 16 349 45S390 75 390 45Z"/>
+      <path d="M413 0V67M414 49L444 24M426 41L448 67"/>
+      <path d="M464 47H504C504 18 465 15 463 45S492 71 500 63M525 25V67M525 46Q527 24 548 24"/>
+      <path d="M594 28C574 16 550 36 579 45C610 52 590 78 564 64"/>
+      <g stroke="#066e69">
+        <path d="M638 1V67H675M732 25V67M732 45C732 16 691 16 691 45S732 75 732 45Z"/>
+        <path d="M755 0V67M755 45C755 16 796 16 796 45S755 75 755 45Z"/>
+      </g>
+    </g>
+    <path d="M670 204Q738 191 823 199L811 211Q736 206 671 216Z" fill="#fac151"/>
+    <text x="69" y="252" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33">Small hands. Big discoveries.</text>
+    <path d="M72 292H116" stroke="#066e69" stroke-width="4"/>
+    <text x="132" y="299" fill="#066e69" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold">Borovec et al.</text>
+
+    <!-- A folded paper road resting on books. -->
+    <g id="bridge">
+      <use xlink:href="#book" x="805" y="281" fill="#066e69"/>
+      <use xlink:href="#book" x="820" y="256" fill="#fac151"/>
+      <use xlink:href="#book" x="1092" y="281" fill="#ee8353"/>
+      <use xlink:href="#book" x="1080" y="256" fill="#6ec7bb"/>
+      <g stroke="#153449" stroke-width="3.5">
+        <path d="M850 251L882 223H1198L1165 251Z" fill="#fff"/>
+        <path d="M882 223V200H1198V223Z" fill="#8cbfe4"/>
+        <path d="M850 232H1165V255H850Z" fill="#c6e7ff"/>
+        <path d="M850 232L882 200V223L850 255Z" fill="#edf8fd"/>
+        <path d="M859 249H1157" stroke="#1c62a4" stroke-width="2" stroke-dasharray="8 7"/>
+      </g>
+    </g>
+
+    <!-- Laminated cardboard, a loop of elastic and a tiny pennant. -->
+    <g id="car" transform="translate(16 0)" stroke="#153449" stroke-width="4">
+      <path d="M945 152L930 54" fill="none"/>
+      <path d="M931 58L878 79L937 92Z" fill="#ef8052"/>
+      <path d="M920 70L901 78L923 81Z" stroke="none" fill="#fff1d8"/>
+      <path d="M902 124H859M886 139H844M878 154H863" fill="none" stroke="#459e96" stroke-width="4"/>
+      <path d="M958 171L971 146H1126L1145 181L1104 196Z" fill="#a96c3e"/>
+      <path d="M894 153L934 132H1141L1104 153Z" fill="#fff1c8"/>
+      <path d="M894 153H1104V181H894Z" fill="#edc184"/>
+      <path d="M1104 153L1141 132V160L1104 181Z" fill="#ba7739"/>
+      <path d="M986 167h37m-13 6h23" stroke="#b87741" stroke-width="2.5"/>
+      <path d="M922 148L1060 139L1076 147L922 148" stroke="#d95332" stroke-width="4" fill="none"/>
+      <path d="M1065 144L1060 116" stroke-width="10"/>
+      <path d="M1065 144L1060 116" stroke="#fac151" stroke-width="5"/>
+      <path d="M1050 97l-8 -14M1068 96l6 -21M1083 106l16 -10" fill="none" stroke="#e87443" stroke-width="5"/>
+      <use xlink:href="#wheel" x="932" y="187"/>
+      <use xlink:href="#wheel" x="1091" y="187"/>
+    </g>
+  </g>
+</svg>

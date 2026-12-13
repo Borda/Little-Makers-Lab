@@ -1,0 +1,109 @@
+"""Check the publication tree independently of TeX and Blender."""
+
+import sys
+from pathlib import Path
+
+import pymupdf
+import pytest
+
+import build
+
+
+@pytest.mark.parametrize(
+    ("arguments", "expected"),
+    [
+        pytest.param(
+            ["book", "--vector"],
+            {
+                "vector/cs/book.pdf",
+                "chapters/vector/cs/chapter-vehicles.pdf",
+                "labs/vector/cs/rubber-band-car.pdf",
+                "labs/vector/cs/rubber-band-car-template.pdf",
+            },
+            id="vector-book-keeps-artifacts-separate",
+        ),
+        pytest.param(
+            ["chapter", "vehicles", "--language", "en"],
+            {"chapters/en/chapter-vehicles.pdf", "labs/en/rubber-band-car.pdf", "labs/en/rubber-band-car-template.pdf"},
+            id="illustrated-chapter-in-english",
+        ),
+        pytest.param(["illustrated"], {"illustrated/cs/book.pdf"}, id="book-only"),
+        pytest.param(
+            ["lab", "rubber-band-car", "--pages", "2-3", "--vector"],
+            {"labs/vector/cs/parts/rubber-band-car-2-3.pdf"},
+            id="extract-only",
+        ),
+    ],
+)
+def test_export_tree(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, arguments: list[str], expected: set[str]) -> None:
+    """Route a mixed batch by artifact type and keep extracts separate from the complete guide."""
+
+    def stage(scope: str, name: str, language: str, work: Path, illustrated: bool) -> None:
+        files = ["rubber-band-car", "rubber-band-car-template"]
+        if scope != "lab":
+            files.append("chapter-vehicles")
+        if scope in {"illustrated", "book"}:
+            files.append("book")
+        for stem in files:
+            with pymupdf.open() as doc:
+                for _ in range(3):
+                    doc.new_page(width=595.276, height=841.89)
+                if illustrated and stem in {"rubber-band-car", "book"}:
+                    pixel = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 1, 1), False)
+                    pixel.clear_with(255)
+                    doc[0].insert_image((30, 30, 50, 50), pixmap=pixel)
+                    if stem == "book":
+                        doc[0].insert_link({"kind": pymupdf.LINK_GOTO, "from": pymupdf.Rect(30, 30, 50, 50), "page": 1})
+                doc.save(work / f"{stem}.pdf")
+
+    content = tmp_path / "content"
+    lab = content / "labs/rubber-band-car"
+    (lab / "langs").mkdir(parents=True)
+    (content / "langs").mkdir()
+    (content / "project.yaml").write_text("initial_lab_version: v1.0")
+    for language in ("cs", "en"):
+        (content / f"langs/{language}.yaml").write_text("book_name: Workshop")
+        (lab / f"langs/{language}.yaml").write_text("title: Test car")
+    override = arguments[0] == "chapter"
+    (lab / "meta.yaml").write_text("version: v2.10" if override else "{}")
+    monkeypatch.setattr(build, "CONTENT", content)
+    monkeypatch.setattr(build, "LABS", content / "labs")
+    monkeypatch.setattr(build, "ROOT", tmp_path)
+    monkeypatch.setattr(build, "build", stage)
+    monkeypatch.setattr(sys, "argv", ["build.py", *arguments])
+    build.main()
+    root = tmp_path / "build"
+    assert {p.relative_to(root).as_posix() for p in root.rglob("*.pdf")} == expected
+    for path in (root / "labs").rglob("*.pdf"):
+        with pymupdf.open(path) as guide:
+            for page in guide:
+                assert len(page.search_for("v2.10" if override else "v1.0", clip=(303, 13, 551, 30))) == 1
+
+
+def test_lab_revision() -> None:
+    """Keep double-digit fixes intact and print them smaller than the linked lab title."""
+    version = build.lab_version({"version": "v1.10"}, "v1.0")
+    with pymupdf.open() as doc:
+        doc.new_page()
+        page = doc.new_page()
+        build.publication.lab_header(page, "Stavby", "Papírový most", 1, version=version, in_chapter=True)
+        spans = [s for block in page.get_text("dict")["blocks"] for line in block["lines"] for s in line["spans"]]
+        sizes = {s["text"].strip(): s["size"] for s in spans}
+        assert sizes["v1.10"] == pytest.approx(8)
+        assert sizes["v1.10"] < sizes["Papírový most"]
+
+
+@pytest.mark.parametrize(
+    "value",
+    [
+        pytest.param(None, id="empty"),
+        pytest.param(1.1, id="decimal"),
+        pytest.param("1.2", id="missing-prefix"),
+        pytest.param("v1.02", id="padded-fix"),
+        pytest.param("v1.2.3", id="extra-component"),
+    ],
+)
+def test_invalid_revision(value: object) -> None:
+    """Reject ambiguous versions before printing them."""
+    with pytest.raises(ValueError, match="version"):
+        build.lab_version({"version": value}, "v1.0")

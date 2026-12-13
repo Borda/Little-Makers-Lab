@@ -1,0 +1,76 @@
+@@common@@
+\geometry{top=14mm}
+
+\newcommand{\sub}[1]{\par{\labsection #1\par}\vspace{2mm}}
+\newcommand{\checkpoint}[1]{\par\vspace{2mm}\stripe{labcheck}{\normalsize ✅ #1}}
+\newcommand{\principle}[2]{\par\vfill
+  \centerline{\includegraphics[width=.95\linewidth,height=39mm,keepaspectratio]{#1}}
+  \vspace{2mm}\stripe{labobserve}{\normalsize #2}}
+\newcommand{\step}[4]{\par\begin{minipage}{.48\linewidth}\includegraphics[width=\linewidth,height=61mm,keepaspectratio]{#2}\end{minipage}\hfill
+\begin{minipage}{.49\linewidth}\raggedright\textbf{\color{labteal}#1\quad #3}\par\vspace{1.6mm}#4\end{minipage}\par}
+\newcommand{\rulebar}{\par{\color{labteal}\hrule height 1pt}\vspace{3mm}}
+\newcommand{\pagehead}[1]{\small\hfill\textbf{\ifnum\value{page}<10 0\fi\thepage\ / @@total@@}\par\vspace{2mm}\rulebar\normalsize\labtitle{#1}\vspace{2mm}}
+\newcommand{\finishpage}{\vfill\footrulebar\newpage}
+\newcommand{\buildpage}[4]{\pagehead{#1}#2\par\vfill #3\stripe{labtip}{💡 \textbf{@@tip_label@@} #4}\finishpage}
+% The two columns share row heights. A blank column separates the cards.
+\newlength{\diagnosiswidth}
+\newlength{\diagnosisleft}
+\newcommand{\symptom}[1]{\centerline{\raisebox{0pt}[27mm]{\includegraphics[height=24mm,width=.9\linewidth,keepaspectratio]{#1}}}\par\vspace{1mm}}
+\newcommand{\repairlink}[1]{\par\smallskip{\small\bfseries\color{labteal}\underline{@@step_link@@~#1}}}
+\newcommand{\diagnosispair}[5]{%
+  \par\begingroup\setlength\tabcolsep{\repairpadding}%
+  \setlength{\diagnosiswidth}{\dimexpr\linewidth-6\tabcolsep}%
+  \setlength{\diagnosisleft}{#1\diagnosiswidth}%
+  \renewcommand\arraystretch{1.75}%
+  \begin{tabular}{>{\raggedright\arraybackslash}p{\diagnosisleft}c>{\raggedright\arraybackslash}p{\dimexpr\diagnosiswidth-\diagnosisleft}}
+    \cellcolor{labsymptom}\textbf{\color{labcaution}#2}\rule[-\repairpadding]{0pt}{\repairpadding}&&\cellcolor{labsymptom}\textbf{\color{labcaution}#4}\rule[-\repairpadding]{0pt}{\repairpadding}\\
+    \cellcolor{labremedy}#3\rule[-\repairpadding]{0pt}{\repairpadding}&&\cellcolor{labremedy}#5\rule[-\repairpadding]{0pt}{\repairpadding}
+  \end{tabular}\par\endgroup\vspace{4mm}}
+\newcommand{\diagnosis}[2]{\stripe{labsymptom}{\textbf{#1}}\nointerlineskip\stripe{labremedy}{#2}\vspace{4mm}}
+\newcommand{\challenge}[1]{#1\par\vspace{2.5mm}}
+\newcommand{\guidecover}{%
+\pagehead{@@title@@}%
+\begin{minipage}[t]{\artwidth}\vspace{0pt}\raggedright
+{\large @@subtitle@@\par}\vspace{3mm}
+\includegraphics[width=\linewidth]{@@imagepath@@}\par\vspace{3mm}
+\stripe{labstarter}{@@young_task@@}
+\end{minipage}\hfill
+\labsidebar{\par\vspace{2mm}@@safe@@}\par
+\vspace{3mm}\vfill\supplies[\normalsize]
+\vfill
+\stripe{labeveryday}{%
+  \begin{minipage}{.36\linewidth}\centering
+  \includegraphics[width=\linewidth,height=32mm,keepaspectratio]{@@everyday_image@@}
+  \end{minipage}\hfill
+  \begin{minipage}{.60\linewidth}\raggedright
+  {\labsection @@everyday_title@@\par}\vspace{1.5mm}
+  \normalsize @@everyday@@
+  \end{minipage}}%
+\vspace{3mm}\footrulebar\newpage%
+}
+\newcommand{\trialpage}{%
+\pagehead{@@run@@}
+@@runsub@@\par\vfill
+@@trial_steps@@
+\sub{\labicon{sections/record} @@log@@}
+{\small @@measure@@\par}\vspace{2mm}
+\renewcommand\arraystretch{2.85}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}@@columns@@\\\hline @@first_trial@@&&&\\\hline @@second_trial@@&&&\\\hline\end{tabular*}\par
+\vfill\stripe{labtip}{💡 \textbf{@@tip_label@@} @@trial_hint@@}
+\vfill\stripe{labpeach}{@@stop@@}
+\finishpage%
+}
+\newcommand{\sciencepage}{%
+\pagehead{@@science@@}
+\stripe{labexplain}{\normalsize @@explain@@}
+@@principle@@
+\vfill\sub{@@fix@@}
+@@checks@@
+\agechallenges{\sub{@@tasks@@}\challenge{@@improve@@}}
+\footrulebar\newpage%
+}
+\newcommand{\cuttingsheet}{%
+\noindent\textbf{@@print@@}\par{\small @@scale@@\par}\vfill{\small @@legend@@\par}%
+}
+\begin{document}\raggedright\color{labink}
+@@layout@@
+\end{document}

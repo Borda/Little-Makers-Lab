@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="398" viewBox="0 0 800 398"
+     role="img" aria-labelledby="title description" fill="#153449">
+  <title id="title">From reusable labs to printable A4 PDFs</title>
+  <desc id="description">Write Czech source files first and translate them into English. The Vehicles and transport chapter includes the rubber band car. Structures includes the paper bridge. Each chapter adds a localized introduction and lists labs in reading order. Make runs tools/build.py to create a lab, a chapter with its labs, or the complete edition in the selected language.</desc>
+  <path fill="#f8faf9" d="M0 0H800V398H0Z"/>
+  <g font-size="17">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="196" text-anchor="middle" y="33">Czech source (langs/cs.yaml)</text>
+    <path d="M349 27H451M444 20L451 27L444 34" stroke="#107569" stroke-width="2.5" fill="none"/>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="604" text-anchor="middle" y="33">English translation (langs/en.yaml)</text>
+  </g>
+
+  <!-- The rows pair each independent lab with the chapter that includes it. -->
+  <path fill="#def2ed" d="M20 53H372V191H20Z"/>
+  <path fill="#ffedcc" d="M428 53H780V191H428Z"/>
+  <g font-size="19">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="40" y="81" fill="#075e55">content/labs/</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="448" y="81" fill="#824708">content/chapters/</text>
+  </g>
+  <g font-size="16">
+    <text font-family="Noto Sans, sans-serif" x="40" y="104">meta.yaml selects a shared layout.</text>
+    <text font-family="Noto Sans, sans-serif" x="448" y="104">chapter.yaml lists labs in reading order.</text>
+  </g>
+  <g stroke="#153449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#efb75f" d="M40 128H80V134H40Z"/>
+    <path fill="#fff" d="M54 134a6 6 0 1 1-12 0a6 6 0 1 1 12 0M78 134a6 6 0 1 1-12 0a6 6 0 1 1 12 0"/>
+    <path fill="#efb75f" d="M40 161H80V166H40Z"/>
+    <path fill="#fff" d="M41 166H49V175H41ZM71 166H79V175H71Z"/>
+    <path fill="none" d="M376 132H423M416 125L423 132L416 139M376 166H423M416 159L423 166L416 173"/>
+  </g>
+  <g font-size="17">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="94" y="138">rubber-band-car/</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="94" y="172">paper-bridge/</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="448" y="138">vehicles/</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="448" y="172">structures/</text>
+  </g>
+  <g font-size="16">
+    <text font-family="Noto Sans, sans-serif" x="568" y="138">+ localized introduction</text>
+    <text font-family="Noto Sans, sans-serif" x="568" y="172">+ localized introduction</text>
+  </g>
+
+  <path d="M196 191V206H604V191M400 206V221M393 214L400 221L407 214" fill="none" stroke="#107569" stroke-width="2.5"/>
+  <path fill="#153449" d="M20 226H780V270H20Z"/>
+  <g fill="#fff" font-size="17">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="40" y="254">Make command</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" x="458" y="254">A4 PDFs</text>
+  </g>
+  <text font-family="Noto Sans, sans-serif" x="353" y="254" text-anchor="middle" fill="#ffcf75" font-size="17" font-weight="bold">tools/build.py</text>
+  <path d="M20 307H780M20 344H780" stroke="#cfdddc"/>
+  <path d="M272 289H433M426 282L433 289L426 296M272 326H433M426 319L433 326L426 333M272 363H433M426 356L433 363L426 370"
+        fill="none" stroke="#107569" stroke-width="2"/>
+  <g font-size="16">
+    <text font-family="Noto Sans Mono, monospace" x="40" y="295">make lab paper-bridge</text>
+    <text font-family="Noto Sans Mono, monospace" x="40" y="332">make chapter vehicles</text>
+    <text font-family="Noto Sans Mono, monospace" x="40" y="369">make cs</text>
+    <text font-family="Noto Sans, sans-serif" x="458" y="295">build/labs/cs/</text>
+    <text font-family="Noto Sans, sans-serif" x="458" y="332">build/chapters/cs/ + labs</text>
+    <text font-family="Noto Sans, sans-serif" x="458" y="369">build/cs/ + chapters and labs</text>
+  </g>
+</svg>

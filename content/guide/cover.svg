@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="595.276" height="841.89" viewBox="0 0 595.276 841.89">
+  <defs>
+    <path id="spark" d="M0 -16Q2 -2 14 0Q2 2 0 16Q-2 2 -14 0Q-2 -2 0 -16Z"/>
+  </defs>
+  <rect x="11" y="11" width="573.276" height="783" rx="24" fill="#fffaef"/>
+
+  <!-- The paper plane and folded wings follow the banner artwork. -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#d9f1e9" d="M415 11H560Q584.276 11 584.276 35V91C565 70 550 95 501 89S454 26 415 11Z"/>
+    <!-- Explicit dashes survive the SVG to PDF converter. -->
+    <path stroke="#419b94" stroke-width="2.4" fill="none"
+          d="M315 61L319 58M325 55L330 53M337 51.4L342 51M349 51.4L354 52M361 54L365 55.3
+             M372 57.6L377 59.3M383 61.6L388 63M395 64.6L400 65M407 64L411.4 62.3M417 58L420.4 54.5
+             M424 48.6L425.5 44M424.3 37L421 33.5M414 31.6L409.3 32.3M403.5 36L400.7 40M399 47L399 52
+             M401 58.7L403.6 63M408.5 68L412.7 71M419 73.7L424 75.2M431 76.4L436 76.7
+             M443 76.5L448 76M454.4 74.4L459 73M465.7 70.2L470.2 68M476 64.2L480 61.3"/>
+    <g transform="translate(480 27) scale(.8)" stroke="#153449" stroke-width="3">
+      <path d="M0 21L91 0L43 71L31 42Z" fill="#fff"/>
+      <path d="M0 21L91 0L20 35Z" fill="#9adbd3"/>
+      <path d="M20 35L23 58L36 45L91 0Z" fill="#066e69"/>
+      <path d="M23 58L31 42L91 0Z" fill="#fac151"/>
+    </g>
+    <use xlink:href="#spark" transform="translate(363 35) scale(.68)" fill="#fac151"/>
+    <use xlink:href="#spark" transform="translate(377 28) scale(.32)" fill="#e87443"/>
+    <use xlink:href="#spark" transform="translate(552 68) scale(.6)" fill="#066e69"/>
+    <use xlink:href="#spark" transform="translate(563 56) scale(.3)" fill="#fac151"/>
+
+    <!-- Keep the centre clear for either language and both editions. -->
+    <path d="M28 103L23 96M32 100L33 90M25 108L18 106" stroke="#e87443" stroke-width="2.7"/>
+    <use xlink:href="#spark" transform="translate(569 221) scale(.73)" fill="#fac151"/>
+    <use xlink:href="#spark" transform="translate(576 205) scale(.32)" fill="#e87443"/>
+    <use xlink:href="#spark" transform="translate(25 387) scale(.69)" fill="#066e69"/>
+    <use xlink:href="#spark" transform="translate(31 403) scale(.33)" fill="#fac151"/>
+    <path d="M568 520L575 512M566 515L567 507M570 525L578 524" stroke="#e87443" stroke-width="2.7"/>
+    <use xlink:href="#spark" transform="translate(26 686) scale(.72)" fill="#fac151"/>
+    <use xlink:href="#spark" transform="translate(21 669) scale(.34)" fill="#e87443"/>
+  </g>
+</svg>
