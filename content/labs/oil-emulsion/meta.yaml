@@ -1,0 +1,12 @@
+model: oil-emulsion
+views:
+  preview: { position: [-2, -38, 21], target: [1, -0.5, 2.8], scale: 28, size: [1440, 880] }
+  lab: { position: [-1, -40, 15], target: [1, -0.7, 2.8], scale: 29, size: [1440, 520] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 80 / 20 ml
+comparison: drawings/separation.svg

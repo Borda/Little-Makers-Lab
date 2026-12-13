@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="188" viewBox="0 0 360 188">
+  <defs>
+    <g id="sample">
+      <ellipse cx="0" cy="3" rx="43" ry="33" fill="#604939"/>
+      <ellipse cx="0" cy="0" rx="42" ry="32" fill="#A2CCE9" stroke="#31688B" stroke-width="2"/>
+      <ellipse cx="0" cy="0" rx="34" ry="24" fill="#C5E4F6" stroke="#76B0D1" stroke-width="1.5"/>
+      <ellipse cx="0" cy="2" rx="22" ry="16" fill="#356C37"/>
+      <ellipse cx="0" cy="-1" rx="21" ry="15" fill="#A8CF6C" stroke="#588C41" stroke-width="1.6"/>
+      <ellipse cx="0" cy="-1" rx="14" ry="10" fill="#C8DF8F"/>
+      <path d="M-1 -5Q-4 -9-7 -8Q-8 -5-3 -3ZM2 -5Q6 -8 9 -7Q9 -4 5 -3ZM-3 1Q-9 0-11 3Q-9 5-4 4ZM3 1Q9 0 11 3Q9 5 4 4ZM-2 4Q-4 8-1 9Q2 8 1 4Z" fill="#F5E9BA"/>
+      <path d="M-33 -12Q-28 -21-13 -23" fill="none" stroke="#E3F4FC" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="grains" fill="#FFF9EC" stroke="#7D775F" stroke-width=".55">
+      <path d="M-14 -7l2 -2 2 2-2 2zM-1 -10l2 -2 2 2-2 2zM12 -5l2 -2 2 2-2 2zM-11 5l2 -2 2 2-2 2zM1 8l2 -2 2 2-2 2zM14 4l2 -2 2 2-2 2z"/>
+    </g>
+  </defs>
+  <rect data-map="hide" x="1" y="1" width="358" height="186" rx="15" fill="#C39A73"/>
+  <path d="M3 19H357M3 92H357M3 173H357" stroke="#AA805B" stroke-width="1" fill="none"/>
+  <use xlink:href="#sample" x="77" y="51"/><use xlink:href="#sample" x="180" y="51"/><use xlink:href="#sample" x="283" y="51"/>
+  <use xlink:href="#sample" x="77" y="133"/><use xlink:href="#sample" x="180" y="133"/><use xlink:href="#sample" x="283" y="133"/>
+  <use xlink:href="#grains" x="77" y="51"/><use xlink:href="#grains" x="180" y="51"/><use xlink:href="#grains" x="283" y="51"/>
+</svg>

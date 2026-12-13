@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="198" viewBox="0 0 400 198">
+  <defs>
+    <g id="cherry">
+      <ellipse rx="17" ry="12" fill="#ac163e" stroke="#74152a" stroke-width="2"/>
+      <ellipse cy="-2" rx="15.5" ry="9.5" fill="#dd2042"/>
+      <path d="M-11 -4 Q-9 -8 -3 -8" fill="none" stroke="#ffb5af" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="lemon">
+      <ellipse rx="17" ry="12" fill="#efa019" stroke="#945611" stroke-width="2"/>
+      <ellipse cy="-2" rx="15.5" ry="9.5" fill="#ffdf25"/>
+      <path d="M-11 -4 Q-9 -8 -3 -8" fill="none" stroke="#fff9cd" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <ellipse cx="204" cy="111" rx="170" ry="84" fill="#dce8ee"/>
+  <path d="M26 94 C26 143 101 191 200 191 S374 143 374 94" stroke="#18384d" stroke-width="3" fill="#aac0cf"/>
+  <ellipse cx="200" cy="93" rx="174" ry="89" fill="#fffdf8" stroke="#18384d" stroke-width="3"/>
+  <ellipse cx="200" cy="93" rx="167" ry="85" fill="none" stroke="#225d9e" stroke-width="3"/>
+  <ellipse cx="200" cy="96" rx="136" ry="69" fill="#b9cddd" stroke="#6b96ac" stroke-width="2"/>
+  <ellipse cx="200" cy="100" rx="134" ry="65" fill="#dbf5ff" stroke="#5da4c4" stroke-width="1.5"/>
+  <path d="M90 73 Q112 49 170 43 M218 157 Q276 153 300 135" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <use xlink:href="#lemon" x="161" y="65"/>
+  <use xlink:href="#cherry" x="239" y="65"/>
+  <use xlink:href="#cherry" x="122" y="100"/>
+  <use xlink:href="#lemon" x="278" y="100"/>
+  <use xlink:href="#lemon" x="161" y="135"/>
+  <use xlink:href="#cherry" x="239" y="135"/>
+  <path d="M122 100H278" stroke="#fff" stroke-width="5"/>
+  <path d="M122 100H278" stroke="#1c62a4" stroke-width="2.5"/>
+  <path d="M122 100l13 -5v10z M278 100l-13 -5v10z" fill="#1c62a4"/>
+  <rect x="177" y="86" width="46" height="27" rx="6" fill="white"/>
+  <text x="200" y="107" text-anchor="middle" fill="#1c62a4" font-family="Noto Sans, sans-serif" font-size="20" font-weight="bold">6 cm</text>
+</svg>

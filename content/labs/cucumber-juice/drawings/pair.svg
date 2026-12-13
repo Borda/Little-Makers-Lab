@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176" height="51" viewBox="0 0 176 51">
+  <defs>
+    <g id="slice">
+      <ellipse cx="0" cy="0" rx="28" ry="15" fill="#C5E4F6" stroke="#31688B" stroke-width="1.6"/>
+      <path d="M-17 0v5c0 11 34 11 34 0V0" fill="#356C37" stroke="#245B32" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="17" ry="9" fill="#A8CF6C" stroke="#356C37" stroke-width="1.5"/>
+      <path d="M-9 0q4-6 14-4q8 6-1 8q-8 2-13-4" fill="#D6E8A6"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="174" height="49" rx="8" fill="#F2F7FC"/>
+  <use xlink:href="#slice" x="49" y="27"/><use xlink:href="#slice" x="139" y="27"/>
+  <path transform="translate(10 -22)" d="M119 46l2-2 2 2-2 2zM127 43l2-2 2 2-2 2zM136 47l2-2 2 2-2 2zM128 50l2-2 2 2-2 2z" fill="#FFFFFF" stroke="#6B684D" stroke-width=".65"/>
+  <text x="12" y="32" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15" text-anchor="middle" fill="#1C3551">A</text>
+  <text x="102" y="32" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15" text-anchor="middle" fill="#1C3551">B</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="114" viewBox="0 0 600 114">
+  <title>Three equally wide circles in left-to-right order</title>
+  <g transform="scale(1 0.76)">
+  <rect x="4" y="6" width="592" height="138" rx="58" fill="#30495E"/>
+  <rect x="14" y="15" width="572" height="120" rx="51" fill="#172B3E"/>
+  <g fill="#7DA9C0" stroke="#CADDE2" stroke-width="4">
+    <circle cx="130" cy="75" r="44"/>
+    <circle cx="300" cy="75" r="44"/>
+    <circle cx="470" cy="75" r="44"/>
+  </g>
+  <g font-family="Noto Sans, sans-serif" font-size="54" font-weight="700" fill="#132839">
+    <text x="130" y="95" text-anchor="middle">1</text>
+    <text x="300" y="95" text-anchor="middle">2</text>
+    <text x="470" y="95" text-anchor="middle">3</text>
+  </g>
+  </g>
+</svg>

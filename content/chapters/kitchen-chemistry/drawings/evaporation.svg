@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="dish" stroke="#153449" stroke-width="5">
+      <path d="M-145 0Q-130 110 0 110T145 0" fill="#47938E"/>
+      <ellipse rx="145" ry="88" fill="#78CEC1"/>
+      <ellipse rx="122" ry="68" fill="#204961"/>
+    </g>
+    <g id="salt" stroke-linejoin="round" stroke-width="3" stroke="#85BCD2">
+      <path d="M-14 -7L0 -16L16 -9V9L1 18L-14 11Z" fill="#F9FFFF"/>
+      <path d="M1 0L16 -9V9L1 18Z" fill="#B9DDED"/>
+      <path d="M-14 -7L1 0V18" fill="none"/>
+    </g>
+    <path id="up" d="M0 0C-34 -40 26 -41 0 -88M-12 -63L0 -88L24 -75" fill="none" stroke="#1C62A4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="next" d="M-24 0H24L4 -17M24 0L4 17" stroke="#066E69" stroke-width="8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  </defs>
+  <rect x="2" y="2" width="996" height="356" rx="38" fill="#FFF1D8"/>
+  <g transform="translate(162 222)">
+    <use xlink:href="#dish"/>
+    <path d="M-94 4C-62 -72 48 -90 94 4C89 53 -90 59 -94 4Z" fill="#56C5ED" stroke="#A8EBFF" stroke-width="4"/>
+    <path d="M-59 -10Q-47 -29 -16 -37" stroke="white" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <use xlink:href="#up" x="-54" y="-89"/><use xlink:href="#up" y="-108"/><use xlink:href="#up" x="54" y="-89"/>
+  </g>
+  <use xlink:href="#next" x="331" y="145"/>
+  <g transform="translate(500 222)">
+    <use xlink:href="#dish"/>
+    <ellipse rx="69" ry="23" fill="#56C5ED" stroke="#A8EBFF" stroke-width="4"/>
+    <use xlink:href="#up" y="-87"/>
+    <use xlink:href="#salt" x="-73" y="10"/><use xlink:href="#salt" x="53" y="21"/><use xlink:href="#salt" x="72" y="-7"/>
+  </g>
+  <use xlink:href="#next" x="669" y="145"/>
+  <g transform="translate(838 222)">
+    <use xlink:href="#dish"/>
+    <use xlink:href="#salt" x="-81" y="3"/><use xlink:href="#salt" x="-50" y="-20"/><use xlink:href="#salt" x="-36" y="22"/>
+    <use xlink:href="#salt" x="3" y="-27"/><use xlink:href="#salt" x="13" y="29"/><use xlink:href="#salt" x="57" y="16"/><use xlink:href="#salt" x="66" y="-16"/>
+  </g>
+</svg>

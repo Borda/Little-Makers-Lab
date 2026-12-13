@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="100" viewBox="0 0 480 100">
+  <defs>
+    <g id="piece" stroke="#153449" stroke-width="2.5">
+      <path d="M1 7L22 1L33 8L12 15Z" fill="#FFFFFF"/>
+      <path d="M1 7L12 15V37L1 29Z" fill="#A3C3D7"/>
+      <path d="M12 15L33 8V30L12 37Z" fill="#F9FDFE"/>
+    </g>
+    <path id="drop" d="M0 0C-4 9 -12 16 -12 22A12 12 0 0 0 12 22C12 16 4 9 0 0Z" fill="#58B8E9" stroke="#1C62A4" stroke-width="3"/>
+  </defs>
+  <g stroke-linejoin="round">
+    <rect x="2" y="2" width="476" height="96" rx="22" fill="#DFF5FE"/>
+    <use xlink:href="#piece" transform="translate(66 10) scale(2.1)"/>
+    <use xlink:href="#drop" x="33" y="24"/>
+    <use xlink:href="#drop" x="169" y="40"/>
+    <path d="M207 50H249M235 36L249 50L235 64" stroke="#066E69" fill="none" stroke-linecap="round" stroke-width="7"/>
+    <use xlink:href="#piece" x="272" y="12"/>
+    <use xlink:href="#piece" x="319" y="4"/>
+    <use xlink:href="#piece" x="371" y="16"/>
+    <use xlink:href="#piece" x="414" y="6"/>
+    <use xlink:href="#piece" x="285" y="57"/>
+    <use xlink:href="#piece" x="342" y="53"/>
+    <use xlink:href="#piece" x="393" y="58"/>
+    <use xlink:href="#piece" x="435" y="49"/>
+    <use xlink:href="#drop" x="326" y="44"/>
+    <use xlink:href="#drop" x="383" y="55"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+# 🧈 Butter from cream
+
+## 🧪 Family trial
+
+Use one batch of the same pasteurised whipping cream at one starting temperature. On a stable indoor table, pour 40 ml into each of three matching clear plastic tubs (120–150 ml) with secure screw-top lids. The adult checks each lid before shaking and swaps in if the child tires. Leave the first tub still throughout. Shake the second for up to five minutes and the third for up to twenty minutes. Shake in the same way, check each minute and stop when distinct butter clumps and free liquid appear. Record what you see and when separation starts. If there are no separated phases by the time limit, record the stage reached.
+
+Skip for milk sensitivity. Stop if a lid leaks or a hand or arm tires. Wipe spills and discard samples without tasting. Sharp or breakable containers are unnecessary. The estimated cost of 120 ml used is CZK 20–35. Reuse clean matching tubs and time the shaking with a household timer. [Example of Czech retail availability for cream meeting the fat requirement](https://www.rohlik.cz/1296101-mlekarna-kunin-whipped-de-luxe-40) and [milk allergy guidance](https://www.foodallergy.org/living-food-allergy/food-allergy-essentials/common-allergens/milk).
+
+## 💡 Evidence
+
+Shaking makes small milk fat droplets come together as butter. The free liquid left around the lumps is buttermilk. The model and drawings show possible appearances, and the samples may reach them at different times. The label on the same carton holds fat content and ingredients alike across samples. Shaking time can vary with the cream, temperature and shaking pace. [Royal Institution butter activity](https://www.rigb.org/learning/activities-and-resources/making-butter) and [Mississippi State University example with 15–20 minutes of shaking](https://4h.extension.msstate.edu/resources/publications/experiments-food-science-laboratory-manual#experiment-1-butter).
+
+## 📐 Geometry
+
+Each initial portion mesh held 39.97 ml with 4.50 cm of headspace. The lid skirt overlapped its tub by 0.32 cm and the assembled tubs had at least 0.36 cm between them. Physical seal, time to butter, family and print trials remain pending.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Butter from cream* with Czech and English instructions, printable illustrations and a 3D assembly model.

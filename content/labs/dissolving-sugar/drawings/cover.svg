@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="284" viewBox="0 0 800 284">
+  <defs>
+    <g id="cup" stroke="#153449" stroke-width="5">
+      <ellipse cx="0" cy="228" rx="93" ry="26" fill="#D6E4ED" stroke="none"/>
+      <path d="M-87 42 V224 A87 20 0 0 0 87 224 V42Z" fill="#EFFBFE"/>
+      <path d="M-82 106 V218 A82 19 0 0 0 82 218 V106Z" fill="#76C9F0" stroke="none"/>
+      <path d="M-81 196 A82 19 0 0 0 81 196 V218 A82 19 0 0 1 -81 218Z" fill="#3C9FCC" stroke="none"/>
+      <ellipse cy="106" rx="82" ry="19" fill="#BDECFA" stroke="#1C62A4" stroke-width="4"/>
+      <ellipse cy="42" rx="87" ry="20" fill="#FFFFFF"/>
+      <path d="M-64 70V198" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+      <path d="M66 74V119M66 133V152" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <path id="paper" d="M18 224L119 186L179 238L68 270Z" fill="#298E88" stroke="#153449" stroke-width="4"/>
+    <g id="pieces" fill="#FFFFFF" stroke="#4F6577" stroke-width="2">
+      <path d="M0 0l11 -2 2 12 -10 3Z M15 1l10 -4 5 9 -10 6Z M32 -4l12 1 -1 12 -12 -1Z"/>
+      <path d="M6 17l11 -4 5 11 -12 4Z M24 15l10 -4 4 12 -11 4Z M36 10l10 -2 2 11 -10 3Z"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round">
+    <use xlink:href="#cup" x="281"/>
+    <use xlink:href="#cup" x="519"/>
+    <use xlink:href="#paper"/>
+    <use xlink:href="#paper" x="600"/>
+    <g stroke="#153449" stroke-width="4" fill="#FFFFFF">
+      <path d="M64 182L106 171L133 187L90 201Z"/>
+      <path d="M64 182L90 201V244L64 225Z" fill="#ACC7D6"/>
+      <path d="M90 201L133 187V231L90 244Z"/>
+    </g>
+    <path d="M100 217l4 -1M115 207l6 -2M106 230l9 -3" stroke="#B2CAD6" stroke-width="5" stroke-linecap="round"/>
+    <use xlink:href="#pieces" x="648" y="221"/>
+    <use xlink:href="#pieces" x="697" y="218"/>
+    <use xlink:href="#pieces" x="662" y="205"/>
+    <use xlink:href="#pieces" x="691" y="200"/>
+    <use xlink:href="#pieces" x="675" y="183"/>
+    <g fill="none" stroke="#1C62A4" stroke-linecap="round">
+      <path d="M375 106H425M375 218H425" stroke-width="3"/>
+      <path d="M400 112V212M390 127L400 112L410 127M390 197L400 212L410 197" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

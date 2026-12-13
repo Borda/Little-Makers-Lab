@@ -1,0 +1,12 @@
+model: chickpea-foam
+views:
+  preview: { position: [1, -28, 16], target: [0, 0, 3.5], scale: 24, size: [1440, 880] }
+  lab: { position: [1, -28, 16], target: [0, 0, 3.5], scale: 25, size: [1440, 754] }
+minutes: 30
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 min
+comparison: drawings/foam-height.svg

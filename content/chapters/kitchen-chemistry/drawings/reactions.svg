@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="apple">
+      <ellipse cx="10" cy="308" rx="134" ry="15" fill="#DDAF75" stroke="none"/>
+      <path d="M-4 101Q-8 48 27 25" stroke-width="14"/>
+      <path d="M1 66Q-55 82 -88 31Q-17 16 1 66Z" fill="#63BE86"/>
+      <path d="M-62 41L-8 62" stroke="#266B57" stroke-width="4"/>
+      <path d="M0 96C-92 44 -172 114 -140 215C-126 275 -71 336 -8 308Q0 303 8 308C71 336 126 275 140 215C172 114 92 44 0 96Z" stroke-width="14" stroke="#D74727"/>
+      <path d="M-125 164Q-118 117 -79 107" stroke="#FFFAEF" stroke-width="8"/>
+    </g>
+    <g id="core">
+      <path d="M0 96Q-14 145 -36 188T0 254Q67 225 31 175Q10 148 0 96Z" stroke="none" fill="#E7C381"/>
+      <path d="M-9 186Q-46 222 -20 226Q-4 230 -9 186ZM12 178Q0 217 23 217Q44 212 12 178Z" fill="#693A26" stroke="#693A26" stroke-width="3"/>
+      <path d="M-12 308L0 299L12 308" stroke="#693A26" stroke-width="8"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 235H1000V332Q1000 360 972 360H28Q0 360 0 332Z" stroke="none" fill="#F2D49F"/>
+    <path d="M0 235H1000M57 266h99m-34 11h49m163 64h104m-5 -56h73m118 46h82m145 -76h100m-93 14h25" stroke="#D39D61" stroke-width="4"/>
+    <use xlink:href="#apple" x="244" fill="#FFF2BC"/>
+    <use xlink:href="#apple" x="752" fill="#E9B870"/>
+    <path d="M676 118C727 116 685 160 665 173Q619 188 644 141Q650 123 676 118ZM835 133Q880 158 847 226Q809 249 816 214Q835 200 815 170Q798 141 835 133ZM748 273C714 303 689 284 679 261Q663 224 705 239Q733 241 748 273Z" fill="#BE793C" stroke="none"/>
+    <path d="M676 198h4m19 15h3m86 -87h3m14 132h2m5 -6h3m-60 -110h1m-83 12h1m-7 99h2" stroke="#935126" stroke-width="7"/>
+    <use xlink:href="#core" x="244"/>
+    <use xlink:href="#core" x="752"/>
+    <path d="M425 178H558l-27 -25m27 25 -27 25" stroke="#066E69" stroke-width="11"/>
+    <circle cx="492" cy="80" r="44" fill="#FFFFFF"/>
+    <path d="M492 49V80L513 90" stroke-width="7"/>
+  </g>
+</svg>

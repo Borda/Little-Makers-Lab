@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 54 720 280">
+  <title>Three clear cups holding different volumes of water</title>
+  <rect data-map="hide" x="4" y="55" width="712" height="278" rx="34" fill="#e1eee9"/>
+  <rect data-map="hide" x="33" y="63" width="654" height="262" rx="33" fill="#304e59"/>
+  <path d="M66 310H654" fill="none" stroke="#719097" stroke-width="4" stroke-linecap="round"/>
+  <defs>
+    <g id="cup">
+      <path d="M-65 116v149c0 12 29 22 65 22s65-10 65-22V116" fill="#d8edf0" stroke="#214c58" stroke-width="4"/>
+      <ellipse cx="0" cy="116" rx="65" ry="22" fill="#f3faf9" stroke="#214c58" stroke-width="4"/>
+    </g>
+    <g id="shine">
+      <path d="M-50 144v105M51 145v42" fill="none" stroke="#fcffff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-62 265c8 25 116 25 124 0" fill="none" stroke="#214c58" stroke-width="3"/>
+    </g>
+  </defs>
+  <g transform="translate(145)">
+    <use href="#cup"/>
+    <path d="M-60 247v13c0 11 27 19 60 19s60-8 60-19v-13" fill="#6db9d4"/>
+    <ellipse cx="0" cy="247" rx="60" ry="17" fill="#b9e8ee" stroke="#327c91" stroke-width="3"/>
+    <use href="#shine"/>
+  </g>
+  <g transform="translate(360)">
+    <use href="#cup"/>
+    <path d="M-60 229v31c0 11 27 19 60 19s60-8 60-19v-31" fill="#6db9d4"/>
+    <ellipse cx="0" cy="229" rx="60" ry="17" fill="#b9e8ee" stroke="#327c91" stroke-width="3"/>
+    <use href="#shine"/>
+  </g>
+  <g transform="translate(575)">
+    <use href="#cup"/>
+    <path d="M-60 210v50c0 11 27 19 60 19s60-8 60-19v-50" fill="#6db9d4"/>
+    <ellipse cx="0" cy="210" rx="60" ry="17" fill="#b9e8ee" stroke="#327c91" stroke-width="3"/>
+    <use href="#shine"/>
+  </g>
+</svg>

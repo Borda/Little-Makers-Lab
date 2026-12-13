@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="glass">
+      <ellipse cx="9" cy="303" rx="148" ry="19" fill="#D6A973" stroke="none"/>
+      <path d="M-131 75L-98 288C-92 319 92 319 98 288L131 75Z" fill="#F9FFFF"/>
+      <path d="M-111 146L-88 277C-74 301 75 301 88 277L111 146Z" fill="#89D5F3" stroke="none"/>
+      <ellipse cy="146" rx="111" ry="17" fill="#BEF0FF" stroke="#438AAE" stroke-width="4"/>
+      <ellipse cy="75" rx="131" ry="22" fill="#F9FFFF"/>
+      <path d="M-110 113L-92 228M-90 244l2 12M104 159L96 212" stroke="#FFFFFF" stroke-width="9"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 235H1000V332Q1000 360 972 360H28Q0 360 0 332Z" stroke="none" fill="#F2D49F"/>
+    <path d="M0 235H1000M57 266h99m-34 11h49m163 64h104m-5 -56h73m118 46h82m145 -76h100m-93 14h25" stroke="#D39D61" stroke-width="4"/>
+    <use xlink:href="#glass" x="239"/>
+    <use xlink:href="#glass" x="747"/>
+    <path d="M164 272L177 260L192 259L196 248L221 251L227 241L241 234L251 247L261 243L278 257L288 252L312 273Q233 300 164 272Z" fill="#FFFFFF" stroke="#3B718C" stroke-width="3"/>
+    <path d="M204 268l3 -4m19 -5 5 2m25 11 2 -4m20 1 4 3m-37 -14 -2 -5m-8 22 -6 -2" stroke="#83B6CE" stroke-width="5"/>
+    <g fill="#FFFFFF" stroke="#3B718C" stroke-width="3">
+      <path d="M235 201l9 -4 5 11 -10 3Z M194 226l9 -6 6 8 -10 6Z M268 216l9 1 -2 9 -9 -1Z M211 183l11 1 -1 9 -11 -1Z"/>
+    </g>
+    <path d="M425 178H558l-27 -25m27 25 -27 25" stroke="#066E69" stroke-width="11"/>
+    <path d="M611 56C632 14 727 4 775 22L753 29M775 22L759 9" stroke="#1C62A4" stroke-width="8"/>
+    <path d="M716 239Q679 233 688 199Q707 160 730 187L796 42Q812 21 826 35Q836 43 827 56L748 199Q765 242 716 239Z" stroke="#305F77" stroke-width="4" fill="#B2C9D8"/>
+    <path d="M707 214Q705 193 724 199M784 97L810 48" stroke="#FFFFFF" stroke-width="7"/>
+    <path d="M654 167Q711 198 830 166M670 239Q732 265 820 228" stroke="#F0FFFF" stroke-width="7"/>
+  </g>
+</svg>

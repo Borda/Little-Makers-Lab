@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="146" viewBox="0 0 540 146">
+  <defs>
+    <circle id="red" r="15" fill="#c51437" stroke="#781931" stroke-width="2.5"/>
+    <circle id="yellow" r="15" fill="#ffdf25" stroke="#945611" stroke-width="2.5"/>
+    <g id="ring">
+      <circle r="61" fill="none" stroke="#86a4b7" stroke-width="2" stroke-dasharray="4 4"/>
+      <use xlink:href="#red" x="-61"/>
+      <use xlink:href="#yellow" x="-30.5" y="53"/>
+    </g>
+  </defs>
+  <g transform="translate(90 73)">
+    <use xlink:href="#ring"/>
+    <use xlink:href="#red" x="-30.5" y="-53"/>
+    <use xlink:href="#red" x="30.5" y="-53"/>
+    <use xlink:href="#yellow" x="61"/>
+    <use xlink:href="#yellow" x="30.5" y="53"/>
+    <text y="12" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">A</text>
+  </g>
+  <g transform="translate(270 73)">
+    <use xlink:href="#ring"/>
+    <use xlink:href="#red" x="-30.5" y="-53"/>
+    <use xlink:href="#yellow" x="30.5" y="-53"/>
+    <use xlink:href="#red" x="61"/>
+    <use xlink:href="#yellow" x="30.5" y="53"/>
+    <text y="12" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">B</text>
+  </g>
+  <g transform="translate(450 73)">
+    <use xlink:href="#ring"/>
+    <use xlink:href="#yellow" x="-30.5" y="-53"/>
+    <use xlink:href="#red" x="30.5" y="-53"/>
+    <use xlink:href="#yellow" x="61"/>
+    <use xlink:href="#red" x="30.5" y="53"/>
+    <text y="12" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">C</text>
+  </g>
+</svg>

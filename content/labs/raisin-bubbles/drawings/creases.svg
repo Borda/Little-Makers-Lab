@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="132" viewBox="0 0 480 132">
+  <defs>
+    <g id="raisin" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-85 0Q-88 -27 -64 -34Q-56 -47 -33 -44Q-18 -51 -2 -41Q12 -38 28 -43Q47 -47 57 -33Q82 -34 84 -12Q96 4 80 20Q77 34 57 36Q42 47 20 43Q9 51 -13 43Q-31 50 -53 39Q-85 39 -85 0Z" fill="#99442A" stroke="#4E2627" stroke-width="5"/>
+      <path d="M-75 -3Q-63 2 -47 -7T-11 -7Q9 3 25 -6T61 -9M-61 24Q-43 11 -23 17T9 18Q28 9 44 17T73 12M-42 -37Q-32 -18 -19 -26M23 35Q41 25 50 31M47 -26Q56 -19 70 -23" fill="none" stroke="#59282B" stroke-width="7"/>
+      <path d="M-67 -15Q-57 -24 -47 -22M-6 -28Q11 -20 26 -29M-37 27L-23 32M6 8L23 2M65 3L74 -4" fill="none" stroke="#E69051" stroke-width="6"/>
+    </g>
+    <g id="bubble">
+      <circle r="13" fill="#ACECF5" stroke="#1C62A4" stroke-width="3.5"/>
+      <path d="M-7 0Q-6 -7 0 -7" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="224" height="130" rx="26" fill="#DCF4FA"/>
+  <rect x="255" y="1" width="224" height="130" rx="26" fill="#DCF4FA"/>
+  <use xlink:href="#raisin" x="113" y="66"/>
+  <use xlink:href="#raisin" x="367" y="66"/>
+  <use xlink:href="#bubble" x="365" y="21"/>
+  <use xlink:href="#bubble" x="327" y="55"/>
+  <use xlink:href="#bubble" x="386" y="80"/>
+  <use xlink:href="#bubble" x="431" y="43"/>
+  <use xlink:href="#bubble" x="294" y="93"/>
+</svg>

@@ -1,0 +1,12 @@
+model: paprika-colour
+views:
+  preview: { position: [1, -22, 16], target: [0, 0, 0.9], scale: 22, size: [1440, 880] }
+  lab: { position: [1, -22, 16], target: [0, 0, 0.9], scale: 22, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 ml
+comparison: drawings/settled.svg

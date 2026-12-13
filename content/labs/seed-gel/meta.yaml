@@ -1,0 +1,12 @@
+model: seed-gel
+views:
+  preview: { position: [1, -14, 22], target: [0.15, 0, 0], scale: 17, size: [1440, 880] }
+  lab: { position: [1, -14, 22], target: [0.15, 0, 0], scale: 17, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 15 ml
+comparison: drawings/halo.svg
