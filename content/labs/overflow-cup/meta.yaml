@@ -1,0 +1,12 @@
+model: overflow-cup
+views:
+  preview: { position: [15, -52, 33], target: [0, 0, 3.2], scale: 39, size: [1440, 880] }
+  lab: { position: [15, -52, 33], target: [0, 0, 3.2], scale: 42, size: [1440, 740] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 ml
+comparison: drawings/trials.svg

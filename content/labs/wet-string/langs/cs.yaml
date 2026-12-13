@@ -1,0 +1,45 @@
+title: Cesta vody po niti
+question: 🔮 Tipni si hloubku pro každý pokus.
+materials:
+  - item: 🧶 2 stejné bavlněné nitě
+    detail: po 30 cm, silnější
+  - item: 💧 Studená voda
+tools:
+  - item: 🥛 2 čiré plastové kelímky
+    detail: šířka asi 8 cm
+  - item: 🍽️ Plastový tác s okrajem, 📏 pravítko a ✏️ tužka
+steps:
+  - 🧑 Na tác dej kelímek. Okraj druhého drž o 12 cm výš a 15 cm od středu spodního.
+  - Naplň horní do 2 cm. Pomalu vylij bez nitě a dole změř hloubku v mm.
+  - Nit přidrž uvnitř na horním okraji. 🧑 Dospělý ji napne kousek do spodního kelímku.
+  - Stejně lij po suché, pak po namočené, vymačkané niti. Zapiš hloubky. Spodní kelímek vždy osuš.
+rows: [Nit, Tip (mm), Voda (mm)]
+variants: [Bez nitě, Suchá na začátku, Mokrá na začátku]
+reason: Voda se drží vláken i vody na nich. Díky tomu může stékat šikmo. Vyšel ti tip?
+help: S vodou určitě pomozte. Při rozlití pokus zastavte a mokro utřete.
+challenges:
+  - Ukaž, kde se voda od nitě odtrhla.
+  - O kolik mm se lišil nejlepší tip?
+  - Zvětši odstup při stejné výšce. Co čekáš?
+how: 🛠️ Připrav dva kelímky
+why: 💡 Sleduj vodu na niti
+test: 🧪 Změř hloubku vody
+improve: 🚀 Vylepši cestu vody
+gap: Vodorovný odstup
+construction:
+  - [
+      "Připrav dvě nitě",
+      "🧑 Na tácu postav vedle sebe dva kelímky. Vlevo odměř 2 cm vody. Porovnej obě nitě po 30 cm. Pro první nalévání je nech stranou.",
+    ]
+  - [
+      "Kam přijde okraj?",
+      "🧑 S dospělým zvedni levý kelímek. Od místa, kudy budeš lít, odměř vodorovně 15 cm ke středu pravého kelímku. Rozdíl výšek okrajů má být 12 cm.",
+    ]
+  - [
+      "Přidrž nit u okraje",
+      "Po pokusu bez nitě osuš spodní kelímek. Horní znovu naplň do 2 cm. Prstem přitiskni suchou nit zevnitř k místu, přes které budeš lít. Volný konec dej dospělému.",
+    ]
+  - [
+      "Napni šikmou cestu",
+      "🧑 Dospělý přidrží nit uvnitř spodního kelímku asi 2 cm pod okrajem. Napněte ji bez průvěsu. Než začneš lít, zkontroluj, že nit vede přes horní okraj.",
+    ]

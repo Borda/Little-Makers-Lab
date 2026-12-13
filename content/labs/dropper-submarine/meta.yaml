@@ -1,0 +1,12 @@
+model: dropper-submarine
+views:
+  preview: { position: [18, -66, 39], target: [0, 0, 10.1], scale: 51, size: [1440, 880] }
+  lab: { position: [9, -64, 34], target: [0, 0, 10.1], scale: 57, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 l
+comparison: drawings/pressure.svg

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="134" viewBox="0 0 500 134">
+  <!-- The same tray datum and left rim in each view. Labels identify the right rim. -->
+  <g fill="none">
+    <path d="M18 94H482" stroke="#066E69" stroke-width="4"/>
+    <path d="M54 22V65A24 24 0 0 0 102 65V22M226 22V62A24 24 0 0 0 274 62V16M398 22V59A24 24 0 0 0 446 59V10" stroke="#153449" stroke-width="12"/>
+    <path d="M54 22V65A24 24 0 0 0 102 65V22M226 22V62A24 24 0 0 0 274 62V16M398 22V59A24 24 0 0 0 446 59V10" stroke="#ECF9FF" stroke-width="8"/>
+    <path d="M54 49V65A24 24 0 0 0 102 65V49M226 46V62A24 24 0 0 0 274 62V46M398 43V59A24 24 0 0 0 446 59V43" stroke="#0273BC" stroke-width="7"/>
+    <path d="M60 49H96M232 46H268M404 43H440" stroke="#1C62A4" stroke-width="3.5" stroke-dasharray="6 4"/>
+    <path d="M122 44V22L114 30M122 22L130 30M294 38V16L286 24M294 16L302 24M466 32V10L458 18M466 10L474 18" stroke="#066E69" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g fill="#1C62A4">
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="87" y="127">24 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="250" y="127">26 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="410" y="127">28 cm</text>
+  </g>
+</svg>

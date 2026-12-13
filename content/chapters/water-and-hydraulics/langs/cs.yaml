@@ -1,0 +1,75 @@
+title: Voda a hydraulika
+question: Jak poznáš zvenku, kolik vody zbývá v sudu?
+invitation: Kapka putuje z mraku do řeky a pak do kohoutku. Co ji cestou může zvednout do kopce?
+lessons:
+  pressure:
+    title: Proč jsou hladiny stejně vysoko?
+    principle: U dna sudu je připojená průhledná hadička. Kde je hladina výš, tam voda dole víc tlačí. Voda teče tam, kde je hladina níž, dokud se hladiny nevyrovnají.
+    cases:
+      watering-can:
+        - Kropicí konev
+        - V hubici stojí voda stejně vysoko jako v konvi. Při naklonění klesne konec hubice pod hladinu a voda vyteče.
+      connected-vessels:
+        - Dva sudy na zahradě
+        - Když jsou sudy dole spojené trubkou, stačí odebírat vodu z jednoho. Hladina klesá v obou.
+      water-lock:
+        - Plavební komora
+        - Voda proudí do komory z vyššího úseku řeky. Když se hladiny vyrovnají, mohou se otevřít horní vrata.
+    sketch: Nakresli hladiny po zalití záhonu.
+  buoyancy:
+    title: Proč loď s nákladem klesne níž?
+    principle: Do člunu přibyl náklad. Člun se ponoří hlouběji a vytlačí víc vody. Voda ho pak nadnáší větší silou. Té říkáme vztlak.
+    cases:
+      foil-boat:
+        - Lodička z alobalu
+        - Vysoké boky udrží vodu venku. Lodička tak může vytlačit hodně vody, i když je z tenké fólie.
+      floating-gauge:
+        - Plovák v sudu
+        - Víčko plave na dešťové vodě. Když zaprší, hladina ho vynese výš. Jak bys poznal, kolik vody přibylo?
+      ice:
+        - Led v limonádě
+        - Kostka ledu je lehčí než stejný objem limonády. Stačí tedy, aby se ponořila jen část kostky.
+    sketch: Vyznač, kam sahá voda na prázdném člunu.
+  sloshing:
+    title: Proč voda šplouchne dopředu?
+    principle: Neseš sklenici vody a najednou se zastavíš. Sklenice se zastaví s tebou, ale voda se ještě chvíli pohybuje dál. Tomu říkáme setrvačnost. U přední stěny se voda zvedne a pak se vlna vrátí.
+    cases:
+      bucket:
+        - Kbelík v ruce
+        - Když vykročíš, kbelík se dá do pohybu. Voda za ním zprvu zaostává a zvedne se vzadu.
+      tank-baffle:
+        - Cisterna s vodou
+        - Při brzdění část vody narazí na přepážku. K přední stěně se tak nahrne méně vody.
+      juice:
+        - Džus v autě
+        - Auto zahne doleva. Džus v kelímku se ještě chvíli pohybuje rovně, takže se zvedne vpravo.
+    sketch: Nakresli hladinu v kbelíku při prvním kroku.
+  adhesion:
+    title: Proč se voda drží na niti?
+    principle: Po dešti visí pod šňůrou na prádlo kapky. Voda se přichytí k povrchu šňůry a její částečky drží i pohromadě. Na šikmé mokré niti se tak voda může držet a přitom stékat dolů.
+    cases:
+      wet-string:
+        - Voda na niti
+        - Sleduj vodu při nalévání na šikmou mokrou nit. Kde se od nitě odtrhnou kapky?
+      window:
+        - Déšť na okně
+        - Kapky se drží skla. Za větší kapkou, která se rozjede dolů, zůstane mokrá stopa.
+      spoon:
+        - Lžička u dřezu
+        - Když zvedneš opláchnutou lžičku, pár kapek se drží i na její spodní straně.
+    sketch: Nakresli, kudy asi poteče voda po odebrání nitě.
+  water-pressure:
+    title: Proč poslední kapky tak dlouho trvají?
+    principle: V nádrži u zahradní sprchy ubývá vody. Nad výtokem je stále nižší sloupec vody, a tak je u něj menší tlak. Co se stane s proudem vody, když nádrž znovu naplníš?
+    cases:
+      water-clock:
+        - Sud u okapu
+        - Z plného sudu teče voda spodním kohoutkem rychleji než z téměř prázdného.
+      water-vortex:
+        - Míchání čaje
+        - Při míchání stoupne hladina u stěn. U dna je pak u okraje větší tlak než uprostřed.
+      hydraulic-lift:
+        - Křeslo u kadeřníka
+        - Šlápnutí na pedál může zvýšit tlak v kapalině. Kapalina zatlačí na píst a sedátko vyjede výš.
+    sketch: Kam až dostříkne voda z obou nádrží? Dokresli proudy.
+    check: Oba kohoutky otevřeš stejně. Dokresli proudy a označ, který dopadne dál. Co rozhoduje?

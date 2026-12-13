@@ -1,0 +1,47 @@
+title: Hydraulický zvedák
+question: 🔮 Odhadni – Co udělá plošina, když přetlačíš víc vody?
+materials:
+  - item: 🧴 2 stejné ústní stříkačky
+    detail: 10 ml, bez jehly
+  - item: 🌀 Čirá hadička 24 cm
+    detail: měkká, těsný spoj
+  - item: 🟨 Páska, 📦 karton 4 × 4 cm, 💧 voda
+tools:
+  - item: 🗃️ Pevná krabička 16 × 8 × 16 cm
+  - item: 🍽️ Plastový tác, 📏 pravítko aspoň 20 cm
+  - item: ✂️ Nůžky a ✏️ tužka
+steps:
+  - 🧑 Dospělý plní první stříkačku a hadičku vodou bez bublin. Připojte druhou s pístem nadoraz.
+  - 🟨 Těla přilep na bok špičkami dolů, 12 cm od sebe. Na druhý píst přilep karton.
+  - Stlač první píst k nižší celé rysce. U svislého pravítka změř výšku plošiny. Tipni zdvihy.
+  - Stlač o 1, 2 a 3 ml celkem. Zdvih v mm měř od první výšky. Porovnej s tipy.
+rows: [Voda, Tip (mm), Zdvih (mm)]
+variants: [1 ml, 2 ml, 3 ml]
+reason: Voda ve druhé stříkačce vytlačí píst. Více vody zvedne plošinu výš.
+help: Pomozte u stolu. Jen studená voda, žádné jehly. Tlačte lehce. Při odporu či úniku vody zastavte.
+challenges:
+  - Ukaž, co se zvedlo, když jsi zatlačil.
+  - Ukaž zdvih při 1 a 2 ml. Je druhý dvojnásobný?
+  - Tipni pokles při návratu 1 ml vody. Ověř ho.
+how: 🛠️ Sestav zvedák
+why: 💡 Pochop zdvih
+test: 🧪 Změř tři zdvihy
+improve: 🚀 Vylepši měření
+gap: Rozestup středů válců
+construction:
+  - [
+      "Naplň hadičku",
+      "🧑 Dospělý natáhne do první stříkačky studenou vodu, nasadí hadičku 24 cm a vytlačí vzduch. Na konci hledej kapku. V celé hadičce nemá být bublinka.",
+    ]
+  - [
+      "Spoj obě stříkačky",
+      "Zasuň druhý píst až na doraz. S dospělým navlhči špičku a nasuň na ni volný konec plné hadičky. Nad tácem zkontroluj, že oba spoje drží a nekape z nich voda.",
+    ]
+  - [
+      "Připevni válce",
+      "Postav krabičku na tác. Na širší stěně vyznač dva středy 12 cm od sebe. Přilep přes ně těla stříkaček špičkami dolů. Hadička se má volně stáčet do U.",
+    ]
+  - [
+      "Přidej plošinu",
+      "Přilep čtverec kartonu 4 × 4 cm středem na druhý píst. Vedle postav pravítko. Lehce stlač první píst k nižší celé rysce. Při odporu nebo úniku vody přestaň.",
+    ]

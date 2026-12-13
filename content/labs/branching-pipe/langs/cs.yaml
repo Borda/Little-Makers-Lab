@@ -1,0 +1,48 @@
+title: Odbočka v potrubí
+question: 🔮 Odhadni – Kam nateče víc po sevření brčka?
+materials:
+  - item: 🍼 Čistá PET lahev
+    detail: 0,5 l
+  - item: 🥤 2 stejná ohebná brčka
+    detail: po 15 cm
+  - item: 🟨 Páska, 🟤 plastelína, 💧 voda
+tools:
+  - item: 🗃️ Pevná vyšší krabice
+    detail: asi 26 cm
+  - item: 🍽️ Plastový tác, 🥛 2 čiré plastové kelímky po 150 ml
+  - item: 🥛 Odměrka, ✂️ nůžky
+steps:
+  - 🧑 Dospělý odřízne horních 8 cm lahve a oblepí řez. Odšroubuj víčko.
+  - Utěsni dvě brčka plastelínou v hrdle. Otvory nech volné. 🟨 Přilep nálevku hrdlem dolů ke krabici.
+  - Namiř konce stejně vysoko nad kelímky A a B. Tipni, nalij 100 ml a po dotečení změř oba objemy.
+  - Zapiš je a vylij kelímky. Zkus totéž s lehce sevřeným A, pak s B. ✅ Voda musí téct oběma.
+rows: [Brčka, A (ml), B (ml)]
+variants: [Volná, Sevřené A, Sevřené B]
+reason: Užším brčkem voda hůř protéká. Víc jí pak může odtéct druhým.
+help: Přidržte krabici na tácu. Při úniku pokus zastavte a vodu utřete.
+challenges:
+  - Ukaž, kde se voda rozdělila.
+  - O kolik ml se lišily objemy při sevření A?
+  - Sevři A víc. Co naměříš v B?
+how: 🛠️ Sestav odbočku
+why: 💡 Pochop rozdělení vody
+test: 🧪 Změř objemy
+improve: 🚀 Vylepši porovnání
+gap: Jedna dávka vody
+construction:
+  - [
+      "Připrav nálevku",
+      "🧑 Dospělý odřízne horních 8 cm čisté PET lahve a celý řez zakryje páskou. Odšroubuj víčko a otoč díl hrdlem dolů. Široký otvor zůstane nahoře.",
+    ]
+  - [
+      "Utěsni hrdlo",
+      "Zasuň dvě brčka dlouhá 15 cm vedle sebe do hrdla. Vtlač plastelínu kolem nich i mezi ně. Podívej se shora do nálevky. Vidíš oba volné otvory?",
+    ]
+  - [
+      "Přilep nálevku",
+      "Na tác postav krabici vysokou asi 26 cm. Popros dospělého, ať ji drží. Přilep k ní širokou část nálevky tak, aby obě brčka visela před krabicí.",
+    ]
+  - [
+      "Srovnej vývody",
+      "Ohnutá brčka nasměruj každé nad střed jednoho kelímku. Levý je A, pravý B. Podívej se z boku, zda jsou oba konce stejně vysoko nad okraji. Při úniku vody zastav.",
+    ]

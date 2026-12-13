@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="boat">
+      <path d="M0 0H414Q378 101 326 117H84Q28 104 0 0Z" fill="#F4784A"/>
+      <path d="M26 52H386L374 71H36Z" fill="#FFF6DB" stroke="none"/>
+      <rect x="-7" y="-10" width="428" height="23" rx="9" fill="#FFBD65"/>
+      <path d="M16 -2H264" stroke="#FFF1D8"/>
+      <circle cx="337" cy="34" r="10" fill="#FFFFFF"/>
+    </g>
+    <g id="crate">
+      <rect width="89" height="80" rx="4" fill="#DD994F"/>
+      <path d="M9 10L78 69M9 69L78 10" stroke="#955724" stroke-width="14"/>
+      <path d="M9 10L78 69M9 69L78 10" stroke="#FCD58F" stroke-width="8"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="885" cy="75" r="44" stroke="none" fill="#FFD167"/>
+    <path d="M42 102Q44 77 78 79C81 32 148 25 158 76Q199 69 208 102ZM386 81Q386 61 410 62C416 22 482 22 486 62Q518 60 523 81Z" stroke="none" fill="#FFFFFF"/>
+    <path d="M0 218H1000V332Q1000 360 972 360H28Q0 360 0 332Z" fill="#B2E6FA" stroke="none"/>
+    <use xlink:href="#boat" x="48" y="125"/>
+    <use xlink:href="#crate" x="587" y="85"/>
+    <use xlink:href="#crate" x="678" y="85"/>
+    <use xlink:href="#crate" x="769" y="85"/>
+    <use xlink:href="#boat" x="528" y="175"/>
+    <path d="M0 218H1000V332Q1000 360 972 360H28Q0 360 0 332Z" fill="#4BADD8" fill-opacity=".51" stroke="none"/>
+    <path d="M0 218H1000" stroke="#155B85" stroke-width="6"/>
+    <path d="M31 266h100m30 30h77m41 -25h30m54 45h147m-82 -64h88m195 74h71m118 -69h55m-85 45h58" stroke="#E4FAFF" stroke-width="8"/>
+  </g>
+</svg>

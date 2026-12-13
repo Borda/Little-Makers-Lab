@@ -1,0 +1,12 @@
+model: rock-current
+views:
+  preview: { position: [8, -56, 48], target: [-3, 0, 1.5], scale: 53, size: [1440, 880] }
+  lab: { position: [6, -61, 43], target: [-3, 0, 1.5], scale: 54, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B · C
+comparison: drawings/positions.svg

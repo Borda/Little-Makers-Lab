@@ -1,0 +1,48 @@
+title: Plovákový ukazatel
+question: 🔮 Odhadni – Budou po stejných dávkách vody mezery stejné?
+materials:
+  - item: 💧 300 ml vody
+  - item: 🧢 1 čisté plastové víčko
+    detail: z lahve
+  - item: 🟨 Papírová páska
+tools:
+  - item: 🥛 Čirá plastová nádoba
+    detail: svislé stěny, min. 400 ml
+  - item: 📏 Odměrka
+    detail: se značkou 100 ml
+  - item: 📏 Pravítko, fix, plastový tác
+steps:
+  - 🧑 Dej nádobu na tác na rovném stole. Zvenku nalep svisle pásku.
+  - Nalij 100 ml. Nech víčko plavat otvorem nahoru. Počkej, až se voda uklidní.
+  - V úrovni horního okraje víčka udělej čárku na pásce. 📏 Měř od tácu.
+  - Přilévej po 100 ml mimo víčko. Při 200 a 300 ml opět znač a měř. Zapiš výšky i mezery.
+rows: [Voda, Výška (cm), Mezera (cm)]
+variants: [100 ml, 200 ml, 300 ml]
+reason: Víčko stoupá s hladinou. Mezi svislými stěnami ji stejné dávky zvednou stejně. U první značky mezeru nepiš.
+help: Buďte u pokusu. Při rozlití zastavte a utřete vodu. Nakonec nádobu vylijte. Víčko držte mimo dosah dětí do tří let.
+challenges:
+  - Ukaž značku pro nejvíc vody.
+  - Vylij vodu. Nalij 200 ml a ověř druhou značku.
+  - Jaké budou mezery v širší nádobě? Ověř to.
+how: 🛠️ Připrav ukazatel
+why: 💡 Pochop, proč víčko stoupá
+test: 🧪 Změř výšku značek
+improve: 🚀 Vylepši měření
+gap: Jedna dávka
+construction:
+  - [
+      "Proužek na nádobě",
+      "🧑 Na tác postav nádobu se svislými stěnami. Zvenku na suchou stěnu nalep pásku od okraje až ke dnu. Uhlaď ji a vedle ní nech volný výhled dovnitř.",
+    ]
+  - [
+      "Odměř první dávku",
+      "Polož odměrku na rovný stůl. Nalij do ní vodu po rysku 100 ml. Podívej se z boku ve výšce rysky. Přelij celou dávku do nádoby s páskou.",
+    ]
+  - [
+      "Polož plovák na vodu",
+      "Vezmi víčko za okraj a otoč ho otvorem nahoru. Pomalu ho spusť až na vodu. Pusť ho a počkej, až se přestane houpat. Je uvnitř suché?",
+    ]
+  - [
+      "Udělej první čárku",
+      "Podívej se z boku na horní okraj víčka. Ve stejné výšce udělej fixem čárku na pásce. Přilož k ní pravítko nulou na tác a přečti výšku.",
+    ]

@@ -1,0 +1,12 @@
+model: branching-pipe
+views:
+  preview: { position: [11, -78, 35], target: [0, 1, 13.5], scale: 58, size: [1440, 880] }
+  lab: { position: [9, -80, 31], target: [0, 1, 12.35], scale: 70, size: [1440, 680] }
+minutes: 30
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 100 ml
+comparison: drawings/flow.svg

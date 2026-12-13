@@ -1,0 +1,35 @@
+# 💧 Connected vessels
+
+Can the water stand higher on one side when that end of the tube is higher? Each upright arm acts as a vessel. The bend connects them without joints. Compare the two water surfaces at rest, measuring from the same tray floor. This separates the height of each opening from the height of the water beneath it.
+
+## 🧪 Family trial
+
+1. Set a sturdy box upright on a level plastic spill tray indoors. Use a clean, flexible 54 cm tube with an 8 mm bore. Check that the U bends smoothly without flattening. Tape the two open ends to the box, with their centres 16 cm apart and both rims 24 cm above the tray floor.
+2. Predict which surface will be higher when the right rim moves up. An adult uses a dropper to fill from above until the water reaches 15 cm above the tray floor. The 30 ml supply includes spare water. Tap out bubbles and check that both ends are open.
+3. Read both surfaces at eye level once still. Move only the right rim vertically, first to 26 cm and then to 28 cm. Keep the same water, left rim and horizontal spacing. Record both readings each time and compare with the prediction. Try 25 cm as an extra prediction.
+4. Stop on spills and wipe up at once. If water is lost, reset the initial fill with both rims at 24 cm. Empty the tube and tray after the activity.
+
+## 📐 Model
+
+The [model](scripts/connected_vessels.py) uses a semicircular bend of radius 8 cm. Its [dimensions](dimensions.yaml) leave a 36 cm water column measured along the bore, or about 18 ml. The model fixes the surfaces at the same height and preserves the filled length as the bend rises. Real tubing may bend differently.
+
+The Blender fit check measured the following clearances to the tray floor. For each pose, the measured centreline lengths of tube and water were within 0.002 cm of 54 and 36 cm. The saved view uses the second trial. Blue distinguishes the water in the illustrations.
+
+| Right rim height (cm) | Drawn water height (cm) | Clearance under bend (cm) |
+| --------------------- | ----------------------- | ------------------------- |
+| 24                    | 15                      | 1.066                     |
+| 26                    | 16                      | 2.066                     |
+| 28                    | 17                      | 3.066                     |
+| 25                    | 15.5                    | 1.566                     |
+
+Only geometry has been checked. Kinking, tape adhesion, visibility, settling, the estimated 25 minutes and suitability for ages 7–12 need a family trial.
+
+## 📚 Sources and supplies
+
+- [Stony Brook University’s equilibrium tubes](https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level) illustrate how depth determines water pressure. We vary one rim of a single tube with both surfaces open to air.
+- The [American Chemical Society’s elementary science safety guide](https://www.acs.org/content/dam/acsorg/about/governance/committees/chemicalsafety/safetypractices/safety-in-the-elementary-school-science-classroom.pdf) advises keeping materials away from the mouth and reporting spills. Follow the [family water guidance](../../guide/langs/en.md) and have an adult fill the tube from above. Never use mouth suction.
+- [Drátek lists clear 8 × 10 mm tubing](https://dratek.cz/arduino-platforma/232112-pvc-hadicka-8-x-10-mm-1-metr.html) at CZK 35 per metre. Allow about CZK 40 with tape if buying a metre and reusing a box, tray, ruler and dropper. Ask for a 54 cm offcut or have an adult prepare it beforehand. This estimate excludes delivery. No purchase or physical test is recorded.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Connected vessels* with Czech and English instructions, printable illustrations and a 3D assembly model.

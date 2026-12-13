@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="wheel">
+      <circle r="39" fill="#334C61"/>
+      <circle r="23" fill="#A4C1CD"/>
+      <circle r="10" fill="#FFFFFF"/>
+    </g>
+    <g id="truck">
+      <rect x="7" y="221" width="360" height="45" rx="8" fill="#228D8F"/>
+      <path d="M296 242V117Q296 103 310 103H375Q390 103 397 117L424 174Q432 187 432 200V262H296Z" fill="#F4784A"/>
+      <path d="M311 170V119H374Q380 119 384 127L404 170Z" fill="#BCEAF5"/>
+      <path d="M347 129L328 158M368 129L349 158" stroke="#FFFFFF" stroke-width="8"/>
+      <path d="M309 185H329M310 202V222" stroke="#AA432F"/>
+      <rect x="416" y="203" width="19" height="24" rx="5" fill="#FFE676"/>
+      <rect x="407" y="242" width="34" height="24" rx="6" fill="#A4C1CD"/>
+      <rect x="0" y="232" width="18" height="25" rx="4" fill="#FF6849"/>
+      <rect x="112" y="58" width="61" height="20" rx="6" fill="#228D8F"/>
+      <rect x="0" y="73" width="281" height="152" rx="28" fill="#ECFBFF"/>
+      <use xlink:href="#wheel" x="68" y="264"/>
+      <use xlink:href="#wheel" x="170" y="264"/>
+      <use xlink:href="#wheel" x="362" y="264"/>
+      <path d="M-21 227l-12 -7m10 24h-12m14 17 -12 7" stroke="#BC3B25" stroke-width="6"/>
+      <path d="M318 63H405l-19 -16m19 16 -19 16" stroke="#1C62A4" stroke-width="8"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <circle cx="767" cy="49" r="33" fill="#FFD167"/>
+  <path d="M238 82Q240 47 283 50C291 4 351 8 358 48Q398 44 400 82ZM482 104Q482 79 516 77C529 43 573 43 586 76Q618 75 622 104Z" fill="#FFFFFF"/>
+  <path d="M0 180Q200 105 424 184T815 164Q907 132 1000 140V278H0Z" fill="#94D0B2"/>
+  <path d="M0 253H1000V332Q1000 360 972 360H28Q0 360 0 332Z" fill="#90AAB6"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M44 331H956" stroke="#FFFFFF" stroke-width="8" stroke-dasharray="112 88"/>
+    <g transform="translate(41 0)">
+      <use xlink:href="#truck"/>
+      <path d="M10 196C88 195 187 143 271 94V196Q271 215 252 215H29Q10 215 10 196Z" fill="#70C7EF" stroke="none"/>
+      <path d="M10 196C88 195 187 143 271 94" stroke="#1C62A4" stroke-width="6"/>
+      <path d="M221 139Q241 129 256 118M105 189Q119 185 128 181" stroke="#E8FAFF" stroke-width="6"/>
+    </g>
+    <g transform="translate(541 0)">
+      <use xlink:href="#truck"/>
+      <path d="M10 176Q75 165 136 128L145 176Q210 165 271 128V196Q271 215 252 215H29Q10 215 10 196Z" fill="#70C7EF" stroke="none"/>
+      <path d="M10 176Q75 165 136 128M145 176Q210 165 271 128" stroke="#1C62A4" stroke-width="6"/>
+      <path d="M79 168L113 153M222 165L252 151" stroke="#E8FAFF" stroke-width="6"/>
+      <rect x="132" y="75" width="17" height="148" rx="3" fill="#FAC151"/>
+    </g>
+  </g>
+</svg>

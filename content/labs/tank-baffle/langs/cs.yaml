@@ -1,0 +1,49 @@
+title: Přepážka v nádrži
+question: 🔮 Odhadni – Dosáhne vlna ke značce častěji s přepážkou, nebo bez ní?
+materials:
+  - item: ⬜ Plastové víčko
+    detail: 12 × 10 cm
+  - item: 💧 Voda
+    detail: do výšky 1 cm
+  - item: 🟨 3 proužky pásky
+tools:
+  - item: 🗃️ Čirá plastová dóza
+    detail: uvnitř 24 × 14 × 6 cm
+  - item: 📏 Pravítko
+    detail: 20 cm
+  - item: ✏️ Tužka
+steps:
+  - 🟨 Uprostřed stolu vyznač páskou start a cíl 20 cm vpravo. Na pravý roh dózy nalep zvenku značku se spodní hranou 2 cm nade dnem.
+  - 🧑 Spolu nalijte 1 cm vody. Dospělý posune roh ze startu do cíle za 1 s a zastaví.
+  - 👀 Jeďte 3× bez víčka. Dosáhla první vlna po zastavení ke značce? Piš ano, nebo ne.
+  - ⬇️ Uprostřed postav víčko napříč na delší hranu. 🧑 Dospělý ho drží u dna. Jeďte znovu třikrát stejným tempem.
+rows: [Jízda, Bez víčka, S víčkem]
+variants: ["1.", "2.", "3."]
+reason: Vyšel ti tip? Dóza stojí, ale voda se ještě valí dál. Část narazí na víčko, část ho po stranách obteče.
+help: U vody stále dohlížejte. Vždy vyjeďte s klidnou hladinou. Při rozlití zastavte a vodu utřete. Po hře dózu vylijte.
+challenges:
+  - Ukaž, kam se voda hrne.
+  - O kolik se liší počty „ano“?
+  - Víčko o 6 cm vpravo? Tip si ověř.
+how: 🛠️ Postav nádrž
+why: 💡 Pochop pohyb vody
+test: 🧪 Vyzkoušej zastavení
+improve: 🚀 Vylepši nádrž
+gap: Od startu do cíle
+construction:
+  - [
+      "Vyznač dráhu",
+      "Uprostřed stolu nalep první proužek vedle pravého předního rohu dózy. Druhý nalep 20 cm vpravo. Měř od stejného okraje obou proužků.",
+    ]
+  - [
+      "Nalep značku pro vlnu",
+      "Přilož pravítko zevnitř ke dnu u pravého předního rohu. Zvenku nalep třetí proužek tak, aby jeho spodní okraj lícoval s ryskou 2 cm.",
+    ]
+  - [
+      "Vrať roh na start",
+      "🧑 S dospělým nalij do dózy 1 cm vody. Srovnej označený roh se startem. Počkej na klidnou hladinu. Vidíš mezi vodou a značkou mezeru?",
+    ]
+  - [
+      "Postav víčko napříč",
+      "🧑 Po jízdách bez víčka postav víčko uprostřed na delší hranu napříč dózou. Dospělý ho přidrží u dna. Zkontroluj, že po obou stranách zbývá mezera.",
+    ]

@@ -1,0 +1,47 @@
+title: Přepadová odměrka
+question: 🔮 Odhadni – Který kámen vytlačí nejvíc vody?
+materials:
+  - item: 🧱 3 hladké kameny
+    detail: různě velké, 4–6 cm
+  - item: 💧 Studená voda
+tools:
+  - item: 🥣 Plastová miska
+    detail: Ø 12 cm, hluboká aspoň 7 cm
+  - item: 🍽️ Plastový tác s okrajem
+  - item: 🥛 Čirá plastová odměrka
+    detail: dílky po 5 ml
+steps:
+  - Dej misku na suchý tác. Dolij vodu po okraj bez přelití.
+  - 🧑 Pomalu ponoř kámen. Pusť ho až u dna. Počkej, až voda přestane stékat.
+  - S dospělým zvedni misku a slij vodu z tácu do odměrky. Zapiš objem v ml.
+  - Vyjmi kámen. Osuš tác, vyprázdni odměrku a začni stejně s dalším kamenem.
+rows: [Kámen, Tip (ml), Přeteklo (ml)]
+variants: [Malý, Střední, Velký]
+reason: Kámen zabere místo ve vodě. Vytlačí tolik vody, kolik sám zabírá.
+help: U stolu pomozte ponořit kámen a slít vodu. Při rozlití zastavte a vodu utřete.
+challenges:
+  - Který kámen vytlačil nejvíc vody?
+  - O kolik ml se liší krajní výsledky?
+  - Zkus oba menší kameny naráz. Vyjde součet?
+how: 🛠️ Připrav přepad
+why: 💡 Pochop vytlačenou vodu
+test: 🧪 Změř objem
+improve: 🚀 Vylepši měření
+gap: Dílek odměrky
+construction:
+  - [
+      "Seřaď kameny",
+      "Polož tři hladké kameny velké 4–6 cm na stůl od nejmenšího po největší. Vedle postav prázdnou odměrku. Najdi dvě sousední rysky, mezi kterými je 5 ml.",
+    ]
+  - [
+      "Nech místo pro vodu",
+      "Postav misku širokou 12 cm a hlubokou aspoň 7 cm doprostřed suchého tácu. Kolem misky nech volné místo až k okraji tácu. Odměrku nech mimo tác.",
+    ]
+  - [
+      "Naplň misku",
+      "🧑 S dospělým naplň misku studenou vodou. Kousek pod okrajem přestaň nalévat. Počkej, až se voda uklidní. Podívej se z boku, kolik ještě chybí k okraji.",
+    ]
+  - [
+      "Doplň po okraj",
+      "🧑 Spolu dolijte vodu po kapkách až k okraji. Zůstal tác suchý? Jestli ne, s dospělým zvedni misku a tác osuš. Připrav první kámen nad střed misky.",
+    ]

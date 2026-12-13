@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="132" viewBox="0 0 500 132">
+  <!-- Three front views of the lock, measured from the tabletop. -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M37 68H104V84H37ZM216 51H283V84H216ZM395 34H462V84H395Z" fill="#87D8ED"/>
+    <path d="M37 68H104M216 51H283M395 34H462" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <path d="M57 60H84V70H57ZM236 43H263V53H236ZM415 26H442V36H415Z" stroke="#153449" stroke-width="3" fill="#FF8E35"/>
+    <path d="M35 9V85H106V9M214 9V85H285V9M393 9V85H464V9" fill="none" stroke="#153449" stroke-width="4"/>
+    <path d="M18 86H123M197 86H302M376 86H481" stroke="#153449" stroke-width="4"/>
+    <path d="M133 58H187L175 46M187 58L175 70M312 40H366L354 28M366 40L354 52" stroke="#066E69" stroke-width="6" fill="none"/>
+  </g>
+  <g fill="#1C62A4">
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="70" y="124">2 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="249" y="124">4 cm</text>
+    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="428" y="124">6 cm</text>
+  </g>
+</svg>

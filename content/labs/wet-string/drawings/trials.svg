@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
+  <title>No string, dry string and pre-wetted string before pouring</title>
+  <defs>
+    <g id="cups" stroke="#153449" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M17 37L15 71Q37 77 51 71L57 37Z" fill="#C5E7ED" transform="rotate(52 37 37)"/>
+      <ellipse cx="37" cy="37" rx="20" ry="5.5" fill="#EDFAFB" transform="rotate(52 37 37)"/>
+      <path d="M91 70V100Q112 109 133 100V70Z" fill="#C5E7ED"/>
+      <ellipse cx="112" cy="70" rx="21" ry="5.5" fill="#EDFAFB"/>
+    </g>
+  </defs>
+  <rect x="3" y="3" width="150" height="114" rx="15" fill="#E8F4FB"/>
+  <rect x="165" y="3" width="150" height="114" rx="15" fill="#E8F4FB"/>
+  <rect x="327" y="3" width="150" height="114" rx="15" fill="#E8F4FB"/>
+  <use href="#cups" x="8"/>
+  <use href="#cups" x="170"/>
+  <use href="#cups" x="332"/>
+  <path transform="translate(8)" d="M211 53L274 78M373 53L436 78" fill="none" stroke="#674620" stroke-width="6" stroke-linecap="round"/>
+  <path transform="translate(8)" d="M211 53L274 78M373 53L436 78" fill="none" stroke="#FAC151" stroke-width="2.8" stroke-linecap="round"/>
+  <path transform="translate(8)" d="M376 58L435 82" fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round"/>
+  <path transform="translate(8)" d="M406 76Q393 91 406 94Q419 91 406 76Z" fill="#1C62A4"/>
+</svg>

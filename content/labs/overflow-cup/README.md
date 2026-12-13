@@ -1,0 +1,17 @@
+# 💧 Overflow measure
+
+Compare how much water three smooth stones displace. Use the same brim-full bowl, dry tray and measuring cup for each trial. The floating gauge measures water level and the box volume card uses regular shapes. This card measures the volumes of irregular solids from the overflow.
+
+## 📚 Sources and setup
+
+- A submerged object displaces its own volume of water. The classroom demonstration uses a spout. This card uses an ordinary plastic bowl and catches the overflow in a separate tray. Initial spills, water left on the tray and coarse scale divisions affect readings. [Idaho State University physics demonstration](https://www.isu.edu/physics/outreach/physics-class-demos/dynamics-of-fluids/archimedes-principle-with-overflow-can/)
+- Work on a level indoor table away from electrical equipment, with cold water and a plastic bowl. An adult helps the child lower each stone to avoid splashes and lift the heavy bowl. Stop and dry any spills that escape the tray. [Czech State Health Institute home injury prevention](https://epoz.szu.cz/vyukove-materialy/graficke-podklady/prevence-urazu/)
+- Reuse the plastic bowl, rimmed plastic tray and clear plastic measure. Use smooth stones already at home. Estimated materials cost is under CZK 5. Borrow a kitchen measure marked in 5 ml steps if needed. No purchases recorded.
+
+## 📐 Geometry
+
+The model samples represent 17.6, 31.7 and 52.5 ml. The tallest stone has 2.8 cm of water clearance. The modelled catch tray has 503 ml of spare capacity, and the measuring cup holds 81 ml. Prototype transfer losses, reading precision and family usability remain unmeasured.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Overflow measure* with Czech and English instructions, printable illustrations and a 3D assembly model.

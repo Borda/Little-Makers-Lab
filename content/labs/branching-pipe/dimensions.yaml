@@ -1,0 +1,22 @@
+# Centimetres except the dose in millilitres. Two outlets leave the same open bottle neck.
+tray: [29, 21]
+stand: [16, 8, 26]
+inlet_height: 20
+plug_thickness: 0.55
+inlet_spacing: 1
+# Pairs of radius and height above the top of the clay plug.
+bottle_inner: [[1.13, 0], [1.13, 0.95], [1.39, 1.6], [2.77, 3.1], [3.35, 4.5], [3.35, 8]]
+bottle_wall: 0.045
+straw_length: 15
+straw_id: 0.46
+pinch_per_side: 0.1
+straw_od: 0.6
+straw_straight_at_plug: 1.1
+bend_degrees: 37
+bend_radius: 4.5
+cup_height: 5.85
+cup_floor: 0.23
+cup_base_radius: 2.63
+cup_rim_radius: 3.4
+cup_wall: 0.1
+dose_ml: 100

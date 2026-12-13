@@ -1,0 +1,12 @@
+model: wet-string
+views:
+  preview: { position: [1, -87, 43], target: [-6, 0, 12], lens: 58, size: [1440, 880] }
+  lab: { position: [1, -90, 43], target: [-7, 0, 11.9], lens: 38, size: [1440, 536] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 15 cm
+comparison: drawings/trials.svg

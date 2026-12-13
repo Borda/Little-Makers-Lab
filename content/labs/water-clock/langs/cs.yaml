@@ -1,0 +1,45 @@
+title: Vodní hodiny
+question: 🔮 Odhadni – Která mezera bude největší?
+materials:
+  - item: 🥛 Čirá plastová dóza
+    detail: rovná, Ø 11 × 14 cm
+  - item: 🟨 Páska, 💧 studená voda
+tools:
+  - item: 🥣 Plastová mísa 2 l, pevný podstavec 10 cm
+  - item: 🛠️ Vrták 2 mm pro dospělého
+  - item: 🕒 Stopky, 📏 pravítko a 🖊️ fix
+steps:
+  - 🧑 Dospělý udělá otvor 1 cm nade dnem. Přelep ho. Na podstavci otoč otvor k míse.
+  - Nalep svislou pásku vedle otvoru. Nalij vodu do výšky 11 cm a označ hladinu.
+  - ⏳ Odkryj otvor a spusť stopky. Z boku označ hladinu po 1, 2 a 3 min.
+  - 📏 Změř mezery v mm a porovnej s tipem.
+rows: [Minuta, Tip (mm), Pokles (mm)]
+variants: [0–1, 1–2, 2–3]
+reason: Vyšší sloupec vody tlačí u otvoru víc, takže voda zprvu vytéká rychleji.
+help: Společně u stolu. Vyvrtejte a začistěte otvor. Pokud voda mine mísu, zastavte a utřete ji.
+challenges:
+  - Ukaž dvě nejbližší značky.
+  - O kolik milimetrů se liší první a poslední mezera?
+  - Začni s poloviční výškou vody nad otvorem. Tipni a změř první mezeru.
+how: 🛠️ Připrav hodiny
+why: 💡 Pochop tlak vody
+test: 🧪 Porovnej minuty
+improve: 🚀 Vylepši hodiny
+gap: Průměr otvoru
+construction:
+  - [
+      "Vyměř otvor",
+      "Přilož pravítko svisle k rovné stěně dózy. Udělej tečku 1 cm nad dnem. 🧑 Dospělý v tom místě vyvrtá otvor o průměru 2 mm a začistí jeho okraje.",
+    ]
+  - [
+      "Přelep otvor",
+      "Osuš stěnu kolem otvoru. Přilož zvenku krátký kousek pásky středem přes otvor. Přitlač ji kolem dokola. Jeden konec nech volný pro snadné odlepení.",
+    ]
+  - [
+      "Namiř výtok",
+      "Na rovný stůl dej pevný podstavec vysoký 10 cm a hned vedle něj dvoulitrovou mísu. Dózu postav na podstavec. Otoč přelepený otvor k míse nad její okraj.",
+    ]
+  - [
+      "Vyznač začátek",
+      "Vedle otvoru nalep svislý proužek pásky. S dospělým nalij do dózy 11 cm studené vody. Dívej se z výšky hladiny a udělej na pásce první čárku. Při úniku vody zastav.",
+    ]

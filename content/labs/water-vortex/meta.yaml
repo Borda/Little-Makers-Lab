@@ -1,0 +1,12 @@
+model: water-vortex
+views:
+  preview: { position: [8, -65, 39], target: [0, 0, 3.7], scale: 37, size: [1440, 880] }
+  lab: { position: [8, -65, 39], target: [0, 0, 4.3], scale: 46, size: [1440, 680] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 cm
+comparison: drawings/dip.svg

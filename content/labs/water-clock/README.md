@@ -1,0 +1,18 @@
+# 💧 Water clock
+
+Predict the gap between each pair of minute marks, then measure how much the water level drops during each minute. Keep the same clear, straight-sided container and open outlet for all three intervals. The changing variable is the height of water over the outlet. The neighbouring float gauge tracks additions and connected vessels compare still levels.
+
+## 📚 Sources and setup
+
+- Science World demonstrates a draining water clock. Here children mark the **falling** level inside the upper vessel, with a fixed-width body making the gaps directly comparable. [Science World](https://www.scienceworld.ca/resource/water-clock/)
+- An ideal open tank drains more slowly as the height of water above the hole falls. The marking sketch shows illustrative gaps. Hole shape, surface tension and manual timing can affect the real readings. [FizziQ water-clock activity](https://www.fizziq.org/en/activities/water-clock/)
+- Work on a level indoor table, away from electrical equipment. Cold tap water and plastic containers suit an indoor session in any weather. An adult drills and smooths the 2 mm outlet. Stand the vessel on a broad stable support, with the hole facing the bowl, and stop if water misses the bowl. [Czech State Health Institute home injury prevention](https://epoz.szu.cz/wp-content/uploads/2023/03/Prevence-%C3%BAraz%C5%AF-v-dom%C3%A1cnosti.pdf#page=17)
+- Reuse the clear plastic container, stand, plastic catch bowl and stopwatch. Tape and water are estimated at under CZK 10 per run. Borrow the marker, ruler and drill with a 2 mm bit. Costs are planning estimates, with no purchases recorded.
+
+## 📐 Geometry
+
+The drilled mesh has a 2 mm open bore. The four model levels give illustrative gaps of 24, 20 and 17 mm. The ideal stream reach clears the inside of the bowl rim by at least 6.34 cm in these poses. A family prototype still needs to confirm visible marks and usable timing.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Water clock* with Czech and English instructions, printable illustrations and a 3D assembly model.

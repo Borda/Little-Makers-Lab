@@ -1,0 +1,12 @@
+model: tank-baffle
+views:
+  preview: { position: [36, -72, 39], target: [0, 0, 3], scale: 35, size: [1440, 880] }
+  lab: { position: [30, -74, 34], target: [0, 0, 3], scale: 34, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/trials.svg

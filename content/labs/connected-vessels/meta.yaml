@@ -1,0 +1,12 @@
+model: connected-vessels
+views:
+  preview: { position: [18, -96, 29], target: [0, 3, 14.5], scale: 58, size: [1440, 880] }
+  lab: { position: [0, -96, 27], target: [0, 3, 14.5], scale: 66, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 16 cm
+comparison: drawings/levels.svg

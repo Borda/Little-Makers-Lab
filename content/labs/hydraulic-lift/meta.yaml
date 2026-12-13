@@ -1,0 +1,12 @@
+model: hydraulic-lift
+views:
+  preview: { position: [14, -79, 33], target: [0, -2, 10], scale: 46, size: [1440, 880] }
+  lab: { position: [10, -79, 28], target: [0, -2, 9.6], scale: 55, size: [1440, 660] }
+minutes: 25
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/strokes.svg
