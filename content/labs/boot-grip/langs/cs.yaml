@@ -1,0 +1,48 @@
+title: Vzorek na podrážce
+question: 🔮 Odhadni – Která podrážka vydrží větší náklon?
+materials:
+  - item: 📦 Pevný karton
+    detail: rampa 30 × 18 cm a 2 podložky 7 × 4 cm
+  - item: 📦 Žebrovaný karton
+    detail: odkrytá žebra na rampu a 3 proužky
+  - item: 🟨 Páska
+tools:
+  - item: 🧱 Lehká kostka
+  - item: 📏 Pravítko
+  - item: ✂️ Nůžky pro dospělého
+  - item: 🧵 Utěrka
+steps:
+  - 🧑 Dospělý nastříhá díly. Přilep žebra napříč rampou. Dole polož utěrku.
+  - Ke kostce přilep hladkou podložku. Na druhou dej 3 proužky, aby zapadly mezi žebra.
+  - 🧑 Startuj na stejné čáře. Pomalu zvedej rampu. Měř při skluzu, skonči ve 12 cm.
+  - ✅ Střídej podložky ve 3 kolech. Zapiš výšky. Bez skluzu piš „nad 12 cm“.
+rows: [Kolo, Hladká (cm), Vzorek (cm)]
+variants: ["1", "2", "3"]
+reason: Tření brání skluzu. Na tomhle povrchu se mohou proužky zachytit za žebra.
+help: Měřte na suché podlaze. Stříhejte vy. Při posunu rampy zastavte. Nestoupejte na ni.
+challenges:
+  - Najdi žebra na rampě.
+  - O kolik cm se výsledky liší?
+  - Zkus proužky po směru jízdy.
+how: 🛠️ Připrav podrážky
+why: 💡 Pochop skluz
+test: 🧪 Porovnej výšky
+improve: 🚀 Změň vzorek
+gap: Nejvyšší zdvih rampy
+construction:
+  - [
+      "Připrav díly",
+      "🧑 Dospělý vystřihne rampu 30 × 18 cm, dvě podložky 7 × 4 cm, žebrovaný povrch rampy a tři úzké proužky dlouhé 4 cm. Porovnej obě podložky.",
+    ]
+  - [
+      "Otoč žebra napříč",
+      "Polož rampu na suchou podlahu. Přilep povrch u krajů tak, aby žebra vedla od jednoho dlouhého okraje ke druhému. K dolnímu konci dej utěrku.",
+    ]
+  - [
+      "Sestav vzorek",
+      "Jednu podložku nech hladkou. Na druhou přilep proužek napříč středem. Další dva dej po stranách, vždy 2 cm od středu k dalšímu středu.",
+    ]
+  - [
+      "Zkontroluj mezery",
+      "Přilep kostku doprostřed hladké podložky. Při výměně ji přilep na druhou podložku proužky dolů. Najdi start, kde všechny tři zapadnou mezi žebra.",
+    ]

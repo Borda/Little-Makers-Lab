@@ -1,0 +1,12 @@
+model: compass-route
+views:
+  preview: { position: [0, -31, 74], target: [0, 0, 0.6], scale: 38, size: [1440, 880] }
+  lab: { position: [0, -27, 74], target: [0, 0, 0.4], scale: 40, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 × 5
+comparison: drawings/quarter-turn.svg

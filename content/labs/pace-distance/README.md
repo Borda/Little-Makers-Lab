@@ -1,0 +1,20 @@
+# 👣 Distance by footsteps
+
+Measure a 5 m calibration stretch on a dry, level permitted site. A clear hallway works when there is room to walk past both ends. Check local rules and weather. Choose a place away from traffic, water and trip hazards. If conditions change, stop and go indoors. Remove the tape or chalk marks after the activity. Estimated cost for reused paper and removable tape is CZK 0–20. Borrow a tape measure that reaches both stretches or mark the test stretch so the one at hand will reach.
+
+## 🧪 Calibrate and repeat
+
+For both calibration walks and all test trials, start with toes at the line. Count the first landing after the start as one and include the first footfall at or beyond the finish. Natural steps help keep the conversion comparable. An adult can help divide 10 m by the total calibration count. If the total is 20 steps, for example, use 0.50 m per step. Walk the same test stretch three times and record each estimated distance before measuring that stretch with the tape. A count to the first footfall beyond the line rounds the result to a whole step.
+
+## 📐 Geometry
+
+The [model](scripts/pace_distance.py) includes two lanes scaled 1:20. Start and finish tape marks span 25 cm and 30 cm for an example 5 m calibration and 6 m test. The mesh checks measure both spans and confirm that each demonstration step is off the previous footprint, every footprint stays inside its lane and the final footfalls reach the line. The scene displays the 10-step calibration and 12-step example only. Real step lengths, accuracy, print and child trials are pending.
+
+## 📚 Sources
+
+- The calibration walk adapts [Scouts' pacing exercise](https://www.scouts.org.uk/activities/learn-how-to-pace/) to a short level segment and counts each footfall.
+- Site checks follow the [project's outdoor instructions](../../guide/langs/en.md#-taking-the-workshop-outside).
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Distance by footsteps* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -1,0 +1,12 @@
+model: pocket-lantern
+views:
+  preview: { position: [4, -123, 12], target: [0, -0.5, 10], lens: 76, size: [1440, 690] }
+  lab: { position: [2, -123, 11], target: [0, -0.5, 10], lens: 78, size: [1440, 690] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/beam.svg

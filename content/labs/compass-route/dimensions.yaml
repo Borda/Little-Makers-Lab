@@ -1,0 +1,16 @@
+# Centimetres in the tabletop proof.
+cell_count: 5
+cell_width: 3
+paper_board: [17, 17, 0.035]
+grid_center: [-6, 0]
+rose_center: [10, 0]
+rose_card: [10, 10, 0.035]
+rose_arrow: 3.5
+pawn_radius: 0.82
+pawn_height: 1.65
+route:
+  - [2, 0]
+  - [0, 1]
+  - [-1, 0]
+turns: [0, 90, 180]
+landings: [[1, 1], [-1, 1], [-1, -1]]

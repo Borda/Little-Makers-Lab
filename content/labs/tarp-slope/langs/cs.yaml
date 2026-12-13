@@ -1,0 +1,45 @@
+title: Plachta ve svahu
+question: 🔮 Odhadni – Z kterého sklonu skápne první kapka nejdřív?
+materials:
+  - item: 📦 Pevný karton 20 × 12 cm
+  - item: 🟨 Páska a omyvatelný ubrus
+    detail: 22 × 14 cm
+  - item: 💧 Voda
+tools:
+  - item: 🍽️ Tác, lžička a utěrka
+  - item: 📏 Pravítko, fix a 🕒 stopky
+steps:
+  - Potáhni karton ubrusem. Napni ho, okraje přilep zespodu. Označ střed.
+  - 🧑 U stolu dospělý drží oba krátké okraje 2 cm nad dnem tácu.
+  - Nalij lžičku vody zblízka na značku. Měř do první kapky na tácu. Po 10 s bez kapky napiš „–“.
+  - ✅ Před každou zkouškou plachtu osuš. 🧑 Dospělý podrží druhý konec výš o 3 a pak o 6 cm. Vše zopakuj.
+rows: [Zvednutí, 1. čas (s), 2. čas (s)]
+variants: [0 cm, 3 cm, 6 cm]
+reason: Na svahu táhne gravitace vodu k nižšímu okraji. Jak dlouho zůstala voda na vodorovné plachtě?
+help: Pomozte s vodou a držením. Při rozlití zastavte a osušte stůl.
+challenges:
+  - Ukaž, ze kterého okraje voda skápla.
+  - Lišily se dva časy u stejného sklonu?
+  - Jaký nejmenší sklon stačí ke skápnutí do 10 s?
+how: 🛠️ Napni plachtu
+why: 💡 Pochop odtok
+test: 🧪 Změř první kapku
+improve: 🚀 Vylepši sklon
+gap: Délka střechy
+construction:
+  - [
+      "Polož karton doprostřed",
+      "Rozlož ubrus 22 × 14 cm hladkou stranou ke stolu. Polož na něj karton 20 × 12 cm. Kolem dokola nech vyčnívat 1 cm ubrusu.",
+    ]
+  - [
+      "Zajisti okraje",
+      "Přehni obě dlouhé strany přes karton. Napni ubrus a přelep spoje páskou. Založ rohy dovnitř a stejně připevni krátké strany.",
+    ]
+  - [
+      "Najdi střed",
+      "Otoč plachtu hladkou stranou nahoru. Vyhlaď případné záhyby. Odměř 10 cm od krátké a 6 cm od dlouhé hrany. Tady udělej fixem tečku.",
+    ]
+  - [
+      "Změř výšku nad tácem",
+      "🧑 Dospělý drží plachtu za rohy nad tácem. Změř výšku obou krátkých hran od dna. Začni na 2 cm. Nízkou hranu nech uprostřed volnou pro kapky.",
+    ]

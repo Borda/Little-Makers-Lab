@@ -1,0 +1,12 @@
+model: muddy-water
+views:
+  preview: { position: [0, -48, 32], target: [0, 0, 5.2], scale: 40, size: [1440, 680] }
+  lab: { position: [0, -48, 32], target: [0, 0, 5.2], scale: 40, size: [1440, 680] }
+minutes: 30
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 ml
+comparison: drawings/comparison.svg

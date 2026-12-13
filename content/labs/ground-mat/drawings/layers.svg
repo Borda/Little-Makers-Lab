@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="135" viewBox="0 0 500 135">
+  <defs>
+    <g id="bowl" stroke="#153449" stroke-width="3" stroke-linejoin="round">
+      <path d="M27 30H119L111 64H35Z" fill="#AFDDE7"/>
+      <path d="M48 44H64V61H48ZM77 44H93V61H77Z" fill="#E2F5FF" stroke="#5396B3" stroke-width="2.5"/>
+      <path d="M35 64H111" fill="none" stroke="#218B9C" stroke-width="6"/>
+      <rect x="23" y="24" width="99" height="8" rx="4" fill="#D4F1F4"/>
+    </g>
+  </defs>
+  <path d="M9 85H491V96H9Z" fill="#B7CCD3" stroke="#667A83" stroke-width="3"/>
+  <use xlink:href="#bowl" x="10" y="18"/>
+  <path d="M188 68H321V84H188Z" fill="#E6B473" stroke="#79562E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M194 76l7-5 7 10 7-10 7 10 7-10 7 10 7-10 7 10 7-10 7 10 7-10 7 10 7-10 7 10 7-10 7 10 7-5" fill="none" stroke="#996533" stroke-width="2"/>
+  <use xlink:href="#bowl" x="180"/>
+  <path d="M359 68H491V84H359Z" fill="#F08C71" stroke="#813E2F" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M369 75h3m12 4h3m12-5h3m12 5h3m12-5h3m12 5h3m12-5h3m13 5h3" stroke="#B34B3A" stroke-width="3" stroke-linecap="round"/>
+  <use xlink:href="#bowl" x="351"/>
+  <g fill="#1C62A4">
+    <text x="83" y="130" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">A</text>
+    <text x="253" y="130" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">B</text>
+    <text x="424" y="130" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">C</text>
+  </g>
+</svg>

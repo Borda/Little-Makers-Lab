@@ -1,0 +1,11 @@
+# A miniature example at 1:20, in centimetres.
+scale: 20
+calibration_length: 500
+test_length: 600
+base: [35, 15, 0.30]
+mark_width: 0.36
+lane_separation: 6
+sole_width: 1.0
+sole_length: 2.45
+calibration_steps: 10
+test_steps: [10, 11, 12]

@@ -1,0 +1,12 @@
+model: rain-catcher
+views:
+  preview: { position: [0, -66, 40], target: [0, 0, 1.8], scale: 54, size: [1440, 690] }
+  lab: { position: [0, -66, 40], target: [0, 0, 1.8], scale: 54, size: [1440, 690] }
+minutes: 20
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 / 12 / 16 cm
+comparison: drawings/comparison.svg

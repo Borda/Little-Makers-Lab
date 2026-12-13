@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 840 231" stroke-linejoin="round" stroke="#193C50" stroke-width="3">
+  <defs>
+    <g id="tray">
+      <rect x="-7" y="-7" width="214" height="214" rx="8" fill="#EBB36D"/>
+      <rect width="200" height="200" fill="#FFEAC5"/>
+    </g>
+    <g id="pack">
+      <rect x="1" y="1" width="118" height="78" rx="7"/>
+      <path d="M50 2H70V78H50Z" fill="#FFF6DD" stroke="none"/>
+      <path d="M10 8V72 M110 8V72" opacity=".45"/>
+    </g>
+    <g id="pair">
+      <use xlink:href="#tray"/>
+      <use xlink:href="#pack" y="120" fill="#42B58A"/>
+      <use xlink:href="#pack" y="40" fill="#EF7953"/>
+    </g>
+  </defs>
+  <use xlink:href="#pair" x="30" y="15"/>
+  <g transform="translate(320 15)">
+    <use xlink:href="#pair"/>
+    <use xlink:href="#pack" transform="translate(200 80) rotate(90)" fill="#559EDC"/>
+  </g>
+  <g transform="translate(610 15)">
+    <use xlink:href="#tray"/>
+    <use xlink:href="#pack" y="120" fill="#42B58A"/>
+    <use xlink:href="#pack" transform="translate(200 80) rotate(90)" fill="#EF7953"/>
+    <use xlink:href="#pack" x="80" fill="#559EDC"/>
+    <use xlink:href="#pack" transform="translate(80 0) rotate(90)" fill="#FFC443"/>
+  </g>
+</svg>

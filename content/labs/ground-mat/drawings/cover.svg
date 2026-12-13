@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="236" viewBox="0 0 600 236">
+  <g transform="translate(0 -20) scale(1 .82)">
+  <defs>
+    <g id="bowl" stroke-linejoin="round">
+      <path d="M-58 18Q-48 54-39 62C-23 74 25 74 39 62Q48 54 58 18Z" fill="#218B9C" stroke="#153449" stroke-width="4"/>
+      <path d="M-49 30Q-43 50-37 55C-20 62 8 64 29 59" fill="none" stroke="#7DD4D7" stroke-width="3"/>
+      <ellipse cx="0" cy="18" rx="61" ry="25" fill="#7FD4D7" stroke="#153449" stroke-width="4"/>
+      <path d="M-32 19l9-10 15-3 9 10-7 11-16 5zM4 13l11-8 16 4 5 13-9 10-16-2z" fill="#D1EFF8" stroke="#548DA7" stroke-width="2"/>
+      <path d="M-32 19l14 3 19-6m-19 6l-4 10M4 13l15 5 17 4m-17-4l-8 12" fill="none" stroke="#80AAC1" stroke-width="2"/>
+      <path d="M-55 18C-41 0 40-3 54 14M-52 28Q-18 43 26 34" fill="none" stroke="#DCF6F1" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <path data-map="hide" d="M83 250L496 200L575 245L505 281L161 291Z" fill="#EEF2F3"/>
+  <path d="M23 171L483 135L570 204V220L110 263L23 186Z" fill="#839FA9" stroke="#153449" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M23 171L483 128L570 204L110 246Z" fill="#DEE9EB" stroke="#153449" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M38 171L479 139L548 201L112 235Z" fill="#B7CCD3" stroke="#819BA7" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M212 167L333 153L384 189V202L261 219L212 183Z" fill="#C68B51" stroke="#79562E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M212 167L333 153L384 189L261 206Z" fill="#E6B473" stroke="#79562E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M269 209l7 6 8-8 7 6 8-8 7 6 8-8 7 6 8-8 7 6 8-8 7 6 8-8 7 6 8-8" fill="none" stroke="#996533" stroke-width="2"/>
+  <path d="M351 157L474 145L529 177V189L405 204L351 170Z" fill="#D35C47" stroke="#813E2F" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M351 157L474 145L529 177L405 192Z" fill="#F08C71" stroke="#813E2F" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M408 198l4-1m6 0l6-1m9-1l6-1m9-1l5-1m8-1l6-1m10-1l4-1m8-1l5-1m8-1l5-1m8-1l5-1" stroke="#B34B3A" stroke-width="2.5" stroke-linecap="round"/>
+  <use xlink:href="#bowl" x="151" y="118"/>
+  <use xlink:href="#bowl" x="298" y="102"/>
+  <use xlink:href="#bowl" x="439" y="89"/>
+  <g fill="#153449">
+    <text x="178" y="238" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">A</text>
+    <text x="322" y="228" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">B</text>
+    <text x="470" y="214" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">C</text>
+  </g>
+  </g>
+</svg>

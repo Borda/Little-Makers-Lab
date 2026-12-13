@@ -1,0 +1,9 @@
+# Endpoints are measured from the centre of each miniature practice map.
+sheet: [19, 9]
+gap: 1.5
+lines:
+  - [[-8, 0], [8, 0]]
+  - [[-6, -3], [2, 3]]
+  - [[6, -3], [-2, 3]]
+sites: [[-2, 0], [2, 0], [0, 1.5]]
+symbol_radius: 0.53

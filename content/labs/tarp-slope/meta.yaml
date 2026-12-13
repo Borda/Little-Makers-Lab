@@ -1,0 +1,12 @@
+model: tarp-slope
+views:
+  preview: { position: [36, -44, 38], target: [0, 0, 2], scale: 37, size: [1440, 880] }
+  lab: { position: [13, -54, 22], target: [0, 0, 2], scale: 39, size: [1440, 566] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/rises.svg

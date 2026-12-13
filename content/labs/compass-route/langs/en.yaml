@@ -1,0 +1,28 @@
+title: Route by cardinal directions
+question: 🔮 Predict – Will you reach the same square if you rotate the grid and the directions stay the same?
+materials:
+  - item: 📄 1 sheet of paper
+    detail: squared
+  - item: 📄 1 scrap of paper
+tools:
+  - item: ✏️ Pencil
+  - item: 🧱 1 game piece
+    alternative: bottle cap
+steps:
+  - Draw a 5 × 5 grid. Label A–E from the left and 1–5 from the top. Put the game piece in the middle.
+  - On the scrap, draw a compass rose like the picture. Label its arrows clockwise from the top N, E, S, W. Keep the rose pointing the same way.
+  - Point the top of the grid north. Move 2 squares east, 1 north and 1 west.
+  - ✅ Record the landing. Turn the grid clockwise by a quarter turn twice. After each turn, repeat the route from the centre and record the landing.
+rows: [Grid turn, My guess, Landing]
+variants: [No turn, Quarter turn, Half turn]
+reason: The arrows show the same directions across the table. Turning the grid changes the labels on the squares under them.
+help: Work at a level table. Help label the arrows and keep the compass rose in place.
+challenges:
+  - Point to the arrow opposite north.
+  - How did the landing square change?
+  - Follow the route after three quarter turns.
+how: 🛠️ Prepare the map
+why: 💡 Understand direction
+test: 🧪 Compare landing squares
+improve: 🚀 Improve the route
+gap: Grid

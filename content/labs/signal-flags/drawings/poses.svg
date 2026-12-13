@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="180" viewBox="0 0 510 180">
+  <defs>
+    <g id="flag-orange">
+      <path d="M0 0V-38" stroke="#704A34" stroke-width="4" stroke-linecap="round"/>
+      <path d="M0-36H22V-15H0Z" fill="#F3B546" stroke="#75421F" stroke-width="2"/>
+      <path d="M2-24H20" stroke="#A94526" stroke-width="5"/>
+    </g>
+    <g id="flag-blue">
+      <path d="M0 0V-38" stroke="#704A34" stroke-width="4" stroke-linecap="round"/>
+      <path d="M0-36H22V-15H0Z" fill="#2A739F" stroke="#164356" stroke-width="2"/>
+      <circle cx="11" cy="-26" r="5" fill="#FFF2CD"/>
+    </g>
+  </defs>
+  <g fill="#18384C">
+    <text x="16" y="77" text-anchor="start" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33">1</text>
+    <text x="16" y="156" text-anchor="start" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33">2</text>
+  </g>
+  <g fill="none" stroke="#18384C" stroke-width="4">
+    <circle cx="136" cy="17" r="12"/>
+    <path d="M281 5L296 29H266Z"/>
+    <rect x="413" y="5" width="25" height="25" rx="2"/>
+    <path d="M48 98H487" stroke="#7C939E" stroke-width="2"/>
+    <path d="M416 56L436 76M436 56L416 76" stroke="#536877" stroke-width="3"/>
+  </g>
+  <use href="#flag-orange" x="125" y="85"/>
+  <use href="#flag-orange" transform="translate(287 73) rotate(-90)"/>
+  <use href="#flag-orange" x="110" y="160"/>
+  <use href="#flag-blue" x="153" y="160"/>
+  <use href="#flag-orange" transform="translate(267 151) rotate(-90)"/>
+  <use href="#flag-blue" x="306" y="160"/>
+  <use href="#flag-orange" x="396" y="160"/>
+  <use href="#flag-blue" transform="translate(436 152) rotate(90)"/>
+</svg>

@@ -1,0 +1,12 @@
+model: ground-mat
+views:
+  preview: { position: [11, -42, 34], target: [0, 0, 1], scale: 45, size: [1440, 880] }
+  lab: { position: [5, -47, 22], target: [0, 0, 1.5], scale: 44, size: [1440, 566] }
+minutes: 45
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 cm
+comparison: drawings/layers.svg

@@ -1,0 +1,12 @@
+model: boot-grip
+views:
+  preview: { position: [50, -49, 26], target: [0, 0, 6], scale: 57, size: [1440, 690] }
+  lab: { position: [50, -46, 26], target: [0, 0, 6], scale: 55, size: [1440, 690] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/soles.svg

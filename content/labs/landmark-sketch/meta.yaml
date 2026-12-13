@@ -1,0 +1,12 @@
+model: landmark-sketch
+views:
+  preview: { position: [8, -39, 37], target: [0, 0, 2.7], scale: 45, size: [1440, 655] }
+  lab: { position: [5, -42, 40], target: [0, 0, 2.7], scale: 45, size: [1440, 655] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 / 2 / 3
+comparison: drawings/viewpoints.svg

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="145" viewBox="0 0 500 145">
+  <defs>
+    <g id="view" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="3" width="104" height="104" rx="3" fill="#FAE5C8" stroke="#AB7F56" stroke-width="2"/>
+      <path d="M35 13H77V55H35Z" fill="#F39B58" stroke="#153449" stroke-width="3"/>
+      <path d="M35 13H56V55H35Z" fill="#FFC26F"/>
+      <path d="M56 13V55" fill="none" stroke="#153449" stroke-width="2"/>
+      <path d="M60 55H125" stroke="#BA463C" stroke-width="4"/>
+      <path d="M117 47L130 55L117 63Z" fill="#BA463C"/>
+      <circle cx="56" cy="55" r="4" fill="#153449"/>
+    </g>
+  </defs>
+  <use xlink:href="#view" x="14"/>
+  <use xlink:href="#view" x="180"/>
+  <use xlink:href="#view" x="346"/>
+  <g stroke="#0A555B" stroke-width="4" fill="#0A555B" stroke-linecap="round">
+    <path d="M191 55H236M402 98V55"/>
+    <circle cx="191" cy="55" r="3.5"/>
+    <circle cx="402" cy="100" r="3.5"/>
+  </g>
+  <g fill="#1C62A4">
+    <text x="70" y="140" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">A</text>
+    <text x="236" y="140" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">B</text>
+    <text x="402" y="140" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">C</text>
+  </g>
+</svg>

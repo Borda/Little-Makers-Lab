@@ -1,0 +1,12 @@
+# Centimetres on paper and in the tabletop model.
+sheet: [29.7, 21, 0.025]
+sheet_center: [-4, 0]
+ruler: [30, 2.2, 0.22]
+thread_diameter: 0.16
+thread_length: 30
+ground_cm_per_map_cm: 1000
+routes:
+  - [[-6, 0], [6, 0]]
+  - [[-6, 0], [-6, 2], [-2, 2], [-2, 4], [3, 4], [3, 2], [6, 2], [6, 0]]
+  - [[-6, 0], [-6, -3], [-3, -3], [-3, -1], [0, -1], [0, -4], [6, -4], [6, 0]]
+route_lengths: [12, 20, 24]

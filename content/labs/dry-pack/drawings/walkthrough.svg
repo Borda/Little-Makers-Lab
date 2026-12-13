@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="280" viewBox="0 0 400 280">
+  <defs>
+    <g id="bag" stroke="#153449" stroke-width="3" stroke-linejoin="round">
+      <path d="M-50 0h100l-5 61H-45Z" fill="#E3F0FF"/>
+      <rect x="-19" y="27" width="38" height="22" rx="3" fill="#fff"/>
+      <path d="M-16 38h32m-16 -8v16" stroke="#9FB7C3"/>
+    </g>
+    <g id="peg" stroke="#153449" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-8 -8l1 28 4 5 3 -8 3 8 4 -5 1 -28Z" fill="#D9AF79"/>
+      <path d="M-8 13h16M0 13v6" fill="none"/>
+    </g>
+  </defs>
+  <g stroke="#9FB7C3" stroke-width="3">
+    <path d="M10 123h380M200 135v135"/>
+  </g>
+  <g font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31" fill="#153449" text-anchor="middle">
+    <text x="67" y="32">1</text>
+    <text x="200" y="32">2</text>
+    <text x="333" y="32">3</text>
+  </g>
+  <g stroke="#153449" stroke-width="3" fill="#FAC151">
+    <use xlink:href="#bag" x="67" y="48"/>
+    <use xlink:href="#bag" x="200" y="48"/>
+    <use xlink:href="#bag" x="333" y="48"/>
+    <rect x="19" y="45" width="96" height="9" rx="3"/>
+    <rect x="152" y="45" width="96" height="17" rx="3"/>
+    <rect x="285" y="45" width="96" height="25" rx="3"/>
+    <path d="M153 54h94m39 0h94m-94 8h94"/>
+  </g>
+  <use xlink:href="#peg" x="25" y="53"/>
+  <use xlink:href="#peg" x="109" y="53"/>
+  <use xlink:href="#peg" x="158" y="53"/>
+  <use xlink:href="#peg" x="242" y="53"/>
+  <use xlink:href="#peg" x="291" y="53"/>
+  <use xlink:href="#peg" x="375" y="53"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="19" y="189" width="163" height="78" rx="8" fill="#F1D9B6" stroke="#153449" stroke-width="3"/>
+    <use xlink:href="#bag" x="100" y="198"/>
+    <rect x="51" y="195" width="98" height="16" rx="4" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+    <use xlink:href="#peg" x="58" y="201"/>
+    <use xlink:href="#peg" x="142" y="201"/>
+    <ellipse cx="100" cy="148" rx="22" ry="8" fill="#96CEE8" stroke="#153449" stroke-width="3"/>
+    <path d="M121 146l32 -8" fill="none" stroke="#153449" stroke-width="5"/>
+    <path d="M100 161q-12 14 0 16q12 -2 0 -16Z" fill="#96CEE8" stroke="#1C62A4" stroke-width="3"/>
+    <path d="M100 181v10m-5 -5 5 6 5 -6" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <use xlink:href="#bag" x="298" y="202"/>
+    <ellipse cx="298" cy="202" rx="49" ry="10" fill="#fff" stroke="#153449" stroke-width="3"/>
+    <path d="M297 225V181m-6 7 6 -8 6 8" fill="none" stroke="#066E69" stroke-width="4"/>
+    <rect x="276" y="145" width="44" height="29" rx="4" fill="#fff" stroke="#153449" stroke-width="3"/>
+    <path d="M280 160h36m-18 -11v21" fill="none" stroke="#9FB7C3" stroke-width="3"/>
+    <path d="M335 159q21 -17 40 0q-19 17 -40 0Z" fill="#fff" stroke="#153449" stroke-width="3"/>
+    <circle cx="355" cy="159" r="6" fill="#1C62A4"/>
+  </g>
+</svg>

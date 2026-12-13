@@ -1,0 +1,12 @@
+model: trail-bends
+views:
+  preview: { position: [0, -37, 73], target: [0, 0, 0.6], scale: 45, size: [1440, 880] }
+  lab: { position: [0, -36, 74], target: [0, 0, 0.4], scale: 46, size: [1440, 760] }
+minutes: 20
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 cm = 10 m
+comparison: drawings/transfer.svg

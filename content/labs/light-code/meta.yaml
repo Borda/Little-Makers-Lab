@@ -1,0 +1,12 @@
+model: light-code
+views:
+  preview: { position: [8, -54, 42], target: [0, 0, 3], scale: 45, size: [1440, 655] }
+  lab: { position: [6, -58, 46], target: [0, 0, 2.5], scale: 45, size: [1440, 655] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 s
+comparison: drawings/pulses.svg

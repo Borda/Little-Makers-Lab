@@ -1,0 +1,9 @@
+side: 10
+pack: [6, 4]
+gap: 2
+rim: 0.18
+# From the lower left of the floor to the lower left of each pack, quarter turn flag last.
+arrangements:
+  - [[0, 0, 0], [0, 4, 0]]
+  - [[0, 0, 0], [0, 4, 0], [6, 0, 1]]
+  - [[0, 0, 0], [6, 0, 1], [4, 6, 0], [0, 4, 1]]

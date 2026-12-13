@@ -1,0 +1,43 @@
+title: Kde stojím na mapě
+question: 🔮 Odhadni – Zakryj horní obrázek. Určí jedna nit přesně, kde stojíš?
+materials:
+  - item: 🧶 Dvě nitě a papír na zakrytí
+    alternative: rovné okraje proužků papíru
+tools:
+  - item: ✏️ Tužka na zápis
+  - item: 📏 Pravítko na kontrolu
+steps:
+  - U stolu si prohlédni dolní mapku. Stojíš mezi dvěma kruhy. Je to A, nebo B?
+  - Tipni si písmeno. Přilož nit přes středy obou kruhů.
+  - Druhou nit polož přes středy obou čtverců. Kde se nitě kříží?
+  - ✅ Zapiš písmeno u průsečíku. Odkryj ukázku a zkus i další řádky.
+rows: [Tvary, Můj tip, Průsečík]
+variants: [Kruh + čtverec, Kruh + trojúhelník, Čtverec + trojúhelník]
+reason: Jedna nit vede přes dvě místa. Druhá protne první jen v jednom z nich.
+help: Přidržte konce nití. Jde o hru s plánkem doma. V terénu se držte spolu na značené cestě.
+challenges:
+  - Najdi dvě stejné značky.
+  - Které dvě nitě vedou přes C?
+  - Co zjistíš, když jsou obě nitě rovnoběžné?
+how: 🛠️ Spoj stejné značky
+why: 💡 Najdi společný bod
+test: 🧪 Zkontroluj polohu
+improve: 🚀 Vylepši pátrání
+gap: Možná místa
+construction:
+  - [
+      "Zakryj ukázku",
+      "Polož první stránku na stůl. Zakryj papírem jen horní ukázku. Nech vidět celou dolní mapku i tabulku. Připrav si dvě nitě delší než mapka.",
+    ]
+  - [
+      "Najdi dvojice",
+      "Najdi dva modré kruhy a dva oranžové čtverce. Uprostřed každého hledej bílou tečku. Než položíš první nit, zapiš svůj tip do tabulky.",
+    ]
+  - [
+      "Přidrž první nit",
+      "Natáhni nit přes obě bílé tečky v kruzích. Popros někoho, aby přidržel konce za okraji mapky. Přilož pravítko podél nitě a ověř, že se neprohýbá.",
+    ]
+  - [
+      "Přidej druhou nit",
+      "Polož druhou nit přes středy čtverců. Před čtením písmene ověř, že první nit zůstala na obou kruzích. Pro další řádek přesuň jen nit, jejíž dvojice se mění.",
+    ]

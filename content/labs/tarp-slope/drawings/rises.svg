@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="129" viewBox="0 0 500 129">
+  <!-- All profiles use the same low edge and the same length along the cloth. -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 68V80H147V68M184 68V80H318V68M354 68V80H488V68" fill="none" stroke="#8E714A" stroke-width="4"/>
+    <path d="M29 70H132M199 70L301 52M369 70L468 36" stroke="#153449" stroke-width="8"/>
+    <path d="M29 70H132M199 70L301 52M369 70L468 36" stroke="#298E88" stroke-width="4"/>
+    <path d="M302 67V53M297 60L302 53L307 60M468 67V37M462 44L468 37L474 44" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+    <path d="M132 45V62M301 27V43M468 10V28" stroke="#9CBBD2" stroke-dasharray="4 4" stroke-width="2"/>
+  </g>
+  <g fill="#1C62A4">
+    <text x="79" y="115" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">0 cm</text>
+    <text x="250" y="115" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">3 cm</text>
+    <text x="421" y="115" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">6 cm</text>
+  </g>
+</svg>

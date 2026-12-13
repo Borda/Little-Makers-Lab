@@ -1,0 +1,8 @@
+# Centimetres. Peak entries are x, y, height and approximate base radius.
+board_side: 20
+peaks:
+  - [-5, -7, 4, 2.0]
+  - [0, 5, 6, 2.2]
+  - [5, -5, 8, 2.5]
+eye_from_edge: 20
+eye_height: 5
