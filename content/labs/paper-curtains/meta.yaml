@@ -1,0 +1,12 @@
+model: paper-curtains
+views:
+  preview: { position: [24, -45, 37], target: [0, -1, 16], scale: 38, size: [1440, 880] }
+  lab: { position: [18, -52, 33], target: [0, -1, 16], scale: 43, size: [1440, 730] }
+minutes: 20
+age: 5–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/gap.svg

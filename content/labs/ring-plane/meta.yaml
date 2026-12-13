@@ -1,0 +1,12 @@
+model: ring-plane
+views:
+  preview: { position: [-27, -58, 24], target: [0, 0, 3.9], scale: 25, size: [1440, 880] }
+  lab: { position: [-26, -60, 27], target: [0, 0, 4], scale: 28, size: [1440, 592] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/directions.svg

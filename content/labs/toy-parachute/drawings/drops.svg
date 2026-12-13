@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60">
+  <rect x="1" y="1" width="106" height="58" rx="8" fill="#E3F0FF"/>
+  <rect x="112" y="1" width="127" height="58" rx="8" fill="#E3F0FF"/>
+  <g fill="#FFF2D1" stroke="#153449" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M29 40L33 33L42 34L47 41L44 48L35 50L30 47ZM72 40L76 33L85 34L90 41L87 48L78 50L73 47Z"/>
+    <path d="M137 40L141 33L150 34L155 41L152 48L143 50L138 47ZM203 40L207 33L216 34L221 41L218 48L209 50L204 47Z"/>
+    <path d="M124 15L146 33L168 15M135 13L146 33L157 13" fill="none"/>
+    <path d="M124 15Q146 -7 168 15Q146 11 124 15Z" fill="#F47750"/>
+  </g>
+  <g stroke="#153449" stroke-width="2.5" stroke-linecap="round">
+    <path d="M35 40h.1M41 40h.1M143 40h.1M149 40h.1"/>
+    <path d="M35 44Q38 48 41 44M143 44Q146 48 149 44" fill="none" stroke-width="1.5"/>
+  </g>
+  <path d="M14 53H97M121 53H231" stroke="#1C62A4" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="12" y="21" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15" fill="#153449">1</text>
+  <text x="195" y="21" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15" fill="#153449">2, 3</text>
+</svg>

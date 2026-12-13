@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="147" viewBox="0 0 500 147">
+  <!-- One dot on the same side of each cut marks the flap that bends towards the centre. -->
+  <rect x="9" y="9" width="127" height="127" rx="2" fill="#FFD47C" stroke="#874016" stroke-width="3"/>
+  <path d="M9 9L63 63M136 9L82 63M136 136L82 82M9 136L63 82" stroke="#AD3420" stroke-width="4" fill="none"/>
+  <path d="M63 63L82 82M82 63L63 82" stroke="#A96925" stroke-dasharray="3 3" stroke-width="2.5"/>
+  <g fill="#593175">
+    <circle cx="23" cy="14" r="4.7"/><circle cx="130" cy="24" r="4.7"/>
+    <circle cx="122" cy="131" r="4.7"/><circle cx="15" cy="122" r="4.7"/>
+  </g>
+  <g fill="none" stroke="#1C62A4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 19Q71 14 71 52M64 44L71 53L77 44"/>
+    <path d="M125 31Q130 73 91 73M99 66L90 73L100 79"/>
+    <path d="M115 126Q73 132 73 93M67 102L73 92L79 101"/>
+    <path d="M20 115Q16 72 52 72M43 66L53 72L43 78"/>
+  </g>
+  <!-- Top view. Three arrows point to the same hub from equal distances. -->
+  <path d="M150 80L177 80L177 71L195 83L177 96L177 87L150 87Z" fill="#1C62A4"/>
+  <path d="M296 38H380" stroke="#173A50" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M199 38H306" stroke="#F9AB31" stroke-width="10" stroke-linecap="round"/>
+  <path d="M205 35Q226 13 252 34Q281 52 302 40" fill="none" stroke="#874016" stroke-width="3"/>
+  <circle cx="253" cy="38" r="8" fill="#593175"/>
+  <path d="M253 125V55M244 65L253 55L262 65M345 128L266 50M268 65L266 50L281 52M382 38H313M325 28L313 38L325 48" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#173A50">
+    <text x="237" y="138" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">0°</text>
+    <text x="362" y="140" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">45°</text>
+    <text x="388" y="48" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">90°</text>
+  </g>
+</svg>

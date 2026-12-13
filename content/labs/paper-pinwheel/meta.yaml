@@ -1,0 +1,12 @@
+model: paper-pinwheel
+views:
+  preview: { position: [19, -75, 35], target: [0, 0, 9.5], scale: 35, size: [1440, 880] }
+  lab: { position: [18, -77, 32], target: [0, 0, 10.1], scale: 38, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/directions.svg

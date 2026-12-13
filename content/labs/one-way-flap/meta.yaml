@@ -1,0 +1,12 @@
+model: one-way-flap
+views:
+  preview: { position: [10, -20, 19], target: [0, 0, 1.1], scale: 22, size: [1440, 880] }
+  lab: { position: [8, -25, 16], target: [0, 0, 0.9], scale: 21, size: [1440, 688] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/airflow.svg

@@ -1,0 +1,12 @@
+model: paper-wing
+views:
+  preview: { position: [19, -51, 30], target: [3, 5, 0], scale: 34, size: [1440, 880] }
+  lab: { position: [19, -51, 24], target: [3, 5, 0], scale: 34, size: [1440, 592] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 16 cm
+comparison: drawings/tilts.svg

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="136" viewBox="0 0 420 136">
+  <title>Observe both threads with a can and the same rear thread without a can</title>
+  <defs>
+    <g id="fan">
+      <path d="M0 0L14 7V57L0 50Z" fill="#f5ba56" stroke="#805324" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M20 31H39" stroke="#225c86" stroke-width="3"/>
+      <path d="M35 26L44 31L35 36Z" fill="#225c86"/>
+    </g>
+    <g id="thread">
+      <ellipse cx="0" cy="37" rx="12" ry="4" fill="#cc9558" stroke="#805324" stroke-width="1.5"/>
+      <path d="M0 0V36" stroke="#c28836" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-3 10V25" stroke="#a51a37" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-5 10H2" stroke="#f1ce7b" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect x="2" y="3" width="204" height="129" rx="13" fill="#eef6f7" stroke="#c4dbe3" stroke-width="2"/>
+  <rect x="214" y="3" width="204" height="129" rx="13" fill="#eef6f7" stroke="#c4dbe3" stroke-width="2"/>
+
+  <use href="#fan" x="16" y="56"/>
+  <use href="#fan" x="228" y="56"/>
+  <path d="M62 103H190M274 103H402" stroke="#7c9eac" stroke-width="2" stroke-dasharray="5 6"/>
+
+  <use href="#thread" x="76" y="66"/>
+  <use href="#thread" x="176" y="66"/>
+  <use href="#thread" x="288" y="66" opacity=".49"/>
+  <use href="#thread" x="388" y="66"/>
+  <path d="M104 59H149V97Q148 107 126.5 107Q105 107 104 97Z" fill="#258588" stroke="#19596a" stroke-width="2"/>
+  <ellipse cx="126.5" cy="59" rx="22.5" ry="7" fill="#bfcdd2" stroke="#597788" stroke-width="2"/>
+  <path d="M121 60H133" stroke="#597788" stroke-width="2" stroke-linecap="round"/>
+  <path d="M104 89Q126 99 149 89V96Q127 105 104 96Z" fill="#e6ac46"/>
+
+  <g fill="#fff" stroke="#225c86" stroke-width="2">
+    <circle cx="76" cy="34" r="20"/>
+    <circle cx="176" cy="34" r="20"/>
+    <circle cx="388" cy="34" r="20"/>
+  </g>
+  <text x="76" y="43" text-anchor="middle" fill="#163d5a" font-family="Noto Sans, sans-serif" font-size="27" font-weight="700">1</text>
+  <text x="176" y="43" text-anchor="middle" fill="#163d5a" font-family="Noto Sans, sans-serif" font-size="27" font-weight="700">2</text>
+  <text x="388" y="43" text-anchor="middle" fill="#163d5a" font-family="Noto Sans, sans-serif" font-size="27" font-weight="700">3</text>
+</svg>

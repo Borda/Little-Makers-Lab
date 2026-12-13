@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 260 95">
+  <title>First pull at the grip, second pull at the release tab, third pull at the grip again</title>
+  <defs>
+    <g id="base"><path d="M-36 71h72v7h-72z" fill="#408497" stroke="#154253" stroke-width="1.5"/></g>
+    <g id="sealed">
+      <path d="M-25 71c13-3 12-15 19-17v-6h-2v-7H8v7H6v6c6 3 6 14 19 16h9v2H-25z" fill="#ea9627" stroke="#8d481f" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <g id="centreArrow" fill="#153449">
+      <path d="M-1.6 39v-10h3.2v10zM-5 30 0 23l5 7z"/>
+    </g>
+  </defs>
+  <use xlink:href="#base" x="42"/><use xlink:href="#base" x="130"/><use xlink:href="#base" x="218"/>
+  <use xlink:href="#sealed" x="42"/><use xlink:href="#sealed" x="218"/>
+  <use xlink:href="#centreArrow" x="42"/><use xlink:href="#centreArrow" x="218"/>
+  <path d="M105 71c12-2 13-15 19-17v-6h-2v-7h16v7h-2v6c6 3 8 10 16 8l10-7 2 5-10 8c-8 6-14 2-17-1-7-5-18 2-25 5h-7z" fill="#ea9627" stroke="#8d481f" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M159 51V40h3v11zm-4-10 5.5-7 5.5 7z" fill="#153449"/>
+  <path d="M171 68h-10m-3 0-6-3v6z" fill="#153449" stroke="#153449" stroke-width="1.4"/>
+  <text x="42" y="21" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle" fill="#153449">A</text>
+  <text x="130" y="21" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle" fill="#153449">B</text>
+  <text x="218" y="21" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle" fill="#153449">C</text>
+</svg>

@@ -1,0 +1,12 @@
+model: string-bubbles
+views:
+  preview: { position: [62, 94, 41], target: [0, -4, 12], scale: 61, size: [1440, 880] }
+  lab: { position: [68, 96, 38], target: [0, -4, 12], scale: 61, size: [1440, 760] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/loop.svg

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="123" viewBox="0 0 500 123">
+  <defs>
+    <g id="tube" stroke="#153449" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M-19 28L0 0L19 28" fill="none"/>
+      <path d="M-19 28H19V108H-19Z" fill="#FA7049"/>
+      <path d="M-19 28H19V39H-19Z M-19 97H19V108H-19Z" fill="#FAC151"/>
+      <circle r="4" fill="#153449"/>
+    </g>
+    <g id="fan" stroke-linejoin="round">
+      <path d="M0 39L25 28V102L0 113Z" fill="#168E90" stroke="#153449" stroke-width="4"/>
+      <path d="M36 51H71M36 70H92M36 89H71M78 59L92 70L78 81" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <path d="M107 4V119M304 4V119" stroke="#C1D5DD" stroke-width="3"/>
+  <g transform="translate(53 7)"><use href="#tube"/></g>
+  <g transform="translate(120 0)">
+    <use href="#fan"/>
+    <path d="M111 12V115" stroke="#153449" stroke-dasharray="5 6" stroke-width="2.5"/>
+    <use href="#tube" transform="translate(111 7) rotate(-23)"/>
+  </g>
+  <g transform="translate(488 0) scale(-1 1)">
+    <use href="#fan"/>
+    <path d="M111 12V115" stroke="#153449" stroke-dasharray="5 6" stroke-width="2.5"/>
+    <use href="#tube" transform="translate(111 7) rotate(-23)"/>
+  </g>
+</svg>

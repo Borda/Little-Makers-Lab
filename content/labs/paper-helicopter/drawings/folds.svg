@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="126" viewBox="0 0 500 126">
+  <!-- The red slit ends at the crease. Keep the same dotted face towards you in both views. -->
+  <rect x="9" y="3" width="40" height="120" fill="#FFD171" stroke="#153449" stroke-width="3"/>
+  <path d="M29 2V73" stroke="#BF3226" stroke-width="4"/>
+  <path d="M9 73H49" stroke="#153449" stroke-width="2.8" stroke-dasharray="6 3"/>
+  <circle cx="29" cy="85" r="4.3" fill="#153449"/>
+  <g stroke="#1C62A4" stroke-width="2.5" fill="none">
+    <path d="M55 3H78M55 73H78M70 3V73M64 13L70 3L76 13M64 63L70 73L76 63"/>
+  </g>
+  <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#1C62A4" x="85" y="50">7 cm</text>
+  <defs>
+    <g id="fold" stroke="#153449" stroke-width="3" stroke-linejoin="round">
+      <path d="M0 0L56 -23L72 -16.5L16 6.5Z" fill="#FFE098"/>
+      <path d="M-16 -6.5L16 6.5V56.5L-16 43.5Z" fill="#F8AF30"/>
+      <path d="M-16 -6.5L0 0L-56 23L-72 16.5Z" fill="#FFD171"/>
+      <circle cx="0" cy="12" r="4.4" fill="#153449" stroke="none"/>
+      <path d="M3 44V35C3 29 -4 27 -4 33V49Q-3 59 5 53" stroke-width="2.5" fill="none"/>
+      <path d="M-10 -34Q-54 -34 -55 0L-64 -11M-55 0L-44 -9M9 -35Q20 -51 44 -34L31 -33M44 -34L40 -47" stroke="#066E69" stroke-width="4" stroke-linecap="round" fill="none"/>
+    </g>
+  </defs>
+  <use href="#fold" transform="translate(246 58)"/>
+  <use href="#fold" transform="translate(418 58) scale(-1 1)"/>
+</svg>

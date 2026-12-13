@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="rim">
+      <path d="M-114 96L-90 -79Q-88 -96 -70 -96H70Q88 -96 90 -79L114 96" stroke="#153449" stroke-width="18"/>
+      <path d="M-114 96L-90 -79Q-88 -96 -70 -96H70Q88 -96 90 -79L114 96" stroke="#F8AF46" stroke-width="9"/>
+      <path d="M-127 96H-101M101 96H127" stroke="#153449" stroke-width="16"/>
+      <path d="M-127 96H-101M101 96H127" stroke="#F8AF46" stroke-width="6"/>
+      <path d="M-67 -62H-29M-72 -46H-55" stroke="#F2D59B" stroke-width="7"/>
+    </g>
+    <g id="bubble">
+      <circle r="24" fill="#FFFAEF" stroke="#1C62A4"/>
+      <path d="M-13 0Q-12 -10 -4 -12" stroke="#87D4F5"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M27 42Q45 57 71 42C65 2 123 0 120 40L126 54Q103 92 44 74Q23 70 27 42Z" fill="#FAC151"/>
+    <path d="M117 36L141 41Q138 53 116 49Z" fill="#F4784A"/>
+    <circle cx="103" cy="31" r="4" fill="#153449" stroke="none"/>
+    <path d="M0 56Q38 48 80 57T165 56T250 56T335 56T420 56T505 56T590 56T675 56T760 56T845 56T930 56Q970 50 1000 56V332Q1000 360 972 360H28Q0 360 0 332Z" fill="#70C7EF" stroke="none"/>
+    <path d="M3 56Q38 48 80 57T165 56T250 56T335 56T420 56T505 56T590 56T675 56T760 56T845 56T930 56Q970 50 997 56" stroke="#1C62A4" stroke-width="6"/>
+    <path d="M35 135h55m-35 21h15m-4 158h107m33 0h62m121 -201h52m-7 171h74m359 -63h65m-83 82h88m-61 -17h27" stroke="#C1F0FF" stroke-width="8"/>
+    <g transform="translate(245 187)">
+      <path d="M-113 90L-90 -79Q-88 -96 -70 -96H70Q88 -96 90 -79L113 90Z" fill="#FFFAEF" stroke="none"/>
+      <path d="M-113 90H113" stroke="#1C62A4" stroke-width="6"/>
+      <use xlink:href="#rim"/>
+    </g>
+    <path d="M404 181H483l-23 -20m23 20 -23 20" stroke="#1C62A4" stroke-width="10"/>
+    <g transform="translate(648 191) rotate(-30)">
+      <path d="M-97 -26L-90 -79Q-88 -96 -70 -96H70Q88 -96 90 -79L114 96Z" fill="#FFFAEF" stroke="none"/>
+      <path d="M-97 -26L114 96" stroke="#1C62A4" stroke-width="6"/>
+      <use xlink:href="#rim"/>
+    </g>
+    <use xlink:href="#bubble" x="829" y="185"/>
+    <use xlink:href="#bubble" transform="translate(802 141) scale(.6)"/>
+    <use xlink:href="#bubble" transform="translate(837 109) scale(.8)"/>
+    <circle cx="798" cy="78" r="9" fill="#FFFAEF" stroke="#1C62A4"/>
+    <path d="M898 173V98l-17 20m17 -20 17 20" stroke="#1C62A4" stroke-width="8"/>
+  </g>
+</svg>

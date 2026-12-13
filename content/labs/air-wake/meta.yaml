@@ -1,0 +1,12 @@
+model: air-wake
+views:
+  preview: { position: [-44, -90, 43], target: [-10, 0, 7.5], scale: 50, size: [1440, 880] }
+  lab: { position: [-44, -90, 40], target: [-10, 0, 7.5], scale: 49, size: [1440, 690] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/trials.svg

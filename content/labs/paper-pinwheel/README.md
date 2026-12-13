@@ -1,0 +1,17 @@
+# 🌬️ Paper pinwheel
+
+Compare how many turns a marked blade makes when you blow towards the same rotor from the front, at an angle and from the side. The [DiscoverE pinwheel activity](https://discovere.org/engineering-activities/curious-george-pinwheel/) uses alternating corners on a paper square and an eraser-mounted drawing pin to explore the direction and force of moving air. This card fixes the distance and puff duration so children can focus on the direction. The [BC Hydro lesson](https://schools.bchydro.com/activities/energy/lets-make-a-pinwheel) also recommends enlarging the paper hole slightly for free rotation.
+
+## 🧰 Setup and trial
+
+Estimated material cost is under CZK 30 from spare paper and a drawing pin. Reuse a ruler, rounded-tip scissors and a pencil with an intact full-size eraser. An adult mounts the pin so its point is embedded and checks that the paper clears the eraser without leaving the pin loose. Keep the pin and assembly away from toddlers, following the [CPSC small parts guidance](https://www.cpsc.gov/id/Safety-Education/Toys). Use a still indoor space with room beyond the sides of the rotor.
+
+Count marked-blade passes during the same two-second interval for each direction. Keep the starting blade position, distance, height and strength of the puff as similar as possible. Hand-held angles and puff strengths are approximate. Repeat the comparison before calling a close result. If the count is hard to follow, repeat with gentler puffs for all three angles.
+
+## 📐 Geometry
+
+The model shows the paper blades, shaft and eraser at working scale. The model measured 7.49 cm cuts with a 1 cm stop from the centre, about 0.17 cm of running clearance and 0.52 cm of shaft inside the eraser. All three aiming positions (0°, 45°, 90°) are 20 cm from the axis. The curved blade mesh depicts an approximate paper envelope. Rotation, the effect of puff direction and family use require a physical trial.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Paper pinwheel* with Czech and English instructions, printable illustrations and a 3D assembly model.

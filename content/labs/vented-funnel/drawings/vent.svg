@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="138" viewBox="0 0 500 138">
+  <defs>
+    <g id="assembly" stroke="#153449" stroke-width="3" stroke-linejoin="round">
+      <path d="M61 59H102V76L119 85V132H44V85L61 76Z" fill="#D1ECF5"/>
+      <path d="M24 5H116L76 32V78H64V32Z" fill="#F28C32"/>
+      <path d="M87 42H99V87H87Z" fill="#18BF92"/>
+      <rect x="53" y="52" width="56" height="12" rx="5" fill="#E3658F"/>
+    </g>
+  </defs>
+  <use href="#assembly" x="30"/>
+  <use href="#assembly" x="296"/>
+  <path d="M210 50Q196 52 182 44L124 42Q110 42 113 31Q115 23 128 23H180Q197 20 211 25L224 38Z" stroke="#153449" stroke-width="3" fill="#F8C792"/>
+  <path d="M120 32Q124 25 139 28V34Q130 37 120 32Z" fill="#FFEBDA" stroke="#AC6B4E" stroke-width="2"/>
+  <path d="M388 39Q391 19 420 19H456L443 8M456 19L443 30" stroke="#066E69" stroke-width="6" stroke-linejoin="round" fill="none"/>
+  <path d="M366 82V114L355 102M366 114L377 102" stroke="#1C62A4" stroke-width="6" stroke-linejoin="round" fill="none"/>
+  <path d="M349 11H383L369 22H363Z" fill="#1C62A4"/>
+  <path d="M81 11H119L103 24V72H97V24Z" fill="#1C62A4"/>
+  <path d="M343 122H411V129H343Z" fill="#4AB1EB"/>
+  <path d="M250 13V126" stroke="#C1DADA" stroke-width="3" stroke-dasharray="6 6"/>
+</svg>

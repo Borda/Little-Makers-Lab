@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380">
+  <rect x="0" y="0" width="720" height="380" rx="20" fill="#DCEAF3" data-map="hide"/>
+  <path d="M265 350Q360 336 463 350Q450 365 347 365Q280 365 265 350Z" fill="#C5D8E5" data-map="hide"/>
+  <path d="M365 165L376 168L360 350L347 349Z" fill="#24707A" stroke="#173A50" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M366 151L379 154L376 183L362 181Z" fill="#D8DEE0" stroke="#173A50" stroke-width="3"/>
+  <path d="M366 152L367 139Q374 134 380 141L379 155Z" fill="#E69C9E" stroke="#173A50" stroke-width="3"/>
+  <g transform="translate(356 151)" stroke="#874016" stroke-width="2.8" stroke-linejoin="round">
+    <g id="blade">
+      <path d="M-91 -87Q-11 -144 29 -98Q64 -56 4 -2Q-4 4 -7 -3Q8 -34 -19 -45Z" fill="#F9AB31"/>
+      <path d="M-91 -87Q-28 -99 -9 -59Q4 -35 -7 -3Q-4 -28 -19 -45Z" fill="#FFD47C"/>
+    </g>
+    <use href="#blade" transform="rotate(90)"/>
+    <use href="#blade" transform="rotate(180)"/>
+    <use href="#blade" transform="rotate(270)"/>
+    <circle cx="-24" cy="-95" r="6" fill="#593175" stroke="none"/>
+    <circle r="9" fill="#593175" stroke="#412258"/>
+    <path d="M-4 -3L2 -5" fill="none" stroke="#D6A9E5" stroke-linecap="round"/>
+  </g>
+</svg>

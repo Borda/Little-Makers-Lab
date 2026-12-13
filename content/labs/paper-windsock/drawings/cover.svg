@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <ellipse cx="145" cy="271" rx="99" ry="15" fill="#C5DDE1"/>
+  <ellipse cx="441" cy="278" rx="57" ry="11" fill="#C5DDE1"/>
+  <!-- A square of card seen obliquely, broad face towards the sleeve. -->
+  <g stroke="#153449" stroke-width="4" stroke-linejoin="round">
+    <path d="M66 109L187 69L195 71V237L74 278L66 276Z" fill="#DAC295"/>
+    <path d="M74 111L195 71V237L74 278Z" fill="#168E90"/>
+    <path d="M74 111L66 109" fill="none"/>
+  </g>
+  <path d="M87 119L181 88V101L87 133Z" fill="#39ACAB"/>
+  <!-- The grip is over the centre. The two cord ends run under the top band. -->
+  <g stroke="#153449" stroke-width="4" stroke-linejoin="round">
+    <ellipse cx="441" cy="83" rx="43" ry="13" fill="#AE412C"/>
+    <path d="M398 83C398 100 484 100 484 83V251C484 269 398 269 398 251Z" fill="#FA7049"/>
+    <path d="M398 83C398 100 484 100 484 83V106C484 123 398 123 398 106Z M398 228C398 245 484 245 484 228V251C484 268 398 268 398 251Z" fill="#FAC151"/>
+    <path d="M405 77L441 23L477 89" fill="none" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M410 114L410 231Q419 234 424 234V117Z" fill="#FF956B"/>
+  <path d="M460 117V234L478 230V112Z" fill="#D45538"/>
+  <path d="M405 77V87M477 89V111" stroke="#996527" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <!-- A dimension line between the facing surfaces, measured before the stroke. -->
+  <g stroke="#1C62A4" stroke-width="4" fill="none">
+    <path d="M201 172H392M217 164L201 172L217 180M376 164L392 172L376 180"/>
+  </g>
+  <text x="298" y="155" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">20 cm</text>
+</svg>

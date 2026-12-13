@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="166" viewBox="0 0 500 166">
+  <!-- Edge views show one repeated pleat, with dashed guides back to equal flat sheets. -->
+  <path d="M12 39L26 27L40 39L54 27L68 39L82 27L96 39L110 27L124 39L138 27L152 39L166 27L180 39L194 27L208 39M292 39L320 15L348 39L376 15L404 39L432 15L460 39L488 15" fill="none" stroke="#AD3420" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M12 47V64M26 40V64M12 57H26M292 47V64M320 32V64M292 57H320" fill="none" stroke="#1C62A4" stroke-width="2.8"/>
+  <g fill="#173A50">
+    <text x="34" y="69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 mm</text>
+    <text x="328" y="69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">30 mm</text>
+  </g>
+  <!-- Side view. The feather starts at the end of the 15 cm gap. -->
+  <path d="M13 131H485" fill="none" stroke="#173A50" stroke-width="3"/>
+  <path d="M95 77L105 77L105 100L99 128L90 127L95 99Z" fill="#F19470" stroke="#843C2A" stroke-width="3"/>
+  <path d="M95 77H105V89H95Z" fill="#E5BE7C" stroke="#843C2A" stroke-width="2"/>
+  <path d="M116 106H305M293 98L305 106L293 114" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="192" y="94" text-anchor="middle" fill="#173A50" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
+  <path d="M410 128Q425 111 456 116Q447 127 413 128Z" fill="#644433" stroke="#392920" stroke-width="2"/>
+  <path d="M403 129Q432 121 454 117" fill="none" stroke="#DDBB91" stroke-width="2"/>
+  <path d="M102 137V153M414 137V153M102 145H182M331 145H414" fill="none" stroke="#1C62A4" stroke-width="2.7"/>
+  <text x="257" y="155" text-anchor="middle" fill="#173A50" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 cm</text>
+</svg>

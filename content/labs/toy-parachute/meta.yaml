@@ -1,0 +1,12 @@
+model: toy-parachute
+views:
+  preview: { position: [27, -95, 12], target: [0, 0, 12], scale: 53, size: [1440, 880] }
+  lab: { position: [32, -95, 12], target: [0, 0, 12], scale: 58, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 25 cm
+comparison: drawings/drops.svg

@@ -1,0 +1,12 @@
+model: dry-tissue
+views:
+  preview: { position: [15, -47, 33], target: [0, 0, 6], scale: 34, size: [1440, 880] }
+  lab: { position: [12, -48, 34], target: [0, 0, 6], scale: 43, size: [1440, 700] }
+minutes: 20
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 11 cm
+comparison: drawings/immersion.svg

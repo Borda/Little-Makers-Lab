@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="211" viewBox="0 0 400 211">
+  <!-- Oblique view of the first drop, with the pencil dot towards the viewer. -->
+  <rect data-map="hide" x="1" y="1" width="398" height="209" rx="14" fill="#D9F0F7"/>
+  <g fill="#B5DCE9">
+    <path d="M37 118L186 93L212 104L64 129ZM212 104L360 80L387 91L238 116Z"/>
+    <ellipse cx="212" cy="188" rx="56" ry="7"/>
+  </g>
+  <g stroke="#153449" stroke-width="2.1" stroke-linejoin="round">
+    <path d="M200 57L348 32L375 44L226.5 68.5Z" fill="#FFE098"/>
+    <path d="M173.5 46L226.5 68.5V189L173.5 166.5Z" fill="#F8AF30"/>
+    <path d="M174.5 47.6L198.5 57.5L174.5 102Z" fill="#D58C19" stroke="none"/>
+    <path d="M173.5 46L200 57L51.5 82L25 70.5Z" fill="#FFD171"/>
+  </g>
+  <ellipse cx="200" cy="81.5" rx="4" ry="7.5" transform="rotate(-12 200 81.5)" fill="#153449"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M203.5 169V143C203.5 132 195.7 127 195.7 138V177C195.7 188 205.5 192 207 181" stroke="#153449" stroke-width="3.1"/>
+    <path d="M203.5 169V143C203.5 132 195.7 127 195.7 138V177C195.7 188 205.5 192 207 181" stroke="#2B76BA" stroke-width="1.25"/>
+  </g>
+</svg>

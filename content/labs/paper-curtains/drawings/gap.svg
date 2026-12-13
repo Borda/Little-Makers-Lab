@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 260 98">
+  <title>Observe the same paper strips with no breath, while blowing between them, and once they settle</title>
+  <defs>
+    <g id="frame">
+      <path d="m-32 44 14-13h64L32 44H12l8-8h-24l-8 8z" fill="#d2a15d" stroke="#6b4c32" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M-12 44-4 36v42l-8 8zm24 0 8-8v42l-8 8z" fill="#ffefc7" stroke="#99652c" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="m-16 42 7-7h4l-7 7zm28 0 7-7h4l-7 7z" fill="#ffbe57"/>
+    </g>
+  </defs>
+  <use xlink:href="#frame" x="35"/><use xlink:href="#frame" x="122"/><use xlink:href="#frame" x="209"/>
+  <path d="M123 39v-9h3v9h4l-5.5 8-5.5-8zM123 59v-9h3v9h4l-5.5 8-5.5-8z" fill="#174a69"/>
+  <path d="M26 91h18m69 0h18m69 0h18" stroke="#153449" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="37" y="22" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle" fill="#153449">A</text>
+  <text x="124" y="22" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle" fill="#153449">B</text>
+  <text x="211" y="22" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle" fill="#153449">C</text>
+</svg>

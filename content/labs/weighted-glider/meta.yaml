@@ -1,0 +1,12 @@
+model: weighted-glider
+views:
+  preview: { position: [-39, -51, 42], target: [0, 0, 2], scale: 35, size: [1440, 880] }
+  lab: { position: [-26, -57, 28], target: [0, 0, 2], scale: 36, size: [1440, 592] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/positions.svg
