@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="loop">
+      <path d="M134 296H84Q66 296 66 278V222M161 222H230Q246 222 246 204V195H280" stroke="#BC3B25" stroke-width="10"/>
+      <path d="M304 226V248H426Q445 248 445 265V277Q445 296 426 296H356" stroke-width="10"/>
+      <rect x="121" y="278" width="31" height="36" rx="4" fill="#AEBECC"/>
+      <rect x="142" y="261" width="225" height="70" rx="8" fill="#22B6A1"/>
+      <path d="M150 261H206V331H150Q142 331 142 323V269Q142 261 150 261Z" fill="#F98554"/>
+      <path d="M215 273H348" stroke="#A3F5DF" stroke-width="6"/>
+      <path d="M159 296H188M173 282V310M319 296H347" stroke-width="7"/>
+    </g>
+    <g id="bulb">
+      <path d="M274 170Q272 155 258 145A63 63 0 1 1 350 145Q336 155 334 170Z"/>
+      <path d="M293 172L285 109L292 99L300 109L308 99L316 109L323 99L313 172" fill="none" stroke-width="4"/>
+      <path d="M256 91Q261 66 288 57" fill="none" stroke="#B8D7E8" stroke-width="8"/>
+      <rect x="289" y="205" width="30" height="24" rx="6" fill="#E49350"/>
+      <path d="M277 205H331L321 218H287Z" fill="#385367"/>
+      <rect x="273" y="166" width="62" height="42" rx="8" fill="#AEBECC"/>
+      <path d="M273 183L335 175M273 197L335 189" stroke-width="4"/>
+    </g>
+    <g id="contacts">
+      <circle cx="66" cy="222" r="11" fill="#F9D26D"/>
+      <circle cx="161" cy="222" r="11" fill="#F9D26D"/>
+    </g>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#E3F0FF"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#FFF1D8"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g>
+      <use xlink:href="#loop"/>
+      <use xlink:href="#bulb" fill="#F2F9FF"/>
+      <path d="M66 222L144 167" stroke-width="19"/>
+      <path d="M66 222L144 167" stroke="#E49350" stroke-width="10"/>
+      <use xlink:href="#contacts"/>
+    </g>
+    <g transform="translate(511 0)">
+      <circle cx="304" cy="104" r="95" fill="#FFE48C" stroke="none"/>
+      <path d="M191 104H166M417 104H442M224 24L208 8M384 24L400 8M208 52L183 39M400 52L425 39M208 151L186 164M400 151L422 164" stroke="#DB822A" stroke-width="8"/>
+      <use xlink:href="#loop"/>
+      <use xlink:href="#bulb" fill="#FFFAEF"/>
+      <path d="M66 222H161" stroke-width="19"/>
+      <path d="M66 222H161" stroke="#E49350" stroke-width="10"/>
+      <use xlink:href="#contacts"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="17" y="16" width="370" height="195" fill="#d7e3e7" stroke="#d7e3e7" rx="4"/>
+<rect x="14" y="12" width="370" height="195" fill="#fff9e9" stroke="#7c929d" rx="4"/>
+<path d="M182 170H43V75H202M274 75H354V170H202" stroke="#19394f" stroke-width="4" fill="none" />
+<rect x="74" y="67" width="43" height="16" fill="#fff9e9" stroke="#19394f" rx="4"/>
+<g transform="translate(192 170) rotate(0) scale(1)">
+<path d="M-10 -14V14M10 -8V8" stroke="#19394f" stroke-width="4" fill="none" />
+<text x="-32" y="26" fill="#19394f" stroke="none" font-family="Noto Sans" font-weight="bold" font-size="26" text-anchor="middle">+</text>
+<text x="32" y="26" fill="#19394f" stroke="none" font-family="Noto Sans" font-weight="bold" font-size="26" text-anchor="middle">−</text>
+</g>
+<path d="M202 39h72v72h-72z" stroke="#126caa" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+<path d="M202 31v12m0 -6h72m0 -6v12" stroke="#126caa" stroke-width="2" fill="none" />
+<text x="238" y="28" fill="#126caa" stroke="none" font-family="Noto Sans" font-weight="bold" font-size="26" text-anchor="middle">4 cm</text>
+<g transform="translate(274 75) rotate(-36) scale(1)">
+<path d="M0 0L17 -8H72V8H17Z" stroke="#19394f" stroke-width="2" fill="#ffcb62" />
+<path d="M17 -8V8M0 0H7" stroke="#19394f" stroke-width="3" fill="none" />
+<rect x="70" y="-8" width="11" height="16" fill="#ee9181" stroke="#19394f" rx="4"/>
+</g>
+</svg>

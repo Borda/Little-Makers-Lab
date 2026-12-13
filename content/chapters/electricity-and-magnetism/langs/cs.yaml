@@ -1,0 +1,60 @@
+title: Elektřina a magnetismus
+question: Co se uvnitř baterky změní jedním cvaknutím?
+invitation: Dvířka lednice drží zavřená a uvnitř zhasne světlo. Jaké dva triky se tu potkaly?
+lessons:
+  circuit:
+    title: Co rozsvítí žárovku?
+    principle: Ve stanu hledáš ponožky. Cvakneš vypínačem a spojíš elektrický obvod. Proud teď může téct od jednoho pólu baterie přes žárovku až k druhému pólu.
+    cases:
+      peg-switch:
+        - Zvonek u dveří
+        - Stiskem tlačítka spojíš dva kovové kontakty. U jednoduchého zvonku pak proud teče, jen dokud tlačítko držíš.
+      wire:
+        - Kabel ke sluchátkům
+        - Kovový drátek uvnitř vede proud. Plast kolem něj proud vede špatně, a tak od sebe odděluje sousední drátky.
+      bulb-circuit:
+        - Uvolněná žárovka
+        - Když se žárovka v baterce povolí, může ztratit kontakt s kovovým plíškem. Obvod se přeruší a světlo zhasne.
+    sketch: Vyznač, kde vypínač přeruší cestu proudu.
+  magnets:
+    title: Co se přichytí k magnetu?
+    principle: Nad stolem se objeví magnet a ocelové sponky k němu poskočí. Magnet dokáže i na dálku přitáhnout železo, které je součástí oceli.
+    cases:
+      magnet-layers:
+        - Obrázek na lednici
+        - Magnet přitahuje ocelová dvířka i přes papír. Přitiskne k nim obrázek a tření ho udrží na místě.
+      magnetic-sorter:
+        - Alobal a sponka
+        - Alobal je také kovový, ale je z hliníku. Obyčejný magnet ho na rozdíl od ocelové sponky nezvedne.
+      cupboard:
+        - Dvířka skříňky
+        - V západce je magnet, na dvířkách ocelový plíšek. Přitažlivá síla podrží dvířka zavřená.
+    sketch: Nakresli, co zvedne magnet z hromádky kovů.
+  charge:
+    title: Co přitáhne papír bez lepidla?
+    principle: Sundáš si čepici a vlasy se zvednou. Při dotyku a oddělení dvou materiálů se mezi nimi mohou přesunout drobné částice zvané elektrony. Oba materiály se tím nabijí.
+    cases:
+      static-comb:
+        - Hřeben ve vlasech
+        - Nabitý hřeben může přitáhnout i nenabitý papírek. V papíru se maličko posunou kladné a záporné náboje.
+      strands:
+        - Účes po čepici
+        - Dva vlasy se stejným druhem náboje se od sebe odstrkují. Proto můžou trčet každý na jinou stranu.
+      wrap:
+        - Fólie na svačinu
+        - Při odvíjení z role se může tenká fólie nabít. Pak se přitiskne na prsty a těžko se narovnává.
+    sketch: Nakresli dráhu papírku k hřebenu.
+  magnetic-poles:
+    title: Proč se dva magnety někdy odstrčí?
+    principle: Dva vagónky se k sobě přiblíží. Cvak! Otočíš jeden a už se nechtějí spojit. Každý magnet má dva póly. Stejné póly se odpuzují a různé se přitahují. Na obrázku mají stejné póly stejnou barvu.
+    cases:
+      magnetic-maze:
+        - Hra pod stolem
+        - Magnet může vést ocelovou sponku přes tenkou desku. Sponka se přitáhne k oběma pólům.
+      clip-chain:
+        - Sponky na stole
+        - Blízko pólu se ocelová sponka sama zmagnetuje. Dokáže pak přitáhnout další.
+      magnetic-train:
+        - Vláček na koberci
+        - Dva stejné póly proti sobě mohou rozjet lehký vagónek, ještě než se ho druhý dotkne.
+    sketch: Otoč jeden vagónek. Kam teď pojedou?

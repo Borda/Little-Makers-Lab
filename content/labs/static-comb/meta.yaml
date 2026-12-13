@@ -1,0 +1,12 @@
+model: static-comb
+views:
+  preview: { position: [6, -34, 11], target: [0, 0, 2.6], lens: 78, size: [1440, 880] }
+  lab: { position: [4, -35, 10], target: [0, 0, 2.6], lens: 81, size: [1440, 690] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/heights.svg

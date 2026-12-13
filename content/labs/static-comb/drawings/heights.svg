@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="81" viewBox="0 0 300 81">
+  <defs>
+    <g id="comb" stroke-linecap="round">
+      <path d="M-29 -17v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15" stroke="#813E2D" stroke-width="3.3"/>
+      <rect x="-31" y="-23" width="64" height="8" rx="3" fill="#FF8739" stroke="#813E2D" stroke-width="1.7"/>
+    </g>
+    <g id="setup" stroke="#153449" stroke-width="1.5">
+      <rect x="5" y="53" width="91" height="5" rx="2" fill="#387986"/>
+      <path d="M55 53l2-4h9l2 4Z" fill="white"/>
+      <path d="M8 53V13h15v40Z" fill="#FFDC93"/>
+      <path d="M14 23h9m-9 10h9m-9 10h9"/>
+    </g>
+  </defs>
+  <use xlink:href="#setup"/>
+  <use xlink:href="#setup" x="100"/>
+  <use xlink:href="#setup" x="200"/>
+  <use xlink:href="#comb" x="60" y="24"/>
+  <use xlink:href="#comb" x="160" y="34"/>
+  <use xlink:href="#comb" x="260" y="44"/>
+  <path d="M22 23h70m30 10h70m30 10h70" stroke="#1C62A4" stroke-width="1.8" stroke-dasharray="3 3"/>
+  <g fill="#1C62A4">
+    <text text-anchor="middle" x="50" y="77" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">3 cm</text>
+    <text text-anchor="middle" x="150" y="77" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">2 cm</text>
+    <text text-anchor="middle" x="250" y="77" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">1 cm</text>
+  </g>
+</svg>

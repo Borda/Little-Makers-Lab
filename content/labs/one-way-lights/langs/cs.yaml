@@ -1,0 +1,44 @@
+title: Jednosměrná světýlka
+question: 🔮 Odhadni – Svítí LED i po otočení?
+materials:
+  - item: 📄 1 list papíru + odstřižek
+    alternative: rub letáku
+tools:
+  - item: ✏️ Tužka, 📏 pravítko, ✂️ nůžky
+  - item: 🔆 Půjčená sada na AA (volitelně)
+    detail: přepólování LED, omezení proudu
+steps:
+  - Obkresli obvod s mezerou 4 cm. Vystřihni kartu 4 × 4 cm se značkou LED jako na obrázku.
+  - Polož kartu do mezery jako v A, v B ji otoč o půl otáčky a v C ji vrať. Kdy bude LED svítit?
+  - Veď tužku od + k −. Značkou projdi po směru špičky. 🧑 Sadu zkouší dospělý.
+  - ✅ Zapiš, kdy dojdeš k −. Zvlášť zapiš, kdy LED svítila v sadě.
+rows: [Karta LED, Tip, Dojdu k −]
+variants: [A · Poprvé, B · Otočená, C · Jako v A]
+reason: LED vede hlavně jedním směrem. Při dostatečném napětí svítí.
+help: Zapojenou sadu obsluhujte sami na suchu. Bez zásuvky. Při vadě či zahřátí vypněte.
+challenges:
+  - Ukaž špičku značky LED.
+  - Vyšlo v A a C totéž?
+  - Prohoď póly na papíře. Projdeš?
+how: 🛠️ Sestav obvod na papíře
+why: 💡 Pochop směr LED
+test: 🧪 Zkus natočení LED
+improve: 🚀 Vylepši obvod
+gap: Místo pro kartu LED
+construction:
+  - [
+      "Vynech místo pro LED",
+      "Obkresli obvod na papír. Dole vyznač + vlevo a − vpravo. Nahoře za malým obdélníkem nech v čáře mezeru 4 cm. Přeměř ji pravítkem.",
+    ]
+  - [
+      "Vystřihni kartu",
+      "Na odstřižku narýsuj čtverec 4 × 4 cm a vystřihni ho. Na levé i pravé straně udělej značku 2 cm od horního rohu. Značky leží proti sobě.",
+    ]
+  - [
+      "Dokresli značku LED",
+      "Spoj značky uprostřed karty. Na čáru nakresli trojúhelník špičkou doprava. U špičky udělej svislou čárku a nahoru přidej dvě malé šipky.",
+    ]
+  - [
+      "Usaď kartu do mezery",
+      "Polož kartu do mezery špičkou doprava jako v A. Podívej se, zda oba konce čáry navazují na obvod. Karta musí jít zvednout, proto ji nelep.",
+    ]

@@ -1,0 +1,60 @@
+title: Electricity and magnetism
+question: What changes inside a torch with one click?
+invitation: The fridge door stays shut and the light goes out. Which two tricks work together here?
+lessons:
+  circuit:
+    title: What lights up the bulb?
+    principle: You hunt for socks in your tent. Click the switch and you close the circuit. Current can now flow from one end of the battery through the bulb to the other end.
+    cases:
+      peg-switch:
+        - Doorbell
+        - Pressing the button joins two metal contacts. In a simple bell the current flows only while you hold it down.
+      wire:
+        - Headphone cable
+        - The metal wire inside carries current. The plastic around it is a poor conductor, so it keeps nearby wires apart.
+      bulb-circuit:
+        - Loose bulb
+        - A loose torch bulb can lose contact with a strip of metal. This breaks the circuit and the light goes out.
+    sketch: Mark where the switch breaks the circuit.
+  magnets:
+    title: What sticks to a magnet?
+    principle: A magnet moves over a desk and steel paper clips jump towards it. Even from a distance, a magnet can attract the iron in steel.
+    cases:
+      magnet-layers:
+        - Art on the fridge
+        - A magnet pulls on the steel door through paper. It presses the picture against the door and friction holds it up.
+      magnetic-sorter:
+        - Foil and a paper clip
+        - Foil is metal too, but it is made of aluminium. An ordinary magnet can lift a steel clip but cannot lift the foil.
+      cupboard:
+        - Cupboard door
+        - A magnet in the catch attracts a steel plate on the door. The pull keeps the door shut.
+    sketch: Draw what a magnet lifts from a pile of metal.
+  charge:
+    title: What lifts paper without glue?
+    principle: You take off a hat and your hair stands up. When two materials touch and separate, tiny particles called electrons can move from one to the other, leaving them charged.
+    cases:
+      static-comb:
+        - Combing your hair
+        - A charged comb can attract uncharged paper. The positive and negative charges in the paper shift slightly apart.
+      strands:
+        - Hat hair
+        - Strands of hair with the same kind of charge push each other away. They can stick out in different directions.
+      wrap:
+        - Wrapping lunch
+        - Thin cling film can become charged as it comes off the roll. It clings to your fingers and is hard to smooth out.
+    sketch: Draw the path a scrap takes to the comb.
+  magnetic-poles:
+    title: Why do magnets sometimes push apart?
+    principle: Two carriages roll together. Click! Turn one around and they will not couple. Each magnet has two poles. Like poles repel and unlike poles attract. In the picture like poles have matching colours.
+    cases:
+      magnetic-maze:
+        - Under the board
+        - A magnet can guide a steel clip through a thin board. The clip is attracted to either pole.
+      clip-chain:
+        - Clips on a desk
+        - A steel clip near a pole becomes magnetised. It can then attract another clip.
+      magnetic-train:
+        - Toy railway
+        - Two matching poles facing each other can set a light carriage rolling even before the other touches it.
+    sketch: Turn one carriage. Which way will they roll?

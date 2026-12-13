@@ -1,0 +1,30 @@
+# 🪮 Static electricity with a comb
+
+How close must a comb come before a loose scrap of tissue jumps? This chapter 17 card tests the pull of a charged comb across an air gap. [Magnet and clip](../magnet-layers/README.md) instead tests a magnet lifting steel through layers of card. Here the child watches for the first upward jump before contact.
+
+## 🧪 Family trial
+
+Work indoors on a dry table away from draughts. Prepare an upright 2 × 4 cm piece of thin card with marks 1, 2 and 3 cm from the lower short edge. Tear three similar squares of about 0.5 × 0.5 cm from one ply of tissue. Keep the two spares away from the test area.
+
+1. Predict yes or no for each target height. An adult steadies the card and watches the tooth tips from the side. Lay one scrap flat under the middle of the comb.
+2. Run the same plastic comb gently through the same patch of dry hair five times. Hold the spine level with teeth pointing down. Start well above the highest mark and lower slowly to 3 cm. Wait two seconds.
+3. Record yes for a jump during the approach or the wait, even if the scrap falls back. If it only slides or stays put, record no. Discard that trial if the comb touches the table or a draught moves the scrap. Clear the teeth and repeat with a fresh scrap and five new strokes for each of the 2 cm and 1 cm trials.
+4. Compare the highest successful mark with the predictions. A jump on the way down only tells us it happened by that mark. It gives no exact threshold. If nothing jumps, record three no answers and try again on a drier day.
+
+Victoria’s [electrostatics lesson](https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/pages/electrostatics.aspx?Redirect=1) describes a rubbed comb attracting light paper. [TeachEngineering](https://www.teachengineering.org/activities/cub_electricity_lesson01_activity1) uses dry hair and a suspended cereal loop to explore electric forces and distance. [NZCER](https://arbs.nzcer.org.nz/resources/magic-comb) recommends dry conditions. Our loose tissue, scale, stroke count, wait and heights are design choices. Equal strokes do not guarantee identical charge. Humidity, residual charge and torn edges may change the result.
+
+## 🧑 Safety and supplies
+
+Use only the child’s own comb, following [CDC hair hygiene guidance](https://www.cdc.gov/hygiene/about/hair-and-scalp-hygiene.html). Stop if it catches or pulls. The adult can supply a scrap of clean tea carton with even edges. Keep the scraps away from younger siblings and clear them away afterwards.
+
+Allow about 15 minutes for ages 7–12. Estimated extra cost is CZK 0 with leftover tissue and card, a personal plastic comb, a ruler and a pencil already at home. No purchase or local price was checked.
+
+## 📐 Geometry
+
+The [model](scripts/static_comb.py) reads [centimetres](dimensions.yaml). Running `make model static-comb` checked all 31 tooth tips of the 11 cm comb at 3.00, 2.00 and 1.00 cm above the tabletop against the three card marks. The middle tooth aligns with the centre of a flat 0.50 cm square. The card and paper rest on the table. The openings show the 2 cm setup. The small comparison simplifies the teeth and enlarges the paper for legibility.
+
+The geometry check covers placement only. Charge, jumping, print usability and a child following the steps still need trials.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Static electricity with a comb* with Czech and English instructions, printable illustrations and a 3D assembly model.

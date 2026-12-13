@@ -1,0 +1,16 @@
+# Centimetres. Each route has the same two straight sections.
+board_width: 26
+board_depth: 24
+board_thickness: 0.1
+support_height: 5
+support_depth: 5
+route_widths: [2, 3, 4]
+route_starts: [-9, -1, 7]
+start_y: -4
+turn_y: 2
+run_x: 3
+clip_length: 3
+clip_width: 0.85
+wire_diameter: 0.08
+magnet_diameter: 4
+magnet_height: 1.4

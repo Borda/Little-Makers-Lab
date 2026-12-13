@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336">
+  <title>Paper house with two separate lighting branches and square switch cards</title>
+  <rect data-map="hide" x="0" y="0" width="640" height="336" rx="18" fill="#bdd5e0"/>
+  <path data-map="hide" d="M56 60H611L586 295H31Z" fill="#90aebc"/>
+  <path d="M52 49H604L579 286H27Z" fill="#fffae8" stroke="#293e4f" stroke-width="2"/>
+  <path d="M149 99L221 62H431L499 99V255H149Z" fill="#fffdf4" stroke="#ae4e38" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M149 99H499V174H149Z" fill="#f3d9b6"/>
+  <path d="M149 174H499V255H149Z" fill="#d0e7e5"/>
+  <path d="M149 99H499M149 174H499" stroke="#ae4e38" stroke-width="3"/>
+  <path d="M286 268H113V122H219M259 122H330M398 122H531V268H314M113 222H219M259 222H330M398 222H531" fill="none" stroke="#253f50" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M286 255V281M314 260V276M265 259H275M270 254V264M324 262H334" stroke="#253f50" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#253f50" stroke-width="4" stroke-linecap="round">
+    <circle cx="239" cy="122" r="20" fill="#fffdf4"/>
+    <path d="M228 111L250 133M250 111L228 133"/>
+    <circle cx="239" cy="222" r="20" fill="#fffdf4"/>
+    <path d="M228 211L250 233M250 211L228 233"/>
+  </g>
+  <g stroke="#604016" stroke-width="2">
+    <rect x="330" y="88" width="68" height="68" rx="2" fill="#f8c151"/>
+    <rect x="330" y="188" width="68" height="68" rx="2" fill="#f8c151"/>
+  </g>
+  <path d="M330 122H398M330 222H398" stroke="#253f50" stroke-width="5"/>
+  <g fill="#253f50"><circle cx="113" cy="122" r="6"/><circle cx="113" cy="222" r="6"/><circle cx="531" cy="122" r="6"/><circle cx="531" cy="222" r="6"/></g>
+  <g stroke="#806047" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M430 148H476V164H430ZM441 145V136H460V145M435 159H456M464 159H471"/>
+    <path d="M426 242H481V236L475 229H438V224H429V242M426 245V249M481 242V249M441 232H453"/>
+  </g>
+</svg>

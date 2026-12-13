@@ -1,0 +1,12 @@
+model: reversing-motor
+views:
+  preview: { position: [-0.8, -9, 29], target: [0, 0, 0], scale: 26, size: [1440, 890] }
+  lab: { position: [-0.65, -8, 29], target: [0, 0, 0], scale: 26, size: [1440, 754] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 4 cm
+comparison: drawings/rotation.svg

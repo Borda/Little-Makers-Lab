@@ -1,0 +1,47 @@
+title: Zkoušečka vodivosti
+question: 🔮 Odhadni – Která lžička vede proud?
+materials:
+  - item: 📄 1 list papíru
+    alternative: rub letáku
+  - item: 🔋 1 baterie AA
+    detail: 1,5 V, jen ke stavebnici
+tools:
+  - item: 🥄 Kovová a plastová lžička
+  - item: ✏️ Tužka
+  - item: 🔆 Půjčená sada
+    detail: jištěný držák AA, žárovka 1,5 V, 3 izolované svorkové vodiče
+steps:
+  - Tipni světlo či tmu. Prstem sleduj cestu od + přes žárovku k −.
+  - 🧑 Ukaž dospělému A. Ať zapojí obvod. Sleduj žárovku.
+  - 🧑 Ať sepne svorky na suchém držadle. V C je nechá od sebe.
+  - ✅ Zapiš světlo či tmu. Bez stavebnice zakresli možnou cestu.
+rows: [V mezeře, Můj tip, Světlo]
+variants: [A · Kov, B · Plast, C · Nic]
+reason: Holý kov vede proud. Plastová lžička a prázdná mezera cestu neuzavřou.
+help: Zapojte sami na suchu, bez zásuvky. Žárovka v obvodu. AA jen krátce, ven před změnou. Při vadě či zahřátí stop.
+challenges:
+  - Ukaž dva konce mezery.
+  - Srovnej plast s prázdnou mezerou.
+  - Zkus suchý alobal.
+how: 🛠️ Připrav zkoušečku
+why: 💡 Pochop vodivost
+test: 🧪 Porovnej tři pokusy
+improve: 🚀 Vylepši zkoušku
+gap: Zkoušky
+construction:
+  - [
+      "Porovnej držadla",
+      "Polož obě suché lžičky vedle sebe. Na každém držadle najdi dvě místa daleko od sebe. U kovové lžičky musí být na obou místech holý kov.",
+    ]
+  - [
+      "Začni žárovkou",
+      "Nakresli držák AA a nad ním žárovku v objímce. 🧑 Se sadou dospělý spojí + prázdného držáku s jedním kontaktem objímky. Spoj zakresli.",
+    ]
+  - [
+      "Nech mezeru",
+      "🧑 Dospělý připojí jeden vodič ke druhému kontaktu objímky a druhý k −. Volné svorky nechá od sebe. V nákresu mezi nimi nech místo na lžičku.",
+    ]
+  - [
+      "Přilož kovovou lžičku",
+      "🧑 Bez AA dospělý připne svorky na dvě vybraná místa kovového držadla. Zkontroluj očima, že se svorky nedotýkají. Bez sady dokresli lžičku.",
+    ]

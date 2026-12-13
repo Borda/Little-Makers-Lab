@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 125">
+  <defs>
+    <g id="parts" stroke="#193444" stroke-width="4" stroke-linejoin="round">
+      <rect x="51" y="81" width="98" height="36" rx="6" fill="#163746"/>
+      <rect x="58" y="85" width="84" height="28" rx="5" fill="#157985"/>
+      <path d="M66 99h18m31 0h18m-9-9v18" stroke="#ffffff" stroke-width="5"/>
+      <path d="M60 32h80" stroke-width="8"/>
+      <circle cx="60" cy="32" r="6" fill="#ffbf3f"/>
+      <circle cx="140" cy="32" r="6" fill="#ffbf3f"/>
+      <circle cx="100" cy="32" r="24" fill="#fff5c8"/>
+      <path d="M83 15l34 34m0-34L83 49"/>
+    </g>
+    <path id="left" d="M54 99C8 99 5 32 60 32" stroke="#193444"/>
+    <path id="right" d="M146 99C192 99 195 32 140 32" stroke="#cf4035"/>
+    <path id="open-left" d="M54 99C17 99 10 69 25 48" stroke="#193444"/>
+    <path id="open-right" d="M146 99C183 99 190 69 175 48" stroke="#cf4035"/>
+  </defs>
+  <g fill="none" stroke-width="9" stroke-linecap="round">
+    <g>
+      <use xlink:href="#left"/><use xlink:href="#open-right"/><use xlink:href="#parts"/>
+    </g>
+    <g transform="translate(200)">
+      <use xlink:href="#left"/><use xlink:href="#right"/><use xlink:href="#parts"/>
+    </g>
+    <g transform="translate(400)">
+      <use xlink:href="#open-left"/><use xlink:href="#right"/><use xlink:href="#parts"/>
+    </g>
+  </g>
+</svg>

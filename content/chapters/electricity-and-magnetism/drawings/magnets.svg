@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="paper-clip">
+      <g stroke-width="11">
+        <path id="wire" d="M50 24H114A24 24 0 0 0 114 -24H23A18 18 0 0 0 23 12H113A12 12 0 0 0 113 -12H37"/>
+      </g>
+      <use xlink:href="#wire" stroke="#D8E6EA" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E0F5EF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <ellipse cx="288" cy="266" rx="252" ry="24" fill="#ACD6D1" stroke="none"/>
+    <g>
+      <path d="M54 128L88 98H490L456 128Z" fill="#75ABEF"/>
+      <path d="M255 128L289 98H490L456 128Z" fill="#FF9F81"/>
+      <path d="M456 128L490 98V227L456 257Z" fill="#BF453E"/>
+      <path d="M54 128H255V257H54Z" fill="#287DCF"/>
+      <path d="M255 128H456V257H255Z" fill="#EA584B"/>
+      <path d="M70 241H238M271 241H440" stroke="#153449" stroke-opacity=".3" stroke-width="10"/>
+      <path d="M72 143H227M272 143H438" stroke="#FFFFFF" stroke-opacity=".76" stroke-width="7"/>
+      <path d="M84 114H251M286 114H453" stroke="#FFFAEF" stroke-width="4"/>
+    </g>
+    <use xlink:href="#paper-clip" transform="translate(492 134) rotate(-24)"/>
+    <use xlink:href="#paper-clip" transform="translate(492 201) rotate(27)"/>
+    <use xlink:href="#paper-clip" transform="translate(668 178) rotate(-5)"/>
+    <use xlink:href="#paper-clip" transform="translate(825 58) rotate(22)"/>
+    <use xlink:href="#paper-clip" transform="translate(806 292) rotate(-16)"/>
+    <path d="M648 181H562L582 162M562 181L582 200M774 77L668 99L682 77M668 99L690 114M757 278L658 252L683 238M658 252L673 275" stroke="#066E69" stroke-width="9"/>
+    <path d="M891 167L853 171M916 189L858 192M765 123L725 125M940 305L908 314M947 43L920 33" stroke="#6CA9A3" stroke-width="6"/>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+title: One-way light
+question: 🔮 Predict – Will an LED light up either way round?
+materials:
+  - item: 📄 1 sheet of paper + scrap
+    alternative: back of a leaflet
+tools:
+  - item: ✏️ Pencil, 📏 ruler, ✂️ scissors
+  - item: 🔆 Borrowed AA kit (optional)
+    detail: LED polarity test with current limiting
+steps:
+  - Copy the circuit with a 4 cm gap. Cut a 4 × 4 cm card and draw the LED symbol as shown.
+  - Put the card in the gap as in A. Give it a half turn in B and turn it back for C. When will the LED light up?
+  - Trace from + to −. Pass through the symbol in the direction it points. 🧑 An adult operates the kit.
+  - ✅ Record when you reach −. Record separately when the kit’s LED lit.
+rows: [LED card, Guess, Reach −]
+variants: [A · First try, B · Reversed, C · As in A]
+reason: An LED conducts mainly in one direction. With enough voltage it lights up.
+help: Operate the prewired kit yourself on a dry table. Keep away from outlets. Switch off if damaged or warm.
+challenges:
+  - Point to the tip of the LED symbol.
+  - Did A and C give the same result?
+  - Swap the battery terminals on paper. Can you get through?
+how: 🛠️ Build a paper circuit
+why: 💡 Understand the LED’s direction
+test: 🧪 Try turning the LED
+improve: 🚀 Improve the circuit
+gap: Opening for the LED card
+construction:
+  - [
+      "Leave room for the LED",
+      "Copy the circuit onto paper. Mark + on the left and − on the right at the bottom. Leave a 4 cm gap after the small rectangle at the top. Check it with a ruler.",
+    ]
+  - [
+      "Cut out the card",
+      "Draw and cut out a 4 × 4 cm square from scrap paper. Mark each side 2 cm down from the top corner. The two marks should be opposite each other.",
+    ]
+  - [
+      "Draw the LED symbol",
+      "Join the marks across the card. Draw a triangle pointing right on the line. Add a vertical bar at the point and two small arrows above.",
+    ]
+  - [
+      "Fit the card in the gap",
+      "Lay the card in the gap with the point facing right as in A. Check that both ends of the line meet the circuit. Leave the card loose so you can lift it.",
+    ]

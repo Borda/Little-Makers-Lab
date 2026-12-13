@@ -1,0 +1,44 @@
+title: Motor na zpátečku
+question: 🔮 Odhadni – Kdy se obrátí směr?
+materials:
+  - item: 📄 1 list papíru + odstřižky
+    alternative: rub letáku
+tools:
+  - item: ✏️ Tužka, 📏 pravítko, ✂️ nůžky
+  - item: 🔆 Půjčená sada na AA (volitelně)
+    detail: krytý kartáčový motorek s přepínačem
+steps:
+  - Obkresli motor s baterií. Vystřihni 2 karty 4 × 4 cm. Na A nakresli rovné přívody, na B překřížené.
+  - Tipni směr pro A–B–A. Pokaždé vlož kartu a sleduj čáru od +.
+  - Porovnej šipky. 🧑 Se sadou zkouší dospělý. Před změnou nechá motor zastavit.
+  - ✅ Zapiš směr šipkou. Ukazatel sleduj vždy ze stejné strany.
+rows: [Karta, Tip, Směr]
+variants: [A · Rovné, B · Prohozené, C · Zase A]
+reason: Prohození přívodů obrátí proud i chod motorku. První šipka je příklad.
+help: Sadu obsluhujte sami na suchu a s krytem. Bez zásuvky. Při vadě, zahřátí či záseku vypněte.
+challenges:
+  - Ukaž, kde se čáry kříží.
+  - Porovnej šipky v A a C.
+  - Na papíře prohoď póly. Kam vede +?
+how: 🛠️ Sestav obvod na papíře
+why: 💡 Pochop změnu směru
+test: 🧪 Zkus prohodit přívody
+improve: 🚀 Vylepši nákres
+gap: Místo pro kartu přívodů
+construction:
+  - [
+      "Vyznač místo na kartu",
+      "Nakresli motor a pod ním baterii s + vlevo. Mezi nimi nech čtverec 4 × 4 cm. Dva přívody shora a dva zdola ukonči na jeho okrajích.",
+    ]
+  - [
+      "Přenes konce čar",
+      "Vystřihni dva čtverce 4 × 4 cm. Každý polož do nákresu a na jeho horním a dolním okraji označ, kde končí přívody. Zkontroluj čtyři značky.",
+    ]
+  - [
+      "Nakresli přívody",
+      "Na kartě A spoj značky přímo nad sebou. Na B spoj protější značky šikmo. Uprostřed jednu čáru na kousek přeruš, ať vidíš, kudy pokračuje druhá.",
+    ]
+  - [
+      "Přilož kartu A",
+      "Srovnej všechny čtyři značky s přívody. Písmeno A stojí rovně. Kartu B polož vedle stejnou stranou nahoru, abys ji při výměně neotočil.",
+    ]

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="119" viewBox="0 0 540 119">
+  <title>The same comb approaches the tissue twice, then touches it</title>
+  <defs>
+    <g id="ball">
+      <path d="M48 13H102" stroke="#A77A44" stroke-width="8" stroke-linecap="round"/>
+      <path d="M87 14V52" stroke="#153449" stroke-width="3"/>
+      <path d="M77 57L85 52L94 55L99 64L92 72L81 72L75 65Z" fill="#FFFCF5" stroke="#153449" stroke-width="3"/>
+      <path d="M80 61L86 58L93 64" fill="none" stroke="#B6A791" stroke-width="2"/>
+    </g>
+    <g id="comb" fill="none" stroke="#578E40" stroke-linecap="round">
+      <path d="M111 66H157" stroke-width="8"/>
+      <path d="M114 64V49M122 64V49M130 64V49M138 64V49M146 64V49M154 64V49" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="540" height="119" rx="14" fill="#E9F5F5"/>
+  <path d="M180 11V108M360 11V108" stroke="#90BBC5" stroke-width="2"/>
+  <use href="#ball"/><use href="#comb"/>
+  <use href="#ball" x="180"/><use href="#comb" x="180"/>
+  <use href="#ball" x="360"/><use href="#comb" x="351"/>
+  <path d="M323 15L313 28H323L315 41L337 24H325L333 15ZM503 15L493 28H503L495 41L517 24H505L513 15Z" fill="#C7761E"/>
+  <g fill="#153449">
+    <text x="90" y="105" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">1</text>
+    <text x="270" y="105" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">2</text>
+    <text x="450" y="105" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">3</text>
+  </g>
+</svg>

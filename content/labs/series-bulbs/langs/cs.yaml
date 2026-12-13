@@ -1,0 +1,46 @@
+title: Dvě žárovky na jedné cestě
+question: 🔮 Odhadni – Zhasne i druhá žárovka?
+materials:
+  - item: 📄 1 list papíru
+    alternative: rub letáku
+  - item: 🔋 1 baterie AA
+    detail: 1,5 V, jen se sadou
+tools:
+  - item: ✏️ Tužka
+  - item: 🔆 Půjčená sada
+    detail: jištěný držák AA, 2 stejné žárovky v objímkách, 3 izolované vodiče
+steps:
+  - Tipni, ve kterém nákresu dojdeš od + k −. Křížek v kroužku je žárovka.
+  - Sleduj tužkou cestu v A, B i C. Mezeru nepřeskakuj.
+  - 🧑 Ukaž A–C dospělému. Ať je vyzkouší se sadou. Ty sleduj světlo.
+  - ✅ Zapiš cestu a světlo zvlášť. V pokusu pokračuj, jen když v A svítí obě.
+rows: [Nákres, Tip, Dojdu k −]
+variants: [A · Obě, B · Bez levé, C · Bez pravé]
+reason: Jsou za sebou na jediné cestě. Vyndáním jedné žárovky přerušíš proud i pro tu druhou.
+help: Zapojte sami na suchu, bez zásuvky. Póly nespojujte přímo. AA jen krátce, ven před změnou. Při vadě či zahřátí stop.
+challenges:
+  - Ukaž, kde se cesta trhá.
+  - Porovnej mezery v B a C.
+  - Nakresli třetí žárovku za druhou. Kde lze cestu přerušit?
+how: 🛠️ Sestav cestu
+why: 💡 Pochop společnou cestu
+test: 🧪 Zkus, zda cesta vede dál
+improve: 🚀 Vylepši nákres
+gap: Vyjmi jednu žárovku
+construction:
+  - [
+      "Rozlož díly",
+      "Na suchém stole si nakresli dvě stejné žárovky v objímkách vedle sebe. Pod ně patří prázdný držák AA s + vpravo. U každé objímky najdi dva kontakty.",
+    ]
+  - [
+      "Spoj vnitřní kontakty",
+      "Nakresli oblouk mezi kontakty, které jsou k sobě nejblíž. 🧑 Se sadou je dospělý spojí jedním vodičem. U každé objímky zbývá jeden volný kontakt.",
+    ]
+  - [
+      "Přidej pravý přívod",
+      "Od + nakresli čáru k pravému okraji pravé objímky. 🧑 Dospělý připojí druhý vodič podle čáry. Podívej se, jestli je držák stále prázdný.",
+    ]
+  - [
+      "Doplň levou stranu",
+      "Dokresli spoj od levé objímky k −. 🧑 Dospělý připojí třetí vodič. Než vloží AA, ukaž mu, že jediná cesta mezi póly vede přes obě žárovky.",
+    ]

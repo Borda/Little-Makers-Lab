@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="280" viewBox="0 0 400 280">
+  <title>Try lifting a paper clip directly and through one or two cardboard strips</title>
+  <defs>
+    <g id="magnet" stroke="#153449" stroke-width="4">
+      <path d="M-25 -22v14a25 9 0 0 0 50 0v-14Z" fill="#D94748"/>
+      <ellipse cy="-22" rx="25" ry="9" fill="#FC7462"/>
+      <path d="M-15 -24q7 -4 15 -3" fill="none" stroke="#FFF1D2" stroke-width="3"/>
+    </g>
+    <path id="clip" d="M-17 0L8 -13c9 -5 16 1 9 6L-7 6c-8 4 -14 -1 -7 -5L7 -10c5 -3 8 0 4 3L-9 4" fill="none" stroke="#153449" stroke-width="3.5"/>
+    <path id="layer" d="M-43 0l17 -12h69L26 0v6h-69Zm69 0 17 -12v6L26 6m-69 -6h69" fill="#F8CA87" stroke="#153449" stroke-width="3"/>
+    <path id="table" d="M-53 6H53v8H-53Z" fill="#DFAC71" stroke="#153449" stroke-width="3"/>
+    <path id="lift" d="M0 39V0m-9 10L0 0l9 10" fill="none" stroke="#066E69" stroke-width="5"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M133 20v245m134 -245v245" stroke="#AAC1CC" stroke-width="3"/>
+    <g transform="translate(67 173)">
+      <use xlink:href="#table"/><use xlink:href="#clip" x="-4"/><use xlink:href="#magnet" y="-8"/>
+      <use xlink:href="#lift" y="-97"/>
+    </g>
+    <g transform="translate(200 164)">
+      <use xlink:href="#table" y="9"/><use xlink:href="#clip" y="9"/><use xlink:href="#layer"/><use xlink:href="#magnet" y="-8"/>
+      <use xlink:href="#lift" x="-43" y="-65"/><use xlink:href="#lift" x="43" y="-65"/>
+    </g>
+    <g transform="translate(333 158)">
+      <use xlink:href="#table" y="15"/><use xlink:href="#clip" y="15"/><use xlink:href="#layer" y="6"/><use xlink:href="#layer"/><use xlink:href="#magnet" y="-8"/>
+      <use xlink:href="#lift" x="-43" y="-59"/><use xlink:href="#lift" x="43" y="-59"/>
+    </g>
+    <circle cx="171" cy="48" r="15" fill="#FFF" stroke="#1C62A4" stroke-width="4"/>
+    <path d="M171 38v10l6 4m-11 -22h10" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text x="218" y="59" text-anchor="middle" fill="#153449" font-family="Noto Sans,sans-serif" font-size="30" font-weight="bold">2 s</text>
+    <g fill="#153449">
+      <text x="67" y="242" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="32" font-weight="bold">0</text>
+      <text x="200" y="242" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="32" font-weight="bold">1</text>
+      <text x="333" y="242" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="32" font-weight="bold">2</text>
+    </g>
+  </g>
+</svg>

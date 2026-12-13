@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="250" viewBox="0 0 560 250">
+  <defs>
+    <g id="tooth">
+      <rect x="-4" y="46" width="8" height="100" rx="4" fill="#F97D31" stroke="#813E2D" stroke-width="2"/>
+      <path d="M-1 60v74" stroke="#FFB76D" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="five">
+      <use xlink:href="#tooth"/>
+      <use xlink:href="#tooth" x="13"/>
+      <use xlink:href="#tooth" x="26"/>
+      <use xlink:href="#tooth" x="39"/>
+      <use xlink:href="#tooth" x="52"/>
+    </g>
+  </defs>
+  <rect data-map="hide" x="1" width="558" height="249" rx="17" fill="#E4F3EF"/>
+  <path d="M1 202h558v30q0 17-17 17H18Q1 249 1 232Z" fill="#387986"/>
+  <ellipse cx="296" cy="219" rx="216" ry="9" fill="#215161" opacity=".6"/>
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M36 74h72v144H36Z" fill="#FFDC93"/>
+    <path d="M108 74l4-2v144l-4 2Z" fill="#C68C46"/>
+    <path d="M60 110h48M60 146h48M60 182h48" fill="none" stroke-width="5"/>
+  </g>
+  <g transform="translate(134)">
+    <use xlink:href="#five"/>
+    <use xlink:href="#five" x="65"/>
+    <use xlink:href="#five" x="130"/>
+    <use xlink:href="#five" x="195"/>
+    <use xlink:href="#five" x="260"/>
+    <use xlink:href="#five" x="325"/>
+    <use xlink:href="#tooth" x="390"/>
+    <rect x="-6" y="24" width="402" height="32" rx="10" fill="#F9762B" stroke="#813E2D" stroke-width="3"/>
+    <path d="M8 32h370" stroke="#FFD7A1" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M314 223l6-11 5 1 7-2 8 2 4 9-12 2-6-2Z" fill="white" stroke="#153449" stroke-width="2"/>
+  <g fill="#1C62A4" stroke="#1C62A4" stroke-width="3">
+    <path d="M236 190v28M220 218h32" stroke="#FFFFFF" stroke-width="8" fill="none"/>
+    <path d="M230 206l6 10 6-10Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8"/>
+    <path d="M108 146h223" stroke-dasharray="6 6" fill="none"/>
+    <path d="M236 153v58M220 218h32" fill="none"/>
+    <path d="M230 158l6-10 6 10ZM230 206l6 10 6-10Z"/>
+  </g>
+  <text x="220" y="192" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" fill="#1C62A4">2 cm</text>
+</svg>

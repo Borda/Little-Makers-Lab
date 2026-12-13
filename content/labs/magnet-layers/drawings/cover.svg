@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="175" viewBox="0 0 360 175">
+  <defs>
+    <path id="wire" d="M151 148L191 118C207 106 233 116 219 127L169 164C155 175 130 165 143 155L179 128C190 120 207 124 196 133L164 157"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none">
+      <use xlink:href="#wire" stroke="#153449" stroke-width="6"/>
+      <use xlink:href="#wire" stroke="#C9DDE7" stroke-width="2.8"/>
+    </g>
+    <g stroke="#153449" stroke-width="2.2">
+      <path d="M21 99L79 54H339L281 99Z" fill="#F8CA87"/>
+      <path d="M21 99V105H281L339 60V54L281 99Z" fill="#CD8746"/>
+      <path d="M281 99V105" fill="none"/>
+      <path d="M115 53V67A65 23 0 0 0 245 67V53Z" fill="#344E63"/>
+      <path d="M115 28V58A65 23 0 0 0 245 58V28Z" fill="#D94748"/>
+      <ellipse cx="180" cy="28" rx="65" ry="23" fill="#FC7462"/>
+    </g>
+    <path d="M134 25Q145 16 179 16" stroke="#FFF1D2" stroke-width="5" fill="none"/>
+    <g fill="none" stroke="#066E69" stroke-width="4">
+      <path d="M70 115V147M60 137L70 147L80 137M267 115V147M257 137L267 147L277 137"/>
+    </g>
+  </g>
+</svg>

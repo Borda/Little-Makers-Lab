@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="comb" stroke="#153449" stroke-width="7" stroke-linejoin="round">
+      <rect x="-154" y="-27" width="308" height="40" rx="10" fill="#39b8ac"/>
+      <path d="M-142 15V75M-120 15V75M-98 15V75M-76 15V75M-54 15V75M-32 15V75M-10 15V75M12 15V75M34 15V75M56 15V75M78 15V75M100 15V75M122 15V75M144 15V75" stroke-linecap="round" stroke-width="12"/>
+    </g>
+    <path id="scrap" d="M-26-13L-4-10 26-15 20 12 4 9-22 15Z" stroke="#153449" stroke-width="5" stroke-linejoin="round"/>
+    <path id="up" d="M0 50V0M-13 15L0 0 13 15" fill="none" stroke="#176fb3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <rect x="4" y="12" width="992" height="336" rx="30" fill="#e2f4ff"/>
+  <path d="M18 275H982V318H18Z" fill="#f7d8ac"/>
+  <path stroke="#153449" stroke-width="6" d="M18 275H982"/>
+  <path stroke="#95b9cf" stroke-dasharray="12 10" stroke-width="4" d="M500 38V324"/>
+  <use xlink:href="#comb" x="249" y="76"/>
+  <use xlink:href="#comb" x="749" y="76"/>
+  <use xlink:href="#scrap" x="146" y="258" fill="#ffb747"/>
+  <use xlink:href="#scrap" x="238" y="258" fill="#ee7155"/>
+  <use xlink:href="#scrap" x="344" y="258" fill="#fffdf3"/>
+  <use xlink:href="#scrap" transform="translate(646 178) rotate(23)" fill="#ffb747"/>
+  <use xlink:href="#scrap" transform="translate(738 200) rotate(-27)" fill="#ee7155"/>
+  <use xlink:href="#scrap" transform="translate(844 174) rotate(-9)" fill="#fffdf3"/>
+  <use xlink:href="#up" x="646" y="207"/>
+  <use xlink:href="#up" x="844" y="202"/>
+  <path stroke="#fff" stroke-width="7" d="M625 70h24m30 0h24m30 0h24m30 0h24m30 0h24"/>
+  <path stroke="#176fb3" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M432 179H568M542 155L568 179 542 203"/>
+</svg>

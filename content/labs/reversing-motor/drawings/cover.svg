@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336">
+  <title>Paper motor circuit with a card that swaps the two leads</title>
+  <rect data-map="hide" x="0" y="0" width="640" height="336" rx="18" fill="#b9d1cf"/>
+  <path data-map="hide" d="M75 54H609L588 291H49Z" fill="#8bacaa"/>
+  <path d="M69 45H602L581 283H44Z" fill="#fcf1da" stroke="#293b46" stroke-width="2.5"/>
+  <g fill="none" stroke="#263b49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M195 225V251H215M255 225V251H232M195 125V107L209 91M255 125V107L242 91"/>
+    <path d="M215 236V266M232 241V261"/>
+  </g>
+  <path d="M170 263H184M177 256V270M266 263H280" stroke="#263b49" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="225" cy="85" r="32" fill="#b9d7db" stroke="#263b49" stroke-width="4"/>
+  <path d="M207 89A19 19 0 0 1 240 74L244 82M235 79L244 82L245 72" fill="none" stroke="#31587c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M207 94H243" fill="none" stroke="#7ea8ad" stroke-width="2"/>
+  <rect x="176" y="129" width="104" height="100" rx="5" fill="#c69e64"/>
+  <rect x="173" y="125" width="104" height="100" rx="4" fill="#f3c779" stroke="#60492b" stroke-width="2"/>
+  <rect x="369" y="129" width="104" height="100" rx="5" fill="#c69e64"/>
+  <rect x="366" y="125" width="104" height="100" rx="4" fill="#f3c779" stroke="#60492b" stroke-width="2"/>
+  <path d="M195 125V225M448 125L388 225" fill="none" stroke="#ab372c" stroke-width="6"/>
+  <path d="M255 125V225M388 125L448 225" fill="none" stroke="#263b49" stroke-width="6"/>
+  <path d="M428 158L407 193" fill="none" stroke="#fff1d2" stroke-width="14" stroke-linecap="butt"/>
+  <path d="M428 158L407 193" fill="none" stroke="#ab372c" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M300 176H341M333 168L341 176L333 184M307 168L300 176L307 184" fill="none" stroke="#31587c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#263b49">
+    <text x="220" y="188" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">A</text>
+    <text x="449" y="188" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">B</text>
+  </g>
+</svg>

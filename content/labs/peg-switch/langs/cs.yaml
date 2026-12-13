@@ -1,0 +1,49 @@
+title: Kolíčkový vypínač
+question: 🔮 Odhadni – Kdy žárovka svítí?
+materials:
+  - item: 🧷 1 dřevěný kolíček
+    detail: s pružinou
+  - item: 🩶 2 proužky alobalu
+    detail: 2 × 6 cm
+  - item: 🟨 2 kousky pásky
+  - item: 🔋 1 alkalická AA
+    detail: 1,5 V, jen ke stavebnici
+tools:
+  - item: ✂️ Nůžky
+  - item: 🔆 Půjčená stavebnice
+    detail: držák AA, žárovka 1,5 V v objímce, 3 izolované vodiče s krokosvorkami
+steps:
+  - Přelož alobaly na 2 × 3 cm. 🟨 Přilep je dovnitř čelistí jako na obrázku. Konce nech vyčnívat na opačné strany a místa dotyku odkrytá.
+  - Tipni si, kdy žárovka svítí. Bez stavebnice tipni a sleduj dotyk alobalů.
+  - 🧑 Ukaž cestu od + přes alobaly a žárovku k −. Dospělý zapojí obvod a zkouší.
+  - ✅ Dospělý hned vyjme AA. Zapiš ano či ne v každé poloze. Vyšel tip?
+rows: [Kolíček, Můj tip, Výsledek]
+variants: [V klidu, Stisk držadel, Po puštění]
+reason: Dotyk alobalů uzavře cestu pro proud. Mezera mezi nimi ji přeruší.
+help: Zapojte bez AA na suchém stole. Nikdy do zásuvky. Nespojte póly přímo. Při zahřátí skončete.
+challenges:
+  - Ukaž rozevřené čelisti.
+  - Shoduje se první a třetí zápis?
+  - Bez AA vlož papír. Potkají se alobaly?
+how: 🛠️ Postav vypínač
+why: 💡 Pochop vypínač
+test: 🧪 Zkus tři polohy
+improve: 🚀 Vylepši vypínač
+gap: Do držáku
+construction:
+  - [
+      "Přelož dva proužky",
+      "Připrav si dva proužky alobalu 2 × 6 cm. U každého přilož krátké strany k sobě a uhlaď ohyb. Oba obdélníky teď měří 2 × 3 cm.",
+    ]
+  - [
+      "Přilep kontakty",
+      "Stiskni držadla. Na vnitřní stranu každé čelisti přilep jeden obdélník. Pásku dej jen na kraj. Uprostřed se musí potkat holé plochy alobalu.",
+    ]
+  - [
+      "Zkontroluj konce",
+      "Podívej se na kolíček shora. Jeden konec alobalu vyčnívá doleva a druhý doprava. Ani jeden se nesmí dotýkat kovové pružiny.",
+    ]
+  - [
+      "Ukaž cestu",
+      "🧑 S prázdným držákem dospělý spojí + s jedním koncem alobalu a druhý konec přes žárovku s −. Svorky drží od sebe. Bez sady sleduj čelisti z boku.",
+    ]

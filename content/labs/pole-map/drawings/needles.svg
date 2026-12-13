@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="106" viewBox="0 0 540 106">
+  <title>Example compass readings near the two ends and long side of the magnet</title>
+  <defs>
+    <g id="needle">
+      <circle r="30" fill="#153449"/>
+      <circle r="25" fill="#C58438"/>
+      <circle r="22" fill="#355B6D"/>
+      <path d="M0-5L-19 0L0 5Z" fill="#FFF3D1"/>
+      <path d="M0-5L19 0L0 5Z" fill="#F36D60"/>
+      <circle r="3" fill="#EDBF66"/>
+    </g>
+  </defs>
+  <rect width="540" height="106" rx="14" fill="#E9F5F5"/>
+  <path d="M180 11V95M360 11V95" stroke="#90BBC5" stroke-width="2"/>
+  <use href="#needle" transform="translate(90 38)"/>
+  <use href="#needle" transform="translate(270 38) rotate(180)"/>
+  <use href="#needle" transform="translate(450 38)"/>
+  <text x="90" y="96" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold" fill="#153449">1</text>
+  <text x="270" y="96" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold" fill="#153449">2</text>
+  <text x="450" y="96" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold" fill="#153449">3</text>
+</svg>

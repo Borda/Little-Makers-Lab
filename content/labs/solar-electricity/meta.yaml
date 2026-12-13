@@ -1,0 +1,12 @@
+model: solar-electricity
+views:
+  preview: { position: [24, -8, 36], target: [0, 0, 0.4], scale: 18.5, size: [1440, 890] }
+  lab: { position: [24, -6, 37], target: [0, 0, 0.4], scale: 20.5, size: [1440, 750] }
+minutes: 15
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B · C
+comparison: drawings/coverage.svg

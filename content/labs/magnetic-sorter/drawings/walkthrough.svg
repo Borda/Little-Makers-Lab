@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="280" viewBox="0 0 400 280">
+  <defs>
+    <g id="magnet" stroke="#153449" stroke-width="4">
+      <path d="M-32 0V15a32 10 0 1 0 64 0V0Z" fill="#BC3B25"/>
+      <ellipse rx="32" ry="10" fill="#F3C3A6"/>
+    </g>
+    <path id="clip" d="M20 -6H-18c-19 0 -19 20 -1 20h37c15 0 15 -16 0 -16h-36c-10 0 -10 12 0 12h33" fill="none" stroke="#153449" stroke-width="4" stroke-linecap="round"/>
+    <g id="foil" stroke="#536B7B" stroke-width="3">
+      <path d="M-30 -8h60l7 19h-74Z" fill="#D9E7ED"/>
+      <path d="M-26 -4l13 7 12 -5 14 7 13 -7M-22 8l11 -2m26 2 9 -3" fill="none"/>
+    </g>
+    <g id="cardboard" stroke="#8A5431" stroke-width="3">
+      <path d="M-30 -8h60l7 19h-74Z" fill="#F1D9B6"/>
+      <path d="M-29 7h57M-6 2h13m9 -5h10" fill="none"/>
+    </g>
+    <path id="lift" d="M0 75V27m-8 9 8 -10 8 10" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <g stroke="#9FB7C3" stroke-width="3">
+    <path d="M133 11v132M267 11v132M10 151h380"/>
+  </g>
+  <g fill="#F1D9B6" stroke="#153449" stroke-width="3">
+    <path d="M8 105h115v27H8ZM142 105h115v27H142ZM276 105h115v27H276Z"/>
+  </g>
+  <use xlink:href="#lift" x="112" y="12"/>
+  <use xlink:href="#lift" x="246" y="12"/>
+  <use xlink:href="#lift" x="380" y="12"/>
+  <use xlink:href="#magnet" x="64" y="41"/>
+  <use xlink:href="#magnet" x="198" y="41"/>
+  <use xlink:href="#magnet" x="332" y="41"/>
+  <use xlink:href="#clip" x="64" y="66"/>
+  <use xlink:href="#foil" x="198" y="109"/>
+  <use xlink:href="#cardboard" x="332" y="109"/>
+  <g stroke="#153449" stroke-width="3">
+    <rect x="34" y="169" width="332" height="99" rx="5" fill="#fff"/>
+    <path d="M170 170v97"/>
+  </g>
+  <path d="M82 187l11 11 19 -22M254 178l20 20m0 -20 -20 20" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round"/>
+  <use xlink:href="#clip" x="101" y="230"/>
+  <use xlink:href="#foil" x="219" y="234"/>
+  <use xlink:href="#cardboard" x="307" y="234"/>
+</svg>

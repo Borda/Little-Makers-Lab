@@ -1,0 +1,12 @@
+model: compass-north
+views:
+  preview: { position: [20, -45, 28], target: [0, 0, 12], scale: 55, size: [1440, 880] }
+  lab: { position: [16, -46, 26], target: [0, 0, 12.5], scale: 66, size: [1440, 700] }
+minutes: 20
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 15 cm
+comparison: drawings/turns.svg

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="142" viewBox="0 0 510 142">
+  <title>One motor shown with straight, swapped and straight leads</title>
+  <g fill="#eaf0ed" stroke="#9eaca5" stroke-width="2">
+    <rect x="2" y="2" width="162" height="138" rx="9"/>
+    <rect x="174" y="2" width="162" height="138" rx="9"/>
+    <rect x="346" y="2" width="162" height="138" rx="9"/>
+  </g>
+  <g fill="#b9d7db" stroke="#263b49" stroke-width="3.5">
+    <circle cx="85" cy="45" r="23"/><circle cx="257" cy="45" r="23"/><circle cx="429" cy="45" r="23"/>
+  </g>
+  <path d="M70 48A15 15 0 0 1 97 38L99 45M93 42L99 45L100 38M272 48A15 15 0 0 0 245 38L243 45M249 42L243 45L242 38M414 48A15 15 0 0 1 441 38L443 45M437 42L443 45L444 38" fill="none" stroke="#31587c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65 70h40v40H65zM237 70h40v40h-40zM409 70h40v40h-40z" fill="#f3c779" stroke="#805819" stroke-width="2"/>
+  <path d="M70 124h9m-4.5-4.5v9M95 124h9m138 0h9m-4.5-4.5v9m20.5-4.5h9m138 0h9m-4.5-4.5v9m20.5-4.5h9" fill="none" stroke="#263b49" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M74 67V110M268 67l-22 43M418 67v43" fill="none" stroke="#ab372c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M96 67v43M246 67l22 43M440 67v43" fill="none" stroke="#263b49" stroke-width="4" stroke-linecap="round"/>
+  <path d="M262 79l-10 19" fill="none" stroke="#fff1d2" stroke-width="9"/>
+  <path d="M262 79l-10 19" fill="none" stroke="#ab372c" stroke-width="4"/>
+  <g fill="#263b49">
+    <text x="25" y="32" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">A</text>
+    <text x="197" y="32" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">B</text>
+    <text x="369" y="32" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">C</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+model: model-lighting
+views:
+  preview: { position: [-0.8, -10, 32], target: [0, 0, 0], scale: 28, size: [1440, 890] }
+  lab: { position: [-0.5, -9, 32], target: [0, 0, 0], scale: 29, size: [1440, 754] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 cm
+comparison: drawings/switches.svg

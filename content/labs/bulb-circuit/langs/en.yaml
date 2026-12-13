@@ -1,0 +1,46 @@
+title: A bulb circuit
+question: 🔮 Predict – Can one wire light the bulb?
+materials:
+  - item: 📄 1 sheet of paper
+    alternative: back of a leaflet
+  - item: 🔋 1 AA battery
+    detail: 1.5 V, for the kit only
+tools:
+  - item: ✏️ 1 pencil
+  - item: 🔆 Optional borrowed kit
+    detail: AA holder, 2 insulated wires, 1.5 V bulb in a socket
+steps:
+  - Copy the three circuits below. The circle with a cross is the bulb. Will it light?
+  - Write your guesses. Trace from plus through the bulb to minus. Skip no gaps.
+  - 🧑 With a kit, show an adult how to link each end of the holder to a different socket contact. Ask them to change the wiring as shown. Watch the bulb.
+  - ✅ Record yes or no for a full path on paper or light in the kit. Did you guess right?
+rows: [Wires, My guess, Result]
+variants: [Left only, Both, Right only]
+reason: Current can flow through the bulb only if it has a way back. Where could you break the path to turn the light off?
+help: Wire on a dry table. No mains. Never link poles directly. Check, fit the AA as marked + and −, then remove it at once. Stop if warm.
+challenges:
+  - Point to a gap in the picture.
+  - Count the paths that reach minus.
+  - Move a gap. Can you still get through?
+how: 🛠️ Build a paper circuit
+why: 💡 Understand the path
+test: 🧪 Test three paths
+improve: 🚀 Improve your drawing
+gap: In the holder
+construction:
+  - [
+      "Draw the parts",
+      "Lay your paper sideways on a dry table. Draw three batteries in a row, − on the left and + on the right. Above each draw a circle with a cross and a contact dot on each side.",
+    ]
+  - [
+      "Add the wires",
+      "On the left connect only minus to the left dot. On the right connect only plus to the right dot. Draw both wires in the middle picture. Leave clear gaps at unused dots.",
+    ]
+  - [
+      "Lay out the kit",
+      "🧑 Have a kit? An adult sets out the empty holder and a 1.5 V bulb in its socket. Point to where the two insulated wires go. Without a kit, point to their ends on paper.",
+    ]
+  - [
+      "Check the connections",
+      "🧑 Following the middle drawing, an adult connects each empty holder terminal to a different socket contact. Trace the path through the bulb. Never join the terminals directly. Keep the AA out.",
+    ]

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
+  <title>Centre the compass exactly on each marked point while leaving the magnet in its outline</title>
+  <path d="M22 25H377V259H22Z" fill="#FFF7E4" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="115" y="72" width="170" height="54" rx="4" fill="#FFFFFF" stroke="#697C89" stroke-width="3"/>
+  <rect x="120" y="77" width="80" height="44" rx="4" fill="#1C62A4" stroke="#153449" stroke-width="3"/>
+  <rect x="200" y="77" width="80" height="44" rx="4" fill="#BC3B25" stroke="#153449" stroke-width="3"/>
+  <text x="156" y="109" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#FFFFFF">S</text>
+  <text x="244" y="109" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#FFFFFF">N</text>
+  <circle cx="70" cy="99" r="5" fill="#1C62A4" stroke="none" stroke-width="3"/>
+  <path d="M36 99L104 99" fill="none" stroke="#1C62A4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <path d="M70 65L70 133" fill="none" stroke="#1C62A4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <g transform="translate(70 99) rotate(0)">
+  <circle cx="0" cy="0" r="25" fill="#E3F0FF" stroke="#153449" stroke-width="3"/>
+  <path d="M0 -6L-19 0 0 6Z" fill="#FFFFFF" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -6L19 0 0 6Z" fill="#BC3B25" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="0" cy="0" r="5" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  </g>
+  <text x="70" y="163" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#1C62A4">1</text>
+  <circle cx="330" cy="99" r="5" fill="#1C62A4" stroke="none" stroke-width="3"/>
+  <path d="M296 99L364 99" fill="none" stroke="#1C62A4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <path d="M330 65L330 133" fill="none" stroke="#1C62A4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <g transform="translate(330 99) rotate(0)">
+  <circle cx="0" cy="0" r="25" fill="#E3F0FF" stroke="#153449" stroke-width="3"/>
+  <path d="M0 -6L-19 0 0 6Z" fill="#FFFFFF" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -6L19 0 0 6Z" fill="#BC3B25" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="0" cy="0" r="5" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  </g>
+  <text x="330" y="163" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#1C62A4">3</text>
+  <circle cx="200" cy="180" r="5" fill="#1C62A4" stroke="none" stroke-width="3"/>
+  <path d="M166 180L234 180" fill="none" stroke="#1C62A4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <path d="M200 146L200 214" fill="none" stroke="#1C62A4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <g transform="translate(200 180) rotate(180)">
+  <circle cx="0" cy="0" r="25" fill="#E3F0FF" stroke="#153449" stroke-width="3"/>
+  <path d="M0 -6L-19 0 0 6Z" fill="#FFFFFF" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -6L19 0 0 6Z" fill="#BC3B25" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="0" cy="0" r="5" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  </g>
+  <text x="200" y="244" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#1C62A4">2</text>
+</svg>

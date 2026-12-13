@@ -1,0 +1,12 @@
+model: current-compass
+views:
+  preview: { position: [9, -18, 30], target: [0, 0, 0.75], scale: 23, size: [1440, 890] }
+  lab: { position: [3, -13, 30], target: [0, 0, 0.7], scale: 24.5, size: [1440, 750] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B · C
+comparison: drawings/needle.svg

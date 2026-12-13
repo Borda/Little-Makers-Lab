@@ -1,0 +1,44 @@
+title: Proud a střelka
+question: 🔮 Odhadni – Kam se otočí střelka, když zapneš proud?
+materials:
+  - item: 📄 1 list papíru
+    alternative: rub letáku
+tools:
+  - item: ✏️ Tužka
+  - item: 🧲 Půjčená sada s kompasem
+    alternative: nákresy A–C
+steps:
+  - Na suchém stole si tipni směr červené špičky v A, B a C.
+  - Bez sady překresli šipky z nákresů. V pokusu kompas neposouvej.
+  - 🧑 Popros dospělého, ať dá vodič podle návodu nad střelku podél ní. Sleduj vypnuto, zapnuto, vypnuto.
+  - ✅ Zapiš směr špičky v každém kroku. Porovnej A s C.
+rows: [Nákres, Tip směru, Směr špičky]
+variants: [A · Vypnuto, B · Zapnuto, C · Vypnuto]
+reason: Proud ve vodiči vytváří magnetické pole. To může střelku odchýlit od severu.
+help: Použijte na suchu hotovou jištěnou sadu do 3 V pro tento pokus. Bez zásuvky. Vodiče nepřepojujte. Při zahřátí či vadě stop.
+challenges:
+  - Ukaž, kdy se špička odchýlila.
+  - Porovnej směr před zapnutím a po vypnutí.
+  - Tipni, co se stane dál od vodiče. Zkus to s dospělým a sadou.
+how: 🛠️ Připrav stejnou polohu
+why: 💡 Pochop pole kolem vodiče
+test: 🧪 Porovnej tři směry
+improve: 🚀 Vylepši porovnání
+gap: Vzorové nákresy
+construction:
+  - [
+      "Připrav tři ciferníky",
+      "Na papír nakresli tři stejně velké kruhy A, B a C. Nech nad nimi místo na šipky. Bez sady použij jako vzor tři obrázky na první stránce.",
+    ]
+  - [
+      "Nech střelku ustálit",
+      "🧑 Dospělý položí na suchý stůl vypnutou jištěnou sadu do 3 V. Vodiče nechá připojené. Počkej, až se červená špička kompasu přestane kývat.",
+    ]
+  - [
+      "Srovnej směr",
+      "🧑 Dospělý podle návodu umístí rovnou část vodiče nad střed kompasu podél střelky. Podívej se shora, jestli vodič míří stejně jako střelka.",
+    ]
+  - [
+      "Najdi výchozí polohu",
+      "🧑 Dospělý nechá sadu vypnutou. Do kruhu A zakresli směr červené špičky. Vyber si místo, odkud ji dobře vidíš. Kompas už neposouvej.",
+    ]

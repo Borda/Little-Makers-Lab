@@ -1,0 +1,12 @@
+model: pole-map
+views:
+  preview: { position: [4, -26, 34], target: [0, -0.5, 0], scale: 30, size: [1440, 880] }
+  lab: { position: [3, -28, 38], target: [0, -0.5, 0], scale: 32, size: [1440, 700] }
+minutes: 20
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 cm
+comparison: drawings/needles.svg

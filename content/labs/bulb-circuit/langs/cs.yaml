@@ -1,0 +1,46 @@
+title: Obvod se žárovkou
+question: 🔮 Odhadni – Stačí žárovce jeden vodič?
+materials:
+  - item: 📄 1 list papíru
+    alternative: rub letáku
+  - item: 🔋 1 baterie AA
+    detail: 1,5 V, jen ke stavebnici
+tools:
+  - item: ✏️ 1 tužka
+  - item: 🔆 Půjčená stavebnice (volitelně)
+    detail: držák AA, 2 izolované vodiče, žárovka 1,5 V v objímce
+steps:
+  - Překresli tři obvody dole. Kroužek s křížkem je žárovka. Kdy se rozsvítí?
+  - Zapiš tipy. Veď tužku od plusu přes žárovku k minusu. Nepřeskakuj mezery.
+  - 🧑 Se stavebnicí ukaž dospělému, jak spojit každý pól držáku s jiným kontaktem objímky. Ať zapojení mění podle obrázků. Ty sleduj žárovku.
+  - ✅ Zapiš ano či ne. Došla tužka k minusu? V pokusu svítí žárovka? Vyšel tip?
+rows: [Vodiče, Můj tip, Výsledek]
+variants: [Jen levý, Oba, Jen pravý]
+reason: Proud projde žárovkou, jen když má cestu tam i zpět. Kde můžeš cestu přerušit, aby světlo zhaslo?
+help: Zapojte sami na suchém stole. Nikdy do zásuvky. Nespojujte póly přímo. Po kontrole vložte AA podle + a −, hned ji vyjměte. Při zahřátí skončete.
+challenges:
+  - Najdi mezeru na obrázku.
+  - Kolik cest vede až k minusu?
+  - Přesuň mezeru k baterii. Projdeš? Zkus to tužkou.
+how: 🛠️ Postav obvod na papíře
+why: 💡 Pochop obvod
+test: 🧪 Vyzkoušej tři cesty
+improve: 🚀 Vylepši nákres
+gap: Do držáku
+construction:
+  - [
+      "Nakresli díly",
+      "Na suchém stole si dej papír na šířku. Třikrát vedle sebe nakresli dole baterii s − vlevo a + vpravo. Nad každou udělej kroužek s křížkem a po stranách dvě tečky pro kontakty.",
+    ]
+  - [
+      "Doplň vodiče",
+      "Vlevo spoj jen minus s levou tečkou, vpravo jen plus s pravou. Uprostřed nakresli oba vodiče. Na obrázcích s jedním vodičem nech u druhé tečky jasnou mezeru.",
+    ]
+  - [
+      "Rozlož stavebnici",
+      "🧑 Máš stavebnici? Dospělý připraví prázdný držák a žárovku 1,5 V v objímce. Ukaž, kam patří oba izolované vodiče. Bez stavebnice ukaž jejich konce na papíře.",
+    ]
+  - [
+      "Zkontroluj spoje",
+      "🧑 Podle prostřední kresby dospělý zapojí každý pól prázdného držáku do jiného kontaktu objímky. Sleduj cestu přes žárovku. Nikdy nespoj póly přímo. AA zatím zůstává venku.",
+    ]

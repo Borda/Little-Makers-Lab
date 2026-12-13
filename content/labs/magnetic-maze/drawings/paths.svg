@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 70">
+  <title>Three paths with identical right-angle turns and widths of 2, 3 and 4 centimetres</title>
+  <rect x="1" y="1" width="268" height="68" rx="4" fill="#ecf1f2"/>
+  <g fill="#e1ae65" stroke="#413227" stroke-width="1.6">
+    <path d="M22 50V12H51V22H32V50Z"/>
+    <path d="M110.5 50V9.5H142V24.5H125.5V50Z"/>
+    <path d="M199 50V7H233V27H219V50Z"/>
+  </g>
+  <path d="M27 44V17H42M118 44V17H133M209 44V17H224" fill="none" stroke="#fff9ed" stroke-dasharray="2 2"/>
+  <g fill="#184651">
+    <circle cx="27" cy="44" r="2.5"/><circle cx="118" cy="44" r="2.5"/><circle cx="209" cy="44" r="2.5"/>
+    <path d="M39.5 14.5h5v5h-5zM130.5 14.5h5v5h-5zM221.5 14.5h5v5h-5z"/>
+  </g>
+  <text x="42" y="64" text-anchor="middle" fill="#233e46" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">2 cm</text>
+  <text x="133" y="64" text-anchor="middle" fill="#233e46" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">3 cm</text>
+  <text x="224" y="64" text-anchor="middle" fill="#233e46" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">4 cm</text>
+</svg>

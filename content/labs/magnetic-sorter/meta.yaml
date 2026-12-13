@@ -1,0 +1,12 @@
+model: magnetic-sorter
+views:
+  preview: { position: [11, -66, 64], target: [0, -0.5, 0], lens: 78, size: [1440, 880] }
+  lab: { position: [3, -77, 32], target: [0, -1.6, 0], lens: 76, size: [1440, 432] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/samples.svg

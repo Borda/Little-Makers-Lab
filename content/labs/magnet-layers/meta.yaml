@@ -1,0 +1,12 @@
+model: magnet-layers
+views:
+  preview: { position: [8, -20, 7], target: [0, 0, 1.1], lens: 78, size: [1440, 880] }
+  lab: { position: [5, -20, 6], target: [0, 0, 1.1], lens: 78, size: [1440, 700] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 × 4 cm
+comparison: drawings/layers.svg

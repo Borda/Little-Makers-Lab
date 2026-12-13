@@ -1,0 +1,46 @@
+title: Two bulbs in series
+question: 🔮 Predict – Will the other bulb go out too?
+materials:
+  - item: 📄 1 sheet of paper
+    alternative: back of a leaflet
+  - item: 🔋 1 AA battery
+    detail: 1.5 V, for the kit only
+tools:
+  - item: ✏️ Pencil
+  - item: 🔆 Borrowed kit
+    detail: fused AA holder, 2 identical bulbs in sockets, 3 insulated leads
+steps:
+  - Guess which diagram lets you get from + to −. A circle with a cross is a bulb.
+  - Trace the path in A, B and C with your pencil. Skip no gaps.
+  - 🧑 Show A–C to an adult. Ask them to test the diagrams with the kit. Watch the light.
+  - ✅ Record the path and the light separately. Continue the live test only if both bulbs light in A.
+rows: [Diagram, Guess, Reaches −]
+variants: [A · Both, B · Left out, C · Right out]
+reason: Both share one path. Removing one bulb interrupts the current through the other one too.
+help: Wire it yourself on a dry table. No mains. Never link the poles. Fit the AA briefly and remove before changes. Stop on heat or damage.
+challenges:
+  - Point to where the path breaks.
+  - Compare the gaps in B and C.
+  - Draw a third bulb after the second. Where can you break the path?
+how: 🛠️ Build the path
+why: 💡 Understand the shared path
+test: 🧪 See if the path goes on
+improve: 🚀 Improve the drawing
+gap: Remove one bulb
+construction:
+  - [
+      "Lay out the parts",
+      "At a dry table draw two matching bulbs in their sockets side by side. Draw the empty AA holder below with + on the right. Find two terminals on each socket.",
+    ]
+  - [
+      "Join the inner terminals",
+      "Draw an arc between the two closest terminals. 🧑 With a kit, an adult joins them with one lead. One terminal on each socket is still free.",
+    ]
+  - [
+      "Add the right lead",
+      "Draw a line from + to the outer end of the right socket. 🧑 An adult connects the second lead along your line. Check that the holder is still empty.",
+    ]
+  - [
+      "Complete the left side",
+      "Draw a line from the left socket to −. 🧑 An adult connects the third lead. Before they fit the AA, show them that the only path between the poles goes through both bulbs.",
+    ]

@@ -1,0 +1,44 @@
+title: Elektrické auto
+question: 🔮 Odhadni – Za kolik sekund ujede autíčko 1 m?
+materials:
+  - item: 🟨 Páska na dvě čáry
+    alternative: omyvatelná křída
+tools:
+  - item: 🛒 Půjčené autíčko ze sady
+    alternative: ukázkový záznam
+  - item: 📏 Metr, 🕒 stopky a ✏️ tužka
+steps:
+  - 📏 Na suché rovné podlaze vyznač čáry 1 m od sebe. Za cílem nech volno.
+  - 🧑 Dej nos auta na start. Spusť stopky, jakmile ho dospělý zapne a pustí bez strčení.
+  - Zastav čas, když nos přejede cíl. Zkus stejnou jízdu ještě dvakrát.
+  - ✅ Zapiš časy. Bez sady odečti v ukázce startovní údaj od cílového.
+rows: [Jízda, Tip (s), Čas (s)]
+variants: ["1", "2", "3"]
+reason: Na 1 m má kratší jízda vyšší průměrnou rychlost.
+help: Hotové auto do 3 V, bez zásuvky. Vodiče neměňte. Vypněte za cílem. Stop při vadě, zahřátí či vybočení.
+challenges:
+  - Ukaž, kdy spustíš a kdy zastavíš stopky.
+  - Předveď start a cíl. O kolik sekund se liší krajní časy?
+  - Vyděl 1 m časem v s. Porovnej všechny tři rychlosti.
+how: 🛠️ Vyznač dráhu
+why: 💡 Pochop rychlost na metru
+test: 🧪 Změř tři jízdy
+improve: 🚀 Porovnej časy
+gap: Ukázkový záznam
+construction:
+  - [
+      "Prohlédni auto",
+      "🧑 S dospělým vyber hotové vypnuté auto do 3 V. Zkontrolujte kola. Vodiče nechte být. Při závadě nebo zahřátí auto nepoužívejte.",
+    ]
+  - [
+      "Vyznač start",
+      "Na suché rovné podlaze přilep pásku napříč dráhou. Nulu metru srovnej s okrajem pásky blíž k autu. Natáhni metr ve směru jízdy.",
+    ]
+  - [
+      "Odměř dráhu",
+      "Druhou pásku přilep tak, aby její bližší okraj ležel u značky 1 m. Přeměř vzdálenost i na druhé straně dráhy. Za cílem nech volné místo.",
+    ]
+  - [
+      "Srovnej příď",
+      "Dej metr stranou. Příď vypnutého auta srovnej s bližším okrajem startu. Vynuluj stopky. 🧑 Dospělý auto zapne a za cílem vypne. Při vybočení zastavte.",
+    ]
