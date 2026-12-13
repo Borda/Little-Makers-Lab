@@ -1,0 +1,19 @@
+# Centimetres. Measure reel diameters at the belt contact.
+centres: 4.5
+waist_diameters: [4, 2]
+waist_height: 0.5
+flange_margin: 0.5
+cardboard_thickness: 0.5
+washer_diameter: 1.5
+axle_diameter: 0.3
+axle_length: 4
+bore_diameter: 0.36
+axle_embed: 1.5
+clay: [11, 6, 2]
+band_width: 0.3
+band_thickness: 0.05
+band_flat_length: 9
+# Width, unfolded height and offset behind the axle for each cardstock dancer.
+dancers: [[2, 3, 0.6], [1.5, 2, 0.45]]
+folded_foot: 0.5
+cardstock_thickness: 0.03

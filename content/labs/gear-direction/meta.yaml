@@ -1,0 +1,24 @@
+model: gear-direction
+generator: gear-drawings
+views:
+  preview: { position: [1, -22, 24], target: [0, 0, 1.15], scale: 22.5, size: [1440, 880] }
+  lab: { position: [0, -25, 23], target: [0, 0, 1.2], scale: 23, size: [1440, 760] }
+minutes: 45
+age: 8–12
+difficulty: advanced
+verification: geometry
+layout: guide
+image: drawings/generated/cover.svg
+illustrations:
+  - drawings/generated/trace.svg
+  - drawings/generated/axle.svg
+  - drawings/generated/spacing.svg
+  - drawings/generated/two.svg
+  - drawings/generated/three.svg
+troubleshooting:
+  - { image: drawings/generated/gap.svg, step: 3 }
+  - { image: drawings/generated/lean.svg, step: 2 }
+trial_values: [2, 3]
+sheet:
+  image: drawings/generated/template.svg
+  outlines_mm: [[70, 70, 3], [20, 20, 3], [50, 50, 1]]

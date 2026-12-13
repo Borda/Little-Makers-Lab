@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <!-- Side-by-side extremes at the outer pin, 18 drawing units per centimetre. -->
+    <g id="guide" stroke="#153449" stroke-linejoin="round" stroke-width="5">
+      <rect x="16" y="46" width="468" height="252" rx="8" fill="#fae2bd"/>
+      <path d="M214 98H484V134H214ZM214 210H484V246H214Z" fill="#52b9a7"/>
+      <circle cx="124" cy="172" r="54" fill="none" stroke="#246377" stroke-dasharray="9 7" stroke-width="4"/>
+      <rect x="43" y="154" width="162" height="36" rx="2" fill="#ff815b"/>
+      <circle cx="124" cy="172" r="8" fill="#ffcc5e"/>
+      <path d="M349 272H457M349 258V286M457 258V286" stroke="#2073b5"/>
+      <path fill="#2073b5" stroke="none" d="M349 272l19-9v18ZM457 272l-19 9v-18Z"/>
+      <path d="M49 105Q124 30 189 94" fill="none" stroke="#176fb3" stroke-width="9" stroke-linecap="round"/>
+      <path fill="#176fb3" stroke="none" d="M200 106l-38-9 20-23Z"/>
+    </g>
+    <g id="link" stroke="#153449" stroke-width="4">
+      <rect x="153" y="136" width="126" height="72" rx="3" fill="#72b9f4"/>
+      <rect x="-18" y="154" width="216" height="36" rx="3" fill="#ffd175"/>
+      <circle cy="172" r="9" fill="#fff3cd"/>
+      <circle cx="180" cy="172" r="9" fill="#fff3cd"/>
+      <path d="M279 212V255" stroke="#2073b5" stroke-dasharray="7 6"/>
+    </g>
+  </defs>
+  <rect x="4" y="12" width="992" height="336" rx="32" fill="#e5f4fc"/>
+  <use xlink:href="#guide"/>
+  <use xlink:href="#link" x="70"/>
+  <use xlink:href="#guide" x="500"/>
+  <use xlink:href="#link" x="678"/>
+</svg>

@@ -1,0 +1,102 @@
+title: Jednoduché stroje
+question: Jak zvedneš těžšího kamaráda na houpačce?
+invitation: Ve dveřích otočíš klikou, na hřišti se zhoupneš. Kde všude ti pomáhá stejný trik?
+lessons:
+  leverage:
+    title: Stačí jedno závaží na dvě?
+    principle: Na houpačce jsou tři stejná závaží. Jedno vyváží zbylá dvě, když je od podpěry dvakrát tak daleko. Čím delší máš páku, tím méně síly potřebuješ.
+    cases:
+      door:
+        - Dveře do třídy
+        - Klika je daleko od pantů. Když zatlačíš u ní, otočíš dveřmi snáz než u pantů.
+      nutcracker:
+        - Louskáček
+        - Ořech leží blízko kloubu. Ty stiskneš dlouhá držadla na koncích a čelisti silně zatlačí na skořápku.
+      ruler-seesaw:
+        - Houpačka z pravítka
+        - Když jednu ze dvou stejných mincí posuneš blíž k podpěře, druhá získá delší páku a převáží ji.
+    sketch: Nakresli, kam si sedne lehčí z vás.
+  pulleys:
+    title: Proč kbelík stoupá, když táhneš dolů?
+    principle: Ema tahá za lano dolů a kbelík jede nahoru. Lano se ohýbá kolem kolečka zvaného kladka. Pevná kladka změní směr tahu, ale sílu ti neušetří.
+    cases:
+      flag:
+        - Vlajka na stožáru
+        - Provaz vede přes kladku nahoře. Vlajku tak můžeš vytáhnout až ke špičce ze země.
+      blinds:
+        - Žaluzie
+        - Šňůrka vede přes kolečko u horního okraje okna. Tahem dolů zvedneš spodní lištu i s lamelami.
+      laundry-pulley:
+        - Prádlo na šňůře
+        - Dvě kladky vedou šňůru pořád dokola. Když za ni zatáhneš, přijede k tobě i nejvzdálenější ponožka.
+    sketch: Šipkami ukaž pohyb obou konců lana.
+  crank:
+    title: Jak se z otáčení stane posouvání?
+    principle: Točíš klikou a čep na klice opisuje kružnici. Tyčka spojuje čep s pístem v rovné drážce. Jednou za otáčku ho zatlačí dopředu a jednou ho přitáhne zpět.
+    cases:
+      piston-crank:
+        - Kartonový píst
+        - Posuň čep dál od středu kliky. Opíše větší kružnici. Jak se změní vzdálenost mezi krajními polohami pístu?
+      sewing:
+        - Šicí stroj
+        - Když se kolečko stroje točí, jehla se pohybuje nahoru a dolů. Při každém sestupu propíchne látku.
+      train:
+        - Parní lokomotiva
+        - Tady je to obráceně. Pára posouvá píst tam a zpátky. Přes tyč a čep na klice se kolo roztočí.
+    sketch: Vyznač, kde píst změní směr.
+  ramps:
+    title: Proč se cesta do kopce klikatí?
+    principle: S vozíkem míříš na kopec. Delší cesta se stejným převýšením může stoupat mírněji. Když kola dobře jedou, do mírného svahu stačí menší síla.
+    cases:
+      loading-ramp:
+        - Stěhování
+        - Na dlouhé rampě vytáhneš krabici do stejné výšky jako na krátké. Kde se při tahu gumička víc natáhne?
+      path:
+        - Zatáčky na horách
+        - Stezka se po svahu vine ze strany na stranu. Na každý krok připadá menší kus stoupání.
+      cardboard-wedge:
+        - Zarážka pod dveřmi
+        - Klín je malá rampa. Zasuň jeho tenký konec pod dveře. Čím dál ho posuneš, tím silnější část se pod ně dostane.
+    sketch: Nakresli ještě mírnější cestu ke stejné chatě.
+  belt-drive:
+    title: Která cívka se otočí víckrát?
+    principle: Otočíš jednou cívkou a gumička roztočí druhou. Když neprokluzuje, na obou cívkách uběhne stejný kus gumičky. Menší obvod znamená víc otáček.
+    cases:
+      reel-drive:
+        - Dvě cívky a gumička
+        - Udělej na každé cívce značku. Kolikrát projde kolem značka na malé cívce, než se velká jednou otočí?
+      turntable:
+        - Deska na gramofonu
+        - U řemínkového gramofonu malá řemenice motoru roztáčí velký talíř s deskou. Talíř se točí pomaleji než řemenice.
+      dryer:
+        - Prádlo v sušičce
+        - Řemen vede od motoru kolem bubnu. Buben se otáčí a prádlo se v něm překlápí.
+    sketch: Nakresli směr otáčení obou cívek.
+  turning-points:
+    title: Co se otáčí, když otevíráš okno?
+    principle: Otočíš klikou a západka zajede do rámu. Za krytem může být ukrytý díl, který mění otáčení v posun. Sleduj na obrázku oranžový hrbolek. Kdy nadzvedne tyčku nejvýš?
+    cases:
+      hanger-balance:
+        - Ramínko ve skříni
+        - Pověs na jeden konec šálu. Ramínko se kolem háčku pootočí a šála klesne.
+      well-winch:
+        - Roleta v okně
+        - Otáčí se váleček. Látka se na něj navíjí a spodní okraj rolety stoupá.
+      cam-dancer:
+        - Hrací skříňka
+        - Hrbolek na otáčivém kolečku zvedá figurku. Když přejede, figurka klesne.
+    sketch: Nakresli tyčku po další půlotáčce kolečka.
+  meshing-gears:
+    title: Kterým směrem se otočí sousední kolo?
+    principle: V ručním šlehači zapadá zub jednoho kola do mezery druhého. Když první kolo posune tři zuby, i na druhém projdou místem dotyku tři zuby. Kola se otáčejí opačně.
+    cases:
+      whisk:
+        - Šlehač na sníh
+        - Velké kolo pohání malé. Malé má méně zubů, a tak se za jednu otáčku kliky otočí několikrát.
+      clock:
+        - Hodiny
+        - V soukolí hodin může malé kolo pohánět větší. Velké kolo se pak otočí jen o část otáčky.
+      extra-wheel:
+        - Kolo navíc
+        - Vlož mezi dvě kola třetí. Směr se obrátí dvakrát, takže krajní kola se točí stejně.
+    check: Velké kolo s 16 zuby otoč doprava o půl otáčky. Nakresli obě šipky. Jakou část otáčky udělá kolo s 8 zuby?

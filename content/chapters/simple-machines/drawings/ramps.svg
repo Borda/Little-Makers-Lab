@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="cabin" stroke="#153449" stroke-width="6" stroke-linejoin="round">
+      <path d="M-45 0V-56H45V0Z" fill="#ffcd69"/>
+      <path d="M-59-55L0-99 59-55Z" fill="#ee7155"/>
+      <path d="M-30-36H-6V0H-30Z" fill="#339288"/>
+      <path d="M8-38H32V-15H8Z" fill="#deeffc"/>
+    </g>
+    <g id="cart" stroke="#153449" stroke-width="6" stroke-linejoin="round">
+      <path d="M43-22L90-58" fill="none"/>
+      <rect x="-32" y="-80" width="63" height="46" fill="#fcb951"/>
+      <path d="M0-79V-47" stroke="#fff4d8" stroke-width="10"/>
+      <path d="M-55-41H55L47-15H-47Z" fill="#2cad9f"/>
+      <circle cx="-31" cy="-10" r="13" fill="#d2e8fc"/>
+      <circle cx="31" cy="-10" r="13" fill="#d2e8fc"/>
+    </g>
+  </defs>
+  <rect x="4" y="12" width="992" height="336" rx="33" fill="#e1f4ff"/>
+  <path d="M29 301H100L315 133H466V320H29ZM519 301L834 133H967V320H519Z" fill="#a2d9a8"/>
+  <path d="M29 301H100L315 133H466M519 301L834 133H967" fill="none" stroke="#265e5b" stroke-linejoin="round" stroke-width="8"/>
+  <use xlink:href="#cabin" x="391" y="130"/>
+  <use xlink:href="#cabin" x="904" y="130"/>
+  <use xlink:href="#cart" transform="translate(204 212) rotate(-38)"/>
+  <use xlink:href="#cart" transform="translate(676 210) rotate(-28)"/>
+  <path d="M441 146V298H327M943 146V298H829" fill="none" stroke="#1770b0" stroke-width="5" stroke-dasharray="11 8"/>
+  <path d="M426 149H456M928 149H958" stroke="#1770b0" stroke-width="5"/>
+</svg>

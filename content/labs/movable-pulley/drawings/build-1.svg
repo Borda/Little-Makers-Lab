@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#286795"/></marker></defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(112 87) scale(1)"><path d="M0 0l38-24 140 5-36 24Z" fill="#f3d9ac" stroke="#775037" stroke-width="3" />
+    <path d="M38-24l140 5v76L38 53Z" fill="#aa7950" stroke="#775037" stroke-width="3" />
+    <path d="M0 0l38-24v77L0 76Z" fill="#e2b280" stroke="#775037" stroke-width="3" />
+    <path d="M6 4l35-22 128 5-27 16v66L6 65Z" fill="#e2b280" stroke="#775037" stroke-width="3" />
+    </g><g transform="translate(112 101) scale(1)"><path d="M0 0l142 5v76L0 76Z" fill="#e2b280" stroke="#775037" stroke-width="3" />
+    <path d="M142 5l36-24v76l-36 24Z" fill="#cb965e" stroke="#775037" stroke-width="3" />
+    <path d="M0 0l142 5 36-24" fill="none" stroke="#f3d9ac" stroke-width="3" />
+    </g><ellipse cx="134" cy="93" rx="5" ry="5" fill="#24384b" stroke="none" stroke-width="3"/>
+    <ellipse cx="274" cy="96" rx="5" ry="5" fill="#24384b" stroke="none" stroke-width="3"/>
+    <path d="M137 93l135 3" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M294 79h27m-8 0v19m-8 0h16" fill="none" stroke="#286795" stroke-width="2" />
+    <text x="350" y="100" fill="#24384b" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="700">1 cm</text><path d="M84 81l38 10" fill="none" stroke="#286795" stroke-width="4" />
+    <path d="M124.9 91.8L113.6 83.6L111.1 93.3Z" fill="#286795" stroke="#286795" stroke-width="1" />
+    <path d="M316 128l-34-25" fill="none" stroke="#286795" stroke-width="4" />
+    <path d="M279.6 101.2L287.1 113.0L293.0 104.9Z" fill="#286795" stroke="#286795" stroke-width="1" />
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+model: movable-pulley
+views:
+  preview: { position: [14, -48, 37], target: [0, 0, 6.6], scale: 28, size: [1440, 960] }
+  lab: { position: [14, -49, 39], target: [0, 0, 6.5], scale: 35, size: [1440, 748] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/paths.svg

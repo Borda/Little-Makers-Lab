@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#286795"/></marker></defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="73" y="24" width="252" height="174" rx="5" fill="#aa7950" stroke="#775037" stroke-width="3"/>
+    <rect x="73" y="18" width="252" height="174" rx="5" fill="#e2b280" stroke="#775037" stroke-width="3"/>
+    <path d="M172.0 155.0L172.0 138.2L219.4 135.4L207.5 123.5L239.0 88.0L222.2 88.0L219.4 40.6L207.5 52.5L172.0 21.0L172.0 37.8L124.6 40.6L136.5 52.5L105.0 88.0L121.8 88.0L124.6 135.4L136.5 123.5Z" fill="#72b5d5" stroke="#286795" stroke-width="3" />
+    <ellipse cx="172" cy="88" rx="7" ry="7" fill="#f6d173" stroke="#775037" stroke-width="2"/>
+    <rect x="205" y="145" width="86" height="13" rx="2" fill="#dc7462" stroke="#b14f3d" stroke-width="3"/>
+    <path d="M248 176h-66" fill="none" stroke="#286795" stroke-width="4" />
+    <path d="M179.0 176.0L192.0 181.0L192.0 171.0Z" fill="#286795" stroke="#286795" stroke-width="1" />
+    <path d="M172 145h34" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="259" y="132" fill="#24384b" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="700">5 cm</text>
+  </g>
+</svg>

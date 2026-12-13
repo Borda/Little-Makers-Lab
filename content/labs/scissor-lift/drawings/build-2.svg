@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#286795"/></marker></defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M124 90L270 177" fill="none" stroke="#775037" stroke-width="22" />
+    <path d="M124 90L270 177" fill="none" stroke="#d88e37" stroke-width="17" />
+    <path d="M124 177L270 90" fill="none" stroke="#236863" stroke-width="22" />
+    <path d="M124 177L270 90" fill="none" stroke="#3f9f93" stroke-width="17" />
+    <ellipse cx="197" cy="134" rx="7" ry="7" fill="#f6d173" stroke="#775037" stroke-width="2"/>
+    <ellipse cx="197" cy="134" rx="5" ry="5" fill="#24384b" stroke="none" stroke-width="3"/>
+    <g transform="translate(197 50) scale(1)"><ellipse cx="0" cy="0" rx="9" ry="5" fill="#f6d173" stroke="#775037" stroke-width="3"/>
+    <path d="M0 4v27m-5-2l5 6 5-6" fill="none" stroke="#775037" stroke-width="3" />
+    </g><path d="M219 63v47" fill="none" stroke="#286795" stroke-width="4" />
+    <path d="M219.0 113.0L224.0 100.0L214.0 100.0Z" fill="#286795" stroke="#286795" stroke-width="1" />
+    <path d="M308 112q10 40-12 69" fill="none" stroke="#286795" stroke-width="4" />
+    <path d="M294.2 183.4L306.0 176.1L298.1 170.0Z" fill="#286795" stroke="#286795" stroke-width="1" />
+  </g>
+</svg>

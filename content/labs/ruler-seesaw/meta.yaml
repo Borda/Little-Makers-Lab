@@ -1,0 +1,12 @@
+model: ruler-seesaw
+views:
+  preview: { position: [-22, -72, 39], target: [0, 0, 2.2], lens: 81, size: [1440, 880] }
+  lab: { position: [10, -78, 40], target: [0, 0, 1.65], lens: 89, size: [1440, 720] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 cm
+comparison: drawings/lever-arms.svg

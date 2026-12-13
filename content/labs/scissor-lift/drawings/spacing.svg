@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="72" viewBox="0 0 220 72">
+  <rect width="220" height="72" rx="8" fill="#eaf3f7"/>
+  <path d="M9 49h202" stroke="#aec7d7" stroke-width="1.4"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M14 48l44-23m31 23 37-30m42 30 31-37" stroke="#247b71"/>
+    <path d="M14 25l44 23m31-30 37 30m42-37 31 37" stroke="#b86022"/>
+  </g>
+  <g fill="none" stroke="#795439" stroke-width="2.7" stroke-linecap="round">
+    <path d="M10 22h52m22-7h48m31-7h41"/>
+  </g>
+  <g fill="#e5b253" stroke="#795439" stroke-width="1">
+    <circle cx="36" cy="36.5" r="3"/>
+    <circle cx="107.5" cy="33" r="3"/>
+    <circle cx="183.5" cy="29.5" r="3"/>
+  </g>
+  <path d="M14 52v4m0-2h44m0-2v4m31-4v4m0-2h37m0-2v4m42-4v4m0-2h31m0-2v4" fill="none" stroke="#2a669c" stroke-width="1.4"/>
+  <text x="36" y="69" font-family="Noto Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#275f94">13 cm</text>
+  <text x="108" y="69" font-family="Noto Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#275f94">11 cm</text>
+  <text x="184" y="69" font-family="Noto Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#275f94">9 cm</text>
+</svg>

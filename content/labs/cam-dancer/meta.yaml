@@ -1,0 +1,12 @@
+model: cam-dancer
+views:
+  preview: { position: [32, -60, 34], target: [0, 0, 13], scale: 48, size: [1440, 930] }
+  lab: { position: [30, -64, 31], target: [0, 0, 13], scale: 70, size: [1440, 625] }
+minutes: 40
+age: 9–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 7 cm
+comparison: drawings/profiles.svg

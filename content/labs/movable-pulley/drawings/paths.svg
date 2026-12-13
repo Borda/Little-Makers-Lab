@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="66" viewBox="-9 6 198 66">
+  <rect x="-9" y="6" width="198" height="66" rx="8" fill="#edf5fa"/>
+  <path d="M90 10v58" stroke="#c1d9e7" stroke-width="1.5"/>
+  <text x="15" y="24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" fill="#284459">A</text>
+  <text x="103" y="24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" fill="#284459">B</text>
+  <g fill="#e3b57d" stroke="#795439" stroke-width="1.5">
+    <circle cx="49" cy="52" r="13"/>
+    <circle cx="132" cy="52" r="13"/>
+  </g>
+  <g fill="#438976">
+    <circle cx="49" cy="52" r="3.2"/>
+    <circle cx="132" cy="52" r="3.2"/>
+  </g>
+  <path d="M49 13v34c-7-8-7 6 0 5s9-12 0-5" fill="none" stroke="#b94d38" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M123 16v36a9 9 0 0 0 18 0V13" fill="none" stroke="#b94d38" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M116 16h14m-12-2 2-4m3 4 2-4m3 4 2-4" stroke="#284459" stroke-width="1.4"/>
+  <path d="M65 36V17m-4 5 4-5 4 5m88 14V17m-4 5 4-5 4 5" fill="none" stroke="#228196" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29 53h7v7h26v-7h7v15H29Zm83 0h7v7h26v-7h7v15h-40Z" fill="#d6a06d" stroke="#795439" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

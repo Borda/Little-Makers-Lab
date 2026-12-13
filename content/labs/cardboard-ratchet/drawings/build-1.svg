@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#286795"/></marker></defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="122" cy="109" rx="77" ry="77" fill="#f1f5f7" stroke="#286795" stroke-width="2"/>
+    <ellipse cx="122" cy="109" rx="57.75" ry="57.75" fill="none" stroke="#286795" stroke-width="2"/>
+    <path d="M122 109l80.0 0.0" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M122 109l56.6 56.6" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M122 109l0.0 80.0" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M122 109l-56.6 56.6" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M122 109l-80.0 0.0" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M122 109l-56.6 -56.6" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M122 109l-0.0 -80.0" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M122 109l56.6 -56.6" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M122.0 186.0L122.0 166.8L176.4 163.4L162.8 149.8L199.0 109.0L179.8 109.0L176.4 54.6L162.8 68.2L122.0 32.0L122.0 51.2L67.6 54.6L81.2 68.2L45.0 109.0L64.2 109.0L67.6 163.4L81.2 149.8Z" fill="none" stroke="#b14f3d" stroke-width="3" />
+    <ellipse cx="122" cy="109" rx="5" ry="5" fill="#24384b" stroke="none" stroke-width="3"/>
+    <path d="M44 195v12m0-6h154m0-6v12" fill="none" stroke="#286795" stroke-width="2" />
+    <text x="275" y="65" fill="#24384b" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="700">Ø 8 cm</text><text x="275" y="112" fill="#24384b" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="700">Ø 6 cm</text><text x="275" y="159" fill="#24384b" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="700">45°</text>
+  </g>
+</svg>

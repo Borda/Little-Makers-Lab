@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#286795"/></marker></defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(112 91) scale(1)"><path d="M0 0l32-16h150L150 0Z" fill="#f3d9ac" stroke="#775037" stroke-width="3" />
+    <path d="M150 0l32-16v108l-32 16Z" fill="#aa7950" stroke="#775037" stroke-width="3" />
+    <rect x="0" y="0" width="150" height="108" rx="0" fill="#e2b280" stroke="#775037" stroke-width="3"/>
+    <rect x="9" y="8" width="132" height="92" rx="0" fill="#aa7950" stroke="#775037" stroke-width="3"/>
+    <path d="M9 8l17 10h115v74H26L9 100Z" fill="#f3d9ac" stroke="#775037" stroke-width="3" />
+    <rect x="26" y="18" width="114" height="74" rx="0" fill="#e2b280" stroke="none" stroke-width="3"/>
+    </g><g transform="translate(188 65) scale(1)"><rect x="-6" y="0" width="12" height="39" rx="3" fill="#3f9f93" stroke="#24384b" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="6" ry="3" fill="#24675f" stroke="#24384b" stroke-width="2"/>
+    </g><path d="M89 153L278 144" fill="none" stroke="#775037" stroke-width="9" />
+    <path d="M89 153L278 144" fill="none" stroke="#e6ab45" stroke-width="5" />
+    <ellipse cx="188" cy="151" rx="23" ry="31" fill="#72b5d5" stroke="#286795" stroke-width="3"/>
+    <ellipse cx="187" cy="151" rx="5" ry="5" fill="#d88e37" stroke="#775037" stroke-width="2"/>
+    <path d="M166 151l21 0" fill="none" stroke="#775037" stroke-width="9" />
+    <path d="M166 151l21 0" fill="none" stroke="#e6ab45" stroke-width="5" />
+    <rect x="282" y="105" width="14" height="46" rx="3" fill="#3f9f93" stroke="#24384b" stroke-width="3"/>
+    <path d="M45 154h34" fill="none" stroke="#286795" stroke-width="4" />
+    <path d="M82.0 154.0L69.0 149.0L69.0 159.0Z" fill="#286795" stroke="#286795" stroke-width="1" />
+    <path d="M218 126l-17 17" fill="none" stroke="#286795" stroke-width="4" />
+    <path d="M198.9 145.1L211.6 139.5L204.5 132.4Z" fill="#286795" stroke="#286795" stroke-width="1" />
+    <text x="326" y="123" fill="#24384b" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="700">5 cm</text>
+  </g>
+</svg>

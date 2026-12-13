@@ -1,0 +1,50 @@
+title: Kladkostroj s nákladem
+question: 🔮 Odhadni – Kolik provázku vytáhneš při zdvihu o 5 cm?
+materials:
+  - item: 📦 Otevřená krabička
+    detail: asi 8 × 8 × 6 cm
+  - item: 🧶 Hladký provázek
+    detail: 50 cm
+  - item: 🟨 Páska
+tools:
+  - item: 🧰 Prázdná cívka
+    detail: volně na tužce
+  - item: ✏️ Kulatá tupá tužka
+    detail: aspoň 10 cm
+  - item: 📏 Svislé pravítko
+    detail: na vysoké krabici
+steps:
+  - 🧑 Dospělý udělá dvě dírky 1 cm pod protějšími okraji. Prostrč tužku s cívkou.
+  - A · Uvaž konec uprostřed cívky. Zvedni dno o 5 cm. Změř zdvih ruky.
+  - B · Rozvaž provázek a veď ho pod cívkou. 🧑 Dospělý drží konec bez pohybu.
+  - ✅ Táhni svisle. Zvedni dno opět o 5 cm. Změř tah. Polož krabičku a zopakuj B.
+rows: [Zapojení, Tip (cm), Tah (cm)]
+variants: [A · Uzel, B · Cívka, B · Znovu]
+reason: Dva prameny pod cívkou se při zdvihu zkracují současně.
+help: Pracujte na stole. Při záseku položte náklad. Provázek držte mimo krk.
+challenges:
+  - Ukaž oba nosné prameny.
+  - Odečti tah A od tahu B. Jaký je rozdíl?
+  - Odhadni a ověř tah B při zdvihu o 3 cm.
+how: 🛠️ Postav a zavěs
+why: 💡 Pochop dráhu provázku
+test: 🧪 Porovnej tahy
+improve: 🚀 Vylepši pokus
+gap: Zdvih krabičky
+construction:
+  - [
+      "Připrav otvory pro osu",
+      "Na dvou protějších stěnách krabičky vyznač středy 1 cm pod okrajem. 🧑 Popros dospělého, ať na značkách udělá dírky pro kulatou tužku.",
+    ]
+  - [
+      "Nasaď cívku",
+      "Zasuň tupou tužku prvním otvorem, navlékni cívku uvnitř krabičky a vystrč tužku druhým otvorem. Roztoč cívku prstem a zkontroluj, že se volně točí.",
+    ]
+  - [
+      "Uvaž provázek A",
+      "Přivaž jeden konec provázku dlouhého 50 cm kolem středu cívky mezi okraji. Volný konec zvedni svisle a ověř, že uzel drží, když se provázek napne.",
+    ]
+  - [
+      "Převlékni provázek B",
+      "Polož krabičku. Rozvaž uzel a veď provázek pod cívkou mezi okraji. 🧑 Dospělý drží jeden konec nehybně. Druhý drž svisle vedle něj.",
+    ]

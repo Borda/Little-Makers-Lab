@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="428" viewBox="0 0 780 428">
+  <g stroke="#153449" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g fill="#DDE9F1" stroke="none">
+      <ellipse cx="288" cy="188" rx="83" ry="48"/>
+      <path d="M365 265H601Q659 265 659 292V368Q659 392 606 392T548 367V341Q548 333 535 333H365Z"/>
+    </g>
+    <!-- The line turns behind the cup. Dashes show the hidden part. -->
+    <path d="M198 408V178M358 178V408" stroke="#313E9C" stroke-width="9"/>
+    <path d="M201 57V178C201 235 355 235 355 178V57Z" fill="#50C4CC"/>
+    <path d="M220 94V178" stroke="#B8F4F4" stroke-width="12"/>
+    <ellipse cx="278" cy="57" rx="77" ry="45" fill="#A4F2EF"/>
+    <ellipse cx="278" cy="57" rx="68" ry="38" fill="#198794" stroke="none"/>
+    <path d="M198 178Q198 166 211 157M229 147Q240 142 254 140M267 138H289M302 140Q316 142 327 147M345 157Q358 166 358 178" stroke="#313E9C" stroke-width="7" fill="none"/>
+    <!-- A thin sock with the cuff at the peg and the toe facing the child. -->
+    <path d="M361 250H601Q647 250 647 276V353Q647 379 593 379T537 353V326Q537 317 514 317H361Z" fill="#ED596B"/>
+    <path d="M383 254V313M404 254V313" stroke="#FFF5D5" stroke-width="10" stroke-linecap="butt"/>
+    <path d="M537 345Q592 333 647 345" stroke="#B1334D" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+    <rect x="239" y="278" width="131" height="23" rx="4" fill="#CA8638"/>
+    <rect x="239" y="271" width="131" height="15" rx="4" fill="#FFD282"/>
+    <circle cx="318" cy="287" r="8" fill="#9BA9BA"/>
+    <path d="M310 273V282M317 273V278M324 273V282" stroke-width="3"/>
+  </g>
+  <g stroke="#1C62A4" stroke-width="3" fill="none">
+    <path d="M201 229V248M355 229V248M201 239H355"/>
+    <path d="M216 232L201 239L216 246M340 232L355 239L340 246"/>
+    <path d="M201 239H143L115 210"/>
+  </g>
+  <text font-family="Noto Sans, sans-serif" font-size="41" font-weight="bold" fill="#1C62A4" x="40" y="201">7 cm</text>
+</svg>

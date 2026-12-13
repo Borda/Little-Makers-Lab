@@ -1,0 +1,12 @@
+model: loading-ramp
+views:
+  preview: { position: [51, -86, 42], target: [21, 0, 3.5], scale: 50, size: [1440, 880] }
+  lab: { position: [49, -92, 32], target: [21, 0, 3.5], scale: 50, size: [1440, 605] }
+minutes: 30
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 cm
+comparison: drawings/slopes.svg

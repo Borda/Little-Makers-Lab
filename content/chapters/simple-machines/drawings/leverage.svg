@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="block">
+      <rect x="-49" width="98" height="68" rx="9" fill="#F47A49"/>
+      <path d="M-39 24V10H20" stroke="#FFBE90" stroke-width="6"/>
+      <path d="M40 23V59H-17" stroke="#D75232" stroke-width="6"/>
+      <path d="M0 18l5 11 13 2 -10 9 2 12 -10 -6 -11 6 3 -12 -10 -9 13 -2Z" fill="#FFF2CC" stroke="none"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 268H1000V332Q1000 360 972 360H28Q0 360 0 332Z" stroke="none" fill="#F6D59E"/>
+    <path d="M0 268H1000M71 294h143m-25 16h67m493 18h156m-29 -31h59M285 346h60" stroke="#D3A061" stroke-width="4"/>
+    <ellipse cx="511" cy="312" rx="148" ry="15" fill="#D9AE75" stroke="none"/>
+    <path d="M500 180L591 307H409Z" fill="#1CB3A6"/>
+    <path d="M500 222L547 291H453Z" fill="#A0F2DC" stroke="#066E69"/>
+    <rect x="64" y="168" width="872" height="44" rx="9" fill="#F0B769"/>
+    <path d="M74 177H926" stroke="#FFF0C8"/>
+    <path d="M110 191h38m-5 8h63m157 -7h32m203 5h111m-80 -8h47m116 7h30" stroke="#C38B4A" stroke-width="3"/>
+    <path d="M80 168v10M140 168v22M200 168v10M260 168v10M320 168v22M380 168v10M440 168v10M500 168v22M560 168v10M620 168v10M680 168v22M740 168v10M800 168v10M860 168v22M920 168v10"/>
+    <circle cx="500" cy="190" r="13" fill="#FFFFFF"/>
+    <path d="M493 190h14"/>
+    <use xlink:href="#block" x="320" y="100"/>
+    <use xlink:href="#block" x="320" y="32"/>
+    <use xlink:href="#block" x="860" y="100"/>
+    <path d="M320 239H860M481 228l19 11 -19 11M519 228l-19 11 19 11M500 223v29" stroke="#FFFFFF" stroke-width="12"/>
+    <path d="M320 221v34m540 -34v34M320 239H860M500 221v34M680 227v24" stroke="#1C62A4"/>
+    <path d="M339 228l-19 11 19 11M481 228l19 11 -19 11M519 228l-19 11 19 11M841 228l19 11 -19 11" stroke="#1C62A4"/>
+  </g>
+</svg>
