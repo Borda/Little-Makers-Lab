@@ -1,0 +1,13 @@
+# Centimetres. The coin and tray dimensions are illustrative.
+tray_width: 19
+tray_depth: 13
+wall: 0.65
+floor: 0.28
+rim_height: 1.15
+coin_diameter: 2.4
+coin_thickness: 0.18
+paper_width: 11
+paper_depth: 9
+paper_thickness: 0.035
+checkpoints: [5, 10, 20]
+example_tosses: [1, 0, 1, 1, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 1, 0]

@@ -1,0 +1,12 @@
+model: coin-toss
+views:
+  preview: { position: [-5, -32, 45], target: [0, 0, 0.3], scale: 39, size: [1440, 880] }
+  lab: { position: [-4, -26, 48], target: [0, 0, 0.3], scale: 39, size: [1440, 720] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: ""
+comparison: drawings/compare.svg

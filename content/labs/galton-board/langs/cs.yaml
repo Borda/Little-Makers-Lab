@@ -1,0 +1,47 @@
+title: Galtonova deska
+question: 🔮 Odhadni – Který cíl vyhraje?
+materials:
+  - item: 📦 Karton 23 × 30 cm a proužky
+  - item: 🧢 10 stejných víček
+    detail: průměr 2,8 cm
+  - item: 🟨 Lepicí páska
+tools:
+  - item: 📏 Pravítko, tužka a nůžky
+  - item: ⚽ 1 kulička
+    detail: průměr 1 cm
+  - item: 🍽️ Tác s okrajem a kniha 4 cm
+steps:
+  - 🧑 Nech ostříhat díly. Pak podle obrázku přilep 4 posunuté řady po 1, 2, 3 a 4 víčkách.
+  - 🧑 Přilep lem a 4 přepážky podle obrázku, vše vysoké 2 cm. Na tácu podlož horní okraj knihou.
+  - Tipni vítěze. Pouštěj kuličku ze značky bez strčení. Ujede-li, zastav.
+  - ✅ Očísluj cíle 1–5 a čárkuj je. Po 10, 20 a 30 zapiš vedoucí a jejich počty.
+rows: [Dojezdů celkem, Vedoucí cíle, Mají čárek]
+variants: ["10", "20", "30"]
+reason: Do středu vede víc cest než na kraj.
+help: Dohlížejte u tácu. Kuličku uložte mimo dosah malých dětí.
+challenges:
+  - Ukaž cestu k první přihrádce.
+  - Kolik dojezdů bylo mimo dva krajní cíle?
+  - Zkus 30 dojezdů se startem o 5 mm vlevo.
+how: 🛠️ Postav desku
+test: 🧪 Počítej dojezdy
+why: 💡 Pochop cesty
+improve: 🚀 Vyzkoušej další cesty
+gap: Rozteč středů
+construction:
+  - [
+      "Rozmísti středy",
+      "🧑 Dospělý vystřihne desku 23 × 30 cm. Uprostřed šířky vyznač start 3 cm odshora a první střed 6 cm odshora. Další řady i sousední středy v řadě dělí 4,5 cm.",
+    ]
+  - [
+      "Přilep víčka",
+      "Každou řadu rozšiř o jedno víčko. Střed víčka v horní řadě míří do mezery mezi dvěma pod ním. Přilep všech 10 víček o průměru 2,8 cm páskou. Nech mezery volné.",
+    ]
+  - [
+      "Postav přihrádky",
+      "🧑 Dospělý nastříhá proužky široké 2 cm. Přilep je nastojato po obvodu. Od čáry 23 cm odshora veď pod posledními čtyřmi víčky přepážky až k dolnímu lemu.",
+    ]
+  - [
+      "Nakloň desku",
+      "🧑 S dospělým polož desku na tác a pod start zasuň knihu silnou 4 cm. Očísluj cíle zleva 1 až 5. Zkontroluj víčka i lem. Pokud se něco hýbe, zastav.",
+    ]

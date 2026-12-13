@@ -1,0 +1,27 @@
+title: Prime number sieve
+question: 🔮 Predict – How many numbers up to one hundred will survive all four passes?
+materials:
+  - item: 📄 1 sheet of A4 paper
+tools:
+  - item: 📏 1 ruler
+  - item: ✏️ 1 pencil
+  - item: ✏️ 1 coloured pencil
+    alternative: pencil
+steps:
+  - At a table, draw a 10 × 10 grid of 2 cm squares on paper. Write 1 to 100 left to right, row by row. Cross out 1.
+  - For each row in the table, guess how many numbers will remain.
+  - Cross out every second number from 4. Then count in threes from 6, fives from 10 and sevens from 14. Stop when the next number would be over 100.
+  - ✅ After 2, after 3 and after 7, count the numbers left and compare with your guess.
+rows: [Passes done, My guess, Left]
+variants: ["2", "2, 3", "2, 3, 5, 7"]
+reason: A prime has two divisors, one and itself. Each crossed-out multiple has another one.
+help: Help with the grid. If the child loses their place, list the multiples and find them in order.
+challenges:
+  - Point to the only even number left.
+  - Which pass crossed out 49? Find it.
+  - Will you need another pass for 121? Why?
+how: 🛠️ Make and use the sieve
+why: 💡 Understand primes
+test: 🧪 Count after the passes
+improve: 🚀 Improve the sieve
+gap: Width of one space

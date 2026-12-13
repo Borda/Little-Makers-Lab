@@ -1,0 +1,12 @@
+model: galton-board
+views:
+  preview: { position: [29, -39, 43], target: [0, 0, 4], scale: 70, size: [1440, 880] }
+  lab: { position: [32, -40, 43], target: [0, 0, 4], scale: 79, size: [1440, 760] }
+minutes: 45
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 4.5 cm
+comparison: drawings/paths.svg

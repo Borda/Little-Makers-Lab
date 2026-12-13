@@ -1,0 +1,12 @@
+model: sharing-string
+views:
+  preview: { position: [-3, -18, 30], target: [0, 0, 0], scale: 31, size: [1440, 880] }
+  lab: { position: [-3, -18, 30], target: [0, 0, 0], scale: 31, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 18 cm / 24 cm
+comparison: drawings/measure.svg

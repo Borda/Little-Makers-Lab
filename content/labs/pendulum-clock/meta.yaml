@@ -1,0 +1,12 @@
+model: pendulum-clock
+views:
+  preview: { position: [-37, -96, 12], target: [0, 0, -7.3], scale: 54, size: [1440, 880] }
+  lab: { position: [-37, -96, 12], target: [0, 0, -7.3], scale: 67, size: [1440, 700] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/lengths.svg

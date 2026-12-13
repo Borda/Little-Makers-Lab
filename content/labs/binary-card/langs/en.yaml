@@ -1,0 +1,46 @@
+title: Binary counting card
+question: 🔮 Predict – Which numbers will you leave visible to make ten?
+materials:
+  - item: 📄 1 cardboard card
+    detail: 24 × 8 cm
+    alternative: stiff paper
+  - item: 📄 4 opaque paper scraps
+    detail: 5 × 6 cm
+tools:
+  - item: 📏 1 ruler
+  - item: ✏️ 1 pencil
+steps:
+  - At a table, divide the card into four equally wide spaces. Write 8, 4, 2, 1 from left to right.
+  - For each target, first write down which numbers you think should stay visible.
+  - Cover the other numbers with the paper scraps. Add the visible numbers and record the sum.
+  - ✅ Does the sum differ from your target? Change the covers and try again. Uncover everything before the next target.
+rows: [Target, My guess, Sum]
+variants: ["10", "7", "0"]
+reason: Each space adds its value when visible. A covered space adds zero.
+help: Prepare the scraps. If one slips, help cover the whole number again.
+challenges:
+  - Cover just the eight. How much does the sum fall?
+  - Show 5, 6 and 7 on the card in order.
+  - Write 1 for a visible space and 0 for a covered one. How do you write 9?
+how: 🛠️ Make a counting card
+why: 💡 Understand the sum
+test: 🧪 Try three sums
+improve: 🚀 Improve your counting
+gap: Width of one space
+construction:
+  - [
+      "Measure four spaces",
+      "Place the 24 × 8 cm card with a long side facing you. Mark 6, 12 and 18 cm from the left corner. Do the same on the opposite edge, again from the left.",
+    ]
+  - [
+      "Join the marks",
+      "Line up the ruler with the first pair of marks. Join them from top to bottom with a pencil. Draw two more lines the same way. Measure all four spaces. Is each 6 cm wide?",
+    ]
+  - [
+      "Write the values",
+      "Write one digit in the centre of each space. Start on the left with 8, then write 4, 2, 1. Make each digit about 4 cm tall and leave a clear margin all around it.",
+    ]
+  - [
+      "Fit the covers",
+      "🧑 An adult prepares four 5 × 6 cm paper covers. Lay one over each number with a short edge at the bottom. Can you see all the dividers? Use thicker paper if the numbers show through.",
+    ]

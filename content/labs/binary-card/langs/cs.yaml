@@ -1,0 +1,46 @@
+title: Dvojková počítací karta
+question: 🔮 Odhadni – Která čísla necháš odkrytá, aby dala dohromady deset?
+materials:
+  - item: 📄 1 kartonová karta
+    detail: 24 × 8 cm
+    alternative: pevný papír
+  - item: 📄 4 neprůsvitné papírky
+    detail: 5 × 6 cm
+tools:
+  - item: 📏 1 pravítko
+  - item: ✏️ 1 tužka
+steps:
+  - Na stole rozděl kartu na čtyři stejně široká pole. Zleva napiš 8, 4, 2, 1.
+  - U každého cíle si nejdřív zapiš tip, která čísla necháš vidět.
+  - Zakryj ostatní čísla papírky. Sečti viditelná čísla a zapiš součet.
+  - ✅ Liší se součet od cíle? Změň zakrytí a zkus to znovu. Před dalším cílem odkryj vše.
+rows: [Cíl, Můj tip, Součet]
+variants: ["10", "7", "0"]
+reason: Každé pole přidá svou hodnotu, když je vidět. Zakryté pole přidá nulu.
+help: Připravte papírky. Posunul se některý? Pomozte znovu celé číslo zakrýt.
+challenges:
+  - Zakryj jen osmičku. O kolik součet klesl?
+  - Ukaž na kartě postupně 5, 6 a 7.
+  - Zapiš viditelné pole jako 1 a zakryté jako 0. Jak zapíšeš 9?
+how: 🛠️ Vyrob počítací kartu
+why: 💡 Pochop součet
+test: 🧪 Zkus tři součty
+improve: 🚀 Vylepši počítání
+gap: Šířka pole
+construction:
+  - [
+      "Odměř čtyři pole",
+      "Kartu 24 × 8 cm polož delší stranou k sobě. Od levého rohu udělej značky u 6, 12 a 18 cm. Totéž zopakuj na protější straně, zase zleva.",
+    ]
+  - [
+      "Spoj značky",
+      "Přilož pravítko k první dvojici značek. Tužkou je spoj shora dolů. Stejně nakresli další dvě čáry. Změř všechna čtyři pole. Má každé šířku 6 cm?",
+    ]
+  - [
+      "Vepiš hodnoty",
+      "Doprostřed každého pole napiš jednu číslici. Zleva napiš postupně 8, 4, 2, 1. Číslice vysoké asi 4 cm nech ze všech stran obklopené volným místem.",
+    ]
+  - [
+      "Přilož papírky",
+      "🧑 Dospělý připraví čtyři papírky 5 × 6 cm. Polož na každé číslo jeden kratší stranou dolů. Vidíš všechny dělicí čáry? Prosvítají čísla? Pak zvol silnější papír.",
+    ]

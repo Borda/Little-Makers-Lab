@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="418" height="76" viewBox="0 0 418 76">
+  <defs>
+    <g id="shirt">
+      <path d="M0 8H72V31H60V68H12V31H0Z" stroke="#C62335" stroke-width="3"/>
+      <path d="M24 10H48L43 16H29Z" fill="#FFFFFF"/>
+    </g>
+    <path id="trousers" d="M0 8H48V68H28V30H20V68H0Z" stroke="#C62335" stroke-width="3"/>
+  </defs>
+  <g stroke-linejoin="round" fill="#153449">
+    <use xlink:href="#shirt" x="3" fill="#FAC151"/>
+    <circle cx="39" cy="40" r="12"/>
+    <use xlink:href="#shirt" x="85" fill="#FF9472"/>
+    <path d="M107 52L121 27L135 52Z"/>
+    <use xlink:href="#shirt" x="167" fill="#38CCAD"/>
+    <rect x="192" y="29" width="22" height="22"/>
+    <use xlink:href="#trousers" x="257" fill="#4689DD"/>
+    <use xlink:href="#trousers" x="315" fill="#7855BA"/>
+    <path d="M317 20H335M343 20H361M317 33H333M345 33H361M317 47H333M345 47H361M317 60H333M345 60H361" stroke="#FFFFFF" stroke-width="5"/>
+  </g>
+  <g stroke="#1C62A4" stroke-width="2">
+    <path d="M370 8H385M370 68H385M378 8V68"/>
+    <path d="M374 17L378 8L382 17M374 59L378 68L382 59" fill="none"/>
+  </g>
+  <text x="409" y="38" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#1C62A4" transform="rotate(-90 409 38)">5 cm</text>
+</svg>

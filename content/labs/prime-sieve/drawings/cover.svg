@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="243" viewBox="0 0 432 243">
+<title>Hundred square after the first sieve pass</title>
+<rect data-map="hide" x="1" y="1" width="430" height="241" rx="12" fill="#c6e1e4" stroke="#abd0d3" stroke-width="2"/>
+<rect x="68" y="18" width="297" height="210" rx="3" fill="#6e9a9f"/>
+<rect x="63" y="13" width="297" height="210" rx="3" fill="#fff3d4" stroke="#b09b7e" stroke-width="1"/>
+<path d="M 78 18v200 M78 18h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<path d="M 98 18v200 M78 38h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<path d="M 118 18v200 M78 58h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<path d="M 138 18v200 M78 78h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<path d="M 158 18v200 M78 98h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<path d="M 178 18v200 M78 118h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<path d="M 198 18v200 M78 138h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<path d="M 218 18v200 M78 158h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<path d="M 238 18v200 M78 178h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<path d="M 258 18v200 M78 198h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<path d="M 278 18v200 M78 218h200" fill="none" stroke="#9e8d77" stroke-width=".8"/>
+<text x="88" y="31.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">1</text>
+<path d="M 81.2 34.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="108" y="31.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">2</text>
+<text x="128" y="31.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">3</text>
+<text x="148" y="31.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">4</text>
+<path d="M 141.2 34.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="168" y="31.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">5</text>
+<text x="188" y="31.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">6</text>
+<path d="M 181.2 34.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="208" y="31.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">7</text>
+<text x="228" y="31.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">8</text>
+<path d="M 221.2 34.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="248" y="31.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">9</text>
+<text x="268" y="31.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">10</text>
+<path d="M 261.2 34.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="88" y="51.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">11</text>
+<text x="108" y="51.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">12</text>
+<path d="M 101.2 54.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="128" y="51.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">13</text>
+<text x="148" y="51.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">14</text>
+<path d="M 141.2 54.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="168" y="51.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">15</text>
+<text x="188" y="51.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">16</text>
+<path d="M 181.2 54.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="208" y="51.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">17</text>
+<text x="228" y="51.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">18</text>
+<path d="M 221.2 54.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="248" y="51.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">19</text>
+<text x="268" y="51.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">20</text>
+<path d="M 261.2 54.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="88" y="71.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">21</text>
+<text x="108" y="71.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">22</text>
+<path d="M 101.2 74.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="128" y="71.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">23</text>
+<text x="148" y="71.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">24</text>
+<path d="M 141.2 74.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="168" y="71.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">25</text>
+<text x="188" y="71.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">26</text>
+<path d="M 181.2 74.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="208" y="71.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">27</text>
+<text x="228" y="71.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">28</text>
+<path d="M 221.2 74.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="248" y="71.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">29</text>
+<text x="268" y="71.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">30</text>
+<path d="M 261.2 74.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="88" y="91.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">31</text>
+<text x="108" y="91.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">32</text>
+<path d="M 101.2 94.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="128" y="91.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">33</text>
+<text x="148" y="91.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">34</text>
+<path d="M 141.2 94.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="168" y="91.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">35</text>
+<text x="188" y="91.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">36</text>
+<path d="M 181.2 94.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="208" y="91.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">37</text>
+<text x="228" y="91.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">38</text>
+<path d="M 221.2 94.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="248" y="91.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">39</text>
+<text x="268" y="91.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">40</text>
+<path d="M 261.2 94.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="88" y="111.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">41</text>
+<text x="108" y="111.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">42</text>
+<path d="M 101.2 114.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="128" y="111.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">43</text>
+<text x="148" y="111.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">44</text>
+<path d="M 141.2 114.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="168" y="111.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">45</text>
+<text x="188" y="111.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">46</text>
+<path d="M 181.2 114.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="208" y="111.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">47</text>
+<text x="228" y="111.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">48</text>
+<path d="M 221.2 114.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="248" y="111.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">49</text>
+<text x="268" y="111.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">50</text>
+<path d="M 261.2 114.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="88" y="131.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">51</text>
+<text x="108" y="131.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">52</text>
+<path d="M 101.2 134.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="128" y="131.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">53</text>
+<text x="148" y="131.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">54</text>
+<path d="M 141.2 134.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="168" y="131.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">55</text>
+<text x="188" y="131.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">56</text>
+<path d="M 181.2 134.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="208" y="131.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">57</text>
+<text x="228" y="131.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">58</text>
+<path d="M 221.2 134.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="248" y="131.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">59</text>
+<text x="268" y="131.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">60</text>
+<path d="M 261.2 134.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="88" y="151.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">61</text>
+<text x="108" y="151.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">62</text>
+<path d="M 101.2 154.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="128" y="151.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">63</text>
+<text x="148" y="151.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">64</text>
+<path d="M 141.2 154.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="168" y="151.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">65</text>
+<text x="188" y="151.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">66</text>
+<path d="M 181.2 154.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="208" y="151.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">67</text>
+<text x="228" y="151.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">68</text>
+<path d="M 221.2 154.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="248" y="151.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">69</text>
+<text x="268" y="151.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">70</text>
+<path d="M 261.2 154.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="88" y="171.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">71</text>
+<text x="108" y="171.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">72</text>
+<path d="M 101.2 174.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="128" y="171.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">73</text>
+<text x="148" y="171.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">74</text>
+<path d="M 141.2 174.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="168" y="171.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">75</text>
+<text x="188" y="171.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">76</text>
+<path d="M 181.2 174.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="208" y="171.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">77</text>
+<text x="228" y="171.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">78</text>
+<path d="M 221.2 174.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="248" y="171.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">79</text>
+<text x="268" y="171.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">80</text>
+<path d="M 261.2 174.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="88" y="191.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">81</text>
+<text x="108" y="191.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">82</text>
+<path d="M 101.2 194.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="128" y="191.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">83</text>
+<text x="148" y="191.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">84</text>
+<path d="M 141.2 194.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="168" y="191.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">85</text>
+<text x="188" y="191.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">86</text>
+<path d="M 181.2 194.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="208" y="191.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">87</text>
+<text x="228" y="191.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">88</text>
+<path d="M 221.2 194.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="248" y="191.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">89</text>
+<text x="268" y="191.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">90</text>
+<path d="M 261.2 194.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="88" y="211.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">91</text>
+<text x="108" y="211.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">92</text>
+<path d="M 101.2 214.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="128" y="211.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">93</text>
+<text x="148" y="211.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">94</text>
+<path d="M 141.2 214.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="168" y="211.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">95</text>
+<text x="188" y="211.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">96</text>
+<path d="M 181.2 214.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="208" y="211.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">97</text>
+<text x="228" y="211.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">98</text>
+<path d="M 221.2 214.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="248" y="211.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">99</text>
+<text x="268" y="211.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.3" fill="#172b38">100</text>
+<path d="M 261.2 214.8 l 13.6 -13.6" stroke="#bb4a31" stroke-width="1.5" stroke-linecap="round"/>
+<text x="314" y="66" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" fill="#ad3f29">2</text>
+<text x="314" y="106" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" fill="#172b38">3</text>
+<text x="314" y="146" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" fill="#172b38">5</text>
+<text x="314" y="186" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" fill="#172b38">7</text>
+</svg>

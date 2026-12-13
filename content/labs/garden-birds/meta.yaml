@@ -1,0 +1,12 @@
+model: garden-birds
+views:
+  preview: { position: [2, -39, 19], target: [0, 0, 8.2], scale: 40, size: [1440, 880] }
+  lab: { position: [2, -39, 19], target: [0, 0, 8.2], scale: 42, size: [1440, 760] }
+minutes: 15
+age: 5–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 min
+comparison: drawings/snapshots.svg

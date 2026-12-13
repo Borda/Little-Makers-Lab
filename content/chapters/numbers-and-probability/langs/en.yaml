@@ -1,0 +1,75 @@
+title: Numbers and probability
+question: Can you tell which colour has a better chance?
+invitation: A crowd waits at a bus stop. What can you estimate at a glance and what should you count?
+lessons:
+  chance:
+    title: Which colour will you pick?
+    principle: A bag holds three yellow balls and one blue. Mix them up and pick without looking. Each ball has the same chance, but three give you yellow and one gives you blue.
+    cases:
+      names:
+        - Who goes first?
+        - Each name goes on one slip of the same size. Mix the slips and pick without looking to give everyone a fair chance.
+      die:
+        - Rolling a die
+        - A fair die has three even numbers. You are three times as likely to roll an even number as to roll a six.
+      colour-draw:
+        - Back in the bag
+        - Put the ball back and mix them up. The choice is the same again, so the chance of each colour stays the same.
+    sketch: Draw a bag with equal chances for both colours.
+  combinations:
+    title: How many outfits can you make?
+    principle: You have two shirts and two pairs of trousers. Each shirt goes with either pair of trousers. Two times two gives you four different outfits.
+    cases:
+      ice-cream:
+        - At the ice cream shop
+        - Three flavours, each in a cup or a cone. That gives you six different ways to order one scoop.
+      flag:
+        - Two-stripe flag
+        - Pick one of three colours for the top. The bottom must be different, leaving two choices. That makes six flags.
+      paper-wardrobe:
+        - A doll’s wardrobe
+        - Add a third shirt. It goes with either pair of trousers, giving the doll two more outfits straight away.
+    sketch: Draw every outfit with the blue trousers.
+  estimation:
+    title: How many strawberries are there?
+    principle: You count five strawberries on the first plate. The other two plates each look about as full. Three times five is fifteen. That’s your estimate. Now count them all. How close were you?
+    cases:
+      block-chart:
+        - Choosing a snack
+        - Add one block to a tower for each vote for apples. Can you estimate the vote for pears from the height of their tower?
+      pendulum-clock:
+        - Waiting for a swing
+        - One swing out and back takes two seconds. How long might you wait if a friend has ten more swings?
+      estimating-quantities:
+        - Groups of ten
+        - Estimate how many caps are in the cup. Then group them in tens and add the leftovers. How far off were you?
+    sketch: Draw a fourth plate to make twenty strawberries in all.
+  mean-and-median:
+    title: What can one unusual result change?
+    principle: On a walk you collect 1 to 5 pine cones in each of five baskets. The gold bar shows the middle number, the median. The blue line is the mean, the number per basket after sharing equally.
+    cases:
+      middle-value:
+        - Five jumps
+        - Put five jump distances in order. Add a metre to the longest one. Does the middle distance change, the mean, or both?
+      travelling:
+        - Getting to school
+        - The ride usually takes ten minutes. One long traffic jam raises the mean. What does the middle time tell you when you sort five days?
+      sharing:
+        - A piece for everyone
+        - Five bowls hold different numbers of apple pieces. Share them out equally and each bowl gets the mean of the original counts.
+    sketch: Draw what changes if the first basket gets five more.
+  equal-parts:
+    title: Is a half always the same size?
+    principle: Cut a pizza into eight equal slices. Four cover half. If you have a small pizza and a large one, half of the large one is bigger. Always ask what the whole is.
+    cases:
+      coin-toss:
+        - Coin in your hand
+        - Half of twenty tosses is ten. Even if both sides have equal chances, you may not get exactly ten heads.
+      dice-sums:
+        - Board game
+        - Mark the rolls that total seven. What fraction of all your rolls do they represent?
+      paper-pizza:
+        - Pizza on a plate
+        - Two quarters and four eighths of the same pizza cover the same area. The numbers of slices differ.
+    sketch: Colour half of each pizza.
+    check: Emma gets two eighths of a small pizza and Ben a quarter of a large one. Draw the slices. Do they get the same amount?

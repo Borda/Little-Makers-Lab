@@ -1,0 +1,45 @@
+title: Tajný číselník
+question: 🔮 Odhadni – Kam se posune X, když v abecedě popojdeš o 3 písmena?
+materials:
+  - item: 📄 2 listy tvrdého papíru
+    alternative: karton z krabice
+tools:
+  - item: 🥣 2 misky
+    detail: asi 18 a 12 cm
+  - item: ✂️ Nůžky se zaoblenou špičkou
+  - item: ✏️ Tužka
+steps:
+  - Obkresli obě misky. Menší kruh obkresli i doprostřed většího. 🧑 ✂️ Vystřihni oba kotouče.
+  - Slož je na sebe. Na oba obvody rovnoměrně napiš A–Z po směru hodinových ručiček. Stejná písmena zarovnej.
+  - 🔄 Vnitřní kotouč posuň, až je jeho D u vnějšího A. Dál už jím netoč.
+  - ✅ Tipni si, co vyjde z W, X a Z. Najdi je venku a zapiš znaky naproti uvnitř.
+rows: [Původní znak, Můj tip, Nový znak]
+variants: [W, X, Z]
+reason: Použij 26 znaků A–Z, bez háčků a čárek. Za Z pokračuj zase od A.
+help: Dohlédněte na stříhání a pomozte rozložit 26 znaků kolem kruhu.
+challenges:
+  - Ukaž, kde abeceda začíná znovu.
+  - Zašifruj své jméno bez diakritiky.
+  - Zkus posun o 5 znaků. Kam teď dopadne X?
+how: 🛠️ Slož číselník
+why: 💡 Pochop návrat na začátek
+test: 🧪 Vyzkoušej tři znaky
+improve: 🚀 Vylepši šifru
+gap: Posun
+construction:
+  - [
+      "Obkresli misky",
+      "Na každý list tvrdého papíru polož jednu misku dnem vzhůru. Tužkou objeď okraje. Velký kruh bude mít napříč asi 18 cm a malý asi 12 cm.",
+    ]
+  - [
+      "Připrav lůžko",
+      "Malou misku posaď doprostřed velkého kruhu. Je okraj všude stejně široký? Obkresli ji. 🧑 Pod dohledem dospělého vystřihni jen vnější obrys na každém listu.",
+    ]
+  - [
+      "Spáruj písmena",
+      "Polož menší kotouč do obrysu. 🧑 S dospělým rozmísti po obvodu 26 značek. Od horní značky piš na oba kotouče ve dvojicích A až Z po směru hodinových ručiček.",
+    ]
+  - [
+      "Nastav posun",
+      "Přidrž velký kotouč. Malým otoč doleva o tři místa, až bude jeho D u velkého A. Zkontroluj, že malý kotouč stále sedí v obrysu. Přidrž ho prstem.",
+    ]

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="400" viewBox="0 0 800 400">
+  <defs>
+    <g id="cap" stroke-linejoin="round">
+      <path d="M-36 0V28A36 20 0 0 0 36 28V0Z" fill="#E99022" stroke="#153449" stroke-width="4"/>
+      <path d="M-30 18V32M-22 24V38M-12 27V42M0 28V43M12 27V42M22 24V38M30 18V32" stroke="#9D4918" stroke-linecap="round" stroke-width="3"/>
+      <ellipse rx="36" ry="20" fill="#FAC151" stroke="#153449" stroke-width="4"/>
+      <path d="M-23 0Q-16 -12 6 -12" stroke="#FFF1BF" stroke-linecap="round" fill="none" stroke-width="4"/>
+    </g>
+    <g id="pair">
+      <use xlink:href="#cap"/>
+      <use xlink:href="#cap" y="-32"/>
+    </g>
+    <g id="five">
+      <use xlink:href="#cap"/>
+      <use xlink:href="#cap" x="88"/>
+      <use xlink:href="#cap" x="176"/>
+      <use xlink:href="#cap" x="264"/>
+      <use xlink:href="#cap" x="352"/>
+    </g>
+  </defs>
+  <ellipse cx="157" cy="298" rx="136" ry="74" fill="#D6E4ED"/>
+  <path d="M21 96V290A130 72 0 0 0 281 290V96Z" fill="#E4F6FC"/>
+  <g transform="translate(151 258)">
+    <use xlink:href="#pair" x="-39" y="-38"/>
+    <use xlink:href="#pair" x="39" y="-38"/>
+    <use xlink:href="#pair" x="-78"/>
+    <use xlink:href="#pair"/>
+    <use xlink:href="#pair" x="78"/>
+    <use xlink:href="#pair" x="-39" y="38"/>
+    <use xlink:href="#pair" x="39" y="38"/>
+  </g>
+  <path d="M21 96V290A130 72 0 0 0 281 290V96" fill="#83C9EE" fill-opacity="0.13" stroke="#153449" stroke-width="6"/>
+  <ellipse cx="151" cy="96" rx="130" ry="72" stroke="#153449" stroke-width="6" fill="#EFFBFE"/>
+  <ellipse cx="151" cy="96" rx="121" ry="64" stroke="#529AC5" stroke-width="3" fill="none"/>
+  <path d="M47 164V293M59 177V224M253 164V282" fill="none" stroke="white" stroke-width="8" stroke-linecap="round" opacity="0.86"/>
+  <path d="M312 90Q395 41 479 123M445 125L479 123L476 89" fill="none" stroke="#1C62A4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="323" y="153" width="456" height="191" rx="40" fill="#E5F8F3" stroke="#066E69" stroke-width="5" stroke-dasharray="11 7"/>
+  <use xlink:href="#five" x="375" y="192"/>
+  <use xlink:href="#five" x="375" y="276"/>
+</svg>

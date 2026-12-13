@@ -1,0 +1,12 @@
+model: bead-abacus
+views:
+  preview: { position: [21, -32, 54], target: [0, 0, 0], scale: 50, size: [1440, 880] }
+  lab: { position: [24, -39, 51], target: [0, 0, 0], scale: 52, size: [1440, 760] }
+minutes: 25
+age: 6–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/exchange.svg

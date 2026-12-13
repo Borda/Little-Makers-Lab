@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <!-- Both plots use the same scale of 20 drawing units per pine cone. -->
+    <g id="first-four" stroke="#153449" stroke-width="4" stroke-linejoin="round">
+      <rect x="45" y="258" width="47" height="20" fill="#a2dccc"/>
+      <rect x="123" y="238" width="47" height="40" fill="#a2dccc"/>
+      <rect x="201" y="218" width="47" height="60" fill="#ffcc5e"/>
+      <rect x="279" y="198" width="47" height="80" fill="#a2dccc"/>
+    </g>
+    <g id="counts" fill="#153449" font-size="27">
+      <text font-family="Noto Sans, sans-serif" font-weight="bold" x="68.5" y="315" text-anchor="middle">1</text>
+      <text font-family="Noto Sans, sans-serif" font-weight="bold" x="146.5" y="315" text-anchor="middle">2</text>
+      <text font-family="Noto Sans, sans-serif" font-weight="bold" x="224.5" y="315" text-anchor="middle">3</text>
+      <text font-family="Noto Sans, sans-serif" font-weight="bold" x="302.5" y="315" text-anchor="middle">4</text>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#e5f4fc"/>
+  <rect x="22" y="22" width="426" height="316" rx="18" fill="#fff"/>
+  <rect x="552" y="22" width="426" height="316" rx="18" fill="#fff"/>
+  <use xlink:href="#first-four"/>
+  <use xlink:href="#first-four" x="530"/>
+  <g stroke="#153449" stroke-width="4" stroke-linejoin="round">
+    <rect x="357" y="178" width="47" height="100" fill="#a2dccc"/>
+    <rect x="887" y="78" width="47" height="200" fill="#a2dccc"/>
+    <path d="M887 178V78h47v100Z" fill="#62c2ac"/>
+    <path d="M35 278h399m131 0h399" fill="none"/>
+  </g>
+  <path d="M35 218h399m131-20h399" fill="none" stroke="#176fb3" stroke-width="6" stroke-dasharray="14 8"/>
+  <path d="M468 168h63m-19-17 19 17-19 17" fill="none" stroke="#2073a4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <use xlink:href="#counts"/>
+  <use xlink:href="#counts" x="530"/>
+  <g fill="#153449" font-size="27">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="380.5" y="315" text-anchor="middle">5</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="910.5" y="315" text-anchor="middle">10</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="910.5" y="62" text-anchor="middle">+5</text>
+  </g>
+</svg>

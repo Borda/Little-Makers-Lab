@@ -1,0 +1,12 @@
+model: paper-wardrobe
+views:
+  preview: { position: [1, -24, 53], target: [0, 0, 0], scale: 26.5, size: [1440, 880] }
+  lab: { position: [0, -26, 52], target: [0, 0, 0], scale: 28, size: [1440, 780] }
+minutes: 25
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 × 15 cm
+comparison: drawings/clothes.svg

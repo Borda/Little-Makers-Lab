@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="114" viewBox="0 0 500 114">
+  <!-- One card out for the tally, then back among the same four. -->
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round" fill="#FFFFFF">
+    <g transform="translate(15 5) rotate(-4 23 23)">
+      <rect width="46" height="46" rx="2"/>
+      <circle cx="23" cy="23" r="15" fill="#1555C4" stroke="none"/>
+    </g>
+    <path d="M75 5h46v46H75zM15 62h46v46H15zM75 62h46v46H75z"/>
+    <path d="M370 5h46v46H370zM430 5h46v46H430zM370 62h46v46H370zM430 62h46v46H430z"/>
+    <g fill="#1555C4" stroke="none">
+      <circle cx="98" cy="85" r="15"/>
+      <circle cx="393" cy="28" r="15"/>
+      <circle cx="453" cy="85" r="15"/>
+    </g>
+    <path d="M98 11l18 31H80zM38 68l18 31H20zM453 11l18 31h-36zM393 68l18 31h-36z" fill="#D52D29" stroke="none"/>
+    <path d="M218 16h60v60h-60z"/>
+    <circle cx="248" cy="46" r="19" fill="#1555C4" stroke="none"/>
+    <path d="M248 88l-3 19" stroke="#1555C4" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g stroke="#066E69" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M140 57Q170 18 201 37m-21 7 21-7-8-19M296 57Q326 93 354 59m-20 1 20-1-2 20"/>
+  </g>
+</svg>

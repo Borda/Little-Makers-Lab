@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 163" role="img">
+  <title>Three columns start at the same line and hold four, three and two cubes</title>
+  <defs>
+    <g id="unit">
+      <rect width="29" height="29" rx="1" fill="#f2bf75" stroke="#794c28" stroke-width="2"/>
+      <path d="M5 10c6-4 9 2 14 1s5-3 6-2M5 21c7-4 16 2 20-2" fill="none" stroke="#976238" stroke-opacity=".55" stroke-width="1.25" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="498" height="161" rx="12" fill="#edf4f5"/>
+  <path d="M31 38h438M31 67h438M31 96h438" fill="none" stroke="#709bab" stroke-width="2" stroke-dasharray="5 8"/>
+  <use x="90" y="96" xlink:href="#unit"/>
+  <use x="90" y="67" xlink:href="#unit"/>
+  <use x="90" y="38" xlink:href="#unit"/>
+  <use x="90" y="9" xlink:href="#unit"/>
+  <use x="235.5" y="96" xlink:href="#unit"/>
+  <use x="235.5" y="67" xlink:href="#unit"/>
+  <use x="235.5" y="38" xlink:href="#unit"/>
+  <use x="381" y="96" xlink:href="#unit"/>
+  <use x="381" y="67" xlink:href="#unit"/>
+  <path d="M30 125h440" stroke="#18384a" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#fff2cd" stroke="#849797" stroke-width="1.2">
+    <rect x="80.5" y="129" width="48" height="30" rx="4"/>
+    <rect x="226" y="129" width="48" height="30" rx="4"/>
+    <rect x="371.5" y="129" width="48" height="30" rx="4"/>
+  </g>
+  <text x="104.5" y="155" text-anchor="middle" fill="#18384a" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">1</text>
+  <text x="250" y="155" text-anchor="middle" fill="#18384a" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">2</text>
+  <text x="395.5" y="155" text-anchor="middle" fill="#18384a" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">3</text>
+</svg>

@@ -1,0 +1,34 @@
+# 🕒 Timing a pendulum
+
+Ages 7–12 with an adult. Allow an estimated 20 minutes indoors. The [plumb line](../plumb-line/README.md) shows the vertical once the clay stops moving. Here the child uses a repeating motion to measure time. How long do ten full swings take when the string gets shorter?
+
+## 🧪 Family trial
+
+Use a sturdy table with clear space below the edge. An adult holds a dry chopping board with 5 cm projecting and times each run. Keep the cord away from necks and store the clay and string out of reach of babies and toddlers. See the [CPSC guidance on small parts and cords](https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_281.pdf#page=2).
+
+1. Tie an end knot in 40 cm of thin, light, non-stretch string. Press a 3 cm ball of soft modelling clay around the knot. Tape the string across the top of the board right at the projecting edge. Measure down from this pivot to the centre of the clay. Predict all three times in seconds.
+2. With a 30 cm drop, move the ball 3 cm left from rest, parallel to the table edge. Move the ruler clear. Release without pushing and start the watch together. Count zero at release and one on the first return to the left. Stop on the tenth left turn, even if the arc has narrowed.
+3. Record the time. Reattach the same string with fresh tape at 20 cm and then 10 cm. Move the ball 2 cm and 1 cm left respectively. Keep the ball, angle, timer and counting rule unchanged. Compare the times with the guesses. For the extension, predict half the measured time and check it over five returns at the same length.
+4. Stop if anything slips, touches a surface or starts circling. Check the knot, tape, board and clear space before repeating a run. If the motion fades before ten returns, leave the time blank. Do not push the ball to keep it moving.
+
+[OpenStax, The Simple Pendulum](https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum) explains the restoring component of gravity and the dependence of the period on length. The offsets here are one tenth of the length to keep the starting angle near 5.7°. Timing ten returns follows the [Narika classroom activity](https://global.narika.jp/wp-content/uploads/23_Isochronism-of-Simple-Pendulum.pdf#page=7). This version substitutes soft clay and a taped pivot for laboratory equipment.
+
+**Budget estimate.** Allow CZK 0–30 for the string, tape and clay used. Reuse a table, board, ruler and pencil. Borrow a stopwatch or read elapsed seconds on an ordinary clock, allowing for coarser timing. No purchases or price survey recorded.
+
+## 📐 Geometry
+
+The [Blender model](scripts/pendulum_clock.py) uses [centimetres](dimensions.yaml). The 23 × 30 cm board is 1.6 cm thick. The string runs over the top lip under a strip of tape. The model reserves 3 cm of string for the knot and shows the 20 cm trial at rest.
+
+`make model pendulum-clock` checked support contact, 5 cm overhang, tape placement, string reach, knot centring and clearance at rest and at both ends of each arc. The measured clearance is from the back of the clay to the vertical plane of the table edge.
+
+| Pivot to centre (cm) | Horizontal offset each way (cm) | Table clearance (cm) |
+| -------------------: | ------------------------------: | -------------------: |
+|                   30 |                               3 |                 3.58 |
+|                   20 |                               2 |                 3.58 |
+|                   10 |                               1 |                 3.58 |
+
+The static checks assume a fixed pivot and a centred knot. Tape grip, clay retention, friction at the edge, visibility of the last turn and timing accuracy need a family trial. No motion simulation, physical build or child trial is recorded.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Timing a pendulum* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -1,0 +1,12 @@
+model: estimating-quantities
+views:
+  preview: { position: [9, -64, 39], target: [0, 0, 2.8], lens: 75, size: [1440, 880] }
+  lab: { position: [3, -64, 43], target: [0, 0, 2.6], lens: 79, size: [1440, 760] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 + 5 = 10
+comparison: drawings/tens.svg

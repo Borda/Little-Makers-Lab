@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="140" viewBox="0 0 480 140">
+  <!-- Common scale of 2.8 units per centimetre. Each string starts at the same angle. -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M39 7H121M199 7H281M359 7H441" stroke="#153449" stroke-width="12"/>
+    <path d="M39 7H121M199 7H281M359 7H441" stroke="#F0B976" stroke-width="6"/>
+    <path d="M80 9V93M240 9V65M400 9V37" stroke="#1C62A4" stroke-width="2" stroke-dasharray="4 5"/>
+    <path d="M80 9L71.6 92.58M240 9L234.4 64.72M400 9L397.2 36.86" stroke="#153449" stroke-width="4"/>
+    <g fill="#EF593A" stroke="#153449" stroke-width="2.5">
+      <circle cx="71.6" cy="92.58" r="7"/>
+      <circle cx="234.4" cy="64.72" r="7"/>
+      <circle cx="397.2" cy="36.86" r="7"/>
+    </g>
+  </g>
+  <g fill="#1C62A4">
+    <text text-anchor="middle" x="80" y="134" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">30 cm</text>
+    <text text-anchor="middle" x="240" y="134" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">20 cm</text>
+    <text text-anchor="middle" x="400" y="134" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">10 cm</text>
+  </g>
+</svg>

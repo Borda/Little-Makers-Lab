@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="100" viewBox="0 0 500 100">
+  <defs>
+    <g id="cap">
+      <circle r="15" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+      <path d="M-9 -3Q-6 -10 3 -9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="five">
+      <use xlink:href="#cap"/>
+      <use xlink:href="#cap" x="39"/>
+      <use xlink:href="#cap" x="78"/>
+      <use xlink:href="#cap" x="117"/>
+      <use xlink:href="#cap" x="156"/>
+    </g>
+  </defs>
+  <rect x="4" y="4" width="212" height="92" rx="19" fill="#E5F8F3" stroke="#066E69" stroke-width="4" stroke-dasharray="10 5"/>
+  <use xlink:href="#five" x="32" y="30"/>
+  <use xlink:href="#five" x="32" y="70"/>
+  <g fill="#1C62A4" text-anchor="start">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40" x="232" y="64">+</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40" x="398" y="64">= 13</text>
+  </g>
+  <use xlink:href="#cap" x="292" y="50"/>
+  <use xlink:href="#cap" x="331" y="50"/>
+  <use xlink:href="#cap" x="370" y="50"/>
+</svg>

@@ -1,0 +1,27 @@
+title: Síto na prvočísla
+question: 🔮 Odhadni – Kolik čísel do sta přežije všechny čtyři průchody sítem?
+materials:
+  - item: 📄 1 list papíru A4
+tools:
+  - item: 📏 1 pravítko
+  - item: ✏️ 1 tužka
+  - item: ✏️ 1 pastelka
+    alternative: tužka
+steps:
+  - U stolu narýsuj na papír 10 × 10 polí po 2 cm. Piš 1 až 100 zleva po řádcích. Škrtni 1.
+  - Tipni si pro každý řádek tabulky, kolik čísel zůstane.
+  - Škrtej po dvou od 4. Pak po třech od 6, po pěti od 10 a po sedmi od 14. Zastav, když by další číslo bylo nad 100.
+  - ✅ Po 2, po 3 a po 7 spočítej zbývající čísla a porovnej počet s tipem.
+rows: [Hotové průchody, Můj tip, Zbývá]
+variants: ["2", "2, 3", "2, 3, 5, 7"]
+reason: Prvočíslo má dva dělitele, jedničku a sebe. Každý vyškrtnutý násobek má ještě jiného.
+help: Pomozte s mřížkou. Při ztrátě místa napište násobky vedle a postupně je najděte.
+challenges:
+  - Ukaž jediné sudé číslo, které zůstalo.
+  - Který průchod nově škrtl 49? Najdi ho.
+  - Potřebuješ další průchod pro 121? Proč?
+how: 🛠️ Připrav a použij síto
+why: 💡 Pochop prvočísla
+test: 🧪 Počítej po průchodech
+improve: 🚀 Vylepši síto
+gap: Strana pole

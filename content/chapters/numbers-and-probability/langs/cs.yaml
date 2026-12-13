@@ -1,0 +1,75 @@
+title: Čísla a pravděpodobnost
+question: Dá se předem poznat, která barva má větší šanci?
+invitation: Na zastávce čeká dav. Co dokážeš odhadnout pohledem a co bude lepší spočítat?
+lessons:
+  chance:
+    title: Kterou barvu asi vytáhneš?
+    principle: V sáčku jsou tři žluté míčky a jeden modrý. Po zamíchání má při losování naslepo každý stejnou šanci. Pro žlutou máš ale tři možnosti a pro modrou jedinou.
+    cases:
+      names:
+        - Kdo začne hru?
+        - Každý má jeden lístek se jménem. Lístky jsou stejně velké. Zamíchej je a losuj naslepo. Každý má stejnou šanci.
+      die:
+        - Hod kostkou
+        - Na běžné hrací kostce jsou tři sudá čísla. Sudé číslo má tedy třikrát větší šanci padnout než samotná šestka.
+      colour-draw:
+        - Míček zpátky v sáčku
+        - Když míček vrátíš a všechny promícháš, je v sáčku zase stejný výběr. Šance každé barvy se nezmění.
+    sketch: Nakresli sáček, kde mají barvy stejnou šanci.
+  combinations:
+    title: Kolikrát se můžeš převléct?
+    principle: Vybíráš si oblečení. Máš dvě trička a dvoje kalhoty. Ke každému tričku se hodí jedny i druhé kalhoty. Dvakrát dvě jsou čtyři různé kombinace.
+    cases:
+      ice-cream:
+        - U zmrzliny
+        - Tři příchutě a ke každé kelímek nebo kornout. Jeden kopeček si tak můžeš objednat šesti způsoby.
+      flag:
+        - Vlajka se dvěma pruhy
+        - Nahoru vybereš jednu ze tří barev. Dolů patří jiná, takže zbývají dvě možnosti. Vznikne šest vlajek.
+      paper-wardrobe:
+        - Šatník pro panáčka
+        - Přidáš třetí tričko. Hodí se k oběma kalhotám, takže panáček má hned o dvě převlečení víc.
+    sketch: Nakresli všechny dvojice s modrými kalhotami.
+  estimation:
+    title: Kolik jahod je na stole?
+    principle: Na prvním talíři napočítáš pět jahod. Na dalších dvou je jich asi stejně. Třikrát pět je patnáct. To je tvůj odhad. Teď spočítej všechny jahody. Jak blízko byl tvůj tip?
+    cases:
+      block-chart:
+        - Ovoce ke svačině
+        - Za každý hlas pro jablko přidej do věže jednu kostku. Kolik hlasů by podle výšky mohly mít hrušky?
+      pendulum-clock:
+        - Čekání na houpačku
+        - Jedno zhoupnutí tam a zpět trvá dvě sekundy. Jak dlouho asi počkáš, když má kamarád ještě deset zhoupnutí?
+      estimating-quantities:
+        - Po desítkách
+        - Odhadni počet víček v kelímku. Pak je vyskládej po deseti a přičti zbytek. O kolik se tvůj tip lišil?
+    sketch: Dokresli čtvrtý talíř tak, aby jahod bylo dvacet.
+  mean-and-median:
+    title: Co změní jeden výjimečný výsledek?
+    principle: Na výletě nasbíráte do pěti košíků 1 až 5 šišek. Zlatý sloupec ukazuje prostřední počet neboli medián. Modrá čára je průměr, tedy počet šišek na košík po rovném rozdělení.
+    cases:
+      middle-value:
+        - Pět skoků
+        - Seřaď délky pěti skoků. Pak přičti metr k nejdelšímu. Změní se prostřední délka, průměr, nebo obojí?
+      travelling:
+        - Cesta do školy
+        - Jízda obvykle trvá deset minut. Jedna dlouhá zácpa zvedne průměr. Když seřadíš časy z pěti dní, co ti řekne prostřední?
+      sharing:
+        - Dílek pro každého
+        - Máte pět misek s různým počtem kousků jablka. Když kousky rozdělíte rovnoměrně, na jednu misku vyjde průměr původních počtů.
+    sketch: Nakresli, co se změní, když k jedné šišce přidáš pět.
+  equal-parts:
+    title: Je půlka vždycky stejně velká?
+    principle: Rozdělíš pizzu na osm stejných dílků. Čtyři z nich zaberou polovinu. Když máš malou a velkou pizzu, polovina té velké je větší. Nejdřív si vždycky ujasni, co je celek.
+    cases:
+      coin-toss:
+        - Mince v dlani
+        - Polovina z dvaceti hodů je deset. I když má mince dvě stejně pravděpodobné strany, líc nemusí padnout přesně desetkrát.
+      dice-sums:
+        - Desková hra
+        - Ze všech hodů si označ ty se součtem sedm. Jakou část všech tvých hodů zabírají?
+      paper-pizza:
+        - Pizza na talíři
+        - Dvě čtvrtiny a čtyři osminy téže pizzy pokryjí stejnou část talíře. Počet kousků se liší.
+    sketch: Vybarvi polovinu každé pizzy.
+    check: Ema dostala dvě osminy malé pizzy a Kuba čtvrtinu velké. Nakresli oba díly. Dostali stejně velkou svačinu?

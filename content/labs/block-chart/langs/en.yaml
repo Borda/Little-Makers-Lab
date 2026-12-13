@@ -1,0 +1,28 @@
+title: Graph built from blocks
+question: 🔮 Predict – Which fruit will win?
+materials:
+  - item: 📄 12 paper slips
+    alternative: scraps of used paper
+tools:
+  - item: 🧱 9 matching lightweight cubes
+    detail: about 3 cm along each edge
+    alternative: foam cubes
+  - item: ✏️ Pencil
+steps:
+  - Mark three slips 1 (apple), 2 (pear) and 3 (grapes). Put them side by side on a level table.
+  - 🧑 Let nine people write one number each on a slip. Fewer people? Make up nine votes.
+  - Read slips one at a time. For each vote, stack a cube behind its number, starting on the table.
+  - ✅ After 3, 6 and 9 votes, write all leading numbers and their cube count. Was your prediction right?
+rows: [Total votes, Leader, Votes for leader]
+variants: ["3", "6", "9"]
+reason: A taller tower has more votes. An empty spot means zero.
+help: Help with the slips. If a tower wobbles, compare flat rows from the same starting line.
+challenges:
+  - Point to the fruit with the fewest cubes.
+  - How many more cubes are in the tallest tower than in the shortest?
+  - Shuffle the same votes and try again. Who leads after 3 and 9 votes?
+how: 🛠️ Build the graph
+why: 💡 Read the graph
+test: 🧪 See who leads
+improve: 🚀 Try more questions
+gap: 1 vote = 1 cube

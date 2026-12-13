@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="shirt">
+      <path d="M-23 0Q0 11 23 0L48 9L75 43L49 64L40 52V115H-40V52L-49 64L-75 43L-48 9Z"/>
+      <path d="M-23 1Q0 40 23 1M-39 103H39M-67 34L-42 54M67 34L42 54" fill="none" stroke-width="4"/>
+    </g>
+    <g id="sunny">
+      <use xlink:href="#shirt" fill="#FFD15C"/>
+      <path d="M4 35H29V56L17 63L4 56Z" fill="#FFF1D8" stroke-width="3.5"/>
+    </g>
+    <g id="striped">
+      <use xlink:href="#shirt" fill="#E75846"/>
+      <path d="M-37 47H37M-37 70H37" stroke="#FFFAEF" stroke-width="11"/>
+    </g>
+    <g id="trousers">
+      <path d="M-39 0H39L50 139H11L0 55L-11 139H-50Z"/>
+      <path d="M-39 16H39M-22 16Q-24 34 -41 37M22 16Q24 34 41 37M0 16V41M-48 126H-13M48 126H13" stroke-width="4"/>
+      <circle cy="8" r="3" fill="#FFFAEF" stroke="none"/>
+    </g>
+    <g id="denim">
+      <use xlink:href="#trousers" fill="#5198E4"/>
+      <path d="M-30 47L-34 108M24 49L28 91" stroke="#ABD6F7" stroke-width="5"/>
+    </g>
+    <g id="green">
+      <use xlink:href="#trousers" fill="#81CC88"/>
+      <path d="M-41 56H-16V83H-43ZM41 56H16V83H43Z" fill="#B4EF9E" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E0F5EF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g transform="translate(101 42)">
+      <use xlink:href="#sunny"/>
+      <use xlink:href="#striped" x="153"/>
+      <use xlink:href="#denim" y="135"/>
+      <use xlink:href="#green" x="153" y="135"/>
+    </g>
+    <path d="M348 180H422L401 160M422 180L401 200" stroke="#066E69" stroke-width="11"/>
+    <rect x="453" y="21" width="522" height="318" rx="22" fill="#FFFAEF" stroke="none"/>
+    <g transform="translate(526 54) scale(.8)">
+      <use xlink:href="#denim" y="126"/>
+      <use xlink:href="#sunny"/>
+      <use xlink:href="#green" x="158" y="126"/>
+      <use xlink:href="#sunny" x="158"/>
+      <use xlink:href="#denim" x="316" y="126"/>
+      <use xlink:href="#striped" x="316"/>
+      <use xlink:href="#green" x="474" y="126"/>
+      <use xlink:href="#striped" x="474"/>
+    </g>
+  </g>
+</svg>

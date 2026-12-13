@@ -1,0 +1,12 @@
+# Centimetres. Dice, tray and tally page in the example setup.
+tray_width: 20
+tray_depth: 14
+wall: 0.55
+floor: 0.30
+rim_height: 1.10
+die_edge: 2
+record_width: 11
+record_depth: 14
+paper_thickness: 0.04
+# Visible top-face pairs for the comparison, plus one individual roll.
+faces: [[3, 5], [5, 3], [2, 4]]

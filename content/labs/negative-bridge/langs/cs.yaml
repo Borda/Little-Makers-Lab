@@ -1,0 +1,28 @@
+title: Teploměr pod nulou
+question: 🔮 Odhadni – Co ukáže teploměr po poklesu o 5 °C z +3 °C?
+materials:
+  - item: 📄 1 list papíru A5
+    alternative: přeložený list A4
+  - item: 📄 1 papírek na ukazatel
+    detail: 2 × 1 cm
+tools:
+  - item: 📏 1 pravítko
+  - item: ✏️ 1 tužka
+steps:
+  - U stolu narýsuj stupnici po 1 cm. Nad 0 piš +1 až +5, pod 0 piš −1 až −5.
+  - Nakresli na papírek šipku a přilož ji k rysce +3 °C.
+  - U každého poklesu tipni výsledek. Posouvej šipku dolů a počítej mezery mezi ryskami.
+  - ✅ Zapiš teplotu i s případným minusem a porovnej ji s tipem. Vrať šipku na +3 °C.
+rows: [Pokles (°C), Tip (°C), Výsledek (°C)]
+variants: ["2", "3", "5"]
+reason: Pod nulou píšeme minus. Jedna mezera dolů z 0 °C vede na −1 °C.
+help: Pomozte se znaménky. Posunula se značka? Začněte znovu u +3 °C.
+challenges:
+  - Polož prst na nulu. Ukaž, kudy je větší zima.
+  - Zkus od +3 °C dojít dolů na −3 °C. Kolik je to mezer?
+  - Z −2 °C se oteplí o 4 °C. Tipni výsledek a ověř ho.
+how: 🛠️ Sestav teploměr
+why: 💡 Pochop minus
+test: 🧪 Zkus tři poklesy
+improve: 🚀 Vylepši teploměr
+gap: Mezera mezi ryskami

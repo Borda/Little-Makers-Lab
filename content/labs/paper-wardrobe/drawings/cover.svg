@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="620" height="336" viewBox="0 0 620 336">
+  <defs>
+    <g id="shirt">
+      <path d="M-60-50H60V-12H40V50H-40V-12H-60Z" stroke="#153449" stroke-width="4"/>
+      <path d="M-20-48H20L12-38H-12Z" fill="#FFF9E8" stroke="#153449" stroke-width="3"/>
+    </g>
+    <path id="trousers" d="M-40-50H40V50H6V-13H-6V50H-40Z" stroke="#153449" stroke-width="4"/>
+  </defs>
+  <rect data-map="hide" x="3" y="3" width="614" height="330" rx="22" fill="#C5E7ED"/>
+  <g stroke-linejoin="round" fill="#153449">
+    <g transform="translate(310 168)">
+      <rect x="-53" y="-143" width="120" height="300" fill="#85B8C5"/>
+      <rect x="-60" y="-150" width="120" height="300" fill="#FFF9E8" stroke="#153449" stroke-width="4"/>
+      <circle cy="-100" r="43" fill="#683626"/>
+      <g fill="#FFBA85" stroke="#693625" stroke-width="2">
+        <circle cx="-39" cy="-91" r="8"/>
+        <circle cx="39" cy="-91" r="8"/>
+        <circle cy="-92" r="40"/>
+      </g>
+      <g fill="#683626">
+        <circle cx="-28" cy="-116" r="15"/>
+        <circle cx="-10" cy="-121" r="15"/>
+        <circle cx="8" cy="-122" r="15"/>
+        <circle cx="26" cy="-117" r="15"/>
+      </g>
+      <circle cx="-15" cy="-95" r="4"/>
+      <circle cx="15" cy="-95" r="4"/>
+      <circle cx="-25" cy="-85" r="6" fill="#F36F5C"/>
+      <circle cx="25" cy="-85" r="6" fill="#F36F5C"/>
+      <path d="M-15-82H15Q0-58-15-82Z"/>
+      <use xlink:href="#shirt" fill="#FAC151"/>
+      <circle cy="4" r="21"/>
+      <use xlink:href="#trousers" y="100" fill="#4689DD"/>
+    </g>
+    <g transform="translate(128 92) rotate(-9)">
+      <use xlink:href="#shirt" fill="#FF7859"/>
+      <path d="M-24 23L0-19L24 23Z"/>
+    </g>
+    <g transform="translate(128 241) rotate(6)">
+      <use xlink:href="#shirt" fill="#38CCAD"/>
+      <rect x="-19" y="-15" width="38" height="38"/>
+    </g>
+    <g transform="translate(489 168) rotate(9)">
+      <use xlink:href="#trousers" fill="#7855BA"/>
+      <path d="M-38-30H-6M6-30H38M-38-8H-8M8-8H38M-38 14H-8M8 14H38M-38 37H-8M8 37H38" stroke="#FFF9E8" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

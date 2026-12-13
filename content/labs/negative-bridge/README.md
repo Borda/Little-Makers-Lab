@@ -1,0 +1,32 @@
+# 🌡️ Below zero
+
+What will the scale show after a drop of five degrees from +3 °C? The [homemade thermos](../homemade-thermos/README.md) compares temperatures measured in water. Here a paper model isolates the calculation, with one degree shown by each gap. Allow 15 minutes for ages 6–12, both estimates.
+
+## 🧪 Family trial
+
+On a dry indoor table, draw a vertical scale on a landscape A5 sheet or a folded A4 sheet. Mark zero halfway up the paper. Add five ticks above and five below, each 1 cm apart. Label the upper marks +1 through +5 and the lower marks −1 through −5. Draw a left-facing arrow on a 2 × 1 cm scrap. The scale represents degrees Celsius.
+
+Place the arrow next to +3 °C each time. Predict the final reading before sliding the arrow down by two, three and five gaps. Count each gap crossed, starting with the first move. Record the end reading with its sign and compare it with the prediction. If the marker slips, restart the trial at +3 °C and retrace the same drop.
+
+| Temperature drop (°C) | Expected reading (°C) |
+| --------------------- | --------------------: |
+| 2                     |                    +1 |
+| 3                     |                     0 |
+| 5                     |                    −2 |
+
+Crossing zero uses the same sized step as any other pair of adjacent marks. From +3 °C a drop of 5 °C reaches 0 °C after three spaces and continues two spaces farther to −2 °C. The separate drawing starts at zero and shows a three-degree drop. The paper thermometer models the order of numbers and does not measure the room.
+
+## 📐 Geometry
+
+The [model](scripts/negative_bridge.py) checks 11 ticks at 1 cm spacing on a 21 × 14.8 cm sheet. The arrow slip fits at every mark, sits flat, and stays 0.16 cm clear of the tick ends. Its closest edge stays 1.90 cm away from the paper edge. The static scene shows the +3 °C starting position. A family print check and child trial are pending.
+
+## 📚 Supplies and sources
+
+Estimated extra cost is CZK 0 with used paper, a household ruler and a child-appropriate pencil. The coloured marks in the illustration serve as a visual cue. Ordinary pencil marks with signs also work.
+
+- [OpenStax Prealgebra, Introduction to Integers](https://openstax.org/books/prealgebra/pages/3-1-introduction-to-integers) uses both a thermometer and a number line with equal intervals. This activity moves a paper pointer through three drops from the same start.
+- [Health Canada, Arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html) recommends age-appropriate craft materials and close supervision.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Below zero* with Czech and English instructions, printable illustrations and a 3D assembly model.

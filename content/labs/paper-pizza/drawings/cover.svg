@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450">
+  <rect data-map="hide" width="900" height="450" rx="24" fill="#284962"/>
+  <g transform="translate(255 230) rotate(-8) scale(1 .82)">
+    <circle cx="7" cy="14" r="182" fill="#173147"/>
+    <circle r="181" fill="#fff5df" stroke="#dac8a3" stroke-width="5"/>
+    <path d="M-180 0H180M0-180V180" fill="none" stroke="#a5947b" stroke-width="3"/>
+    <g stroke="#a96732" stroke-width="2.8" stroke-linejoin="round">
+      <path d="M0 0H180A180 180 0 0 1 127.28 127.28Z" fill="#f3b84f"/>
+      <path d="M0 0L127.28 127.28A180 180 0 0 1 0 180Z" fill="#eaa23e"/>
+      <path d="M0 0V180A180 180 0 0 1-127.28 127.28Z" fill="#f3b84f"/>
+      <path d="M0 0L-127.28 127.28A180 180 0 0 1-180 0Z" fill="#eaa23e"/>
+    </g>
+  </g>
+  <g transform="translate(589 224) rotate(-8) scale(1 .82)" stroke="#ad712f" stroke-width="3.1" stroke-linejoin="round">
+    <g fill="#18374e" stroke="none" transform="translate(6 10)">
+      <path d="M9-20V-200A180 180 0 0 1 136.28-147.28Z"/>
+      <path d="M23-10L150.28-137.28A180 180 0 0 1 203-10Z"/>
+      <path d="M23 10H203A180 180 0 0 1 150.28 137.28Z"/>
+      <path d="M9 20L136.28 147.28A180 180 0 0 1 9 200Z"/>
+    </g>
+    <path d="M9-20V-200A180 180 0 0 1 136.28-147.28Z" fill="#f3b84f"/>
+    <path d="M23-10L150.28-137.28A180 180 0 0 1 203-10Z" fill="#eaa23e"/>
+    <path d="M23 10H203A180 180 0 0 1 150.28 137.28Z" fill="#f3b84f"/>
+    <path d="M9 20L136.28 147.28A180 180 0 0 1 9 200Z" fill="#eaa23e"/>
+  </g>
+</svg>

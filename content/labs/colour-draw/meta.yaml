@@ -1,0 +1,12 @@
+model: colour-draw
+views:
+  preview: { position: [8, -52, 84], target: [-1.5, 1, 5], lens: 85, size: [1440, 880] }
+  lab: { position: [3, -49, 88], target: [-1.5, 1, 5], lens: 83, size: [1440, 760] }
+minutes: 20
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 × 6 cm
+comparison: drawings/replace.svg

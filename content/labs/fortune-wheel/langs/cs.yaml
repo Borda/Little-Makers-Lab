@@ -1,0 +1,46 @@
+title: Kolo štěstí
+question: 🔮 Odhadni – Které pole povede po 20 zásazích?
+materials:
+  - item: 📄 Papír 15 × 12 cm a odřezek
+  - item: 📎 1 oblá kancelářská sponka
+    detail: asi 3 cm
+tools:
+  - item: ✏️ 1 tupá tužka
+  - item: 📏 1 pravítko
+  - item: 🥛 1 hrnek
+    detail: okraj asi 10 cm
+steps:
+  - U stolu obkresli okraj hrnku. Vyznač střed.
+  - Roh papíru přilož ke středu a obkresli úhel až ke kruhu. Menší pole označ trojúhelníkem.
+  - 🧑 Přidrž tužku ve sponce jako na obrázku. Cvrnkni do sponky.
+  - ✅ Čárkuj pole u volného konce. Na čáře toč znovu. Po 20 zásazích zapiš počty a porovnej s tipem. Zopakuj dvakrát.
+rows: [Kolo, Široké, Úzké]
+variants: ["1.", "2.", "3."]
+reason: Širší pole zabírá víc směrů, a tak má při férové hře větší šanci.
+help: Přidržte tupou tužku ve středu. Sponku ukliďte mimo dosah malých dětí.
+challenges:
+  - Ukaž širší pole.
+  - Kdy se počty lišily nejvíc?
+  - Tipni a zkus dvě stejná pole.
+how: 🛠️ Postav kolo
+why: 💡 Pochop šance
+test: 🧪 Vyzkoušej tři kola
+improve: 🚀 Vylepši kolo
+gap: Průměr kola
+construction:
+  - [
+      "Obkresli hrnek",
+      "Polož papír 15 × 12 cm na rovný stůl. Doprostřed postav hrnek dnem vzhůru. Přidrž ho a tužkou objeď okraj. Spoj začátek a konec čáry.",
+    ]
+  - [
+      "Najdi střed",
+      "Posouvej pravítko po kruhu a hledej nejdelší vzdálenost od kraje ke kraji. Vyjde asi 10 cm. Uprostřed téhle vzdálenosti udělej tečku.",
+    ]
+  - [
+      "Vyznač menší pole",
+      "Na tečku polož roh odřezku papíru. Podél obou rovných hran veď čáry od tečky až ke kruhu. Zvedni odřezek a do menšího pole nakresli trojúhelník.",
+    ]
+  - [
+      "Nasaď sponku",
+      "Polož oblý konec sponky přes tečku. 🧑 Dospělý opře tupou tužku o tečku uvnitř očka. Zkus volným koncem pohnout. Drhne? Zastav a uprav polohu.",
+    ]

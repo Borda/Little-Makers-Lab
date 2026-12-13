@@ -1,0 +1,27 @@
+title: Sčítání ptáků na zahradě
+question: 🔮 Odhadni – Uvidíš při každém pohledu stejně ptáků?
+materials:
+  - item: 📄 1 list papíru
+    alternative: sešit
+tools:
+  - item: 🕒 Stopky
+    alternative: hodiny se sekundami
+  - item: ✏️ Tužka
+steps:
+  - 🧑 U zavřeného okna vyber výřez zahrady či dvora. Zůstaň na zemi a ptáky nelákej.
+  - Zapiš si tipy pro 1., 2. a 3. minutu. Pak spusť stopky a dívej se pořád do stejného výřezu.
+  - ⏳ V čase 1, 2 a 3 min zapiš, kolik ptáků právě vidíš. Bez ptáků zapiš 0.
+  - ✅ Sečti zápisy a zakroužkuj nejvyšší z nich. Mohl se stejný pták objevit víckrát?
+rows: [Minuta, Můj tip, Ptáci naráz]
+variants: [1, 2, 3]
+reason: Stejný pták může být v několika zápisech. Nejvyšší počet naráz říká, kolik různých ptáků tam bylo přinejmenším.
+help: Zvolte výhled ze země. Okno nechte zavřené. Při špatné viditelnosti počkejte na lepší světlo.
+challenges:
+  - Najdi stejného ptáka na obrázcích.
+  - O kolik je součet větší než nejvyšší zápis?
+  - Zopakuj měření jindy ze stejného místa. Co se změnilo?
+how: 🛠️ Připrav si zápis
+why: 💡 Pochop opakované zápisy
+test: 🧪 Spočítej ptáky naráz
+improve: 🚀 Vylepši pozorování
+gap: Odstup zápisů

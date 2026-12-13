@@ -1,0 +1,12 @@
+model: binary-card
+views:
+  preview: { position: [1, -35, 40], target: [0, -3.4, 0], lens: 57, size: [1440, 760] }
+  lab: { position: [0, -34, 41], target: [0, -3.4, 0], lens: 58, size: [1440, 660] }
+minutes: 15
+age: 6–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 cm
+comparison: drawings/visible-sum.svg

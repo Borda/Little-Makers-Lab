@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="plate">
+      <circle cx="5" cy="11" r="147" fill="#E5C8A2" stroke="none"/>
+      <circle r="147" fill="#E3F8FC" stroke-width="5"/>
+      <circle r="136" fill="none" stroke="#3998B3" stroke-width="6"/>
+      <circle r="116" fill="#FFFFFF" stroke="#68B9CA" stroke-width="4"/>
+    </g>
+    <g id="berry">
+      <ellipse cx="4" cy="7" rx="29" ry="32" fill="#D9E7E8" stroke="none"/>
+      <path d="M0 -24C14 -35 37 -23 31 1Q22 32 0 37Q-22 32 -31 1C-37 -23 -14 -35 0 -24Z" fill="#F45A48"/>
+      <path d="M24 -15Q31 3 8 24L-7 30Q-3 34 0 34Q18 30 28 1Q30 -8 24 -15Z" fill="#C9312F" stroke="none"/>
+      <path d="M-21 -10Q-26 -5 -21 3" fill="none" stroke="#FFA798" stroke-width="5"/>
+      <path d="M-10 -5L-9 -2M10 -5L9 -2M0 5V8M-13 9L-11 12M14 9L12 12M1 19V22" stroke="#FFE69B" stroke-width="4"/>
+      <path d="M-4 -28L-7 -39L1 -40L4 -29Q16 -37 28 -30L15 -21L23 -13Q12 -11 4 -16L-2 -8L-9 -17L-23 -13L-16 -23L-28 -31Q-15 -36 -4 -28Z" fill="#61C695"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#FFF1D8"/>
+  <g stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(178 176)">
+      <use xlink:href="#plate"/>
+      <use xlink:href="#berry" transform="translate(0 -70) rotate(12)"/>
+      <use xlink:href="#berry" transform="translate(-66 -20) rotate(-35)"/>
+      <use xlink:href="#berry" transform="translate(66 -20) rotate(45)"/>
+      <use xlink:href="#berry" transform="translate(-42 57) rotate(8)"/>
+      <use xlink:href="#berry" transform="translate(42 57) rotate(-26)"/>
+    </g>
+    <g transform="translate(500 176)">
+      <use xlink:href="#plate"/>
+      <use xlink:href="#berry" transform="translate(-43 -44) rotate(-21)"/>
+      <use xlink:href="#berry" transform="translate(44 -51) rotate(36)"/>
+      <use xlink:href="#berry" transform="translate(-52 41) rotate(56)"/>
+      <use xlink:href="#berry" transform="translate(38 43) rotate(-14)"/>
+    </g>
+    <g transform="translate(822 176)">
+      <use xlink:href="#plate"/>
+      <use xlink:href="#berry" transform="translate(-41 -57) rotate(-38)"/>
+      <use xlink:href="#berry" transform="translate(42 -55) rotate(20)"/>
+      <use xlink:href="#berry" transform="translate(-67 23) rotate(41)"/>
+      <use xlink:href="#berry" transform="translate(67 22) rotate(-24)"/>
+      <use xlink:href="#berry" transform="translate(0 70) rotate(12)"/>
+    </g>
+  </g>
+</svg>

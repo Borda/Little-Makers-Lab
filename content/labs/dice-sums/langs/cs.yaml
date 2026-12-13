@@ -1,0 +1,29 @@
+title: Součty dvou kostek
+question: 🔮 Odhadni – Který součet padne nejvíckrát?
+materials:
+  - item: 📄 1 list papíru
+    alternative: použitý papír
+tools:
+  - item: 🧊 2 hrací kostky
+    detail: 6 stěn, ideálně dvě barvy
+  - item: 🍽️ 1 tác s okrajem
+    alternative: víko od krabice
+  - item: ✏️ Tužka
+steps:
+  - Napiš čísla 2 až 12 pod sebe. Zakroužkuj svůj tip.
+  - 🧑 Hoď oběma na tác. Je některá mimo nebo šikmo? Hoď oběma znovu.
+  - Sečti horní tečky a u součtu udělej čárku. Kostky neměň.
+  - ✅ Po 12, 24 a 36 čárkách zapiš vedoucí součty i počet jejich čárek.
+rows: [Hodů celkem, Vede součet, Má čárek]
+variants: ["12", "24", "36"]
+reason: K součtu 7 vede víc dvojic než k 12. V krátké sérii přesto může vyhrát jiný součet.
+help: Pomozte s prvními součty. Držte malé kostky mimo dosah malých dětí.
+challenges:
+  - Zůstal některý součet bez čárky?
+  - Z kolika dvojic složíš 7? Počítej 1 + 6 a 6 + 1 zvlášť.
+  - Přidej 36 hodů. Porovnej podíly 7 a 12 ze všech hodů.
+how: 🛠️ Připrav si zápis
+why: 💡 Pochop součty
+test: 🧪 Házej a sčítej
+improve: 🚀 Porovnej další dvojice
+gap: Dvě kostky, jeden součet
