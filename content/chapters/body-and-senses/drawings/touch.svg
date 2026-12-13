@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="finger">
+      <path d="M-43 -124Q-51 -56 -41 -30C-27 12 26 12 41 -30Q50 -64 43 -124" fill="#EAA475"/>
+      <path d="M-43 -124q6 -7 14 -1t15 0t15 0t15 0t14 0t13 1" stroke-width="3" fill="#EAA475"/>
+      <path d="M-26 -34Q0 -17 26 -34L25 -63Q0 -79 -25 -63Z" fill="#FFD4B0" stroke="#975332" stroke-width="3.5"/>
+      <path d="M-24 -96Q-2 -86 22 -95M-13 -87L5 -85" stroke="#A35D3F" stroke-width="3.5"/>
+    </g>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#E3F0FF"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#FFF1D8"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <ellipse cx="227" cy="314" rx="206" ry="19" fill="#AECFDB" stroke="none"/>
+    <g transform="translate(36 176) scale(1 -1) translate(0 -112)">
+      <path d="M142 44H393V86L359 115L331 86L299 115L270 86H235V110H204V86H142A76 76 0 1 1 142 44Z" fill="#87A7BA"/>
+      <path d="M142 35H393V77L359 106L331 77L299 106L270 77H235V101H204V77H142A76 76 0 1 1 142 35Z" fill="#DBE8EF"/>
+      <circle cx="68" cy="56" r="30" fill="#E3F0FF"/>
+      <path d="M15 45Q23 3 66 -6M139 46H377" stroke="#FFFFFF" stroke-width="8"/>
+      <path d="M143 63H365M81 111Q109 110 126 86" stroke="#7497AA" stroke-width="7"/>
+    </g>
+    <use xlink:href="#finger" x="337" y="185"/>
+    <path d="M277 158L254 143M281 128L270 105M397 158L420 143M393 128L404 105" stroke="#066E69" stroke-width="8"/>
+    <ellipse cx="757" cy="295" rx="151" ry="21" fill="#E5C8A2" stroke="none"/>
+    <g transform="translate(755 218)">
+      <path d="M-131 -10V12A131 65 0 0 0 131 12V-10Z" fill="#D48B36"/>
+      <path d="M-117 15V37M-98 31V53M-76 42V64M-51 49V71M-26 54V74M0 55V76M26 54V74M51 49V71M76 42V64M98 31V53M117 15V37" stroke-width="3.5"/>
+      <ellipse cy="-10" rx="131" ry="65" fill="#FAC151"/>
+      <ellipse cy="-10" rx="110" ry="50" stroke="#8A5627" stroke-width="4"/>
+      <path d="M0 -46L18 -23L67 -20L31 -4L42 21L0 9L-42 21L-31 -4L-67 -20L-18 -23Z" stroke="#8A5627" stroke-width="4" fill="#FFEB9F"/>
+      <path d="M-106 -39Q-89 -52 -57 -60M55 41Q87 34 106 19" stroke="#FFFAEF" stroke-width="6"/>
+    </g>
+    <use xlink:href="#finger" x="755" y="154"/>
+    <path d="M679 140L656 123M831 140L854 123M681 104L670 81M829 104L840 81" stroke="#066E69" stroke-width="8"/>
+  </g>
+</svg>

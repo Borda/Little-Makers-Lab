@@ -1,0 +1,12 @@
+model: blind-spot
+views:
+  preview: { position: [-8, -23, 35], target: [0, 0, 0], scale: 36, size: [1440, 760] }
+  lab: { position: [0, -42, 34], target: [0, 0, 0], scale: 30, size: [1440, 600] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 7 cm
+comparison: drawings/marks.svg

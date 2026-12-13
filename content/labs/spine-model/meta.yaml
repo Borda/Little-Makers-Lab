@@ -1,0 +1,12 @@
+model: spine-model
+views:
+  preview: { position: [10, -22, 15], target: [0, 0, 2.0], scale: 16, size: [1440, 880] }
+  lab: { position: [8, -28, 13], target: [0, -0.8, 1.8], scale: 18, size: [1440, 610] }
+minutes: 35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 4 × 4 cm
+comparison: drawings/bend.svg

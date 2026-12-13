@@ -1,0 +1,12 @@
+model: tendon-finger
+views:
+  preview: { position: [0, -26, 29], target: [-0.8, 0, 1.1], scale: 24, size: [1440, 880] }
+  lab: { position: [0, -23, 30], target: [-0.8, 0, 1.2], scale: 24, size: [1440, 450] }
+minutes: 25
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 mm
+comparison: drawings/routes.svg

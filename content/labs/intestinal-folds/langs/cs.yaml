@@ -1,0 +1,46 @@
+title: Záhyby ve střevě
+question: 🔮 Odhadni – Vejde se do stejné trubky víc papíru, když ho poskládáš?
+materials:
+  - item: 📄 1 pevný papír
+    detail: 13 × 6 cm
+  - item: 📄 3 tenké proužky
+    detail: 20 × 5 cm
+  - item: 🟨 Páska
+tools:
+  - item: ✂️ Nůžky se zaoblenou špičkou
+  - item: 📏 Pravítko a ✏️ tužka
+steps:
+  - 🧑 U stolu stoč pevný papír do trubky. Překryj krátké okraje o 1 cm a slep je.
+  - Na proužcích udělej 0, 1 a 2 záhyby. Na každý sevři papír do 1 cm vysokého hřebínku.
+  - Proužek přitiskni ke stěně, záhyby dovnitř. Označ, kam dosáhl jeho začátek.
+  - ✅ Rozlož ho, změř a zapiš šířku ke značce. Opakuj ve stejné trubce.
+rows: [Záhyby, Tip (cm), Šířka (cm)]
+variants: ["0", "1", "2"]
+reason: Záhyby vměstnají víc papíru do stejné trubky. Záhyby v tenkém střevě zvětšují plochu pro vstřebávání živin.
+help: Pomozte s nůžkami a přidržením záhybů. Pokud se papír trhá, zastavte a vyměňte proužek.
+challenges:
+  - Ukaž, kam se schoval papír navíc.
+  - Kolik cm přidaly dva záhyby?
+  - Zkus hlubší záhyb. Jak se změní šířka?
+how: 🛠️ Sestav trubku a výstelku
+why: 💡 Pochop výhodu záhybů
+test: 🧪 Porovnej tři proužky
+improve: 🚀 Vylepši výstelku
+gap: Obvod trubky asi
+construction:
+  - [
+      "Spoj krátké strany",
+      "🧑 S dospělým připrav papír 13 × 6 cm a tři tenké proužky 20 × 5 cm. Pevný papír stoč tak, aby se strany dlouhé 6 cm překryly o 1 cm.",
+    ]
+  - [
+      "Přelep spoj zvenku",
+      "Horní a dolní okraj srovnej. Spoj po celé délce zvenku přelep páskou. Podívej se do trubky. Otvor má být kulatý a uvnitř bez pásky.",
+    ]
+  - [
+      "Sevři hřebínky",
+      "První proužek nech hladký. Na druhém 3 cm od začátku sevři napříč hřebínek vysoký 1 cm. Na třetím udělej stejný a o 6 cm dál ještě jeden na téže straně.",
+    ]
+  - [
+      "Najdi konec kolečka",
+      "Zasuň vždy jeden proužek podél vnitřní stěny. Hřebínky míří do středu. Po jednom obtočení udělej na delším konci čárku přesně u první krátké hrany.",
+    ]

@@ -1,0 +1,12 @@
+model: intestinal-folds
+views:
+  preview: { position: [8, -38, 22], target: [0, 0, 1.6], scale: 30, size: [1440, 720] }
+  lab: { position: [4, -42, 18], target: [0, 0, 1.5], scale: 31, size: [1440, 650] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/pleats.svg

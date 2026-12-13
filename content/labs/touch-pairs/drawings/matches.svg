@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="80" viewBox="0 0 400 80">
+  <defs>
+    <g id="denim">
+      <rect width="67" height="67" rx="3" fill="#225989" stroke="#153449" stroke-width="3"/>
+      <path d="M5 18L18 5M5 33L33 5M5 48L48 5M5 62L62 5M20 62L62 20M35 62L62 35M50 62L62 50" fill="none" stroke="#5795B5" stroke-width="4"/>
+    </g>
+  </defs>
+  <use xlink:href="#denim" x="5" y="6"/>
+  <use xlink:href="#denim" x="119" y="6"/>
+  <use xlink:href="#denim" x="214" y="6"/>
+  <rect x="328" y="6" width="67" height="67" rx="3" fill="#F58072" stroke="#153449" stroke-width="3"/>
+  <path d="M83 33H107M83 46H107M292 33H316M292 46H316M296 57L312 22" fill="none" stroke="#153449" stroke-width="6" stroke-linecap="round"/>
+</svg>

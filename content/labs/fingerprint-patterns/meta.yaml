@@ -1,0 +1,12 @@
+model: fingerprint-patterns
+views:
+  preview: { position: [-6, -45, 28], target: [0, 0, 0], scale: 37, size: [1440, 760] }
+  lab: { position: [0, -49, 29], target: [0, 0, 0], scale: 35, size: [1440, 580] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A–C
+comparison: drawings/ridge-paths.svg

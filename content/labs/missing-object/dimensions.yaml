@@ -1,0 +1,15 @@
+# Centimetres. Example household objects on a tray with a flat base.
+tray_width: 32
+tray_depth: 20
+base: 0.6
+rim: 0.8
+rim_height: 1.4
+# Each item gives its width, depth, height and centre (x, y).
+sponge: [7.6, 4.7, 2.0, -9.8, -4.8]
+block: [4.1, 4.1, 4.1, 0, -4.8]
+coaster: [6.8, 6.8, 0.45, 9.0, -4.8]
+pencil: [16.0, 0.8, 0.8, -5.8, 7.3]
+eraser: [4.0, 2.5, 1.15, 5.3, 5.2]
+spoon: [8.8, 2.0, 0.5, -8.0, 2.3]
+paper: [4.5, 4.5, 0.18, 11.6, 4.7]
+counts: [3, 5, 7]

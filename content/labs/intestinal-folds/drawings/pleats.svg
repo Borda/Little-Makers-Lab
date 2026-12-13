@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 42">
+  <title>Cross sections with no fold, one inward fold and two inward folds</title>
+  <g fill="#f1ca9f" stroke="#67453c" stroke-width="1.4">
+    <circle cx="25" cy="15" r="13"/>
+    <circle cx="80" cy="15" r="13"/>
+    <circle cx="135" cy="15" r="13"/>
+  </g>
+  <g fill="#fff" stroke="#835ca5" stroke-width="2.5" stroke-linejoin="round">
+    <circle cx="25" cy="15" r="10.1"/>
+    <path d="M79 5a10 10 0 1 0 3 0L82 14h-3z"/>
+    <path d="M134 5a10 10 0 0 0-5 18l3-7 2 1-2 8a10 10 0 1 0 5-20l0 8h-3z"/>
+  </g>
+  <text x="25" y="41" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" fill="#16434c">0</text>
+  <text x="80" y="41" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" fill="#16434c">1</text>
+  <text x="135" y="41" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" fill="#16434c">2</text>
+</svg>

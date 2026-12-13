@@ -1,0 +1,12 @@
+model: ruler-reaction
+views:
+  preview: { position: [-7, -25, 44], target: [0, 0, 0], scale: 37, size: [1440, 760] }
+  lab: { position: [0, -23, 35], target: [0, 0, 0], scale: 34, size: [1440, 575] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 0–28 cm
+comparison: drawings/drop.svg

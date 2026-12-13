@@ -1,0 +1,26 @@
+# 👀 Depth perception
+
+Can you touch two paper straw ends together on the first move? The [National Eye Institute’s pencil test](https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/cool-eye-tricks) compares one open eye with two. This version uses blunt paper straws low over a tabletop, two starting marks and three paired rounds.
+
+## 🧪 Family trial
+
+1. Sit at a clear indoor table. Use two straight paper straws of the same size with intact, flat ends. Draw two dots 10 cm apart from centre to centre on a scrap of A4 paper. Put the ruler aside.
+2. Predict which view will give more first touches. Close one eye before lifting the straws. Hold one in each hand with the open ends facing each other just above the dots. Have an adult check the height. Keep the straws low and away from faces. Stop if uncomfortable.
+3. Bring the ends together once. Count a rim touching the other rim on that first move as 1. Count passing by, touching the side or needing a correction as 0. Put the straws down, open both eyes and record the score. Repeat from the dots with both eyes open.
+4. Play three complete rounds. Keep the same seat, lighting, grip, starting height and choice of eye to close. Compare the two totals out of three with the prediction. Try reversing the order to explore the effect of practice.
+
+[Webvision at the University of Pittsburgh](https://www.webvision.pitt.edu/book/part-viii-psychophysics-of-vision/perception-of-depth/) explains how slightly different views help us judge depth and how shadows still provide clues with one eye. Practice and hand coordination can also affect the scores. A tie is possible. These six attempts cannot assess eyesight. A child who prefers to watch can call out touches for another player.
+
+[Nationwide Children’s Hospital](https://www.nationwidechildrens.org/conditions/health-library/preventing-eye-injuries-in-children) discusses eye injury prevention and adult supervision. Keep sharp or rigid implements out of the game. Use a crayon for marking and scoring.
+
+Allow an estimated 15 minutes. Estimated additional cost is CZK 0 with two unused paper straws, scrap paper, a crayon and a shared ruler already at home. No purchases recorded.
+
+## 📐 Model
+
+Running `make model depth-perception` checked the [straw meshes](scripts/depth_perception.py) against the [dimensions](dimensions.yaml). The 18 cm tubes have a 1.1 cm outside diameter and a 1.01 cm bore. Their undersides clear the sheet by 2 cm. The inward rims start over marks 10 cm apart and meet at the midpoint after each moves 5 cm. The saved pose shows the start. Only the gap is prescribed. Both viewing conditions use the same setup.
+
+The static poses leave out the hands. Motion, printed legibility, handling and trial results with children remain unverified.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Depth perception* with Czech and English instructions, printable illustrations and a 3D assembly model.

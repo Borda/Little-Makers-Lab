@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="132" viewBox="0 0 480 132">
+  <g fill="#fffdf3" stroke="#96aabd" stroke-width="2">
+    <rect x="4" y="23" width="144" height="103" rx="9"/>
+    <rect x="168" y="23" width="144" height="103" rx="9"/>
+    <rect x="332" y="23" width="144" height="103" rx="9"/>
+  </g>
+  <g fill="#314765">
+    <text x="76" y="44" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="31">A</text>
+    <text x="240" y="44" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="31">B</text>
+    <text x="404" y="44" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="31">C</text>
+  </g>
+  <g fill="none" stroke-width="7">
+    <circle cx="42" cy="84" r="20" stroke="#1b7189"/>
+    <circle cx="206" cy="84" r="20" stroke="#1b7189"/>
+    <circle cx="273" cy="84" r="20" stroke="#ac4a17"/>
+    <circle cx="370" cy="84" r="20" stroke="#1b7189"/>
+    <path d="M415 64h40v40h-40z" stroke="#ac4a17"/>
+    <path d="M97 84h23" stroke="#77899b"/>
+  </g>
+</svg>

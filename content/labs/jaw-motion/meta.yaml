@@ -1,0 +1,12 @@
+model: jaw-motion
+views:
+  preview: { position: [1, -35, 83], target: [0, 0, 0], scale: 36, size: [1440, 880] }
+  lab: { position: [1, -30, 95], target: [0, 0, 0], scale: 37, size: [1440, 760] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A5
+comparison: drawings/side-view.svg

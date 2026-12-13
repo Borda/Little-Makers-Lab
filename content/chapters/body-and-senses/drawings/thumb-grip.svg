@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="ball" stroke="#674B88" stroke-width="4" stroke-linejoin="round">
+      <path d="M-94 -21L-66 -69L-12 -92L33 -80L78 -56L94 -12L84 47L36 87L-25 91L-73 63L-95 21Z" fill="#DAC7F6"/>
+      <path d="M-94 -21L-40 -35L-12 -92L18 -32L78 -56L55 -6L84 47L20 37L-25 91L-42 28L-95 21M-40 -35L-42 28L18 -32L20 37L55 -6" fill="#F6F0FF"/>
+    </g>
+    <g id="fingers" stroke="#153449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M184 -61L111 -79Q63 -89 12 -111C-23 -125 -31 -84 -4 -70L66 -37L101 28L172 78Z" fill="#E8A774"/>
+      <path d="M191 -21L120 -34L80 -108L-3 -133C-37 -141 -49 -103 -14 -90L48 -66L77 13L167 77Z" fill="#F6C594"/>
+      <path d="M173 82L95 62Q61 48 61 19L57 -41L6 -73C-20 -91 1 -121 31 -109L91 -79Q105 -72 110 -54L126 -19L188 -8" fill="#F6C594"/>
+      <path d="M77 -67L95 -77M12 -98L22 -93" fill="none" stroke="#A46039"/>
+      <path d="M187 -61q-10 14 0 28t0 28t0 28t0 28t-11 31" fill="none" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect x="4" y="6" width="460" height="348" rx="32" fill="#FFF1D8"/>
+  <rect x="536" y="6" width="460" height="348" rx="32" fill="#E4F3EF"/>
+  <g transform="translate(219 185)">
+    <use xlink:href="#ball" x="-29" y="21"/>
+    <use xlink:href="#fingers"/>
+    <path d="M171 59L128 64L58 85Q16 101 50 126Q63 135 126 116L169 97" fill="#F6C594" stroke="#153449" stroke-width="5"/>
+    <path d="M-158 3V105M-179 81L-158 105L-137 81" fill="none" stroke="#1C62A4" stroke-linejoin="round" stroke-linecap="round" stroke-width="9"/>
+  </g>
+  <path d="M467 181H532M511 160L532 181L511 202" stroke="#066E69" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g transform="translate(758 177)">
+    <use xlink:href="#ball" x="-18" y="17"/>
+    <use xlink:href="#fingers"/>
+    <path d="M175 49L96 68L29 69L-28 92Q-48 103 -76 66Q-96 37 -118 54Q-138 73 -108 109L-73 140Q-53 152 -18 146L55 120L129 112L173 94" fill="#F6C594" stroke="#153449" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-176 101L-119 45L-145 45M-119 45L-119 71M65 -143L9 -89L9 -115M9 -89L35 -89" stroke="white" stroke-width="16" stroke-linecap="round" fill="none"/>
+    <path d="M-176 101L-119 45L-145 45M-119 45L-119 71M65 -143L9 -89L9 -115M9 -89L35 -89" stroke="#066E69" stroke-width="9" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

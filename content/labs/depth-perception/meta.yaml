@@ -1,0 +1,12 @@
+model: depth-perception
+views:
+  preview: { position: [51, -69, 58], target: [0, 0, 1], lens: 75, size: [1440, 880] }
+  lab: { position: [46, -76, 46], target: [1.8, 0, 1], lens: 78, size: [1440, 690] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 cm
+comparison: drawings/views.svg

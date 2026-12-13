@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+  <!-- Side view of the two-book trial. The left index pad rests on the upper cover. -->
+  <rect data-map="hide" x="22" y="12" width="956" height="416" rx="35" fill="#DFEFF4"/>
+  <path d="M22 380H978V386Q978 428 942 428H58Q22 428 22 386Z" fill="#FFFAEF"/>
+  <path d="M22 380H978" stroke="#87B1B4" stroke-width="4"/>
+  <g stroke="#153449" stroke-width="5" stroke-linejoin="round">
+    <path d="M148 320H418V378H148Q131 378 131 361V337Q131 320 148 320Z" fill="#1C666B"/>
+    <path d="M158 330H417V368H158Z" fill="#F7E5C5"/>
+    <path d="M173 341H415M173 355H384" fill="none" stroke="#B79B70" stroke-width="3"/>
+    <path d="M151 258H418V319H151Q132 319 132 301V276Q132 258 151 258Z" fill="#AD4E38"/>
+    <path d="M160 269H416V307H160Z" fill="#FAE8C9"/>
+    <path d="M178 280H415M178 295H390" fill="none" stroke="#B79B70" stroke-width="3"/>
+  </g>
+  <g stroke="#153449" stroke-width="5" stroke-linejoin="round">
+    <rect x="472" y="30" width="55" height="345" rx="5" fill="#FAC151"/>
+    <path d="M475 53H506M475 76H490M475 99H490M475 122H490M475 145H490M475 168H506M475 191H490M475 214H490M475 237H490M475 260H490M475 283H506M475 306H490M475 329H490M475 352H490" fill="none" stroke-width="3"/>
+    <path d="M455 380Q446 372 455 364Q470 355 488 361Q536 352 546 369Q550 380 531 380Z" fill="#9E546C"/>
+  </g>
+  <g stroke="#633C39" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M151 180C181 181 199 186 224 183L255 169C272 161 292 160 311 164L340 172Q358 178 356 191L397 200Q417 201 437 213Q458 226 443 243Q435 255 406 257L353 251Q321 250 301 246Q272 260 250 251L221 229L144 230Z" fill="#E9A68A"/>
+    <path d="M228 183Q256 182 276 198Q307 195 320 214Q331 234 304 242M356 191L314 183M352 251L338 238" fill="none" stroke="#A96654" stroke-width="4"/>
+    <path d="M415 214Q434 213 446 226Q436 239 420 233Z" fill="#F8C0AB" stroke-width="2.5"/>
+    <path d="M852 221C829 223 812 224 780 224L749 210C730 202 710 201 690 205L662 213Q644 218 646 231L605 240Q584 242 565 254Q544 266 559 283Q567 296 596 298L649 292Q680 290 701 286Q731 300 752 291L781 269L858 270Z" fill="#E9A68A"/>
+    <path d="M776 223Q746 223 726 239Q697 236 683 255Q672 275 700 284M646 231L687 224M649 292L664 279" fill="none" stroke="#A96654" stroke-width="4"/>
+    <path d="M587 255Q567 254 556 267Q566 279 582 274Z" fill="#F8C0AB" stroke-width="2.5"/>
+  </g>
+  <g stroke="#153449" stroke-width="5" stroke-linejoin="round">
+    <path d="M22 156Q107 163 176 174L169 235Q83 235 22 243Z" fill="#25628A"/>
+    <path d="M150 167L186 175L180 236L143 238Z" fill="#3C78A0"/>
+    <path d="M978 200Q893 202 826 215L833 277Q917 276 978 284Z" fill="#25628A"/>
+    <path d="M852 209L816 217L822 277L859 279Z" fill="#3C78A0"/>
+    <path d="M160 173L153 235M173 176L166 233M841 215L849 276M828 218L836 274" stroke="#85B0C7" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#1C62A4" stroke-width="4" stroke-dasharray="7 5">
+    <path d="M445 253H470M530 295H560"/>
+  </g>
+</svg>

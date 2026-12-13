@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="100" viewBox="0 0 480 100">
+  <!-- Three overhead views, each centred on the pin at 7 units/cm. -->
+  <defs>
+    <g id="arm">
+      <rect x="-70" y="-14" width="84" height="28" fill="#63C5BE"/>
+    </g>
+    <g id="forearm">
+      <rect x="-14" y="-14" width="84" height="28" fill="#FFA455"/>
+      <circle cx="56" cy="0" r="4.3" fill="#FFFFFF"/>
+      <circle cx="0" cy="0" r="5.6" fill="#FAC151"/>
+    </g>
+  </defs>
+  <g stroke="#153449" stroke-width="2.9" stroke-linejoin="round">
+    <g transform="translate(76 77)">
+      <use xlink:href="#arm"/>
+      <use xlink:href="#forearm"/>
+      <path d="M56 -23Q51 -39 37 -48M37 -38V-48L48 -49" fill="none" stroke="#066E69" stroke-width="4"/>
+    </g>
+    <g transform="translate(243 77)">
+      <use xlink:href="#arm"/>
+      <path d="M56 0A56 56 0 0 0 39.6 -39.6" stroke="#153449" fill="none"/>
+      <use xlink:href="#forearm" transform="rotate(-45)"/>
+      <path d="M25 -57Q12 -64 -4 -61M6 -69L-4 -61L7 -55" fill="none" stroke="#066E69" stroke-width="4"/>
+    </g>
+    <g transform="translate(408 77)">
+      <use xlink:href="#arm"/>
+      <path d="M56 0A56 56 0 0 0 0 -56" stroke="#153449" fill="none"/>
+      <use xlink:href="#forearm" transform="rotate(-90)"/>
+      <path d="M36 -28L41 -41L45 -30" fill="none" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 244">
+  <title>The ball travels uphill as the pinch follows behind</title>
+  <rect x="2" y="2" width="756" height="240" rx="25" fill="#eef5ef"/>
+  <path d="M380 22V222" stroke="#97bcb7" stroke-width="3" stroke-dasharray="9 9"/>
+  <circle cx="48" cy="48" r="27" fill="#254764"/>
+  <circle cx="426" cy="48" r="27" fill="#254764"/>
+  <text x="48" y="61" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="36" fill="#fff">1</text>
+  <text x="426" y="61" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="36" fill="#fff">2</text>
+  <g transform="translate(43 199) rotate(-25.377)">
+    <path d="M0-29H28Q52-29 62-13Q69-4 75-6Q84-7 96-20C105-36 117-43 132-43C157-43 169-24 184-18H287q31 0 31 18t-31 18H184C169 24 157 43 132 43C117 43 105 36 96 20Q84 7 75 6Q69 4 62 13Q52 29 28 29H0Z" fill="#75c7b9" stroke="#185f60" stroke-width="5"/>
+    <ellipse cy="0" rx="8" ry="29" fill="#24605f" stroke="#185f60" stroke-width="4"/>
+    <circle cx="132" cy="0" r="31" fill="#f5a956" stroke="#7e4126" stroke-width="5"/>
+    <path d="M72-54v29h10L68-8 54-25h10v-29Zm0 108V25h10L68 8 54 25h10v29ZM173-3h56v-9l23 12-23 12V3h-56Z" fill="#254764"/>
+  </g>
+  <g transform="translate(421 199) rotate(-25.377)">
+    <path d="M0-29H28Q60-29 89-19H121Q147-19 153-9Q159-4 167-6Q176-7 188-20C197-36 209-43 224-43C249-43 261-24 276-18H287q31 0 31 18t-31 18H276C261 24 249 43 224 43C209 43 197 36 188 20Q176 7 167 6Q159 4 153 9Q147 19 121 19H89Q60 29 28 29H0Z" fill="#75c7b9" stroke="#185f60" stroke-width="5"/>
+    <ellipse cy="0" rx="8" ry="29" fill="#24605f" stroke="#185f60" stroke-width="4"/>
+    <circle cx="224" cy="0" r="31" fill="#f5a956" stroke="#7e4126" stroke-width="5"/>
+    <path d="M164-54v29h10L160-8l-14-17h10v-29Zm0 108V25h10L160 8l-14 17h10v29ZM265-3h23v-9l23 12-23 12V3h-23Z" fill="#254764"/>
+  </g>
+</svg>

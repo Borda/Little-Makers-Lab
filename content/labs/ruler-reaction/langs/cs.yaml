@@ -1,0 +1,25 @@
+title: Padající pravítko
+question: 🔮 Odhadni – Kolik cm pravítko propadne, než ho chytíš?
+materials:
+  - item: 📄 1 list papíru A4
+tools:
+  - item: 📏 Pravítko
+  - item: ✏️ Tužka
+steps:
+  - ↪️ Třikrát přelož list podélně. Na proužek vyznač po 1 cm stupnici od 0 do 28 cm.
+  - 🧑 Popros o podržení proužku svisle nulou dolů. Dej palec a ukazovák k nule bez dotyku.
+  - Pomocník pustí proužek bez varování. Chyť ho a odečti cm u palce.
+  - Zkus tři pády od nuly stejnou rukou. ✅ Zapiš cm, při minutí pomlčku.
+rows: [Pokus, Tip (cm), Pád (cm)]
+variants: ["1.", "2.", "3."]
+reason: Chvíli trvá, než po zahlédnutí pádu sevřeš prsty. Za delší dobu proužek spadne dál.
+help: Pouštějte nad volným místem. Proužek zvedejte až po dopadu.
+challenges:
+  - Ukaž, odkud proužek startuje.
+  - O kolik cm se liší nejkratší a nejdelší chycený pád?
+  - Zkus další tři pády. Pomocník při puštění řekne „teď“. Změní se výsledek?
+how: 🛠️ Slož papírové pravítko
+why: 💡 Pochop zpoždění
+test: 🧪 Porovnej tři pády
+improve: 🚀 Zkus další změnu
+gap: Rozsah stupnice

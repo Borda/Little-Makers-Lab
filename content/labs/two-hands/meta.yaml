@@ -1,0 +1,12 @@
+model: two-hands
+views:
+  preview: { position: [5, -56, 49], target: [0, -2.5, 0], scale: 41, size: [1440, 880] }
+  lab: { position: [1, -60, 53], target: [0, -2.5, 0], scale: 41, size: [1440, 760] }
+minutes: 15
+age: 6–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 s
+comparison: drawings/trials.svg

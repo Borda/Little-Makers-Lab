@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150">
+  <title>Three, five and seven objects, with one object removed in each round</title>
+  <defs>
+    <rect id="tray" width="118" height="85" rx="14" fill="#edc498" stroke="#9e6138" stroke-width="4"/>
+    <g id="base">
+      <rect x="14" y="46" width="24" height="17" rx="3" fill="#eaa620"/>
+      <path d="m42 45 21-4 8 8v17l-26 3z" fill="#3c82c2"/>
+      <circle cx="92" cy="56" r="13" fill="none" stroke="#527c5c" stroke-dasharray="4 3" stroke-width="2"/>
+    </g>
+    <g id="extra">
+      <path d="m15 19 55 0 8 2-8 3H15z" fill="#b8453d"/>
+      <rect x="83" y="15" width="22" height="11" rx="3" fill="#cc6474"/>
+    </g>
+  </defs>
+  <g transform="translate(9 15)">
+    <use href="#tray"/><use href="#base"/>
+  </g>
+  <g transform="translate(151 15)">
+    <use href="#tray"/><use href="#base"/><use href="#extra"/>
+  </g>
+  <g transform="translate(293 15)">
+    <use href="#tray"/><use href="#base"/><use href="#extra"/>
+    <path d="M15 35 40 34q11-10 19-4 6 9-8 11l-10-3-26 1z" fill="#b9c9cd" stroke="#587078" stroke-width="1.5"/>
+    <path d="M85 34h17v14H85z" fill="#fffdf0" stroke="#b6a48b" stroke-width="1.5"/>
+  </g>
+  <text x="68" y="137" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="27" font-weight="bold" fill="#182c3f">3</text>
+  <text x="210" y="137" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="27" font-weight="bold" fill="#182c3f">5</text>
+  <text x="352" y="137" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="27" font-weight="bold" fill="#182c3f">7</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="144" viewBox="0 0 500 144">
+  <!-- An example with the two heights read separately at the fingertip pads. -->
+  <path d="M13 131H490" fill="none" stroke="#87B1B4" stroke-width="3"/>
+  <g stroke="#153449" stroke-width="4" stroke-linejoin="round">
+    <rect x="34" y="102" width="146" height="29" rx="4" fill="#1C666B"/>
+    <rect x="34" y="74" width="146" height="28" rx="4" fill="#AD4E38"/>
+    <path d="M50 82H177V95H50ZM50 110H177V123H50Z" fill="#F7E5C5" stroke-width="2"/>
+    <rect x="228" y="10" width="36" height="121" rx="4" fill="#FAC151"/>
+    <path d="M229 21H244M229 32H242M229 43H242M229 53H242M229 64H242M229 74H250M229 85H242M229 96H250M229 107H242M229 118H242" fill="none" stroke-width="2"/>
+    <path d="M213 131Q208 121 229 122Q259 118 278 126L281 131Z" fill="#9E546C"/>
+  </g>
+  <g fill="#E9A68A" stroke="#633C39" stroke-width="3" stroke-linejoin="round">
+    <path d="M18 37L74 43Q97 31 116 38L151 47L190 51Q204 55 203 65Q200 73 183 74L138 70Q115 79 97 66L18 60Z"/>
+    <path d="M486 57L430 63Q407 51 388 58L353 67L314 73Q300 77 301 87Q304 95 321 96L366 92Q389 101 407 88L486 80Z"/>
+  </g>
+  <g fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="5 4">
+    <path d="M183 74H227M266 96H321"/>
+  </g>
+  <g fill="#1C62A4" font-size="32">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="169" y="31" text-anchor="middle">5 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" x="340" y="130" text-anchor="middle">3 cm</text>
+  </g>
+</svg>

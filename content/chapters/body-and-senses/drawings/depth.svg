@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="view" stroke="#153449" stroke-width="7" stroke-linejoin="round">
+      <rect x="4" y="12" width="476" height="336" rx="35" fill="#e1f4ff" stroke="none"/>
+      <path d="M5 190H479V311Q479 347 444 347H40Q5 347 5 311Z" fill="#ffebce" stroke="none"/>
+      <ellipse cx="273" cy="248" rx="125" ry="19" fill="#c6a37b" opacity=".55" stroke="none"/>
+      <path d="M313 116C422 75 430 226 316 204L317 178C384 201 398 109 316 144Z" fill="#92d1d0"/>
+      <path d="M150 91Q150 239 174 244Q230 267 300 243Q320 231 320 91Z" fill="#279c99"/>
+      <ellipse cx="235" cy="90" rx="85" ry="23" fill="#a5efde"/>
+      <path d="M187 133Q231 150 280 133" fill="none" stroke="#f8fff8" stroke-linecap="round"/>
+    </g>
+    <g id="ball">
+      <ellipse cy="64" rx="78" ry="14" fill="#b68e64" opacity=".6"/>
+      <circle r="69" fill="#ffa64c" stroke="#153449" stroke-width="7"/>
+      <path d="M-65 17Q-5-40 66-12" fill="none" stroke="#fffae5" stroke-width="17"/>
+      <path d="M-40-29Q-33-42-17-47" fill="none" stroke="white" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <g id="eye" fill="white" stroke="#153449" stroke-width="5">
+      <path d="M-35 0Q0-40 35 0Q0 40-35 0Z"/>
+      <circle r="12" fill="#157cbc"/>
+      <circle r="4" fill="#153449"/>
+    </g>
+    <path id="closed" d="M-31 0Q0 25 31 0" fill="none" stroke="#153449" stroke-width="6" stroke-linecap="round"/>
+  </defs>
+  <use xlink:href="#view"/>
+  <use xlink:href="#view" x="516"/>
+  <use xlink:href="#ball" x="296" y="247"/>
+  <use xlink:href="#ball" x="690" y="247"/>
+  <use xlink:href="#eye" x="52" y="50"/>
+  <use xlink:href="#closed" x="132" y="50"/>
+  <use xlink:href="#closed" x="568" y="50"/>
+  <use xlink:href="#eye" x="648" y="50"/>
+</svg>

@@ -1,0 +1,12 @@
+model: sound-direction
+views:
+  preview: { position: [50, -265, 290], target: [16, 25, 50], scale: 287, size: [1440, 880] }
+  lab: { position: [20, -245, 330], target: [16, 20, 52], scale: 300, size: [1440, 760] }
+minutes: 20
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 m
+comparison: drawings/positions.svg
