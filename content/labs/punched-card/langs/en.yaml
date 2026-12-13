@@ -1,0 +1,44 @@
+title: Punched card
+question: 🔮 Predict – Which windows will light up as you slide the card?
+materials:
+  - item: 📦 Opaque cardstock
+    detail: 9 × 15 cm and 13 × 3 cm
+    alternative: cereal box
+tools:
+  - item: 📏 Ruler and pencil
+  - item: 🔪 Knife and mat for an adult
+steps:
+  - 📏 Mark a 3 × 3 grid around the card centre, spaced 3 cm apart. Mark only the middle row on the reader.
+  - 🧑 Show an adult which holes to cut. Fold the reader’s ends loosely around the card.
+  - Predict the pattern. Align row 1 and face a bright wall. Write 1 (light) or 0 (dark) from the left.
+  - ✅ Slide the card to read rows 2 and 3. Keep the reader facing the same way.
+rows: [Position, My guess, I see]
+variants: [Row 1, Row 2, Row 3]
+reason: A hole lets light through. A shadow means 0. The three windows read one row of code.
+help: Cut 1 cm squares on a mat. Put the knife away immediately.
+challenges:
+  - Point to a dark and a light window.
+  - Count the ones in each row.
+  - Cover one hole with paper. Predict and check the new code.
+how: 🛠️ Build a reader
+why: 💡 Understand the light code
+test: 🧪 Read three rows
+improve: 🚀 Improve the code
+gap: Spacing between centres
+construction:
+  - [
+      "Draw the grid",
+      "Leave 3 cm clear at the top and bottom of the 9 × 15 cm card. Draw nine 3 × 3 cm cells between them. Centre a row of three matching cells on the 13 × 3 cm strip.",
+    ]
+  - [
+      "Mark the white squares",
+      "🧑 Centre a 1 × 1 cm square in each cell shown in white. An adult cuts five holes in the card and three in the strip on a mat, then puts the knife away.",
+    ]
+  - [
+      "Fold both ends back",
+      "Lay the strip across the middle row. Match the centre holes. Fold both ends behind the card, leaving about 1 mm of space at each edge so the card can slide.",
+    ]
+  - [
+      "Check the slide",
+      "Hold the reader by its folds. Slide the card down to line up the top row. Can you see both outer holes fully against a bright wall? Loosen the folds if the card sticks.",
+    ]

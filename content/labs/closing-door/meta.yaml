@@ -1,0 +1,12 @@
+model: closing-door
+views:
+  preview: { position: [24, -45, 37], target: [0.8, 0, 7.5], scale: 45, size: [1440, 880] }
+  lab: { position: [19, -46, 34], target: [1, 0, 7.5], scale: 51, size: [1440, 735] }
+minutes: 35
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2–6
+comparison: drawings/coin-loads.svg

@@ -1,0 +1,12 @@
+model: domino-chain
+views:
+  preview: { position: [36, -99, 52], target: [0, 0, 2.2], lens: 106, size: [1440, 850] }
+  lab: { position: [39, -98, 52], target: [0, 0, 2.2], lens: 111, size: [1440, 650] }
+minutes: 20
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 cm
+comparison: drawings/gaps.svg

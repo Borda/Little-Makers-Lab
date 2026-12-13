@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="290" viewBox="0 0 550 290">
+  <defs>
+    <g id="card">
+      <rect x="3" y="6" width="75" height="75" rx="4" fill="#284c62" opacity=".27"/>
+      <rect width="75" height="75" rx="4" fill="#fff5df" stroke="#405966" stroke-width="2"/>
+      <path d="M9 55h57" stroke="#4b5560" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <g id="tilted">
+      <use href="#card"/>
+      <path d="M17 43 58 20" fill="none" stroke="#b53f1e" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g id="level">
+      <use href="#card"/>
+      <path d="M14 31.5h47" stroke="#236ba6" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect x="6" y="6" width="538" height="278" rx="20" fill="#a5cadc" data-map="hide"/>
+  <g transform="translate(67.5 104) rotate(-5 207.5 37.5)">
+    <use href="#tilted"/>
+    <use href="#tilted" x="85"/>
+    <use href="#level" x="170"/>
+    <use href="#tilted" x="255"/>
+    <use href="#tilted" x="340"/>
+  </g>
+</svg>

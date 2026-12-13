@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="168" viewBox="0 0 440 168">
+  <defs>
+    <g id="card">
+      <rect x="-23" y="-36" width="50" height="80" rx="2" fill="#114550"/>
+      <rect x="-25" y="-40" width="50" height="80" rx="2" fill="#FFD258" stroke="#153449" stroke-width="1.7"/>
+      <path d="M-23 36V-38H23" fill="none" stroke="#FFE6A5" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect data-map="hide" width="440" height="168" rx="9" fill="#21747A"/>
+  <g transform="translate(140 33)" stroke-linejoin="round">
+    <path d="M0 3L18 -1H160V8H18Z" fill="#114550"/>
+    <path d="M0 0L18 -4.2H160V4.2H18Z" fill="#F7CA8F" stroke="#153449" stroke-width="1.6"/>
+    <path d="M0 0L5 -1.5V1.5Z" fill="#153449"/>
+    <path d="M18 -4.2H160V4.2H18Z" fill="#F85832" stroke="#153449" stroke-width="1.6"/>
+    <path d="M19 -2H159" stroke="#FFA476" stroke-width="2"/>
+  </g>
+  <g transform="translate(52 96)" fill="#153449" text-anchor="middle">
+    <use xlink:href="#card"/>
+    <use xlink:href="#card" x="56"/>
+    <use xlink:href="#card" x="112"/>
+    <use xlink:href="#card" x="168"/>
+    <use xlink:href="#card" x="224"/>
+    <use xlink:href="#card" x="280"/>
+    <use xlink:href="#card" x="336"/>
+    <text x="0" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">1</text>
+    <text x="56" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">3</text>
+    <text x="112" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">4</text>
+    <text x="168" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">7</text>
+    <text x="224" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">10</text>
+    <text x="280" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">12</text>
+    <text x="336" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">15</text>
+  </g>
+</svg>

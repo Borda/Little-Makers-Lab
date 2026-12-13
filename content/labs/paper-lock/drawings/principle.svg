@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220">
+  <defs>
+    <g id="fixed-layers">
+      <!-- The books hold the fixed mat over a gap. The cards are spaced apart to reveal the windows. -->
+      <path d="M37 110 156 110 268 194 268 205 149 205 37 121Z M224 110 343 110 455 194 455 205 336 205 224 121Z" fill="#E6D6B2"/>
+      <path d="M37 110 156 110 268 194 149 194Z M224 110 343 110 455 194 336 194Z" fill="#62949f"/>
+      <path d="M268 194v11m187-11v11m-302-5h106m81 0h106" fill="none" stroke-width="2"/>
+      <path d="M69 107h238l104 78H173Z M210 139h41l19 14h-41Z" fill="#FFFAEF" fill-rule="evenodd"/>
+      <path d="M131 109h187l32 24H163Z M217 116h31l15 10h-31Z" fill="#FAC151" fill-rule="evenodd"/>
+    </g>
+    <path id="top-bolt" d="M162 66h68l88 46h-68Z M217 86h31l15 7h-31Z" fill="#80c5df" fill-rule="evenodd"/>
+    <path id="paper-key" d="M219 12h42v27h-12v44h-18V39h-12Z" fill="#de8e85"/>
+  </defs>
+  <g stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A and the mat keep the same position in both views. -->
+    <use href="#fixed-layers"/>
+    <use href="#top-bolt"/>
+    <use href="#paper-key"/>
+    <path d="M231 55h18" fill="none"/>
+    <path d="M240 84v7m0 7v7m0 7v11m0 7v7m0 7v14" fill="none" stroke="#1C62A4" stroke-width="4"/>
+    <path d="m240 171-8-13h16z" fill="#1C62A4" stroke="none"/>
+    <g transform="translate(480)">
+      <use href="#fixed-layers"/>
+      <!-- The upper bolt moves along its length, carrying its window away from the key. -->
+      <use href="#top-bolt" transform="translate(20 10.5)"/>
+      <use href="#paper-key"/>
+      <path d="M231 55h18" fill="none"/>
+      <path d="M269 68l26 14" fill="none" stroke="#1C62A4" stroke-width="4"/>
+      <path d="m303 86-14 1 6-11z" fill="#1C62A4" stroke="none"/>
+      <path d="M227 89h26" fill="none" stroke="#BC3B25" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

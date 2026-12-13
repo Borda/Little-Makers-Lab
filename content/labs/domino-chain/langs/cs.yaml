@@ -1,0 +1,30 @@
+title: Řetězový stroj
+question: 🔮 Odhadni – Kdy domino rozjede autíčko?
+materials:
+  - item: 🟨 Kousek pásky
+    detail: na značku vedle kola
+tools:
+  - item: 🧱 6 stejných domin
+    detail: asi 5 cm na výšku
+    alternative: ploché dřevěné kostky
+  - item: 🛒 Lehké autíčko
+    detail: volně otočná kola
+  - item: 📏 Pravítko a tužka
+steps:
+  - 🧑 Na hladké rovné podlaze seřaď 6 dílků nastojato. 📏 Mezi stěnami nech 2 cm.
+  - Dej autíčko zadkem k poslednímu dílku, 1 cm od něj. Vedle kola nalep značku.
+  - Zapiš tip ano či ne. Lehce sklop první dílek k dalšímu. ✅ Pohnulo se kolo vůči značce?
+  - Zapiš výsledek. Opakuj s mezerami 3 cm a 6 cm. Stejné auto nech 1 cm za řadou.
+rows: [Mezera, Můj tip, "Jede?"]
+variants: [2 cm, 3 cm, 6 cm]
+reason: Padající dílek strčí do dalšího. Když na něj nedosáhne, řetěz se přeruší.
+help: Uvolněte místo mimo průchod. Dílky držte mimo dosah dětí do 3 let.
+challenges:
+  - Ukaž, kde se pád zastavil.
+  - Jaká největší mezera ještě rozjela auto?
+  - U mezery, kde auto jelo, zvětši jen odstup auta. Zkus to znovu.
+how: 🛠️ Sestav řadu
+why: 💡 Pochop řetěz
+test: 🧪 Vyzkoušej mezery
+improve: 🚀 Vylepši řetěz
+gap: Od domina k autu

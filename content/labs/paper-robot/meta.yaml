@@ -1,0 +1,12 @@
+model: paper-robot
+views:
+  preview: { position: [0, -14, 53], target: [0, 0, 0], scale: 41, size: [1440, 880] }
+  lab: { position: [0, -13, 53], target: [0, 0, 0], scale: 43, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 × 5 cm
+comparison: drawings/commands.svg

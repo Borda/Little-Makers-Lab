@@ -1,0 +1,60 @@
+title: Automatizace a logika
+question: Co spustí otevírání dveří u obchodu?
+invitation: Na přechodu zmáčkneš tlačítko a čekáš na zelenou. Jaká pravidla bys semaforu vymyslel?
+lessons:
+  conditions:
+    title: Kdo otevře dveře, když máš plné ruce?
+    principle: Neseš nákup a blížíš se ke dveřím. Otevřou se pod jednou podmínkou. Když čidlo zachytí tvůj pohyb, motor odsune obě křídla dveří.
+    cases:
+      paper-lock:
+        - Lampa na zahradě
+        - Tahle lampa čeká na dvě věci. Rozsvítí se, jen když je tma a zároveň čidlo zachytí pohyb.
+      tap:
+        - Kohoutek na ruce
+        - Čidlo pod kohoutkem zaznamená ruce a ventil pustí vodu. Když ruce odtáhneš, ventil ji zase zastaví.
+      ticket-rule:
+        - Vstupenka na výstavu
+        - Čtečka porovná datum na lístku s dnešním dnem. Když ukážeš včerejší lístek, branka zůstane zavřená.
+    sketch: Nakresli, kdy se lampa večer rozsvítí.
+  sequence:
+    title: Proč robot minul hvězdu?
+    principle: Robot se má po třech krocích otočit doleva a popojet o dvě políčka. Co když zatočí už po druhém kroku? I se stejnými povely záleží na jejich pořadí.
+    cases:
+      domino-chain:
+        - Řada domina
+        - Každá padající kostka strčí do další. Co se stane na konci řady, když uprostřed jednu vynecháš?
+      grid-algorithm:
+        - Robot na políčku
+        - Otočka změní směr dalšího kroku. Když ji robot provede až po kroku, skončí na jiném políčku.
+      binary-search:
+        - Hledání v knize
+        - Hledáš stránku 60. Otevři knihu uprostřed. Je číslo menší? Hledej jen vpravo. Kterou část otevřeš teď?
+    sketch: Nakresli trasu s odbočkou o krok dřív.
+  routing:
+    title: Kdo rozhodne, kam pojede vlak?
+    principle: Před nádražím se kolej větví. Pohyblivá část výhybky navede kola na jednu ze dvou kolejí. Vlak přijíždí pokaždé stejnou cestou. Dál jede podle toho, jak je výhybka nastavená.
+    cases:
+      marble-diverter:
+        - Vlak na rozcestí
+        - Výhybka může poslat vlak k nástupišti, nebo na vedlejší kolej. Sleduj, která kolej na ni právě navazuje.
+      shower:
+        - Sprcha u vany
+        - Přepínač na baterii mění cestu vody. Podle jeho polohy voda teče buď do vany, nebo do sprchy.
+      slide:
+        - Skluz na třídicí lince
+        - Na pásu přijíždějí krabice. Pohyblivá klapka nechá krabici projet, nebo ji pošle na skluz do strany.
+    sketch: Nakresli, kam vlak odbočí po přestavení výhybky.
+  sorting-questions:
+    title: Jak roztřídit hromadu knoflíků?
+    principle: Vysypeš krabičku a hledáš velký žlutý knoflík. Nejdřív necháš jen žluté a potom z nich vybereš velké. Zůstanou stejné knoflíky, když nejprve vybereš velké a až pak žluté?
+    cases:
+      mystery-object:
+        - Hádání hraček
+        - Na otázku „Má kolečka?“ odpovíš ano nebo ne. Odpověď tě pošle k další otázce.
+      punched-card:
+        - Okénka na kartě
+        - Každé okénko zkouší jedno místo. Je v něm dírka? Pokud ano, projde světlo.
+      diameter-sorter:
+        - Síto na písek
+        - Malá zrnka projdou otvorem, velké kamínky zůstanou nahoře. Velikost otvoru určuje hranici.
+    sketch: Vyber dva knoflíky dvěma otázkami.

@@ -1,0 +1,12 @@
+model: encoded-picture
+views:
+  preview: { position: [0, -13, 54], target: [0, 0, 0], scale: 50, size: [1440, 880] }
+  lab: { position: [0, -14, 54], target: [0, 0, 0], scale: 51, size: [1440, 760] }
+minutes: 25
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 × 2 cm
+comparison: drawings/grids.svg

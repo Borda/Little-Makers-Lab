@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="620" height="280" viewBox="0 0 620 280">
+  <rect data-map="hide" x="2" y="2" width="616" height="276" rx="19" fill="#CBDDEB"/>
+  <path d="M37 218L485 239L589 194L172 175Z" fill="#ABC3D7"/>
+  <path d="M39 80Q74 49 103 83L94 86Q72 64 43 90Z" fill="#1C62A4"/>
+  <path d="M108 92L83 79L99 70Z" fill="#1C62A4"/>
+  <defs>
+    <g id="domino" stroke="#483019" stroke-width="2.4" stroke-linejoin="round">
+      <path d="M0 0L14 0L43 -16L29 -16Z" fill="#FFE19C"/>
+      <path d="M0 0H14V89H0Z" fill="#B7742A"/>
+      <path d="M14 0L43 -16V73L14 89Z" fill="#F2B854"/>
+      <path d="M18 42L39 30" stroke-width="1.6"/>
+      <g fill="#153449" stroke="none">
+        <ellipse cx="22" cy="14" rx="3.1" ry="3.8"/>
+        <ellipse cx="35" cy="18" rx="3.1" ry="3.8"/>
+        <ellipse cx="24" cy="53" rx="3.1" ry="3.8"/>
+        <ellipse cx="29" cy="59" rx="3.1" ry="3.8"/>
+        <ellipse cx="35" cy="65" rx="3.1" ry="3.8"/>
+      </g>
+    </g>
+    <g id="wheel">
+      <circle r="13.5" fill="#273640" stroke="#16252D" stroke-width="2"/>
+      <circle r="7" fill="#B8C6CC" stroke="#738896" stroke-width="2"/>
+      <circle r="2.1" fill="#536976"/>
+    </g>
+  </defs>
+  <use xlink:href="#domino" x="51" y="127"/>
+  <use xlink:href="#domino" x="112" y="129"/>
+  <use xlink:href="#domino" x="173" y="131"/>
+  <use xlink:href="#domino" x="234" y="133"/>
+  <use xlink:href="#domino" x="295" y="135"/>
+  <use xlink:href="#domino" x="356" y="137"/>
+  <g transform="translate(-29 0)">
+    <g stroke="#642D28" stroke-width="2.4" stroke-linejoin="round">
+      <path d="M435 217L437 197L463 181L483 162L518 153L538 169L553 170L574 181V204L549 214Z" fill="#A54834"/>
+      <path d="M437 197L462 193L478 173L515 171L537 190L555 194L572 181L551 171L535 166L518 153L483 162L462 182Z" fill="#F58D63"/>
+      <path d="M469 191L483 176L513 175L528 190Z" fill="#285061"/>
+      <path d="M484 175L484 164L517 155L512 171Z" fill="#567E8D"/>
+      <path d="M514 173L519 157L535 170L550 183L535 189Z" fill="#396678"/>
+      <path d="M437 197L462 193L528 191L555 194V217L435 217Z" fill="#DE6548"/>
+      <path d="M555 194L573 181V203L555 217Z" fill="#B94D38"/>
+      <path d="M438 207L454 205M556 202L569 194" fill="none" stroke="#FAD6AB" stroke-width="3.5"/>
+      <path d="M499 198H510" stroke="#763D32" stroke-linecap="round"/>
+    </g>
+    <use xlink:href="#wheel" x="462" y="217"/>
+    <use xlink:href="#wheel" x="532" y="217"/>
+    <path d="M457 234H465L461 246H453Z" fill="#FAC151" stroke="#845714" stroke-width="1.6"/>
+  </g>
+  <path d="M552 213H575V207L592 218L575 229V223H552Z" fill="#1C62A4"/>
+</svg>

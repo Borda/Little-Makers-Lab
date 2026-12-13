@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="entrance">
+      <path d="M39 292V31H451V292Z" fill="#FFFAEF"/>
+      <path d="M52 291V63H438V291M53 264H437" stroke="#A0B3BC" stroke-width="5"/>
+      <path d="M22 292H467M39 63H451"/>
+      <rect x="213" y="35" width="64" height="26" rx="10" fill="#385367" stroke-width="4"/>
+      <path d="M131 334L152 293M359 334L338 293M48 316H442" stroke="#88ABBA" stroke-width="4"/>
+    </g>
+    <g id="door">
+      <rect width="102" height="229" y="63" fill="#92CBE6"/>
+      <rect width="84" height="210" x="9" y="73" fill="#C5E6F3" stroke="#486E86" stroke-width="3"/>
+      <path d="M21 191L54 158M30 212L75 167" stroke="#FFFFFF" stroke-width="8"/>
+      <path d="M11 231H91" stroke="#F0A749" stroke-width="15"/>
+      <path d="M11 224H91M11 238H91" stroke="#B67532" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#E3F0FF"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#E0F5EF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g>
+      <use xlink:href="#entrance"/>
+      <use xlink:href="#door" x="49"/>
+      <use xlink:href="#door" x="339"/>
+      <use xlink:href="#door" x="143"/>
+      <use xlink:href="#door" x="245"/>
+      <circle cx="245" cy="48" r="6" fill="#AEC4CD" stroke="none"/>
+    </g>
+    <g transform="translate(511 0)">
+      <use xlink:href="#entrance"/>
+      <use xlink:href="#door" x="49"/>
+      <use xlink:href="#door" x="339"/>
+      <circle cx="245" cy="48" r="7" fill="#9AF68E" stroke="none"/>
+      <path d="M225 72Q245 81 265 72M207 84Q245 102 283 84" stroke="#066E69" stroke-width="6"/>
+      <path d="M139 135H67L84 119M67 135L84 151M351 135H423L406 119M423 135L406 151" stroke="#066E69" stroke-width="9"/>
+      <ellipse cx="244" cy="330" rx="60" ry="12" fill="#AFD0C7" stroke="none"/>
+      <g transform="translate(244 0)">
+        <path d="M-25 256L-33 312H-9L2 274L11 301H38L25 256Z" fill="#376BAF"/>
+        <path d="M-34 307H-10Q-4 315 -8 327H-44Q-49 313 -34 307ZM13 294H38L46 308H14Z" fill="#FE9059"/>
+        <path d="M-42 320H-10M18 303H40" stroke="#FFFAEF" stroke-width="4"/>
+        <path d="M-38 215L-52 242Q-60 259 -46 260Q-36 263 -27 236M39 219L54 237Q59 247 47 251Q39 253 26 232" fill="#D98E58"/>
+        <path d="M-18 181Q-45 185 -50 220L-30 232L-29 262H31L29 227L49 214Q40 184 18 181Z" fill="#FAC151"/>
+        <path d="M-13 169H13V191H-13Z" fill="#D98E58"/>
+        <path d="M-35 142Q-51 138 -46 153Q-43 163 -32 160Q0 198 32 160Q44 163 46 153Q50 138 35 142Z" fill="#D98E58"/>
+        <path d="M-35 150Q-56 127 -33 118Q-29 101 -12 108Q7 91 19 108Q39 101 39 121Q50 131 35 150Q19 170 0 165Q-22 169 -35 150Z" fill="#795034"/>
+        <path d="M-23 125Q-19 117 -8 118M3 116Q8 111 15 119" stroke="#B97E55"/>
+        <rect x="-24" y="188" width="48" height="65" rx="16" fill="#E95E46"/>
+        <rect x="-17" y="219" width="34" height="23" rx="6" fill="#FFAD74" stroke-width="4"/>
+      </g>
+    </g>
+  </g>
+</svg>

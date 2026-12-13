@@ -1,0 +1,12 @@
+model: punched-card
+views:
+  preview: { position: [-2, -16, 44], target: [0, 0, 0], scale: 30, size: [1440, 880] }
+  lab: { position: [1, -12, 42], target: [0, 0, 0], scale: 32, size: [1440, 740] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 cm
+comparison: drawings/rows.svg

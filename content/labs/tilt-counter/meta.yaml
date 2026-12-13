@@ -1,0 +1,12 @@
+model: tilt-counter
+views:
+  preview: { position: [-5, -24, 42], target: [0, 0, 0], scale: 35, size: [1440, 880] }
+  lab: { position: [-5, -24, 42], target: [0, 0, 0], scale: 34, size: [1440, 760] }
+minutes: 20
+age: 10–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 × 5 cm
+comparison: drawings/trials.svg

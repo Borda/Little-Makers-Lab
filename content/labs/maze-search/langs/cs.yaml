@@ -1,0 +1,26 @@
+title: Bludiště s návratem
+question: 🔮 Odhadni – Na kolik kroků dojdeš k cíli?
+materials:
+  - item: 📄 1 list papíru A4
+tools:
+  - item: 📏 Pravítko, tužka a guma
+  - item: 🧱 1 figurka
+    alternative: kostka
+steps:
+  - 📏 U stolu překresli mapu s body po 3 cm. Polož figurku na kroužek.
+  - Zkus první volný směr z řádku tabulky. Nový úsek označ čárkou na obou koncích.
+  - Zbývají jen označené cesty? Vrať se k poslední volné odbočce. Počítej i kroky zpět.
+  - ✅ U křížku zapiš součet. Smaž čárky, vrať figurku na start a zkus další řádek.
+rows: [Pořadí, Můj tip, Kroky]
+variants: [Nahoru · vpravo · dolů, Vpravo · dolů · nahoru, Dolů · nahoru · vpravo]
+reason: Čárky ukazují, kudy jsi prošel. Po návratu zkus další odbočku.
+help: Přidržte pravítko. Při posunutí figurky hru zastavte a obnovte polohu.
+challenges:
+  - Ukaž slepou uličku a cestu zpět.
+  - Jaký byl rozdíl mezi krajními počty kroků?
+  - Přesuň cíl. Které pořadí teď vyhraje? Ověř to.
+how: 🛠️ Nakresli bludiště
+why: 💡 Pochop, k čemu je návrat
+test: 🧪 Vyzkoušej tři pořadí
+improve: 🚀 Vylepši hledání
+gap: Krok mezi body

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236" height="82" viewBox="0 0 236 82">
+  <defs>
+    <rect id="card" width="25" height="40" rx="1.5" stroke-width="1.8"/>
+  </defs>
+  <text x="118" y="18" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold" fill="#153449" text-anchor="middle">10 &gt; 7</text>
+  <g transform="translate(6.5 31)" stroke="#153449" fill="#FFD258">
+    <g opacity="0.45">
+      <use xlink:href="#card"/>
+      <use xlink:href="#card" x="33"/>
+      <use xlink:href="#card" x="66"/>
+    </g>
+    <path d="M-1 35L92 5" stroke="#485865" stroke-width="3.2" stroke-linecap="round"/>
+    <use xlink:href="#card" x="99"/>
+    <text x="111.5" y="28" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="23" font-weight="bold" text-anchor="middle">7</text>
+    <rect x="127.5" y="-6" width="100" height="52" rx="6" fill="#E5F4FF" stroke="#2065AA" stroke-width="2.5"/>
+    <use xlink:href="#card" x="132"/>
+    <use xlink:href="#card" x="165"/>
+    <use xlink:href="#card" x="198"/>
+  </g>
+  <path d="M153 11H184V20" stroke="#2065AA" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M177 16L184 25L191 16Z" fill="#2065AA"/>
+</svg>

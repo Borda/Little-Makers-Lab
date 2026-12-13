@@ -1,0 +1,46 @@
+title: Lost paper robot
+question: 🔮 Predict – Which command gets the robot to the star?
+materials:
+  - item: 📄 1 sheet of paper
+    detail: at least 17 × 17 cm
+  - item: 📄 7 paper cards
+    detail: 4 × 4 cm
+tools:
+  - item: 📏 1 ruler
+  - item: 🖊️ 1 marker
+    alternative: pencil
+steps:
+  - 🧑 Copy the map at a table. Draw a robot on a card and put it on the circle.
+  - Make six arrow cards. Set out row 1. Predict where the robot will stop before each run.
+  - Read from the left. Move the robot one square per arrow. Stop before the cross or edge.
+  - ✅ Record cross, edge or star. Try rows 2 and 3 from the circle. Change only the second arrow.
+rows: [Row, My guess, End]
+variants: ["1", "2", "3"]
+reason: Once you find the first faulty command, try changing that one. Fixing commands is called debugging.
+help: Help copy the marks into the right squares. If the map shifts, put it back and start again.
+challenges:
+  - Point to the square the robot must avoid.
+  - Act as the robot. Which command stops you? Show a friend.
+  - Move the cross. Propose a fix and test it.
+how: 🛠️ Make a map and commands
+why: 💡 Understand debugging
+test: 🧪 Test the repair
+improve: 🚀 Improve the program
+gap: One square measures
+construction:
+  - [
+      "Nine squares",
+      "On a sheet at least 17 × 17 cm, draw a square with sides of 15 cm. Mark every 5 cm along each side. Join opposite marks. Do you have three rows of three squares?",
+    ]
+  - [
+      "Start and goal",
+      "🧑 Check the symbols with an adult. Put the circle at bottom left, the cross in the middle and the star at top right. Draw a robot on one 4 × 4 cm card.",
+    ]
+  - [
+      "Six commands",
+      "Place the robot on the circle. Does it fit between the lines? Draw one arrow on each of the six remaining cards. Three point right, two point up and one points left.",
+    ]
+  - [
+      "The first row",
+      "To the right of the map, lay out an up arrow followed by three right arrows. Put the two spares below. Point to the second card in the top row. Only this card will change.",
+    ]

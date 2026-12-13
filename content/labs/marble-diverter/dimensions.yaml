@@ -1,0 +1,23 @@
+# Centimetres. Measure ramp pieces in their own inclined plane.
+board: 24
+board_thickness: 0.3
+lane_width: 12
+rail_height: 2.5
+card_thickness: 0.12
+divider_length: 9
+flap_length: 9
+marble_diameter: 1.5
+start_from_high_edge: 3
+
+# Representative household supports and tubs.
+box_front_y: -10.2
+box_depth: 29
+box_width: 23
+book_height: 4
+book_front_y: 9.5
+cup_height: 7.5
+cup_width: 7.5
+cup_depth: 7.5
+cup_centre_y: -12.1
+cup_wall: 0.05
+exit_height_above_cups: 1

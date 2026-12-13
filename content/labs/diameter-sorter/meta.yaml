@@ -1,0 +1,12 @@
+model: diameter-sorter
+views:
+  preview: { position: [-7, -61, 43], target: [0, -4, 5], scale: 50, size: [1440, 880] }
+  lab: { position: [-4, -60, 42], target: [0, -4, 5], scale: 54, size: [1440, 720] }
+minutes: 30
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 / 8 / 10 cm
+comparison: drawings/diameters.svg

@@ -1,0 +1,26 @@
+title: Tajný předmět
+question: 🔮 Odhadni – Stačí dvě otázky, abys poznal tajně vybranou hračku?
+materials:
+  - item: 📄 1 list papíru A4
+tools:
+  - item: 🧱 3 velké díly
+    detail: míček, kostka a dlouhý kvádr
+  - item: ✏️ Tužka
+steps:
+  - Prohlédni si 3 díly. Napiš „Je to koule?“ a přikresli šipky ANO a NE.
+  - Za ANO nakresli míček. Za NE napiš „Je to kostka?“ a větvi ke kostce (ANO) a kvádru (NE).
+  - Hráč tajně zvolí díl. Tipni počet otázek. Ptej se shora a sleduj šipky ANO či NE.
+  - ✅ Ukaž výsledek, ověř ho a zapiš počet otázek. Zkus i další dva díly.
+rows: [Tajný díl, Tip otázek, Počet otázek]
+variants: [Míček, Kostka, Kvádr]
+reason: Každá odpověď tě pošle po jedné větvi. Na konci zůstane jediná možnost.
+help: Připravte velké díly bez volných částí. Pomozte zapsat otázky.
+challenges:
+  - Ukaž, kde se cesta rozděluje.
+  - Porovnej počty otázek pro míček a kvádr.
+  - Začni otázkou na kostku. Překresli a ověř mapu.
+how: 🛠️ Postav mapu otázek
+why: 💡 Pochop větvení
+test: 🧪 Vyzkoušej tři tajné díly
+improve: 🚀 Vylepši mapu
+gap: Velikost listu

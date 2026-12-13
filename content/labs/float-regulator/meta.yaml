@@ -1,0 +1,12 @@
+model: float-regulator
+views:
+  preview: { position: [-10, -53, 32], target: [0, 0, 4], scale: 48, size: [1440, 587] }
+  lab: { position: [-10, -53, 32], target: [0, 0, 4], scale: 48, size: [1440, 587] }
+minutes: 35–45
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/levels.svg

@@ -1,0 +1,12 @@
+model: traffic-lights
+views:
+  preview: { position: [-10, -27, 38], target: [0, -1.35, 0], scale: 32, size: [1440, 880] }
+  lab: { position: [0, -26, 43], target: [0, -1.4, 0], scale: 34, size: [1440, 760] }
+minutes: 20
+age: 10–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 × 8 cm
+comparison: drawings/sequence.svg

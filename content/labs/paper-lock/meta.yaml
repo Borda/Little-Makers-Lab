@@ -1,0 +1,29 @@
+model: paper-lock
+views:
+  preview: { position: [5, -24, 35], target: [0, 0, 2], scale: 27.8, size: [1120, 715] }
+  lab: { position: [5, -24, 35], target: [0, 0, 2], scale: 27.8, size: [1280, 818] }
+minutes: 25–35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: guide
+image: drawings/cover.svg
+illustrations:
+  - drawings/parts.svg
+  - drawings/mat.svg
+  - drawings/bolts.svg
+  - drawings/positions.svg
+  - drawings/key.svg
+troubleshooting:
+  - { image: drawings/sagging-base.svg, step: 2 }
+  - { image: drawings/tilted-key.svg, step: 4 }
+trial_values: [1, 2]
+sheet:
+  image: drawings/template.svg
+  outlines_mm:
+    - [140, 130, 1]
+    - [110, 40, 2]
+    - [28, 50, 1]
+    - [24, 24, 1]
+    - [18, 18, 2]
+    - [50, 50, 1]

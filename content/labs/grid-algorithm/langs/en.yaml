@@ -1,0 +1,31 @@
+title: Algorithm on a square grid
+question: 🔮 Predict – How many bends are on each route to the treasure?
+materials:
+  - item: 📄 1 sheet of paper
+    detail: at least 17 × 17 cm
+  - item: 📄 4 paper cards
+    alternative: paper scraps
+tools:
+  - item: 📏 1 ruler
+  - item: 🖊️ 1 marker
+    alternative: pencil
+  - item: 🧱 1 block
+    detail: with 4 cm sides
+steps:
+  - 🧑 At a table, draw a 3 × 3 grid. Mark the treasure with an X at the top right.
+  - Draw two right arrows and two up arrows, one per card. Copy row 1 below.
+  - Write your guess. Start the block at the bottom left. Your friend reads from left to right, moving one square per arrow in the direction it points.
+  - ✅ Record the turns. Return to the start. Repeat for rows 2 and 3.
+rows: [Row, My guess, Turns]
+variants: ["1", "2", "3"]
+reason: Your list of moves is an algorithm. Each change of direction is a turn.
+help: Sit side by side. If the cards shift, pause the game and help put the row back in order using the picture.
+challenges:
+  - Point to the first turn.
+  - How many extra turns in 3 versus 1?
+  - Reverse the order. More turns? Test it.
+how: 🛠️ Build a route with arrows
+why: 💡 Understand the algorithm
+test: 🧪 Test three routes
+improve: 🚀 Improve the route
+gap: Each square measures

@@ -1,0 +1,11 @@
+# Centimetres. Hold the card at row 2 in the opening view.
+card: [9, 15, 0.04]
+reader: [13, 3, 0.045]
+reader_face: 9.2
+guide_height: 0.12
+hole_side: 1
+pitch: 3
+pattern:
+  - [1, 0, 1]
+  - [0, 1, 0]
+  - [1, 1, 0]

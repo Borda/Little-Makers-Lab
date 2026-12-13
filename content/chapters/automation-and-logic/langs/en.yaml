@@ -1,0 +1,60 @@
+title: Automation and logic
+question: What makes the doors open at a shop?
+invitation: You press the crossing button and wait for green. What rules would you give the lights?
+lessons:
+  conditions:
+    title: Who opens the doors for you?
+    principle: You approach the doors carrying bags. The doors open on one condition. When a sensor picks up your movement, a motor slides the two panels apart.
+    cases:
+      paper-lock:
+        - Garden light
+        - This lamp waits for two things. It comes on only when it is dark and a sensor picks up movement.
+      tap:
+        - Hands under a tap
+        - A sensor spots your hands under the tap and a valve lets water through. Take your hands away and the valve shuts.
+      ticket-rule:
+        - Exhibition ticket
+        - A reader checks the date on your ticket against today’s date. Show yesterday’s ticket and the gate stays shut.
+    sketch: Draw when the garden light will come on.
+  sequence:
+    title: Why did the robot miss the star?
+    principle: The robot must turn left after three steps and move two squares. What if it turns after just two steps? Even with the same commands, the order matters.
+    cases:
+      domino-chain:
+        - A line of dominoes
+        - Each falling domino tips the next one over. What happens at the end of the line if you leave one out in the middle?
+      grid-algorithm:
+        - Robot on a grid
+        - A turn changes the direction of the next step. If the robot steps before it turns, it ends up on another square.
+      binary-search:
+        - Finding a page
+        - Find page 60. Open the book in the middle. Is the number smaller? Search only to the right. Where will you look next?
+    sketch: Draw the path with the turn one step early.
+  routing:
+    title: What decides where the train goes?
+    principle: Before the station, one track splits in two. A moving part of the track switch guides the wheels onto one branch. The train comes in along the same route each time. Where it goes next depends on the switch setting.
+    cases:
+      marble-diverter:
+        - Train at a junction
+        - The switch can send a train to the platform or onto a siding. Look to see which track it connects to.
+      shower:
+        - Shower over a bath
+        - A switch on the tap changes the route the water takes. Its position sends water into the bath or through the shower head.
+      slide:
+        - Chute on a sorting line
+        - Boxes arrive on a belt. A moving gate lets a box pass or sends it down a chute to one side.
+    sketch: Draw where the train will go when the switch moves.
+  sorting-questions:
+    title: How can you sort a pile of buttons?
+    principle: You need a big yellow button. First keep only yellow buttons and then pick the big ones. Will you get the same set if you pick big ones first and then yellow ones?
+    cases:
+      mystery-object:
+        - Guess the toy
+        - Does it have wheels? A yes or no answer sends you to the next question.
+      punched-card:
+        - Card reader
+        - Each window tests one place. Is there a hole? If there is, light can get through.
+      diameter-sorter:
+        - Sand sieve
+        - Small grains pass through a hole. Big stones stay on top. Hole size sets the boundary.
+    sketch: Pick out two buttons with two questions.

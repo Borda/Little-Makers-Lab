@@ -1,0 +1,26 @@
+title: Halving the search
+question: 🔮 Predict – How many cards will you turn over to find your number?
+materials:
+  - item: 📄 7 opaque cards
+    alternative: thick paper scraps
+tools:
+  - item: ✏️ 1 pencil
+    alternative: coloured pencil
+steps:
+  - 🧑 Copy the numbers in the picture, one per card. On a table, sort them from left to right, smallest first. Turn each face down in place.
+  - Find 3. Write your guess. Turn over the middle card. A match? Stop.
+  - Want a smaller number? Keep only the cards on the left. Larger? Keep only those on the right. Slide the rest away. Reveal the new middle. Repeat until you find a match.
+  - ✅ Record how many cards you turned over. Compare with your guess. Reset the whole row face down. Try 15 and then 7 the same way.
+rows: [Find, My guess, Turns]
+variants: ["3", "15", "7"]
+reason: In a sorted row, larger numbers lie to the right. You want 10 and turn over 7. Which three cards do you keep?
+help: Check the order. Cards mixed up? Pause and rebuild the row.
+challenges:
+  - Point to the middle card in a row of three.
+  - How many extra turns did 15 take compared with 3?
+  - Look for 15 one card at a time from the left. Guess and test.
+how: 🛠️ Build a row of cards
+why: 💡 Understand halving
+test: 🧪 Test three numbers
+improve: 🚀 Improve your search
+gap: Each card measures about

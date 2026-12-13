@@ -1,0 +1,46 @@
+title: Třídění podle průměru
+question: 🔮 Odhadni – Kterým nejmenším otvorem každá koule propadne?
+materials:
+  - item: 📦 Karton 34 × 14 cm
+  - item: 📦 Krabice
+    detail: asi 30 × 12 × 11 cm uvnitř
+  - item: 📄 Starý papír a páska
+tools:
+  - item: 📏 Pravítko a kružítko
+    alternative: kulatá víčka
+  - item: 🔪 Nůž a podložka pro dospělého
+steps:
+  - 📏 Vyznač kruhy o průměru 6, 8 a 10 cm. Mezi kruhy nech 2 cm.
+  - 🧑 Ukaž kruhy k vyříznutí. Přilep delší okraj kartonu k otevřené krabici jako víko.
+  - Zmačkej papír a oblep ho páskou. Vytvoř pevné koule o průměru asi 5, 7 a 9 cm.
+  - ✅ Tipni první otvor. Zkoušej od nejmenšího. Netlač. Zapiš výsledek a vyndej kouli.
+rows: [Koule, Můj tip, První otvor]
+variants: [5 cm, 7 cm, 9 cm]
+reason: Průměr měří šířku přes střed. Koule propadne otvorem, který je širší než ona.
+help: Řežte na podložce. Ukliďte nůž. Koule aspoň 5 cm. Prohýbá se víko? Zastavte.
+challenges:
+  - Najdi největší otvor.
+  - Ukaž, kudy koule projde. O kolik je otvor širší?
+  - Začni největším otvorem. Tipni a zkus výsledek.
+how: 🛠️ Postav třídírnu
+why: 💡 Pochop průměr
+test: 🧪 Vyzkoušej tři koule
+improve: 🚀 Vylepši třídění
+gap: Průměry otvorů
+construction:
+  - [
+      "Vyznač tři středy",
+      "Polož karton 34 × 14 cm na šířku. V polovině výšky, 7 cm od okraje, veď čáru. Na ní vyznač tři středy ve vzdálenosti 6, 15 a 26 cm od levé hrany.",
+    ]
+  - [
+      "Obkresli otvory",
+      "Kolem středů nakresli zleva kruhy o průměru 6, 8 a 10 cm. Kružítko rozevři vždy na polovinu průměru. Mezi sousedními kruhy mají zbýt 2 cm kartonu.",
+    ]
+  - [
+      "Připevni víko",
+      "🧑 Dospělý vyřízne kruhy na podložce a uklidí nůž. Vycentruj víko na krabici. Páskou spoj zadní dlouhé hrany. Zkus víko odklopit. Prohýbá se? Zastav.",
+    ]
+  - [
+      "Změř papírové koule",
+      "Zmačkej papír a každou kouli zpevni páskou. U pravítka změř nejširší místo. Připrav koule široké asi 5, 7 a 9 cm. Žádná nesmí být menší než 5 cm.",
+    ]

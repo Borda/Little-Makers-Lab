@@ -1,0 +1,31 @@
+title: Algoritmus na čtvercové síti
+question: 🔮 Odhadni – Kolikrát kostka cestou k pokladu změní směr?
+materials:
+  - item: 📄 1 list papíru
+    detail: aspoň 17 × 17 cm
+  - item: 📄 4 papírové kartičky
+    alternative: útržky papíru
+tools:
+  - item: 📏 1 pravítko
+  - item: 🖊️ 1 fix
+    alternative: tužka
+  - item: 🧱 1 kostka
+    detail: se stranou 4 cm
+steps:
+  - 🧑 U stolu narýsuj síť 3 × 3 políčka. Vpravo nahoře označ poklad křížkem.
+  - Na dvě kartičky nakresli šipku doprava, na dvě nahoru. Slož řadu 1 podle obrázku.
+  - Zapiš tip. Kamarád začne s kostkou vlevo dole. Čte šipky zleva. Podle každé posune kostku o jedno políčko.
+  - ✅ Zapiš počet změn směru. Vrať kostku na start. Zkus i řady 2 a 3.
+rows: [Řada, Můj tip, Zatáčky]
+variants: ["1", "2", "3"]
+reason: Řada šipek je tvůj algoritmus. Dvě různé šipky za sebou značí zatáčku.
+help: Sedněte si vedle sebe. Pokud se kartičky posunou, zastavte hru a obnovte řadu podle obrázku.
+challenges:
+  - Ukaž prstem první zatáčku.
+  - O kolik zatáček se liší první a třetí cesta?
+  - Obrať pořadí. Bude víc zatáček? Ověř to.
+how: 🛠️ Postav cestu ze šipek
+why: 💡 Pochop algoritmus
+test: 🧪 Vyzkoušej tři cesty
+improve: 🚀 Vylepši cestu
+gap: Jedno políčko měří

@@ -1,0 +1,12 @@
+model: maze-search
+views:
+  preview: { position: [-4, -26, 37], target: [0, 0, 0], scale: 27, size: [1440, 620] }
+  lab: { position: [-4, -26, 37], target: [0, 0, 0], scale: 27, size: [1440, 620] }
+minutes: 20–25
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 cm
+comparison: drawings/map.svg

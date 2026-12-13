@@ -1,0 +1,28 @@
+title: Obrázek zakódovaný po řádcích
+question: 🔮 Odhadni – Na který obrázek ti stačí nejméně čísel?
+materials:
+  - item: 📄 3 listy papíru
+    detail: aspoň 14 × 20 cm
+    alternative: čtverečkovaný papír
+tools:
+  - item: 📏 1 pravítko
+  - item: 🖊️ 1 černý fix
+    alternative: tmavá tužka
+steps:
+  - 🧑 U stolu narýsuj na dva listy po třech sítích 6 × 3. Na první překresli vzory.
+  - Na třetí list zapisuj po řádcích počty políček v úsecích jedné barvy. Čti zleva a začni bílou, třeba 0.
+  - Kamarádovi dej jen čísla a prázdné sítě. Ať podle čísel vybarví řádky odshora.
+  - ✅ Porovnejte políčka. U každého obrázku zapiš shodu a počet zapsaných čísel.
+rows: [Obrázek, Čísel, Shoda]
+variants: ["1", "2", "3"]
+reason: Jedno číslo zastoupí souvislý úsek. Střídá-li se barva často, přibývá čísel.
+help: Pomozte s rýsováním. Když součet v řádku není 6, zkontrolujte počty před vybarvením.
+challenges:
+  - Najdi nejdelší černý úsek.
+  - Který obrázek má víc čísel než políček?
+  - Zkrať kód změnou jednoho políčka. Ověř to.
+how: 🛠️ Vytvoř kód
+why: 💡 Pochop zápis
+test: 🧪 Obnov obrázky
+improve: 🚀 Vylepši kód
+gap: Jedno políčko měří

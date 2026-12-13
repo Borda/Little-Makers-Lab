@@ -1,0 +1,26 @@
+title: Backtracking maze
+question: 🔮 Predict – How many moves will it take to reach the goal?
+materials:
+  - item: 📄 1 A4 sheet of paper
+tools:
+  - item: 📏 Ruler, pencil and eraser
+  - item: 🧱 1 counter
+    alternative: toy block
+steps:
+  - 📏 Copy the map at a table, with points 3 cm apart. Put your counter on the ring.
+  - Try the first unmarked direction in the table row. Mark both ends of each new stretch.
+  - Are all the paths marked? Go back to the last untried turn. Count backward moves too.
+  - ✅ Record the total at the cross. Erase the marks, reset the counter and try the next row.
+rows: [Order, My guess, Moves]
+variants: [Up · right · down, Right · down · up, Down · up · right]
+reason: Marks show where you have been. On your return, try another turn.
+help: Hold the ruler. If the counter slips, pause and restore its position.
+challenges:
+  - Show a dead end and the way back.
+  - How many moves apart were your shortest and longest runs?
+  - Move the goal. Which order wins now? Test it.
+how: 🛠️ Draw the maze
+why: 💡 Understand backtracking
+test: 🧪 Try three orders
+improve: 🚀 Improve the search
+gap: Distance per move

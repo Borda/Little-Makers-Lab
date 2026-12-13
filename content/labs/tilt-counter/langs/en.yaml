@@ -1,0 +1,44 @@
+title: Paper tilt counter
+question: 🔮 Predict – How many points will you get from one long tilt?
+materials:
+  - item: 📄 1 A4 sheet for the cards
+    alternative: thin card
+tools:
+  - item: ✂️ Scissors
+  - item: 📏 Ruler
+  - item: ✏️ Pencil
+steps:
+  - 🧑 Cut 5 cards, each 5 × 5 cm. Draw a level board on one side and a tilted board on the other.
+  - At the table, turn the cards to match the first row in the picture. Imagine the board was level before the first card. Guess the points.
+  - Read from the left. Add a point only when the position changes from level to tilted.
+  - ✅ Record the points. Repeat the procedure from zero for the other two rows.
+rows: [Row, My guess, Points]
+variants: ["1", "2", "3"]
+reason: The counter remembers the last position. It scores when the tilt starts.
+help: Help with scissors as needed. Use a level table.
+challenges:
+  - Find two tilted boards side by side.
+  - Which row has the most tilt starts?
+  - Try scoring every tilted card. What changes?
+how: 🛠️ Make the cards
+test: 🧪 Try the counter
+why: 💡 Understand when to score
+improve: 🚀 Improve the rule
+gap: One card
+construction:
+  - [
+      "Measure five cards",
+      "Stand an A4 sheet in portrait orientation. Draw a strip 5 cm wide along the long edge. Starting at the corner, mark both sides every 5 cm up to 25 cm.",
+    ]
+  - [
+      "Cut out the squares",
+      "Join opposite marks with a ruler. 🧑 Cut out five squares with help from an adult if needed. Stack them and check that all the corners line up.",
+    ]
+  - [
+      "Draw both positions",
+      "On each card draw a line parallel to the bottom edge. Turn the card over like a page in a book. On the back draw a line sloping up to the right.",
+    ]
+  - [
+      "Set up the first row",
+      "Lay all five cards side by side on a level table. Match the first row with all the sloping lines facing up. Flip one to show the level line, then turn it back.",
+    ]

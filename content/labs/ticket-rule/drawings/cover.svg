@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260">
+  <rect data-map="hide" x="3" y="3" width="474" height="254" rx="14" fill="#287878"/>
+  <g fill="#155756">
+    <rect x="54" y="25" width="180" height="100" rx="2"/>
+    <rect x="252" y="25" width="180" height="100" rx="2"/>
+    <rect x="54" y="143" width="180" height="100" rx="2"/>
+    <rect x="252" y="143" width="180" height="100" rx="2"/>
+  </g>
+  <g fill="#fffdf5" stroke="#1b374b" stroke-width="2">
+    <rect x="51" y="21" width="180" height="100" rx="2"/>
+    <rect x="249" y="21" width="180" height="100" rx="2"/>
+    <rect x="51" y="139" width="180" height="100" rx="2"/>
+    <rect x="249" y="139" width="180" height="100" rx="2"/>
+  </g>
+  <circle cx="141" cy="71" r="34" fill="#d72d3e"/>
+  <rect x="107" y="155" width="68" height="68" fill="#d72d3e"/>
+  <g fill="none" stroke="#145cc2" stroke-width="5.2">
+    <circle cx="339" cy="71" r="31.4"/>
+    <rect x="307.6" y="157.6" width="62.8" height="62.8"/>
+  </g>
+  <g stroke="#163246" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M17 240V50L25 20L33 50V240Z" fill="#d72d3e"/>
+    <path d="M447 240V50L455 20L463 50V240Z" fill="#145cc2"/>
+    <path d="M17 50L23 28H27L33 50Q29 46 25 50Q21 46 17 50ZM447 50L453 28H457L463 50Q459 46 455 50Q451 46 447 50Z" fill="#ffd393"/>
+  </g>
+  <path d="M21 54V236M451 54V236" stroke="#fff" stroke-opacity=".48" stroke-width="3"/>
+</svg>

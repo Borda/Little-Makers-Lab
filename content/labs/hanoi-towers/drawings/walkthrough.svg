@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
+  <title>Move a top disk by itself and never place a bigger disk on a smaller disk</title>
+  <ellipse cx="68" cy="108" rx="48" ry="20" fill="#FFF7E4" stroke="#153449" stroke-width="3"/>
+  <text x="68" y="146" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#153449">A</text>
+  <ellipse cx="201" cy="108" rx="48" ry="20" fill="#FFF7E4" stroke="#153449" stroke-width="3"/>
+  <text x="201" y="146" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#153449">B</text>
+  <ellipse cx="333" cy="108" rx="48" ry="20" fill="#FFF7E4" stroke="#153449" stroke-width="3"/>
+  <text x="333" y="146" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#153449">C</text>
+  <g transform="translate(68 100) ">
+  <path d="M-36 0v9q36 18 72 0V0Z" fill="#066E69" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="0" rx="36" ry="9" fill="#066E69" stroke="#153449" stroke-width="3"/>
+  </g>
+  <g transform="translate(68 85) ">
+  <path d="M-27 0v9q27 18 54 0V0Z" fill="#BC3B25" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="0" rx="27" ry="9" fill="#BC3B25" stroke="#153449" stroke-width="3"/>
+  </g>
+  <g transform="translate(68 69) ">
+  <path d="M-18 0v9q18 18 36 0V0Z" fill="#FAC151" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="0" rx="18" ry="9" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  </g>
+  <path d="M92 66Q200 6 309 63" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M309 63L302.89 52.03L296.47 62.28Z" fill="#066E69" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(331 94) ">
+  <path d="M-18 0v9q18 18 36 0V0Z" fill="#FAC151" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="0" rx="18" ry="9" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  </g>
+  <ellipse cx="104" cy="237" rx="58" ry="18" fill="#FFF7E4" stroke="#153449" stroke-width="3"/>
+  <ellipse cx="287" cy="237" rx="58" ry="18" fill="#FFF7E4" stroke="#153449" stroke-width="3"/>
+  <g transform="translate(104 230) ">
+  <path d="M-36 0v9q36 18 72 0V0Z" fill="#066E69" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="0" rx="36" ry="9" fill="#066E69" stroke="#153449" stroke-width="3"/>
+  </g>
+  <g transform="translate(104 215) ">
+  <path d="M-18 0v9q18 18 36 0V0Z" fill="#FAC151" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="0" rx="18" ry="9" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  </g>
+  <path d="M148 233l7 8 14 -16" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(287 230) ">
+  <path d="M-18 0v9q18 18 36 0V0Z" fill="#FAC151" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="0" rx="18" ry="9" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  </g>
+  <g transform="translate(287 214) ">
+  <path d="M-36 0v9q36 18 72 0V0Z" fill="#066E69" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="0" rx="36" ry="9" fill="#066E69" stroke="#153449" stroke-width="3"/>
+  </g>
+  <path d="M330 219L354 243" fill="none" stroke="#BC3B25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M330 243L354 219" fill="none" stroke="#BC3B25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

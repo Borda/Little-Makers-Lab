@@ -1,0 +1,46 @@
+title: Papírový robot zabloudil
+question: 🔮 Odhadni – Který povel dovede robota k hvězdě?
+materials:
+  - item: 📄 1 list papíru
+    detail: aspoň 17 × 17 cm
+  - item: 📄 7 papírových kartiček
+    detail: 4 × 4 cm
+tools:
+  - item: 📏 1 pravítko
+  - item: 🖊️ 1 fix
+    alternative: tužka
+steps:
+  - 🧑 U stolu obkresli mapu. Na kartičku nakresli robota a dej ho na kolečko.
+  - Nakresli šipky na šest karet. Slož řadu 1. Před každou jízdou tipni konec.
+  - Čti zleva. Každá šipka posune robota o políčko. Před křížkem či okrajem zastav.
+  - ✅ Zapiš křížek, okraj či hvězdu. Měň jen šipku 2. Řady 2 a 3 zkus z kolečka.
+rows: [Řada, Můj tip, Konec]
+variants: ["1", "2", "3"]
+reason: Když najdeš první chybný povel, stačí zkusit změnit právě ten. Opravě povelů se říká ladění.
+help: Pomozte přenést značky do správných políček. Při posunutí mapy ji srovnejte a začněte znovu.
+challenges:
+  - Ukaž, kam robot nesmí.
+  - Hraj robota. Který povel tě zastaví? Ukaž ho kamarádovi.
+  - Přesuň křížek. Navrhni opravu a ověř ji.
+how: 🛠️ Připrav mapu a povely
+why: 💡 Pochop ladění
+test: 🧪 Vyzkoušej opravu
+improve: 🚀 Vylepši program
+gap: Jedno políčko měří
+construction:
+  - [
+      "Devět políček",
+      "Na listu aspoň 17 × 17 cm narýsuj čtverec o straně 15 cm. Každou stranu rozděl po 5 cm. Spoj protější značky. Máš tři řady po třech políčkách?",
+    ]
+  - [
+      "Start a cíl",
+      "🧑 S dospělým zkontroluj značky. Kolečko patří vlevo dolů, křížek doprostřed a hvězda vpravo nahoru. Na jednu kartičku 4 × 4 cm nakresli robota.",
+    ]
+  - [
+      "Šest povelů",
+      "Dej robota na kolečko. Vejde se mezi čáry? Na každou ze šesti zbylých kartiček nakresli jednu šipku. Tři míří doprava, dvě nahoru a jedna doleva.",
+    ]
+  - [
+      "První řada",
+      "Napravo od mapy polož zleva šipku nahoru a tři doprava. Zbylé dvě dej pod ně. Ukaž druhou kartu v horní řadě. Jen tu budeš měnit.",
+    ]

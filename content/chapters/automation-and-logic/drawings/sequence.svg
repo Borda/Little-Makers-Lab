@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="move">
+      <rect width="86" height="79" rx="16" fill="#FFFAEF"/>
+      <path d="M19 40H65L48 23M65 40L48 57" stroke="#066E69" stroke-width="9"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E0F5EF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g transform="translate(31 30)">
+      <rect width="600" height="300" rx="12" fill="#FFFFFF"/>
+      <path d="M100 0V300M200 0V300M300 0V300M400 0V300M500 0V300M0 100H600M0 200H600" stroke="#81AABB" stroke-width="3"/>
+      <path d="M91 250H350V91" stroke="#066E69" stroke-width="10"/>
+      <path d="M132 234L150 250L132 266M232 234L250 250L232 266M332 234L350 250L332 266M334 168L350 150L366 168M334 109L350 91L366 109" stroke="#066E69" stroke-width="8"/>
+      <path d="M350 12L361 37L389 39L368 58L374 85L350 71L326 85L332 58L311 39L339 37Z" fill="#FAC151"/>
+      <path d="M350 29L355 43L366 45" stroke="#FFF1D8" stroke-width="4"/>
+      <g transform="translate(50 250)">
+        <rect x="-29" y="-43" width="53" height="19" rx="6" fill="#547587"/>
+        <rect x="-29" y="24" width="53" height="19" rx="6" fill="#547587"/>
+        <rect x="-39" y="-30" width="74" height="60" rx="12" fill="#F99049"/>
+        <rect x="4" y="-24" width="38" height="48" rx="12" fill="#153449"/>
+        <path d="M23 -12V-8M23 8V12" stroke="#A3F5DF" stroke-width="9"/>
+        <path d="M-24 -14V14M-12 -14V14" stroke="#BA4D2D" stroke-width="4"/>
+      </g>
+    </g>
+    <g transform="translate(672 42)">
+      <use xlink:href="#move"/>
+      <use xlink:href="#move" x="105"/>
+      <use xlink:href="#move" x="210"/>
+      <rect x="105" y="96" width="86" height="79" rx="16" fill="#FFD478"/>
+      <path d="M170 155V140Q170 121 153 121H127L139 109M127 121L139 133" stroke-width="8"/>
+      <use xlink:href="#move" x="52" y="192" transform="rotate(-90 95 232)"/>
+      <use xlink:href="#move" x="157" y="192" transform="rotate(-90 200 232)"/>
+    </g>
+  </g>
+</svg>

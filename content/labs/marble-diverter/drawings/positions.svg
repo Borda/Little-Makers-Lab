@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="91" viewBox="0 0 260 91">
+  <!-- Two plan views of the same inclined deck. Only the hinged flap moves. -->
+  <g transform="translate(0 8) scale(1 0.51)">
+  <rect x="3" y="19" width="119" height="137" rx="8" fill="#F2F9F8"/>
+  <rect x="138" y="19" width="119" height="137" rx="8" fill="#F2F9F8"/>
+  <g stroke="#153449" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M21 27h83v97H21zM156 27h83v97h-83z" fill="#E9BB85"/>
+    <path d="M26 27h10v97H26zM89 27h10v97H89zM161 27h10v97h-10zM224 27h10v97h-10z" fill="#FAC151"/>
+    <path d="M36 27v97M89 27v97M171 27v97M224 27v97" stroke-width="3"/>
+    <path d="M62.5 88h10v36h-10zM197.5 88h10v36h-10z" fill="#B5A0D1"/>
+    <path d="M62.5 87v37M197.5 87v37" stroke-width="3"/>
+    <path d="M36 59l26.5 28M224 59l-26.5 28" stroke-width="6" stroke-linecap="round"/>
+    <path d="M36 59l26.5 28M224 59l-26.5 28" stroke="#D95536" stroke-width="3" stroke-linecap="round"/>
+    <path d="M53 39h19M188 39h19" stroke-width="2"/>
+    <circle cx="62.5" cy="42" r="4" fill="#DE7A23"/>
+    <circle cx="197.5" cy="42" r="4" fill="#DE7A23"/>
+    <path d="M30 124h32.5v35H30zM165 124h32.5v35H165z" fill="#93D6C9"/>
+    <path d="M62.5 124h32.5v35H62.5zM197.5 124h32.5v35h-32.5z" fill="#C5D0EF"/>
+  </g>
+  <g stroke="#FFF8E6" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M61 58q-8 0-13 6m5 1-5-1 1-5M199 58q8 0 13 6m-5 1 5-1-1-5"/>
+  </g>
+  <path d="M61 58q-8 0-13 6m5 1-5-1 1-5M199 58q8 0 13 6m-5 1 5-1-1-5" stroke="#1C62A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="62.5" cy="87" r="3" fill="#FFE5A8" stroke="#153449" stroke-width="1.1"/>
+  <circle cx="197.5" cy="87" r="3" fill="#FFE5A8" stroke="#153449" stroke-width="1.1"/>
+  </g>
+  <g fill="#153449">
+    <text x="62.5" y="18" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">1</text>
+    <text x="197.5" y="18" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">2</text>
+    <text x="46.25" y="84.5" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">A</text>
+    <text x="79" y="84.5" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">B</text>
+    <text x="181.25" y="84.5" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">A</text>
+    <text x="214" y="84.5" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">B</text>
+  </g>
+</svg>
