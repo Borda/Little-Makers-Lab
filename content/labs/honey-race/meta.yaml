@@ -1,0 +1,12 @@
+model: honey-race
+views:
+  preview: { position: [-20, -35, 40], target: [0, 3, 2], scale: 46, size: [1440, 850] }
+  lab: { position: [-5, -31, 45], target: [0, 3, 2], scale: 59, size: [1440, 690] }
+minutes: 25
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 4 cm
+comparison: drawings/trails.svg

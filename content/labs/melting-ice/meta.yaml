@@ -1,0 +1,12 @@
+model: melting-ice
+views:
+  preview: { position: [-7, -54, 38], target: [0, 0, 1], lens: 63, size: [1440, 880] }
+  lab: { position: [-3, -54, 36], target: [0, 0, 1], lens: 64, size: [1440, 740] }
+minutes: 20
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 120 s
+comparison: drawings/heat.svg

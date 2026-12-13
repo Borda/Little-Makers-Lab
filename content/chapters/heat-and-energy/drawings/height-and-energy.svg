@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="track" d="M37 78C90 193 130 282 244 282S398 193 451 78" fill="none" stroke-linecap="round"/>
+    <g id="ball" stroke="#154857" stroke-width="4">
+      <circle r="18" fill="#61C6CC"/>
+      <path d="M-13 12C-6 -4 5 -11 16 -9C14 -1 8 10 -2 17" fill="#167184" stroke="none"/>
+      <path d="M-12 -4q1 -6 7 -8" fill="none" stroke="#E8FFFA" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="track-bed">
+      <path d="M19 300H469" fill="none" stroke="#BDD7DE" stroke-width="3" stroke-dasharray="7 7"/>
+      <path d="M45 99V300H66V131M423 132V300H445V99" fill="#B98458" stroke="#714831" stroke-width="4" stroke-linejoin="round"/>
+      <use xlink:href="#track" x="0" y="5" stroke="#623721" stroke-width="24"/>
+      <use xlink:href="#track" stroke="#E9B573" stroke-width="16"/>
+      <use xlink:href="#track" stroke="#FFF1C6" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect x="4" y="4" width="488" height="352" rx="29" fill="#E5F4F7"/>
+  <rect x="508" y="4" width="488" height="352" rx="29" fill="#E5F4F7"/>
+  <g stroke="#175E81" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#track-bed"/>
+    <path d="M111 146H433" stroke="#A6BEC5" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M114 172C149 228 191 251 244 251S334 232 363 193"/>
+    <path d="M345 195L365 189L365 208"/>
+    <use xlink:href="#ball" x="99" y="146"/>
+    <circle cx="367" cy="184" r="18" fill="#B2E5E5" stroke-dasharray="5 6" stroke-width="4"/>
+  </g>
+  <g transform="translate(504)" stroke="#175E81" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#track-bed"/>
+    <path d="M76 75H445" stroke="#A6BEC5" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M72 105C124 211 154 251 244 251S356 215 402 131"/>
+    <path d="M383 136L405 127L407 149"/>
+    <use xlink:href="#ball" x="64" y="75"/>
+    <circle cx="407" cy="111" r="18" fill="#B2E5E5" stroke-dasharray="5 6" stroke-width="4"/>
+  </g>
+</svg>

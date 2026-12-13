@@ -1,0 +1,12 @@
+model: ice-thermometer
+views:
+  preview: { position: [7, -32, 20], target: [0, 0, 3.2], scale: 24, size: [1440, 880] }
+  lab: { position: [6, -32, 18], target: [0, 0, 3.2], scale: 29, size: [1440, 660] }
+minutes: 45
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 15 g
+comparison: drawings/trials.svg

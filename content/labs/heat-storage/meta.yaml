@@ -1,0 +1,12 @@
+model: heat-storage
+views:
+  preview: { position: [5, -63, 34], target: [0, 0, 3.8], lens: 63, size: [1440, 880] }
+  lab: { position: [2, -63, 34], target: [0, 0, 3.8], lens: 61, size: [1440, 650] }
+minutes: 35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 100 g
+comparison: drawings/trials.svg

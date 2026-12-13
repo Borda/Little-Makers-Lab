@@ -1,0 +1,135 @@
+"""Assemble the suspended paper spiral above a tabletop radiator model.
+
+Purpose: Show a light cut-paper spiral held by a thread over a shallow bowl of lukewarm water.
+Scope: Build the bowl, water surface, ruler, book supports and hanging paper from centimetre dimensions. The
+    supported shape is a static illustration. The second test uses an identical bowl with cooler water.
+Usage: Run make model radiator-spiral or make render radiator-spiral from the repository root.
+Outputs: Populate the Blender studio and report the support overlap, spiral width, tip clearance and water depth.
+Failure: Raise ValueError if the spiral profile overlaps, the water has no headroom or the hanging assembly does not fit.
+Used by: Standalone illustrated radiator spiral card and chapter cover.
+"""
+
+from math import cos, isclose, sin, tau
+
+import bpy
+from mathutils import Vector
+from studio import box, dimensions, light, material
+
+
+def _surface(name, vertices, faces, finish):
+    """Make an editable mesh with the requested material."""
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(vertices, [], faces)
+    mesh.update()
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    mesh.materials.append(finish)
+    return obj
+
+
+def _bowl(radius, height, wall, floor, finish):
+    """Sweep a flat-bottomed bowl wide enough to expose the water to the paper above."""
+    sides = 80
+    rings = [(radius - 1.0, 0), (radius, height), (radius - wall, height), (radius - 1.0 - wall, floor)]
+    vertices = [(r * cos(tau * i / sides), r * sin(tau * i / sides), z) for r, z in rings for i in range(sides)]
+    faces = [tuple(reversed(range(sides))), tuple(range(3 * sides, 4 * sides))]
+    for start in range(0, 3 * sides, sides):
+        for i in range(sides):
+            a, b = start + i, start + (i + 1) % sides
+            faces.append((a, b, b + sides, a + sides))
+    bowl = _surface("Bowl", vertices, faces, finish)
+    for face in bowl.data.polygons:
+        face.use_smooth = len(face.vertices) == 4
+    return bowl
+
+
+def _spiral(d, centre, paper, ink):
+    """Sweep a broad ribbon from the thread attachment to its painted counting tip."""
+    radius, width = d["spiral_diameter"] / 2, d["rib_width"]
+    centre_start = width / 2
+    centre_end = radius - width / 2
+    pitch = (centre_end - centre_start) / d["turns"]
+    if pitch <= width:
+        raise ValueError(f"Adjacent spiral turns overlap: pitch {pitch:.2f} cm, ribbon {width:.2f} cm")
+    vertices = []
+    segments = 180
+    for i in range(segments + 1):
+        fraction = i / segments
+        angle = tau * d["turns"] * fraction
+        mid = centre_start + (centre_end - centre_start) * fraction
+        z = centre - d["spiral_drop"] * fraction
+        vertices.extend((r * cos(angle), r * sin(angle), z) for r in (mid - width / 2, mid + width / 2))
+    faces = [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(segments)]
+    coil = _surface("Cut paper spiral", vertices, faces, paper)
+    coil.data.materials.append(ink)
+    for face in coil.data.polygons[-8:]:
+        face.material_index = 1
+    skin = coil.modifiers.new("Paper thickness", "SOLIDIFY")
+    skin.thickness = 0.025
+    return coil
+
+
+def assemble() -> None:
+    """Check fit and display the paper over one bowl on the indoor test table."""
+    d = dimensions()
+    bowl_finish = material("Sage plastic bowl", (0.25, 0.61, 0.54), (12, 12, 12), 0.003, 0.34)
+    water = material("Blue-tinted water", (0.48, 0.77, 0.88), (1, 1, 1), 0, 0.14)
+    yellow = material("Gold copy paper", (0.97, 0.65, 0.18), (38, 38, 38), 0.003, 0.7)
+    ink = material("Aubergine marker", (0.23, 0.10, 0.27), (18, 18, 18), 0.002, 0.58)
+    thread = material("Blue sewing thread", (0.26, 0.36, 0.48), (22, 22, 22), 0.002, 0.48)
+    pages = material("Book pages", (0.9, 0.86, 0.74), (13, 30, 45), 0.007, 0.75)
+    cover = material("Book covers", (0.30, 0.39, 0.58), (16, 16, 16), 0.01, 0.68)
+    wood = material("Wooden ruler", (0.78, 0.53, 0.26), (3, 18, 26), 0.008, 0.54)
+
+    stand, gap = d["stand_height"], d["stand_gap"]
+    width, length = d["book_width"], d["book_depth"]
+    ruler = box("Ruler", (0, 0, stand + 0.15), (d["ruler_length"], 2.5, 0.3), wood, 0.04)
+    for sign in (-1, 1):
+        x = sign * (gap + width) / 2
+        for level in range(4):
+            bottom = stand * level / 4
+            height = stand / 4
+            box("Book pages", (x, 0, bottom + height / 2), (width - 0.18, length - 0.20, height - 0.16), pages, 0.06)
+            for z in (bottom + 0.04, bottom + height - 0.04):
+                box("Book cover", (x, 0, z), (width, length, 0.08), cover, 0.025)
+
+    floor, depth, rim = d["bowl_floor"], d["water_depth"], d["bowl_height"]
+    radius, wall = d["bowl_diameter"] / 2, d["bowl_wall"]
+    bowl = _bowl(radius, rim, wall, floor, bowl_finish)
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=80,
+        radius=radius - wall - 1 + (floor + depth) / rim,
+        depth=0.035,
+        location=(0, 0, floor + depth - 0.0175),
+    )
+    bpy.context.object.name = "Water surface"
+    bpy.context.object.data.materials.append(water)
+    centre = rim + d["tip_clearance"] + d["spiral_drop"]
+    coil = _spiral(d, centre, yellow, ink)
+    thread_length = stand + 0.3 - centre
+    if thread_length <= 0:
+        raise ValueError("The ruler must be above the spiral centre")
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=12, radius=d["thread_radius"], depth=thread_length, location=(0, 0, centre + thread_length / 2)
+    )
+    bpy.context.object.name = "Suspension thread"
+    bpy.context.object.data.materials.append(thread)
+
+    bpy.context.view_layer.update()
+    overlap = max((ruler.matrix_world @ v.co).x for v in ruler.data.vertices) - gap / 2
+    clearance = min(v.co.z for v in coil.data.vertices) - max(v.co.z for v in bowl.data.vertices)
+    spiral_radius = max(v.co.xy.length for v in coil.data.vertices)
+    if overlap <= 0 or gap <= 2 * radius or not isclose(clearance, d["tip_clearance"], abs_tol=0.0001):
+        raise ValueError("The ruler must span the bowl and the tip must hang freely above the rim")
+    if min(rim - floor - depth, radius - wall - spiral_radius) <= 0:
+        raise ValueError("The water needs headroom and the whole spiral must be over the bowl")
+    print(
+        f"Ruler overlap {overlap:.2f} cm per stack; {clearance:.2f} cm tip clearance; "
+        f"{2 * spiral_radius:.2f} cm spiral diameter; {rim - floor - depth:.2f} cm water headroom"
+    )
+
+    table = material("Muted lavender table", (0.48, 0.42, 0.58), (6, 8, 8), 0.005, 0.63)
+    box("Table", (0, 0, -0.75), (100, 100, 1.5), table, 0.1)
+    target = Vector((0, 0, 7))
+    light((-20, -14, 33), target, 20500, 19)
+    light((17, 15, 26), target, 13500, 17)

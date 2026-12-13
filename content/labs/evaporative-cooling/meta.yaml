@@ -1,0 +1,12 @@
+model: evaporative-cooling
+views:
+  preview: { position: [-8, -38, 42], target: [0, -5.7, 1], lens: 54, size: [1440, 880] }
+  lab: { position: [0, -38, 40], target: [0, -5.7, 1], lens: 54, size: [1440, 740] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 min
+comparison: drawings/compare.svg

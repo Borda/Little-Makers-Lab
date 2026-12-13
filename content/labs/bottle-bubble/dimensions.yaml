@@ -1,0 +1,29 @@
+# Lengths in centimetres. Bottle profile entries are [radius, height] pairs.
+bottle_profile:
+  - [2.78, 0]
+  - [3.17, 0.46]
+  - [3.25, 0.90]
+  - [3.25, 2.45]
+  - [3.13, 2.63]
+  - [3.25, 2.84]
+  - [3.25, 12.90]
+  - [3.13, 13.10]
+  - [3.25, 13.30]
+  - [3.25, 15.10]
+  - [3.11, 15.75]
+  - [2.78, 16.30]
+  - [1.50, 17.50]
+  - [1.28, 17.83]
+  - [1.28, 19.40]
+  - [1.33, 19.53]
+  - [1.33, 19.66]
+wall: 0.12
+bowl_inside: 5.4
+bowl_wall: 0.38
+bowl_floor: 0.35
+water_depth: 3
+bowl_height: 4.1
+soap_dish_radius: 3.8
+soap_depth: 0.14
+tray: [34, 20]
+bulges: [0, 1.65, -0.74]

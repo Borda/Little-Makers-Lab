@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270">
+  <rect data-map="hide" x="3" y="3" width="594" height="264" rx="20" fill="#E5F0F6"/>
+  <path d="M37 226H557" stroke="#90A8B5" stroke-width="2"/>
+  <ellipse cx="300" cy="228" rx="259" ry="15" fill="#CBDDE6"/>
+  <g stroke="#19434B" stroke-width="3" stroke-linejoin="round">
+    <path d="M42 144L71 120H150V185L122 222H42Z" fill="#296873"/>
+    <path d="M42 144H122L150 120M122 144V222" fill="none"/>
+    <path d="M42 151H122L150 126V154L122 181H42ZM42 189H122L150 160V181L122 213H42Z" fill="#F3E2C1"/>
+    <path d="M454 144L483 120H562V185L534 222H454Z" fill="#296873"/>
+    <path d="M454 144H534L562 120M534 144V222" fill="none"/>
+    <path d="M454 151H534L562 126V154L534 181H454ZM454 189H534L562 160V181L534 213H454Z" fill="#F3E2C1"/>
+    <path d="M47 164H119M47 200H119M459 164H531M459 200H531" fill="none" stroke="#BDAE94" stroke-width="1.5"/>
+  </g>
+  <!-- The rear tabs and bed share the same curved edge. The front tabs leave the centre visible. -->
+  <g stroke="#8D4B18" stroke-width="2" stroke-linejoin="round">
+    <path d="M132 123V104L155 104V123L159 125V107L187 137V153L191 157V140L220 159V176L225 178V162L256 174V191L261 192V175L295 181V198L300 199V181L334 181V197L339 196V179L371 174V190L376 189V172L405 161V178L410 176V158L438 140V157L443 154V136L470 108V126L474 123V104H499V123C402 225 230 225 155 123Z" fill="#DD8A2E"/>
+    <path d="M104 146H129C225 248 353 248 448 146H473L499 123H474C379 225 249 225 155 123H131Z" fill="#FAC151"/>
+    <path d="M104 143H125L149 120H130ZM453 143H473L498 120H478Z" fill="#FFF2CB" stroke="#C49A51"/>
+  </g>
+  <g stroke="#784521" stroke-width="3" stroke-linecap="round">
+    <path d="M143 158L169 136M159 173L185 151M179 187L205 165M327 217L353 195M358 205L384 183M381 193L407 171M400 180L426 158M419 165L445 143M435 151L461 129"/>
+  </g>
+  <circle cx="167" cy="147" r="20" fill="#2375B8" stroke="#154A72" stroke-width="3"/>
+  <path d="M155 140Q161 132 170 134" fill="none" stroke="#ACDEEF" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#8D4B18" stroke-width="2" stroke-linejoin="round" fill="#EBA545">
+    <path d="M104 146V129H129V146Z"/>
+    <path d="M132 149V132L159 159V176Z"/>
+    <path d="M163 179V162L192 182V199Z"/>
+    <path d="M196 201V185L227 196V213Z"/>
+    <path d="M231 214V197L264 204V221Z"/>
+    <path d="M268 222V205L302 205V222Z"/>
+    <path d="M306 222V205L339 200V217Z"/>
+    <path d="M343 216V199L374 188V205Z"/>
+    <path d="M378 203V186L407 167V184Z"/>
+    <path d="M411 181V164L444 133V150Z"/>
+    <path d="M448 146V129H473V146Z"/>
+  </g>
+  <path d="M210 197C249 216 300 221 333 212" fill="none" stroke="#8D4B18" stroke-width="2"/>
+</svg>

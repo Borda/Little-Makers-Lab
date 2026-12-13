@@ -1,0 +1,12 @@
+model: friction-heat
+views:
+  preview: { position: [-11, -32, 29], target: [0, 0, 8], scale: 45, size: [1440, 850] }
+  lab: { position: [-6, -34, 28], target: [0, 0, 8], scale: 48, size: [1440, 760] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 0 · 5 · 10 s
+comparison: drawings/hand-sides.svg

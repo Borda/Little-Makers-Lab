@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="84" viewBox="0 0 240 84">
+  <title>Bottle on tray, bottle between palms, and bottle standing in water</title>
+  <defs>
+    <g id="trial-bottle">
+      <path d="M-5 12h10v7l9 9v32q0 3-3 3h-22q-3 0-3-3V28l9-9Z" fill="#e1f4ef" stroke="#305d69" stroke-width="2"/>
+      <path d="M-6 12h12m-12 4h12m-18 17h24m-24 19h24" stroke="#305d69" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#trial-bottle" x="40"/>
+  <use href="#trial-bottle" x="120"/>
+  <use href="#trial-bottle" x="200"/>
+  <path d="M14 63h52v5H14Z" fill="#bcdbe6" stroke="#547b93" stroke-width="1.8"/>
+  <path d="M104 52q-9-2-11-8l-1-8q0-2 2-1l4 4-2-11q2-4 4 0l4 10V28q2-3 4 0v15q0 6-4 9Zm32 0q9-2 11-8l1-8q0-2-2-1l-4 4 2-11q-2-4-4 0l-4 10V28q-2-3-4 0v15q0 6 4 9Z" fill="#e9937f" stroke="#895348" stroke-width="1.5"/>
+  <path d="M176 46h48l-4 17q-20 8-40 0Z" fill="#baddf3" stroke="#305d69" stroke-width="2"/>
+  <path d="M179 54h42" stroke="#456b95" stroke-width="1.7"/>
+  <text x="40" y="82" fill="#163751" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">1</text>
+  <text x="120" y="82" fill="#163751" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">2</text>
+  <text x="200" y="82" fill="#163751" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">3</text>
+</svg>

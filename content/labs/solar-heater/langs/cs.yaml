@@ -1,0 +1,46 @@
+title: Solární ohřívač vody
+question: 🔮 Odhadni – O kolik stupňů se ohřeje voda na slunci a ve stínu?
+materials:
+  - item: 🍼 2 stejné PET lahve s víčky
+    detail: široké hrdlo
+  - item: 💧 Voda z jednoho džbánu
+  - item: 📄 Černý papír a 🟨 páska
+tools:
+  - item: 📦 Karton (20 × 20 cm) a 📚 kniha
+  - item: 🌡️ Digitální teploměr do vody
+  - item: 🥣 Odměrka a ⏳ stopky
+steps:
+  - Obě lahve stejně oviň černým papírem. Do každé odměř 100 mL vody.
+  - 🧑 U zavřeného okna dej jednu na slunce, druhou do stínu kartonu.
+  - 🧑 Změř obě teploty uprostřed vody, bez dotyku dna. Lahve vždy zavři.
+  - ✅ Změř obě lahve též po 10 a 20 min. O kolik °C se každá teplota změnila od startu?
+rows: [Čas, Slunce (°C), Stín (°C)]
+variants: [Start, 10 min, 20 min]
+reason: Černý papír pohlcuje sluneční záření. Část energie přejde z obalu do vody.
+help: Přilepte karton ke knize. Pomozte se sondou. Při posunu stínu nebo rozlití zastavte.
+challenges:
+  - Ukaž, která láhev je ve stínu.
+  - Porovnej změny teploty v °C.
+  - Zastiň druhou láhev. Zkus pokus s čerstvou vodou.
+how: 🛠️ Připrav dvě stejné lahve
+why: 💡 Pochop ohřev sluncem
+test: 🧪 Změř teplotu vody
+improve: 🚀 Vylepši porovnání
+gap: Voda v každé lahvi
+construction:
+  - [
+      "Připrav dva obaly",
+      "Postav vedle sebe dvě stejné lahve se širokým hrdlem. Připrav dva stejně dlouhé pruhy černého papíru vysoké 6 cm. Každý musí obejmout celou lahev.",
+    ]
+  - [
+      "Oviň lahve",
+      "Dolní okraj papíru zarovnej se spodkem lahve. Oviň ji jednou vrstvou a spoj přelep páskou. Obleč i druhou lahev. Sahají oba obaly stejně vysoko?",
+    ]
+  - [
+      "Rozděl vodu",
+      "🧑 S dospělým odměř ze stejného džbánu do každé lahve 100 mL vody. Připrav víčka. Dospělý přilepí karton 20 × 20 cm nastojato ke knize.",
+    ]
+  - [
+      "Postav stínítko",
+      "🧑 U zavřeného okna dej jednu lahev do stínu kartonu a druhou na slunce. S dospělým vlož sondu doprostřed vody mimo dno i stěny. Po měření obě lahve zavři.",
+    ]

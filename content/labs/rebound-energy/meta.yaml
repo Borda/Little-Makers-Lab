@@ -1,0 +1,12 @@
+model: rebound-energy
+views:
+  preview: { position: [-35, -240, 66], target: [0, 0, 50], scale: 190, size: [1440, 850] }
+  lab: { position: [-18, -240, 58], target: [0, 0, 50], scale: 215, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 60 cm
+comparison: drawings/bounces.svg

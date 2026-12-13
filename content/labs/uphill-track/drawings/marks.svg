@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="176" viewBox="0 0 480 176">
+  <!-- Floor-based heights. Scale marks are shown on the deck edge rather than along the curve. -->
+  <path d="M22 143H458" stroke="#153449" stroke-width="3"/>
+  <path d="M22 47H65V143H22ZM415 47H458V143H415Z" fill="#32717A" stroke="#153449" stroke-width="3"/>
+  <path d="M22 81H65M22 108H65M415 81H458M415 108H458" stroke="#D8E9E8" stroke-width="5"/>
+  <path d="M49 47H65Q240 239 415 47H432" fill="none" stroke="#8D4B18" stroke-width="9"/>
+  <path d="M49 47H65Q240 239 415 47H432" fill="none" stroke="#FAC151" stroke-width="5"/>
+  <path d="M76 59H100M98 83H122M122 107H146" stroke="#8D4B18" stroke-width="3" stroke-linecap="round"/>
+  <path d="M285 131H302M307 119H324M325 107H342M339 95H356M351 83H368M362 71H379M373 59H390" stroke="#153449" stroke-width="3" stroke-linecap="round"/>
+  <path d="M83 56L69 25M106 80L121 25M132 104L170 25" fill="none" stroke="#8D4B18" stroke-width="2"/>
+  <g fill="#8D4B18" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">
+    <text text-anchor="middle" x="68" y="25">7</text>
+    <text text-anchor="middle" x="122" y="25">5</text>
+    <text text-anchor="middle" x="171" y="25">3</text>
+  </g>
+  <path d="M333 143V107M328 115L333 107L338 115M328 135L333 143L338 135" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <path d="M333 107H379" stroke="#1C62A4" stroke-width="2" stroke-dasharray="4 3"/>
+  <text text-anchor="start" x="346" y="137" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+</svg>

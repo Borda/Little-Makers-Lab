@@ -1,0 +1,12 @@
+model: coupled-pendulums
+views:
+  preview: { position: [-11, -151, 100], target: [0, 0, 40], scale: 172, size: [1440, 850] }
+  lab: { position: [-8, -156, 100], target: [0, 0, 40], scale: 172, size: [1440, 760] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/transfer.svg

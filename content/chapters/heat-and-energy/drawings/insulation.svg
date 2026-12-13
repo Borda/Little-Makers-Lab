@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="tail">
+      <path d="M-45 0H45V186H-45Z" fill="#F4774A"/>
+      <path d="M-43 139H43M-43 160H43" stroke="#FFE28A" stroke-width="12"/>
+      <path d="M-38 190V213M-19 190V213M0 190V213M19 190V213M38 190V213" stroke="#B8472E" stroke-width="10"/>
+    </g>
+    <g id="strand">
+      <path d="M0 14C44 72 65 -81 120 -20S193 22 230 -3Q273 -43 308 10" stroke="#CB5535" stroke-width="21"/>
+      <path d="M0 14C44 72 65 -81 120 -20S193 22 230 -3Q273 -43 308 10" stroke="#FC9761" stroke-width="12"/>
+      <path d="M12 6l-9 -17M32 9l18 11m14 -39 -16 -12m84 32 -10 15m55 8 2 14m11 -25 -4 -24m60 -4 -1 -17m44 26 -6 15" stroke="#C45030" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <ellipse cx="273" cy="320" rx="211" ry="17" fill="#AEC9D1" stroke="none"/>
+    <g transform="translate(202 105) rotate(19)">
+      <use xlink:href="#tail"/>
+    </g>
+    <g transform="translate(326 91) rotate(-23)">
+      <use xlink:href="#tail"/>
+    </g>
+    <path d="M75 98C75 5 454 -9 454 91L433 168L87 143Z" fill="#C44832"/>
+    <ellipse cx="266" cy="92" rx="144" ry="38" fill="#9E3F32"/>
+    <path d="M71 75Q260 164 464 69L458 159Q284 251 78 165Z" fill="#F4774A"/>
+    <path d="M81 93Q257 177 455 88M84 153Q278 232 451 146" stroke="#FFE28A" stroke-width="12"/>
+    <path d="M115 124l10 15 14 -6m24 7 11 15 13 -9m25 2 12 13 12 -11m26 2 13 12 12 -13m24 -1 14 10 10 -13m24 -5 15 9 10 -16m19 -7 14 6 8 -16" stroke="#FFE6C9" stroke-width="7"/>
+    <path d="M28 0H972Q1000 0 1000 28V332Q1000 360 972 360H28Q0 360 0 332V28Q0 0 28 0Z M362 122a52 52 0 1 0 104 0a52 52 0 1 0 -104 0Z" fill="#FFFFFF" fill-opacity=".55" stroke="none"/>
+    <path d="M447 79L627 35M445 166L627 325" stroke="#1C62A4" stroke-width="4"/>
+    <circle cx="414" cy="122" r="52" stroke="#FFFFFF" stroke-width="16"/>
+    <circle cx="414" cy="122" r="52" stroke="#1C62A4" stroke-width="9"/>
+    <rect x="578" y="34" width="374" height="292" rx="48" fill="#F7FDFF" stroke="#1C62A4" stroke-width="6"/>
+    <use xlink:href="#strand" x="610" y="96"/>
+    <use xlink:href="#strand" transform="translate(920 180) scale(-1 1)"/>
+    <use xlink:href="#strand" x="610" y="265"/>
+    <path d="M670 118q20 -12 40 -8m69 23q18 9 43 -2M746 241q28 -2 39 -16m53 13q16 4 41 -18" stroke="#66B9DD" stroke-width="7"/>
+  </g>
+</svg>

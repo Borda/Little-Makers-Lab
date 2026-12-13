@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="280" viewBox="0 0 400 280">
+  <title>Match the two pendulum lengths, then pull A back and release it</title>
+  <defs>
+    <path id="sock" d="M-10 -15H8l1 14 9 4q6 4 2 11q-3 4 -11 3L-7 13q-4 -1 -4 -6Z" stroke="#153449" stroke-width="4"/>
+    <path id="support" d="M0 154V22h10v132m159 0V22h10v132M5 32h169" fill="#DFAC71" stroke="#153449" stroke-width="4"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 37v141M10 187h380" stroke="#AAC1CC" stroke-width="3"/>
+    <g transform="translate(10 0)">
+      <use xlink:href="#support"/>
+      <path d="M50 32v117m78 -117v117" stroke="#153449" stroke-width="4"/>
+      <path d="M27 149h121" stroke="#1C62A4" stroke-width="3" stroke-dasharray="4 5"/>
+      <use xlink:href="#sock" x="50" y="149" fill="#D94748"/><use xlink:href="#sock" x="128" y="149" fill="#7DB8D9"/>
+      <path d="M28 34h10m-5 0v112m-5 0h10m103 -112h10m-5 0v112m-5 0h10" stroke="#1C62A4" stroke-width="3"/>
+      <text x="90" y="25" text-anchor="middle" fill="#153449" font-family="Noto Sans,sans-serif" font-size="30" font-weight="bold">20 cm</text>
+    </g>
+    <g transform="translate(210 0)">
+      <use xlink:href="#support"/>
+      <path d="M55 32v117" stroke="#153449" stroke-width="3" stroke-dasharray="5 6" opacity=".45"/>
+      <path d="M55 32l-33 113m105 -113v117" stroke="#153449" stroke-width="4"/>
+      <use xlink:href="#sock" x="22" y="145" fill="#D94748"/><use xlink:href="#sock" x="127" y="149" fill="#7DB8D9"/>
+      <path d="M54 109q-18 0 -29 10m0 -10v10h10" fill="none" stroke="#066E69" stroke-width="4"/>
+      <rect x="55" y="96" width="71" height="31" rx="3" fill="#FFF"/>
+      <text x="90" y="121" text-anchor="middle" fill="#153449" font-family="Noto Sans,sans-serif" font-size="30" font-weight="bold">5 cm</text>
+    </g>
+    <path d="M45 218q18 37 52 22m-8 -7 8 7 -8 10m206 -32q18 37 52 22m-8 -7 8 7 -8 10" fill="none" stroke="#066E69" stroke-width="4"/>
+    <use xlink:href="#sock" x="41" y="222" fill="#D94748"/><use xlink:href="#sock" x="298" y="222" fill="#7DB8D9"/>
+    <path d="M114 231h31m-10 -8 10 8 -10 8m120 -8h25m-10 -8 10 8 -10 8" fill="none" stroke="#066E69" stroke-width="4"/>
+    <circle cx="200" cy="229" r="22" fill="#FFF" stroke="#1C62A4" stroke-width="4"/>
+    <path d="M200 214v15l10 7m-17 -33h14" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  </g>
+</svg>

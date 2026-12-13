@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="217" viewBox="0 0 480 217">
+  <title>Three cups with floating blue ice</title>
+  <path data-map="hide" d="M56 157h368l32 29q4 13-21 13H45q-25 0-21-13Z" fill="#c6ddd4" stroke="#527b78" stroke-width="3"/>
+  <defs>
+    <g id="cup">
+      <path d="M-44 32h88l-8 113q-36 17-72 0Z" fill="#f3fbff"/>
+      <path d="M-41 77h82l-5 68q-36 17-72 0Z" fill="#b9e2f1"/>
+      <ellipse cx="0" cy="77" rx="41" ry="9" fill="#d5eff9" stroke="#77abc8" stroke-width="2"/>
+      <path d="M-44 32l8 113q36 17 72 0l8-113" fill="none" stroke="#335a72" stroke-width="3"/>
+      <ellipse cx="0" cy="32" rx="44" ry="9" fill="none" stroke="#335a72" stroke-width="3"/>
+      <path d="M-35 47l6 78m62-73-3 32" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <path d="m-20 62 25-6 14 9-25 7Z" fill="#8bd4ff" stroke="#155b96" stroke-width="2"/>
+      <path d="m-20 62 14 10 25-7-2 17-24 6-13-10Z" fill="#4a9ed6" stroke="#155b96" stroke-width="2"/>
+      <path d="m-6 72-1 16" stroke="#155b96" stroke-width="2"/>
+      <path d="M-13 66 4 62" fill="none" stroke="#d6f1ff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#cup" x="112" y="12"/>
+  <use href="#cup" x="240" y="12"/>
+  <use href="#cup" x="368" y="12"/>
+  <g fill="#367dbf">
+    <path d="M105 98q11 13-4 22t7 17q-16-3-13-13 2-6 8-11 5-6 2-15Z"/>
+    <path d="M233 98q14 15 3 22-11 7 3 28-14-12-12-20 1-7 7-13 5-5-1-17Z"/>
+    <path d="M361 98q8 11 1 17-12 11 5 29 5 6 0 12 1-7-5-11-18-14-8-26 8-9 7-21Z"/>
+  </g>
+</svg>

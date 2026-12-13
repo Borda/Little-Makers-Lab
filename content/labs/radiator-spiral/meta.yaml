@@ -1,0 +1,12 @@
+model: radiator-spiral
+views:
+  preview: { position: [8, -54, 27], target: [0, 0, 7.5], scale: 45, size: [1440, 880] }
+  lab: { position: [6, -54, 25], target: [0, 0, 7.7], scale: 49, size: [1440, 660] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 min
+comparison: drawings/trials.svg

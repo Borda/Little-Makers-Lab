@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="cube">
+      <path d="M-79 -113L-38 -145Q-33 -150 -23 -150H71Q83 -150 83 -140V-43Q83 -35 73 -28L44 -3Z" fill="#F9FFFF"/>
+      <path d="M38 -111L83 -141V-43Q83 -35 73 -28L44 -3Z" fill="#6DB7E3"/>
+      <rect x="-81" y="-116" width="131" height="116" rx="15" fill="#B4E5FB"/>
+      <path d="M-64 -63V-96H-36M-19 -95H-4M7 -17L33 -43M-24 -17L29 -70" stroke="#F2FFFF" stroke-width="9"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 235H1000V332Q1000 360 972 360H28Q0 360 0 332Z" stroke="none" fill="#F2D49F"/>
+    <path d="M0 235H1000M57 266h99m-34 11h49m163 64h104m-5 -56h73m118 46h82m145 -76h100m-93 14h25" stroke="#D39D61" stroke-width="4"/>
+    <ellipse cx="257" cy="283" rx="221" ry="24" fill="#DBAB70" stroke="none"/>
+    <ellipse cx="741" cy="283" rx="221" ry="24" fill="#DBAB70" stroke="none"/>
+    <path d="M37 241H463V285H37Z" fill="#7793A4"/>
+    <path d="M37 241L104 106H396L463 241Z" fill="#C5D8E3"/>
+    <path d="M65 225L116 121H177L125 225ZM149 225L200 121H223L171 225ZM328 225L380 121H387L396 141L357 225Z" fill="#EFFAFF" stroke="none"/>
+    <path d="M51 255H446" stroke="#ECF8FF" stroke-width="7"/>
+    <path d="M537 241H963V285H537Z" fill="#B67338"/>
+    <path d="M537 241L604 106H896L963 241Z" fill="#ECC388"/>
+    <path d="M563 227Q610 178 616 120M591 230Q665 159 635 118M571 262H640Q671 247 712 261T787 264H938M891 132Q886 201 938 229M870 130Q878 196 889 212" stroke="#996331" stroke-width="5"/>
+    <ellipse cx="636" cy="213" rx="20" ry="8" stroke="#AC6B37" stroke-width="4" fill="#CF995C"/>
+    <path d="M141 194C92 177 135 147 187 159Q221 137 287 148C343 140 404 169 366 188C408 217 316 230 265 217C218 232 100 227 141 194Z" fill="#76CDF0" stroke="#277AAC" stroke-width="4"/>
+    <path d="M151 201l24 7m126 0q28 4 50 -9" stroke="#EBFCFF" stroke-width="7"/>
+    <ellipse cx="749" cy="187" rx="94" ry="21" fill="#76CDF0" stroke="#277AAC" stroke-width="4"/>
+    <use xlink:href="#cube" transform="translate(250 189) scale(.6)"/>
+    <use xlink:href="#cube" x="750" y="189"/>
+  </g>
+</svg>

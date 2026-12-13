@@ -1,0 +1,45 @@
+title: Dráha do kopce
+question: 🔮 Odhadni – Vyjede míček na druhé straně stejně vysoko, jako začal?
+materials:
+  - item: 📦 Ohebná čtvrtka 42 × 14 cm
+  - item: 🟨 Lepicí páska
+tools:
+  - item: ⚽ Hladký lehký míček
+    detail: průměr 5 cm
+  - item: 📚 2 stohy knih, každý vysoký 8 cm
+  - item: 📏 Pravítko, ✏️ tužka a ✂️ nůžky
+steps:
+  - 🧑 Nech nastříhat dlouhé okraje 2 cm hluboko po 3 cm. Zoubky ohni nahoru.
+  - 🟨 Posuň stohy, ať střed hladce dosedne na podlahu. Přilep konce.
+  - 📏 Měř výšku dna svisle od podlahy. Vyznač 3, 5 a 7 cm na startu a po 1 cm naproti.
+  - ✅ Tipni výšku. Pusť stejný míček ze značky bez strčení. Při prvním výjezdu zapiš poslední dosaženou značku (0, pokud žádné nedosáhl).
+rows: [Start (cm), Tip (cm), Výjezd (cm)]
+variants: ["3", "5", "7"]
+reason: Z kopce míček zrychlí, do kopce zpomalí. Třením se část energie mění na teplo.
+help: Nastříhejte karton. Uvolněte podlahu a zajistěte stohy. Když míček vyjede bokem, zastavte a srovnejte žlábek.
+challenges:
+  - Ukaž, kde míček zrychluje.
+  - Porovnej výšku startu s výjezdem.
+  - Předpověz výsledek ze 6 cm a ověř ho.
+how: 🛠️ Postav prohnutý žlábek
+why: 💡 Pochop jízdu do kopce
+test: 🧪 Vyzkoušej tři starty
+improve: 🚀 Vylepši dráhu
+gap: Výška stohů
+construction:
+  - [
+      "Vyznač krátké střihy",
+      "Na čtvrtce 42 × 14 cm narýsuj podél obou dlouhých stran čáru 2 cm od kraje. Po každých 3 cm veď od kraje kolmou čárku až k té dlouhé.",
+    ]
+  - [
+      "Zvedni obě řady",
+      "🧑 Popros dospělého o střihy jen po krátkých čárkách. Podle dlouhých čar ohni všechny zoubky nahoru. Mezi nimi nech hladké dno široké 10 cm.",
+    ]
+  - [
+      "Vytvaruj údolí",
+      "🧑 Na volné podlaze zajistěte dva stohy vysoké 8 cm. Na každý polož 2 cm konce dráhy. Posuňte stohy, až se střed bez zlomu dotkne podlahy. Přilep konce.",
+    ]
+  - [
+      "Změř výšku dna",
+      "Přilož pravítko svisle nulou na podlahu. Tam, kde je dno 3, 5 a 7 cm vysoko, udělej vlevo značky. Na pravé straně znač výšku po 1 cm.",
+    ]

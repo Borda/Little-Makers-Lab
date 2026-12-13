@@ -1,0 +1,46 @@
+title: Tmavá a světlá plocha
+question: 🔮 Odhadni – Pod kterým papírem naměříš na slunci víc stupňů?
+materials:
+  - item: 📄 Černý a bílý papír
+    detail: 10 × 10 cm, stejně silné
+  - item: 📦 Karton
+    detail: asi 24 × 18 cm
+  - item: 🟨 Páska
+tools:
+  - item: 🌡️ 2 stejné teploměry s čidlem
+  - item: 🕒 Stopky
+steps:
+  - 🧑 Přilep papíry vedle sebe na karton. Čidla přilož zespodu ke středům.
+  - 🧑 Až se údaje ve stínu shodnou, dej karton na slunce za oknem. Spusť stopky.
+  - Když slunce svítí na oba papíry stejně, zapiš po 4 min oba údaje bez zastínění.
+  - 🧑 Ve stínu nech údaje srovnat. Opakuj 2× stejně. ✅ Vyšel tip?
+rows: [Pokus, Černý (°C), Bílý (°C)]
+variants: ["1.", "2.", "3."]
+reason: Bílý papír odráží víc světla. Černý víc pohltí a zahřeje se.
+help: U zavřeného okna pomozte s čidly. Vyhněte se radiátoru i pohledu do slunce. Nerovný svit? Pokus odložte.
+challenges:
+  - Ukaž, kde čekáš vyšší údaj.
+  - O kolik stupňů se údaje liší?
+  - Otoč karton o půl otáčky. Zkus nový pokus.
+how: 🛠️ Připrav papíry a čidla
+why: 💡 Pochop barvu a teplo
+test: 🧪 Porovnej teploty
+improve: 🚀 Vylepši pokus
+gap: Měř po
+construction:
+  - [
+      "Porovnej čtverce",
+      "Přilož k sobě černý a bílý papír. Všechny rohy mají lícovat. Zkontroluj, že jsou oba stejně silné a každá strana měří 10 cm.",
+    ]
+  - [
+      "Přilep vzdálené okraje",
+      "🧑 S dospělým polož oba čtverce vedle sebe na karton ve stínu. Nech mezi nimi mezeru. Přilep jen vzdálené rohy, aby šly bližší okraje zvednout.",
+    ]
+  - [
+      "Ukaž středy",
+      "🧑 Zvedni volné okraje. Dospělý zasune pod každý papír stejné čidlo. Špička patří doprostřed, 5 cm od bližšího kraje. Oba displeje nech venku.",
+    ]
+  - [
+      "Přiklop papíry",
+      "🧑 Spusť oba papíry na čidla. S dospělým z boku ověř, že se oba hroty dotýkají papíru zespodu. Nech karton ve stínu, dokud obě čísla nejsou stejná.",
+    ]

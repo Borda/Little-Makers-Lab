@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="217" viewBox="0 0 480 217">
+  <title>Bubble-film station with three uncapped bottles and a cold-water bowl</title>
+  <path data-map="hide" d="M56 165h366l34 25q8 11-16 13H40q-24-2-16-13Z" fill="#bcdbe6" stroke="#547b93" stroke-width="3"/>
+  <defs>
+    <g id="bottle">
+      <path d="M-12 26h24v13q0 4 8 11l10 9q6 5 6 16v75q0 8-7 11h-58q-7-3-7-11V75q0-11 6-16l10-9q8-7 8-11Z" fill="#e1f4ef" stroke="#315963" stroke-width="3"/>
+      <path d="M-27 79v57m54-57v31m-55 38 6 5h44l6-5" fill="none" stroke="#9cc8c2" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-32 89h64m-64 6h64m-64 43h64m-64 6h64" fill="none" stroke="#5f9a99" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M-14 32h28m-28 4h28" fill="none" stroke="#416c77" stroke-width="2.4" stroke-linecap="round"/>
+      <ellipse cx="0" cy="26" rx="13" ry="3.6" fill="#f3fbff" stroke="#315963" stroke-width="2.6"/>
+    </g>
+  </defs>
+  <use href="#bottle" x="112" y="12"/>
+  <use href="#bottle" x="228" y="20"/>
+  <path d="M215 45c0-6-4-9-4-17a17 17 0 1 1 34 0c0 8-4 11-4 17q-13 6-26 0Z" fill="#a5ddd4" stroke="#226b79" stroke-width="2.5"/>
+  <path d="M218 29a11 11 0 0 1 9-11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="364" cy="146" rx="58" ry="16" fill="#c6e7f2" stroke="#895348" stroke-width="3"/>
+  <use href="#bottle" x="364" y="8"/>
+  <path d="M306 146q58 23 116 0l-9 24q-7 12-49 14-42-2-49-14Z" fill="#e9937f" stroke="#895348" stroke-width="3"/>
+  <path d="M317 156q47 14 95 0" fill="none" stroke="#bce7f1" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="97" cy="176" rx="39" ry="11" fill="#e9937f" stroke="#895348" stroke-width="2.5"/>
+  <ellipse cx="97" cy="174" rx="30" ry="6" fill="#a5ddd4" stroke="#577c79" stroke-width="1.8"/>
+</svg>

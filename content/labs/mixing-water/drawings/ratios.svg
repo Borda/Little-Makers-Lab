@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 79" role="img">
+  <title>Three equal totals with progressively more from cup 1 and less from cup 2</title>
+  <g fill="#c4e7f2" stroke="#233e4b" stroke-width="1.5">
+    <rect x="2" y="2" width="216" height="22" rx="3"/>
+    <rect x="2" y="28" width="216" height="22" rx="3"/>
+    <rect x="2" y="54" width="216" height="22" rx="3"/>
+  </g>
+  <path d="M59 21l16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 12-12M113 47l16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 12-12M167 73l16-16m2 16 16-16m2 16 12-12" fill="none" stroke="#8dbdce" stroke-width="1.3"/>
+  <g fill="#f1b77e" stroke="#233e4b" stroke-width="1.5">
+    <path d="M56 2H5q-3 0-3 3v16q0 3 3 3h51Z"/>
+    <path d="M110 28H5q-3 0-3 3v16q0 3 3 3h105Z"/>
+    <path d="M164 54H5q-3 0-3 3v16q0 3 3 3h159Z"/>
+  </g>
+  <g fill="#233e4b">
+    <text text-anchor="middle" x="29" y="19" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">1</text>
+    <text text-anchor="middle" x="137" y="19" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">2</text>
+    <text text-anchor="middle" x="56" y="45" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">1</text>
+    <text text-anchor="middle" x="164" y="45" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">2</text>
+    <text text-anchor="middle" x="83" y="71" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">1</text>
+    <text text-anchor="middle" x="191" y="71" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">2</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+model: uphill-track
+views:
+  preview: { position: [-25, -94, 37], target: [0, 0, 4], scale: 68, size: [1440, 820] }
+  lab: { position: [0, -89, 39], target: [0, 0, 4], scale: 67, size: [1440, 648] }
+minutes: 25
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 cm
+comparison: drawings/marks.svg

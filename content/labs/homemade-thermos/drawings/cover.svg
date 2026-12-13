@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="250" viewBox="0 0 720 250">
+  <!-- Front elevation, 20 units per centimetre. The water depth starts at the inside floor. -->
+  <defs>
+    <g id="bottle" stroke="#153449" stroke-width="4" stroke-linejoin="round">
+      <path fill="#DBF4F7" d="M-54 36H54V48C54 56 72 55 72 66V229Q72 238 63 238H-63Q-72 238-72 229V66C-72 55-54 56-54 48Z"/>
+      <path fill="#69BEF0" stroke="#247BBC" stroke-width="2.5" d="M-68 113H68V227Q68 233 62 233H-62Q-68 233-68 227Z"/>
+      <path d="M-54 76V206" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+      <path d="M-47 119H57" stroke="#E8FAFF" stroke-width="3"/>
+      <rect x="-58" y="16" width="116" height="28" rx="6" fill="#08716E"/>
+      <path stroke="#52B4AA" stroke-width="4" d="M-47 21V39M-37 21V39M-27 21V39M-17 21V39M-7 21V39M3 21V39M13 21V39M23 21V39M33 21V39M43 21V39"/>
+    </g>
+  </defs>
+  <use xlink:href="#bottle" x="250"/>
+  <use xlink:href="#bottle" x="490"/>
+  <g stroke-linejoin="round">
+    <rect x="394" y="66" width="192" height="172" rx="8" fill="#E25438"/>
+    <path d="M394 79H586V86H394ZM394 194H586V208H394ZM394 215H586V221H394Z" fill="#FFECB4"/>
+    <path d="M401 68V236 M411 68V236 M421 68V236 M431 68V236 M441 68V236 M451 68V236 M461 68V236 M471 68V236 M481 68V236 M491 68V236 M501 68V236 M511 68V236 M521 68V236 M531 68V236 M541 68V236 M551 68V236 M561 68V236 M571 68V236 M581 68V236" stroke="#712D1C" opacity=".34" stroke-width="2.5"/>
+    <rect x="394" y="66" width="192" height="172" rx="8" fill="none" stroke="#153449" stroke-width="4"/>
+  </g>
+  <g fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round">
+    <path d="M126 113H170M126 233H170"/>
+    <path d="M141 118V228M132 132L141 118L150 132M132 214L141 228L150 214"/>
+  </g>
+  <text x="126" y="185" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36" fill="#1C62A4">6 cm</text>
+</svg>

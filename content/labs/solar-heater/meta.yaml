@@ -1,0 +1,12 @@
+model: solar-heater
+views:
+  preview: { position: [15, 60, 33], target: [0, -0.5, 9.5], scale: 45, size: [1440, 880] }
+  lab: { position: [13, 60, 27], target: [0, -1.5, 10.1], scale: 53, size: [1440, 660] }
+minutes: 35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 100 mL
+comparison: drawings/trials.svg

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="122" viewBox="0 0 500 122">
+  <!-- Horizontal sections through both bottles. Arrow widths indicate relative heat transfer only. -->
+  <g stroke="#153449" stroke-width="4" fill="#89D5F6">
+    <circle cx="136" cy="61" r="41"/>
+    <circle cx="364" cy="61" r="56" fill="#E25438"/>
+    <circle cx="364" cy="61" r="49" fill="none" stroke="#FFECB4" stroke-width="6" stroke-dasharray="4 5"/>
+    <circle cx="364" cy="61" r="41"/>
+  </g>
+  <g stroke="#C5421B" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 61H117M100 48L117 61L100 74M485 61H423M440 48L423 61L440 74" stroke="#FFFFFF" stroke-width="16"/>
+    <path d="M15 61H117M100 48L117 61L100 74M485 61H423M440 48L423 61L440 74" stroke-width="9"/>
+    <path d="M418 61H385M394 53L385 61L394 69" stroke="#FFFFFF" stroke-width="8"/>
+    <path d="M418 61H385M394 53L385 61L394 69" stroke-width="4"/>
+  </g>
+</svg>

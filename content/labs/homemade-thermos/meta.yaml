@@ -1,0 +1,12 @@
+model: homemade-thermos
+views:
+  preview: { position: [10, -70, 25], target: [0.6, 0, 5.8], scale: 26, size: [1440, 880] }
+  lab: { position: [0, -70, 21], target: [0.6, 0, 5.8], scale: 30, size: [1440, 760] }
+minutes: 35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 cm
+comparison: drawings/heat.svg

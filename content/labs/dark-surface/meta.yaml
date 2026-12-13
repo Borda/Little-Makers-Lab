@@ -1,0 +1,12 @@
+model: dark-surface
+views:
+  preview: { position: [-8, -36, 45], target: [0, 0, 0], scale: 31, size: [1440, 880] }
+  lab: { position: [0, -36, 45], target: [0, 0, 0], scale: 33, size: [1440, 740] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 4 min
+comparison: drawings/sunlight.svg

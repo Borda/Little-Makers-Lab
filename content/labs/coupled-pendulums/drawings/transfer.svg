@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="74" viewBox="0 0 240 74" role="img" aria-labelledby="name">
+  <title id="name">Pendulum A released first, then pendulum B swings further</title>
+  <path d="M8 8H100M140 8H232" stroke="#735236" stroke-width="6" stroke-linecap="round"/>
+  <path d="M39 10 20 47M75 10V53M168 10V53M206 10l17 37" stroke="#735236" stroke-width="4"/>
+  <path d="M108 35h23m2 0-10-6v12z" fill="#008477" stroke="#008477" stroke-width="3" stroke-linecap="round"/>
+  <g stroke-width="2">
+    <circle cx="20" cy="49" r="13" fill="#cf4928" stroke="#863523"/>
+    <circle cx="75" cy="55" r="13" fill="#3475bc" stroke="#1b4e83"/>
+    <circle cx="168" cy="55" r="13" fill="#cf4928" stroke="#863523"/>
+    <circle cx="223" cy="49" r="13" fill="#3475bc" stroke="#1b4e83"/>
+  </g>
+  <g fill="#ffffff">
+    <text x="20" y="55" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">A</text>
+    <text x="75" y="61" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">B</text>
+    <text x="168" y="61" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">A</text>
+    <text x="223" y="55" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">B</text>
+  </g>
+</svg>

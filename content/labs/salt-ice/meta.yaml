@@ -1,0 +1,12 @@
+model: salt-ice
+views:
+  preview: { position: [-6, -34, 30], target: [0, -1.5, 0.8], lens: 57, size: [1440, 880] }
+  lab: { position: [0, -35, 29], target: [0, -1.5, 0.8], lens: 59, size: [1440, 740] }
+minutes: 20
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 min
+comparison: drawings/surfaces.svg

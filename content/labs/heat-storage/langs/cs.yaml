@@ -1,0 +1,28 @@
+title: Zásobníky tepla
+question: 🔮 Odhadni – Co vychladne rychleji, voda, nebo písek?
+materials:
+  - item: 💧 100 g vody a 🏖️ 100 g suchého písku
+  - item: 💧 Vlažná voda na lázeň
+tools:
+  - item: 🥛 2 stejné úzké kelímky s víčky
+    detail: asi 5 cm uvnitř
+  - item: 📏 Kuchyňská váha a 🌡️ vpichový teploměr
+  - item: 🥣 Miska, 🍽️ tác, 🧾 utěrka a ⏳ stopky
+steps:
+  - Do jednoho kelímku odvaž vodu, do druhého písek. Oba zakryj víčky.
+  - 🧑 Dej je do misky. Přilij 3 cm vody o 38 °C. Vyndej je při shodné teplotě nad 30 °C.
+  - Osuš kelímky a dej je na tác. Měř uprostřed vzorků. Po měření je zakrývej.
+  - ✅ Zapiš ustálené údaje hned, pak po 5 a 10 min od startu. Sondu vždy otři.
+rows: [Čas, Voda (°C), Písek (°C)]
+variants: [Start, 5 min, 10 min]
+reason: Ohřátí vody o jeden stupeň vyžaduje víc tepla než ohřátí stejné hmotnosti písku.
+help: Pomozte s vlažnou lázní a sondou. Stůl má být mimo průvan. Při rozlití zastavte a tác osušte.
+challenges:
+  - Ukaž, které číslo po čekání kleslo.
+  - Porovnej pokles obou teplot v °C.
+  - Odhadni výsledek po prohození míst kelímků. Ověř ho.
+how: 🛠️ Připrav oba vzorky
+why: 💡 Pochop, jak voda ukládá teplo
+test: 🧪 Změř chladnutí
+improve: 🚀 Vylepši porovnání
+gap: Hmotnost každého vzorku

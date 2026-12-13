@@ -1,0 +1,12 @@
+model: ball-transfer
+views:
+  preview: { position: [-30, -86, 47], target: [-17, 0, 4], scale: 68, size: [1440, 850] }
+  lab: { position: [-26, -95, 50], target: [-17, 0, 4], scale: 72, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/collision.svg
