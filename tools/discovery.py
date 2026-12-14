@@ -187,11 +187,13 @@ def on_page_context(context, *, page, config, nav):
         topic = edition["topics"][key]
         title, description, labs = topic["title"], topic["intro"], topic["labs"]
     else:
+        edition_key = "illustrated" if edition["releases"] or edition["illustrated_size"] is not None else "vector"
         resource = {
             "@type": "Book",
             "name": brand,
             "bookFormat": "https://schema.org/EBook",
-            "url": base + f"downloads/{lang}/" + ("illustrated.pdf" if edition["illustrated_size"] else "book.pdf"),
+            "url": edition["releases"].get(edition_key)
+            or base + f"downloads/{lang}/" + ("illustrated.pdf" if edition_key == "illustrated" else "book.pdf"),
         }
     if route:
         crumbs.append((title, page.url))

@@ -43,7 +43,10 @@ enlarge_page: Enlarge page
 pdf_open: Open in PDF
 print_lab: Print guide
 print_templates: Print templates from the PDF.
-enlarge_first: Enlarge opening page
+previous_step: Previous
+next_step: Next
+show_all: All steps
+step_by_step: Step by step
 try_next: Try next
 search_label: Find a lab
 search_hint: Title, chapter, material or tool

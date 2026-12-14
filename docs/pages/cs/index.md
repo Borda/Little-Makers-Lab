@@ -43,7 +43,10 @@ enlarge_page: Zvětšit stranu
 pdf_open: Otevřít v PDF
 print_lab: Vytisknout návod
 print_templates: Šablony tiskni z PDF.
-enlarge_first: Zvětšit úvodní stranu
+previous_step: Předchozí
+next_step: Další
+show_all: Všechny kroky
+step_by_step: Krok za krokem
 try_next: Zkus také
 search_label: Hledat pokus
 search_hint: Název, kapitola, materiál nebo pomůcka

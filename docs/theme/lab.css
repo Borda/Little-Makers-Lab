@@ -7,7 +7,9 @@
 .lab-hero { align-items:center; gap:4%; margin-bottom:2rem }
 .lab-hero h1 { font-size:clamp(2rem,4.6vw,3.8rem) }
 .lab-hero p:first-of-type { font-size:1.23rem; font-weight:650 }
+.lab-hero figure { margin:0 }
 .lab-hero img { display:block; width:100%; border-radius:20px; box-shadow:0 5px 0 var(--mint) }
+.lab-hero figcaption { margin-top:.8rem; color:var(--teal); font-weight:750; text-align:center }
 .lab-hero .actions { margin-bottom:.35rem }
 .lab-hero button { border:2px solid var(--teal); border-radius:14px; padding:.7rem 1rem }
 .lab-facts { display:flex; flex-wrap:wrap; gap:.5rem }
@@ -37,6 +39,39 @@
 .lab-steps li { padding:.85rem 0 .85rem .5rem; border-bottom:1px solid var(--mint); scroll-margin-top:2rem }
 .lab-steps li::marker { font-weight:900; color:var(--teal); font-size:1.2em }
 .lab-steps li:target { background:var(--sun) }
+.lab-steps-illustrated { max-width:none }
+.lab-step-body {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1.25rem; align-items:start;
+}
+.lab-illustration {
+  display:block; width:100%; max-height:26rem; object-fit:contain; border:1px solid var(--frame);
+  border-radius:14px; background:white;
+}
+.lab-step-group + .lab-step-group { margin-top:1.75rem }
+.lab-step-controls, .lab-step-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem }
+.lab-step-controls {
+  justify-content:space-between; margin-block:1rem; padding:.65rem; border:1px solid var(--frame);
+  border-radius:14px; background:var(--paper);
+}
+.lab-step-controls[hidden], .lab-step-nav[hidden] { display:none }
+.lab-step-controls button {
+  min-height:44px; padding:.5rem .85rem; border:1px solid var(--teal); border-radius:10px;
+}
+.lab-step-controls button:hover { background:var(--mint) }
+.lab-step-controls button[aria-disabled=true] { border-color:var(--sketch); opacity:.6; cursor:default; background:none }
+.lab-step-controls [data-step-next][aria-disabled=false] { background:var(--teal); color:white }
+.lab-step-progress { min-width:6ch; text-align:center; font-weight:750; font-variant-numeric:tabular-nums }
+.lab-step-toggle { margin-inline-start:auto }
+@media screen {
+  [data-step-inactive] { display:none }
+}
+@media screen and (prefers-reduced-motion:no-preference) {
+  [aria-current=step] .lab-illustration { animation:lab-step-reveal .18s ease-out }
+  @keyframes lab-step-reveal {
+    from { opacity:.55; transform:translateY(3px) }
+    to { opacity:1; transform:translateY(0) }
+  }
+}
 .lab-tip, .lab-stop, .lab-check { border-radius:10px; padding:.75rem 1rem }
 .lab-check { background:var(--check) }
 .lab-page table { border-collapse:collapse; width:100%; margin-top:1rem; table-layout:fixed }
@@ -46,20 +81,30 @@
 .lab-science { background:var(--explain) }
 .lab-fixes, .lab-challenges { margin-top:1.2rem; gap:1rem }
 .lab-fixes div { background:var(--labrow) }
+.lab-fixes .lab-illustration { max-height:12rem; margin-bottom:.75rem }
 .lab-fixes a { display:inline-block; margin-top:.5rem }
 .lab-challenges { grid-template-columns:repeat(3,minmax(0,1fr)) }
 .lab-challenges strong { display:block; margin-bottom:.4rem }
 .lab-related a { font-size:1.15rem }
 .lab-related img { display:block; width:100%; aspect-ratio:1.6; object-fit:cover; border-radius:14px; margin-bottom:.6rem }
 @media (max-width:780px) {
-  .lab-hero, .lab-stage, .lab-supplies, .lab-fixes, .lab-challenges { grid-template-columns:1fr; gap:1rem }
+  .lab-hero, .lab-stage, .lab-supplies, .lab-fixes, .lab-challenges, .lab-step-body { grid-template-columns:1fr; gap:1rem }
   .lab-preview { width:min(100%,420px); margin:auto }
   .lab-page th, .lab-page td { font-size:.87rem; padding:.3rem }
 }
+@media (max-width:490px) {
+  .lab-step-controls { flex-direction:column; align-items:stretch }
+  .lab-step-nav { justify-content:space-between }
+  .lab-step-controls button { padding-inline:.55rem; font-size:.875rem }
+  .lab-step-toggle { margin-inline-start:0 }
+  .lab-step-progress { min-width:0 }
+}
 @media print {
   .lab-page { width:100%; font-size:10pt; padding:0; line-height:1.35 }
-  .lab-page .actions, .lab-hero img, .lab-related, .lab-preview { display:none }
+  .lab-page .actions, .lab-hero figure, .lab-related, .lab-preview, .lab-step-controls { display:none }
   .lab-hero, .lab-stage, .lab-supplies, .lab-fixes, .lab-challenges { display:block; margin-block:1rem }
+  .lab-step-body { grid-template-columns:1fr minmax(0,45%); gap:5mm }
+  .lab-illustration { max-height:46mm }
   .lab-page h1 { font-size:21pt }
   .lab-page h2 { font-size:14pt }
   .lab-page h2, .lab-page h3 { break-after:avoid }

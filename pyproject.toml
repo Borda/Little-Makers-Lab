@@ -17,8 +17,8 @@ docs = ["mkdocs>=1.6,<2"]
 package = false
 
 [tool.pytest.ini_options]
-testpaths = ["tools/_tests"]
-pythonpath = ["tools"]
+testpaths = ["tools/_tests", ".github/scripts/_tests"]
+pythonpath = ["tools", ".github/scripts"]
 addopts = "--strict-markers --strict-config"
 
 [tool.ruff]
@@ -34,4 +34,4 @@ wrap-summaries = 120
 wrap-descriptions = 0
 
 [tool.mypy]
-mypy_path = "tools"
+mypy_path = ["tools", ".github/scripts"]
