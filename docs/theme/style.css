@@ -55,6 +55,12 @@ footer .wrap { flex-wrap:wrap; justify-content:center; gap:.6rem 1rem; font-size
 footer .wrap > * { flex:none; max-width:100%; text-wrap:balance }
 footer a { color:var(--gold) }
 footer .privacy { color:var(--gold); padding:0; font-size:inherit }
+/* Separators only where the footer fits one line, so a wrapped row never starts with a bar. */
+@media (min-width:75rem) {
+  footer .wrap { flex-wrap:nowrap }
+  footer .wrap > * { position:relative; flex:0 1 auto }
+  footer .wrap > * + *::before { content:""; position:absolute; left:-.5rem; top:.15em; bottom:.15em; border-left:1px solid #ffffff66 }
+}
 .privacy:hover,.analytics summary:hover { text-decoration:underline }
 .analytics {
   position:fixed; z-index:20; bottom:1rem; right:1rem; width:min(24rem,calc(100% - 2rem));

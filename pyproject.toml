@@ -4,7 +4,7 @@ version = "0.0.0"
 description = "Local publishing tools for the Little Makers Lab family workshop book"
 readme = "README.md"
 authors = [{ name = "Borovec et al." }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["PyYAML>=6,<7", "PyMuPDF>=1.26.1,<2"]
 
 [dependency-groups]
@@ -17,12 +17,12 @@ docs = ["mkdocs>=1.6,<2"]
 package = false
 
 [tool.pytest.ini_options]
-testpaths = ["tools/_tests"]
-pythonpath = ["tools"]
+testpaths = ["tools/_tests", ".github/scripts/_tests"]
+pythonpath = ["tools", ".github/scripts"]
 addopts = "--strict-markers --strict-config"
 
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 line-length = 120
 
 [tool.ruff.lint.isort]
@@ -34,4 +34,4 @@ wrap-summaries = 120
 wrap-descriptions = 0
 
 [tool.mypy]
-mypy_path = "tools"
+mypy_path = ["tools", ".github/scripts"]

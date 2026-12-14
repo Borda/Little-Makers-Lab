@@ -34,8 +34,8 @@ python=.venv/bin/python
 if [ "$profile" != editor ] && { [ -e .venv ] || [ -L .venv ]; }; then
     [ -f .venv/pyvenv.cfg ] && [ -x "$python" ] ||
         fail "Existing .venv is incomplete. Move it aside before retrying."
-    "$python" -c 'import sys; sys.exit(sys.prefix == sys.base_prefix or sys.version_info < (3, 10))' ||
-        fail "Existing .venv must use Python 3.10 or later. Move it aside before retrying."
+    "$python" -c 'import sys; sys.exit(sys.prefix == sys.base_prefix or sys.version_info < (3, 11))' ||
+        fail "Existing .venv must use Python 3.11 or later. Move it aside before retrying."
 fi
 
 if [ "$platform" = Darwin ]; then

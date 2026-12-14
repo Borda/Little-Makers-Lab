@@ -16,10 +16,11 @@ import tempfile
 from pathlib import Path
 
 import pymupdf
+from book_downloads import REPOSITORY, book_urls
 from social_cards import write_card
-from typeset import age_range
+from typeset import age_range, styled_svg
 
-from build import CONTENT, ROOT, catalogue, languages, ordered_chapters, read
+from build import CONTENT, ROOT, catalogue, languages, ordered_chapters, prepare, read
 
 
 def analytics_settings() -> tuple[str, str]:
@@ -172,6 +173,47 @@ def lab_data(slug: str, language: str) -> dict:
     }
 
 
+def lab_art(site: Path, lab: dict) -> dict:
+    """Publish language-neutral diagrams once, using the print build for calculated parts."""
+    slug, meta = lab["slug"], lab["meta"]
+    source = CONTENT / "labs" / slug
+    guide = meta["layout"] == "guide"
+
+    with tempfile.TemporaryDirectory() as work:
+        folder = source
+        if "generator" in meta:
+            folder = Path(work).resolve() / slug
+            prepare(source, folder, meta)
+
+        def publish(name: str) -> str:
+            """Copy only the referenced local SVG, never the generator or its working files."""
+            if not name:
+                return ""
+            path = (folder / name).resolve()
+            if not path.is_relative_to(folder / "drawings") or path.suffix != ".svg" or not path.is_file():
+                raise ValueError(f"{slug}: invalid diagram {name}")
+            relative = Path("images") / slug / path.relative_to(folder / "drawings")
+            target = site / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(styled_svg(path.read_bytes()))
+            return relative.as_posix()
+
+        walkthrough = (folder / "drawings/walkthrough.svg").is_file()
+        return {
+            "cover": publish(meta["image"]) if not guide and not walkthrough else "",
+            "construction": [
+                publish(f"drawings/build-{i}.svg") for i in range(1, len(lab["text"].get("construction", [])) + 1)
+            ],
+            "steps": [publish(name) for name in meta.get("illustrations", [])],
+            "walkthrough": publish("drawings/walkthrough.svg") if walkthrough else "",
+            "comparison": publish(meta.get("comparison", "")),
+            "extension": publish(meta.get("extension", "")),
+            "faults": [publish(hint["image"]) for hint in meta.get("troubleshooting", [])],
+            "principle": publish("drawings/principle.svg") if lab["text"].get("principle_hint") else "",
+            "everyday": publish("drawings/everyday.svg") if guide else "",
+        }
+
+
 def chapter_labs(pdf, start, end, refs, card, language, site, labels):
     """Match guide slugs to bookmarks in the actual download, including all template sheets."""
     ranges = lab_ranges(pdf.get_toc(), start, end)
@@ -181,7 +223,13 @@ def chapter_labs(pdf, start, end, refs, card, language, site, labels):
         if lab["title"] != title:
             raise ValueError(f"{pdf.name}: wrong lab at page {first}, expected {ref}")
         lab.update(chapter_title=card["title"], chapter_url=card["url"], pdf=f"{card['pdf']}#page={first}")
-        lab["sheets"] = [f"images/{ref}-{language}-{i}.jpg" for i in range(1, stop - first + 1)]
+        # Only cutting sheets need a facsimile. Keep their chapter-relative PDF offsets.
+        sheets = int("sheet" in lab["meta"]) + int("craft" in lab["meta"])
+        lab["sheets"] = [""] * (stop - first)
+        for page in range(stop - sheets, stop):
+            name = f"images/{ref}-{language}-{page - first + 1}.jpg"
+            lab["sheets"][page - first] = name
+            pdf[page - 1].get_pixmap(matrix=pymupdf.Matrix(1.6, 1.6)).save(site / name, jpg_quality=84)
         if language == "cs":
             artwork = pdf[first - 1].get_images()
             if len(artwork) != 1:
@@ -190,8 +238,6 @@ def chapter_labs(pdf, start, end, refs, card, language, site, labels):
             if picture.width > 1200:
                 picture.shrink(1)
             picture.save(site / lab["image"], jpg_quality=88)
-        for index, name in enumerate(lab["sheets"], start=first - 1):
-            pdf[index].get_pixmap(matrix=pymupdf.Matrix(1.6, 1.6)).save(site / name, jpg_quality=84)
         meta = lab["meta"]
         subtitle = f"{meta['age']} {labels['years']} · {meta['minutes']} min · {labels['difficulty_names'][meta['difficulty']]}"
         lab["share"] = f"images/share-{language}-{ref}.jpg"
@@ -282,6 +328,19 @@ def on_shutdown() -> None:
         _preview_editions.clear()
 
 
+def release_links(language: str) -> dict[str, str]:
+    """Keep local, fork, PR and manual builds usable without any published releases."""
+    if (
+        _preview_dir
+        or not os.getenv("ARTIFACTS")
+        or os.getenv("GITHUB_REPOSITORY") != REPOSITORY
+        or os.getenv("GITHUB_EVENT_NAME") != "push"
+        or os.getenv("GITHUB_REF") != "refs/heads/main"
+    ):
+        return {}
+    return book_urls(language)
+
+
 def on_env(env, *, config, files):
     """Populate localized cards after MkDocs has cleaned its output directory."""
     env.globals["analytics_id"], env.globals["goatcounter"] = ("", "") if _preview_dir else analytics_settings()
@@ -291,19 +350,29 @@ def on_env(env, *, config, files):
     _labs, paths = catalogue()
     chapters = ordered_chapters(paths)
     editions = _preview_editions if _preview_dir else {}
+    artwork: dict[str, dict] = {}
     for language in site_languages():
         downloads = site / "downloads" / language
         downloads.mkdir(parents=True, exist_ok=True)
         labels = read(CONTENT / "langs" / f"{language}.yaml")
         book = pdf_source(language)
-        full = illustrated_book(language, book)
         if language in editions and labels == editions[language]["labels"]:
             continue
-        if full:
-            shutil.copyfile(full, downloads / "illustrated.pdf")
+        releases = release_links(language)
+        full = None if releases else illustrated_book(language, book)
+        if not releases:
+            shutil.copyfile(book, downloads / "book.pdf")
+            if full:
+                shutil.copyfile(full, downloads / "illustrated.pdf")
         cards = chapter_cards(site, language, chapters, paths, labels, book, full)
-        shutil.copyfile(book, downloads / "book.pdf")
+        for card in cards:
+            for lab in card["labs"]:
+                slug = lab["slug"]
+                if slug not in artwork:
+                    artwork[slug] = lab_art(site, lab)
+                lab["art"] = artwork[slug]
         editions[language] = {
+            "releases": releases,
             "labels": labels,
             "cards": cards,
             "size": round(book.stat().st_size / 1_000_000),
@@ -324,5 +393,6 @@ def on_post_build(*, config):
     """Stop oversized Pages uploads while allowing local print-quality editions."""
     if os.environ.get("ARTIFACTS"):
         size = sum(path.stat().st_size for path in Path(config.site_dir).rglob("*") if path.is_file())
+        print(f"GitHub Pages: {size:,} bytes used, {1_000_000_000 - size:,} bytes remaining")
         if size > 1_000_000_000:
             raise ValueError(f"GitHub Pages site exceeds 1 GB ({size} bytes)")

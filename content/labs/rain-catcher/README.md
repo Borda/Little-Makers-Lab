@@ -18,4 +18,5 @@ Checked the standalone illustrated and vector A4 pages in `build/labs/cs/rain-ca
 
 ## 📝 Changelog
 
+- **v1.0** — Split drawing sources onto one element per line. Rendered artwork is unchanged.
 - **v1.0** — Introduce *Catching rain* with Czech and English instructions, printable illustrations and a 3D assembly model.

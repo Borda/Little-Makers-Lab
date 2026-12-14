@@ -285,18 +285,8 @@ def _check_fault_drawings(page: pymupdf.Page, expected: int) -> None:
             raise ValueError(f"Missing vector drawing in troubleshooting panel {number}.")
 
 
-def _guide_fields(folder: Path, meta: dict, text: dict) -> dict[str, str]:
-    """Pair each instruction with its artwork and group three steps per construction page."""
-    pages = text["pages"]
-    if not pages or len(text["steps"]) != 3 * len(pages) or len(text["tips"]) != len(pages):
-        raise ValueError("Each construction page needs three steps and one tip.")
-    if len(text["trial_steps"]) != 2 or len(text["columns"]) != 4:
-        raise ValueError("The trial page needs two steps and four column labels.")
-
-    if len(meta["trial_values"]) != 2:
-        raise ValueError("The measurement table needs two trial values.")
-    if len(text["checkpoints"]) != len(text["steps"]):
-        raise ValueError("Provide one checkpoint per construction step, or an empty string for a dense step.")
+def _guide_steps(folder: Path, meta: dict, text: dict) -> list[str]:
+    """Set each construction and trial step beside its artwork and optional checkpoint."""
     steps = []
     instructions = text["steps"] + text["trial_steps"]
     checkpoints = [*text["checkpoints"], "", ""]
@@ -309,11 +299,11 @@ def _guide_fields(folder: Path, meta: dict, text: dict) -> dict[str, str]:
         if cue:
             step += rf"\checkpoint{{{_escape(cue)}}}"
         steps.append(step + r"\vfill")
+    return steps
 
-    blocks = []
-    for i, ((title, subtitle), tip) in enumerate(zip(pages, text["tips"], strict=True)):
-        group = "\n".join(steps[3 * i : 3 * i + 3])
-        blocks.append(rf"\buildpage{{{_escape(title)}}}{{{_escape(subtitle)}}}{{{group}}}{{{_escape(tip)}}}")
+
+def _troubleshooting(folder: Path, meta: dict, text: dict, step_count: int) -> list[str]:
+    """Pair each fault drawing with its remedy and set the cards two to a row."""
     # Give longer remedies more room, keeping the narrower card readable on A4.
     checks = []
     cards = []
@@ -326,7 +316,7 @@ def _guide_fields(folder: Path, meta: dict, text: dict) -> dict[str, str]:
         title = rf"\symptom{{{path}}}" + title
         if "step" in hint:
             step = hint["step"]
-            if type(step) is not int or not 1 <= step <= len(instructions):
+            if type(step) is not int or not 1 <= step <= step_count:
                 raise ValueError(f"Unknown troubleshooting step: {step}")
             action += rf"\repairlink{{{step:02}}}"
         cards.append((len(problem) + len(remedy), rf"{{{title}}}{{{action}}}"))
@@ -339,6 +329,28 @@ def _guide_fields(folder: Path, meta: dict, text: dict) -> dict[str, str]:
         other_count, other = right
         share = max(0.39, min(0.61, count / (count + other_count)))
         checks.append(rf"\diagnosispair{{{share:.3f}}}{left}{other}")
+    return checks
+
+
+def _guide_fields(folder: Path, meta: dict, text: dict) -> dict[str, str]:
+    """Pair each instruction with its artwork and group three steps per construction page."""
+    pages = text["pages"]
+    if not pages or len(text["steps"]) != 3 * len(pages) or len(text["tips"]) != len(pages):
+        raise ValueError("Each construction page needs three steps and one tip.")
+    if len(text["trial_steps"]) != 2 or len(text["columns"]) != 4:
+        raise ValueError("The trial page needs two steps and four column labels.")
+
+    if len(meta["trial_values"]) != 2:
+        raise ValueError("The measurement table needs two trial values.")
+    if len(text["checkpoints"]) != len(text["steps"]):
+        raise ValueError("Provide one checkpoint per construction step, or an empty string for a dense step.")
+    steps = _guide_steps(folder, meta, text)
+
+    blocks = []
+    for i, ((title, subtitle), tip) in enumerate(zip(pages, text["tips"], strict=True)):
+        group = "\n".join(steps[3 * i : 3 * i + 3])
+        blocks.append(rf"\buildpage{{{_escape(title)}}}{{{_escape(subtitle)}}}{{{group}}}{{{_escape(tip)}}}")
+    checks = _troubleshooting(folder, meta, text, len(steps))
 
     principle = ""
     if text.get("principle_hint"):
@@ -446,13 +458,24 @@ def _verification_row(folder: Path, value: str | list[str]) -> str:
     return r"\hfill".join(items)
 
 
-def typeset(folder: Path, meta: dict, text: dict, labels: dict, project: dict, illustrated: bool) -> None:
-    """Render a card or illustrated guide from the lab data and shared editorial settings."""
-    layout = meta["layout"]
-    if layout not in ("card", "guide"):
-        raise ValueError(f"Unknown layout: {layout}")
-    (folder / "out").mkdir(exist_ok=True)
-    data = labels | text | labels.get(layout, {}) | meta | project
+def _supply_list(text: dict, group: str) -> str:
+    """List the materials or tools with an optional alternative after each item."""
+    supplies = []
+    if not isinstance(text[group], list) or not text[group]:
+        raise ValueError(f"Provide a nonempty {group} list.")
+    for entry in text[group]:
+        if not isinstance(entry, dict) or not entry.get("item"):
+            raise ValueError(f"Each entry in {group} needs an item name.")
+        detail = _escape(entry.get("detail", ""))
+        if entry.get("alternative"):
+            detail += rf" \alternative{{{_escape(entry['alternative'])}}}"
+        supplies.append(rf"\supply{{{_escape(entry['item'])}}}{{{detail.strip()}}}")
+    return "\n".join(supplies)
+
+
+def _common_fields(folder: Path, meta: dict, text: dict, labels: dict, project: dict) -> dict[str, str]:
+    """Collect the quoted text, palette, sizes, status row and supplies shared by both layouts."""
+    data = labels | text | labels.get(meta["layout"], {}) | meta | project
     fields = {k: _escape(v) for k, v in data.items() if isinstance(v, (str, int, float))}
     fields["palette"] = "\n".join(rf"\definecolor{{lab{name}}}{{HTML}}{{{value}}}" for name, value in COLORS.items())
     fields.update({f"size_{name}": str(size) for name, size in SIZES.items()})
@@ -460,20 +483,13 @@ def typeset(folder: Path, meta: dict, text: dict, labels: dict, project: dict, i
     fields["verification_row"] = _verification_row(folder, meta["verification"])
     fields["difficulty_label"] = _escape(labels["difficulty_names"][meta["difficulty"]])
     for group in ("materials", "tools"):
-        supplies = []
-        if not isinstance(text[group], list) or not text[group]:
-            raise ValueError(f"Provide a nonempty {group} list.")
-        for entry in text[group]:
-            if not isinstance(entry, dict) or not entry.get("item"):
-                raise ValueError(f"Each entry in {group} needs an item name.")
-            detail = _escape(entry.get("detail", ""))
-            if entry.get("alternative"):
-                detail += rf" \alternative{{{_escape(entry['alternative'])}}}"
-            supplies.append(rf"\supply{{{_escape(entry['item'])}}}{{{detail.strip()}}}")
-        fields[group] = "\n".join(supplies)
-    fields["imagepath"] = "out/lab.png" if illustrated else _illustration(folder, meta["image"], "cover")
-    if "comparison" in meta:
-        fields["comparison"] = _illustration(folder, meta["comparison"], "comparison")
+        fields[group] = _supply_list(text, group)
+    return fields
+
+
+def _age_fields(meta: dict, text: dict, project: dict) -> tuple[dict[str, str], range]:
+    """Mark the age groups of the main activity and pair each group with its challenge."""
+    fields: dict[str, str] = {}
     if len(project["age_groups"]) != 3 or len(text["challenges"]) != 3:
         raise ValueError("Provide one challenge for each of the three age groups.")
     ages = age_range(meta.get("age"))
@@ -488,126 +504,173 @@ def typeset(folder: Path, meta: dict, text: dict, labels: dict, project: dict, i
         fields[f"band{i}"] = MARKS["ages/" + group["icon"]]
         fields[f"color{i}"] = group["color"]
         fields[f"challenge{i}"] = _escape(prompt)
-    if layout == "card":
-        for key, count in (("steps", 4), ("rows", 3), ("variants", 3)):
-            if not isinstance(text[key], list) or len(text[key]) != count:
-                raise ValueError(f"A card needs {count} items in {key}.")
-            for i, item in enumerate(text[key]):
-                fields[f"{key}{i}"] = _escape(item)
-        walkthrough = "drawings/walkthrough.svg"
-        if (folder / walkthrough).exists() or ages.start <= project["age_groups"][0]["max"]:
-            fields["walkthrough"] = _illustration(folder, walkthrough, "walkthrough")
-        else:
-            fields["walkthrough"] = ""
-        expected = 1
-    else:
-        fields.update(_guide_fields(folder, meta, text))
-        # TeX produces the core guide. The optional print page is appended after compilation.
-        expected = len(text["pages"]) + 4
-        fields["total"] = f"{expected + int('craft' in meta):02}"
+    return fields, ages
 
-    body = (folder / "layout.tex").read_text(encoding="utf-8")
-    if "construction" in text or any((folder / "drawings").glob("build-*.svg")):
-        stages = text.get("construction")
-        if layout != "card" or not isinstance(stages, list) or len(stages) != 4:
-            raise ValueError("Provide four construction stages on a card.")
-        for i, stage in enumerate(stages, 1):
-            if (
-                not isinstance(stage, list)
-                or len(stage) != 2
-                or not all(isinstance(v, str) and v.strip() for v in stage)
-            ):
-                raise ValueError(f"Construction stage {i} needs a heading and instruction.")
-            fields[f"build_title{i}"], fields[f"build_text{i}"] = map(_escape, stage)
-            for symbol, role in (("💡", "tip"), ("💥", "surprise")):
-                instruction, mark, note = fields[f"build_text{i}"].partition(symbol)
-                if mark:
-                    if not instruction.strip() or not note.strip() or "💡" in note or "💥" in note:
-                        raise ValueError(f"Construction stage {i} needs one instruction and one optional note.")
-                    label = fields[f"{role}_label"]
-                    fields[f"build_text{i}"] = (
-                        instruction.rstrip()
-                        + rf"\par\vspace{{1mm}}\stripe{{lab{role}}}{{{mark} \textbf{{{label}}} {note.strip()}}}"
-                    )
-                    break
-            fields[f"build_image{i}"] = _illustration(folder, f"drawings/build-{i}.svg", f"build-{i}")
-        fields["how"] = r"🛠️ \underline{" + fields["construction_link"] + "}"
-        construction = (TEMPLATES / "construction.tex").read_text(encoding="utf-8")
-        if "extension" in meta:
-            body = body.replace(r"\extensionpage", construction + "\n" + r"\extensionpage")
-        else:
-            body += "\n" + construction
-        expected += 1
+
+def _card_fields(folder: Path, text: dict, ages: range, project: dict) -> dict[str, str]:
+    """Check the fixed card lists and add the picture sequence for the youngest readers."""
+    fields: dict[str, str] = {}
+    for key, count in (("steps", 4), ("rows", 3), ("variants", 3)):
+        if not isinstance(text[key], list) or len(text[key]) != count:
+            raise ValueError(f"A card needs {count} items in {key}.")
+        for i, item in enumerate(text[key]):
+            fields[f"{key}{i}"] = _escape(item)
+    walkthrough = "drawings/walkthrough.svg"
+    if (folder / walkthrough).exists() or ages.start <= project["age_groups"][0]["max"]:
+        fields["walkthrough"] = _illustration(folder, walkthrough, "walkthrough")
+    else:
+        fields["walkthrough"] = ""
+    return fields
+
+
+def _add_construction(folder: Path, meta: dict, text: dict, fields: dict[str, str], body: str) -> str:
+    """Fill the four construction stages and insert their page before any extension."""
+    stages = text.get("construction")
+    if meta["layout"] != "card" or not isinstance(stages, list) or len(stages) != 4:
+        raise ValueError("Provide four construction stages on a card.")
+    for i, stage in enumerate(stages, 1):
+        if not isinstance(stage, list) or len(stage) != 2 or not all(isinstance(v, str) and v.strip() for v in stage):
+            raise ValueError(f"Construction stage {i} needs a heading and instruction.")
+        fields[f"build_title{i}"], fields[f"build_text{i}"] = map(_escape, stage)
+        for symbol, role in (("💡", "tip"), ("💥", "surprise")):
+            instruction, mark, note = fields[f"build_text{i}"].partition(symbol)
+            if mark:
+                if not instruction.strip() or not note.strip() or "💡" in note or "💥" in note:
+                    raise ValueError(f"Construction stage {i} needs one instruction and one optional note.")
+                label = fields[f"{role}_label"]
+                fields[f"build_text{i}"] = (
+                    instruction.rstrip()
+                    + rf"\par\vspace{{1mm}}\stripe{{lab{role}}}{{{mark} \textbf{{{label}}} {note.strip()}}}"
+                )
+                break
+        fields[f"build_image{i}"] = _illustration(folder, f"drawings/build-{i}.svg", f"build-{i}")
+    fields["how"] = r"🛠️ \underline{" + fields["construction_link"] + "}"
+    construction = (TEMPLATES / "construction.tex").read_text(encoding="utf-8")
     if "extension" in meta:
-        if (
-            layout != "card"
-            or body.splitlines().count(r"\extensionpage") != 1
-            or not body.rstrip().endswith(r"\extensionpage")
-        ):
-            raise ValueError("End the card with a single extension page.")
-        fields["extension_image"] = _illustration(folder, meta["extension"], "extension")
-        body = body.replace(r"\extensionpage", (TEMPLATES / "extension.tex").read_text(encoding="utf-8"))
-        expected += 1
-    elif r"\extensionpage" in body:
-        raise ValueError("An extension needs its own illustration.")
-    if layout == "guide":
-        pages = re.findall(r"@@page(\d+)@@", body)
-        if pages != [str(i + 1) for i in range(len(text["pages"]))]:
-            raise ValueError("List every construction page once in order in layout.tex.")
-        if not body.rstrip().endswith(r"\cuttingsheet"):
-            raise ValueError("The cutting sheet must be the last page of the guide.")
+        return body.replace(r"\extensionpage", construction + "\n" + r"\extensionpage")
+    return body + "\n" + construction
+
+
+def _add_extension(folder: Path, meta: dict, fields: dict[str, str], body: str) -> str:
+    """Replace the closing placeholder of a card with its illustrated extension page."""
+    if (
+        meta["layout"] != "card"
+        or body.splitlines().count(r"\extensionpage") != 1
+        or not body.rstrip().endswith(r"\extensionpage")
+    ):
+        raise ValueError("End the card with a single extension page.")
+    fields["extension_image"] = _illustration(folder, meta["extension"], "extension")
+    return body.replace(r"\extensionpage", (TEMPLATES / "extension.tex").read_text(encoding="utf-8"))
+
+
+def _check_guide_layout(body: str, text: dict) -> None:
+    """Require every construction page in order and the cutting sheet last in layout.tex."""
+    pages = re.findall(r"@@page(\d+)@@", body)
+    if pages != [str(i + 1) for i in range(len(text["pages"]))]:
+        raise ValueError("List every construction page once in order in layout.tex.")
+    if not body.rstrip().endswith(r"\cuttingsheet"):
+        raise ValueError("The cutting sheet must be the last page of the guide.")
+
+
+def _fill_template(layout: str, body: str, fields: dict[str, str]) -> str:
+    """Insert the shared panels, the lab arrangement and every field into the layout template."""
     common = (TEMPLATES / "common.tex").read_text(encoding="utf-8")
     template = (TEMPLATES / f"{layout}.tex").read_text(encoding="utf-8").replace("@@common@@", common)
     template = template.replace("@@layout@@", body)
-    tex = re.sub(r"@@(\w+)@@", lambda match: fields[match[1]], template)
-    _compile(folder, tex)
+    return re.sub(r"@@(\w+)@@", lambda match: fields[match[1]], template)
+
+
+def _link_construction(doc: pymupdf.Document, labels: dict) -> None:
+    """Link the card to its construction page and back."""
+    for index, key in enumerate(("construction_link", "construction_return")):
+        page = doc[index]
+        (rect,) = page.search_for(labels[key])
+        page.insert_link({"kind": pymupdf.LINK_GOTO, "from": rect, "page": 1 - index})
+
+
+def _card_bookmarks(doc: pymupdf.Document, meta: dict, text: dict, labels: dict, expected: int) -> None:
+    """Bookmark the card with its optional construction and extension pages."""
+    entries = [[1, text["title"], 1]]
+    if "construction" in text:
+        entries.append([2, labels["construction_title"], 2])
+    if "extension" in meta:
+        entries.append([2, text["extension_title"], expected])
+    doc.set_toc(entries)
+
+
+def _guide_bookmarks(doc: pymupdf.Document, body: str, meta: dict, text: dict, labels: dict) -> None:
+    """Link troubleshooting remedies to their steps and bookmark the guide sections in layout order."""
+    headings = {f"@@page{i}@@": name for i, (name, _) in enumerate(text["pages"], 1)}
+    headings.update(
+        {
+            r"\trialpage": text["run"],
+            r"\sciencepage": text["science"],
+            r"\cuttingsheet": labels["guide"]["print"],
+        }
+    )
+    # Follow the layout order, including translations and changes to the number of steps.
+    tokens = [line.strip() for line in body.splitlines() if line.strip() in headings]
+    if len(tokens) != len(doc) - 1 or set(tokens) != headings.keys():
+        raise ValueError("List each guide section once on its own line in layout.tex.")
+    names = [headings[key] for key in tokens]
+    science = doc[tokens.index(r"\sciencepage") + 1]
+    for step in {hint["step"] for hint in meta.get("troubleshooting", []) if "step" in hint}:
+        key = f"@@page{(step - 1) // 3 + 1}@@" if step <= len(text["steps"]) else r"\trialpage"
+        matches = science.search_for(f"{labels['step_link']} {step:02}")
+        if not matches:
+            raise ValueError(f"Missing troubleshooting link for step {step}.")
+        for rect in matches:
+            science.insert_link({"kind": pymupdf.LINK_GOTO, "from": rect, "page": tokens.index(key) + 1})
+    doc.set_toc(
+        [[1, text["title"], 1]]
+        + [[2, name.lstrip("".join(MARKS.values()) + " "), i] for i, name in enumerate(names, 2)]
+    )
+
+
+def _link_forward(doc: pymupdf.Document, meta: dict, text: dict, labels: dict, last_instruction: int) -> None:
+    """Link the instruction pages to the printable sheet or extension and the last one back to the opening."""
+    layout = meta["layout"]
+    forward = "sheet_link" if layout == "guide" else "extension_link"
+    for page in doc:
+        if page.number > last_instruction:
+            break
+        last = page.number == last_instruction
+        target = 0 if last else last_instruction
+        label = labels["back_to_lab" if last else forward]
+        # Link complete words before adding the footer, including inflected forms in the instructions.
+        if layout == "guide" and not last:
+            for x0, y0, x1, y1, word, *_ in page.get_text("words"):
+                if word.strip(".,:;!?()").casefold() not in labels["sheet_terms"]:
+                    continue
+                page.draw_line((x0, y1 - 1), (x1, y1 - 1), color=rgb("teal"), width=0.9)
+                bounds = pymupdf.Rect(x0, y0, x1, y1)
+                page.insert_link({"kind": pymupdf.LINK_GOTO, "from": bounds, "page": target})
+        shared_slot = "craft" in meta and not last
+        if shared_slot:
+            label = label.removesuffix(" →")
+        _footer_link(page, 201, 246 if shared_slot else 281, label, target)
+        if shared_slot:
+            _footer_link(page, 246, 288, text["craft_link"], len(doc) - 1)
+
+
+def _assemble_pdf(folder: Path, body: str, expected: int, meta: dict, text: dict, labels: dict, project: dict) -> None:
+    """Add footers, links, bookmarks and printable sheets to the compiled lab, then save the guide."""
+    layout = meta["layout"]
     with pymupdf.open(folder / "out/lab.pdf") as doc:
         if len(doc) != expected:
             raise ValueError(f"Expected {expected} pages, got {len(doc)}.")
         for page in doc:
             footer(page, project)
         if "construction" in text:
-            for index, key in enumerate(("construction_link", "construction_return")):
-                page = doc[index]
-                (rect,) = page.search_for(labels[key])
-                page.insert_link({"kind": pymupdf.LINK_GOTO, "from": rect, "page": 1 - index})
+            _link_construction(doc, labels)
         if layout == "card" and expected > 1:
-            entries = [[1, text["title"], 1]]
-            if "construction" in text:
-                entries.append([2, labels["construction_title"], 2])
-            if "extension" in meta:
-                entries.append([2, text["extension_title"], expected])
-            doc.set_toc(entries)
+            _card_bookmarks(doc, meta, text, labels, expected)
         if layout == "guide":
             _check_fault_drawings(doc[-2], len(meta["troubleshooting"]))
             # Refresh the final page's annotations before copying it into the standalone sheet.
             doc.reload_page(page)
             _attach_sheet(folder, doc, meta["sheet"])
-            headings = {f"@@page{i}@@": name for i, (name, _) in enumerate(text["pages"], 1)}
-            headings.update(
-                {
-                    r"\trialpage": text["run"],
-                    r"\sciencepage": text["science"],
-                    r"\cuttingsheet": labels["guide"]["print"],
-                }
-            )
-            # Follow the layout order, including translations and changes to the number of steps.
-            tokens = [line.strip() for line in body.splitlines() if line.strip() in headings]
-            if len(tokens) != len(doc) - 1 or set(tokens) != headings.keys():
-                raise ValueError("List each guide section once on its own line in layout.tex.")
-            names = [headings[key] for key in tokens]
-            science = doc[tokens.index(r"\sciencepage") + 1]
-            for step in {hint["step"] for hint in meta.get("troubleshooting", []) if "step" in hint}:
-                key = f"@@page{(step - 1) // 3 + 1}@@" if step <= len(text["steps"]) else r"\trialpage"
-                matches = science.search_for(f"{labels['step_link']} {step:02}")
-                if not matches:
-                    raise ValueError(f"Missing troubleshooting link for step {step}.")
-                for rect in matches:
-                    science.insert_link({"kind": pymupdf.LINK_GOTO, "from": rect, "page": tokens.index(key) + 1})
-            doc.set_toc(
-                [[1, text["title"], 1]]
-                + [[2, name.lstrip("".join(MARKS.values()) + " "), i] for i, name in enumerate(names, 2)]
-            )
+            _guide_bookmarks(doc, body, meta, text, labels)
         last_instruction = len(doc) - 1
         if "craft" in meta:
             _craft_sheet(folder, doc, meta, text, labels, project)
@@ -617,30 +680,46 @@ def typeset(folder: Path, meta: dict, text: dict, labels: dict, project: dict, i
                 template.insert_pdf(doc, from_page=last_instruction if layout == "guide" else len(doc) - 1)
                 template.save(folder / "out/template.pdf", garbage=4, deflate=True)
         if layout == "guide" or "extension" in meta:
-            forward = "sheet_link" if layout == "guide" else "extension_link"
-            for page in doc:
-                if page.number > last_instruction:
-                    break
-                last = page.number == last_instruction
-                target = 0 if last else last_instruction
-                label = labels["back_to_lab" if last else forward]
-                # Link complete words before adding the footer, including inflected forms in the instructions.
-                if layout == "guide" and not last:
-                    for x0, y0, x1, y1, word, *_ in page.get_text("words"):
-                        if word.strip(".,:;!?()").casefold() not in labels["sheet_terms"]:
-                            continue
-                        page.draw_line((x0, y1 - 1), (x1, y1 - 1), color=rgb("teal"), width=0.9)
-                        bounds = pymupdf.Rect(x0, y0, x1, y1)
-                        page.insert_link({"kind": pymupdf.LINK_GOTO, "from": bounds, "page": target})
-                shared_slot = "craft" in meta and not last
-                if shared_slot:
-                    label = label.removesuffix(" →")
-                _footer_link(page, 201, 246 if shared_slot else 281, label, target)
-                if shared_slot:
-                    _footer_link(page, 246, 288, text["craft_link"], len(doc) - 1)
+            _link_forward(doc, meta, text, labels, last_instruction)
         if "craft" in meta:
             if layout == "card" and "extension" not in meta:
                 _footer_link(doc[0], 201, 288, text["craft_link"], len(doc) - 1)
             _footer_link(doc[-1], 201, 281, labels["back_to_lab"], 0)
 
         doc.save(folder / "guide.pdf", garbage=4, deflate=True)
+
+
+def typeset(folder: Path, meta: dict, text: dict, labels: dict, project: dict, illustrated: bool) -> None:
+    """Render a card or illustrated guide from the lab data and shared editorial settings."""
+    layout = meta["layout"]
+    if layout not in ("card", "guide"):
+        raise ValueError(f"Unknown layout: {layout}")
+    (folder / "out").mkdir(exist_ok=True)
+    fields = _common_fields(folder, meta, text, labels, project)
+    fields["imagepath"] = "out/lab.png" if illustrated else _illustration(folder, meta["image"], "cover")
+    if "comparison" in meta:
+        fields["comparison"] = _illustration(folder, meta["comparison"], "comparison")
+    age_fields, ages = _age_fields(meta, text, project)
+    fields.update(age_fields)
+    if layout == "card":
+        fields.update(_card_fields(folder, text, ages, project))
+        expected = 1
+    else:
+        fields.update(_guide_fields(folder, meta, text))
+        # TeX produces the core guide. The optional print page is appended after compilation.
+        expected = len(text["pages"]) + 4
+        fields["total"] = f"{expected + int('craft' in meta):02}"
+
+    body = (folder / "layout.tex").read_text(encoding="utf-8")
+    if "construction" in text or any((folder / "drawings").glob("build-*.svg")):
+        body = _add_construction(folder, meta, text, fields, body)
+        expected += 1
+    if "extension" in meta:
+        body = _add_extension(folder, meta, fields, body)
+        expected += 1
+    elif r"\extensionpage" in body:
+        raise ValueError("An extension needs its own illustration.")
+    if layout == "guide":
+        _check_guide_layout(body, text)
+    _compile(folder, _fill_template(layout, body, fields))
+    _assemble_pdf(folder, body, expected, meta, text, labels, project)

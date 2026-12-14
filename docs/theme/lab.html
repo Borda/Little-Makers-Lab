@@ -1,22 +1,52 @@
 {% set t = lab.text %} {% set guide = lab.meta.layout == 'guide' %} {% set pdf = base_url ~ '/' ~ lab.pdf %} {% macro
-preview(index) %} {% if lab.sheets[index] is defined %}
+preview(index) %} {% if lab.sheets[index] %}
 <a class="lab-preview" href="{{ base_url }}/{{ lab.sheets[index] | e }}">
   <img loading="lazy" src="{{ base_url }}/{{ lab.sheets[index] | e }}" alt="" />
   {{ ui.enlarge_page | e }} {{ index + 1 }} ↗
 </a>
-{% endif %} {% endmacro %} {% macro sequence(steps, offset=0, checkpoints=[]) %}
-<ol class="lab-steps" start="{{ offset + 1 }}">
+{% endif %} {% endmacro %} {% macro illustration(path) %} {% if path %}
+<img class="lab-illustration" src="{{ base_url }}/{{ path | e }}" alt="" />
+{% endif %} {% endmacro %} {% macro sequence(steps, offset=0, checkpoints=[], art=[], prefix='step') %}
+<ol class="lab-steps{% if art %} lab-steps-illustrated{% endif %}" start="{{ offset + 1 }}">
   {% for step in steps %} {% set index = offset + loop.index0 %}
-  <li id="step-{{ index + 1 }}">
+  <li id="{{ prefix }}-{{ index + 1 }}" value="{{ index + 1 }}">
     {% if step is string %} {{ step | e }} {% else %}
-    <strong>{{ step[0] | e }}</strong>
-    <p>{{ step[1] | e }}</p>
-    {% if checkpoints[index] %}
-    <p class="lab-check">✅ {{ checkpoints[index] | e }}</p>
-    {% endif %} {% endif %}
+    <div class="lab-step-body">
+      <div>
+        <h3>{{ step[0] | e }}</h3>
+        <p>{{ step[1] | e }}</p>
+        {% if checkpoints[index] %}
+        <p class="lab-check">✅ {{ checkpoints[index] | e }}</p>
+        {% endif %}
+      </div>
+      {{ illustration(art[index]) }}
+    </div>
+    {% endif %}
   </li>
   {% endfor %}
 </ol>
+{% endmacro %} {% macro controls(id) %}
+<div class="lab-step-controls" data-step-controls hidden>
+  <div class="lab-step-nav" data-step-nav>
+    <button type="button" aria-controls="{{ id }}" data-step-prev>
+      <span aria-hidden="true">←</span> {{ ui.previous_step | e }}
+    </button>
+    <span class="lab-step-progress" data-step-progress role="status"></span>
+    <button type="button" aria-controls="{{ id }}" data-step-next>
+      {{ ui.next_step | e }} <span aria-hidden="true">→</span>
+    </button>
+  </div>
+  <button
+    type="button"
+    class="lab-step-toggle"
+    aria-controls="{{ id }}"
+    data-step-toggle
+    data-show-all="{{ ui.show_all | e }}"
+    data-step-by-step="{{ ui.step_by_step | e }}"
+  >
+    {{ ui.show_all | e }}
+  </button>
+</div>
 {% endmacro %}
 <div class="wrap lab-page">
   <div class="lab-hero">
@@ -37,7 +67,12 @@ preview(index) %} {% if lab.sheets[index] is defined %}
         <button type="button" data-print hidden>{{ ui.print_lab | e }}</button>
       </div>
     </div>
-    <img src="{{ base_url }}/{{ lab.image | e }}" alt="{{ lab.title | e }}" />
+    <figure>
+      <img src="{{ base_url }}/{{ lab.image | e }}" alt="{{ lab.title | e }}" />
+      {% if t.gap or lab.meta.caption %}
+      <figcaption>{{ t.gap | e }} {{ lab.meta.caption | e }}</figcaption>
+      {% endif %}
+    </figure>
   </div>
   <section class="lab-adult">
     <h2>{{ text.adult | e }}</h2>
@@ -71,8 +106,7 @@ preview(index) %} {% if lab.sheets[index] is defined %}
       <p>{{ t.legend | e }}</p>
       {% endif %} {% if t.craft_title %}
       <p><strong>{{ t.craft_title | e }}</strong> · {{ t.craft_hint | e }}</p>
-      {% endif %} {% if guide %}<a href="{{ base_url }}/{{ lab.sheets[0] | e }}">{{ ui.enlarge_first | e }} ↗</a>{%
-      endif %}
+      {% endif %}
     </div>
     <div class="lab-patterns">
       {% for index in range(lab.sheets | length - (2 if guide and t.craft_title else 1), lab.sheets | length) %}
@@ -85,30 +119,27 @@ preview(index) %} {% if lab.sheets[index] is defined %}
       {% endfor %}
     </div>
   </section>
-  {% endif %} {% if guide %} {% for title, description in t.pages %} {% set offset = loop.index0 * 3 %}
-  <section class="lab-stage">
-    <div>
-      <h2>{{ title | e }}</h2>
-      <p>{{ description | e }}</p>
-      {{ sequence(t.steps[offset:offset+3], offset, t.checkpoints) }}
-      <p class="lab-tip">{{ t.tips[loop.index0] | e }}</p>
+  {% endif %} {% if guide %}
+  <div class="lab-section" data-step-viewer>
+    {{ controls('build-steps') }}
+    <div id="build-steps">
+      {% for title, description in t.pages %} {% set offset = loop.index0 * 3 %}
+      <section class="lab-step-group" data-step-group>
+        <h2>{{ title | e }}</h2>
+        <p>{{ description | e }}</p>
+        {{ sequence(t.steps[offset:offset+3], offset, t.checkpoints, lab.art.steps) }}
+        <p class="lab-tip">{{ t.tips[loop.index0] | e }}</p>
+      </section>
+      {% endfor %}
     </div>
-    {{ preview(loop.index) }}
-  </section>
-  {% endfor %} {% else %} {% if t.construction %}
-  <section class="lab-stage">
-    <div>
-      <h2>{{ text.construction_title | e }}</h2>
-      <ol class="lab-steps">
-        {% for title, detail in t.construction %}
-        <li>
-          <strong>{{ title | e }}</strong>
-          <p>{{ detail | e }}</p>
-        </li>
-        {% endfor %}
-      </ol>
+  </div>
+  {% else %} {% if t.construction %}
+  <section class="lab-section" data-step-viewer>
+    <h2>{{ text.construction_title | e }}</h2>
+    {{ controls('build-steps') }}
+    <div id="build-steps" data-step-group>
+      {{ sequence(t.construction, art=lab.art.construction, prefix='build-step') }}
     </div>
-    {{ preview(1) }}
   </section>
   {% endif %}
   <section class="lab-stage">
@@ -116,7 +147,7 @@ preview(index) %} {% if lab.sheets[index] is defined %}
       <h2>{{ t.how | e }}</h2>
       {{ sequence(t.steps) }}
     </div>
-    {{ preview(0) }}
+    {{ illustration(lab.art.walkthrough or lab.art.cover) }}
   </section>
   {% endif %}
   <section class="lab-stage">
@@ -125,7 +156,7 @@ preview(index) %} {% if lab.sheets[index] is defined %}
       {% if guide %}
       <p>{{ t.runsub | e }}</p>
       <p class="lab-stop">{{ t.stop | e }}</p>
-      {{ sequence(t.trial_steps, t.steps | length) }}
+      {{ sequence(t.trial_steps, t.steps | length, art=lab.art.steps) }}
       <h3>{{ t.log | e }}</h3>
       <p>{{ t.measure | e }}</p>
       <p>{{ t.trial_hint | e }}</p>
@@ -150,7 +181,6 @@ preview(index) %} {% if lab.sheets[index] is defined %}
         </tbody>
       </table>
     </div>
-    {% if guide %}{{ preview(t.pages | length + 1) }}{% endif %}
   </section>
   <section class="lab-stage lab-science">
     <div>
@@ -158,22 +188,30 @@ preview(index) %} {% if lab.sheets[index] is defined %}
       <p>{{ (t.explain if guide else t.reason) | e }}</p>
       {% if t.principle_hint %}
       <p>{{ t.principle_hint | e }}</p>
-      {% endif %} {% if guide %}
-      <h3>{{ t.everyday_title | e }}</h3>
-      <p>{{ t.everyday | e }}</p>
       {% endif %}
     </div>
-    {% if guide %}{{ preview(t.pages | length + 2) }}{% endif %}
+    {{ illustration(lab.art.principle if guide else lab.art.comparison) }}
   </section>
-  {% if t.checks %}
+  {% if guide %}
+  <section class="lab-stage">
+    <div>
+      <h2>{{ t.everyday_title | e }}</h2>
+      <p>{{ t.everyday | e }}</p>
+    </div>
+    {{ illustration(lab.art.everyday) }}
+  </section>
+  {% endif %} {% if t.checks %}
   <section class="lab-section">
     <h2>{{ t.fix | e }}</h2>
     <div class="lab-fixes">
       {% for problem, solution in t.checks %} {% set step = lab.meta.troubleshooting[loop.index0].step %}
       <div>
+        {{ illustration(lab.art.faults[loop.index0]) }}
         <h3>{{ problem | e }}</h3>
         <p>{{ solution | e }}</p>
+        {% if step %}
         <a href="#step-{{ step }}">{{ text.step_link | e }} {{ step }} ↑</a>
+        {% endif %}
       </div>
       {% endfor %}
     </div>
@@ -211,7 +249,7 @@ preview(index) %} {% if lab.sheets[index] is defined %}
       <p>{{ t.extension_prompt | e }}</p>
       <p>{{ t.extension_reason | e }}</p>
     </div>
-    {{ preview(lab.sheets | length - 1) }}
+    {{ illustration(lab.art.extension) }}
   </section>
   {% endif %} {% if lab.related %}
   <section class="lab-section lab-related">

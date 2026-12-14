@@ -196,6 +196,22 @@ def collage(page, pictures, *, book=False):
             jump(page, (x + 7, y + 8, x + width - 4, y + height - 3), destination)
 
 
+def _map_face(page, bounds, height: float, wide: bool, name: str, drawing: Path) -> None:
+    """Draw a map card with the lab artwork and name beside the space for its indicators."""
+    x, y = bounds[0], bounds[1]
+    page.draw_rect(bounds, fill=rgb("paper"), color=rgb("frame"), width=0.7, radius=0.12)
+    if wide:
+        svg(page, (x + 7, y + 6, x + 143, y + height - 38), map_art(drawing))
+        text(page, (x + 5, y + height - 35, x + 145, y + height - 2), name, SIZES["caption"], centre=True)
+    else:
+        width = min(61, height)
+        svg(page, (x + 4, y + 4, x + width, y + height - 4), map_art(drawing))
+        size = SIZES["cover_caption" if height >= 55 else "navigation"]
+        lines = 3 * LINE_HEIGHT * size
+        line = y + (height - lines) / 2
+        text(page, (x + width + 4, line, x + 155, line + lines + 2), name, size)
+
+
 def chapter_map(page, title, tiles, labels, project):
     """Offer a local route through the chapter without changing its reading order."""
     levels = list(labels["difficulty_names"])
@@ -222,17 +238,7 @@ def chapter_map(page, title, tiles, labels, project):
         x = 43 + (i % 2) * 259
         y = top + (i // 2) * pitch
         bounds = (x, y, x + 250, y + height)
-        page.draw_rect(bounds, fill=rgb("paper"), color=rgb("frame"), width=0.7, radius=0.12)
-        if wide:
-            svg(page, (x + 7, y + 6, x + 143, y + height - 38), map_art(drawing))
-            text(page, (x + 5, y + height - 35, x + 145, y + height - 2), name, SIZES["caption"], centre=True)
-        else:
-            width = min(61, height)
-            svg(page, (x + 4, y + 4, x + width, y + height - 4), map_art(drawing))
-            size = SIZES["cover_caption" if height >= 55 else "navigation"]
-            lines = 3 * LINE_HEIGHT * size
-            line = y + (height - lines) / 2
-            text(page, (x + width + 4, line, x + 155, line + lines + 2), name, size)
+        _map_face(page, bounds, height, wide, name, drawing)
         # Keep each card's three familiar indicators aligned, even across a short final row.
         step = min(35, (height - gap) / 3)
         column = x + (149 if wide else 158)
@@ -278,13 +284,8 @@ def chapter_map(page, title, tiles, labels, project):
     page.parent.reload_page(page)
 
 
-def introduction(doc, chapter, copy, labels, project, drawings: Path):
-    """Pair illustrated readings and make each linked everyday example a single target."""
-    lessons = copy["lessons"]
-    if not isinstance(lessons, dict) or not 2 <= len(lessons) <= 20:
-        raise ValueError(f"{copy['title']} needs 2–20 illustrated lessons.")
-    links = []
-    topics = list(lessons)
+def _reading_pages(topics: list[str], lessons: dict) -> list[list[str]]:
+    """Group the readings into pages and give each transfer question a page of its own."""
     # A transfer question needs room for a sketch. Keep the other readings in pairs.
     batches: list[list[str]] = []
     for topic in topics:
@@ -292,6 +293,34 @@ def introduction(doc, chapter, copy, labels, project, drawings: Path):
             batches.append([topic])
         else:
             batches[-1].append(topic)
+    return batches
+
+
+def _everyday_cases(page, row: float, bottom: float, cases: dict, chapter: dict, large: bool) -> list[tuple]:
+    """Draw the everyday cases of a reading and return the ones that open a lab in this chapter."""
+    links = []
+    for i, (key, (name, body)) in enumerate(cases.items()):
+        x = 44 + 172 * i
+        bounds = (x, row, x + 162, bottom)
+        page.draw_rect(bounds, color=None, fill=rgb("everyday"), radius=0.1)
+        linked = key in chapter["labs"]
+        heading = f"→ {name}" if linked else name
+        size = SIZES["label" if large else "prompt"]
+        spare = text(page, (x + 10, row + 10, x + 152, row + 50), heading, size, TEAL if linked else INK)
+        text(page, (x + 10, row + 56 - spare, x + 152, bottom - 8), body, SIZES["prompt"], bold=False)
+        if linked:
+            links.append((page.number, bounds, key))
+    return links
+
+
+def introduction(doc, chapter, copy, labels, project, drawings: Path):
+    """Pair illustrated readings and make each linked everyday example a single target."""
+    lessons = copy["lessons"]
+    if not isinstance(lessons, dict) or not 2 <= len(lessons) <= 20:
+        raise ValueError(f"{copy['title']} needs 2–20 illustrated lessons.")
+    links = []
+    topics = list(lessons)
+    batches = _reading_pages(topics, lessons)
     for index, pair in enumerate(batches):
         page = doc.new_page(width=A4[0], height=A4[1])
         title = f"{labels['chapter']} {chapter['number']:02}   /   {copy['title']}"
@@ -326,17 +355,7 @@ def introduction(doc, chapter, copy, labels, project, drawings: Path):
                 text(page, (298, top + 36, 550, top + 158), lesson["principle"], SIZES["prompt"], bold=False)
                 row = top + 165
             bottom = row + (246 if single and not check else 170)
-            for i, (key, (name, body)) in enumerate(lesson["cases"].items()):
-                x = 44 + 172 * i
-                bounds = (x, row, x + 162, bottom)
-                page.draw_rect(bounds, color=None, fill=rgb("everyday"), radius=0.1)
-                linked = key in chapter["labs"]
-                heading = f"→ {name}" if linked else name
-                size = SIZES["label" if single and not check else "prompt"]
-                spare = text(page, (x + 10, row + 10, x + 152, row + 50), heading, size, TEAL if linked else INK)
-                text(page, (x + 10, row + 56 - spare, x + 152, bottom - 8), body, SIZES["prompt"], bold=False)
-                if linked:
-                    links.append((page.number, bounds, key))
+            links.extend(_everyday_cases(page, row, bottom, lesson["cases"], chapter, single and not check))
             if check:
                 spare = text(page, (44, bottom + 19, 550, bottom + 114), check, SIZES["heading"], TEAL)
                 end = 744 if topic == topics[-1] and "related_lab" in chapter else 785
@@ -401,6 +420,11 @@ def finish(doc, entries, project, labels):
             jump(page, bounds, destination)
             y += height
     doc.set_toc([*entries, [1, labels["contents"], start]])
+    _page_navigation(doc, labels, start)
+
+
+def _page_navigation(doc, labels, start: int) -> None:
+    """Number every page and link it to the contents or cover and to its neighbours."""
     for page in doc:
         number = page.number + 1
         back = number >= start

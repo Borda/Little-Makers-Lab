@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+import book_downloads
 import pymupdf
 import pytest
 import website
@@ -197,3 +198,52 @@ def test_invalid_analytics_secret_is_never_published(value: str, monkeypatch: py
     with pytest.raises(ValueError, match="GA_MEASUREMENT_ID") as error:
         website.analytics_settings()
     assert value not in str(error.value)
+
+
+def test_native_art_uses_construction_and_trial_sequences(tmp_path: Path) -> None:
+    """Keep cut-and-build drawings separate from the experiment and generate missing guide parts."""
+    pinwheel = website.lab_art(tmp_path, lab_data("paper-pinwheel", "cs"))
+    assert [Path(p).name for p in pinwheel["construction"]] == [f"build-{i}.svg" for i in range(1, 5)]
+    assert Path(pinwheel["walkthrough"]).name == "walkthrough.svg"
+    assert not pinwheel["steps"]
+    car = lab_data("rubber-band-car", "en")
+    art = website.lab_art(tmp_path, car)
+    assert len(art["steps"]) == len(car["steps"]) + len(car["text"]["trial_steps"])
+    assert len(art["faults"]) == len(car["text"]["checks"])
+    for path in [*art["steps"], *art["faults"], art["everyday"]]:
+        assert (tmp_path / path).read_text(encoding="utf-8").lstrip().startswith("<svg")
+    assert not list(tmp_path.rglob("*.py"))
+
+
+def test_book_destinations(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Use release assets only for the production deployment, keeping previews self-contained."""
+    monkeypatch.setenv("ARTIFACTS", "run")
+    monkeypatch.setenv("GITHUB_REPOSITORY", "Borda/Little-Makers-Lab")
+    monkeypatch.setenv("GITHUB_REF", "refs/heads/main")
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "push")
+    prefix = "https://github.com/Borda/Little-Makers-Lab/releases/download/published-en/"
+    assert website.release_links("en") == {
+        "vector": prefix + "little-makers-lab-en-vector.pdf",
+        "illustrated": prefix + "little-makers-lab-en.pdf",
+    }
+    for key, value in [
+        ("GITHUB_EVENT_NAME", "pull_request"),
+        ("GITHUB_EVENT_NAME", "workflow_dispatch"),
+        ("GITHUB_REPOSITORY", "some/fork"),
+        ("GITHUB_REF", "refs/heads/test"),
+        ("ARTIFACTS", ""),
+    ]:
+        with monkeypatch.context() as change:
+            change.setenv(key, value)
+            assert not website.release_links("en")
+    monkeypatch.setattr(website, "_preview_dir", tmp_path)
+    assert not website.release_links("en")
+
+
+def test_book_urls_use_named_release_assets() -> None:
+    """Keep illustrated and vector downloads on the same language-specific release."""
+    base = "https://github.com/Borda/Little-Makers-Lab/releases/download/published-cs"
+    assert book_downloads.book_urls("cs") == {
+        "illustrated": f"{base}/little-makers-lab-cs.pdf",
+        "vector": f"{base}/little-makers-lab-cs-vector.pdf",
+    }

@@ -23,7 +23,8 @@ env:
 
 concurrency:
   group: build-book-${{ github.event_name }}-${{ github.ref }}-${{ inputs.language }}-${{ inputs.chapter }}
-  cancel-in-progress: true
+  # Never interrupt an in-progress book replacement with a newer push.
+  cancel-in-progress: ${{ github.event_name != 'push' }}
 
 jobs:
   lint:
@@ -32,17 +33,21 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        timeout-minutes: 5
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        timeout-minutes: 5
         with:
           enable-cache: true
           cache-dependency-glob: uv.lock
       - name: Install pre-commit
+        timeout-minutes: 5
         run: |
           make install INSTALL_PROFILE=lint
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
       - name: Cache pre-commit hook environments
+        timeout-minutes: 10
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
         with:
           path: ~/.cache/pre-commit
@@ -60,47 +65,32 @@ jobs:
       chapters: ${{ steps.discover.outputs.chapters }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        timeout-minutes: 5
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        timeout-minutes: 5
         with:
           enable-cache: true
           cache-dependency-glob: uv.lock
       - name: Install test and typesetting dependencies
+        timeout-minutes: 15
         run: |
           make install INSTALL_PROFILE=test
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
           xelatex --version
-      - name: Run tests including real PDF layouts
+      - name: Test local tools, PDF layouts and CI scripts
         run: make test
       - name: Check analytics consent offline
+        timeout-minutes: 5
         run: node tools/_tests/analytics.cjs
       - name: Select vector languages and illustrated chapters
+        timeout-minutes: 5
         id: discover
-        shell: python
         env:
           LANGUAGE: ${{ inputs.language }}
           CHAPTER: ${{ inputs.chapter }}
-        run: |
-          import json
-          import os
-          import subprocess
-
-          catalogue = json.loads(subprocess.check_output(["make", "list", "FORMAT=json"]))
-          languages = catalogue["languages"]
-          chapters = catalogue["chapters"]
-          language = os.environ["LANGUAGE"]
-          requested = os.environ["CHAPTER"]
-          if language and requested:
-              raise SystemExit("Select a language or a chapter. Leave both empty for the full build.")
-          if not languages or (language and language not in languages):
-              raise SystemExit(f"Select a vector language from {languages}.")
-          selected = [slug for slug in chapters if not requested or slug == requested]
-          if not selected:
-              raise SystemExit("No matching chapter. Run make list for chapter names.")
-          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-              print("languages=" + json.dumps([language] if language else languages), file=output)
-              print("chapters=" + json.dumps(selected), file=output)
+        run: python3 .github/scripts/select_builds.py
 
   vector:
     needs: checks
@@ -116,17 +106,21 @@ jobs:
       LANG_CODE: ${{ matrix.language }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        timeout-minutes: 5
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        timeout-minutes: 5
         with:
           enable-cache: true
           cache-dependency-glob: uv.lock
       - name: Install vector dependencies
+        timeout-minutes: 15
         run: make install INSTALL_PROFILE=vector
       - name: Build and verify the book and all standalone chapters
         run: make book VECTOR=1 LANG_CODE="$LANG_CODE"
       - name: Upload the complete book
+        timeout-minutes: 10
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: book-${{ matrix.language }}-vector
@@ -154,20 +148,25 @@ jobs:
       BLENDER_DEVICE: CPU
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        timeout-minutes: 5
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        timeout-minutes: 5
         with:
           enable-cache: true
           cache-dependency-glob: uv.lock
       - name: Install illustrated dependencies
+        timeout-minutes: 20
         run: make install INSTALL_PROFILE=illustrated
       - name: Fingerprint the chapter and its Blender inputs
+        timeout-minutes: 5
         id: renders
         run: |
           digest=$(make fingerprint "$CHAPTER")
           echo "digest=$digest" >> "$GITHUB_OUTPUT"
       - name: Cache chapter renders
+        timeout-minutes: 10
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
         with:
           path: |
@@ -177,21 +176,12 @@ jobs:
           # The build checks each restored lab against its own fingerprint.
           restore-keys: renders-${{ runner.os }}-${{ matrix.chapter }}-
       - name: Typeset all enabled languages from one set of renders
-        shell: python
         env:
           LANGUAGES: ${{ needs.checks.outputs.languages }}
           BOOK_PARTS: ${{ !inputs.chapter && 'build/book-parts' || '' }}
-        run: |
-          import json
-          import os
-          import subprocess
-
-          for index, language in enumerate(json.loads(os.environ["LANGUAGES"])):
-              subprocess.run(
-                  ["make", "chapter", os.environ["CHAPTER"], f"LANG_CODE={language}", f"REUSE_RENDERS={int(index > 0)}"],
-                  check=True,
-              )
+        run: python3 .github/scripts/build_chapters.py
       - name: Upload chapter parts for book assembly
+        timeout-minutes: 10
         if: ${{ !inputs.chapter }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
@@ -200,6 +190,7 @@ jobs:
           if-no-files-found: error
           retention-days: 1
       - name: Upload the illustrated chapter in all languages
+        timeout-minutes: 10
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: chapter-${{ matrix.chapter }}-illustrated
@@ -221,15 +212,19 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        timeout-minutes: 5
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        timeout-minutes: 5
         with:
           enable-cache: true
           cache-dependency-glob: uv.lock
       - name: Install PDF assembly dependencies
+        timeout-minutes: 5
         run: make install INSTALL_PROFILE=docs
       - name: Download all chapter parts
+        timeout-minutes: 15
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           path: build/book-parts
@@ -237,7 +232,19 @@ jobs:
           merge-multiple: true
       - name: Assemble and verify the illustrated book
         run: make illustrated BOOK_PARTS=build/book-parts LANG_CODE="$LANG_CODE"
+      - name: Download the matching vector book
+        timeout-minutes: 10
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: book-${{ matrix.language }}-vector
+          path: build/vector/${{ matrix.language }}
+      - name: Compare chapter and experiment bookmarks across editions
+        timeout-minutes: 5
+        env:
+          PYTHONPATH: tools
+        run: uv run --no-sync python .github/scripts/check_book.py
       - name: Upload the illustrated book
+        timeout-minutes: 10
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: book-${{ matrix.language }}-illustrated
@@ -246,42 +253,85 @@ jobs:
           retention-days: 1
   docs:
     name: Build the download site
-    needs: [vector, illustrated, assemble]
-    if: ${{ !inputs.language && !inputs.chapter }}
+    needs: [vector, illustrated]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Borda/Little-Makers-Lab'
+    env:
+      SITE_ARTIFACTS: "{book-*-vector,chapter-*-illustrated}"
     runs-on: ubuntu-24.04
     timeout-minutes: 30
-    steps:
+    steps: &site-steps
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        timeout-minutes: 5
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        timeout-minutes: 5
         with:
           enable-cache: true
           cache-dependency-glob: uv.lock
       - name: Install site dependencies
+        timeout-minutes: 5
         run: make install INSTALL_PROFILE=docs
       - name: Download the books and chapters from this run
+        timeout-minutes: 15
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           path: build/artifacts
-          pattern: "{book-*-vector,book-*-illustrated,chapter-*-illustrated}"
+          pattern: ${{ env.SITE_ARTIFACTS }}
           merge-multiple: false
       - name: Build the site from the verified PDFs
         env:
           GOATCOUNTER_SITE: ${{ github.repository == 'Borda/Little-Makers-Lab' && 'little-makers-lab' || '' }}
-          GA_MEASUREMENT_ID: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && secrets.GA_MEASUREMENT_ID || '' }}
+          GA_MEASUREMENT_ID: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Borda/Little-Makers-Lab' && 'G-1QHDSDZCSK' || '' }}
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
         run: make docs ARTIFACTS=build/artifacts
       - name: Upload the GitHub Pages artifact
+        timeout-minutes: 15
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: build/site
 
+  preview:
+    name: Build the self-contained site preview
+    needs: assemble
+    if: github.event_name != 'push' || github.repository != 'Borda/Little-Makers-Lab'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      SITE_ARTIFACTS: "{book-*-vector,book-*-illustrated,chapter-*-illustrated}"
+    steps: *site-steps
+
+  publish-books:
+    name: Publish rolling book downloads
+    needs: assemble
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Borda/Little-Makers-Lab'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        timeout-minutes: 5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        timeout-minutes: 10
+        with:
+          path: build/artifacts
+          pattern: book-*
+          merge-multiple: false
+      - name: Verify and publish both editions of each book
+        env:
+          PYTHONPATH: tools
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/publish_books.py build/artifacts
+
   deploy:
+    timeout-minutes: 25
     name: Publish to GitHub Pages
     needs: docs
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Borda/Little-Makers-Lab'
     runs-on: ubuntu-24.04
     permissions:
       pages: write
@@ -294,4 +344,5 @@ jobs:
       cancel-in-progress: false
     steps:
       - id: deployment
+        timeout-minutes: 20
         uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0

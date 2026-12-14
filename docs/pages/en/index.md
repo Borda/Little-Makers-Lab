@@ -27,7 +27,7 @@ analytics_notice: Help us see which guides readers use. With your permission we 
 analytics_settings: Privacy settings
 analytics_details: How analytics works
 analytics_duration: All guides work without analytics. If children share this browser, leave analytics off. We remember your choice in this browser for 12 months. Change it anytime in Privacy settings in the footer.
-analytics_rights: Analytics is voluntary. Withdrawing consent stops future measurement without affecting prior processing. Where applicable, you can request access, correction, erasure, restriction or portability of your data and complain to a data protection authority. Never post personal details in public discussions.
+analytics_rights: The data controller is Jirka Borovec, contact github.com/Borda. We process analytics data only with your consent. Analytics is voluntary. Withdrawing consent stops future measurement without affecting prior processing. Where applicable, you can request access, correction, erasure, restriction or portability of your data and complain to a data protection authority. Never post personal details in public discussions.
 analytics_google: Google Analytics uses session cookies and receives information about pages you visit, interactions and your device. Retention of user and event data depends on the property settings. Aggregate reports can last longer.
 analytics_goat: GoatCounter counts page views and clicks to download book and chapter PDFs without using cookies. To recognise repeat visits, it keeps the IP address and browser information in memory for up to 8 hours. Statistics are stored in Finland and Germany.
 goat_privacy: How GoatCounter uses data
@@ -43,7 +43,10 @@ enlarge_page: Enlarge page
 pdf_open: Open in PDF
 print_lab: Print guide
 print_templates: Print templates from the PDF.
-enlarge_first: Enlarge opening page
+previous_step: Previous
+next_step: Next
+show_all: All steps
+step_by_step: Step by step
 try_next: Try next
 search_label: Find a lab
 search_hint: Title, chapter, material or tool

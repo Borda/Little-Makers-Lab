@@ -1,5 +1,6 @@
-{% set downloads = base_url ~ '/downloads/' ~ lang %} {% set vector = downloads ~ '/book.pdf' %} {% set illustrated =
-edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.pdf' if illustrated else vector %}
+{% set downloads = base_url ~ '/downloads/' ~ lang %} {% set vector = edition.releases.vector or downloads ~ '/book.pdf'
+%} {% set illustrated = edition.releases or edition.illustrated_size is not none %} {% set book =
+(edition.releases.illustrated or downloads ~ '/illustrated.pdf') if illustrated else vector %}
 <!doctype html>
 <html lang="{{ lang }}">
   <head>
@@ -41,6 +42,7 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
     <script defer src="{{ base_url }}/search.js"></script>
     {% endif %} {% if lab %}
     <link rel="stylesheet" href="{{ base_url }}/lab.css" />
+    <script defer src="{{ base_url }}/lab.js"></script>
     {% endif %}
     <script defer src="{{ base_url }}/share.js"></script>
   </head>
@@ -85,13 +87,13 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
                 >{{ ui.illustrated if illustrated else ui.vector }} ↓</a
               >
               <small
-                >PDF{% if not illustrated %} {{ ui.no_renders }}{% endif %} · {{ edition.illustrated_size if illustrated
-                else edition.size }} MB</small
+                >PDF{% if not illustrated %} {{ ui.no_renders }}{% endif %}{% if not edition.releases %} · {{
+                edition.illustrated_size if illustrated else edition.size }} MB{% endif %}</small
               >
             </div>
             {% if illustrated %}
             <a class="alternative" download href="{{ vector }}" data-goatcounter-click="download/{{ lang }}/vector"
-              >{{ ui.smaller }} {{ ui.no_renders }} · {{ edition.size }} MB ↓</a
+              >{{ ui.smaller }} {{ ui.no_renders }}{% if not edition.releases %} · {{ edition.size }} MB{% endif %} ↓</a
             >
             {% endif %}
             <a class="print-guide" href="https://github.com/Borda/Little-Makers-Lab#illustrated-books"

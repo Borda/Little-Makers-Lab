@@ -27,7 +27,7 @@ analytics_notice: S vaším souhlasem zjistíme, které návody čtete. K měře
 analytics_settings: Nastavení soukromí
 analytics_details: Jak měření funguje
 analytics_duration: Všechny návody fungují i bez měření. Pokud prohlížeč používají i děti, nechte měření vypnuté. Volbu uložíme v tomto prohlížeči na 12 měsíců. Kdykoli ji můžete změnit v nastavení soukromí v patičce.
-analytics_rights: Měření je dobrovolné. Odvolání souhlasu zastaví další měření. Dřívější zpracování tím není dotčeno. Podle okolností můžete žádat o přístup k údajům, opravu, výmaz, omezení nebo přenos údajů a podat stížnost u úřadu pro ochranu osobních údajů. Osobní údaje nepište do veřejné diskuse.
+analytics_rights: Správcem údajů je Jirka Borovec, kontakt github.com/Borda. Údaje o měření zpracováváme jen s vaším souhlasem. Měření je dobrovolné. Odvolání souhlasu zastaví další měření. Dřívější zpracování tím není dotčeno. Podle okolností můžete žádat o přístup k údajům, opravu, výmaz, omezení nebo přenos údajů a podat stížnost u úřadu pro ochranu osobních údajů. Osobní údaje nepište do veřejné diskuse.
 analytics_google: Google Analytics používá dočasné cookies a získá údaje o navštívených stránkách, interakcích a zařízení. Doba uchování údajů o uživatelích a událostech závisí na nastavení služby. Souhrnné přehledy mohou zůstat déle.
 analytics_goat: GoatCounter bez cookies počítá návštěvy stránek a kliknutí na stažení PDF knih a kapitol. Pro rozlišení opakovaných návštěv uchovává v paměti až 8 hodin IP adresu a údaje o prohlížeči. Statistiky ukládá ve Finsku a Německu.
 goat_privacy: Jak GoatCounter používá údaje
@@ -43,7 +43,10 @@ enlarge_page: Zvětšit stranu
 pdf_open: Otevřít v PDF
 print_lab: Vytisknout návod
 print_templates: Šablony tiskni z PDF.
-enlarge_first: Zvětšit úvodní stranu
+previous_step: Předchozí
+next_step: Další
+show_all: Všechny kroky
+step_by_step: Krok za krokem
 try_next: Zkus také
 search_label: Hledat pokus
 search_hint: Název, kapitola, materiál nebo pomůcka

@@ -80,7 +80,7 @@ make cs
 ```
 
 - **macOS** requires [Homebrew](https://brew.sh/). The installer checks for uv, [BasicTeX](https://formulae.brew.sh/cask/basictex) or another XeLaTeX installation, Blender and Noto Sans. It uses uv to prepare Python 3.13 for a new environment.
-- **Linux** requires APT, Python 3.10+ in the distribution and sudo access for non-root users. The installer updates the package index, installs Python, XeTeX, Latin Modern, Noto Sans and Blender, and uses pipx to install uv if needed.
+- **Linux** requires APT, Python 3.11+ in the distribution and sudo access for non-root users. The installer updates the package index, installs Python, XeTeX, Latin Modern, Noto Sans and Blender, and uses pipx to install uv if needed.
 - **Windows** skips installation. Other systems without a supported package manager receive a diagnostic.
 
 By default, the installer uses [uv.lock](uv.lock) to sync runtime dependencies and the `test` and `lint` groups. An existing compatible environment is reused. An incomplete or incompatible one stops setup before any package installation. Run the installer as your usual user. The system package manager may request administrator approval.
@@ -157,7 +157,7 @@ After editing a lab, proof its Czech A4 PDF in both editions. Check for clipped 
 
 ### Source checks
 
-Run `make test` for the [pytest suite](tools/_tests/). The [project configuration](pyproject.toml) defines the Python requirements, dependency groups and tool settings. Run `make install INSTALL_PROFILE=test` to install the test dependencies and typesetting tools. For a focused check, run `.venv/bin/python -m pytest -p no:xdist tools/_tests/test_cards.py`.
+Run `make test` for the [local tool tests](tools/_tests/) and [GitHub Actions script tests](.github/scripts/_tests/). CI runs the same command. To test only the book publisher offline, run `.venv/bin/python -m pytest -p no:xdist .github/scripts/_tests`. The [project configuration](pyproject.toml) defines the Python requirements, dependency groups and tool settings. Run `make install INSTALL_PROFILE=test` to install the test dependencies and typesetting tools. For a focused check, run `.venv/bin/python -m pytest -p no:xdist tools/_tests/test_cards.py`.
 
 Run `make lint` to run `pre-commit run --all-files` on tracked files and check any new, non-ignored sources separately. Run `.venv/bin/pre-commit install` once per checkout to enable the same rules on staged changes. The first run may download hook environments. Formatters can update files in place. Inspect the changes and rerun the checks.
 
@@ -186,6 +186,8 @@ make illustrated LANG_CODE=en
 Open `build/illustrated/cs/book.pdf` or `build/illustrated/en/book.pdf`. Run only the matching command if you need one language. The website editions use JPEG compression for rendered pictures and keep the diagrams, text and templates as vectors.
 
 ### Book builds on GitHub
+
+Local build and website utilities live in [tools](tools/). Scripts used only by GitHub Actions live in [.github/scripts](.github/scripts/).
 
 The [Build book workflow](.github/workflows/build-book.yaml) runs `make lint` in a dedicated job alongside pytest on pull requests and pushes to `main`. After tests and catalogue checks pass, the workflow builds the vector books. Illustrated chapters start once every vector book has built and uploaded successfully. A lint failure remains visible in the workflow and does not block PDF builds or uploads. Download the artifacts from the workflow run within one day.
 
@@ -216,18 +218,24 @@ make install INSTALL_PROFILE=docs
 make docs-serve
 ```
 
-Open [the Czech site](http://127.0.0.1:8000/Little-Makers-Lab/) or [the English site](http://127.0.0.1:8000/Little-Makers-Lab/en/). MkDocs refreshes the browser when you save a page, theme file, shared translation, project settings or the book palette. Restart the server after rebuilding PDFs or changing guide or chapter metadata. The first build extracts the illustrated guide sheets. Live reload keeps a temporary copy until the server stops. Stop it with Ctrl+C.
+Open [the Czech site](http://127.0.0.1:8000/Little-Makers-Lab/) or [the English site](http://127.0.0.1:8000/Little-Makers-Lab/en/). MkDocs refreshes the browser when you save a page, theme file, shared translation, project settings or the book palette. Restart the server after rebuilding PDFs or changing guide or chapter metadata. The first build generates chapter previews and extracts printable sheets. Each guide uses the same SVG diagrams as the book, shared across languages. Readers can move through illustrated construction steps or show the whole sequence. Printing and browsing without JavaScript show all steps. Live reload keeps a temporary copy until the server stops. Stop it with Ctrl+C.
 
 Use `make docs` for a strict static build in `build/site/`. The docs profile needs no Blender or TeX. To use extracted workflow artifacts instead, run `make docs ARTIFACTS=build/artifacts` with each artifact in its own named directory. Missing inputs stop the build.
 
-Full workflow runs assemble the website from the same run’s PDF artifacts. Only pushes to `main` deploy the result. Select **GitHub Actions** as the source in **Settings → Pages** before the first deployment. Pull requests and complete manual runs build the Pages artifact for inspection. Filtered runs skip the site.
+Full workflow runs assemble the website from the same run’s PDF artifacts. Only pushes to `main` in `Borda/Little-Makers-Lab` publish books and deploy the site. Select **GitHub Actions** as the source in **Settings → Pages** before the first deployment. Pull requests and complete manual runs build the Pages artifact for inspection. Filtered runs skip the site. Local builds and inspection artifacts keep their own book downloads.
+
+### Rolling book downloads
+
+Production keeps chapter PDFs on Pages so links to individual pages still work. The [publisher](.github/scripts/publish_books.py) updates one GitHub prerelease per enabled language, currently `published-cs` and `published-en`. Use `releases/download/published-<language>/little-makers-lab-<language>.pdf` under the repository URL for the illustrated edition and append `-vector` before `.pdf` for the vector edition. Replace old direct links to `downloads/<language>/illustrated.pdf` and `downloads/<language>/book.pdf` with these URLs. The release notes record the exact build commit. The tags stay at their original commits.
+
+Only the publishing job has `contents: write`. It uses the workflow token after the books are assembled, checks that the source still matches `main` and verifies uploaded PDF hashes. Keep these prereleases mutable and preserve the ownership marker in their notes. Production Pages checks chapter order against the vector books and deploys independently of illustrated book assembly and publication. Assembly checks bookmarks against the matching vector book before upload. Only self-contained previews show file sizes for whole books because production downloads can point to an earlier build. A failed build can leave the previous downloads online. Until the first successful publication, the book links have no target. A file can briefly be unavailable during replacement, and an interruption between languages can leave different revisions online. Rerun the failed jobs for the current push while its artifacts are available, or let the next full push refresh the releases.
 
 ### Optional website analytics
 
 The [Pages workflow](.github/workflows/build-book.yaml) supports two independent providers. Only a production push to `main` includes configured destinations in HTML. Local previews, manual workflow runs, pull requests and the language redirect page omit the integration.
 
 - **GoatCounter** uses the public site code `little-makers-lab` for this repository. No API key is required. Change `GOATCOUNTER_SITE` in the workflow to select another hosted site or remove it to turn off GoatCounter. Forks do not inherit this destination.
-- **Google Analytics** reads the repository Actions secret `GA_MEASUREMENT_ID`. Provide the public measurement ID alone, such as `G-XXXXXXXXXX`. Never supply an API secret or a Tag Manager container ID. Leave it unset and rebuild to remove Google Analytics.
+- **Google Analytics** uses the public measurement ID set as `GA_MEASUREMENT_ID` in the workflow. Change it there to report to another property, or set it to an empty string and rebuild to remove Google Analytics. Never put an API secret or a Tag Manager container ID there. Forks do not inherit this destination.
 
 A localized banner offers one adult opt-in for the listed providers. Neither tracker loads before acceptance. Both choices last 12 months in local storage and sync across tabs. Reopen Privacy settings in the footer to change the decision. Changing the destinations requires a fresh choice. Withdrawal disables tracking, expires project analytics cookies when Google Analytics is active and reloads the page. The banner requests an adult declaration but cannot verify age or who uses a shared browser. See [analytics settings and verification](docs/outreach.md#-optional-analytics-for-adults) before publication.
 
@@ -334,4 +342,4 @@ Original texts, illustrations, models and PDFs © **Borovec et al.** are availab
 
 > One-sheet bridge — Borovec et al. · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Dimensions adapted and text translated into German.
 
-Scripts and typesetting templates use the [MIT license](LICENSE-MIT.txt). External software and fonts retain their own licenses. Each lab’s notes identify its inspiration.
+The full [CC BY 4.0 legal text](LICENSE-CC-BY-4.0.txt) is included in the repository. Scripts and typesetting templates use the [MIT license](LICENSE-MIT.txt). External software and fonts retain their own licenses. Each lab’s notes identify its inspiration.

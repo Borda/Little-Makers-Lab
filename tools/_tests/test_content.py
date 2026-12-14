@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 from xml.etree import ElementTree
@@ -311,3 +312,19 @@ def test_local_reuse_link(manifest: Path) -> None:
             for lang in LANGUAGES:
                 path = Path("langs") / f"{lang}.yaml"
                 assert build.read(build.LABS / reuse / path)["title"] in (source / path).read_text(encoding="utf-8")
+
+
+@pytest.mark.parametrize(
+    ("language", "outline"),
+    [pytest.param("cs", "content/langs/outline.cs.md", id="cs"), pytest.param("en", "OUTLINE.md", id="en")],
+)
+def test_ticked_outline_entries_use_lab_titles(language: str, outline: str, chapters: dict[Path, dict]) -> None:
+    """Keep each chapter's ticked outline names identical to the titles of its published labs."""
+    text = (build.ROOT / outline).read_text(encoding="utf-8")
+    parts = re.split(r"(?m)^#{3,4} (?=\d\d\b)", text)[1:]
+    for part, chapter in zip(parts, sorted(chapters.values(), key=lambda item: item["number"]), strict=True):
+        ticked = re.findall(r"^- ✓ \*\*(?:🧑 )?(.+?)\*\*", part, re.MULTILINE)
+        titles = [build.read(build.LABS / slug / f"langs/{language}.yaml")["title"] for slug in chapter["labs"]]
+        assert sorted(map(str.casefold, ticked)) == sorted(title.replace("\xa0", " ").casefold() for title in titles), (
+            chapter["number"]
+        )
