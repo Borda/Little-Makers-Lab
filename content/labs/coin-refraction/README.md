@@ -12,5 +12,6 @@ The studio stages a 2.45 cm coin centred on the floor of a bowl 12 cm across ins
 
 ## 📝 Changelog
 
+- **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Refraction in a bowl* with Czech and English instructions, printable illustrations and a 3D assembly model.

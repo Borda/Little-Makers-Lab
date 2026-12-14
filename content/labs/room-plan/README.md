@@ -29,4 +29,5 @@ Reusing two scraps of paper and borrowing a pencil, millimetre ruler and childre
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for length checks and bounding-box measurements after modifiers.
 - **v1.0** — Introduce *A bedroom plan* with Czech and English instructions, printable illustrations and a 3D assembly model.

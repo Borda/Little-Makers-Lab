@@ -13,31 +13,26 @@ Used by: tools/studio.py during local model generation and illustrated publicati
 from math import isclose, pi, radians
 
 import bpy
+from geometry import box_bounds
 from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure the world-coordinate limits of a finished object."""
-    corners = [obj.matrix_world @ Vector(vertex) for vertex in obj.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def _check_fit(d, floor, roof, wheels, load, board, stop):
     """Measure both support surfaces, all wheels and the pencil on the board."""
     bpy.context.view_layer.update()
-    board_x, board_y, (_, deck) = _bounds(board)
+    board_x, board_y, (_, deck) = box_bounds(board)
     if not isclose(board_y[1] - board_y[0], d["board"][1], abs_tol=0.0001):
         raise ValueError("Board width differs from the stated size")
     for wheel in wheels:
-        x, y, (bottom, _) = _bounds(wheel)
+        x, y, (bottom, _) = box_bounds(wheel)
         if not (board_x[0] <= x[0] < x[1] <= board_x[1] and board_y[0] <= y[0] < y[1] <= board_y[1]):
             raise ValueError("Both pairs of tires must fit within the board")
         if not isclose(bottom, deck, abs_tol=0.0001):
             raise ValueError("All four caps must touch the same board")
-    stop_x, stop_y, (stop_bottom, _) = _bounds(stop)
+    stop_x, stop_y, (stop_bottom, _) = box_bounds(stop)
     for wheel in wheels[:2]:
-        x, y, _ = _bounds(wheel)
+        x, y, _ = box_bounds(wheel)
         if not (stop_x[0] < x[0] < x[1] < stop_x[1] and isclose(stop_y[1], y[0], abs_tol=0.0001)):
             raise ValueError("The stop must flank both downhill wheels")
     if not isclose(stop_bottom, deck, abs_tol=0.0001):
@@ -46,10 +41,10 @@ def _check_fit(d, floor, roof, wheels, load, board, stop):
     if not (d["load"][0] < mark_length < d["cart"][0] and d["load"][1] < mark_width < d["cart"][1]):
         raise ValueError("Both load marks must surround the eraser and fit on the van")
     for name, support in (("Floor", floor), ("Roof", roof)):
-        (west, east), (near, far), (_, top) = _bounds(support)
+        (west, east), (near, far), (_, top) = box_bounds(support)
         load.location.z = top + d["load"][2] / 2
         bpy.context.view_layer.update()
-        (x0, x1), (y0, y1), (bottom, highest) = _bounds(load)
+        (x0, x1), (y0, y1), (bottom, highest) = box_bounds(load)
         if not (
             west < -mark_length / 2 < x0 < x1 < mark_length / 2 < east
             and near < -mark_width / 2 < y0 < y1 < mark_width / 2 < far
@@ -58,7 +53,7 @@ def _check_fit(d, floor, roof, wheels, load, board, stop):
             and isclose(bottom, top, abs_tol=0.0001)
         ):
             raise ValueError("Keep the eraser centred on the chosen surface")
-        if name == "Floor" and highest >= _bounds(roof)[2][0]:
+        if name == "Floor" and highest >= box_bounds(roof)[2][0]:
             raise ValueError("The eraser must slide into the open side of the cart")
         print(f"{name} load contact {bottom:.2f} cm above the board")
     print(

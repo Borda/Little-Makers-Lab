@@ -10,13 +10,8 @@ Used by: The glued-joints lab opening and the geometry verification workflow. Th
 
 from math import isclose
 
-from mathutils import Vector
+from geometry import box_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure each axis of a rectangular mesh in world coordinates."""
-    return [(min(axis), max(axis)) for axis in zip(*(obj.matrix_world @ Vector(v) for v in obj.bound_box))]
 
 
 def assemble() -> None:
@@ -40,9 +35,9 @@ def assemble() -> None:
             box("Grip mark", (x, y, top + 0.001), (0.04, width * 0.92, 0.002), graphite, 0)
             for x, top in [(-grip, thickness), (grip, right_z + thickness)]
         ]
-        lx, ly, lz = _bounds(left)
-        rx, ry, rz = _bounds(right)
-        bx, by, bz = _bounds(bond)
+        lx, ly, lz = box_bounds(left)
+        rx, ry, rz = box_bounds(right)
+        bx, by, bz = box_bounds(bond)
         measured = min(lx[1], rx[1]) - max(lx[0], rx[0])
         checks = (
             (measured, overlap),
@@ -54,7 +49,7 @@ def assemble() -> None:
             (bz[0], lz[1]),
             (bz[1], rz[0]),
         )
-        mark_x = [sum(_bounds(mark)[0]) / 2 for mark in marks]
+        mark_x = [sum(box_bounds(mark)[0]) / 2 for mark in marks]
         if not (
             all(isclose(actual, target, abs_tol=0.00001) for actual, target in checks)
             and lx[0] < mark_x[0] < bx[0] < bx[1] < mark_x[1] < rx[1]

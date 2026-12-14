@@ -10,4 +10,5 @@ Tiny droplets scatter light and reduce visibility in fog. The paper screen model
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Looking through fog* with Czech and English instructions, printable illustrations and a 3D assembly model.

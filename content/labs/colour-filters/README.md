@@ -12,4 +12,5 @@ The studio stages three 6 cm marks, each with 3 cm under the 9 × 4 cm overlay. 
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Colour filters* with Czech and English instructions, printable illustrations and a 3D assembly model.

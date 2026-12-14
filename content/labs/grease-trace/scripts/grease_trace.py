@@ -12,6 +12,7 @@ Used by: tools/studio.py during model preparation and the illustrated Czech lab 
 from math import cos, isclose, sin
 
 import bpy
+from geometry import box_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -26,12 +27,6 @@ def _oval(name, x, y, base, size, finish):
     for face in obj.data.polygons:
         face.use_smooth = True
     return obj
-
-
-def _bounds(obj):
-    """Measure world-space limits from an object's modelled bounding corners."""
-    corners = [obj.matrix_world @ Vector(corner) for corner in obj.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def assemble() -> None:
@@ -79,7 +74,7 @@ def assemble() -> None:
         mark.location = (x, y - 1.65, paper_depth + 0.003)
 
     bpy.context.view_layer.update()
-    paper_x, paper_y, paper_z = _bounds(base)
+    paper_x, paper_y, paper_z = box_bounds(base)
     crease = flap.matrix_world @ Vector((0, -length / 2, 0))
     if not (
         isclose(crease.y, paper_y[1], abs_tol=0.00001)
@@ -92,7 +87,7 @@ def assemble() -> None:
         raise ValueError("The paper model expects a small piece of apple about one centimetre across")
     previous = paper_x[0]
     for sample in (seed, apple, drop):
-        (left, right), (near, far), (bottom, _) = _bounds(sample)
+        (left, right), (near, far), (bottom, _) = box_bounds(sample)
         if not (
             previous < left < right < paper_x[1]
             and paper_y[0] < near < far < paper_y[1]

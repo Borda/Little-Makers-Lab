@@ -11,20 +11,9 @@ Used by: The model and render targets for the block arch card.
 from itertools import pairwise
 from math import cos, isclose, pi, sin, sqrt
 
-import bpy
+from geometry import mesh_object
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _mesh(name, points, faces, finish):
-    """Add an editable mesh in studio coordinates."""
-    mesh = bpy.data.meshes.new(name)
-    mesh.from_pydata(points, [], faces)
-    mesh.update()
-    obj = bpy.data.objects.new(name, mesh)
-    bpy.context.collection.objects.link(obj)
-    mesh.materials.append(finish)
-    return obj
 
 
 def assemble() -> None:
@@ -44,12 +33,12 @@ def assemble() -> None:
         outline = [(r * cos(a), r * sin(a)) for r, a in [(inner, start), (outer, start), (outer, end), (inner, end)]]
         points = [(x, y, z) for y in (-depth / 2, depth / 2) for x, z in outline]
         faces = [(0, 1, 2, 3), (7, 6, 5, 4), (0, 4, 5, 1), (1, 5, 6, 2), (2, 6, 7, 3), (3, 7, 4, 0)]
-        wedge = _mesh(f"Foam wedge {index + 1}", points, faces, key if index == 1 else foam)
+        wedge = mesh_object(f"Foam wedge {index + 1}", points, faces, key if index == 1 else foam)
         wedges.append(wedge)
 
     form_profile = [(-inner, 0), (-inner / 2, rise), (inner / 2, rise), (inner, 0)]
     form_front, form_back = -(card_depth + depth) / 2, (card_depth - depth) / 2
-    form = _mesh(
+    form = mesh_object(
         "Three folded card faces",
         [(x, y, z) for x, z in form_profile for y in (form_front, form_back)],
         [(0, 1, 3, 2), (2, 3, 5, 4), (4, 5, 7, 6)],

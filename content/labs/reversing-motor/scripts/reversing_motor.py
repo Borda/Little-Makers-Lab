@@ -10,20 +10,12 @@ Used by: The studio for the illustrated lab image and chapter artwork.
 """
 
 from itertools import pairwise
-from math import atan2, cos, isclose, radians, sin
+from math import cos, isclose, radians, sin
 
 import bpy
+from geometry import plan_stroke
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _stroke(name, start, end, z, ink, width=0.11):
-    """Make a visible straight stroke with its local X axis along the stroke."""
-    a, b = Vector(start), Vector(end)
-    centre = (a + b) / 2
-    mark = box(name, (*centre, z), ((b - a).length, width, 0.012), ink, 0)
-    mark.rotation_euler.z = atan2(b.y - a.y, b.x - a.x)
-    return mark
 
 
 def _corners(obj):
@@ -50,12 +42,12 @@ def _make_card(d, x, sheet_top, tone, paint, *, crossed):
         start = (x + side * port, y - half)
         end = (x + (-side if crossed else side) * port, y + half)
         z = card_top + (0.03 if side < 0 and crossed else 0.01)
-        marks.append(_stroke("Positive route" if side < 0 else "Return route", start, end, z, color, 0.14))
+        marks.append(plan_stroke("Positive route" if side < 0 else "Return route", start, end, z, color, 0.14))
     if crossed:
         # Pale ink beneath the crossing makes the independent routes visible in greyscale.
         a = (x - 0.27 * port, y - 0.27 * half)
         b = (x + 0.27 * port, y + 0.27 * half)
-        marks.append(_stroke("Crossing bridge outline", a, b, card_top + 0.022, rim, 0.33))
+        marks.append(plan_stroke("Crossing bridge outline", a, b, card_top + 0.022, rim, 0.33))
         spine = [(x + 0.83, y - 0.43), (x + 0.83, y + 0.43), (x + 1.20, y + 0.43)]
         loops = [
             (x + 1.20, y + 0.43),
@@ -75,7 +67,7 @@ def _make_card(d, x, sheet_top, tone, paint, *, crossed):
             ((x - 0.16, y - 0.05), (x + 0.16, y - 0.05)),
         ]
     for start, end in letter:
-        marks.append(_stroke("Card mark", start, end, card_top + 0.012, ink, 0.09))
+        marks.append(plan_stroke("Card mark", start, end, card_top + 0.012, ink, 0.09))
     bpy.context.view_layer.update()
     for mark in marks:
         mark.parent = tile
@@ -96,10 +88,10 @@ def _fixed_diagram(d, z, ink, blue, teal):
         bpy.context.object.data.materials.append(finish)
     arrow = [(x + 0.63 * cos(radians(a)), motor + 0.63 * sin(radians(a))) for a in range(165, 29, -15)]
     for start, end in pairwise(arrow):
-        _stroke("Reference rotation arrow", start, end, z + 0.047, blue)
+        plan_stroke("Reference rotation arrow", start, end, z + 0.047, blue)
     tip = arrow[-1]
-    _stroke("Arrow head", (tip[0] + 0.02, tip[1] + 0.30), tip, z + 0.047, blue)
-    _stroke("Arrow head", (tip[0] - 0.29, tip[1] + 0.06), tip, z + 0.047, blue)
+    plan_stroke("Arrow head", (tip[0] + 0.02, tip[1] + 0.30), tip, z + 0.047, blue)
+    plan_stroke("Arrow head", (tip[0] - 0.29, tip[1] + 0.06), tip, z + 0.047, blue)
     for side in (-1, 1):
         rail = x + side * port
         bar = x + side * 0.38
@@ -112,8 +104,8 @@ def _fixed_diagram(d, z, ink, blue, teal):
             ((bar, source - battery_height), (bar, source + battery_height)),
             ((rail - 0.27, source - 0.60), (rail + 0.27, source - 0.60)),
         ]:
-            _stroke("Fixed ink", start, end, z, ink)
-    _stroke("Positive cross", (x - port, source - 0.85), (x - port, source - 0.35), z, ink)
+            plan_stroke("Fixed ink", start, end, z, ink)
+    plan_stroke("Positive cross", (x - port, source - 0.85), (x - port, source - 0.35), z, ink)
 
 
 def assemble() -> None:

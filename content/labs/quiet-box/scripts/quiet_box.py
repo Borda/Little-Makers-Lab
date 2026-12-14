@@ -13,14 +13,8 @@ Used by: The printed card and chapter artwork. A static model checks how the pie
 from math import cos, isclose, pi, sin
 
 import bpy
+from geometry import mesh_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj: bpy.types.Object) -> list[tuple[float, float]]:
-    """Measure finished mesh bounds in world coordinates after modifiers."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [mesh.matrix_world @ vertex.co for vertex in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*corners, strict=True)]
 
 
 def _tray(name: str, center: tuple, size: tuple, t: float, ink: bpy.types.Material) -> list[bpy.types.Object]:
@@ -146,23 +140,23 @@ def assemble() -> None:
     _disc("Hand pivot", (x, dial_y - 0.09, clock_z), 0.23, 0.08, green)
 
     bpy.context.view_layer.update()
-    top = max(_bounds(part)[2][1] for part in body)
+    top = max(mesh_bounds(part)[2][1] for part in body)
     casing_parts = [casing, dial, *feet]
-    clock_top = max(_bounds(part)[2][1] for part in casing_parts)
-    towel_top = max(_bounds(part)[2][1] for part in textile)
+    clock_top = max(mesh_bounds(part)[2][1] for part in casing_parts)
+    towel_top = max(mesh_bounds(part)[2][1] for part in textile)
     lid_side_clearance = min(
-        _bounds(lid[1])[1][1] - _bounds(lid[1])[1][0], _bounds(lid[2])[0][1] - _bounds(lid[2])[0][0]
+        mesh_bounds(lid[1])[1][1] - mesh_bounds(lid[1])[1][0], mesh_bounds(lid[2])[0][1] - mesh_bounds(lid[2])[0][0]
     )
-    clock_to_liner_x = _bounds(textile[3])[0][0] - _bounds(casing)[0][1]
-    clock_to_liner_y = _bounds(dial)[1][0] - _bounds(textile[0])[1][1]
-    lid_open_width = _bounds(lid[4])[0][0] - _bounds(lid[2])[0][1]
-    lid_open_depth = _bounds(lid[3])[1][0] - _bounds(lid[1])[1][1]
+    clock_to_liner_x = mesh_bounds(textile[3])[0][0] - mesh_bounds(casing)[0][1]
+    clock_to_liner_y = mesh_bounds(dial)[1][0] - mesh_bounds(textile[0])[1][1]
+    lid_open_width = mesh_bounds(lid[4])[0][0] - mesh_bounds(lid[2])[0][1]
+    lid_open_depth = mesh_bounds(lid[3])[1][0] - mesh_bounds(lid[1])[1][1]
     lid_gap = min(lid_open_width - width, lid_open_depth - depth) / 2
     if not isclose(lid_gap, clear, abs_tol=0.005) or not isclose(lid_side_clearance, t, abs_tol=0.005):
         raise ValueError("The lid must seat around the same box in both covered trials")
     if min(top - clock_top, top - towel_top, clock_to_liner_x, clock_to_liner_y) <= 0:
         raise ValueError("The lid and towel must both stay clear of the clock")
-    if any(not isclose(_bounds(foot)[2][0], t, abs_tol=0.005) for foot in feet):
+    if any(not isclose(mesh_bounds(foot)[2][0], t, abs_tol=0.005) for foot in feet):
         raise ValueError("The clock feet must rest on the bare box floor")
     print(f"Quiet box fit: {needed:.2f} cm of towel runs around the walls")
     print(f"Quiet box fit: lid clears clock by {top - clock_top:.2f} cm and liner by {top - towel_top:.2f} cm")

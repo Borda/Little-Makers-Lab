@@ -28,4 +28,5 @@ This is a geometry check. Tape adhesion, crease stiffness, hand pressure and the
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Triangular braces* with Czech and English instructions, printable illustrations and a 3D assembly model.

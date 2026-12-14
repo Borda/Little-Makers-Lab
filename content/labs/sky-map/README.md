@@ -16,4 +16,5 @@ Earth's spin makes stars appear to wheel around the north celestial pole, near P
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for flat disc construction.
 - **v1.0** — Introduce *Night sky wheel* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -79,8 +79,8 @@ make test
 make cs
 ```
 
-- **macOS** requires [Homebrew](https://brew.sh/). The installer checks for uv, [BasicTeX](https://formulae.brew.sh/cask/basictex) or another XeLaTeX installation, Inkscape, Blender and Noto Sans. It uses uv to prepare Python 3.13 for a new environment.
-- **Linux** requires APT, Python 3.10+ in the distribution and sudo access for non-root users. The installer updates the package index, installs Python, XeTeX, Latin Modern, Noto Sans, Inkscape and Blender, and uses pipx to install uv if needed.
+- **macOS** requires [Homebrew](https://brew.sh/). The installer checks for uv, [BasicTeX](https://formulae.brew.sh/cask/basictex) or another XeLaTeX installation, Blender and Noto Sans. It uses uv to prepare Python 3.13 for a new environment.
+- **Linux** requires APT, Python 3.10+ in the distribution and sudo access for non-root users. The installer updates the package index, installs Python, XeTeX, Latin Modern, Noto Sans and Blender, and uses pipx to install uv if needed.
 - **Windows** skips installation. Other systems without a supported package manager receive a diagnostic.
 
 By default, the installer uses [uv.lock](uv.lock) to sync runtime dependencies and the `test` and `lint` groups. An existing compatible environment is reused. An incomplete or incompatible one stops setup before any package installation. Run the installer as your usual user. The system package manager may request administrator approval.
@@ -95,8 +95,11 @@ CI and local builds use the same installer. Run `make install` for the full auth
 | `test`           | Publishing dependencies, XeLaTeX, fonts and pytest              |
 | `vector`         | Publishing dependencies, XeLaTeX and fonts                      |
 | `illustrated`    | Vector build tools and Blender                                  |
-| `full` (default) | All of the above and Inkscape                                   |
+| `full` (default) | Illustrated build tools, tests and linting                      |
 | `docs`           | Publishing dependencies and MkDocs for assembly and the website |
+| `editor`         | Inkscape for editing SVG drawings                               |
+
+To edit SVG drawings visually, preview the optional editor with `DRY_RUN=1 make install INSTALL_PROFILE=editor`, then run `make install INSTALL_PROFILE=editor`. This profile installs only Inkscape and leaves `.venv/` untouched.
 
 Set `PYTHON_VERSION=3.11` when creating a fresh environment to match CI. Switching profiles keeps the existing interpreter and any extra installed tools.
 

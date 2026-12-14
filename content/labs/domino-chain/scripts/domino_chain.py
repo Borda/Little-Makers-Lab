@@ -13,6 +13,7 @@ from itertools import pairwise
 from math import hypot, isclose, pi, sqrt
 
 import bpy
+from geometry import evaluated_box_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -57,13 +58,6 @@ def _car(d, rear):
     return body, wheels
 
 
-def _bounds(obj):
-    """Return world-space limits from the evaluated mesh and its modifiers."""
-    evaluated = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [evaluated.matrix_world @ Vector(vertex) for vertex in evaluated.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
-
-
 def _check(label, measured, expected):
     """Allow for Blender's single-precision coordinates in centimetres."""
     if not isclose(measured, expected, abs_tol=0.00002):
@@ -89,15 +83,15 @@ def assemble() -> None:
         for index in range(d["count"])
     ]
     for wheel in wheels:
-        _check("Tyre contact with floor", _bounds(wheel)[2][0], 0)
-    rear, _, (bumper_bottom, bumper_top) = _bounds(body)
+        _check("Tyre contact with floor", evaluated_box_bounds(wheel)[2][0], 0)
+    rear, _, (bumper_bottom, bumper_top) = evaluated_box_bounds(body)
     # The front-edge pivot puts the top front corner on an arc of radius one tile height.
     # For the far case include the rear top corner, which traces the largest possible arc.
     for gap in (near, far, middle):
         for index, tile in enumerate(tiles):
             tile.location.x = end - thickness / 2 - (len(tiles) - 1 - index) * (gap + thickness)
         bpy.context.view_layer.update()
-        bounds = [_bounds(tile) for tile in tiles]
+        bounds = [evaluated_box_bounds(tile) for tile in tiles]
         for (start, stop), (left, right), (foot, crown) in bounds:
             _check("Tile thickness", stop - start, thickness)
             _check("Tile width", right - left, width)

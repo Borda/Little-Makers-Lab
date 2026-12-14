@@ -13,15 +13,8 @@ Used by: The shared Blender studio for the illustrated card and the chapter prev
 from math import cos, isclose, pi, sin
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure the world extrema after modifiers and object transforms."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [mesh.matrix_world @ Vector(vertex) for vertex in mesh.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def _disk(name, position, radius, depth, finish):
@@ -96,10 +89,10 @@ def assemble() -> None:
     station_y = depth / 2 + gap
     stations = [(-station_x, 0, 1), (station_x, 0, 3), (0, -station_y, 2)]
     base = _disk("Compass case", (0, 0, flat + case_height / 2), case_radius, case_height, case)
-    x_limits, y_limits, _ = _bounds(paper)
+    x_limits, y_limits, _ = evaluated_box_bounds(paper)
     for x, y, number in stations:
         base.location.x, base.location.y = x, y
-        (left, right), (near, far), (bottom, top) = _bounds(base)
+        (left, right), (near, far), (bottom, top) = evaluated_box_bounds(base)
         boundary_gap = {-1: -length / 2 - right, 1: left - length / 2, 0: -depth / 2 - far}
         side = 0 if number == 2 else (-1 if number == 1 else 1)
         clearance = boundary_gap[side]
@@ -133,7 +126,7 @@ def assemble() -> None:
         )
         tick.rotation_euler.z = angle
     needle = _needle((x, y, disk_top + 0.035), radius_needle, red, white)
-    (needle_left, needle_right), _, _ = _bounds(needle)
+    (needle_left, needle_right), _, _ = evaluated_box_bounds(needle)
     if not x - case_radius + 0.22 < needle_left < needle_right < x + case_radius - 0.22:
         raise ValueError("The needle protrudes from its dial")
     _disk("Needle pivot", (x, y, disk_top + 0.058), 0.11, 0.043, rim)

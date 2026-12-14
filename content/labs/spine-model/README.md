@@ -14,4 +14,5 @@ The [model](scripts/spine_model.py) measures the punched meshes for all three st
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Model spine* with Czech and English instructions, printable illustrations and a 3D assembly model.

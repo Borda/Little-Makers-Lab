@@ -13,14 +13,8 @@ Used by: The printed card and chapter artwork. A prescribed bend checks geometri
 from math import cos, isclose, radians, sin
 
 import bpy
+from geometry import mesh_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj: bpy.types.Object) -> list[tuple[float, float]]:
-    """Measure finished mesh bounds around the surfaces used for contact."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [mesh.matrix_world @ vertex.co for vertex in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*corners, strict=True)]
 
 
 def assemble() -> None:
@@ -46,7 +40,7 @@ def assemble() -> None:
         box("Lid short skirt", (sign * (cap_x - t) / 2, 0, height - skirt / 2), (t, cap_y - 2 * t, skirt), teal, 0.025)
     lid = box("Lid panel", (0, 0, height + t / 2), (cap_x, cap_y, t), teal, 0.03)
     bpy.context.view_layer.update()
-    lid_x, lid_y, lid_z = _bounds(lid)
+    lid_x, lid_y, lid_z = mesh_bounds(lid)
     surface = lid_z[1]
 
     # Sample the actual rectangular ruler section along the prescribed gentle bend.
@@ -96,7 +90,7 @@ def assemble() -> None:
         tick.rotation_euler.z = angle
 
     bpy.context.view_layer.update()
-    if not isclose(_bounds(ruler)[2][0], surface, abs_tol=0.005):
+    if not isclose(mesh_bounds(ruler)[2][0], surface, abs_tol=0.005):
         raise ValueError("The resting ruler must sit on the lid")
     box("Tabletop", (0, 0, -0.5), (105, 105, 1), desk, 0.04)
     light((-20, -23, 45), (0, 0, 4), 3800, 26)

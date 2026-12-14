@@ -14,4 +14,5 @@ The [model](scripts/translucent_window.py) read the [centimetre dimensions](dime
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Baking paper window* with Czech and English instructions, printable illustrations and a 3D assembly model.

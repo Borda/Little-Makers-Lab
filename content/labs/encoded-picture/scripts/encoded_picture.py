@@ -17,7 +17,7 @@ from itertools import groupby, pairwise
 from math import isclose
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds
 from studio import box, dimensions, light, material
 
 PICTURES = (
@@ -49,13 +49,6 @@ def _label(x, y, z, text, size, ink):
     return mark
 
 
-def _bounds(obj):
-    """Measure an evaluated part in world coordinates."""
-    part = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [part.matrix_world @ Vector(vertex) for vertex in part.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
-
-
 def _grids(x, d, ink, pictures):
     """Draw three grids and any visible filled squares on one sheet."""
     cell, line, z = d["cell"], d["line"], d["thickness"] + 0.001
@@ -81,13 +74,13 @@ def _grids(x, d, ink, pictures):
                     0,
                 )
                 marks.append(square)
-                (near, far), (bottom, upper), _ = _bounds(square)
+                (near, far), (bottom, upper), _ = evaluated_box_bounds(square)
                 clearances.append(
                     min(
-                        near - _bounds(columns[col])[0][1],
-                        _bounds(columns[col + 1])[0][0] - far,
-                        bottom - _bounds(rows[row + 1])[1][1],
-                        _bounds(rows[row])[1][0] - upper,
+                        near - evaluated_box_bounds(columns[col])[0][1],
+                        evaluated_box_bounds(columns[col + 1])[0][0] - far,
+                        bottom - evaluated_box_bounds(rows[row + 1])[1][1],
+                        evaluated_box_bounds(rows[row])[1][0] - upper,
                     )
                 )
     if clearances and min(clearances) <= 0:
@@ -111,7 +104,7 @@ def assemble() -> None:
         box(name, (x, 0, thick / 2), (width, length, thick), stock, thick / 4)
         for name, x, stock in (("Original", -pitch, paper), ("Code", 0, note), ("Reconstruction", pitch, paper))
     ]
-    sheet_bounds = [_bounds(sheet) for sheet in (original, record, copy)]
+    sheet_bounds = [evaluated_box_bounds(sheet) for sheet in (original, record, copy)]
     minimum_gap = min(b[0][0] - a[0][1] for a, b in pairwise(sheet_bounds))
     if minimum_gap <= 0 or any(not isclose(sheet[2][0], 0, abs_tol=1e-5) for sheet in sheet_bounds):
         raise ValueError("All three sheets must rest separately on the table")
@@ -136,7 +129,7 @@ def assemble() -> None:
     ]
     for sheet, marks in zip(sheet_bounds, (source_marks, code_marks, copy_marks)):
         for mark in marks:
-            area = _bounds(mark)
+            area = evaluated_box_bounds(mark)
             if any(a[0] <= b[0] or a[1] >= b[1] for a, b in zip(area[:2], sheet[:2])):
                 raise ValueError("Grid or code falls off the sheet")
     print(f"Paper sheets: {minimum_gap:.3f} cm minimum gap")

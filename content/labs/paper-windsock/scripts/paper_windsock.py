@@ -10,16 +10,11 @@ Failure: Reject insufficient material, a misplaced attachment or a wrong startin
 Used by: The studio for the windsock card and the chapter preview.
 """
 
-from math import cos, dist, isclose, sin, sqrt, tau
+from math import cos, dist, sin, sqrt, tau
 
 import bpy
+from geometry import check_length
 from studio import box, dimensions, light, material
-
-
-def _check(label, measured, expected):
-    """Allow for Blender's single-precision coordinates."""
-    if not isclose(measured, expected, abs_tol=0.00001):
-        raise ValueError(f"{label}: measured {measured:g} cm, expected {expected:g} cm")
 
 
 def _wrap(name, radius, bottom, height, finish, thickness, ridge=0):
@@ -69,9 +64,9 @@ def _hang(d):
         elif length >= d["tape_length"]:
             raise ValueError("Each tape strip must reach beyond the seam")
         print(f"{obj.name}: one turn {length:.3f} cm")
-    _check("Tail band at foot", lower.data.vertices[0].co.z, paper.data.vertices[0].co.z)
-    _check("Top band at rim", upper.data.vertices[1].co.z, paper.data.vertices[1].co.z)
-    _check("Paper height", upper.data.vertices[1].co.z - lower.data.vertices[0].co.z, height)
+    check_length("Tail band at foot", lower.data.vertices[0].co.z, paper.data.vertices[0].co.z)
+    check_length("Top band at rim", upper.data.vertices[1].co.z, paper.data.vertices[1].co.z)
+    check_length("Paper height", upper.data.vertices[1].co.z - lower.data.vertices[0].co.z, height)
     reach = radius + cord
     free = d["string"] / 2 - width
     if free <= reach:
@@ -88,13 +83,13 @@ def _hang(d):
         path.points[2 + 2 * side].co = (side * reach, 0, top - width, 1)
     curve.materials.append(material("Blue cotton", (0.015, 0.04, 0.088), (11, 11, 11), 0.015))
     bpy.context.collection.objects.link(bpy.data.objects.new("String", curve))
-    _check("String length", path.calc_length(), d["string"])
+    check_length("String length", path.calc_length(), d["string"])
     for point in (path.points[0], path.points[4]):
         x, _, z, _ = point.co
         rim = max(upper.data.vertices, key=lambda v: x * v.co.x)
-        _check("Cord touches paper", abs(x) - cord, radius)
-        _check("Cord under tape", abs(x) + cord, abs(rim.co.x) - tape)
-        _check("End at tape edge", z, upper.data.vertices[0].co.z)
+        check_length("Cord touches paper", abs(x) - cord, radius)
+        check_length("Cord under tape", abs(x) + cord, abs(rim.co.x) - tape)
+        check_length("End at tape edge", z, upper.data.vertices[0].co.z)
     print(f"Grip {rise:.2f} cm above rim, tail {base:g} cm above table")
     return lower
 
@@ -118,10 +113,10 @@ def assemble() -> None:
             bottom, top = min(v.z for v in vertices), max(v.z for v in vertices)
             if near <= edge or bottom <= 0:
                 raise ValueError("Keep the card clear of the sleeve and table")
-            _check("Gap to lower rim", near - edge, gap)
-            _check("Fan height", top - bottom, size)
-            _check("Fan width", max(v.y for v in vertices) - min(v.y for v in vertices), size)
-            _check("Fan centre", (top + bottom) / 2, centre)
+            check_length("Gap to lower rim", near - edge, gap)
+            check_length("Fan height", top - bottom, size)
+            check_length("Fan width", max(v.y for v in vertices) - min(v.y for v in vertices), size)
+            check_length("Fan centre", (top + bottom) / 2, centre)
             print(f"Fan on {'left' if side < 0 else 'right'}: {near - edge:.2f} cm to tail")
     table = material("Pale limestone", (0.65, 0.73, 0.77), (4, 4, 4), 0.012)
     box("Table", (0, 0, -1), (250, 300, 2), table, 0.15)

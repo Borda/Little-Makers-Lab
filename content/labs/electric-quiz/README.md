@@ -21,4 +21,5 @@ The [assembly](scripts/electric_quiz.py) models the [board dimensions](dimension
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for rounded electrical contacts, insulated leads and single-axis mesh measurements.
 - **v1.0** — Introduce *Electric quiz* with Czech and English instructions, printable illustrations and a 3D assembly model.

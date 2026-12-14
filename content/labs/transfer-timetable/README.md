@@ -18,4 +18,5 @@ The [model](scripts/transfer_timetable.py) checks that the marker fits at all th
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for flat disc construction.
 - **v1.0** — Introduce *Can you make the connection?* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -10,24 +10,10 @@ Failure: Raise ValueError if any measured footprint, position or square count di
 Used by: tools/studio.py when building the geometry chapter or the standalone room plan.
 """
 
-from math import isclose
-
 import bpy
+from geometry import check_length, evaluated_box_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure the evaluated mesh in centimetres, including the cutout's paper thickness."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [mesh.matrix_world @ Vector(vertex) for vertex in mesh.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
-
-
-def _check(label, measured, expected):
-    """Allow for Blender's single-precision coordinates."""
-    if not isclose(measured, expected, abs_tol=0.00001):
-        raise ValueError(f"{label}: measured {measured:g} cm, expected {expected:g} cm")
 
 
 def assemble() -> None:
@@ -75,16 +61,16 @@ def assemble() -> None:
             thickness + 0.003,
         )
 
-    (west, east), (south, north), _ = _bounds(room)
-    (start, end), (bottom, edge), _ = _bounds(desk)
-    surface = _bounds(paper)[2][1]
-    _check("Room width", east - west, 8)
-    _check("Room depth", north - south, 4)
-    _check("Desk width", end - start, 2.4)
-    _check("Desk depth", edge - bottom, 1.2)
-    _check("Right wall", end, east)
-    _check("Top wall", edge, north)
-    _check("Real square side", square * scale, 10)
+    (west, east), (south, north), _ = evaluated_box_bounds(room)
+    (start, end), (bottom, edge), _ = evaluated_box_bounds(desk)
+    surface = evaluated_box_bounds(paper)[2][1]
+    check_length("Room width", east - west, 8)
+    check_length("Room depth", north - south, 4)
+    check_length("Desk width", end - start, 2.4)
+    check_length("Desk depth", edge - bottom, 1.2)
+    check_length("Right wall", end, east)
+    check_length("Top wall", edge, north)
+    check_length("Real square side", square * scale, 10)
 
     # Only the middle position stays in the scene. The last trial covers part of the drawing.
     first, middle, last = d["offsets"]
@@ -96,16 +82,16 @@ def assemble() -> None:
             coral,
             0.004,
         )
-        (x0, x1), (y0, y1), (base, face) = _bounds(bed)
-        _check("Paper contact", base, surface)
-        _check("Bed length", x1 - x0, 4)
-        _check("Bed width", y1 - y0, 1.8)
-        _check("Bed against wall", y1, north)
-        _check("Bed offset", x0 - west, offset)
+        (x0, x1), (y0, y1), (base, face) = evaluated_box_bounds(bed)
+        check_length("Paper contact", base, surface)
+        check_length("Bed length", x1 - x0, 4)
+        check_length("Bed width", y1 - y0, 1.8)
+        check_length("Bed against wall", y1, north)
+        check_length("Bed offset", x0 - west, offset)
         if x0 < west or x1 > east or y0 < south or y0 >= edge:
             raise ValueError("Keep the bed inside the plan and in line with the desk")
         gap = start - x1
-        _check("Gap to desk", gap, expected_squares * square)
+        check_length("Gap to desk", gap, expected_squares * square)
         print(f"Offset {offset:g} cm, gap {gap:g} cm on paper, {gap * scale:g} cm at full size")
         if offset != middle:
             bpy.data.objects.remove(bed, do_unlink=True)

@@ -14,4 +14,5 @@ Use the same child, wall, direction and clap at 10, 20 and 40 m. Listen for 2 s 
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Playground echo* with Czech and English instructions, printable illustrations and a 3D assembly model.

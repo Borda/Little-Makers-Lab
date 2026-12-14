@@ -10,9 +10,10 @@ Failure: Raise ValueError on a misplaced part before the studio saves the scene.
 Used by: tools/studio.py during model preparation and illustrated publication.
 """
 
-from math import copysign, isclose, pi
+from math import copysign, pi
 
 import bpy
+from geometry import check_length, evaluated_box_bounds
 from mathutils import Vector
 from playroom import floorboards
 from studio import box, dimensions, light, material
@@ -91,19 +92,6 @@ def _bear(d):
     return body, feet
 
 
-def _bounds(obj):
-    """Measure finished mesh limits along the three world axes."""
-    part = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [part.matrix_world @ Vector(v) for v in part.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
-
-
-def _check(label, actual, expected):
-    """Allow only Blender's coordinate rounding when checking contact."""
-    if not isclose(actual, expected, abs_tol=0.00001):
-        raise ValueError(f"{label}: measured {actual:g} cm, expected {expected:g} cm")
-
-
 def _belts(d, body, sides):
     """Fold the free ends forwards and check the strap positions against the assembled model."""
     cloth = material("Coral cotton", (0.92, 0.047, 0.023), (18, 18, 18), 0.05)
@@ -118,30 +106,30 @@ def _belts(d, body, sides):
     for gap in d["gaps"]:
         x = d["body_depth"] - d["bed_length"] / 2 + gap
         band = box("Belt", (x + thickness / 2, 0, z), (thickness, width, height), cloth, 0)
-        front, span, level = _bounds(band)
-        _check("Belt clearance", front[0] - _bounds(body)[0][1], gap)
+        front, span, level = evaluated_box_bounds(band)
+        check_length("Belt clearance", front[0] - evaluated_box_bounds(body)[0][1], gap)
         pieces = [band]
         length = span[1] - span[0]
         for i, side in enumerate(sides):
-            wall_x, wall_y, wall_z = _bounds(side)
+            wall_x, wall_y, wall_z = evaluated_box_bounds(side)
             sign = 2 * i - 1
-            _check("Belt end", span[i], wall_y[1 - i])
+            check_length("Belt end", span[i], wall_y[1 - i])
             y = sign * (width - thickness) / 2
             end = box("Folded end", (front[1] + tail / 2, y, z), (tail, thickness, height), cloth, 0)
             tab = box("Tape", (front[1] + tail / 2, y - sign * thickness, z), (1.6, thickness, height + 0.8), tape, 0)
             pieces.extend([end, tab])
-            run, edge, _ = _bounds(end)
-            strip, adhesive, limits = _bounds(tab)
-            _check("Fold contact", run[0], front[1])
-            _check("End against wall", edge[i], span[i])
-            _check("Tape contact", adhesive[i], edge[1 - i])
+            run, edge, _ = evaluated_box_bounds(end)
+            strip, adhesive, limits = evaluated_box_bounds(tab)
+            check_length("Fold contact", run[0], front[1])
+            check_length("End against wall", edge[i], span[i])
+            check_length("Tape contact", adhesive[i], edge[1 - i])
             if not (
                 wall_x[0] < run[0] < strip[0] < strip[1] < run[1] < wall_x[1]
                 and wall_z[0] < limits[0] < level[0] < level[1] < limits[1] < wall_z[1]
             ):
                 raise ValueError("Tape must fit on the wall and extend above and below the cloth")
             length += run[1] - run[0]
-        _check("Cloth length", length, d["belt_length"])
+        check_length("Cloth length", length, d["belt_length"])
         print(f"Belt fit: gap {gap:g} cm, cloth {length:g} cm, folded ends {tail:g} cm each")
         if gap:
             for piece in pieces:
@@ -153,18 +141,18 @@ def assemble() -> None:
     d = dimensions()
     floor, ends, sides = _wagon(d)
     body, feet = _bear(d)
-    belly, across, upright = _bounds(body)
-    base = _bounds(floor)[2][1]
-    _check("Seat contact", upright[0], base)
-    _check("Back clearance", belly[0], _bounds(ends[0])[0][1])
-    if not (_bounds(sides[0])[1][1] < across[0] < across[1] < _bounds(sides[1])[1][0]):
+    belly, across, upright = evaluated_box_bounds(body)
+    base = evaluated_box_bounds(floor)[2][1]
+    check_length("Seat contact", upright[0], base)
+    check_length("Back clearance", belly[0], evaluated_box_bounds(ends[0])[0][1])
+    if not (evaluated_box_bounds(sides[0])[1][1] < across[0] < across[1] < evaluated_box_bounds(sides[1])[1][0]):
         raise ValueError("Bear must fit between the walls")
     for foot in feet:
-        reach, _, level = _bounds(foot)
-        _check("Foot contact", level[0], base)
-        if reach[1] >= _bounds(ends[1])[0][0] or level[1] >= sum(upright) / 2 - d["belt_width"] / 2:
+        reach, _, level = evaluated_box_bounds(foot)
+        check_length("Foot contact", level[0], base)
+        if reach[1] >= evaluated_box_bounds(ends[1])[0][0] or level[1] >= sum(upright) / 2 - d["belt_width"] / 2:
             raise ValueError("Feet need clearance below the belt and behind the front wall")
-    print(f"No belt: seat height {base:g} cm, back gap {belly[0] - _bounds(ends[0])[0][1]:.5f} cm")
+    print(f"No belt: seat height {base:g} cm, back gap {belly[0] - evaluated_box_bounds(ends[0])[0][1]:.5f} cm")
     _belts(d, body, sides)
     fabric = material("Mint cushion", (0.13, 0.61, 0.43), (16, 16, 16), 0.055)
     length, width, height = d["cushion"]

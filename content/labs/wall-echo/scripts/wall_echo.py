@@ -14,15 +14,8 @@ from itertools import pairwise
 from math import isclose
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure finished mesh bounds in world coordinates after modifiers."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [mesh.matrix_world @ Vector(vertex) for vertex in mesh.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners, strict=True)]
 
 
 def _check(label, measured, expected):
@@ -69,9 +62,9 @@ def assemble() -> None:
                 )
             )
 
-    brick_bounds = [_bounds(brick) for brick in faces]
+    brick_bounds = [evaluated_box_bounds(brick) for brick in faces]
     exposed = max(bounds[0][1] for bounds in brick_bounds)
-    ground_x, ground_y, ground_z = _bounds(ground)
+    ground_x, ground_y, ground_z = evaluated_box_bounds(ground)
     _check("Wall face", exposed, 0)
     _check("Wall base contact", min(bounds[2][0] for bounds in brick_bounds), ground_z[1])
     if not (ground_x[0] < -wall_depth and wall_width / 2 < ground_y[1]):
@@ -83,7 +76,7 @@ def assemble() -> None:
     for distance in (*d["stations"], d["challenge"]):
         depth, width, height = d["mark_depth"], d["mark_width"], d["mark_height"]
         marker = box("Chalk line", (distance, 0, height / 2), (depth, width, height), chalk, 0)
-        x, y, z = _bounds(marker)
+        x, y, z = evaluated_box_bounds(marker)
         travelled = sum(x) / 2 - exposed
         _check("Standing distance", travelled, distance)
         _check("Position on centre line", sum(y) / 2, 0)

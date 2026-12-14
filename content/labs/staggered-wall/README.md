@@ -21,4 +21,5 @@ The number of falling pieces depends on friction, soft foam and the accuracy of 
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Staggered brickwork* with Czech and English instructions, printable illustrations and a 3D assembly model.

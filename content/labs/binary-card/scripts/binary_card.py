@@ -15,14 +15,8 @@ Used by: The shared Blender studio for the model and realistic opening illustrat
 from math import isclose
 
 import bpy
+from geometry import mesh_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Read the bounds of the evaluated mesh in tabletop coordinates."""
-    part = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [part.matrix_world @ vertex.co for vertex in part.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def assemble() -> None:
@@ -37,7 +31,7 @@ def assemble() -> None:
     mask_paper = material("Terracotta scrap", (0.8, 0.15, 0.053), (25, 25, 25), 0.006)
     ink = material("Graphite", (0.018, 0.028, 0.038), (30, 30, 30), 0.003)
     board = box("Base card", (0, 0, thickness / 2), (width, height, thickness), paper, 0)
-    (board_left, board_right), (board_low, board_high), (base, top) = _bounds(board)
+    (board_left, board_right), (board_low, board_high), (base, top) = mesh_bounds(board)
     for actual, expected in (
         (base, 0),
         (top, thickness),
@@ -67,8 +61,8 @@ def assemble() -> None:
             mask_paper,
             0,
         )
-        (left, right), (low, high), (bottom, _) = _bounds(cover)
-        (x0, x1), (y0, y1), _ = _bounds(digit)
+        (left, right), (low, high), (bottom, _) = mesh_bounds(cover)
+        (x0, x1), (y0, y1), _ = mesh_bounds(digit)
         overlap = min(x0 - left, right - x1, y0 - low, high - y1)
         clearance = min(left - (x - field / 2), (x + field / 2) - right, low - board_low, board_high - high)
         if min(overlap, clearance) <= 0 or not isclose(bottom, top, abs_tol=1e-5):
@@ -78,7 +72,7 @@ def assemble() -> None:
         if value in (4, 2):
             cover.location.y = board_low - mask_height / 2 - 0.65
             cover.location.z = mask_thickness / 2
-            _, (_, loose_high), (loose_bottom, _) = _bounds(cover)
+            _, (_, loose_high), (loose_bottom, _) = mesh_bounds(cover)
             if loose_high >= board_low or not isclose(loose_bottom, 0, abs_tol=1e-5):
                 raise ValueError(f"Loose cover {value} must rest in front of the card")
 

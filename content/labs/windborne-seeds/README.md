@@ -27,4 +27,5 @@ Only geometry is verified. Airflow, landing distances, print readability and use
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.
 - **v1.0** — Introduce *Windborne seeds* with Czech and English instructions, printable illustrations and a 3D assembly model.

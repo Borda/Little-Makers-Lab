@@ -24,4 +24,5 @@ The [Institute of Physics](https://spark.iop.org/mixing-light-mixing-paint) expl
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Paint colour chart* with Czech and English instructions, printable illustrations and a 3D assembly model.

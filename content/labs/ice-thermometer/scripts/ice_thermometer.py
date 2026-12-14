@@ -12,6 +12,7 @@ Used by: Standalone crushed ice card and its chapter artwork.
 from math import cos, isclose, sin, tau
 
 import bpy
+from geometry import smooth_cylinder
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -36,17 +37,6 @@ def _cup(centre, rings, finish):
     for face in mesh.polygons:
         face.use_smooth = len(face.vertices) == 4
     return cup
-
-
-def _cylinder(name, location, radius, depth, finish, *, sides=SIDES):
-    """Build the cylindrical water volume and thermometer shaft."""
-    bpy.ops.mesh.primitive_cylinder_add(vertices=sides, radius=radius, depth=depth, location=location)
-    obj = bpy.context.object
-    obj.name = name
-    obj.data.materials.append(finish)
-    for face in obj.data.polygons:
-        face.use_smooth = len(face.vertices) == 4
-    return obj
 
 
 def assemble() -> None:
@@ -81,7 +71,7 @@ def assemble() -> None:
     cup = _cup((x, y, 0), [(radius + wall, 0), (radius + wall, rim), (radius, rim), (radius, floor)], cup_finish)
     tip = floor + d["probe_above_floor"]
     length, probe_radius = d["probe_length"], d["probe_radius"]
-    probe = _cylinder("Digital probe tip", (x, y, tip + length / 2), probe_radius, length, steel, sides=32)
+    probe = smooth_cylinder("Digital probe tip", (x, y, tip + length / 2), probe_radius, length, steel, sides=32)
     shell_z = tip + length + 0.38
     box("Thermometer handle", (x + 0.63, y, shell_z), (6.2, 1.8, 0.76), coral, 0.23)
     box("LCD", (x - 0.57, y, shell_z + 0.39), (2.50, 1.02, 0.035), ink, 0.08)
@@ -91,7 +81,7 @@ def assemble() -> None:
     for name, millilitres in (("Initial water", d["water_ml"]), ("Water and melted ice", d["water_ml"] + d["ice_g"])):
         # In this straight cup floating ice displaces its water-equivalent volume, ignoring density changes.
         depth = millilitres / sample_area
-        fill = _cylinder(name, (x, y, floor + depth / 2), fill_radius, depth, water)
+        fill = smooth_cylinder(name, (x, y, floor + depth / 2), fill_radius, depth, water, sides=SIDES)
         bpy.context.view_layer.update()
         fill_vertices = [fill.matrix_world @ vertex.co for vertex in fill.data.vertices]
         surface = max(v.z for v in fill_vertices)

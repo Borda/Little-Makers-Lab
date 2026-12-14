@@ -15,18 +15,8 @@ from math import cos, isclose, pi, sin, tau
 from random import Random
 
 import bpy
+from geometry import mesh_object
 from studio import box, dimensions, light, material
-
-
-def _mesh(name, vertices, faces, mat):
-    """Add a single coloured mesh for a group of similar plant parts."""
-    mesh = bpy.data.meshes.new(name)
-    mesh.from_pydata(vertices, [], faces)
-    mesh.update()
-    obj = bpy.data.objects.new(name, mesh)
-    bpy.context.collection.objects.link(obj)
-    mesh.materials.append(mat)
-    return obj
 
 
 def _leaf(vertices, faces, x, y, angle, reach, width, rise, height=0.0):
@@ -67,7 +57,7 @@ def _sample(name, center_x, side, margin, grass, broad, roundleaf, seed):
             direction = rng.uniform(0, tau)
             for i in range(blades):
                 _leaf(vertices, faces, x, y, direction + i * tau / blades, length * rng.uniform(0.66, 1), width, height)
-        obj = _mesh(f"{name} {mat.name}", vertices, faces, mat)
+        obj = mesh_object(f"{name} {mat.name}", vertices, faces, mat)
         margins.append(side / 2 - max(max(abs(v.co.x - center_x), abs(v.co.y)) for v in obj.data.vertices))
     if min(margins) <= 0:
         raise ValueError(f"{name} has a model leaf outside the frame")

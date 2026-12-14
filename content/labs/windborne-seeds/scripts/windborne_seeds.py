@@ -10,23 +10,9 @@ Failure: Raise ValueError for wrong folds, missing clearance or misplaced refere
 Used by: The publication builder via tools/studio.py for the illustrated card and chapter.
 """
 
-from math import isclose
-
 import bpy
+from geometry import check_length, mesh_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure finished mesh vertices along the direction of travel, across it and vertically."""
-    part = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    vertices = [part.matrix_world @ v.co for v in part.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*vertices)]
-
-
-def _check(label, measured, expected):
-    """Allow for Blender's single-precision coordinates in centimetres."""
-    if not isclose(measured, expected, abs_tol=0.00001):
-        raise ValueError(f"{label}: measured {measured:g} cm, expected {expected:g} cm")
 
 
 def _ruler(d, ink):
@@ -35,14 +21,14 @@ def _ruler(d, ink):
     length, width, thickness = d["ruler_length"], d["ruler_width"], d["ruler_thickness"]
     edge = -d["wing_width"] / 2
     ruler = box("Ruler", (length / 2, edge - width / 2, thickness / 2), (length + 1, width, thickness), timber, 0.05)
-    (start, end), _, (base, top) = _bounds(ruler)
-    _check("Ruler on table", base, 0)
-    _check("Graduated length", end - start - 1, length)
+    (start, end), _, (base, top) = mesh_bounds(ruler)
+    check_length("Ruler on table", base, 0)
+    check_length("Graduated length", end - start - 1, length)
     for cm in range(length + 1):
         reach = width * (0.75 if cm % 5 == 0 else 0.36)
         tick = box("Tick", (cm, edge - reach / 2, top), (0.1, reach, 0.012), ink, 0)
         if cm == 0:
-            zero = _bounds(tick)
+            zero = mesh_bounds(tick)
     return zero
 
 
@@ -69,24 +55,24 @@ def assemble() -> None:
             position = (-(index + 0.5) * thickness, 0, height + length / 2)
             layer = box("Wing", position, (thickness, width, length), paper, 0)
             layers.append(layer)
-            (left, right), (near, far), (bottom, top) = _bounds(layer)
-            _check("Wing at zero or touching previous layer", right, back)
-            _check("Corner over ruler", near, zero[1][1])
-            _check("Release height", bottom, height)
-            _check("Width", far - near, width)
-            _check("Exposed length", top - bottom, length)
+            (left, right), (near, far), (bottom, top) = mesh_bounds(layer)
+            check_length("Wing at zero or touching previous layer", right, back)
+            check_length("Corner over ruler", near, zero[1][1])
+            check_length("Release height", bottom, height)
+            check_length("Width", far - near, width)
+            check_length("Exposed length", top - bottom, length)
             total += top - bottom
             back = left
-        _check("Unfolded length", total, d["wing_length"])
+        check_length("Unfolded length", total, d["wing_length"])
         for gap in (d["start_gap"] - d["stroke"], d["start_gap"]):
             fan.location.x = back - gap - gauge / 2
-            (_, face), (front, rear), (low, high) = _bounds(fan)
+            (_, face), (front, rear), (low, high) = mesh_bounds(fan)
             if low <= 0 or front > near or rear < far:
                 raise ValueError("The fan must clear the table and span the width of the paper")
-            _check("Fan height", high - low, side)
-            _check("Fan width", rear - front, side)
-            _check("Fan centre at bottom edge", (high + low) / 2, bottom)
-            _check("Air gap", back - face, gap)
+            check_length("Fan height", high - low, side)
+            check_length("Fan width", rear - front, side)
+            check_length("Fan centre at bottom edge", (high + low) / 2, bottom)
+            check_length("Air gap", back - face, gap)
             print(f"Wing {width:g} × {top - bottom:g} cm at {bottom:g} cm, fan gap {back - face:g} cm")
         if count > 1:
             for layer in layers:
@@ -98,7 +84,7 @@ def assemble() -> None:
     seed.name = "Pencil seed"
     seed.scale = (0.008, 1.55, 0.93)
     seed.data.materials.append(graphite)
-    (_, _), (near, far), (bottom, top) = _bounds(seed)
+    (_, _), (near, far), (bottom, top) = mesh_bounds(seed)
     if near < -width / 2 or far > width / 2 or bottom < height or top > height + d["wing_length"] / 4:
         raise ValueError("The pencil seed must stay inside the shortest wing")
     for pos, power, size in [((26, -21, 43), 18000, 24), ((-24, 5, 37), 9500, 22)]:

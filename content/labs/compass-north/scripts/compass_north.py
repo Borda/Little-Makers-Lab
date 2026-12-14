@@ -12,15 +12,9 @@ Used by: The shared Blender studio for the illustrated experiment and chapter ar
 from math import cos, hypot, isclose, radians, sin
 
 import bpy
+from geometry import evaluated_box_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure the world's extrema for a finished part."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [mesh.matrix_world @ Vector(vertex) for vertex in mesh.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def _arrow(x, angle, paper, ink):
@@ -92,7 +86,7 @@ def assemble() -> None:
         tips.append(mark)
 
     # Even during a turn between the three marked starts, no casing corner can reach the carton.
-    radial_clearance = x - _bounds(carton)[0][1] - hypot(magnet_x, magnet_y) / 2
+    radial_clearance = x - evaluated_box_bounds(carton)[0][1] - hypot(magnet_x, magnet_y) / 2
     if radial_clearance <= 0 or thread_length <= 0 or overhang >= ruler_x:
         raise ValueError("The suspended magnet must clear the stand at all angles")
     for start in reversed(d["starts"]):
@@ -104,16 +98,16 @@ def assemble() -> None:
             half.location = Vector((x, 0, z)) + sign * magnet_x / 4 * axis
             mark.location = half.location.x, half.location.y, magnet_top + 0.014
             mark.rotation_euler.z = angle
-        upper = max(_bounds(part)[2][1] for part in halves)
-        lower = min(_bounds(part)[2][0] for part in halves)
-        thread_low, thread_high = _bounds(thread)[2]
-        clearance = lower - _bounds(sheet)[2][1]
+        upper = max(evaluated_box_bounds(part)[2][1] for part in halves)
+        lower = min(evaluated_box_bounds(part)[2][0] for part in halves)
+        thread_low, thread_high = evaluated_box_bounds(thread)[2]
+        clearance = lower - evaluated_box_bounds(sheet)[2][1]
         pole_span = (halves[0].location - halves[1].location).length * 2
         if (
             clearance <= 0
             or not isclose(pole_span, magnet_x, abs_tol=0.0001)
             or not isclose(upper, thread_low, abs_tol=0.0001)
-            or not isclose(thread_high, _bounds(ruler)[2][0], abs_tol=0.0001)
+            or not isclose(thread_high, evaluated_box_bounds(ruler)[2][0], abs_tol=0.0001)
         ):
             raise ValueError("The centred magnet needs a connected thread and room above the paper")
         print(f"Start {start}°: case {pole_span:.2f} cm, paper clearance {clearance:.2f} cm")

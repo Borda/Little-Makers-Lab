@@ -27,4 +27,5 @@ The checks establish static fit. Adhesion, fan response, repeatability, print re
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Paper windsock* with Czech and English instructions, printable illustrations and a 3D assembly model.

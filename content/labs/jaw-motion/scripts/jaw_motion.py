@@ -12,7 +12,7 @@ Used by: The lab builder and the local studio camera workflow. The scene does no
 from math import cos, isclose, radians, sin
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds
 from studio import box, dimensions, light, material
 
 # Positions on the paper, with the head facing right. The dot is just in front of the ear.
@@ -48,13 +48,6 @@ def _stroke(name: str, points: tuple, origin: float, z: float, ink: bpy.types.Ma
     obj = bpy.data.objects.new(name, curve)
     bpy.context.collection.objects.link(obj)
     obj.data.materials.append(ink)
-
-
-def _bounds(obj: bpy.types.Object) -> list[tuple[float, float]]:
-    """Measure finished mesh bounds in world coordinates after modifiers."""
-    evaluated = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [evaluated.matrix_world @ Vector(vertex) for vertex in evaluated.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def _check_sketch(d: dict) -> None:
@@ -120,7 +113,7 @@ def _pencil(d: dict) -> None:
     lead.name = "Graphite tip"
     lead.data.materials.append(graphite)
     bpy.context.view_layer.update()
-    shaft_box, tip_box, lead_box = map(_bounds, (shaft, tip, lead))
+    shaft_box, tip_box, lead_box = map(evaluated_box_bounds, (shaft, tip, lead))
     for a, b in ((shaft_box[1][0], tip_box[1][1]), (tip_box[1][0], lead_box[1][1]), (shaft_box[2][0], 0)):
         if not isclose(a, b, abs_tol=0.00001):
             raise ValueError(f"Pencil faces or tabletop fail to meet at {a:g} and {b:g} cm")

@@ -18,4 +18,5 @@ An adult secures the stack and keeps the ruler from slipping. Stop if the stack 
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Charged paper pendulum* with Czech and English instructions, printable illustrations and a 3D assembly model.

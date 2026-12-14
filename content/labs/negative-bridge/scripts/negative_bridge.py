@@ -14,14 +14,8 @@ Used by: The shared Blender studio for the local model and realistic opening ill
 from math import atan2, hypot, isclose
 
 import bpy
+from geometry import mesh_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure the evaluated mesh in tabletop coordinates."""
-    part = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [part.matrix_world @ vertex.co for vertex in part.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def _label(text, x, y, z, size, ink):
@@ -52,7 +46,7 @@ def assemble() -> None:
     cool = material("Blue pencil", (0.044, 0.30, 0.60), (30, 30, 30), 0.002)
     warm = material("Brick pencil", (0.64, 0.13, 0.055), (30, 30, 30), 0.002)
     sheet = box("A5 paper", (0, 0, thickness / 2), (width, height, thickness), stock, 0)
-    (left, right), (low, high), (bottom, top) = _bounds(sheet)
+    (left, right), (low, high), (bottom, top) = mesh_bounds(sheet)
     for actual, expected in ((bottom, 0), (top, thickness), (right - left, width), (high - low, height)):
         if not isclose(actual, expected, abs_tol=1e-5):
             raise ValueError("The A5 sheet must match the stated dimensions and rest on the table")
@@ -86,8 +80,8 @@ def assemble() -> None:
         color = warm if value > 0 else cool if value < 0 else ink
         label = f"{value:+}" if value else "0"
         numeral = _label(label, x - 1.9, y, top + 0.002, 0.92, color)
-        (_, tick_right), (tick_low, tick_high), _ = _bounds(tick)
-        (a, b), (c, e), _ = _bounds(numeral)
+        (_, tick_right), (tick_low, tick_high), _ = mesh_bounds(tick)
+        (a, b), (c, e), _ = mesh_bounds(numeral)
         if min(a - left, x - b, c - low, high - e) <= 0 or e - c >= interval:
             raise ValueError(f"{label} must fit in the allotted space to the left of the scale")
         mark_y = (tick_low + tick_high) / 2
@@ -95,7 +89,7 @@ def assemble() -> None:
             raise ValueError(f"Tick {label} must follow the previous mark by one degree")
         previous = mark_y
         pointer.location.y = mark_y
-        (p0, p1), (q0, q1), (z, _) = _bounds(pointer)
+        (p0, p1), (q0, q1), (z, _) = mesh_bounds(pointer)
         edge = min(p0 - left, right - p1, q0 - low, high - q1)
         if min(edge, p0 - tick_right) <= 0 or not isclose(z, top, abs_tol=1e-5):
             raise ValueError(f"The pointer must stay beside tick {label} and flat on the sheet")
@@ -113,7 +107,7 @@ def assemble() -> None:
         wing = pw * 0.21
         arrow = box("Arrow wing", (tip + wing / 2, y + lift / 2, z), (hypot(wing, lift), 0.11, 0.001), ink, 0)
         arrow.rotation_euler.z = atan2(lift, wing)
-        (a, b), (c, e), _ = _bounds(arrow)
+        (a, b), (c, e), _ = mesh_bounds(arrow)
         if min(a - pointer_left, pointer_left + pw - b, c - (y - ph / 2), (y + ph / 2) - e) <= 0:
             raise ValueError("The arrow must fit on the paper pointer")
 

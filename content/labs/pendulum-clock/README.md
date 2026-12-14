@@ -31,4 +31,5 @@ The static checks assume a fixed pivot and a centred knot. Tape grip, clay reten
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.
 - **v1.0** — Introduce *Timing a pendulum* with Czech and English instructions, printable illustrations and a 3D assembly model.

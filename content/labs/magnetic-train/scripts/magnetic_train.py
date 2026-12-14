@@ -12,7 +12,7 @@ Used by: The shared Blender studio for chapter previews and the illustrated lab 
 from math import isclose, pi
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds
 from studio import box, dimensions, light, material
 
 
@@ -28,13 +28,6 @@ def _cylinder(name, location, radius, depth, finish, bevel):
     rounds.width = bevel
     rounds.segments = 6
     return part
-
-
-def _bounds(part):
-    """Return world-space limits from the evaluated object."""
-    measured = part.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [measured.matrix_world @ Vector(vertex) for vertex in measured.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def _wagon(d, side, deck_finish, rubber, hub, tape, pole_finishes, text_finish):
@@ -112,9 +105,9 @@ def _wagon(d, side, deck_finish, rubber, hub, tape, pole_finishes, text_finish):
 def _check_fit(d, left, right, finishes):
     """Verify all pole orientations fit the same wheel and case positions."""
     for deck, wheels, _ in (left, right):
-        side_width = _bounds(deck)[1][1]
+        side_width = evaluated_box_bounds(deck)[1][1]
         for wheel in wheels:
-            _, (start, end), (bottom, _) = _bounds(wheel)
+            _, (start, end), (bottom, _) = evaluated_box_bounds(wheel)
             clearance = min(abs(start), abs(end)) - side_width
             if not isclose(bottom, 0, abs_tol=0.0001) or not isclose(clearance, d["wheel_clearance"], abs_tol=0.0001):
                 raise ValueError("Each wheel must contact the floor and clear the carriage's side")
@@ -128,9 +121,9 @@ def _check_fit(d, left, right, finishes):
                 label.data.body = pole
             inner, _ = poles["inner"]
             outer, _ = poles["outer"]
-            inner_bounds = _bounds(inner)
-            outer_bounds = _bounds(outer)
-            deck_bounds = _bounds(deck)
+            inner_bounds = evaluated_box_bounds(inner)
+            outer_bounds = evaluated_box_bounds(outer)
+            deck_bounds = evaluated_box_bounds(deck)
             end_id = 1 - wagon_id
             overhang = abs(inner_bounds[0][end_id] - deck_bounds[0][end_id])
             if not isclose(overhang, d["overhang"], abs_tol=0.0001):

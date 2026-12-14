@@ -11,13 +11,9 @@ Used by: Standalone lab proofing and chapter artwork. Relative bending effort ne
 from math import cos, isclose, radians, tau
 
 import bpy
+from geometry import box_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure finished mesh bounds in world coordinates."""
-    return [(min(axis), max(axis)) for axis in zip(*(obj.matrix_world @ Vector(v) for v in obj.bound_box))]
 
 
 def _flutes(d: dict, x: float, z: float, angle: int, kraft):
@@ -66,15 +62,15 @@ def assemble() -> None:
     for index, angles in enumerate(d["orientations"], start=-1):
         x = index * d["pitch"]
         bond = box("Bond seam", (x, 0, height + glue / 2), (side, side, glue), paste, 0)
-        _, _, seam = _bounds(bond)
+        _, _, seam = box_bounds(bond)
         for floor, contact, angle in zip((0, height + glue), seam, angles, strict=True):
             lower = box("Lower liner", (x, 0, floor + liner / 2), (side, side, liner), board, 0)
             upper = box("Upper liner", (x, 0, floor + height - liner / 2), (side, side, liner), board, 0)
             core = _flutes(d, x, floor + height / 2, angle, kraft)
             bpy.context.view_layer.update()
-            cx, cy, cz = _bounds(core)
-            lx, ly, lz = _bounds(lower)
-            ux, uy, uz = _bounds(upper)
+            cx, cy, cz = box_bounds(core)
+            lx, ly, lz = box_bounds(lower)
+            ux, uy, uz = box_bounds(upper)
             # The core touches both liners, which align with the mating board face and glue.
             pairs = zip(
                 (*cx, *cy, *lx, *ly, *cz, lz[0], uz[1]), (*ux, *uy, *ux, *uy, lz[1], uz[0], floor, floor + height)

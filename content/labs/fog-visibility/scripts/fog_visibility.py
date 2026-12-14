@@ -12,15 +12,8 @@ Used by: The shared studio for the fog activity. This scene does not calculate t
 from math import isclose
 
 import bpy
-from mathutils import Vector
+from geometry import box_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure the world-coordinate envelope of each finished piece."""
-    return [
-        (min(values), max(values)) for values in zip(*(obj.matrix_world @ Vector(vertex) for vertex in obj.bound_box))
-    ]
 
 
 def _house(x, y, d, ink, name):
@@ -121,20 +114,20 @@ def assemble() -> None:
 
     bpy.context.view_layer.update()
     for part in (*books, cards[0], board):
-        if not isclose(_bounds(part)[2][0], _bounds(table)[2][1], abs_tol=0.0001):
+        if not isclose(box_bounds(part)[2][0], box_bounds(table)[2][1], abs_tol=0.0001):
             raise ValueError("Each stand and the bottom of each panel must reach the table")
-    measured_gap = _bounds(board)[1][0] - _bounds(cards[0])[1][1]
+    measured_gap = box_bounds(board)[1][0] - box_bounds(cards[0])[1][1]
     if not isclose(measured_gap, gap, abs_tol=0.0001):
         raise ValueError(f"The inside panel faces must be {gap} cm apart, measured {measured_gap:.4f}")
     for house in houses:
-        (left, right), _, (bottom, top) = _bounds(house)
+        (left, right), _, (bottom, top) = box_bounds(house)
         if not (-window_w / 2 < left < right < window_w / 2 and border < bottom < top < height - border):
             raise ValueError("The outlines must fit inside the window in a straight-on view")
     for layer in sheets:
-        (left, right), (near, far), (bottom, top) = _bounds(layer)
+        (left, right), (near, far), (bottom, top) = box_bounds(layer)
         if not (left <= -window_w / 2 and right >= window_w / 2 and bottom < border < height - border < top):
             raise ValueError("Each layer must cover the whole window")
-        if not (thick / 2 - 0.0001 <= near < far < _bounds(board)[1][0]):
+        if not (thick / 2 - 0.0001 <= near < far < box_bounds(board)[1][0]):
             raise ValueError("The layer must stay in the window plane in front of the houses")
     print(f"Open window: {window_w} × {window_h} cm; gap {measured_gap:.2f} cm; all three {sheer} cm sheets cover it")
     light((-19, -15, 44), (0, 7, 5), 2600, 21)

@@ -13,15 +13,9 @@ Used by: The local book builder via tools/studio.py.
 from math import atan2, cos, dist, isclose, pi, sin, sqrt
 
 import bpy
+from geometry import mesh_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure the finished mesh in tabletop coordinates, including rounded edges."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    points = [mesh.matrix_world @ v.co for v in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
 
 
 def _round_part(name, x, y, z, radius, height, finish):
@@ -109,9 +103,9 @@ def assemble() -> None:
         for z, sign in ((t, 1), (2 * t, -1)):
             box("Tape", (rx, outside + sign * side * 0.35, z + 0.01), (length - 0.15, 0.7, 0.02), tape, 0.008)
         box("Tape fold", (rx, outside, 1.5 * t), (length - 0.15, 0.02, t), tape, 0.006)
-    lower, upper = map(_bounds, rails)
+    lower, upper = map(mesh_bounds, rails)
     _check("Guide width", upper[1][0] - lower[1][1], d["channel"])
-    land = _bounds(board)
+    land = mesh_bounds(board)
     # Leave space for the paper tape and flattened fastener legs under all moving parts.
     bottom = land[2][1] + 0.05
     crank = box("Crank", (origin, 0, bottom + t / 2), (*d["crank"], t), red, 0.035)
@@ -124,8 +118,8 @@ def assemble() -> None:
     span = d["rod"][0] - 2 * d["rod_inset"]
     for sign in (-1, 1):
         _punch(rod, sign * span / 2, d)
-    hub = _pin(origin, 0, 0, _bounds(crank)[2][1], d, metal, tape)
-    clearance = _bounds(rod)[2][0] - _bounds(hub)[2][1]
+    hub = _pin(origin, 0, 0, mesh_bounds(crank)[2][1], d, metal, tape)
+    clearance = mesh_bounds(rod)[2][0] - mesh_bounds(hub)[2][1]
     if clearance <= 0:
         raise ValueError("Rod catches on the fixed pin")
     sweep = dist((0, 0), d["crank"]) / 2
@@ -144,7 +138,7 @@ def assemble() -> None:
             piston.location.x = joint + tip
             rod.location.xy = ((x + joint) / 2, y / 2)
             rod.rotation_euler.z = atan2(-y, joint - x)
-            (left, right), (near, far), height = _bounds(piston)
+            (left, right), (near, far), height = mesh_bounds(piston)
             if not (lower[0][0] < left < right < lower[0][1] and lower[1][1] < near < far < upper[1][0]):
                 raise ValueError("Piston leaves its guide")
             positions.append(right - land[0][0])
@@ -167,9 +161,9 @@ def assemble() -> None:
     for px, py in ((x, y), (joint, 0)):
         spacer = box("Spacer", (px, py, bottom + 1.5 * t), (d["spacer"], d["spacer"], t), kraft, 0.012)
         _punch(spacer, 0, d)
-        _check("Spacer base", _bounds(spacer)[2][0], height[1])
-        _check("Spacer top", _bounds(spacer)[2][1], _bounds(rod)[2][0])
-        _pin(px, py, bottom, _bounds(rod)[2][1], d, metal, tape)
+        _check("Spacer base", mesh_bounds(spacer)[2][0], height[1])
+        _check("Spacer top", mesh_bounds(spacer)[2][1], mesh_bounds(rod)[2][0])
+        _pin(px, py, bottom, mesh_bounds(rod)[2][1], d, metal, tape)
 
     # The artwork sits on the original parts and travels with the right edge of the slider.
     green = material("Leaf green pencil", (0.29, 0.66, 0.10), (26, 24, 25), 0.004)

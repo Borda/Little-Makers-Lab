@@ -11,19 +11,9 @@ Used by: The shared Blender studio for the opening illustration and chapter pict
 from math import atan2, cos, degrees, hypot, isclose, radians, sin, tau
 
 import bpy
+from geometry import mesh_object
 from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
-
-
-def _mesh(name, points, faces, surface):
-    """Build a part with editable vertices and assign its surface."""
-    mesh = bpy.data.meshes.new(name)
-    mesh.from_pydata(points, [], faces)
-    mesh.update()
-    part = bpy.data.objects.new(name, mesh)
-    bpy.context.collection.objects.link(part)
-    mesh.materials.append(surface)
-    return part
 
 
 def _rod(name, points, radius, surface):
@@ -71,7 +61,7 @@ def assemble() -> None:
             (folded_depth, folded_height, "Raised paper flap", paper_fold),
         ):
             z = height + sign * rise
-            panel = _mesh(
+            panel = mesh_object(
                 name,
                 [(inside, 0, height), (tip, 0, height), (tip, -depth, z), (inside, -depth, z)],
                 [(0, 1, 2, 3)],
@@ -99,7 +89,7 @@ def assemble() -> None:
         for ring_index in range(4)
         for i in range(sides)
     ]
-    sleeve = _mesh("Roll of paper around the axle", ring, faces, sleeve_mat)
+    sleeve = mesh_object("Roll of paper around the axle", ring, faces, sleeve_mat)
     stand_start, stand_end = 2.3, 10.1
     stand = box(
         "Rotor box",
@@ -148,7 +138,7 @@ def assemble() -> None:
         x = fringe_edge + index * strand
         tip = (x + 0.07, fringe_y + 0.12 * (-1) ** index, fringe_top - d["fringe_length"])
         tips.append(tip)
-        strip = _mesh(
+        strip = mesh_object(
             "Tissue fringe",
             [
                 (x + 0.04, fringe_y, fringe_top - 0.62),

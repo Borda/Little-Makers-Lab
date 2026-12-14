@@ -16,4 +16,5 @@ The [geometry](dimensions.yaml) and [Blender setup](scripts/grease_trace.py) sho
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Fat detective* with Czech and English instructions, printable illustrations and a 3D assembly model.

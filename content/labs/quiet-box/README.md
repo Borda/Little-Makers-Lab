@@ -14,4 +14,5 @@ This adapts Science Buddies' classroom sound insulation investigation to one lin
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Sound-muffling box* with Czech and English instructions, printable illustrations and a 3D assembly model.

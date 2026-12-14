@@ -9,9 +9,8 @@ Failure: Raise an exception for a misplaced frame, obstructed opening, misaligne
 Used by: The lab builder via the shared Blender studio and dimensions stored beside the card.
 """
 
-from math import isclose
-
 import bpy
+from geometry import check_length
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -21,12 +20,6 @@ def _limits(obj, graph):
     evaluated = obj.evaluated_get(graph)
     points = [evaluated.matrix_world @ Vector(vertex) for vertex in evaluated.bound_box]
     return [(min(axis), max(axis)) for axis in zip(*points)]
-
-
-def _check(label, measured, expected):
-    """Compare measured distances with tolerance for Blender's single precision."""
-    if not isclose(measured, expected, abs_tol=0.00001):
-        raise ValueError(f"{label}: measured {measured:g} cm, expected {expected:g} cm")
 
 
 def _frame(d, kraft, parchment):
@@ -92,8 +85,8 @@ def _frame_fit(d, parts, support, graph):
     bottom, top, left, right, screen = [_limits(part, graph) for part in parts]
     opening = (left[0][1], right[0][0], bottom[2][1], top[2][0])
     x0, x1, z0, z1 = opening
-    _check("Opening width", x1 - x0, d["opening"][0])
-    _check("Opening height", z1 - z0, d["opening"][1])
+    check_length("Opening width", x1 - x0, d["opening"][0])
+    check_length("Opening height", z1 - z0, d["opening"][1])
     for measured, planned in (
         (x0 - screen[0][0], (d["screen"][0] - d["opening"][0]) / 2),
         (screen[0][1] - x1, (d["screen"][0] - d["opening"][0]) / 2),
@@ -102,10 +95,10 @@ def _frame_fit(d, parts, support, graph):
     ):
         if planned <= 0:
             raise ValueError("Baking paper needs an overlap for the tape")
-        _check("Paper overlap", measured, planned)
-    _check("Paper meets cardboard", screen[1][0], bottom[1][1])
-    _check("Cardboard meets book", bottom[1][0], support[1][1])
-    _check("Cardboard meets table", bottom[2][0], 0)
+        check_length("Paper overlap", measured, planned)
+    check_length("Paper meets cardboard", screen[1][0], bottom[1][1])
+    check_length("Cardboard meets book", bottom[1][0], support[1][1])
+    check_length("Cardboard meets table", bottom[2][0], 0)
     if support[2][1] >= z0:
         raise ValueError("The support blocks the window")
     return opening, screen[1][1]
@@ -125,9 +118,9 @@ def _trial_fit(d, picture, marks, support, opening, screen_back):
         bpy.context.view_layer.update()
         card = _limits(picture, graph)
         book = _limits(support, graph)
-        _check("Gap behind paper", card[1][0] - screen_back, gap)
-        _check("Picture meets book", card[1][1], book[1][0])
-        _check("Picture meets table", card[2][0], 0)
+        check_length("Gap behind paper", card[1][0] - screen_back, gap)
+        check_length("Picture meets book", card[1][1], book[1][0])
+        check_length("Picture meets table", card[2][0], 0)
         for mark in marks:
             x, _, z = _limits(mark, graph)
             if x[0] <= x0 or x[1] >= x1 or z[0] <= z0 or z[1] >= z1:

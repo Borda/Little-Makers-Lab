@@ -13,7 +13,7 @@ Used by: Standalone, chapter and book builds through the shared studio.
 from math import cos, isclose, pi, sin
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds
 from studio import box, dimensions, light, material
 
 
@@ -41,13 +41,6 @@ def _lathe(name, profile, finish, *, caps=False):
     return part
 
 
-def _bounds(obj):
-    """Measure finished mesh bounds in the studio coordinate system."""
-    evaluated = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [evaluated.matrix_world @ Vector(vertex) for vertex in evaluated.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners, strict=True)]
-
-
 def assemble() -> None:
     """Check the bowl, coin and all three water levels before saving the full trial."""
     d = dimensions()
@@ -70,8 +63,8 @@ def assemble() -> None:
     for side in (-1, 1):
         box("Tray long lip", (0, side * (h - lip) / 2, dry_base + lip / 2), (w, lip, lip), tray_mat, 0.09)
         box("Tray short lip", (side * (w - lip) / 2, 0, dry_base + lip / 2), (lip, h - 2 * lip, lip), tray_mat, 0.09)
-    (a, b), (c, e), (base, top) = _bounds(bowl)
-    (left, right), (near, far), (_, tray_top) = _bounds(tray)
+    (a, b), (c, e), (base, top) = evaluated_box_bounds(bowl)
+    (left, right), (near, far), (_, tray_top) = evaluated_box_bounds(tray)
     if not (left + lip < a < b < right - lip and near + lip < c < e < far - lip):
         raise ValueError("The tray needs room around the rim of the bowl")
     if not isclose(base, tray_top, abs_tol=1e-5):
@@ -82,7 +75,7 @@ def assemble() -> None:
     cr = d["coin_diameter"] / 2
     coin_top = floor + coin_t
     coin = _lathe("Coin", [(cr, floor), (cr, coin_top - 0.025), (cr - 0.07, coin_top)], copper, caps=True)
-    (coin_left, coin_right), _, (contact, _) = _bounds(coin)
+    (coin_left, coin_right), _, (contact, _) = evaluated_box_bounds(coin)
     if not (isclose(contact, floor, abs_tol=1e-5) and coin_left == -coin_right and coin_right < foot_radius):
         raise ValueError("The coin must be centred and flat on the bowl floor")
     dry, low, high = d["water_depths"]
@@ -101,7 +94,7 @@ def assemble() -> None:
         water = _lathe(
             "Water", [(foot_radius - 0.006, floor + 0.004), (fill_radius - 0.006, floor + level)], water_mat, caps=True
         )
-        (_, x), _, (_, surface) = _bounds(water)
+        (_, x), _, (_, surface) = evaluated_box_bounds(water)
         if not (
             coin_right < x < fill_radius and coin_top < surface < top and isclose(surface - floor, level, abs_tol=1e-5)
         ):

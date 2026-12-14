@@ -36,4 +36,5 @@ The six-page Czech guide was proofed in both editions. The PDF cutting sheet ret
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Piston and crank* with Czech and English instructions, printable illustrations and a 3D assembly model.

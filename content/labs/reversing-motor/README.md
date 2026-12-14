@@ -20,4 +20,5 @@ The [Blender assembly](scripts/reversing_motor.py) uses the [dimensions in centi
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for printed circuit lines.
 - **v1.0** — Introduce *Reversing a motor* with Czech and English instructions, printable illustrations and a 3D assembly model.

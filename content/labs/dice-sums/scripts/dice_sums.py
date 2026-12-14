@@ -12,6 +12,7 @@ from itertools import product
 from math import isclose, radians
 
 import bpy
+from geometry import mesh_bounds
 from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
@@ -24,13 +25,6 @@ _PIPS = (
     (*product((-1, 1), repeat=2), (0, 0)),
     tuple(product((-1, 1), (-1, 0, 1))),
 )
-
-
-def _bounds(obj):
-    """Measure world bounds from the rounded mesh and its evaluated transform."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [mesh.matrix_world @ vertex.co for vertex in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def _die(centre, edge, top, finish, pip_finish, turn):
@@ -70,7 +64,7 @@ def _record(d, paper, ink):
     x = 10
     thickness = d["paper_thickness"]
     record = box("Record sheet", (x, 0, thickness / 2), (d["record_width"], d["record_depth"], thickness), paper, 0.01)
-    (left, right), (front, back), (_, top) = _bounds(record)
+    (left, right), (front, back), (_, top) = mesh_bounds(record)
     for index, count in enumerate([0, 1, 2, 3, 4, 6, 5, 5, 4, 3, 3], 2):
         y = 5.7 - 1.12 * (index - 2)
         bpy.ops.object.text_add(location=(left + 1.0, y, thickness + 0.002))
@@ -83,7 +77,7 @@ def _record(d, paper, ink):
         label.data.materials.append(ink)
         for mark in range(count):
             tally = box("Tally mark", (left + 2.45 + 0.65 * mark, y, thickness + 0.004), (0.055, 0.69, 0.008), ink, 0)
-            (x0, x1), (y0, y1), (base, _) = _bounds(tally)
+            (x0, x1), (y0, y1), (base, _) = mesh_bounds(tally)
             if not (left < x0 < x1 < right and front < y0 < y1 < back and isclose(base, top, abs_tol=0.00001)):
                 raise ValueError("A tally mark extends off the sheet")
     return left
@@ -109,7 +103,7 @@ def assemble() -> None:
     for side in (-1, 1):
         box("Side rim", (centre_x + side * (width - wall) / 2, 0, z), (wall, depth, rim), copper, 0.06)
         box("End rim", (centre_x, side * (depth - wall) / 2, z), (width - 2 * wall, wall, rim), copper, 0.06)
-    ((x0, x1), (y0, y1), (_, top)) = _bounds(bottom)
+    ((x0, x1), (y0, y1), (_, top)) = mesh_bounds(bottom)
     if _record(d, paper, ink) <= x1:
         raise ValueError("The record sheet must sit clear of the tray")
 
@@ -121,14 +115,14 @@ def assemble() -> None:
             )
         ]
         for die in pair:
-            (lo, hi), (front, back), (base, high) = _bounds(die[0])
+            (lo, hi), (front, back), (base, high) = mesh_bounds(die[0])
             if not (x0 + wall < lo < hi < x1 - wall and y0 + wall < front < back < y1 - wall):
                 raise ValueError("Die overlaps the tray rim")
             if not isclose(base, top, abs_tol=0.00001) or not isclose(high - base, edge, abs_tol=0.00001):
                 raise ValueError("Die has the wrong height or is not resting on the tray")
             if len(die) != 22:
                 raise ValueError("A standard die needs a total of 21 pips")
-        clearance = _bounds(pair[1][0])[0][0] - _bounds(pair[0][0])[0][1]
+        clearance = mesh_bounds(pair[1][0])[0][0] - mesh_bounds(pair[0][0])[0][1]
         if clearance <= 0:
             raise ValueError("The dice must be separated to show both top faces")
         print(f"Dice fit verified: faces {faces}, sum {sum(faces)}, {edge:g} cm high, {clearance:.2f} cm apart")

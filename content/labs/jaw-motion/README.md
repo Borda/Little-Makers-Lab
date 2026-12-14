@@ -25,4 +25,5 @@ The resting, slightly open and forward schematic outlines all fit the sheet. The
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Jaw in motion* with Czech and English instructions, printable illustrations and a 3D assembly model.

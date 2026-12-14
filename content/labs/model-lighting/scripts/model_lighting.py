@@ -10,20 +10,12 @@ Used by: The studio for the illustrated lab image and chapter artwork.
 """
 
 from itertools import pairwise
-from math import atan2, isclose, pi
+from math import isclose, pi
 
 import bpy
+from geometry import plan_stroke
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _stroke(name, start, end, z, ink, width=0.11):
-    """Paint a straight path between the given plan coordinates."""
-    a, b = Vector(start), Vector(end)
-    centre = (a + b) / 2
-    mark = box(name, (*centre, z), ((b - a).length, width, 0.012), ink, 0)
-    mark.rotation_euler.z = atan2(b.y - a.y, b.x - a.x)
-    return mark
 
 
 def _bounds(obj):
@@ -45,7 +37,7 @@ def _lamp(d, y, z, ink, paper):
         bpy.context.object.data.materials.append(finish)
     half = radius / 2
     for side in (-1, 1):
-        _stroke("Lamp cross", (x - half, y - half * side), (x + half, y + half * side), z + 0.047, ink)
+        plan_stroke("Lamp cross", (x - half, y - half * side), (x + half, y + half * side), z + 0.047, ink)
 
 
 def assemble() -> None:
@@ -76,9 +68,9 @@ def assemble() -> None:
         box("Room colour", (0, y * 0.87, board_top + 0.008), (14.4, 4.12, 0.016), wash, 0)
     outline = [(-7.2, -4.15), (-7.2, 4.15), (-3.9, 5), (3.9, 5), (7.2, 4.15), (7.2, -4.15), (-7.2, -4.15)]
     for start, end in pairwise(outline):
-        _stroke("House outline", start, end, z, roof, 0.16)
-    _stroke("Roof base", (-7.2, 4.15), (7.2, 4.15), z, roof, 0.16)
-    _stroke("Room divider", (-7.2, 0), (7.2, 0), z, roof, 0.14)
+        plan_stroke("House outline", start, end, z, roof, 0.16)
+    plan_stroke("Roof base", (-7.2, 4.15), (7.2, 4.15), z, roof, 0.16)
+    plan_stroke("Room divider", (-7.2, 0), (7.2, 0), z, roof, 0.14)
 
     # Room marks sit clear of the pencil paths and match the printed house.
     stove = [(4.35, 1.05), (6.55, 1.05), (6.55, 1.9), (4.35, 1.9), (4.35, 1.05)]
@@ -94,31 +86,31 @@ def assemble() -> None:
     ]
     for outline, name in [(stove, "Kitchen stove"), (bed_mark, "Bedroom bed")]:
         for start, end in pairwise(outline):
-            _stroke(name, start, end, z, roof, 0.095)
-    _stroke("Oven door", (4.63, 1.37), (5.55, 1.37), z, roof, 0.12)
-    _stroke("Oven knob", (5.91, 1.37), (6.30, 1.37), z, roof, 0.12)
-    _stroke("Bed foot", (6.55, -3.72), (6.55, -3.97), z, roof, 0.11)
-    _stroke("Bed head foot", (4.39, -3.72), (4.39, -3.97), z, roof, 0.11)
+            plan_stroke(name, start, end, z, roof, 0.095)
+    plan_stroke("Oven door", (4.63, 1.37), (5.55, 1.37), z, roof, 0.12)
+    plan_stroke("Oven knob", (5.91, 1.37), (6.30, 1.37), z, roof, 0.12)
+    plan_stroke("Bed foot", (6.55, -3.72), (6.55, -3.97), z, roof, 0.11)
+    plan_stroke("Bed head foot", (4.39, -3.72), (4.39, -3.97), z, roof, 0.11)
 
     source_y = -4.78
-    _stroke("Common return rail", (rail, source_y), (rail, kitchen), z, ink)
-    _stroke("Common supply rail", (-rail, source_y), (-rail, kitchen), z, ink)
-    _stroke("Battery positive lead", (-rail, source_y), (-0.38, source_y), z, ink)
-    _stroke("Battery negative lead", (0.38, source_y), (rail, source_y), z, ink)
-    _stroke("Long battery bar", (-0.38, source_y - 0.39), (-0.38, source_y + 0.39), z, ink)
-    _stroke("Short battery bar", (0.38, source_y - 0.23), (0.38, source_y + 0.23), z, ink)
-    _stroke("Positive dash", (-1.11, source_y + 0.33), (-0.67, source_y + 0.33), z, ink)
-    _stroke("Positive cross", (-0.89, source_y + 0.11), (-0.89, source_y + 0.55), z, ink)
-    _stroke("Negative dash", (0.67, source_y + 0.33), (1.11, source_y + 0.33), z, ink)
+    plan_stroke("Common return rail", (rail, source_y), (rail, kitchen), z, ink)
+    plan_stroke("Common supply rail", (-rail, source_y), (-rail, kitchen), z, ink)
+    plan_stroke("Battery positive lead", (-rail, source_y), (-0.38, source_y), z, ink)
+    plan_stroke("Battery negative lead", (0.38, source_y), (rail, source_y), z, ink)
+    plan_stroke("Long battery bar", (-0.38, source_y - 0.39), (-0.38, source_y + 0.39), z, ink)
+    plan_stroke("Short battery bar", (0.38, source_y - 0.23), (0.38, source_y + 0.23), z, ink)
+    plan_stroke("Positive dash", (-1.11, source_y + 0.33), (-0.67, source_y + 0.33), z, ink)
+    plan_stroke("Positive cross", (-0.89, source_y + 0.11), (-0.89, source_y + 0.55), z, ink)
+    plan_stroke("Negative dash", (0.67, source_y + 0.33), (1.11, source_y + 0.33), z, ink)
 
     switches = []
     for y in (kitchen, bed):
         _lamp(d, y, z, ink, paper)
-        _stroke("From battery to lamp", (-rail, y), (bulb - radius, y), z, ink)
-        before = _stroke("From lamp to switch", (bulb + radius, y), (a, y), z, ink)
-        after = _stroke("From switch to return rail", (b, y), (rail, y), z, ink)
+        plan_stroke("From battery to lamp", (-rail, y), (bulb - radius, y), z, ink)
+        before = plan_stroke("From lamp to switch", (bulb + radius, y), (a, y), z, ink)
+        after = plan_stroke("From switch to return rail", (b, y), (rail, y), z, ink)
         tile = box("Switch card", (x, y, board_top + tile_height / 2), (size, size, tile_height), amber, 0.017)
-        mark = _stroke("Switch line", (a, y), (b, y), board_top + tile_height + 0.007, ink)
+        mark = plan_stroke("Switch line", (a, y), (b, y), board_top + tile_height + 0.007, ink)
         switches.append((tile, mark, before, after))
 
     for trial, rotations in [("A", (0, 0)), ("B", (pi / 2, 0)), ("C", (0, pi / 2))]:

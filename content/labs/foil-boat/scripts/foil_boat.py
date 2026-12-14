@@ -13,6 +13,7 @@ from math import isclose
 
 import bpy
 from basin import molded_basin, rounded_perimeter
+from geometry import mesh_bounds
 from liquids import liquid
 from mathutils import Vector
 from studio import box, dimensions, light, material
@@ -29,16 +30,9 @@ def _surface(name, vertices, faces, finish):
     return part
 
 
-def _bounds(part):
-    """Measure world extents of the finished mesh, including rounded edges."""
-    obj = part.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    points = [obj.matrix_world @ vertex.co for vertex in obj.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
-
-
 def _check_fit(d, sheet, hull, cube, floor, water):
     """Check that the measured base matches the folded sheet and supports a centred block."""
-    boat, load, pool = map(_bounds, (hull, cube, water))
+    boat, load, pool = map(mesh_bounds, (hull, cube, water))
     bottom, top = boat[2]
     level = pool[2][1]
     clearance = bottom - floor

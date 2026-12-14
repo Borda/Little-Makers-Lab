@@ -11,23 +11,16 @@ Used by: The model and illustrated lab builds in tools/build.py through tools/st
 
 from math import isclose, pi
 
-import bpy
+from geometry import mesh_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(part):
-    """Measure the bevelled mesh in world coordinates."""
-    mesh = part.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    points = [mesh.matrix_world @ vertex.co for vertex in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
 
 
 def _check_fit(d, table, body, lid, sponge=None):
     """Keep the tap over the same spot and the sensing finger clear of the support."""
-    base = _bounds(body)
-    cover = _bounds(lid)
-    desk = _bounds(table)
-    support = _bounds(sponge) if sponge else desk
+    base = mesh_bounds(body)
+    cover = mesh_bounds(lid)
+    desk = mesh_bounds(table)
+    support = mesh_bounds(sponge) if sponge else desk
     height = d["sponge_height"] if sponge else 0
     if sponge and not isclose(support[2][0], desk[2][1], abs_tol=1e-5):
         raise ValueError("The sponge must rest on the table")

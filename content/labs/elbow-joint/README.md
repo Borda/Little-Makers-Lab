@@ -27,4 +27,5 @@ The model checked the aligned holes through a 0.152 cm stack. The ideal circular
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Elbow joint* with Czech and English instructions, printable illustrations and a 3D assembly model.

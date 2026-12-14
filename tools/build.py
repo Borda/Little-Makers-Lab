@@ -152,7 +152,7 @@ def render_fingerprint(source: Path) -> str:
     scripts = sorted((source / "scripts").glob("*.py"))
     inputs = [source / "dimensions.yaml", ROOT / "tools/studio.py", *scripts]
     code = "\n".join(script.read_text(encoding="utf-8") for script in scripts)
-    for module in ("playroom", "basin", "liquids", "garden"):
+    for module in ("playroom", "basin", "liquids", "garden", "geometry"):
         if f"from {module} import " in code:
             inputs.append(ROOT / f"tools/{module}.py")
     if "craft" in meta:

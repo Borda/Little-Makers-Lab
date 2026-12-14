@@ -12,6 +12,7 @@ Used by: The rubber-band-guitar model and render workflow. The scene does not ca
 from math import isclose
 
 import bpy
+from geometry import evaluated_box_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -47,18 +48,11 @@ def _loop(name, centre, width, thickness, left, right, bottom, top, rubber):
     return band
 
 
-def _bounds(obj):
-    """Read world-space extents of the evaluated geometry."""
-    measured = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    points = [measured.matrix_world @ Vector(vertex) for vertex in measured.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
-
-
 def _verify(band, width, ends, floor, opening, thickness):
     """Check both rim contacts and the uninterrupted top span between them."""
     left, right = ends
     y0, y1 = opening
-    (start, end), (near, far), (bottom, top) = _bounds(band)
+    (start, end), (near, far), (bottom, top) = evaluated_box_bounds(band)
     height = left[2][1]
     if not y0 < near < far < y1:
         raise ValueError(f"{band.name} meets a long wall")
@@ -109,14 +103,14 @@ def assemble() -> None:
     ]
     if 2 * d["relaxed_flat_length"] >= 2 * (length + height):
         raise ValueError("The example loops must be shorter than the wrap path")
-    ends = tuple(map(_bounds, walls))
-    opening = (_bounds(sides[0])[1][1], _bounds(sides[1])[1][0])
+    ends = tuple(map(evaluated_box_bounds, walls))
+    opening = (evaluated_box_bounds(sides[0])[1][1], evaluated_box_bounds(sides[1])[1][0])
     last_edge = opening[0]
     colours = [(0.025, 0.25, 0.69), (0.019, 0.44, 0.26), (0.94, 0.22, 0.065)]
     for label, centre, band_width, colour in zip("ABC", d["band_centres"], d["band_widths"], colours, strict=True):
         rubber = material(f"Matte rubber {label}", colour, (5, 5, 5), 0.004)
         band = _loop(f"Band {label}", centre, band_width, thickness, -length / 2, length / 2, 0, height, rubber)
-        near, far = _verify(band, band_width, ends, _bounds(floor), opening, thickness)
+        near, far = _verify(band, band_width, ends, evaluated_box_bounds(floor), opening, thickness)
         if near <= last_edge:
             raise ValueError("The playing bands must have space between them")
         last_edge = far

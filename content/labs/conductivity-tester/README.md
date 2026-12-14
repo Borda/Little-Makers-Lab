@@ -19,4 +19,5 @@ The [assembly](scripts/conductivity_tester.py) uses the [dimensions](dimensions.
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for rounded electrical contacts, insulated leads and single-axis mesh measurements.
 - **v1.0** — Introduce *Conductivity tester* with Czech and English instructions, printable illustrations and a 3D assembly model.

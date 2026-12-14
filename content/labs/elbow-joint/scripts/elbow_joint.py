@@ -10,17 +10,12 @@ Failure: Raise ValueError for missing holes, a poor fit or a trace outside the s
 Used by: The shared studio for the illustrated lab and chapter openings.
 """
 
-from math import cos, isclose, pi, radians, sin
+from math import cos, pi, radians, sin
 
 import bpy
+from geometry import check_length
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _check(label, measured, expected):
-    """Allow for single-precision coordinates after cutting and rotating card."""
-    if not isclose(measured, expected, abs_tol=0.00001):
-        raise ValueError(f"{label}: measured {measured:g} cm, expected {expected:g} cm")
 
 
 def _punch(part, x, radius):
@@ -47,11 +42,11 @@ def _hole(points, near, radius, bottom, top):
     if len(rim) < 128:
         raise ValueError("Both circular rims must survive the cut")
     centre = sum((p.xy for p in rim), Vector((0, 0))) / len(rim)
-    _check("Hole position", (centre - near).length, 0)
-    _check("Lower face", min(p.z for p in rim), bottom)
-    _check("Upper face", max(p.z for p in rim), top)
+    check_length("Hole position", (centre - near).length, 0)
+    check_length("Lower face", min(p.z for p in rim), bottom)
+    check_length("Upper face", max(p.z for p in rim), top)
     for p in rim:
-        _check("Hole radius", (p.xy - centre).length, radius)
+        check_length("Hole radius", (p.xy - centre).length, radius)
     return centre
 
 
@@ -67,15 +62,15 @@ def _fastener(d, stack):
     shaft = bpy.context.object
     shaft.data.materials.append(brass)
     points = _vertices(shaft)
-    _check("Shank reaches underside", min(p.z for p in points), 0)
-    _check("Shank reaches top", max(p.z for p in points), stack)
-    _check("Shank clearance", hole - max(p.xy.length for p in points), hole - stem)
+    check_length("Shank reaches underside", min(p.z for p in points), 0)
+    check_length("Shank reaches top", max(p.z for p in points), stack)
+    check_length("Shank clearance", hole - max(p.xy.length for p in points), hole - stem)
     bpy.ops.mesh.primitive_uv_sphere_add(segments=64, ring_count=32, radius=head, location=(0, 0, stack + 0.09))
     cap = bpy.context.object
     cap.scale.z = 0.09 / head
     cap.data.materials.append(brass)
     bpy.ops.object.shade_smooth()
-    _check("Head contact", min(p.z for p in _vertices(cap)), stack)
+    check_length("Head contact", min(p.z for p in _vertices(cap)), stack)
     tape = material("Masking tape", (1, 0.7, 0.05), (20, 20, 20), 0.003)
     cover = box("Tape under sheet", (0, 0, -0.035), (d["tape_length"], 1.5, 0.01), tape, 0)
     for side in (-1, 1):
@@ -83,7 +78,7 @@ def _fastener(d, stack):
         reach = max(side * p.x for p in _vertices(tab))
         if reach >= max(side * p.x for p in _vertices(cover)):
             raise ValueError("A pin end extends beyond its protective tape")
-        _check("Pin length", reach + stack, d["pin_length"])
+        check_length("Pin length", reach + stack, d["pin_length"])
     print(
         f"Pin: stack {stack:g} cm, radial gap {hole - stem:g} cm, tape beyond tabs {d['tape_length'] / 2 - length:g} cm"
     )
@@ -135,8 +130,8 @@ def assemble() -> None:
     pivot = _hole(edges, Vector((0, 0)), radius, 0, sheet)
     upper = _vertices(arm)
     _hole(upper, pivot, radius, sheet, sheet + card)
-    _check("Upper arm inset", max(p.x for p in upper), inset)
-    _check("Upper arm length", max(p.x for p in upper) - min(p.x for p in upper), length)
+    check_length("Upper arm inset", max(p.x for p in upper), inset)
+    check_length("Upper arm length", max(p.x for p in upper) - min(p.x for p in upper), length)
     _fastener(d, sheet + 2 * card)
     right, diagonal, up = d["angles_deg"]
     for angle in (right, up, diagonal):
@@ -148,8 +143,8 @@ def assemble() -> None:
         elbow = _hole(points, pivot, radius, sheet + card, sheet + 2 * card)
         wrist = _hole(points, reach * direction, radius, sheet + card, sheet + 2 * card)
         distance = (wrist - elbow).length
-        _check("Elbow to wrist", distance, reach)
-        _check("Wrist inset", max(p.xy.dot(direction) for p in points) - distance, inset)
+        check_length("Elbow to wrist", distance, reach)
+        check_length("Wrist inset", max(p.xy.dot(direction) for p in points) - distance, inset)
         for axis in (0, 1):
             if max(abs(p[axis]) for p in points + upper) > max(p[axis] for p in edges):
                 raise ValueError("Keep both strips on the sheet")

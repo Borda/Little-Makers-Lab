@@ -17,4 +17,5 @@ The [geometry](dimensions.yaml) uses tiles 5 cm tall, 2.5 cm wide and 0.8 cm thi
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Chain reaction machine* with Czech and English instructions, printable illustrations and a 3D assembly model.

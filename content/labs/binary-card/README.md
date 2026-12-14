@@ -25,5 +25,6 @@ The [model](scripts/binary_card.py) verifies the 24 × 8 cm board and the fit of
 
 ## 📝 Changelog
 
+- **v1.1** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Binary counting card* with Czech and English instructions, printable illustrations and a 3D assembly model.

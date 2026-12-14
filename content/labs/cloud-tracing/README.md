@@ -19,4 +19,5 @@ The [Blender model](scripts/cloud_tracing.py) uses [centimetres](dimensions.yaml
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Cloud tracker* with Czech and English instructions, printable illustrations and a 3D assembly model.

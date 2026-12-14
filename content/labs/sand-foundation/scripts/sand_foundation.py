@@ -11,14 +11,9 @@ Used by: The sand foundation card's local model, preview and opening render.
 from math import cos, isclose, sin, tau
 
 import bpy
+from geometry import box_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure world bounds from the built mesh."""
-    points = [obj.matrix_world @ Vector(vertex) for vertex in obj.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
 
 
 def _pot(base, height, radius, lid_height):
@@ -74,17 +69,17 @@ def assemble() -> None:
         box("Tray end", (side * (length / 2 + 0.15), 0, depth / 2), (0.3, width + 0.6, depth), enamel, 0.09)
         box("Tray side", (0, side * (width / 2 + 0.15), depth / 2), (length, 0.3, depth), enamel, 0.09)
     fill = box("Loose level sand", (0, 0, sand_depth / 2), (length, width, sand_depth), sand, 0)
-    sand_x, sand_y, sand_z = _bounds(fill)
-    if not isclose(sand_z[0], _bounds(floor)[2][1], abs_tol=0.00001):
+    sand_x, sand_y, sand_z = box_bounds(fill)
+    if not isclose(sand_z[0], box_bounds(floor)[2][1], abs_tol=0.00001):
         raise ValueError("The sand must touch the tray floor")
 
     pot = _pot(sand_depth + plate_depth, d["pot_height"], d["pot_radius"], d["lid_height"])
-    pot_x, pot_y, pot_z = _bounds(pot)
+    pot_x, pot_y, pot_z = box_bounds(pot)
     for size in widths:
         plate = box(
             "Square card foundation", (0, 0, sand_depth + plate_depth / 2), (size, size, plate_depth), card, 0.02
         )
-        plate_x, plate_y, plate_z = _bounds(plate)
+        plate_x, plate_y, plate_z = box_bounds(plate)
         if not (sand_x[0] < plate_x[0] < plate_x[1] < sand_x[1] and sand_y[0] < plate_y[0] < plate_y[1] < sand_y[1]):
             raise ValueError("The plate must stand entirely on the sand")
         for plate_axis, pot_axis in ((plate_x, pot_x), (plate_y, pot_y)):

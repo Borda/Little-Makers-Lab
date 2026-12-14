@@ -11,17 +11,12 @@ Used by: The shared studio for the illustrated standalone lab and chapter openin
 """
 
 from itertools import pairwise
-from math import cos, isclose, pi, sin
+from math import cos, pi, sin
 
 import bpy
+from geometry import check_length
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _check(label, measured, expected):
-    """Allow for Blender's single-precision mesh coordinates in centimetres."""
-    if not isclose(measured, expected, abs_tol=0.00001):
-        raise ValueError(f"{label}: measured {measured:g} cm, expected {expected:g} cm")
 
 
 def _piece(name, start, thickness, width, centre, radius, finish):
@@ -60,16 +55,16 @@ def _piece(name, start, thickness, width, centre, radius, finish):
 def _measure_piece(part, start, width, thickness, centre, radius):
     """Check that the slab abuts its neighbour and clears the cord throughout."""
     points = [vertex.co for vertex in part.data.vertices]
-    _check("Start of layer", min(p.x for p in points), start)
+    check_length("Start of layer", min(p.x for p in points), start)
     end = max(p.x for p in points)
-    _check("Thickness", end - start, thickness)
-    _check("Square width", max(p.y for p in points) - min(p.y for p in points), width)
-    _check("Square height", max(p.z for p in points) - min(p.z for p in points), width)
-    _check("Centre of square", (max(p.z for p in points) + min(p.z for p in points)) / 2, centre)
+    check_length("Thickness", end - start, thickness)
+    check_length("Square width", max(p.y for p in points) - min(p.y for p in points), width)
+    check_length("Square height", max(p.z for p in points) - min(p.z for p in points), width)
+    check_length("Centre of square", (max(p.z for p in points) + min(p.z for p in points)) / 2, centre)
     # Inner-wall faces are planar chords, so their centres lie closer to the axis than the rim vertices do.
     inside = [face for face in part.data.polygons if abs(face.normal.x) < 0.00001]
     clearance = min(Vector((face.center.y, face.center.z - centre)).length for face in inside)
-    _check("Minimum bore clearance from axis", clearance, radius * cos(pi / 32))
+    check_length("Minimum bore clearance from axis", clearance, radius * cos(pi / 32))
     return end
 
 
@@ -90,7 +85,7 @@ def _cord(length, stack, height, radius):
             points[:0] = [tail, foot, shoulder]
         else:
             points.extend((shoulder, foot, tail))
-    _check("Cord length", sum((b - a).length for a, b in pairwise(points)), length)
+    check_length("Cord length", sum((b - a).length for a, b in pairwise(points)), length)
     curve = bpy.data.curves.new("Cotton cord", "CURVE")
     curve.dimensions = "3D"
     curve.bevel_depth = radius
@@ -134,7 +129,7 @@ def assemble() -> None:
                 part = _piece(name, start, thickness, width, height, hole, finish)
                 parts.append(part)
                 start = _measure_piece(part, start, width, thickness, height, hole)
-        _check("Stack length", start + length / 2, length)
+        check_length("Stack length", start + length / 2, length)
         gap = hole * cos(pi / 32) - radius
         print(f"Spine: {len(inserts)} inserts, stack {length:.2f} cm, minimum radial cord clearance {gap:.3f} cm")
         if inserts != variants[-1]:

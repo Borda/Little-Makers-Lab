@@ -10,17 +10,12 @@ Failure: Raise ValueError on an invalid fit before the studio saves the scene.
 Used by: The shared Blender studio for this lab's preview and illustrated opening.
 """
 
-from math import hypot, isclose, sqrt
+from math import hypot, sqrt
 
 import bpy
+from geometry import check_length
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _check(label, measured, expected):
-    """Allow for single-precision mesh coordinates in centimetres."""
-    if not isclose(measured, expected, abs_tol=0.00001):
-        raise ValueError(f"{label}: measured {measured:g} cm, expected {expected:g} cm")
 
 
 def _corners(part):
@@ -52,9 +47,9 @@ def _tie(d, ends, layer, tape):
             size = [edge, edge, tail]
             size[axis] = thickness
             tab = _corners(box("Tape folded outside", centre, size, tape, 0))
-            _check("Wall contact", min(sign * v[axis] for v in tab), abs(corner[axis]))
-            _check("Rim contact", max(v.z for v in tab), high)
-            _check("Tape tail", high - min(v.z for v in tab), tail)
+            check_length("Wall contact", min(sign * v[axis] for v in tab), abs(corner[axis]))
+            check_length("Rim contact", max(v.z for v in tab), high)
+            check_length("Tape tail", high - min(v.z for v in tab), tail)
 
     mesh = bpy.data.meshes.new("Diagonal")
     mesh.from_pydata(top, [], [tuple(range(6))])
@@ -67,10 +62,10 @@ def _tie(d, ends, layer, tape):
     solid.offset = 1
     finished = tie.evaluated_get(bpy.context.evaluated_depsgraph_get())
     vertices = [v.co for v in finished.data.vertices]
-    _check("Tie underside", min(v.z for v in vertices), d["height"] + layer * thickness)
+    check_length("Tie underside", min(v.z for v in vertices), d["height"] + layer * thickness)
     for end in ends:
-        _check("Corner alignment", min((v.xy - end.xy).length for v in vertices), 0)
-    _check("Tie span", max((a.xy - b.xy).length for a in vertices for b in vertices), span)
+        check_length("Corner alignment", min((v.xy - end.xy).length for v in vertices), 0)
+    check_length("Tie span", max((a.xy - b.xy).length for a in vertices for b in vertices), span)
     print(f"{layer + 1} tie(s): span {span:.3f} cm, grip {tail:.3f} cm per end")
 
 
@@ -90,12 +85,12 @@ def assemble() -> None:
         end = box("Side", (offset, 0, height / 2), (card, side - 2 * card, height), board, 0.008)
         outer = sorted((v for v in _corners(wall) if v.z > 0 and sign * v.y > radius - card / 2), key=lambda v: v.x)
         left, right = outer
-        _check("Side length", (left - right).length, side)
-        _check("Side meets fold", max(v.y for v in _corners(end)), radius - card)
-        _check("Rim height", left.z, height)
+        check_length("Side length", (left - right).length, side)
+        check_length("Side meets fold", max(v.y for v in _corners(end)), radius - card)
+        check_length("Rim height", left.z, height)
         corners.extend(outer)
     front_left, front_right, back_left, back_right = corners
-    _check("Square depth", (front_left - back_left).length, side)
+    check_length("Square depth", (front_left - back_left).length, side)
     # The short tape wraps the rear left joint below the diagonal tabs.
     half = height / 2
     seam = d["tape_width"] / 2

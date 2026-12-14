@@ -13,7 +13,7 @@ Used by: The shared Blender studio for geometry verification and lab opening ima
 from math import cos, isclose, pi, sin
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds
 from studio import box, dimensions, light, material
 
 
@@ -26,20 +26,13 @@ def _mark(name, origin, points, ink):
     figure.data.materials.append(ink)
 
 
-def _bounds(part):
-    """Read the world-space bounds of an evaluated mesh."""
-    evaluated = part.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [evaluated.matrix_world @ Vector(vertex) for vertex in evaluated.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
-
-
 def _check_routes(robot, paper, lines, cards, cell):
     """Check legal placements and a unique one-card repair."""
-    token = _bounds(robot)
-    sheet = _bounds(paper)
+    token = evaluated_box_bounds(robot)
+    sheet = evaluated_box_bounds(paper)
     if not isclose(token[2][0], sheet[2][1], abs_tol=1e-5):
         raise ValueError("The token must rest on the paper")
-    card_boxes = [_bounds(card) for card in cards]
+    card_boxes = [evaluated_box_bounds(card) for card in cards]
     for index, card_bounds in enumerate(card_boxes):
         if card_bounds[0][0] <= sheet[0][1] or not isclose(card_bounds[2][0], 0, abs_tol=1e-5):
             raise ValueError("Command cards must sit beside the paper on the table")
@@ -47,7 +40,7 @@ def _check_routes(robot, paper, lines, cards, cell):
             if all(a[0] < b[1] and b[0] < a[1] for a, b in zip(card_bounds[:2], other_bounds[:2])):
                 raise ValueError("Command cards overlap")
 
-    edges = [[_bounds(line)[axis] for line in group] for axis, group in enumerate(lines)]
+    edges = [[evaluated_box_bounds(line)[axis] for line in group] for axis, group in enumerate(lines)]
     for axis, marks in enumerate(edges):
         if marks[0][0] < sheet[axis][0] or marks[-1][1] > sheet[axis][1]:
             raise ValueError("The grid must fit on the paper")

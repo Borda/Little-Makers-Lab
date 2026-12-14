@@ -11,17 +11,8 @@ Used by: The shared Blender studio and the local builds for the sky wheel lab.
 
 from math import hypot, isclose
 
-import bpy
+from geometry import flat_disc
 from studio import box, dimensions, light, material
-
-
-def _disc(name: str, position: tuple, radius: float, thickness: float, surface: bpy.types.Material) -> bpy.types.Object:
-    """Place one paper disc or ink dot with a flat face."""
-    bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=radius, depth=thickness, location=position)
-    disc = bpy.context.object
-    disc.name = name
-    disc.data.materials.append(surface)
-    return disc
 
 
 def assemble() -> None:
@@ -32,8 +23,8 @@ def assemble() -> None:
     orange = material("Warm horizon card", (0.76, 0.30, 0.09), (14, 13, 28), 0.009)
     table = material("Slate blue tabletop", (0.20, 0.29, 0.38), (5, 5, 8), 0.012)
     thickness = d["paper_thickness"]
-    wheel = _disc("Sky wheel", (0, 0, thickness / 2), d["wheel_radius"], thickness, blue)
-    centre = _disc("Pivot mark", (0, 0, thickness + 0.006), 0.21, 0.012, white)
+    wheel = flat_disc("Sky wheel", (0, 0, thickness / 2), d["wheel_radius"], thickness, blue)
+    centre = flat_disc("Pivot mark", (0, 0, thickness + 0.006), 0.21, 0.012, white)
     offset = d["horizon_offset"]
     depth = d["card_depth"]
     width = d["card_width"]
@@ -50,7 +41,9 @@ def assemble() -> None:
         raise ValueError("The fixed straight edge must clear the sky wheel at the stated offset")
     radii = []
     for group_index, group in enumerate(d["sky_groups"]):
-        dots = [_disc(f"Group {group_index + 1} star", (x, y, thickness + 0.006), 0.19, 0.012, white) for x, y in group]
+        dots = [
+            flat_disc(f"Group {group_index + 1} star", (x, y, thickness + 0.006), 0.19, 0.012, white) for x, y in group
+        ]
         outer = max((dot.location - centre.location).xy.length for dot in dots)
         if outer + 0.19 >= wheel.dimensions.x / 2 or (outer + 0.19 > -edge) != (group_index == 2):
             raise ValueError(f"Group {group_index + 1} has an unexpected horizon crossing or leaves the wheel")

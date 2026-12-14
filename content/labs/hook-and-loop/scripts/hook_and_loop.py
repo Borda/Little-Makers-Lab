@@ -13,6 +13,7 @@ Used by: The local Blender studio when building the materials experiment and its
 from math import cos, isclose, pi, sin
 
 import bpy
+from geometry import evaluated_box_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -46,17 +47,10 @@ def _pile(kind, length, width, height, yarn):
     return curve
 
 
-def _bounds(part):
-    """Measure the finished object including the thickness of its yarn or bevel."""
-    obj = part.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [obj.matrix_world @ Vector(vertex) for vertex in obj.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
-
-
 def _check_fit(d, lower, upper, overlap):
     """Check that the pile faces meet over equal, aligned ends of two half strips."""
-    bottom, top = _bounds(lower[0]), _bounds(upper[0])
-    low_pile, high_pile = _bounds(lower[1]), _bounds(upper[1])
+    bottom, top = evaluated_box_bounds(lower[0]), evaluated_box_bounds(upper[0])
+    low_pile, high_pile = evaluated_box_bounds(lower[1]), evaluated_box_bounds(upper[1])
 
     def check(label, actual, expected):
         """Allow for Blender's single-precision coordinates."""

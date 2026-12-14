@@ -13,15 +13,8 @@ Used by: The shared studio for standalone, chapter and book illustrations.
 from math import cos, isclose, pi, sin
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure finished mesh limits along the three world axes."""
-    final = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [final.matrix_world @ Vector(v) for v in final.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def _chart(d, colours):
@@ -30,13 +23,13 @@ def _chart(d, colours):
     white = material("Watercolour paper", (0.95, 0.94, 0.91), (18, 18, 18), 0.01)
     pencil = material("Graphite", (0.046, 0.045, 0.064), (9, 9, 9), 0.002)
     card = box("Chart", (0, 0, t / 2), (w, h, t), white, 0.01)
-    (left, right), (front, back), (_, surface) = _bounds(card)
+    (left, right), (front, back), (_, surface) = evaluated_box_bounds(card)
     side = d["square"]
     previous = left
     for drops, paint in enumerate(colours):
         x = (drops - 1) * d["spacing"]
         patch = box(f"{drops} blue drops", (x, 0.55, t + 0.006), (side, side, 0.012), paint, 0.005)
-        (a, b), (c, e), (base, _) = _bounds(patch)
+        (a, b), (c, e), (base, _) = evaluated_box_bounds(patch)
         if not (previous < a < b < right and front < c < e < back):
             raise ValueError(f"Sample {drops} exceeds the paper or overlaps its neighbour")
         if not all(isclose(v, side, abs_tol=1e-5) for v in (b - a, e - c)) or not isclose(base, surface, abs_tol=1e-5):
@@ -48,7 +41,7 @@ def _chart(d, colours):
         label.data.align_y = "CENTER"
         label.data.size = 1.52
         label.data.materials.append(pencil)
-        (_, _), (bottom, top), _ = _bounds(label)
+        (_, _), (bottom, top), _ = evaluated_box_bounds(label)
         if not front < bottom < top < c:
             raise ValueError("The blue drop count needs space below its sample")
         print(f"Sample {drops}: {b - a:.2f} × {e - c:.2f} cm on card, {a - previous:.2f} cm clear on left")
@@ -84,8 +77,8 @@ def _lid(d, paint):
     puddle.name = "Last mixture"
     puddle.dimensions.z = 0.12
     puddle.data.materials.append(paint)
-    (a, b), _, (base, top) = _bounds(puddle)
-    (left, right), _, (_, rim) = _bounds(lid)
+    (a, b), _, (base, top) = evaluated_box_bounds(puddle)
+    (left, right), _, (_, rim) = evaluated_box_bounds(lid)
     if not (left + t < a < b < right - t and isclose(base, t, abs_tol=1e-5) and top < rim):
         raise ValueError("Final mixture must rest inside the lid below its rim")
     print(f"Paint pool {b - a:.2f} cm across, {rim - top:.2f} cm below rim")

@@ -22,4 +22,5 @@ The [assembly](scripts/series_bulbs.py) fits a 5.00 × 1.44 cm representative AA
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for rounded electrical contacts, insulated leads and single-axis mesh measurements.
 - **v1.0** — Introduce *Two bulbs in series* with Czech and English instructions, printable illustrations and a 3D assembly model.

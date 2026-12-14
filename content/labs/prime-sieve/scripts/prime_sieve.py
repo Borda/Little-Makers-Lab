@@ -15,14 +15,8 @@ Used by: The shared Blender studio for the model and realistic opening image.
 from math import isclose, pi, sqrt
 
 import bpy
+from geometry import mesh_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Read the mesh extrema in tabletop coordinates."""
-    part = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [part.matrix_world @ vertex.co for vertex in part.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def _digit(value, x, y, z, size, ink):
@@ -54,7 +48,7 @@ def assemble() -> None:
     ink = material("Dark graphite", (0.017, 0.024, 0.03), (28, 28, 28), 0.002)
     crossing = material("Brick pencil", (0.55, 0.08, 0.037), (30, 30, 30), 0.002)
     sheet = box("A4 paper", (0, 0, thickness / 2), (width, height, thickness), paper, 0)
-    (x0, x1), (y0, y1), (bottom, surface) = _bounds(sheet)
+    (x0, x1), (y0, y1), (bottom, surface) = mesh_bounds(sheet)
     # Include the outer grid strokes when measuring the clearance on the sheet.
     edge = min(left - x0, x1 - right, -top - y0, y1 - top) - line_width / 2
     for actual, expected in ((bottom, 0), (surface, thickness), (x1 - x0, width), (y1 - y0, height)):
@@ -77,7 +71,7 @@ def assemble() -> None:
             stroke.rotation_euler.z = pi / 4
             marks.append(stroke)
         for obj in marks:
-            (a, b), (c, e), (z, _) = _bounds(obj)
+            (a, b), (c, e), (z, _) = mesh_bounds(obj)
             margin = cell / 2 - max(x - a, b - x, y - c, e - y) - line_width / 2
             if margin <= 0 or z <= surface:
                 raise ValueError(f"{obj.name} must fit inside cell {value} above the sheet")
@@ -86,7 +80,7 @@ def assemble() -> None:
     # Keep the procedure reminder in the spare paper to the right of the square.
     for i, value in enumerate((2, 3, 5, 7)):
         mark = _digit(value, right + 3.6, 6 - 4 * i, surface + 0.002, 2.45, ink if i else crossing)
-        (a, b), (c, e), _ = _bounds(mark)
+        (a, b), (c, e), _ = mesh_bounds(mark)
         if min(a - right, x1 - b, c - y0, y1 - e) <= 0:
             raise ValueError(f"Pass label {value} must fit beside the square")
 

@@ -19,6 +19,8 @@ import build
         pytest.param("liquids", "from liquids import liquid", True, id="water-material-refreshes"),
         pytest.param("garden", "from garden import picnic_table", True, id="outdoor-scene-refreshes"),
         pytest.param("basin", "from basin import molded_basin", True, id="plastic-container-refreshes"),
+        pytest.param("geometry", "from geometry import mesh_bounds", True, id="shared-geometry-refreshes"),
+        pytest.param("geometry", "from studio import box", False, id="unrelated-model-reuses-pictures"),
         pytest.param("craft", "from studio import box", True, id="body-print-changes"),
         pytest.param("playroom", "from studio import box", False, id="unrelated-scene-reuses-pictures"),
     ],

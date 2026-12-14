@@ -13,15 +13,8 @@ Used by: Standalone, chapter and book builds through the shared studio.
 from math import isclose
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure finished mesh bounds in the studio coordinate system."""
-    evaluated = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [evaluated.matrix_world @ Vector(vertex) for vertex in evaluated.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners, strict=True)]
 
 
 def assemble() -> None:
@@ -30,7 +23,7 @@ def assemble() -> None:
     w, h, t = d["paper_width"], d["paper_depth"], d["paper_thickness"]
     paper = material("White drawing paper", (0.96, 0.94, 0.88), (16, 16, 18), 0.003)
     card = box("Drawing paper", (0, 0, t / 2), (w, h, t), paper, 0.005)
-    (left, right), (near, far), (_, surface) = _bounds(card)
+    (left, right), (near, far), (_, surface) = evaluated_box_bounds(card)
     film_mat = bpy.data.materials.new("Transparent red wrapper")
     film_mat.use_nodes = True
     shader = film_mat.node_tree.nodes["Principled BSDF"]
@@ -42,7 +35,7 @@ def assemble() -> None:
     film_d = d["film_depth"]
     ink_t = 0.004
     film = box("Filter", (0, -film_d / 2, t + ink_t + film_t / 2), (d["film_width"], film_d, film_t), film_mat, 0.003)
-    (west, east), (start, end), (film_base, _) = _bounds(film)
+    (west, east), (start, end), (film_base, _) = evaluated_box_bounds(film)
     length = d["line_length"]
     colours = [("Red", (0.85, 0.02, 0.035)), ("Blue", (0.02, 0.12, 0.65)), ("Black", (0.012, 0.014, 0.018))]
     previous = left
@@ -50,7 +43,7 @@ def assemble() -> None:
         ink = material(f"{name} ink", rgb, (18, 19, 20), 0)
         x = (index - 1) * d["line_spacing"]
         line = box(f"{name} mark", (x, 0, t + ink_t / 2), (d["line_width"], length, ink_t), ink, 0.002)
-        (a, b), (c, e), (base, top) = _bounds(line)
+        (a, b), (c, e), (base, top) = evaluated_box_bounds(line)
         covered = min(end, e) - max(start, c)
         if not (previous < a < b < right and near < c < e < far and west < a < b < east):
             raise ValueError(f"{name} mark does not fit its paper or overlay")

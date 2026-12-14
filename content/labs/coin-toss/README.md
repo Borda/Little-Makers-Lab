@@ -20,4 +20,5 @@ Estimated extra cost is CZK 0 with a borrowed coin, pencil, tray or reused box l
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers and flat disc construction.
 - **v1.0** — Introduce *Tossing a coin* with Czech and English instructions, printable illustrations and a 3D assembly model.

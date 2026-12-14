@@ -11,14 +11,9 @@ Used by: The staggered brickwork card's model and render targets.
 from itertools import pairwise
 from math import isclose
 
+from geometry import box_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _bounds(block):
-    """Measure world bounds from the rounded block or sheet mesh."""
-    points = [block.matrix_world @ Vector(vertex) for vertex in block.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
 
 
 def assemble() -> None:
@@ -32,7 +27,7 @@ def assemble() -> None:
     paper = material("Warm white paper", (0.87, 0.90, 0.88), (18, 18, 18), 0.006)
     line = material("Pencil", (0.16, 0.20, 0.20), (10, 10, 10), 0.005)
     sheet = box("A4 sheet", (0, 0, sheet_top / 2), (d["paper_length"], d["paper_width"], sheet_top), paper, 0)
-    sheet_x, sheet_y, _ = _bounds(sheet)
+    sheet_x, sheet_y, _ = box_bounds(sheet)
     for side in (-1, 1):
         centre = side * (width + d["wall_gap"]) / 2
         left, right = centre - width / 2, centre + width / 2
@@ -50,7 +45,7 @@ def assemble() -> None:
                     pushed if row == 0 and index == 0 else foam,
                     0.047,
                 )
-                course.append(_bounds(block))
+                course.append(box_bounds(block))
                 cursor += part
             courses.append(course)
 

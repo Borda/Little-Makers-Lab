@@ -11,26 +11,14 @@ Failure: Raise ValueError if the mount does not fit, the wheels cannot clear the
 Used by: The shared studio during local preparation of the snowplough card.
 """
 
-from math import isclose, radians
+from math import radians
 from random import Random
 
 import bpy
+from geometry import check_length, mesh_bounds
 from mathutils import Vector
 from playroom import floorboards
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure world extents of the evaluated model, including modifiers."""
-    part = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    points = [part.matrix_world @ vertex.co for vertex in part.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
-
-
-def _check(label, measured, expected):
-    """Allow Blender single-precision rounding in centimetres."""
-    if not isclose(measured, expected, abs_tol=0.00001):
-        raise ValueError(f"{label}: measured {measured:g} cm, expected {expected:g} cm")
 
 
 def _disc(name, centre, radius, depth, finish, *, axle=False):
@@ -53,7 +41,7 @@ def _road(d):
     paper_thickness = d["sheet"][2]
     # The paper has space behind the start for the full car and room at both sides for ploughed snow.
     sheet = box("Test sheet", (-4, 8.2, paper_thickness / 2), d["sheet"], blue, 0)
-    surface = _bounds(sheet)[2][1]
+    surface = mesh_bounds(sheet)[2][1]
     snow = material("White paper", (0.96, 0.96, 0.91), (9, 9, 9), 0.025)
     marker = material("Dark blue pencil", (0.025, 0.095, 0.17), (8, 8, 8), 0.008)
     length, width = d["road"]
@@ -75,14 +63,14 @@ def _road(d):
         for vertex in ball.data.vertices:
             vertex.co *= rng.uniform(0.71, 1.13)
         ball.data.update()
-        for axis, (low, high) in enumerate(_bounds(ball)):
+        for axis, (low, high) in enumerate(mesh_bounds(ball)):
             for vertex in ball.data.vertices:
                 vertex.co[axis] = size * ((vertex.co[axis] - low) / (high - low) - 0.5)
         ball.data.update()
         ball.location = (0, y, surface + size / 2)
-        _, (y0, y1), (z0, z1) = _bounds(ball)
-        _check("Snow on road", z0, surface)
-        _check("Snow height", z1 - z0, size)
+        _, (y0, y1), (z0, z1) = mesh_bounds(ball)
+        check_length("Snow on road", z0, surface)
+        check_length("Snow height", z1 - z0, size)
         if y0 <= right or y1 >= width / 2:
             raise ValueError("Leave a gap between the snowballs and the verges")
         right = y1
@@ -114,7 +102,7 @@ def _car(d, nose, surface):
         for axle in d["axles"]:
             y = side * (width - wheel_width) / 2
             wheel = _disc("Tyre", (nose + axle, y, surface + radius), radius, wheel_width, rubber, axle=True)
-            _check("Wheel on road", _bounds(wheel)[2][0], surface)
+            check_length("Wheel on road", mesh_bounds(wheel)[2][0], surface)
             _disc("White hub", (nose + axle, side * width / 2, surface + radius), 0.55, 0.12, trim, axle=True)
             _disc(
                 "Hub centre", (nose + axle, side * (width / 2 + 0.065), surface + radius), 0.2, 0.055, teal, axle=True
@@ -185,7 +173,7 @@ def assemble() -> None:
     """Check all settings at both ends of a straight run, then stage the toy mid-approach."""
     d = dimensions()
     sheet, surface = _road(d)
-    (sheet_start, sheet_end), (sheet_right, sheet_left), _ = _bounds(sheet)
+    (sheet_start, sheet_end), (sheet_right, sheet_left), _ = mesh_bounds(sheet)
     length, width = d["road"]
     straight, left, right = d["angles"]
     if not (straight == 0 < left < 45 and right == -left):
@@ -193,13 +181,13 @@ def assemble() -> None:
     staged_nose = -10.3
     body = _car(d, staged_nose, surface)
     pivot, blade = _mount(d, staged_nose, surface)
-    (tail, nose), _, _ = _bounds(body)
+    (tail, nose), _, _ = mesh_bounds(body)
     for angle in (straight, right, left):
         pivot.rotation_euler.z = -radians(angle)
         bpy.context.view_layer.update()
-        (rear, front), (near, far), (base, top) = _bounds(blade)
-        _check("Blade gap above road", base, surface + d["blade_gap"])
-        _check("Blade height", top - base, d["blade"][1])
+        (rear, front), (near, far), (base, top) = mesh_bounds(blade)
+        check_length("Blade gap above road", base, surface + d["blade_gap"])
+        check_length("Blade height", top - base, d["blade"][1])
         if rear <= nose or near > -width / 2 or far < width / 2:
             raise ValueError("The blade hits the nose or leaves part of the road uncovered")
         if near < sheet_right or far > sheet_left:

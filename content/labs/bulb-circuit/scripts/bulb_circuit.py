@@ -10,9 +10,10 @@ Failure: Raise ValueError on an invalid fit before the scene can be saved.
 Used by: tools/studio.py for the illustrated card and chapter opening.
 """
 
-from math import isclose, pi
+from math import pi
 
 import bpy
+from geometry import check_length, mesh_extent
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -31,19 +32,6 @@ def _round_part(name, center, radius, length, finish, *, horizontal=False):
     return obj
 
 
-def _extent(obj, axis):
-    """Measure an evaluated mesh along one world axis in centimetres."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    coords = [(mesh.matrix_world @ vertex.co)[axis] for vertex in mesh.data.vertices]
-    return min(coords), max(coords)
-
-
-def _check(name, actual, expected):
-    """Allow for Blender's single-precision coordinates."""
-    if not isclose(actual, expected, abs_tol=0.00001):
-        raise ValueError(f"{name}: measured {actual:g} cm, expected {expected:g} cm")
-
-
 def _holder(d, dark, nickel, gold):
     """Seat the jacket and end cap of one AA between opposed contact blocks."""
     length, depth, y = d["holder_length"], d["holder_depth"], d["holder_y"]
@@ -57,14 +45,16 @@ def _holder(d, dark, nickel, gold):
     cell = _round_part("Cell", (-0.08, y, z), radius, span - 0.16, teal, horizontal=True)
     button = _round_part("Positive button", (span / 2 - 0.08, y, z), 0.25, 0.16, nickel, horizontal=True)
     _round_part("Gold band", (span / 2 - 1.0, y, z), radius + 0.004, 0.16, gold, horizontal=True)
-    _check("AA length", _extent(button, 0)[1] - _extent(cell, 0)[0], span)
-    _check("Cell rests on tray", _extent(cell, 2)[0], _extent(floor, 2)[1])
+    check_length("AA length", mesh_extent(button, 0)[1] - mesh_extent(cell, 0)[0], span)
+    check_length("Cell rests on tray", mesh_extent(cell, 2)[0], mesh_extent(floor, 2)[1])
     for side in (-1, 1):
         box("Lip", (0, y + side * (depth - 0.15) / 2, 0.44), (length, 0.15, 0.48), dark, 0.05)
         box("End wall", (side * (length / 2 - 0.1), y, 0.85), (0.2, depth, 1.3), dark, 0.06)
         width = (length - span) / 2 - 0.2
         pad = box("Contact", (side * (span + width) / 2, y, z), (width, 0.8, 0.85), nickel, 0.025)
-        _check("AA contact", _extent(pad, 0)[side < 0], _extent(button if side > 0 else cell, 0)[side > 0])
+        check_length(
+            "AA contact", mesh_extent(pad, 0)[side < 0], mesh_extent(button if side > 0 else cell, 0)[side > 0]
+        )
         box("Polarity", (side * 1.87, y, z + radius), (0.43, 0.09, 0.012), white, 0.004)
     box("Positive mark", (1.87, y, z + radius - 0.015), (0.09, 0.43, 0.045), white, 0.004)
 
@@ -144,11 +134,11 @@ def assemble() -> None:
     for name, offsets in [("Left only", (0, gap)), ("Right only", (gap, 0)), ("Both", (0, 0))]:
         for (side, terminal, tip), offset in zip(connections, offsets):
             tip.location.x = side * (x + radius + 0.25 + offset)
-            face = _extent(terminal, 0)[side > 0]
-            edge = _extent(tip, 0)[side < 0]
-            _check(name, side * (edge - face), offset)
+            face = mesh_extent(terminal, 0)[side > 0]
+            edge = mesh_extent(tip, 0)[side < 0]
+            check_length(name, side * (edge - face), offset)
             for axis in (1, 2):
-                _check("Plug centred", sum(_extent(tip, axis)) / 2, sum(_extent(terminal, axis)) / 2)
+                check_length("Plug centred", sum(mesh_extent(tip, axis)) / 2, sum(mesh_extent(terminal, axis)) / 2)
         print(f"{name}: checked left and right gaps {offsets} cm")
 
     stone = material("Cool porcelain", (0.45, 0.65, 0.75), (5, 5, 5), 0.004)

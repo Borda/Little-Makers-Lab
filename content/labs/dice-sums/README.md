@@ -18,4 +18,5 @@ Estimated extra cost is CZK 0 with borrowed board-game dice and pencil, a scrap 
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Adding the scores of two dice* with Czech and English instructions, printable illustrations and a 3D assembly model.

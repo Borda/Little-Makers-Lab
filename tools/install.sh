@@ -24,14 +24,14 @@ esac
 
 profile=${INSTALL_PROFILE:-full}
 case "$profile" in
-    docs|lint) needs_tex=no ;;
+    docs|lint|editor) needs_tex=no ;;
     full|test|vector|illustrated) needs_tex=yes ;;
-    *) fail "Unknown INSTALL_PROFILE. Choose full, docs, lint, test, vector or illustrated." ;;
+    *) fail "Unknown INSTALL_PROFILE. Choose full, docs, lint, test, vector, illustrated or editor." ;;
 esac
 
 # Never recreate an existing environment or install into a system interpreter.
 python=.venv/bin/python
-if [ -e .venv ] || [ -L .venv ]; then
+if [ "$profile" != editor ] && { [ -e .venv ] || [ -L .venv ]; }; then
     [ -f .venv/pyvenv.cfg ] && [ -x "$python" ] ||
         fail "Existing .venv is incomplete. Move it aside before retrying."
     "$python" -c 'import sys; sys.exit(sys.prefix == sys.base_prefix or sys.version_info < (3, 10))' ||
@@ -40,6 +40,12 @@ fi
 
 if [ "$platform" = Darwin ]; then
     command -v brew >/dev/null || fail "Install Homebrew first (https://brew.sh)."
+    if [ "$profile" = editor ]; then
+        if ! command -v inkscape >/dev/null && [ ! -x /Applications/Inkscape.app/Contents/MacOS/inkscape ]; then
+            run brew install --cask inkscape
+        fi
+        exit 0
+    fi
     if ! command -v uv >/dev/null; then
         run brew install uv
     fi
@@ -48,9 +54,6 @@ if [ "$platform" = Darwin ]; then
     fi
     if [ "$needs_tex" = yes ] && ! command -v xelatex >/dev/null && [ ! -x /Library/TeX/texbin/xelatex ]; then
         run brew install --cask basictex
-    fi
-    if [ "$profile" = full ] && ! command -v inkscape >/dev/null && [ ! -x /Applications/Inkscape.app/Contents/MacOS/inkscape ]; then
-        run brew install --cask inkscape
     fi
     if { [ "$profile" = full ] || [ "$profile" = illustrated ]; } && ! command -v blender >/dev/null && [ ! -x /Applications/Blender.app/Contents/MacOS/Blender ]; then
         run brew install --cask blender
@@ -64,7 +67,7 @@ if [ "$platform" = Darwin ]; then
 else
     default_python=python3
     export PATH="$PATH:$HOME/.local/bin"
-    if [ "$needs_tex" = yes ] || ! command -v uv >/dev/null; then
+    if [ "$profile" = editor ] || [ "$needs_tex" = yes ] || ! command -v uv >/dev/null; then
         command -v apt-get >/dev/null || fail "Linux installation requires apt-get."
         set -- apt-get
         if [ "$(id -u)" != 0 ]; then
@@ -72,6 +75,10 @@ else
             set -- sudo apt-get
         fi
         run "$@" update
+        if [ "$profile" = editor ]; then
+            run "$@" install -y --no-install-recommends inkscape
+            exit 0
+        fi
         if ! command -v uv >/dev/null; then
             run "$@" install -y pipx
             run pipx install uv
@@ -83,8 +90,7 @@ else
             fi
             set -- "$@" python3 texlive-xetex lmodern fonts-noto-core
             case "$profile" in
-                full) set -- "$@" inkscape blender ;;
-                illustrated) set -- "$@" blender ;;
+                full|illustrated) set -- "$@" blender ;;
             esac
             run "$@"
         fi

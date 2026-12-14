@@ -12,15 +12,8 @@ Used by: The Blender studio for the Czech and English cards and the chapter prev
 from math import isclose
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure the world-axis limits after modifiers."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [mesh.matrix_world @ Vector(vertex) for vertex in mesh.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
 def assemble() -> None:
@@ -75,13 +68,13 @@ def assemble() -> None:
         vertex.co *= 1 + ripple
     ball.dimensions = (radius * 2,) * 3
     bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
-    ball.location.z += ball_top - _bounds(ball)[2][1]
+    ball.location.z += ball_top - evaluated_box_bounds(ball)[2][1]
     ball.data.materials.append(white)
 
     comb_length, comb_thickness, comb_height = d["comb_size"]
     spine_height = 0.75
     comb_z = ball_top - radius
-    comb_side = _bounds(ball)[1][1]
+    comb_side = evaluated_box_bounds(ball)[1][1]
     for gap in (0, d["sample_gap"]):
         if gap < 0:
             raise ValueError("The comb must stay at the surface or outside the ball")
@@ -97,7 +90,7 @@ def assemble() -> None:
                 plastic,
                 0.08,
             )
-        gap_measured = _bounds(spine)[1][0] - comb_side
+        gap_measured = evaluated_box_bounds(spine)[1][0] - comb_side
         if not isclose(gap_measured, gap, abs_tol=0.0001):
             raise ValueError(f"Incorrect comb approach: {gap_measured:.3f} cm")
         print(f"Comb spine-to-ball gap: {gap_measured:.2f} cm")
@@ -106,12 +99,12 @@ def assemble() -> None:
                 if part.name.startswith(("Comb spine", "Comb tooth")):
                     bpy.data.objects.remove(part, do_unlink=True)
 
-    thread_base, measured_top = _bounds(thread)[2]
-    clearance = _bounds(ball)[2][0] - _bounds(table)[2][1]
+    thread_base, measured_top = evaluated_box_bounds(thread)[2]
+    clearance = evaluated_box_bounds(ball)[2][0] - evaluated_box_bounds(table)[2][1]
     if (
         not isclose(measured_top - thread_base, d["thread_length"], abs_tol=0.0001)
-        or not isclose(thread_base, _bounds(ball)[2][1], abs_tol=0.0001)
-        or not isclose(_bounds(ruler)[2][0], measured_top, abs_tol=0.0001)
+        or not isclose(thread_base, evaluated_box_bounds(ball)[2][1], abs_tol=0.0001)
+        or not isclose(evaluated_box_bounds(ruler)[2][0], measured_top, abs_tol=0.0001)
         or clearance <= 0
     ):
         raise ValueError("The thread must connect the ruler and ball with clearance below")

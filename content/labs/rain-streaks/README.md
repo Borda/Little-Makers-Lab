@@ -10,4 +10,5 @@ The experiment compares landing positions of successive drops. When a person mov
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Slanting rain tracks* with Czech and English instructions, printable illustrations and a 3D assembly model.

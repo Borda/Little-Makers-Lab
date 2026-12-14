@@ -12,6 +12,7 @@ Used by: Standalone solar water heater card and chapter cover.
 from math import cos, isclose, radians, sin, tan, tau
 
 import bpy
+from geometry import smooth_cylinder
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -36,17 +37,6 @@ def _bottle(x, rings, finish):
     for face in mesh.polygons:
         face.use_smooth = len(face.vertices) == 4
     return body
-
-
-def _cylinder(name, location, radius, depth, finish, *, sides=SIDES):
-    """Build the water sample, cap, paper wrap or measurement probe."""
-    bpy.ops.mesh.primitive_cylinder_add(vertices=sides, radius=radius, depth=depth, location=location)
-    obj = bpy.context.object
-    obj.name = name
-    obj.data.materials.append(finish)
-    for face in obj.data.polygons:
-        face.use_smooth = len(face.vertices) == 4
-    return obj
 
 
 def assemble() -> None:
@@ -87,7 +77,7 @@ def assemble() -> None:
     slope = tan(radians(d["sun_elevation"]))
     for x in d["centres"]:
         body = _bottle(x, rings, plastic)
-        fill = _cylinder("Water portion", (x, 0, floor + depth / 2), sample_radius, depth, water)
+        fill = smooth_cylinder("Water portion", (x, 0, floor + depth / 2), sample_radius, depth, water, sides=SIDES)
         bpy.context.view_layer.update()
         fill_vertices = [fill.matrix_world @ vertex.co for vertex in fill.data.vertices]
         water_depth = max(v.z for v in fill_vertices) - min(v.z for v in fill_vertices)
@@ -119,7 +109,9 @@ def assemble() -> None:
         sleeve.data.materials.append(paper)
         sleeve.modifiers.new("Paper thickness", "SOLIDIFY").thickness = 0.011
         box("Tape tab", (x, radius + 0.028, 3.9), (0.75, 0.018, 2.05), yellow, 0.009)
-        _cylinder("Bottle cap", (x, 0, height + d["cap_height"] / 2), neck + 0.22, d["cap_height"], coral)
+        smooth_cylinder(
+            "Bottle cap", (x, 0, height + d["cap_height"] / 2), neck + 0.22, d["cap_height"], coral, sides=SIDES
+        )
 
     tip = floor + depth / 2
     probe_neck_gap = neck - d["probe_radius"]

@@ -24,4 +24,5 @@ The 15-minute duration and ages 5–12 with assistance are estimates. Allow abou
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Waxed paper* with Czech and English instructions, printable illustrations and a 3D assembly model.

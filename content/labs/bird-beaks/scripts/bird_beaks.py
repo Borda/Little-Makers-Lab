@@ -12,19 +12,8 @@ Used by: The Little Makers Lab Blender studio when building the standalone card 
 from math import cos, isclose, pi, sin, sqrt
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds, mesh_object
 from studio import box, dimensions, light, material
-
-
-def _mesh(name, vertices, faces, surface):
-    """Place an inspectable part in the active scene collection."""
-    mesh = bpy.data.meshes.new(name)
-    mesh.from_pydata(vertices, [], faces)
-    mesh.update()
-    obj = bpy.data.objects.new(name, mesh)
-    bpy.context.collection.objects.link(obj)
-    mesh.materials.append(surface)
-    return obj
 
 
 def _dish(name, center, size, profile, surface):
@@ -45,7 +34,7 @@ def _dish(name, center, size, profile, surface):
             end = (i + 1) % segments
             faces.append((offset + i, offset + end, offset + end + segments, offset + i + segments))
     faces.append(tuple(range(len(vertices) - segments, len(vertices))))
-    dish = _mesh(name, vertices, faces, surface)
+    dish = mesh_object(name, vertices, faces, surface)
     for face in dish.data.polygons[1:-1]:
         face.use_smooth = True
     return dish
@@ -75,7 +64,7 @@ def _strip(x, y, base, d, paper):
         (1, 3, 9, 7),
         (3, 5, 11, 9),
     ]
-    return _mesh("Folded paper worm", vertices, faces, paper)
+    return mesh_object("Folded paper worm", vertices, faces, paper)
 
 
 def _peg(x, y, length, wood, steel):
@@ -99,7 +88,7 @@ def _peg(x, y, length, wood, steel):
         faces.extend((i, (i + 1) % count, (i + 1) % count + count, i + count) for i in range(count))
         if side < 0:
             faces = [tuple(reversed(face)) for face in faces]
-        jaw = _mesh("Wooden peg jaw", vertices, faces, wood)
+        jaw = mesh_object("Wooden peg jaw", vertices, faces, wood)
         bevel = jaw.modifiers.new("Soft edges", "BEVEL")
         bevel.width = 0.045
         bevel.segments = 3
@@ -111,13 +100,6 @@ def _peg(x, y, length, wood, steel):
     return jaws
 
 
-def _bounds(obj):
-    """Read the centimetre limits of the final mesh after bevels."""
-    evaluated = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [evaluated.matrix_world @ Vector(vertex) for vertex in evaluated.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
-
-
 def _check_fit(d, tray, strips, bowl, jaws, spoon, handle):
     """Verify distinct setup pieces and their shared size and contact constraints."""
 
@@ -126,13 +108,13 @@ def _check_fit(d, tray, strips, bowl, jaws, spoon, handle):
         if not isclose(actual, expected, abs_tol=0.00001):
             raise ValueError(f"{label}: measured {actual:g} cm, expected {expected:g} cm")
 
-    (left, right), (front, back), (_, floor) = _bounds(tray)
+    (left, right), (front, back), (_, floor) = evaluated_box_bounds(tray)
     rim = d["tray_rim"]
     if len(strips) != 30:
         raise ValueError("The tray must hold the 30 strips used by the card")
     boxes = []
     for strip in strips:
-        x, y, z = bounds = _bounds(strip)
+        x, y, z = bounds = evaluated_box_bounds(strip)
         if not left + rim < x[0] < x[1] < right - rim or not front + rim < y[0] < y[1] < back - rim:
             raise ValueError("A paper worm crosses the tray rim")
         if any(x[0] < px[1] and x[1] > px[0] and y[0] < py[1] and y[1] > py[0] for px, py, _ in boxes):
@@ -147,7 +129,7 @@ def _check_fit(d, tray, strips, bowl, jaws, spoon, handle):
         )
         equal("Strip rise", z[1] - floor - d["paper_thickness"], d["strip_rise"])
 
-    bowl_x, _, bowl_z = _bounds(bowl)
+    bowl_x, _, bowl_z = evaluated_box_bounds(bowl)
     equal("Bowl base on table", bowl_z[0], 0)
     equal("Bowl diameter", bowl_x[1] - bowl_x[0], d["bowl_diameter"])
     bowl_opening = (bowl.data.vertices[4 * 48].co - bowl.data.vertices[4 * 48 + 24].co).length
@@ -155,17 +137,17 @@ def _check_fit(d, tray, strips, bowl, jaws, spoon, handle):
         raise ValueError("The receiving bowl must stand clear of the tray and admit a whole strip")
 
     for jaw in jaws:
-        jaw_x, jaw_y, jaw_z = _bounds(jaw)
+        jaw_x, jaw_y, jaw_z = evaluated_box_bounds(jaw)
         equal("Peg length", jaw_x[1] - jaw_x[0], d["peg_length"])
         equal("Peg resting on table", jaw_z[0], 0)
         if jaw_y[1] >= front:
             raise ValueError("The peg crosses the tray in the resting arrangement")
-    equal("Closed jaws touch", _bounds(jaws[1])[1][0], _bounds(jaws[0])[1][1])
-    head_x, head_y, head_z = _bounds(spoon)
+    equal("Closed jaws touch", evaluated_box_bounds(jaws[1])[1][0], evaluated_box_bounds(jaws[0])[1][1])
+    head_x, head_y, head_z = evaluated_box_bounds(spoon)
     equal("Spoon head length", head_x[1] - head_x[0], d["spoon_head"][0])
     equal("Spoon head width", head_y[1] - head_y[0], d["spoon_head"][1])
     equal("Spoon resting on table", head_z[0], 0)
-    if _bounds(handle)[0][0] >= head_x[1] or head_y[1] >= front:
+    if evaluated_box_bounds(handle)[0][0] >= head_x[1] or head_y[1] >= front:
         raise ValueError("The spoon handle must join the head and the spoon must sit clear of the tray")
     print(
         f"Beak setup verified: {len(strips)} folded strips, {d['strip_length']:g} × {d['strip_width']:g} cm, "

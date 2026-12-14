@@ -13,6 +13,7 @@ Used by: tools/studio.py during local model checks and preparation of illustrate
 from math import isclose, pi
 
 import bpy
+from geometry import evaluated_box_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -40,13 +41,6 @@ def _crayon(d):
         obj.data.materials.append(finish)
 
 
-def _bounds(obj):
-    """Measure finished mesh limits in the tabletop coordinate system."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [mesh.matrix_world @ Vector(v) for v in mesh.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
-
-
 def _check_fit(d, paper, coating, drops):
     """Require a coated right half and three separate pairs with matching contact positions."""
 
@@ -55,8 +49,8 @@ def _check_fit(d, paper, coating, drops):
         if not isclose(actual, expected, abs_tol=0.00001):
             raise ValueError(f"{label}: measured {actual:g} cm, expected {expected:g} cm")
 
-    (left, right), (front, back), (base, top) = _bounds(paper)
-    (start, end), (near, far), (bottom, wax_top) = _bounds(coating)
+    (left, right), (front, back), (base, top) = evaluated_box_bounds(paper)
+    (start, end), (near, far), (bottom, wax_top) = evaluated_box_bounds(coating)
     check("Sheet width", right - left, d["width"])
     check("Sheet depth", back - front, d["depth"])
     check("Table contact", base, 0)
@@ -70,7 +64,7 @@ def _check_fit(d, paper, coating, drops):
         raise ValueError("Provide three separate rows of paired drops")
     for index, drop in enumerate(drops):
         lo, hi, surface = (left, start, top) if index % 2 == 0 else (start, end, wax_top)
-        (x0, x1), (y0, y1), (z0, z1) = _bounds(drop)
+        (x0, x1), (y0, y1), (z0, z1) = evaluated_box_bounds(drop)
         if not lo < x0 < x1 < hi or not front < y0 < y1 < back:
             raise ValueError(f"{drop.name} falls outside its test area")
         check("Drop contact", z0, surface)

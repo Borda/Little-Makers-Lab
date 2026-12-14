@@ -21,4 +21,5 @@ The model checks fit. Cutting tolerance, card stiffness, friction, stability dur
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for mesh construction.
 - **v1.0** — Introduce *Block arch* with Czech and English instructions, printable illustrations and a 3D assembly model.

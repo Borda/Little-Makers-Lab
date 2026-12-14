@@ -23,4 +23,5 @@ These positions illustrate how to measure. The scene uses a single directional l
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Pencil sundial* with Czech and English instructions, printable illustrations and a 3D assembly model.

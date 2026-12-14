@@ -13,14 +13,8 @@ Used by: The shared studio during local geometry checks and illustrated builds.
 from math import isclose
 
 import bpy
-from mathutils import Vector
+from geometry import box_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Read world-space extents of the part after its transform."""
-    points = [obj.matrix_world @ Vector(vertex) for vertex in obj.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
 
 
 def assemble() -> None:
@@ -66,17 +60,17 @@ def assemble() -> None:
         box("Tape across seam", (back - index * size, -size / 2 - 0.015, deck + size / 2), (1, 0.03, 2.9), tape, 0.005)
 
     bpy.context.view_layer.update()
-    throat = _bounds(walls[1])[1][0] - _bounds(walls[0])[1][1]
-    roof = _bounds(shutters[0])[2][0]
-    lip = _bounds(base)[0][1]
-    if not throat > size or not deck + size < roof < deck + 2 * size or _bounds(blocks[1])[2][1] > deck + height:
+    throat = box_bounds(walls[1])[1][0] - box_bounds(walls[0])[1][1]
+    roof = box_bounds(shutters[0])[2][0]
+    lip = box_bounds(base)[0][1]
+    if not throat > size or not deck + size < roof < deck + 2 * size or box_bounds(blocks[1])[2][1] > deck + height:
         raise ValueError("The opening must admit one block and the chute must hold two blocks")
-    if _bounds(pusher[-1])[0][0] < -length or not isclose(lip, front, abs_tol=0.00001):
+    if box_bounds(pusher[-1])[0][0] < -length or not isclose(lip, front, abs_tol=0.00001):
         raise ValueError("The pusher must rest on the platform and the exit must end at its lip")
 
     for travel in d["travel"]:
         # At full stroke the stop's front face should touch the rear wall.
-        stop_x = _bounds(shutters[0])[0][0] - wall / 2
+        stop_x = box_bounds(shutters[0])[0][0] - wall / 2
         stop = box(
             "Movable stop",
             (stop_x - travel, 0, deck + size + d["stop_height"] / 2),
@@ -85,10 +79,10 @@ def assemble() -> None:
             0.014,
         )
         bpy.context.view_layer.update()
-        (start, contact), _, (_, top) = _bounds(stop)
-        distance = _bounds(shutters[0])[0][0] - contact
-        pusher_front = _bounds(pusher[0])[0][1]
-        if start < _bounds(pusher[-1])[0][0] or contact > pusher_front or top <= roof:
+        (start, contact), _, (_, top) = box_bounds(stop)
+        distance = box_bounds(shutters[0])[0][0] - contact
+        pusher_front = box_bounds(pusher[0])[0][1]
+        if start < box_bounds(pusher[-1])[0][0] or contact > pusher_front or top <= roof:
             raise ValueError("The stop must sit on the pusher and meet the opening rim")
         if not isclose(distance, travel, abs_tol=0.00001):
             raise ValueError("The stop does not limit travel to the intended distance")

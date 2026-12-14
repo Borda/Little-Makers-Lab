@@ -12,5 +12,6 @@ Use a stiff reused box, cardboard, tape and light toy blocks, with a tray undern
 
 ## 📝 Changelog
 
+- **v1.1** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Single-block dispenser* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -10,24 +10,12 @@ Failure: Reject a short string, a changed release angle or contact with the furn
 Used by: The shared Blender studio for the activity and chapter artwork.
 """
 
-from math import asin, isclose, pi, sqrt
+from math import asin, pi, sqrt
 
 import bpy
+from geometry import check_length, mesh_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _bounds(part):
-    """Measure world extents of the evaluated mesh, including any bevel."""
-    mesh = part.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    points = [mesh.matrix_world @ vertex.co for vertex in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
-
-
-def _check(label, measured, expected):
-    """Allow for Blender's single-precision coordinates."""
-    if not isclose(measured, expected, abs_tol=0.00001):
-        raise ValueError(f"{label}: measured {measured:g} cm, expected {expected:g} cm")
 
 
 def assemble() -> None:
@@ -75,16 +63,16 @@ def assemble() -> None:
     ball.data.materials.append(material("Vermilion clay", (0.93, 0.038, 0.009), (6, 6, 6), 0.037))
     bpy.ops.object.shade_smooth()
     bpy.context.view_layer.update()
-    _, (front, back), (base, top) = _bounds(board)
-    _, (edge, _), (_, surface) = _bounds(table)
-    _, (start, end), (adhesive, _) = _bounds(tape)
-    _check("Board contact", base, surface)
-    _check("Overhang", edge - front, d["overhang"])
-    _check("Tape contact", adhesive, top)
-    _check("Tape start", start, front)
+    _, (front, back), (base, top) = mesh_bounds(board)
+    _, (edge, _), (_, surface) = mesh_bounds(table)
+    _, (start, end), (adhesive, _) = mesh_bounds(tape)
+    check_length("Board contact", base, surface)
+    check_length("Overhang", edge - front, d["overhang"])
+    check_length("Tape contact", adhesive, top)
+    check_length("Tape start", start, front)
     trials = list(zip(d["lengths"], d["offsets"], strict=True))
     for length, offset in (trials[0], trials[2], trials[1]):
-        _check("Release at one tenth of the length", offset, length / 10)
+        check_length("Release at one tenth of the length", offset, length / 10)
         tail.scale.z = d["string_length"] - d["knot_allowance"] - length
         tail.location.y = tail.scale.z / 2
         cord.scale.z = length
@@ -93,19 +81,19 @@ def assemble() -> None:
             cord.location = ball.location / 2
             cord.rotation_euler.y = -asin(x / length)
             bpy.context.view_layer.update()
-            clay = _bounds(ball)
+            clay = mesh_bounds(ball)
             centre = Vector([(low + high) / 2 for low, high in clay])
             pivot = cord.matrix_world @ Vector((0, 0, 0.5))
             knot = cord.matrix_world @ Vector((0, 0, -0.5))
-            _check("Pivot at lip", (pivot - Vector((0, front - r, top + r))).length, 0)
-            _check("Knot at centre", (centre - knot).length, 0)
-            _check("Length", (pivot - centre).length, length)
-            _check("Offset", centre.x - pivot.x, x)
+            check_length("Pivot at lip", (pivot - Vector((0, front - r, top + r))).length, 0)
+            check_length("Knot at centre", (centre - knot).length, 0)
+            check_length("Length", (pivot - centre).length, length)
+            check_length("Offset", centre.x - pivot.x, x)
             if clay[2][1] >= base or clay[1][1] >= edge:
                 raise ValueError("The clay must clear both board and table")
-        _, (tip, tail_end), (low, _) = _bounds(tail)
-        _check("Cord contact", low, top)
-        _check("Bend", tip, pivot.y)
+        _, (tip, tail_end), (low, _) = mesh_bounds(tail)
+        check_length("Cord contact", low, top)
+        check_length("Bend", tip, pivot.y)
         if not end < tail_end <= back:
             raise ValueError("Leave enough cord beyond the tape and keep its end on the board")
         print(f"Length {length:g} cm, offset ±{offset:g} cm, table gap {edge - clay[1][1]:.2f} cm")

@@ -14,16 +14,8 @@ from itertools import combinations, pairwise
 from math import dist, isclose
 
 import bpy
+from geometry import flat_disc
 from studio import box, dimensions, light, material
-
-
-def _disc(name, center, radius, depth, finish):
-    """Make a short cylinder for an ink stop or the plastic marker."""
-    bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=radius, depth=depth, location=center)
-    disc = bpy.context.object
-    disc.name = name
-    disc.data.materials.append(finish)
-    return disc
 
 
 def _route(name, points, z, finish):
@@ -96,8 +88,8 @@ def assemble() -> None:
     _route("First bus", transfer[:2], t - 0.07, orange)
     _route("Second bus", transfer[1:], t - 0.07, violet)
     for stop, (x, y) in stops.items():
-        _disc(f"Stop {stop}", (x, y, t + 0.013), d["stop_radius"], 0.025, slate)
-        _disc(f"Stop {stop} centre", (x, y, t + 0.03), d["stop_radius"] - 0.16, 0.012, ivory)
+        flat_disc(f"Stop {stop}", (x, y, t + 0.013), d["stop_radius"], 0.025, slate)
+        flat_disc(f"Stop {stop} centre", (x, y, t + 0.03), d["stop_radius"] - 0.16, 0.012, ivory)
         label_x = x - 1.7 if stop == "A" else x + 1.4 if stop == "C" else x
         label_y = y + 1.85 if stop == "A" else y - 1.65 if stop == "B" else y
         _label(stop, (label_x, label_y, t + 0.009), 1.65, slate)
@@ -106,9 +98,9 @@ def assemble() -> None:
     ):
         _label(f"{d['rides'][key]} min", (x, y, t + 0.01), 1.72, colour)
     depth = d["marker_height"]
-    marker = _disc("Passenger lid", (*start, t + depth / 2), d["marker_radius"], depth, yellow)
+    marker = flat_disc("Passenger lid", (*start, t + depth / 2), d["marker_radius"], depth, yellow)
     _check_routes(paper, marker, stops, transfer, direct, d)
-    _disc("Lid inset", (*start, t + depth), d["marker_radius"] - 0.19, 0.035, yellow)
+    flat_disc("Lid inset", (*start, t + depth), d["marker_radius"] - 0.19, 0.035, yellow)
     table = material("Forest-green tabletop", (0.04, 0.17, 0.14), (3, 10, 10), 0.015)
     box("Table", (0, 0, -0.5), (130, 130, 1), table, 0.08)
     light((-17, -12, 21), (0, 0, 0), 4700, 17)

@@ -12,6 +12,7 @@ Used by: tools/studio.py in an isolated copy of the lab prepared by tools/build.
 from math import isclose, radians, tan
 
 import bpy
+from geometry import mesh_bounds
 from studio import box, dimensions, light, material
 
 
@@ -60,13 +61,6 @@ def _torch(d, ink):
     return torch, lens, lamp
 
 
-def _bounds(obj):
-    """Measure world extents of the finished mesh, including rounded edges."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    points = [mesh.matrix_world @ vertex.co for vertex in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*points, strict=True)]
-
-
 def assemble() -> None:
     """Check all heights, leaving the middle trial in the studio."""
     d = dimensions()
@@ -86,8 +80,8 @@ def assemble() -> None:
         box("Graduation", (x - w / 2 + width / 2, -0.14, half_cm / 2), (width, 0.02, 0.07), ink, 0)
     torch, lens, lamp = _torch(d, ink)
     bpy.context.view_layer.update()
-    (left, right), (near, far), (_, top) = _bounds(sheet)
-    (inner, outer), _, (zero, end) = _bounds(ruler)
+    (left, right), (near, far), (_, top) = mesh_bounds(sheet)
+    (inner, outer), _, (zero, end) = mesh_bounds(ruler)
     if not (isclose(zero, top, abs_tol=1e-5) and 0 < inner < outer <= right and end - zero >= 15):
         raise ValueError("Stand the ruler on the paper with zero at the surface and room for the highest trial")
     if d["heights"] != [5, 10, 15] or d["extra_height"] != 12:
@@ -96,7 +90,7 @@ def assemble() -> None:
     for height in (low, high, d["extra_height"], middle):
         torch.location.z = height
         bpy.context.view_layer.update()
-        (xmin, xmax), (ymin, ymax), (front, _) = _bounds(lens)
+        (xmin, xmax), (ymin, ymax), (front, _) = mesh_bounds(lens)
         gap = front - top
         if not (isclose(gap, height, abs_tol=1e-5) and abs(xmin + xmax) < 1e-5 and abs(ymin + ymax) < 1e-5):
             raise ValueError("Centre the lens over the dot at the marked height")

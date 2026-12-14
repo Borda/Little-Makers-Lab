@@ -20,4 +20,5 @@ Test on a flat indoor floor away from feet. An adult cuts away one long wall of 
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Trolley on a slope* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -12,15 +12,8 @@ Used by: The shared studio for the weather activity. The scene depicts positions
 from math import cos, isclose, pi, sin
 
 import bpy
-from mathutils import Vector
+from geometry import box_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure the mesh envelope in the tabletop frame."""
-    return [
-        (min(values), max(values)) for values in zip(*(obj.matrix_world @ Vector(vertex) for vertex in obj.bound_box))
-    ]
 
 
 def _spoon(radius, length, height, steel):
@@ -96,16 +89,16 @@ def assemble() -> None:
             0.007,
         )
     bpy.context.view_layer.update()
-    (left, right), (near, far), (base, top) = _bounds(paper)
+    (left, right), (near, far), (base, top) = box_bounds(paper)
     if not isclose(right - left, paper_x, abs_tol=0.0001):
         raise ValueError("The sliding strip does not match the nominal length")
-    if not isclose(base, _bounds(floor)[2][1], abs_tol=0.0001) or not isclose(
-        near, _bounds(ruler)[1][1], abs_tol=0.0001
+    if not isclose(base, box_bounds(floor)[2][1], abs_tol=0.0001) or not isclose(
+        near, box_bounds(ruler)[1][1], abs_tol=0.0001
     ):
         raise ValueError("The paper needs to rest on the tray with its long edge against the ruler")
     bowl = _spoon(d["spoon_bowl_radius"], d["spoon_handle_length"], top + d["drop_height"], steel)
     bpy.context.view_layer.update()
-    (tip, _), _, _ = _bounds(bowl)
+    (tip, _), _, _ = box_bounds(bowl)
     tip_z = min(v.co.z for v in bowl.data.vertices if isclose(v.co.x, tip, abs_tol=0.0001))
     if not isclose(tip, 0, abs_tol=0.0001) or not isclose(tip_z - top, d["drop_height"], abs_tol=0.0001):
         raise ValueError("Spoon tip needs to stay over the centre at the starting position")

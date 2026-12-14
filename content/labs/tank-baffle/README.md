@@ -26,4 +26,5 @@ Only the geometry has been checked. The stopping action, visibility of the first
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.
 - **v1.0** — Introduce *A baffle in a tank* with Czech and English instructions, printable illustrations and a 3D assembly model.

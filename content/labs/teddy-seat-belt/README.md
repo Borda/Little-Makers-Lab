@@ -28,4 +28,5 @@ With the [example dimensions](dimensions.yaml), the [Blender model](scripts/tedd
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for length checks and bounding-box measurements after modifiers.
 - **v1.0** — Introduce *A seat belt for Teddy* with Czech and English instructions, printable illustrations and a 3D assembly model.

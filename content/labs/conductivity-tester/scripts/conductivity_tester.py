@@ -11,47 +11,12 @@ Failure: Raise ValueError if the cell, handle or clips cannot fit their checked 
 Used by: tools/studio.py for standalone and chapter illustrations.
 """
 
-from math import isclose, pi
+from math import isclose
 
 import bpy
+from geometry import beveled_cylinder, insulated_lead, mesh_extent
 from mathutils import Vector
 from studio import box, dimensions, light, material
-
-
-def _round_part(name, center, radius, length, finish, *, horizontal=False):
-    """Make an axial part for the AA holder or socket."""
-    bpy.ops.mesh.primitive_cylinder_add(
-        vertices=48, radius=radius, depth=length, location=center, rotation=(0, pi / 2 if horizontal else 0, 0)
-    )
-    obj = bpy.context.object
-    obj.name = name
-    obj.data.materials.append(finish)
-    bevel = obj.modifiers.new("Soft rim", "BEVEL")
-    bevel.width = min(0.026, length / 4)
-    bevel.segments = 3
-    return obj
-
-
-def _extent(obj, axis):
-    """Return world-coordinate bounds of a fitted mesh."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    coords = [(mesh.matrix_world @ vertex.co)[axis] for vertex in mesh.data.vertices]
-    return min(coords), max(coords)
-
-
-def _lead(name, coords, finish):
-    """Lay an insulated clip lead through a list of positions on the bench."""
-    curve = bpy.data.curves.new(name, "CURVE")
-    curve.dimensions = "3D"
-    curve.bevel_depth = 0.095
-    curve.bevel_resolution = 4
-    spline = curve.splines.new("BEZIER")
-    spline.bezier_points.add(len(coords) - 1)
-    for point, position in zip(spline.bezier_points, coords):
-        point.co = position
-        point.handle_left_type = point.handle_right_type = "AUTO"
-    curve.materials.append(finish)
-    bpy.context.collection.objects.link(bpy.data.objects.new(name, curve))
 
 
 def assemble() -> None:
@@ -73,20 +38,22 @@ def assemble() -> None:
     cell_length = d["cell_length"]
     radius, y = d["cell_diameter"] / 2, d["holder_y"]
     tray = box("Fused holder tray", (0, y, 0.1), (d["holder_length"], d["holder_depth"], 0.2), dark, 0.08)
-    cell = _round_part("AA jacket", (-0.08, y, radius + 0.2), radius, cell_length - 0.16, teal, horizontal=True)
-    button = _round_part("AA positive", (cell_length / 2 - 0.08, y, radius + 0.2), 0.25, 0.16, nickel, horizontal=True)
-    measured_length = _extent(button, 0)[1] - _extent(cell, 0)[0]
+    cell = beveled_cylinder("AA jacket", (-0.08, y, radius + 0.2), radius, cell_length - 0.16, teal, horizontal=True)
+    button = beveled_cylinder(
+        "AA positive", (cell_length / 2 - 0.08, y, radius + 0.2), 0.25, 0.16, nickel, horizontal=True
+    )
+    measured_length = mesh_extent(button, 0)[1] - mesh_extent(cell, 0)[0]
     if not isclose(measured_length, cell_length, abs_tol=0.00001):
         raise ValueError(f"AA length measured {measured_length:g} cm")
-    if not isclose(_extent(cell, 2)[0], _extent(tray, 2)[1], abs_tol=0.00001):
+    if not isclose(mesh_extent(cell, 2)[0], mesh_extent(tray, 2)[1], abs_tol=0.00001):
         raise ValueError("Seat the AA on the holder floor")
     for side in (-1, 1):
         half_width = d["holder_depth"] / 2
         box("Holder lip", (0, y + side * (half_width - 0.08), 0.40), (d["holder_length"], 0.16, 0.48), dark, 0.06)
         width = (d["holder_length"] - cell_length) / 2
         pad = box("AA end contact", (side * (cell_length + width) / 2, y, 0.8), (width, 0.8, 0.82), nickel, 0.022)
-        terminal_face = _extent(pad, 0)[side < 0]
-        cell_face = _extent(button if side > 0 else cell, 0)[side > 0]
+        terminal_face = mesh_extent(pad, 0)[side < 0]
+        cell_face = mesh_extent(button if side > 0 else cell, 0)[side > 0]
         if not isclose(terminal_face, cell_face, abs_tol=0.00001) or half_width - 0.16 <= radius:
             raise ValueError("AA must clear the tray walls and touch both end contacts")
         box("Polarity bar", (side * 1.77, y, 0.2 + 2 * radius), (0.33, 0.06, 0.018), ivory, 0.008)
@@ -96,9 +63,9 @@ def assemble() -> None:
     half_centre = d["terminal_spacing"] / 2
     box("Lamp base", (x, y, 0.23), (2 * half_centre + 0.55, 2.26, 0.46), orange, 0.14)
     for side in (-1, 1):
-        _round_part("Lamp contact", (x + side * half_centre, y, 0.52), 0.26, 0.35, nickel)
-    _round_part("Ceramic socket", (x, y, 0.66), 0.73, 0.47, ivory)
-    _round_part("Bulb collar", (x, y, 1.00), 0.53, 0.24, nickel)
+        beveled_cylinder("Lamp contact", (x + side * half_centre, y, 0.52), 0.26, 0.35, nickel)
+    beveled_cylinder("Ceramic socket", (x, y, 0.66), 0.73, 0.47, ivory)
+    beveled_cylinder("Bulb collar", (x, y, 1.00), 0.53, 0.24, nickel)
     bpy.ops.mesh.primitive_uv_sphere_add(radius=0.79, location=(x, y, 1.71))
     bpy.context.object.name = "Lit bulb illustration"
     bpy.context.object.data.materials.append(glow)
@@ -127,16 +94,19 @@ def assemble() -> None:
         pad = box("Clip jaw", (clip_x, spoon_y, 0.53), (0.54, 0.64, 0.24), nickel, 0.05)
         # Both spoon variants use the same contact envelope. The empty trial removes the sample.
         if not all(
-            _extent(handle, axis)[0] < _extent(pad, axis)[0] < _extent(pad, axis)[1] < _extent(handle, axis)[1]
+            mesh_extent(handle, axis)[0]
+            < mesh_extent(pad, axis)[0]
+            < mesh_extent(pad, axis)[1]
+            < mesh_extent(handle, axis)[1]
             for axis in (0, 1)
-        ) or not isclose(_extent(pad, 2)[0], _extent(handle, 2)[1], abs_tol=0.00001):
+        ) or not isclose(mesh_extent(pad, 2)[0], mesh_extent(handle, 2)[1], abs_tol=0.00001):
             raise ValueError("Each metal or plastic handle must seat under both jaws")
         box("Insulated clip body", (clip_x, spoon_y + 0.74, 0.58), (0.66, 1.18, 0.52), finish, 0.11)
         pads.append(pad)
-    if _extent(pads[0], 0)[1] >= _extent(pads[1], 0)[0]:
+    if mesh_extent(pads[0], 0)[1] >= mesh_extent(pads[1], 0)[0]:
         raise ValueError("The empty gap must leave the clip jaws apart")
 
-    _lead(
+    insulated_lead(
         "AA positive to lamp",
         [
             (3, d["holder_y"], 0.75),
@@ -148,12 +118,12 @@ def assemble() -> None:
         ],
         red,
     )
-    _lead(
+    insulated_lead(
         "Lamp to left clip",
         [(x - half_centre, y, 0.6), (-6.5, 0.15, 0.18), (-5.5, 0.3, 0.16), (left, spoon_y + 1.32, 0.58)],
         dark,
     )
-    _lead(
+    insulated_lead(
         "Right clip to AA negative",
         [
             (right, spoon_y + 1.32, 0.58),

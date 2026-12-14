@@ -11,24 +11,8 @@ Used by: tools/studio.py during local model preparation and illustrated publicat
 from math import isclose
 
 import bpy
-from mathutils import Vector
+from geometry import evaluated_box_bounds, flat_disc
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Read the three axis bounds in centimetres from the evaluated mesh."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    corners = [mesh.matrix_world @ Vector(vertex) for vertex in mesh.bound_box]
-    return [(min(axis), max(axis)) for axis in zip(*corners)]
-
-
-def _disc(name, position, radius, depth, finish):
-    """Place a shallow metal cylinder with a circular face."""
-    bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=radius, depth=depth, location=position)
-    disc = bpy.context.object
-    disc.name = name
-    disc.data.materials.append(finish)
-    return disc
 
 
 def assemble() -> None:
@@ -54,9 +38,9 @@ def assemble() -> None:
         for side in (-1, 1)
     ]
     coin_x, coin_y = centre + 0.8, -0.5
-    coin = _disc("One coin", (coin_x, coin_y, floor + thickness / 2), radius, thickness, nickel)
-    _disc("Coin bezel", (coin_x, coin_y, floor + thickness + 0.009), 0.94 * radius, 0.018, relief)
-    _disc("Inset face", (coin_x, coin_y, floor + thickness + 0.027), 0.80 * radius, 0.018, nickel)
+    coin = flat_disc("One coin", (coin_x, coin_y, floor + thickness / 2), radius, thickness, nickel)
+    flat_disc("Coin bezel", (coin_x, coin_y, floor + thickness + 0.009), 0.94 * radius, 0.018, relief)
+    flat_disc("Inset face", (coin_x, coin_y, floor + thickness + 0.027), 0.80 * radius, 0.018, nickel)
     bpy.ops.object.text_add(location=(coin_x, coin_y, floor + thickness + 0.037))
     numeral = bpy.context.object
     numeral.data.body = "1"
@@ -64,22 +48,22 @@ def assemble() -> None:
     numeral.data.align_y = "CENTER"
     numeral.data.size = 1.65
     numeral.data.materials.append(relief)
-    (left, right), (front, back), (base, top) = _bounds(coin)
-    (_, _), (_, _), (_, floor_top) = _bounds(tray)
+    (left, right), (front, back), (base, top) = evaluated_box_bounds(coin)
+    (_, _), (_, _), (_, floor_top) = evaluated_box_bounds(tray)
     checks = [
         isclose(base, floor_top, abs_tol=0.00001),
         isclose(top - base, thickness, abs_tol=0.00001),
         isclose(right - left, 2 * radius, abs_tol=0.00001),
-        _bounds(sides[0])[0][1] < left < right < _bounds(sides[1])[0][0],
-        _bounds(ends[0])[1][1] < front < back < _bounds(ends[1])[1][0],
+        evaluated_box_bounds(sides[0])[0][1] < left < right < evaluated_box_bounds(sides[1])[0][0],
+        evaluated_box_bounds(ends[0])[1][1] < front < back < evaluated_box_bounds(ends[1])[1][0],
     ]
     if not all(checks):
         raise ValueError("The coin must lie flat and completely inside the tray")
 
     sx, sy, sz = 9.5, 0, d["paper_thickness"]
     sheet = box("Slips for tally marks", (sx, sy, sz / 2), (d["paper_width"], d["paper_depth"], sz), paper, 0.01)
-    (p0, p1), (q0, q1), (_, paper_top) = _bounds(sheet)
-    if p0 <= _bounds(tray)[0][1]:
+    (p0, p1), (q0, q1), (_, paper_top) = evaluated_box_bounds(sheet)
+    if p0 <= evaluated_box_bounds(tray)[0][1]:
         raise ValueError("The record sheet must sit outside the toss tray")
     box("Pencil divider", (sx, sy, sz + 0.005), (0.07, 7.8, 0.01), ink, 0)
     sequence = d["example_tosses"]
@@ -96,7 +80,7 @@ def assemble() -> None:
             x = cx + 0.9 * (index % 4 - 1.5)
             y = sy + 2.5 - 2.15 * (index // 4)
             mark = box("Pencil tally", (x, y, paper_top + 0.005), (0.07, 1.3, 0.01), ink, 0)
-            (x0, x1), (y0, y1), (bottom, _) = _bounds(mark)
+            (x0, x1), (y0, y1), (bottom, _) = evaluated_box_bounds(mark)
             if not (p0 < x0 < x1 < p1 and q0 < y0 < y1 < q1 and isclose(bottom, paper_top, abs_tol=0.00001)):
                 raise ValueError("Each illustrative pencil mark must fit on the paper")
     tabletop = material("Blue-grey tabletop", (0.21, 0.36, 0.49), (12, 12, 12), 0.009, 0.82)

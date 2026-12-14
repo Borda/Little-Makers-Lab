@@ -22,4 +22,5 @@ The colours distinguish textures. The backing thickness and fibre profiles are i
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Hooks and loops* with Czech and English instructions, printable illustrations and a 3D assembly model.

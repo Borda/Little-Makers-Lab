@@ -13,28 +13,22 @@ Used by: tools/studio.py for the cloud tracker card and chapter illustrations.
 from math import atan, isclose, pi
 
 import bpy
+from geometry import mesh_bounds
 from studio import box, dimensions, light, material
-
-
-def _bounds(obj):
-    """Measure finished mesh vertices including the thickness of the marker strokes."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    points = [mesh.matrix_world @ vertex.co for vertex in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
 
 
 def _check_fit(pane, film, strips, marks):
     """Check tape contact on both sides of each edge and the clear drawing area between strips."""
-    (left, right), (glass, _), (bottom, top) = _bounds(pane)
-    (a, b), (front, back), (low, high) = _bounds(film)
+    (left, right), (glass, _), (bottom, top) = mesh_bounds(pane)
+    (a, b), (front, back), (low, high) = mesh_bounds(film)
     if not (left < a < b < right and bottom < low < high < top and isclose(back, glass, abs_tol=1e-5)):
         raise ValueError("The sheet must lie flat against the inside of the window")
     if not (isclose(b - a, 29.7, abs_tol=1e-5) and isclose(high - low, 21, abs_tol=1e-5)):
         raise ValueError("Use A4 in landscape orientation")
     margins = []
-    strokes = {mark.name: _bounds(mark) for mark in marks}
+    strokes = {mark.name: mesh_bounds(mark) for mark in marks}
     for strip in strips:
-        (x0, x1), (y0, y1), (z0, z1) = _bounds(strip)
+        (x0, x1), (y0, y1), (z0, z1) = mesh_bounds(strip)
         inside = min(x1, b) - max(x0, a)
         outside = x1 - x0 - inside
         if not (left < x0 < x1 < right and low < z0 < z1 < high and min(inside, outside) > 0):

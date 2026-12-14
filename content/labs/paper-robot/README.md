@@ -20,4 +20,5 @@ Estimated extra cost is CZK 0 with paper scraps, a borrowed ruler and a dark mar
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Lost paper robot* with Czech and English instructions, printable illustrations and a 3D assembly model.

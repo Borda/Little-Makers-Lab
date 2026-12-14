@@ -13,6 +13,7 @@ Used by: The shared studio script for the lab and chapter illustration workflows
 from math import cos, isclose, pi, radians, sin
 
 import bpy
+from geometry import mesh_bounds
 from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
@@ -63,13 +64,6 @@ def _lead(name, points, radius, finish):
         point.handle_left_type = point.handle_right_type = "AUTO"
     curve.materials.append(finish)
     bpy.context.collection.objects.link(bpy.data.objects.new(name, curve))
-
-
-def _bounds(obj):
-    """Measure finished mesh bounds in world coordinates."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    positions = [mesh.matrix_world @ vertex.co for vertex in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*positions)]
 
 
 def _peg(d, wood, metal, tape):
@@ -126,7 +120,7 @@ def _peg(d, wood, metal, tape):
             upper_parts.extend((contact, adhesive))
     _check_contacts(d, contacts, upper_parts, (peg_x, 0, pivot))
     for side, contact, (tip_x, tip_y, tip_z) in zip((-1, 1), contacts, tabs, strict=True):
-        (x0, x1), (y0, y1), (z0, z1) = _bounds(contact)
+        (x0, x1), (y0, y1), (z0, z1) = mesh_bounds(contact)
         if not (x0 < tip_x < x1 and y0 < tip_y < y1 and z0 < tip_z < z1 and side * tip_y > width / 2):
             raise ValueError("A clip must grip a foil tab clear of the wooden jaws")
         print(f"Foil clip tip lies {side * tip_y - width / 2:.2f} cm beyond the jaw edge")
@@ -144,7 +138,7 @@ def _check_contacts(d, contacts, upper_parts, hinge):
         for part, original in zip(upper_parts, originals, strict=True):
             part.matrix_world = motion @ original
         bpy.context.view_layer.update()
-        (lx, ly, lz), (ux, uy, uz) = map(_bounds, contacts)
+        (lx, ly, lz), (ux, uy, uz) = map(mesh_bounds, contacts)
         overlap_x = min(lx[1], ux[1]) - max(lx[0], ux[0])
         overlap_y = min(ly[1], uy[1]) - max(ly[0], uy[0])
         gap = uz[0] - lz[1]
@@ -171,11 +165,11 @@ def _cell(d, body, metal, teal):
         end_faces.append(box("Cell contact", (contact_x, y, z), (contact_width, 0.74, 0.68), metal, 0.02))
     shell = _cylinder("AA jacket", (x + 0.08, y, z), radius, cell_length - 0.16, teal, horizontal=True)
     button = _cylinder("Positive button", (x - cell_length / 2 + 0.08, y, z), 0.24, 0.16, metal, horizontal=True)
-    negative = _bounds(shell)[0][1]
-    positive = _bounds(button)[0][0]
+    negative = mesh_bounds(shell)[0][1]
+    positive = mesh_bounds(button)[0][0]
     if not (
-        isclose(_bounds(end_faces[0])[0][1], positive, abs_tol=0.00001)
-        and isclose(_bounds(end_faces[1])[0][0], negative, abs_tol=0.00001)
+        isclose(mesh_bounds(end_faces[0])[0][1], positive, abs_tol=0.00001)
+        and isclose(mesh_bounds(end_faces[1])[0][0], negative, abs_tol=0.00001)
     ):
         raise ValueError("Both holder contacts must meet the AA")
     for offset in (-1.79, 1.79):
@@ -211,7 +205,7 @@ def _clip(name, tip, direction, metal, sleeve, foil_thickness):
     for side in (-1, 1):
         jaw_z = z + side * (foil_thickness + jaw_thickness) / 2
         jaw = box(name + " steel jaw", (x, y + direction * 0.24, jaw_z), (0.35, 0.69, jaw_thickness), metal, 0.04)
-        contact_z = _bounds(jaw)[2][side < 0]
+        contact_z = mesh_bounds(jaw)[2][side < 0]
         if not isclose(contact_z, z + side * foil_thickness / 2, abs_tol=0.00001):
             raise ValueError(f"{name} must close against the foil")
     box(name + " boot", (x, y + direction * 0.87, z), (0.54, 0.90, 0.38), sleeve, 0.15)

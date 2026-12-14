@@ -16,4 +16,5 @@ The model measures aligned 8 × 8 cm faces and a total thickness of 0.564 cm in 
 
 ## 📝 Changelog
 
+- **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Layered cardboard* with Czech and English instructions, printable illustrations and a 3D assembly model.

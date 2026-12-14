@@ -14,22 +14,16 @@ from itertools import combinations
 from math import atan2, dist, isclose
 
 import bpy
+from geometry import mesh_bounds
 from mathutils import Vector
 from studio import box, dimensions, material
 
 
-def _bounds(obj):
-    """Measure finished mesh vertices along world axes, including bevels."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    points = [mesh.matrix_world @ vertex.co for vertex in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*points)]
-
-
 def _check_fit(d, sheet, clay, pencil, marks):
     """Check the contact heights and clearance for the entire trail on the paper."""
-    (left, right), (front, back), (base, paper) = _bounds(sheet)
-    (x0, x1), (y0, y1), (floor, crown) = _bounds(clay)
-    point, shaft, collar, eraser = map(_bounds, pencil)
+    (left, right), (front, back), (base, paper) = mesh_bounds(sheet)
+    (x0, x1), (y0, y1), (floor, crown) = mesh_bounds(clay)
+    point, shaft, collar, eraser = map(mesh_bounds, pencil)
     height = eraser[2][1] - point[2][0]
     if not (left < x0 < x1 < right and front < y0 < y1 < back):
         raise ValueError("The clay must sit entirely on the sheet")
@@ -53,7 +47,7 @@ def _check_fit(d, sheet, clay, pencil, marks):
 
     centres = []
     for mark in marks:
-        (a, b), (c, e), (bottom, _) = _bounds(mark)
+        (a, b), (c, e), (bottom, _) = mesh_bounds(mark)
         if not (x1 < a < b < right and front < c < e < back and isclose(bottom, paper, abs_tol=0.00001)):
             raise ValueError("Each mark must lie on the exposed paper")
         centres.append(((a + b) / 2, (c + e) / 2))
