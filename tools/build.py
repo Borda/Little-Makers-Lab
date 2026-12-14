@@ -33,6 +33,7 @@ CONTENT = ROOT / "content"
 LABS = CONTENT / "labs"
 CHAPTERS = CONTENT / "chapters"
 MODELS = ROOT / "build/models"
+LANGUAGE_CODE = re.compile(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*")
 IGNORE = shutil.ignore_patterns(
     "out", "samples", "art", "generated", "__pycache__", "*.blend", "*.pdf", "*.log", "*.aux"
 )
@@ -314,6 +315,7 @@ def catalogue() -> tuple[dict[str, Path], dict[str, Path]]:
         "model",
         "render",
         "illustrated",
+        "translation",
     }
     for slug in labs.keys() | chapters.keys():
         if not re.fullmatch("[a-z][a-z0-9-]*", slug) or slug in reserved:
@@ -324,6 +326,47 @@ def catalogue() -> tuple[dict[str, Path], dict[str, Path]]:
         if slug.startswith("chapter-") or slug.endswith("-template"):
             raise SystemExit(f"Lab name conflicts with generated file names: {slug}")
     return labs, chapters
+
+
+def languages() -> list[str]:
+    """Return the reviewed catalogue of published languages in its declared order."""
+    manifest = CONTENT / "langs/editions.txt"
+    if not manifest.is_file():
+        raise SystemExit(f"Missing language list: {manifest}")
+    codes = manifest.read_text(encoding="utf-8").splitlines()
+    if not codes or codes[0] != "cs":
+        raise SystemExit(f"{manifest} must start with cs.")
+    seen = set()
+    for code in codes:
+        if not LANGUAGE_CODE.fullmatch(code):
+            raise SystemExit(f"Invalid language code: {code} in {manifest}")
+        if code in seen:
+            raise SystemExit(f"Duplicate language code: {code} in {manifest}")
+        seen.add(code)
+    return codes
+
+
+def _scaffold_translation(language: str) -> None:
+    """Create missing Czech starting points for a draft translation."""
+    labs, chapters = catalogue()
+    sources = (
+        CONTENT / "langs/cs.yaml",
+        CONTENT / "guide/langs/cs.md",
+        *(manifest.parent / "langs/cs.yaml" for manifest in sorted(chapters.values())),
+        *(lab / "langs/cs.yaml" for lab in sorted(labs.values())),
+    )
+    created = 0
+    for source in sources:
+        target = source.with_stem(language)
+        original = source.read_bytes()
+        # Exclusive creation preserves drafts even if a second invocation reaches the same file first.
+        try:
+            with target.open("xb") as draft:
+                draft.write(original)
+        except FileExistsError:
+            continue
+        created += 1
+    print(f"Created {created} translation files for {language}. Review their Czech text before publication.")
 
 
 def ordered_chapters(chapters: dict[str, Path], name: str | None = None) -> list[tuple[str, dict]]:
@@ -527,10 +570,11 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
 
 
 def main() -> None:
-    """Validate a Make selection and publish the completed files from a temporary build."""
+    """Validate a Make selection, then list, scaffold or build its content."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "scope", choices=("book", "chapter", "lab", "list", "model", "render", "illustrated", "fingerprint")
+        "scope",
+        choices=("book", "chapter", "lab", "list", "model", "render", "illustrated", "fingerprint", "translation"),
     )
     parser.add_argument("name", nargs="?")
     parser.add_argument("--language", default="cs")
@@ -544,16 +588,20 @@ def main() -> None:
         parser.error("Choose a book, chapter or lab for a vector edition.")
     if args.pages and (args.scope != "lab" or not re.fullmatch(r"[1-9][0-9]{0,3}(-[1-9][0-9]{0,3})?", args.pages)):
         parser.error("Use PAGES=2 or PAGES=2-4 with a lab.")
-    if not re.fullmatch("[a-z][a-z0-9-]*", args.language):
+    if not LANGUAGE_CODE.fullmatch(args.language):
         parser.error("Expected a language code such as cs or en.")
     if (args.scope in {"chapter", "lab", "model", "render", "fingerprint"}) != bool(args.name):
         parser.error("Specify one name for chapter, lab, model, render or fingerprint.")
+    if args.scope == "translation":
+        if args.language == "cs":
+            parser.error("Set LANG_CODE to a translation language, such as de.")
+        _scaffold_translation(args.language)
+        return
     if args.scope == "list":
         labs, chapters = catalogue()
         if args.json:
-            languages = sorted(path.stem for path in (CONTENT / "langs").glob("*.yaml"))
             contents = {slug: chapter["labs"] for slug, chapter in ordered_chapters(chapters)}
-            print(json.dumps({"languages": languages, "chapters": contents}))
+            print(json.dumps({"languages": languages(), "chapters": contents}))
         else:
             for slug, path in sorted(chapters.items()):
                 print(f"{slug} -> {', '.join(read(path)['labs'])}")

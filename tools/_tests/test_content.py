@@ -1,4 +1,4 @@
-"""Verify that the checked-in lab and chapter sources can be used in either edition."""
+"""Verify content sources and the catalogue used by the published editions."""
 
 import hashlib
 import json
@@ -16,6 +16,7 @@ LABS = sorted(build.LABS.glob("*/meta.yaml"))
 CHAPTERS = sorted(build.CHAPTERS.glob("*/chapter.yaml"))
 LAB_NAMES = {path.parent.name for path in LABS}
 YOUNGEST = build.read(build.CONTENT / "project.yaml")["age_groups"][0]
+LANGUAGES = build.languages()
 
 
 def _translation_shape(value: object) -> object:
@@ -28,14 +29,28 @@ def _translation_shape(value: object) -> object:
 
 
 @pytest.mark.parametrize(
-    "source",
-    [pytest.param(path.parent, id=path.parent.name) for path in LABS + CHAPTERS],
+    "folder",
+    [pytest.param(path.parent / "langs", id=path.parent.name) for path in LABS + CHAPTERS],
 )
-def test_translations_keep_fields_and_item_counts(source: Path) -> None:
+@pytest.mark.parametrize("language", LANGUAGES[1:])
+def test_translations_keep_fields_and_item_counts(folder: Path, language: str) -> None:
     """Prevent missing fields, missing list entries and mismatched field types across editions."""
-    czech = build.read(source / "langs/cs.yaml")
-    english = build.read(source / "langs/en.yaml")
-    assert _translation_shape(czech) == _translation_shape(english)
+    czech = build.read(folder / "cs.yaml")
+    translated = build.read(folder / f"{language}.yaml")
+    assert _translation_shape(czech) == _translation_shape(translated)
+
+
+@pytest.mark.parametrize("language", LANGUAGES[1:])
+def test_shared_translations_keep_fields_and_template_terms(language: str) -> None:
+    """Preserve shared labels used for typesetting, including template-link keywords."""
+    folder = build.CONTENT / "langs"
+    czech = build.read(folder / "cs.yaml")
+    translated = build.read(folder / f"{language}.yaml")
+    # Template keywords have a different number of inflected forms in each language.
+    terms = translated.pop("sheet_terms")
+    assert isinstance(terms, list) and terms and all(isinstance(term, str) and term.strip() for term in terms)
+    czech.pop("sheet_terms")
+    assert _translation_shape(czech) == _translation_shape(translated)
 
 
 def _young_card(path: Path) -> bool:
@@ -75,14 +90,129 @@ def chapters() -> dict[Path, dict]:
 def test_list_json_preserves_publication_order(
     chapters: dict[Path, dict], monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
 ) -> None:
-    """Expose all languages and ordered chapter contents to automated builds."""
+    """Expose published languages and ordered chapter contents to automated builds."""
     monkeypatch.setattr(sys, "argv", ["build.py", "list", "--json"])
     build.main()
     result = json.loads(capsys.readouterr().out)
     ordered = sorted(chapters, key=lambda path: chapters[path]["number"])
     assert sorted(result) == ["chapters", "languages"]
-    assert result["languages"] == sorted(path.stem for path in (build.CONTENT / "langs").glob("*.yaml"))
+    assert result["languages"] == LANGUAGES
     assert list(result["chapters"].items()) == [(path.parent.name, chapters[path]["labs"]) for path in ordered]
+
+
+def test_list_json_excludes_unlisted_languages(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """Publish enabled languages in their reviewed order while ignoring YAML drafts."""
+    folder = tmp_path / "langs"
+    folder.mkdir()
+    (folder / "editions.txt").write_text("cs\nfr\nen\n", encoding="utf-8")
+    (folder / "cs.yaml").touch()
+    (folder / "en.yaml").touch()
+    (folder / "fr.yaml").touch()
+    (folder / "de.yaml").touch()
+    monkeypatch.setattr(build, "CONTENT", tmp_path)
+    monkeypatch.setattr(sys, "argv", ["build.py", "list", "--json"])
+
+    build.main()
+
+    assert json.loads(capsys.readouterr().out)["languages"] == ["cs", "fr", "en"]
+
+
+@pytest.mark.parametrize(
+    ("config", "error"),
+    [
+        pytest.param("", "start with cs", id="empty"),
+        pytest.param("en\ncs\n", "start with cs", id="czech-not-first"),
+        pytest.param("cs\nen\nen\n", "Duplicate language code: en", id="duplicate"),
+        pytest.param("cs\n../de\n", "Invalid language code: ../de", id="path-traversal"),
+        pytest.param("cs\npt--br\n", "Invalid language code: pt--br", id="empty-subtag"),
+    ],
+)
+def test_invalid_edition_lists_are_rejected(
+    config: str, error: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Reject catalogue settings that cannot safely identify published languages."""
+    folder = tmp_path / "langs"
+    folder.mkdir()
+    (folder / "editions.txt").write_text(config, encoding="utf-8")
+    monkeypatch.setattr(build, "CONTENT", tmp_path)
+
+    with pytest.raises(SystemExit, match=error):
+        build.languages()
+
+
+@pytest.fixture
+def draft_sources(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> tuple[Path, Path, Path, Path]:
+    """Prepare Czech sources for each format and content collection."""
+    lab = tmp_path / "labs/example-lab"
+    chapter = tmp_path / "chapters/example-chapter"
+    sources = (
+        tmp_path / "langs/cs.yaml",
+        tmp_path / "guide/langs/cs.md",
+        lab / "langs/cs.yaml",
+        chapter / "langs/cs.yaml",
+    )
+    for source in sources:
+        source.parent.mkdir(parents=True)
+        source.write_text(f"name: Český {source.parent.parent.name}\n", encoding="utf-8")
+    (lab / "meta.yaml").touch()
+    (chapter / "chapter.yaml").touch()
+    (tmp_path / "langs/editions.txt").write_text("cs\nen\n", encoding="utf-8")
+    monkeypatch.setattr(build, "CONTENT", tmp_path)
+    monkeypatch.setattr(build, "LABS", tmp_path / "labs")
+    monkeypatch.setattr(build, "CHAPTERS", tmp_path / "chapters")
+    return sources
+
+
+def test_translation_scaffold_fills_missing_files_and_preserves_edits(
+    draft_sources: tuple[Path, Path, Path, Path], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Copy Czech starting points without enabling the edition or rewriting a draft."""
+    labels, guide, lab, chapter = draft_sources
+    unrelated = guide.with_name("de.md")
+    unrelated.write_text("Entwurf.\n", encoding="utf-8")
+    monkeypatch.setattr(sys, "argv", ["build.py", "translation", "--language", "pt-br"])
+
+    build.main()
+
+    assert labels.with_name("pt-br.yaml").read_bytes() == labels.read_bytes()
+    assert lab.with_name("pt-br.yaml").read_bytes() == lab.read_bytes()
+    assert chapter.with_name("pt-br.yaml").read_bytes() == chapter.read_bytes()
+    assert guide.with_name("pt-br.md").read_bytes() == guide.read_bytes()
+    assert unrelated.read_text(encoding="utf-8") == "Entwurf.\n"
+    assert build.languages() == ["cs", "en"]
+
+    lab_draft = lab.with_name("pt-br.yaml")
+    lab_draft.write_text("name: Experimento\n", encoding="utf-8")
+    build.main()
+    assert lab_draft.read_text(encoding="utf-8") == "name: Experimento\n"
+
+
+@pytest.mark.parametrize(
+    ("language", "error"),
+    [
+        pytest.param("cs", "Set LANG_CODE to a translation language", id="source-language"),
+        pytest.param("../de", "Expected a language code", id="path-traversal"),
+        pytest.param("DE", "Expected a language code", id="uppercase"),
+    ],
+)
+def test_translation_rejects_source_or_unsafe_language(
+    language: str,
+    error: str,
+    draft_sources: tuple[Path, Path, Path, Path],
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """Reject Czech and malformed path components before creating translation files."""
+    before = {path for source in draft_sources for path in source.parent.rglob("*")}
+    monkeypatch.setattr(sys, "argv", ["build.py", "translation", "--language", language])
+
+    with pytest.raises(SystemExit) as exc:
+        build.main()
+    assert exc.value.code == 2
+    assert error in capsys.readouterr().err
+    assert {path for source in draft_sources for path in source.parent.rglob("*")} == before
 
 
 def test_chapter_fingerprint_tracks_manifest_and_ordered_render_inputs(
@@ -133,12 +263,11 @@ def test_chapter_readings_keep_order_and_three_illustrated_cases(manifest: Path)
     """Preserve reading and example order where it controls page layout and lab links."""
     folder = manifest.parent
     czech = build.read(folder / "langs/cs.yaml")["lessons"]
-    english = build.read(folder / "langs/en.yaml")["lessons"]
     assert 2 <= len(czech) <= 20
-    assert tuple(czech) == tuple(english)
-    assert [tuple(lesson["cases"]) for lesson in czech.values()] == [
-        tuple(lesson["cases"]) for lesson in english.values()
-    ]
+    readings = {lang: build.read(folder / f"langs/{lang}.yaml")["lessons"] for lang in LANGUAGES[1:]}
+    assert all(tuple(czech) == tuple(translated) for translated in readings.values())
+    cases = [tuple(lesson["cases"]) for lesson in czech.values()]
+    assert all(cases == [tuple(lesson["cases"]) for lesson in translated.values()] for translated in readings.values())
     assert all(len(lesson["cases"]) == 3 for lesson in czech.values())
     assert all((folder / "drawings" / f"{topic}.svg").is_file() for topic in czech)
 
@@ -157,12 +286,12 @@ def test_stage_drawings_and_cues(folder: Path) -> None:
     files = sorted(drawings.glob("build-*.svg"))
     assert [path.name for path in files] == [f"build-{i}.svg" for i in range(1, 5)]
     stages = build.read(folder / "langs/cs.yaml")["construction"]
-    translated = build.read(folder / "langs/en.yaml")["construction"]
+    translations = [build.read(folder / f"langs/{lang}.yaml")["construction"] for lang in LANGUAGES[1:]]
     signatures = set()
-    for path, stage, translation in zip(files, stages, translated, strict=True):
-        assert len(stage) == len(translation) == 2
+    for path, stage, *translated in zip(files, stages, *translations, strict=True):
+        assert len(stage) == 2 and all(len(entry) == 2 for entry in translated)
         for symbol in ("🧑", "💡", "💥"):
-            assert (symbol in stage[1]) == (symbol in translation[1])
+            assert all((symbol in stage[1]) == (symbol in entry[1]) for entry in translated)
         with pymupdf.open("svg", path.read_bytes()) as drawing:
             preview = drawing[0].get_pixmap(matrix=pymupdf.Matrix(0.6, 0.6))
             assert not preview.is_unicolor
@@ -172,13 +301,13 @@ def test_stage_drawings_and_cues(folder: Path) -> None:
 
 @pytest.mark.parametrize("manifest", [pytest.param(path, id=path.parent.name) for path in CHAPTERS])
 def test_local_reuse_link(manifest: Path) -> None:
-    """Keep the original build identifiable from a separately exported chapter in both languages."""
+    """Keep the original build identifiable from a separately exported chapter in each edition."""
     labs = build.read(manifest)["labs"]
     for slug in labs:
         source = build.LABS / slug
         reuse = build.read(source / "meta.yaml").get("reuse")
         if reuse:
             assert reuse in labs and reuse != slug
-            for lang in ("cs", "en"):
+            for lang in LANGUAGES:
                 path = Path("langs") / f"{lang}.yaml"
                 assert build.read(build.LABS / reuse / path)["title"] in (source / path).read_text(encoding="utf-8")

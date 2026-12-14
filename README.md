@@ -2,7 +2,7 @@
 
 # 🧪 Little Makers Lab
 
-**Česky** · [Kniha a kapitoly zdarma](https://borda.github.io/Little-Makers-Lab/) · [Most z jednoho listu na 20 minut](https://borda.github.io/Little-Makers-Lab/labs/paper-bridge/) · [Podělte se o zkušenost](https://borda.github.io/Little-Makers-Lab/community/)
+**Česky** · [Kniha a kapitoly zdarma](https://borda.github.io/Little-Makers-Lab/cs/) · [Most z jednoho listu na 20 minut](https://borda.github.io/Little-Makers-Lab/cs/labs/paper-bridge/) · [Podělte se o zkušenost](https://borda.github.io/Little-Makers-Lab/cs/community/)
 
 **English** · [Free book and chapters](https://borda.github.io/Little-Makers-Lab/en/) · [Try a one-sheet bridge in 20 minutes](https://borda.github.io/Little-Makers-Lab/en/labs/paper-bridge/) · [Share your experience](https://borda.github.io/Little-Makers-Lab/en/community/)
 
@@ -189,23 +189,23 @@ Open `build/illustrated/cs/book.pdf` or `build/illustrated/en/book.pdf`. Run onl
 
 The [Build book workflow](.github/workflows/build-book.yaml) runs `make lint` in a dedicated job alongside pytest on pull requests and pushes to `main`. After tests and catalogue checks pass, the workflow builds the vector books. Illustrated chapters start once every vector book has built and uploaded successfully. A lint failure remains visible in the workflow and does not block PDF builds or uploads. Download the artifacts from the workflow run within one day.
 
-| Edition     | One job per                        | Download                        | Reproduce locally                    |
-| ----------- | ---------------------------------- | ------------------------------- | ------------------------------------ |
-| Vector      | Language in `content/langs/*.yaml` | Complete book in that language  | `make book LANG_CODE=en VECTOR=1`    |
-| Illustrated | Chapter in `content/chapters/`     | Czech and English chapter PDFs  | `make chapter vehicles LANG_CODE=cs` |
-| Illustrated | All chapter parts together         | Both complete illustrated books | `make illustrated LANG_CODE=en`      |
+| Edition     | One job per                    | Download                          | Reproduce locally                    |
+| ----------- | ------------------------------ | --------------------------------- | ------------------------------------ |
+| Vector      | Language in `editions.txt`     | Complete book in that language    | `make book LANG_CODE=en VECTOR=1`    |
+| Illustrated | Chapter in `content/chapters/` | One archive with all translations | `make chapter vehicles LANG_CODE=cs` |
+| Illustrated | Language in `editions.txt`     | One complete illustrated book     | `make illustrated LANG_CODE=en`      |
 
 The workflow caches uv downloads and pre-commit environments. Illustrated jobs restore the latest available PNGs and manifests for their chapter, then verify each requested image before reuse. These caches exclude Blender scenes and published PDFs.
 
-For a full run, each chapter job renders once, then typesets Czech and English. The English pass requires the verified images from the Czech pass. Each job also saves the two chapter bodies before adding standalone page numbers and contents. One assembly job combines those bodies in publication order and adds the book cover, map, cross-chapter links, global page numbers and linked contents. It needs neither TeX nor Blender.
+Each chapter job reads the languages from `make list FORMAT=json`. It renders once in Czech and typesets later editions with `REUSE_RENDERS=1`. A missing or stale image stops that pass. The artifact `chapter-<slug>-illustrated` contains `<language>/chapter-<slug>.pdf` for every enabled language. A full run also saves each chapter body before standalone page numbers and contents are added. One assembly job per language combines the bodies with shared artwork, adds navigation and verifies the illustrated book without TeX or Blender.
 
 Each build checks page size, artwork, lab bookmarks and links from the chapter map and contents. Up to ten illustrated chapters render at once. Each vector job checks all the chapter exports while assembling the book and uploads only the book.
 
-For a focused run, open **Actions → Build book → Run workflow**. Enter a language code such as `en` for one vector book or a chapter slug such as `vehicles` for one illustrated chapter without building the vector books. Leave both fields empty to build everything. Use `make list` to see valid chapter names.
+For a focused run, open **Actions → Build book → Run workflow**. Enter a language code such as `en` for one vector book or a chapter slug such as `vehicles` for one illustrated chapter in all enabled languages without building the vector books. Leave both fields empty to build everything. Use `make list` to see valid chapter names.
 
 ### Bilingual download site
 
-The [MkDocs site](mkdocs.yml) serves Czech at the root and English at `/en/`. Edit the short introductions and interface text in [docs/pages](docs/pages/) and the shared layout in [docs/theme](docs/theme/). The [site builder](tools/website.py) reads the book palette, translated chapter titles and questions, then generates a cover, chapter map and first experiment preview for every chapter. Full workflow builds publish both languages, with a choice of illustrated or vector books and separate illustrated chapter PDFs. A local preview also works with just the vector books and Czech chapters. In that case English previews open the corresponding pages of the English book.
+The [MkDocs site](mkdocs.yml) serves Czech at `/cs/` and English at `/en/`. At the root, a saved manual choice takes priority over the browser’s ordered language preferences. English is the fallback, including without JavaScript. No location lookup is used. A language-specific link always wins. The switcher keeps the current guide or chapter and selects the corresponding PDF. Older unprefixed Czech guide links redirect to `/cs/`. Edit the short introductions and interface text in [docs/pages](docs/pages/) and the shared layout in [docs/theme](docs/theme/). The [site builder](tools/website.py) reads the book palette, translated chapter titles and questions, then generates a cover, chapter map and first experiment preview for every chapter. Full workflow builds publish both languages, with a choice of illustrated or vector books and separate illustrated chapter PDFs. A local preview also works with just the vector books and Czech chapters. In that case English previews open the corresponding pages of the English book.
 
 The [lab finder](https://borda.github.io/Little-Makers-Lab/en/labs/) works from the same age, duration and supply fields as the book. [Discovery hooks](tools/discovery.py) generate chapter and guide pages, [catalogue filters](docs/langs/), translated URLs, search metadata, linked breadcrumbs and social previews. Update both language files together. The quick and lesson shortcuts set the maximum time to 20 or 45 minutes. Themed links select a collection in the same catalogue. Shared links retain dropdown selections and omit free-text searches. Allow extra time for setup and cleanup. Budgets use the longer time estimate. Review age, adult help and preparation for the actual group.
 
@@ -221,6 +221,15 @@ Open [the Czech site](http://127.0.0.1:8000/Little-Makers-Lab/) or [the English 
 Use `make docs` for a strict static build in `build/site/`. The docs profile needs no Blender or TeX. To use extracted workflow artifacts instead, run `make docs ARTIFACTS=build/artifacts` with each artifact in its own named directory. Missing inputs stop the build.
 
 Full workflow runs assemble the website from the same run’s PDF artifacts. Only pushes to `main` deploy the result. Select **GitHub Actions** as the source in **Settings → Pages** before the first deployment. Pull requests and complete manual runs build the Pages artifact for inspection. Filtered runs skip the site.
+
+### Optional website analytics
+
+The [Pages workflow](.github/workflows/build-book.yaml) supports two independent providers. Only a production push to `main` includes configured destinations in HTML. Local previews, manual workflow runs, pull requests and the language redirect page omit the integration.
+
+- **GoatCounter** uses the public site code `little-makers-lab` for this repository. No API key is required. Change `GOATCOUNTER_SITE` in the workflow to select another hosted site or remove it to turn off GoatCounter. Forks do not inherit this destination.
+- **Google Analytics** reads the repository Actions secret `GA_MEASUREMENT_ID`. Provide the public measurement ID alone, such as `G-XXXXXXXXXX`. Never supply an API secret or a Tag Manager container ID. Leave it unset and rebuild to remove Google Analytics.
+
+A localized banner offers one adult opt-in for the listed providers. Neither tracker loads before acceptance. Both choices last 12 months in local storage and sync across tabs. Reopen Privacy settings in the footer to change the decision. Changing the destinations requires a fresh choice. Withdrawal disables tracking, expires project analytics cookies when Google Analytics is active and reloads the page. The banner requests an adult declaration but cannot verify age or who uses a shared browser. See [analytics settings and verification](docs/outreach.md#-optional-analytics-for-adults) before publication.
 
 ## 🗂️ Where to edit
 
@@ -279,7 +288,17 @@ Add each lab slug to the ordered `labs` list in `content/chapters/<chapter>/chap
 
 Shared labels live in `content/langs/`. Chapters and labs each keep their own `langs/` alongside the manifest. The symbol keys live in `content/guide/langs/`.
 
-For another language, copy the Czech YAML files for shared labels, chapters and labs to the new language code. After translating the values, build a German edition with `make book LANG_CODE=de` or a single card with `make lab paper-bridge LANG_CODE=de`. Missing translations stop the build.
+Use German as an example. Run the following from the repository root.
+
+```bash
+make translation LANG_CODE=de
+make lab paper-bridge LANG_CODE=de VECTOR=1
+```
+
+1. The first command copies missing Czech labels, symbol guide, chapter and lab files. It preserves existing work on reruns. Translate the values, retaining stable keys, list order, measurements, safety advice and references. The command does not translate prose.
+2. Proof individual drafts, then run `make book LANG_CODE=de VECTOR=1`. After editorial review add `de` on its own line in [editions.txt](content/langs/editions.txt). Keep Czech first. Run `make test` and check `make list FORMAT=json`. CI builds enabled editions only.
+3. To publish a matching website, translate [the Czech homepage and interface](docs/pages/cs/index.md) into `docs/pages/de/index.md`, including `language`, `language_name`, `locale` and `age_units`. Translate [the topic catalogue](docs/langs/cs.yaml) into `docs/langs/de.yaml` in the same change. The website uses enabled editions with topic files. Keep Czech for shared artwork and English for the fallback.
+4. Build the site with the matching PDFs and check the language switch, downloads, search and page size. The deployment checks a 1 GB site budget. A language can stay available as workflow artifacts while its website is in preparation.
 
 ## 🎨 Vector artwork and local files
 

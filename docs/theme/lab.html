@@ -1,8 +1,8 @@
-{% set t = lab.text %} {% set guide = lab.meta.layout == 'guide' %} {% set cs = lang == 'cs' %} {% set pdf = base_url ~
-'/' ~ lab.pdf %} {% macro preview(index) %} {% if lab.sheets[index] is defined %}
+{% set t = lab.text %} {% set guide = lab.meta.layout == 'guide' %} {% set pdf = base_url ~ '/' ~ lab.pdf %} {% macro
+preview(index) %} {% if lab.sheets[index] is defined %}
 <a class="lab-preview" href="{{ base_url }}/{{ lab.sheets[index] | e }}">
   <img loading="lazy" src="{{ base_url }}/{{ lab.sheets[index] | e }}" alt="" />
-  {{ 'Zvětšit stranu' if cs else 'Enlarge page' }} {{ index + 1 }} ↗
+  {{ ui.enlarge_page | e }} {{ index + 1 }} ↗
 </a>
 {% endif %} {% endmacro %} {% macro sequence(steps, offset=0, checkpoints=[]) %}
 <ol class="lab-steps" start="{{ offset + 1 }}">
@@ -33,8 +33,8 @@
       <p>{{ t.young_task | e }}</p>
       {% endif %}
       <div class="actions">
-        <a class="button" href="{{ pdf | e }}">{{ 'Otevřít v PDF' if cs else 'Open in PDF' }} ↗</a>
-        <button type="button" data-print hidden>{{ 'Vytisknout návod' if cs else 'Print guide' }}</button>
+        <a class="button" href="{{ pdf | e }}">{{ ui.pdf_open | e }} ↗</a>
+        <button type="button" data-print hidden>{{ ui.print_lab | e }}</button>
       </div>
     </div>
     <img src="{{ base_url }}/{{ lab.image | e }}" alt="{{ lab.title | e }}" />
@@ -66,14 +66,13 @@
   <section class="lab-template lab-stage">
     <div>
       <h2>{{ text.guide.print | e }}</h2>
-      <p>{{ 'Šablony tiskni z PDF.' if cs else 'Print templates from the PDF.' }} {{ text.guide.scale | e }}</p>
+      <p>{{ ui.print_templates | e }} {{ text.guide.scale | e }}</p>
       {% if t.legend %}
       <p>{{ t.legend | e }}</p>
       {% endif %} {% if t.craft_title %}
       <p><strong>{{ t.craft_title | e }}</strong> · {{ t.craft_hint | e }}</p>
-      {% endif %} {% if guide %}<a href="{{ base_url }}/{{ lab.sheets[0] | e }}"
-        >{{ 'Zvětšit úvodní stranu' if cs else 'Enlarge opening page' }} ↗</a
-      >{% endif %}
+      {% endif %} {% if guide %}<a href="{{ base_url }}/{{ lab.sheets[0] | e }}">{{ ui.enlarge_first | e }} ↗</a>{%
+      endif %}
     </div>
     <div class="lab-patterns">
       {% for index in range(lab.sheets | length - (2 if guide and t.craft_title else 1), lab.sheets | length) %}
@@ -216,7 +215,7 @@
   </section>
   {% endif %} {% if lab.related %}
   <section class="lab-section lab-related">
-    <h2>{{ 'Zkus také' if cs else 'Try next' }}</h2>
+    <h2>{{ ui.try_next | e }}</h2>
     <div class="grid">
       {% for other in lab.related %}
       <a href="{{ base_url }}/{{ other.url | e }}">

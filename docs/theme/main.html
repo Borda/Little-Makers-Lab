@@ -7,16 +7,17 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{{ title | e }} · {{ text.book_name | e }}</title>
     <link rel="canonical" href="{{ canonical | e }}" />
-    <link rel="alternate" hreflang="cs" href="{{ domain }}{{ route }}" />
-    <link rel="alternate" hreflang="en" href="{{ domain }}en/{{ route }}" />
-    <link rel="alternate" hreflang="x-default" href="{{ domain }}{{ route }}" />
-    {% if not route and lang == 'cs' %} {% if google %}
+    {% for code in editions %}
+    <link rel="alternate" hreflang="{{ code }}" href="{{ domain }}{{ code }}/{{ route }}" />
+    {% endfor %}
+    <link rel="alternate" hreflang="x-default" href="{{ domain }}{{ 'en/' ~ route if route else '' }}" />
+    {% if router %} {% if google %}
     <meta name="google-site-verification" content="{{ google | e }}" />
     {% endif %} {% if bing %}
     <meta name="msvalidate.01" content="{{ bing | e }}" />
     {% endif %} {% endif %}
     <meta property="og:type" content="{{ 'article' if lab else 'website' }}" />
-    <meta property="og:locale" content="{{ 'cs_CZ' if lang == 'cs' else 'en_US' }}" />
+    <meta property="og:locale" content="{{ ui.locale | e }}" />
     <meta property="og:site_name" content="{{ text.book_name | e }}" />
     <meta property="og:title" content="{{ title | e }}" />
     <meta property="og:description" content="{{ description | e }}" />
@@ -32,6 +33,7 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
     <meta name="description" content="{{ description | e }}" />
     <link rel="icon" href="{{ base_url }}/plane.svg" />
     <link rel="stylesheet" href="{{ base_url }}/style.css" />
+    <script defer src="{{ base_url }}/language.js"></script>
     {% if not route %}
     <script defer src="{{ base_url }}/gallery.js"></script>
     {% endif %} {% if labs %}
@@ -52,21 +54,16 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
           <a class="find" href="{{ base_url }}/{{ prefix }}labs/">{{ ui.find }}</a>
           <a href="{{ base_url }}/{{ prefix }}#chapters">{{ ui.chapters }}</a>
           <a href="{{ base_url }}/{{ prefix }}community/">{{ ui.feedback }}</a>
-          <div class="languages">
+          <div class="languages" {% if router %}data-language-entry{% endif %}>
+            {% for code in editions %}
             <a
-              href="{{ base_url }}/{{ route }}"
-              lang="cs"
-              aria-label="Česky"
-              aria-current="{{ 'page' if lang == 'cs' else 'false' }}"
-              >CS</a
+              href="{{ base_url }}/{{ code }}/{{ route }}"
+              lang="{{ code }}"
+              aria-label="{{ editions[code].ui.language_name | e }}"
+              aria-current="{{ 'page' if lang == code else 'false' }}"
+              >{{ code | upper }}</a
             >
-            <a
-              href="{{ base_url }}/en/{{ route }}"
-              lang="en"
-              aria-label="English"
-              aria-current="{{ 'page' if lang == 'en' else 'false' }}"
-              >EN</a
-            >
+            {% endfor %}
           </div>
         </nav>
       </div>
@@ -80,14 +77,20 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
             <h1>{{ text.slogan.split('. ')[0] }}.<br /><span>{{ text.slogan.split('. ')[1] }}</span></h1>
             {{ page.content }}
             <div class="actions">
-              <a class="button" download href="{{ book }}">{{ ui.illustrated if illustrated else ui.vector }} ↓</a>
+              <a
+                class="button"
+                download
+                href="{{ book }}"
+                data-goatcounter-click="download/{{ lang }}/{{ 'illustrated' if illustrated else 'vector' }}"
+                >{{ ui.illustrated if illustrated else ui.vector }} ↓</a
+              >
               <small
                 >PDF{% if not illustrated %} {{ ui.no_renders }}{% endif %} · {{ edition.illustrated_size if illustrated
                 else edition.size }} MB</small
               >
             </div>
             {% if illustrated %}
-            <a class="alternative" download href="{{ vector }}"
+            <a class="alternative" download href="{{ vector }}" data-goatcounter-click="download/{{ lang }}/vector"
               >{{ ui.smaller }} {{ ui.no_renders }} · {{ edition.size }} MB ↓</a
             >
             {% endif %}
@@ -125,7 +128,14 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
             <div class="links">
               <a class="sample" href="{{ target }}">{{ ui.preview }} ↗</a>
               {% if card.standalone %}
-              <a download href="{{ pdf }}" hreflang="{{ lang }}">{{ ui.chapter_pdf }} ↓</a>
+              <a
+                download
+                href="{{ pdf }}"
+                data-goatcounter-click="download/{{ lang }}/chapter-{{ card.slug }}"
+                data-goatcounter-title="{{ card.title | e }}"
+                hreflang="{{ lang }}"
+                >{{ ui.chapter_pdf }} ↓</a
+              >
               {% else %}
               <a href="{{ target }}">{{ ui.open }} ↗</a>
               {% endif %}
@@ -149,9 +159,28 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
       </dialog>
       {% endif %}
       <section class="wrap share">
-        <a href="{{ base_url }}/{{ share }}" download>{{ ui.poster }} ↓</a>
-        <button hidden data-copy data-done="{{ ui.copied }}">{{ ui.copy }}</button>
-        <button hidden data-share>{{ ui.share }} ↗</button>
+        <a href="{{ base_url }}/{{ share }}" download>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+          </svg>
+          {{ ui.poster | e }}
+        </a>
+        <button hidden data-copy data-done="{{ ui.copied | e }}">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <rect x="8" y="8" width="13" height="13" rx="3" />
+            <path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2" />
+          </svg>
+          <span aria-live="polite">{{ ui['copy'] | e }}</span>
+        </button>
+        <button hidden data-share>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="5" cy="12" r="3" />
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <path d="m8 10.5 7-4m-7 7 7 4" />
+          </svg>
+          {{ ui.share | e }}
+        </button>
         <input hidden readonly value="{{ canonical | e }}" aria-label="URL" />
       </section>
       <aside class="wrap topics">
@@ -181,8 +210,55 @@ edition.illustrated_size is not none %} {% set book = downloads ~ '/illustrated.
         <a href="{{ base_url }}/{{ prefix }}contributors/">{{ ui.credits }}</a>
         <a href="{{ repo }}/discussions">{{ ui.discussion }} ↗</a>
         <a href="{{ repo }}">GitHub ↗</a>
+        {% if (analytics_id or goatcounter) and not router %}
+        <button type="button" class="privacy" data-privacy aria-controls="analytics" aria-expanded="false" hidden>
+          {{ ui.analytics_settings | e }}
+        </button>
+        {% endif %}
         <span>{{ project.credit }} · <a href="{{ project.license_url }}">{{ project.license }}</a></span>
       </div>
+      {% if (analytics_id or goatcounter) and not router %}
+      <section
+        class="analytics"
+        id="analytics"
+        tabindex="-1"
+        aria-labelledby="analytics-title"
+        data-analytics="{{ analytics_id | e }}"
+        data-goatcounter="{{ goatcounter | e }}"
+        data-root="{{ domain | e }}"
+        hidden
+      >
+        <button type="button" data-dismiss aria-label="{{ ui.analytics_close | e }}">×</button>
+        <h2 id="analytics-title">{{ ui.analytics_heading | e }}</h2>
+        <p>
+          {{ ui.analytics_notice | e }} {% if analytics_id %}Google Analytics (cookies){% endif %}{% if analytics_id and
+          goatcounter %}, {% endif %}{% if goatcounter %}GoatCounter{% endif %}.
+        </p>
+        <details>
+          <summary>{{ ui.analytics_details | e }}</summary>
+          <p>{{ ui.analytics_duration | e }}</p>
+          {% if analytics_id %}
+          <p>
+            {{ ui.analytics_google | e }}
+            <a href="https://policies.google.com/technologies/partner-sites?hl={{ lang }}" rel="noreferrer"
+              >{{ ui.analytics_privacy | e }} ↗</a
+            >
+          </p>
+          {% endif %} {% if goatcounter %}
+          <p>
+            {{ ui.analytics_goat | e }}
+            <a href="https://www.goatcounter.com/help/privacy" rel="noreferrer">{{ ui.goat_privacy | e }} ↗</a>
+          </p>
+          {% endif %}
+          <p>{{ ui.analytics_rights | e }}</p>
+        </details>
+        <div>
+          <button type="button" data-accept aria-pressed="false">{{ ui.analytics_accept | e }}</button>
+          <button type="button" data-reject aria-pressed="false">{{ ui.analytics_reject | e }}</button>
+        </div>
+      </section>
+      <script src="{{ base_url }}/analytics.js" defer></script>
+      {% endif %}
     </footer>
   </body>
 </html>

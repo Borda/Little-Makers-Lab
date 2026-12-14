@@ -12,7 +12,7 @@ One sentence about a real attempt can improve the next printout. Adults can writ
 
 For example, “On the one-sheet bridge, we folded the short sides first. An arrow on each long edge would have helped.” If a step seems unsafe, stop and describe the concern without repeating it.
 
-Ask open questions in [Discussions](https://github.com/Borda/Little-Makers-Lab/discussions) or use **Show and tell** to exchange results. For help with printing or setup, see [support](SUPPORT.md). You can also browse the [English](https://borda.github.io/Little-Makers-Lab/en/community/) or [Czech](https://borda.github.io/Little-Makers-Lab/community/) community page.
+Ask open questions in [Discussions](https://github.com/Borda/Little-Makers-Lab/discussions) or use **Show and tell** to exchange results. For help with printing or setup, see [support](SUPPORT.md). You can also browse the [English](https://borda.github.io/Little-Makers-Lab/en/community/) or [Czech](https://borda.github.io/Little-Makers-Lab/cs/community/) community page.
 
 ## 🛠️ Improve the website, book or tools
 

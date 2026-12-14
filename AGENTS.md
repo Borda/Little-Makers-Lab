@@ -125,6 +125,13 @@ Keep each experiment’s unique Python scripts in its own `scripts/` directory. 
 
 Use editable SVGs and geometry scripts as the primary artwork. Keep generated diagrams, scenes, renders, PDFs, Blender exports, photos and raster previews local, including intermediate bitmaps.
 
+### Editable SVG sources
+
+- Keep versioned SVGs multiline. Prefer one graphical element per line so a small edit produces a focused Git diff. Group related parts with `<g>` where useful.
+- Preserve unrelated formatting and element order. When editing a dense drawing, split only the affected markup at element boundaries. Avoid bulk reformatting or changing path precision for readability.
+- Keep static artwork usable in print and without JavaScript. For web animations, target meaningful groups with shared CSS and JavaScript. Keep generated frames out of Git.
+- If minification is useful, apply it only to generated website copies. Preserve the source SVGs and any IDs, classes and data attributes needed by the renderer or animation.
+
 ### Geometry and illustrations
 
 - Build an internal 3D model for every experiment. Store its dimensions in centimetres in `dimensions.yaml` and its unique geometry and fit checks in a Python script in the lab’s `scripts/` directory. Share scene setup and rendering in `tools/studio.py`.

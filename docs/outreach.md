@@ -1,33 +1,33 @@
 # 📣 Share Little Makers Lab
 
-Start with one question and a link that opens the activity in the reader’s language. The [Czech bridge](https://borda.github.io/Little-Makers-Lab/labs/paper-bridge/) and [English bridge](https://borda.github.io/Little-Makers-Lab/en/labs/paper-bridge/) take about 20 minutes. The guide invites a prediction, a count and a second attempt. Family trials are pending.
+Start with one question and a link that opens the activity in the reader’s language. The [Czech bridge](https://borda.github.io/Little-Makers-Lab/cs/labs/paper-bridge/) and [English bridge](https://borda.github.io/Little-Makers-Lab/en/labs/paper-bridge/) take about 20 minutes. The guide invites a prediction, a count and a second attempt. Family trials are pending.
 
 ## 🧭 Choose a starting point
 
-| Audience            | Czech                                                                  | English                                                                   | Invitation                                                                |
-| ------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| Families            | [Doma](https://borda.github.io/Little-Makers-Lab/labs/)                | [At home](https://borda.github.io/Little-Makers-Lab/en/labs/)             | Ask everyone for a guess before adding the first block.                   |
-| Teachers            | [Ve škole](https://borda.github.io/Little-Makers-Lab/labs/?minutes=45) | [In class](https://borda.github.io/Little-Makers-Lab/en/labs/?minutes=45) | Compare group results. Which conditions were the same?                    |
-| Clubs and libraries | [Kroužky](https://borda.github.io/Little-Makers-Lab/labs/)             | [Clubs](https://borda.github.io/Little-Makers-Lab/en/labs/)               | Set up a demonstration station. Let each visitor predict a result.        |
-| Home educators      | [Domácí vzdělávání](https://borda.github.io/Little-Makers-Lab/labs/)   | [Homeschooling](https://borda.github.io/Little-Makers-Lab/en/labs/)       | Save the first sketch and count. Return later to test the middle support. |
+| Audience            | Czech                                                                     | English                                                                   | Invitation                                                                |
+| ------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Families            | [Doma](https://borda.github.io/Little-Makers-Lab/cs/labs/)                | [At home](https://borda.github.io/Little-Makers-Lab/en/labs/)             | Ask everyone for a guess before adding the first block.                   |
+| Teachers            | [Ve škole](https://borda.github.io/Little-Makers-Lab/cs/labs/?minutes=45) | [In class](https://borda.github.io/Little-Makers-Lab/en/labs/?minutes=45) | Compare group results. Which conditions were the same?                    |
+| Clubs and libraries | [Kroužky](https://borda.github.io/Little-Makers-Lab/cs/labs/)             | [Clubs](https://borda.github.io/Little-Makers-Lab/en/labs/)               | Set up a demonstration station. Let each visitor predict a result.        |
+| Home educators      | [Domácí vzdělávání](https://borda.github.io/Little-Makers-Lab/cs/labs/)   | [Homeschooling](https://borda.github.io/Little-Makers-Lab/en/labs/)       | Save the first sketch and count. Return later to test the middle support. |
 
 ## ✉️ Invitations to adapt
 
 ### Family newsletter or parent group
 
-> Kolik kostek unese papír mezi dvěma knihami? Nejdřív si tipněte. Pak porovnejte rovný list se dvěma různě vysokými přehyby. Na [Most z jednoho listu](https://borda.github.io/Little-Makers-Lab/labs/paper-bridge/) stačí asi 20 minut. Který tvar vás překvapil? Návod zdarma od Borovec et al.
+> Kolik kostek unese papír mezi dvěma knihami? Nejdřív si tipněte. Pak porovnejte rovný list se dvěma různě vysokými přehyby. Na [Most z jednoho listu](https://borda.github.io/Little-Makers-Lab/cs/labs/paper-bridge/) stačí asi 20 minut. Který tvar vás překvapil? Návod zdarma od Borovec et al.
 
 > How many blocks can a sheet of paper hold between two books? Make a guess, then compare a flat sheet with two different fold heights. Allow about 20 minutes for [A one-sheet bridge](https://borda.github.io/Little-Makers-Lab/en/labs/paper-bridge/). Which shape surprised you? Free guide by Borovec et al.
 
 ### Teacher or home education newsletter
 
-> Co musíme nechat stejné, abychom mohli porovnat nosnost tří papírových mostů? Zkuste ve dvojicích [Most z jednoho listu](https://borda.github.io/Little-Makers-Lab/labs/paper-bridge/). Knihy nechte 15 cm od sebe a po každé kostce počkejte tři sekundy. Dospělí, [napište nám](https://borda.github.io/Little-Makers-Lab/community/), který krok by potřeboval lepší obrázek. Borovec et al.
+> Co musíme nechat stejné, abychom mohli porovnat nosnost tří papírových mostů? Zkuste ve dvojicích [Most z jednoho listu](https://borda.github.io/Little-Makers-Lab/cs/labs/paper-bridge/). Knihy nechte 15 cm od sebe a po každé kostce počkejte tři sekundy. Dospělí, [napište nám](https://borda.github.io/Little-Makers-Lab/cs/community/), který krok by potřeboval lepší obrázek. Borovec et al.
 
 > What should stay the same when you compare three paper bridges? Try [A one-sheet bridge](https://borda.github.io/Little-Makers-Lab/en/labs/paper-bridge/) in pairs. Keep the books 15 cm apart and wait three seconds after each block. Adults, [tell us](https://borda.github.io/Little-Makers-Lab/en/community/) which step could use a clearer picture. Borovec et al.
 
 ### Club, library or maker space
 
-> Hledáte pokus na stanoviště v knihovně nebo kroužku? Jeden staví, druhý počítá kostky a pak si role vymění. Kdo nejlépe odhadne, kolik kostek most unese? [Vyberte si pokus pro kroužek](https://borda.github.io/Little-Makers-Lab/labs/) od Borovec et al.
+> Hledáte pokus na stanoviště v knihovně nebo kroužku? Jeden staví, druhý počítá kostky a pak si role vymění. Kdo nejlépe odhadne, kolik kostek most unese? [Vyberte si pokus pro kroužek](https://borda.github.io/Little-Makers-Lab/cs/labs/) od Borovec et al.
 
 > Need a hands-on station for a library or club? One person builds a paper bridge, the other counts blocks, then they swap roles. Whose guess comes closest? [Choose a club activity](https://borda.github.io/Little-Makers-Lab/en/labs/) by Borovec et al.
 
@@ -35,7 +35,7 @@ Start with one question and a link that opens the activity in the reader’s lan
 
 Use a vertical crop of the finished object with clear contrast and a short question. Keep the folded edges and supports visible. Use separate pins for each language. Set the destination to the corresponding activity page. Include the source and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) credit and note any crop or other edit.
 
-- **Česky** · [Papírový most pro děti](https://borda.github.io/Little-Makers-Lab/labs/paper-bridge/) — Jak pomůže přehyb? Porovnejte tři tvary mostu za 20 minut. Návod k vytištění zdarma. Borovec et al. · CC BY 4.0 · Výřez.
+- **Česky** · [Papírový most pro děti](https://borda.github.io/Little-Makers-Lab/cs/labs/paper-bridge/) — Jak pomůže přehyb? Porovnejte tři tvary mostu za 20 minut. Návod k vytištění zdarma. Borovec et al. · CC BY 4.0 · Výřez.
 - **English** · [Paper bridge experiment for kids](https://borda.github.io/Little-Makers-Lab/en/labs/paper-bridge/) — Can a fold help a paper bridge hold more blocks? Test three shapes in 20 minutes. Free printable guide. Borovec et al. · CC BY 4.0 · Cropped.
 - **Alt text for a matching image** · Papírový most se zvednutými okraji mezi dvěma knihami nese kostky. / A paper bridge with raised edges holds blocks between two books.
 
@@ -75,3 +75,16 @@ Keep third-party analytics, advertising pixels and individual tracking links off
 | Issues and Discussions                                                                                                                             | Distinct trial reports, unclear steps and resolved corrections                 | Count a report once if it moves between channels. Use recurring questions to choose the next revision.                                            |
 
 Keep only aggregate notes. Leave PDF download counts unknown when no source measures them. Search clicks, stars and clones cannot establish how many children completed a guide.
+
+## 📊 Optional analytics for adults
+
+Keep the browser choice separate from provider retention. Check [GA4 retention](https://support.google.com/analytics/answer/7667196) in Admin and review [EU data handling](https://support.google.com/analytics/answer/12017362). Check whether individual page views are enabled in GoatCounter. Its [eight-hour in-memory window](https://www.goatcounter.com/help/privacy) concerns repeat visits only.
+
+The [GoatCounter pixel endpoint](https://www.goatcounter.com/help/pixel) receives a page title and path with the project and language prefixes. The site omits the query string, fragment, cookies and referrer. It sends these requests directly because the hosted script also includes the page query. The homepage uses [click events](https://www.goatcounter.com/help/events) for PDF downloads. Look for `download/cs/illustrated`, `download/en/vector` or `download/en/chapter-structures`. The counters measure clicks on download buttons, excluding PDF previews and links that open a guide at a particular page.
+
+Use the [Google tag](https://developers.google.com/tag-platform/gtagjs) directly with one GA4 stream across the localized site. The loader uses `gtm.js` with the public `G-` identifier. Adding a separate Tag Manager snippet could double-count visits or bypass the opt-in. The root language router does not load analytics.
+
+1. Before publication, confirm that the notice identifies the controller and contact, purposes and legal basis, recipients, transfers and safeguards, retention, rights and complaint route. Check the actual provider settings, arrangements for children and shared devices, and evidence of consent with the site owner. A browser choice alone cannot establish parental authority. Keep advertising integrations and Google signals off. Manage [enhanced measurement](https://support.google.com/analytics/answer/9216061) in the GA4 web stream, including file downloads, site search, form interactions and browser history changes. Check that events do not include personal data or free-text queries. A click does not prove that a file finished downloading.
+2. Configure the repository secret as described in the [setup guide](../README.md#optional-website-analytics). The client limits the initial page address to its origin and path, clears the referrer field and denies advertising consent. Stream-side settings can collect additional events. Never add child identifiers or free-text searches as event parameters.
+3. Run `node tools/_tests/analytics.cjs` to exercise the controls offline. After deployment, use a fresh browser profile, confirm that no measurement requests appear before consent, then accept as an adult. Check the language path in each configured dashboard. Click a chapter download and check its event in GoatCounter. Reopen the site in another tab to check the saved choice. Withdraw consent through Privacy settings in the footer and verify that further navigation sends no events.
+4. Interpret analytics as a sample of opted-in visits. Use the independent search reports above for discovery. The language switch remembers its own preference independently of analytics.

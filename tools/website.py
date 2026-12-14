@@ -10,6 +10,7 @@ Used by: The MkDocs theme through the on_env hook.
 
 import logging
 import os
+import re
 import shutil
 import tempfile
 from pathlib import Path
@@ -18,7 +19,32 @@ import pymupdf
 from social_cards import write_card
 from typeset import age_range
 
-from build import CONTENT, ROOT, catalogue, ordered_chapters, read
+from build import CONTENT, ROOT, catalogue, languages, ordered_chapters, read
+
+
+def analytics_settings() -> tuple[str, str]:
+    """Expose public analytics destinations only in a production Pages build."""
+    if os.getenv("GITHUB_EVENT_NAME") != "push" or os.getenv("GITHUB_REF") != "refs/heads/main":
+        return "", ""
+    code = os.getenv("GA_MEASUREMENT_ID", "")
+    if code and not re.fullmatch(r"G-[A-Z0-9]{10}", code):
+        raise ValueError("GA_MEASUREMENT_ID must contain only a GA4 measurement ID such as G-XXXXXXXXXX.")
+    site = os.getenv("GOATCOUNTER_SITE", "")
+    if site and not re.fullmatch(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?", site):
+        raise ValueError("GOATCOUNTER_SITE must be a hosted site name without the domain.")
+    return code, f"https://{site}.goatcounter.com/count" if site else ""
+
+
+def site_languages() -> list[str]:
+    """Publish enabled editions with site copy, keeping the image source and fallback available."""
+    codes = [
+        code
+        for code in languages()
+        if (ROOT / "docs/langs" / f"{code}.yaml").is_file() and (ROOT / "docs/pages" / code / "index.md").is_file()
+    ]
+    if not {"cs", "en"}.issubset(codes):
+        raise ValueError("The site needs Czech artwork and an English fallback.")
+    return codes
 
 
 def pdf_source(language: str, chapter: str = "", *, illustrated: bool = False) -> Path:
@@ -26,7 +52,7 @@ def pdf_source(language: str, chapter: str = "", *, illustrated: bool = False) -
     artifacts = os.environ.get("ARTIFACTS")
     if chapter:
         directory = Path("build/chapters") / language
-        artifact = f"chapter-{chapter}-{language}-illustrated"
+        artifact = f"chapter-{chapter}-illustrated/{language}"
         filename = f"chapter-{chapter}.pdf"
     else:
         edition = "illustrated" if illustrated else "vector"
@@ -102,8 +128,8 @@ def illustrated_book(language: str, vector: Path) -> Path | None:
 
 
 def standalone_chapter(language: str, slug: str, titles: list[str]) -> Path | None:
-    """Ignore incomplete local English drafts and require every chapter in a full CI run."""
-    optional = language == "en" and not os.environ.get("ARTIFACTS")
+    """Ignore incomplete local translation drafts and require every chapter in a full CI run."""
+    optional = language != "cs" and not os.environ.get("ARTIFACTS")
     try:
         source = pdf_source(language, slug)
     except FileNotFoundError:
@@ -131,7 +157,7 @@ def lab_data(slug: str, language: str) -> dict:
     meta = read(folder / "meta.yaml")
     copy = read(folder / "langs" / f"{language}.yaml")
     ages = age_range(meta["age"])
-    prefix = "" if language == "cs" else "en/"
+    prefix = f"{language}/"
     return {
         "slug": slug,
         "title": copy["title"],
@@ -180,7 +206,7 @@ def chapter_labs(pdf, start, end, refs, card, language, site, labels):
 
 def chapter_cards(site, language, chapters, paths, labels, book, full):
     """Use chapter-local bookmarks for standalone PDFs and global bookmarks for book fallbacks."""
-    prefix = "" if language == "cs" else "en/"
+    prefix = f"{language}/"
     cards = []
     for slug, chapter in chapters:
         copy = read(paths[slug].parent / "langs" / f"{language}.yaml")
@@ -258,13 +284,14 @@ def on_shutdown() -> None:
 
 def on_env(env, *, config, files):
     """Populate localized cards after MkDocs has cleaned its output directory."""
+    env.globals["analytics_id"], env.globals["goatcounter"] = ("", "") if _preview_dir else analytics_settings()
     site = Path(_preview_dir.name) if _preview_dir else Path(config.site_dir)
     images = site / "images"
     images.mkdir(parents=True, exist_ok=True)
     _labs, paths = catalogue()
     chapters = ordered_chapters(paths)
     editions = _preview_editions if _preview_dir else {}
-    for language in ("cs", "en"):
+    for language in site_languages():
         downloads = site / "downloads" / language
         downloads.mkdir(parents=True, exist_ok=True)
         labels = read(CONTENT / "langs" / f"{language}.yaml")

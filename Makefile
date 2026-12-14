@@ -11,7 +11,7 @@ ifneq ($(wildcard /Library/TeX/texbin/xelatex),)
 export PATH := $(PATH):/Library/TeX/texbin
 endif
 
-.PHONY: install lint test docs docs-serve cs en book list illustrated $(SELECT_TARGETS)
+.PHONY: install lint test docs docs-serve cs en book list illustrated translation $(SELECT_TARGETS)
 install:
 ifeq ($(OS),Windows_NT)
 	@echo Skipping installation on Windows.
@@ -43,12 +43,15 @@ book illustrated:
 list:
 	@"$(PYTHON)" tools/build.py list $(if $(filter json,$(FORMAT)),--json)
 
+translation:
+	@"$(PYTHON)" tools/build.py translation --language "$$LANG_CODE"
+
 ifneq ($(filter $(SELECT_TARGETS),$(firstword $(MAKECMDGOALS))),)
 ifneq ($(words $(MAKECMDGOALS)),2)
 $(error Choose one name after $(firstword $(MAKECMDGOALS)). See make list)
 endif
 export SELECTOR := $(word 2,$(MAKECMDGOALS))
-ifneq ($(filter install lint test docs docs-serve cs en book list illustrated $(SELECT_TARGETS),$(SELECTOR)),)
+ifneq ($(filter install lint test docs docs-serve cs en book list illustrated translation $(SELECT_TARGETS),$(SELECTOR)),)
 $(error Reserved name. See make list)
 endif
 .PHONY: $(SELECTOR)

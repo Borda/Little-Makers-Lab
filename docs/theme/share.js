@@ -10,7 +10,7 @@ copy.hidden = false;
 copy.onclick = async () => {
   try {
     await navigator.clipboard.writeText(address.value);
-    copy.textContent = copy.dataset.done;
+    copy.querySelector("span").textContent = copy.dataset.done;
   } catch {
     address.hidden = false;
     address.select();

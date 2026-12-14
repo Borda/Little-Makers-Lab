@@ -4,6 +4,7 @@ from pathlib import Path
 
 import pymupdf
 import pytest
+import website
 from website import chapter_pages, lab_data, lab_ranges, pdf_source, standalone_chapter, write_previews
 
 
@@ -17,10 +18,16 @@ def test_artifacts_never_fall_back_to_local_build(tmp_path: Path, monkeypatch: p
     monkeypatch.setenv("ARTIFACTS", "run")
     with pytest.raises(FileNotFoundError, match="book-en-vector"):
         pdf_source("en")
-    chapter = Path("run/chapter-vehicles-cs-illustrated/chapter-vehicles.pdf")
+    chapter = Path("run/chapter-vehicles-illustrated/cs/chapter-vehicles.pdf")
     chapter.parent.mkdir(parents=True)
     chapter.touch()
     assert pdf_source("cs", "vehicles") == chapter
+    with pytest.raises(FileNotFoundError, match="illustrated/en/"):
+        pdf_source("en", "vehicles")
+    english = chapter.parent.parent / "en" / chapter.name
+    english.parent.mkdir()
+    english.touch()
+    assert pdf_source("en", "vehicles") == english
 
 
 def test_preview_uses_translated_bookmarks():
@@ -100,7 +107,7 @@ def test_partial_local_chapter_is_never_offered_as_a_complete_download(tmp_path:
     assert standalone_chapter("en", "space", ["Sundial"]) == chapter
     assert standalone_chapter("en", "space", ["Sundial", "Eclipse"]) is None
     monkeypatch.setenv("ARTIFACTS", "run")
-    folder = Path("run/chapter-space-en-illustrated")
+    folder = Path("run/chapter-space-illustrated/en")
     folder.mkdir(parents=True)
     chapter.rename(folder / chapter.name)
     with pytest.raises(ValueError, match="chapter-space"):
@@ -123,4 +130,70 @@ def test_lab_data_preserves_ranges_and_guide_instructions():
     bridge = lab_data("paper-bridge", "cs")
     assert bridge["minutes_max"] == 20
     assert "15" in bridge["steps"][0]
-    assert bridge["url"] == "labs/paper-bridge/"
+    assert bridge["url"] == "cs/labs/paper-bridge/"
+
+
+def test_draft_site_waits_for_both_home_and_topics(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """An incomplete website must not block or expose an otherwise publishable book translation."""
+    monkeypatch.setattr(website, "ROOT", tmp_path)
+    monkeypatch.setattr(website, "languages", lambda: ["cs", "en", "de", "fr"])
+    for code in ("cs", "en", "de", "fr", "it"):
+        home = tmp_path / "docs/pages" / code / "index.md"
+        topics = tmp_path / "docs/langs" / f"{code}.yaml"
+        home.parent.mkdir(parents=True)
+        topics.parent.mkdir(exist_ok=True)
+        if code != "de":
+            home.touch()
+        if code != "fr":
+            topics.touch()
+    assert website.site_languages() == ["cs", "en"]
+    (tmp_path / "docs/pages/de/index.md").touch()
+    assert website.site_languages() == ["cs", "en", "de"]
+    (tmp_path / "docs/pages/en/index.md").rename(tmp_path / "draft.md")
+    with pytest.raises(ValueError, match="English fallback"):
+        website.site_languages()
+
+
+def test_analytics_only_in_production(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Never include the production identifier in a local, manual or pull request build."""
+    monkeypatch.setenv("GOATCOUNTER_SITE", "example")
+    monkeypatch.setenv("GA_MEASUREMENT_ID", "G-TEST123456")
+    monkeypatch.delenv("GITHUB_EVENT_NAME", raising=False)
+    monkeypatch.delenv("GITHUB_REF", raising=False)
+    assert website.analytics_settings() == ("", "")
+    monkeypatch.setenv("GITHUB_REF", "refs/heads/main")
+    for event in ("pull_request", "workflow_dispatch"):
+        monkeypatch.setenv("GITHUB_EVENT_NAME", event)
+        assert website.analytics_settings() == ("", "")
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "push")
+    monkeypatch.setenv("GITHUB_REF", "refs/heads/preview")
+    assert website.analytics_settings() == ("", "")
+    monkeypatch.setenv("GITHUB_REF", "refs/heads/main")
+    assert website.analytics_settings() == ("G-TEST123456", "https://example.goatcounter.com/count")
+    monkeypatch.delenv("GA_MEASUREMENT_ID")
+    assert website.analytics_settings() == ("", "https://example.goatcounter.com/count")
+    monkeypatch.delenv("GOATCOUNTER_SITE")
+    assert website.analytics_settings() == ("", "")
+    monkeypatch.setenv("GA_MEASUREMENT_ID", "G-TEST123456")
+    assert website.analytics_settings() == ("G-TEST123456", "")
+
+
+@pytest.mark.parametrize("site", ["example.org", "example/path", "example@host", "-bad"])
+def test_goatcounter_requires_a_site_name(site: str, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Keep the endpoint on the hosted GoatCounter service."""
+    monkeypatch.setenv("GITHUB_REF", "refs/heads/main")
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "push")
+    monkeypatch.setenv("GOATCOUNTER_SITE", site)
+    with pytest.raises(ValueError, match="GOATCOUNTER_SITE"):
+        website.analytics_settings()
+
+
+@pytest.mark.parametrize("value", ["GTM-TEST1234", "G-TEST123456\nother", "ID:G-TEST123456", "<script>"])
+def test_invalid_analytics_secret_is_never_published(value: str, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Reject container IDs and malformed values without echoing the secret."""
+    monkeypatch.setenv("GITHUB_REF", "refs/heads/main")
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "push")
+    monkeypatch.setenv("GA_MEASUREMENT_ID", value)
+    with pytest.raises(ValueError, match="GA_MEASUREMENT_ID") as error:
+        website.analytics_settings()
+    assert value not in str(error.value)

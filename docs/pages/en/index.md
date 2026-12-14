@@ -22,6 +22,47 @@ feedback: How did your experiment go?
 pending: Awaiting trials with children
 credits: Acknowledgements
 language: en
+analytics_heading: Optional analytics for adults
+analytics_notice: Help us see which guides readers use. With your permission we use
+analytics_settings: Privacy settings
+analytics_details: How analytics works
+analytics_duration: All guides work without analytics. If children share this browser, leave analytics off. We remember your choice in this browser for 12 months. Change it anytime in Privacy settings in the footer.
+analytics_rights: Analytics is voluntary. Withdrawing consent stops future measurement without affecting prior processing. Where applicable, you can request access, correction, erasure, restriction or portability of your data and complain to a data protection authority. Never post personal details in public discussions.
+analytics_google: Google Analytics uses session cookies and receives information about pages you visit, interactions and your device. Retention of user and event data depends on the property settings. Aggregate reports can last longer.
+analytics_goat: GoatCounter counts page views and clicks to download book and chapter PDFs without using cookies. To recognise repeat visits, it keeps the IP address and browser information in memory for up to 8 hours. Statistics are stored in Finland and Germany.
+goat_privacy: How GoatCounter uses data
+analytics_privacy: How Google uses data
+analytics_close: Close without changing settings
+analytics_accept: I’m an adult and agree
+analytics_reject: Disable analytics
+language_name: English
+locale: en_US
+back_to_labs: Back to experiments
+sources: Sources and verification
+enlarge_page: Enlarge page
+pdf_open: Open in PDF
+print_lab: Print guide
+print_templates: Print templates from the PDF.
+enlarge_first: Enlarge opening page
+try_next: Try next
+search_label: Find a lab
+search_hint: Title, chapter, material or tool
+all_chapters: all
+all_labs: All experiments
+material: Material
+material_hint: Try cardboard
+child_age: Child’s age
+any_age: Any age
+max_time: Maximum time
+any_time: Any duration
+any_difficulty: All levels
+clear_filters: Clear filters
+selection: In this selection
+full_selection: In the full catalogue
+out_of: of
+catalogue: Full catalogue
+no_results: Try a shorter word or clear a filter.
+age_units: {}
 chapters: Chapters
 browse: Explore the chapters
 illustrated: Download the illustrated book

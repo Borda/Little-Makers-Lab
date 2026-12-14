@@ -10,11 +10,13 @@ Used by: MkDocs after the PDF catalogue in website.py has prepared the guide art
 """
 
 import os
+from html import escape
 from pathlib import Path
 from urllib.parse import urlencode
 
 from mkdocs.structure.files import File  # type: ignore[import-not-found,import-untyped]
 from social_cards import write_card
+from website import site_languages
 
 from build import ROOT, catalogue, lab_version, ordered_chapters, read
 
@@ -31,7 +33,16 @@ def on_files(files, *, config):
     ordered = ordered_chapters(chapters)
     guides = dict.fromkeys(ref for _, chapter in ordered for ref in chapter["labs"])
     paths = ["labs", *(f"labs/{ref}" for ref in guides), *(f"chapters/{slug}" for slug in chapters)]
-    for language, prefix in (("cs", ""), ("en", "en/")):
+    codes = site_languages()
+    # MkDocs discovers draft homepages even before the edition or its topics are ready.
+    for source in list(files.documentation_pages()):
+        if source.src_uri.split("/", 1)[0] not in codes:
+            files.remove(source)
+    # Serve a usable English page at the entry point even without JavaScript.
+    home = (ROOT / "docs/pages/en/index.md").read_text(encoding="utf-8")
+    files.append(File.generated(config, "index.md", content=home))
+    for language in codes:
+        prefix = f"{language}/"
         topics = read(ROOT / "docs/langs" / f"{language}.yaml")
         for path in [*paths, *topics]:
             if path in SHORTCUTS:
@@ -47,7 +58,7 @@ def on_env(env, *, config, files):
     config.extra["publication"] = env.globals["project"]
     site = Path(config.site_dir)
     for lang, edition in editions.items():
-        prefix = "" if lang == "cs" else "en/"
+        prefix = f"{lang}/"
         ui = files.get_file_from_path(prefix + "index.md").page.meta
         topics = read(ROOT / "docs/langs" / f"{lang}.yaml")
         cards = edition["cards"]
@@ -95,8 +106,25 @@ def on_env(env, *, config, files):
                 ui["ages"],
                 edition["labels"]["book_name"],
             )
-    if editions["cs"]["topics"].keys() != editions["en"]["topics"].keys():
+    if any(edition["topics"].keys() != editions["cs"]["topics"].keys() for edition in editions.values()):
         raise ValueError("Missing audience translation")
+    # Preserve pre-prefix Czech links without adding duplicate entries to the sitemap.
+    for path in [
+        "labs",
+        *(f"labs/{slug}" for slug in editions["cs"]["labs"]),
+        *(f"chapters/{slug}" for slug in editions["cs"]["by_slug"]),
+        *editions["cs"]["topics"],
+    ]:
+        folder = site / path
+        folder.mkdir(parents=True, exist_ok=True)
+        target = escape("../" * len(path.split("/")) + f"cs/{path}/", quote=True)
+        (folder / "index.html").write_text(
+            f'<!doctype html><html lang="cs"><meta charset="utf-8"><title>Česky</title>'
+            f'<link rel="canonical" href="{target}"><a href="{target}">Česky</a>'
+            "<script>location.replace(document.links[0].href + location.search + location.hash)</script>"
+            f'<noscript><meta http-equiv="refresh" content="0;url={target}"></noscript></html>',
+            encoding="utf-8",
+        )
     return env
 
 
@@ -114,14 +142,15 @@ def feedback_links(lab: dict, ui: dict, canonical: str) -> list[tuple[str, str]]
 
 def on_page_context(context, *, page, config, nav):
     """Resolve equivalent language URLs and describe only the content visible on this page."""
-    lang = "en" if page.url.startswith("en/") else "cs"
-    prefix = "en/" if lang == "en" else ""
+    router = not page.url
+    lang = "en" if router else page.url.split("/", 1)[0]
+    prefix = f"{lang}/"
     route = page.url.removeprefix(prefix)
     edition = config.extra["catalogue"][lang]
     text, ui = edition["labels"], edition["ui"]
     brand = text["book_name"]
     base = config.site_url.rstrip("/") + "/"
-    canonical = base + page.url
+    canonical = base + prefix + route
     title, description = ui["headline"], ui["summary"]
     lab = card = topic = None
     labs = []
@@ -188,6 +217,7 @@ def on_page_context(context, *, page, config, nav):
             }
         )
     context.update(
+        router=router,
         lang=lang,
         prefix=prefix,
         route=route,
