@@ -36,7 +36,7 @@ jobs:
         timeout-minutes: 5
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         timeout-minutes: 5
         with:
           enable-cache: true
@@ -68,7 +68,7 @@ jobs:
         timeout-minutes: 5
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         timeout-minutes: 5
         with:
           enable-cache: true
@@ -109,7 +109,7 @@ jobs:
         timeout-minutes: 5
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         timeout-minutes: 5
         with:
           enable-cache: true
@@ -151,7 +151,7 @@ jobs:
         timeout-minutes: 5
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         timeout-minutes: 5
         with:
           enable-cache: true
@@ -215,7 +215,7 @@ jobs:
         timeout-minutes: 5
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         timeout-minutes: 5
         with:
           enable-cache: true
@@ -264,7 +264,7 @@ jobs:
         timeout-minutes: 5
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         timeout-minutes: 5
         with:
           enable-cache: true
@@ -345,4 +345,4 @@ jobs:
     steps:
       - id: deployment
         timeout-minutes: 20
-        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
