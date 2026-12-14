@@ -3,35 +3,37 @@ name = "little-makers-lab"
 version = "0.0.0"
 description = "Local publishing tools for the Little Makers Lab family workshop book"
 readme = "README.md"
-authors = [{ name = "Borovec et al." }]
+authors = [ { name = "Borovec et al." } ]
 requires-python = ">=3.11"
-dependencies = ["PyYAML>=6,<7", "PyMuPDF>=1.26.1,<2"]
+dependencies = [ "pymupdf>=1.26.1,<2", "pyyaml>=6,<7" ]
 
 [dependency-groups]
-test = ["pytest>=8,<10"]
-lint = ["pre-commit>=4,<5"]
-docs = ["mkdocs>=1.6,<2"]
+test = [ "pytest>=8,<10" ]
+docs = [ "mkdocs>=1.6,<2" ]
+lint = [ "pre-commit>=4,<5" ]
 
 # The build scripts use the checkout's content and templates. Only install dependencies.
 [tool.uv]
 package = false
 
-[tool.pytest.ini_options]
-testpaths = ["tools/_tests", ".github/scripts/_tests"]
-pythonpath = ["tools", ".github/scripts"]
-addopts = "--strict-markers --strict-config"
-
 [tool.ruff]
 target-version = "py311"
 line-length = 120
-
-[tool.ruff.lint.isort]
 # Keep tools/build.py first-party even when a clean checkout has no build/ directory.
-known-first-party = ["build"]
+lint.isort.known-first-party = [ "build" ]
 
 [tool.docformatter]
 wrap-summaries = 120
 wrap-descriptions = 0
 
+[tool.pyproject-fmt]
+# Do not advertise Python versions that nobody tests.
+generate_python_version_classifiers = false
+
 [tool.mypy]
-mypy_path = ["tools", ".github/scripts"]
+mypy_path = [ "tools", ".github/scripts" ]
+
+[tool.pytest]
+ini_options.testpaths = [ "tools/_tests", ".github/scripts/_tests" ]
+ini_options.pythonpath = [ "tools", ".github/scripts" ]
+ini_options.addopts = "--strict-markers --strict-config"
