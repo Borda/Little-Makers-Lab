@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <!-- A window with a bright view outside. -->
+  <path d="M24 34H164V242H24Z" fill="#CDE8F2" stroke="#153449" stroke-width="4"/>
+  <path d="M36 196L60 170L84 196L112 162L150 196V230H36Z" fill="#9CCB8E" stroke="#153449" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M94 34V242M24 138H164" stroke="#F2F0E8" stroke-width="10"/>
+  <path d="M24 34H164V242H24Z" fill="none" stroke="#153449" stroke-width="4"/>
+  <!-- The table. -->
+  <path d="M176 284H592V296H176Z" fill="#C98B55" stroke="#925932" stroke-width="3"/>
+  <!-- The small orange box sticks out behind the large box. -->
+  <path d="M419 187H494L531 212H456Z" fill="#F29A5C" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M456 212H531V281H456Z" fill="#E8742A" stroke="#153449" stroke-width="3"/>
+  <path d="M456 212H531V226H456Z" fill="#D2601C" stroke="#153449" stroke-width="2.5"/>
+  <!-- The large teal box with its white lid. -->
+  <path d="M185 170H415L460 200H230Z" fill="#F2F0E8" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M230 200H460V284H230Z" fill="#2E7D8C" stroke="#153449" stroke-width="3"/>
+  <path d="M230 200H460V219H230Z" fill="#F2F0E8" stroke="#153449" stroke-width="3"/>
+  <path d="M185 170L230 200V284L185 254Z" fill="#256674" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M185 170L230 200V219L185 189Z" fill="#E3E0D6" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <!-- The magnifier taped over the hole, handle to the side. -->
+  <path d="M214 250L254 278" stroke="#2B2B2B" stroke-width="10"/>
+  <ellipse cx="204" cy="236" rx="15" ry="27" fill="#2B2B2B"/>
+  <ellipse cx="204" cy="236" rx="11" ry="22" fill="#CDE8F2" stroke="#153449" stroke-width="2"/>
+  <path d="M197 218Q201 226 200 236" fill="none" stroke="#FFFAEF" stroke-width="3"/>
+  <path d="M196 204L212 214V222L196 212Z" fill="#FFD23F" stroke="#925932" stroke-width="1.5"/>
+  <path d="M196 252L212 262V270L196 260Z" fill="#FFD23F" stroke="#925932" stroke-width="1.5"/>
+</svg>

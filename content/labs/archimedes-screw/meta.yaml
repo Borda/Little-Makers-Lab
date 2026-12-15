@@ -1,0 +1,12 @@
+model: archimedes-screw
+views:
+  preview: { position: [-34, -78, 52], target: [2, 0, 7], lens: 50, size: [1440, 880] }
+  lab: { position: [-32, -80, 46], target: [2, 0, 7], lens: 54, size: [1440, 760] }
+minutes: 40
+age: 8–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: "20"
+comparison: drawings/directions.svg

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="112" viewBox="0 0 500 112">
+  <path d="M250 4V108" stroke="#C1D5DD" stroke-width="3"/>
+  <!-- Without stones, seen from above. Scale 2.5 px per cm: chalk lines at 20, 40 and 60 cm from the wick. -->
+  <circle cx="40" cy="42" r="12.5" fill="#D5DBE0" stroke="#153449" stroke-width="2.5"/>
+  <circle cx="40" cy="42" r="4.75" fill="#FFF8E8" stroke="#153449" stroke-width="2"/>
+  <circle cx="40" cy="42" r="2" fill="#FF9F1C"/>
+  <path d="M90 30V54M140 30V54M190 30V54" fill="none" stroke="#7D8A93" stroke-width="3"/>
+  <path d="M190 37H200V47H190Z" fill="#1E8584" stroke="#153449" stroke-width="2"/>
+  <path d="M200 33H243Q247 33 247 42Q247 51 243 51H200Z" fill="#249492" stroke="#153449" stroke-width="2"/>
+  <path d="M219 51V74H226V51Z" fill="#249492" stroke="#153449" stroke-width="2"/>
+  <text x="90" y="104" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">20</text>
+  <text x="140" y="104" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">40</text>
+  <text x="190" y="104" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">60</text>
+  <!-- With a closed ring of 8 stones 3 cm from the dish. The same dish and the same chalk lines. -->
+  <circle cx="295" cy="42" r="12.5" fill="#D5DBE0" stroke="#153449" stroke-width="2.5"/>
+  <circle cx="295" cy="42" r="4.75" fill="#FFF8E8" stroke="#153449" stroke-width="2"/>
+  <circle cx="295" cy="42" r="2" fill="#FF9F1C"/>
+  <ellipse cx="320.4" cy="52.5" rx="7.5" ry="10" transform="rotate(22.5 320.4 52.5)" fill="#8C7B6B" stroke="#153449" stroke-width="2"/>
+  <ellipse cx="305.5" cy="67.4" rx="7.5" ry="10" transform="rotate(67.5 305.5 67.4)" fill="#9A8877" stroke="#153449" stroke-width="2"/>
+  <ellipse cx="284.5" cy="67.4" rx="7.5" ry="10" transform="rotate(112.5 284.5 67.4)" fill="#8C7B6B" stroke="#153449" stroke-width="2"/>
+  <ellipse cx="269.6" cy="52.5" rx="7.5" ry="10" transform="rotate(157.5 269.6 52.5)" fill="#9A8877" stroke="#153449" stroke-width="2"/>
+  <ellipse cx="269.6" cy="31.5" rx="7.5" ry="10" transform="rotate(202.5 269.6 31.5)" fill="#8C7B6B" stroke="#153449" stroke-width="2"/>
+  <ellipse cx="284.5" cy="16.6" rx="7.5" ry="10" transform="rotate(247.5 284.5 16.6)" fill="#9A8877" stroke="#153449" stroke-width="2"/>
+  <ellipse cx="305.5" cy="16.6" rx="7.5" ry="10" transform="rotate(292.5 305.5 16.6)" fill="#8C7B6B" stroke="#153449" stroke-width="2"/>
+  <ellipse cx="320.4" cy="31.5" rx="7.5" ry="10" transform="rotate(337.5 320.4 31.5)" fill="#9A8877" stroke="#153449" stroke-width="2"/>
+  <path d="M345 30V54M395 30V54M445 30V54" fill="none" stroke="#7D8A93" stroke-width="3"/>
+  <path d="M445 37H455V47H445Z" fill="#1E8584" stroke="#153449" stroke-width="2"/>
+  <path d="M455 33H492Q496 33 496 42Q496 51 492 51H455Z" fill="#249492" stroke="#153449" stroke-width="2"/>
+  <path d="M472 51V74H479V51Z" fill="#249492" stroke="#153449" stroke-width="2"/>
+  <text x="345" y="104" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">20</text>
+  <text x="395" y="104" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">40</text>
+  <text x="445" y="104" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">60</text>
+</svg>

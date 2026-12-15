@@ -1,0 +1,47 @@
+# Centimetres. A 1.5 l PET bottle is cut 13 cm above its base. The kept top holds the balloon,
+# the cut-off base is the stand. Profile heights are measured up from the bottle base.
+bottle_radius: 4.5
+bottle_height: 31
+wall: 0.03
+wall_from: 2
+wall_to: 22
+shoulder: [[4.2, 24], [2.6, 28], [1.4, 29.4]]
+neck_radius: 1.4
+mouth_radius: 1.07
+cut: 13
+edge_tape: 1
+
+# Straw, plasticine plug and the small inner balloon (uninflated, neck included).
+straw_length: 10
+straw_out: 3
+straw_radius: 0.3
+plug: 2
+bead: [1.6, 0.6]
+neck_overlap: 2
+balloon_length: 10
+balloon_width: 3
+balloon_neck: 0.45
+
+# The large round balloon with its top third cut off is the sheet.
+sheet: 0.05
+sheet_wrap: 3
+sheet_flat_width: 11
+stretch: [1.1, 2.0]
+tape_band: [0.5, 2.5]
+knot_drop: 2
+knot_radius: 0.6
+pulls: [0, 2, 4]
+min_share: 0.04
+
+# Paper strip for the pull and a clear ruler for the balloon width.
+strip: [2, 10]
+strip_above: 3
+strip_angle: 0.6
+ruler: [15, 3, 0.2]
+ruler_height: 7
+
+# Clearances.
+min_seal: 0.5
+min_gap: 0.5
+sheet_clear: 2
+min_straight: 9

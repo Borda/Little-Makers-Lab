@@ -1,0 +1,48 @@
+# Centimetres. Bearings in degrees clockwise from the top of the map, where rim number 12 stands.
+# The printable map sheet is 17 × 21.5 cm; it sits on an A4 page 2 cm from the left and 6 cm from the top.
+sheet: [17, 21.5]
+page: [21, 29.7]
+sheet_offset: [2, 6]
+centre: [8.5, 7.7]
+rim: 6.2
+tick: 0.4
+number_radius: 7.0
+village_radius: 0.35
+volcano: 0.45
+min_spacing: 1.2
+map_margin: 0.6
+# A village inside half_band of the wind bearing gets ash; none may lie between half_band and clear_band.
+half_band: 10
+clear_band: 25
+mean_tolerance: 10
+min_bearing_gap: 60
+ruler: 30
+calibration: [11.8, 16.0, 5]
+list_top: 16.0
+# Eruptions use the pencil colour named in the list; wind is the rim number the ash trail points towards.
+eruptions:
+  red: 2
+  blue: 7
+  green: 11
+example_wind: 3
+villages:
+  A: [100, 2.4]
+  B: [57, 1.8]
+  C: [213, 1.6]
+  D: [10, 3.0]
+  E: [333, 3.6]
+  F: [130, 4.6]
+  G: [63, 3.4]
+  H: [206, 3.2]
+  I: [165, 3.0]
+  J: [327, 2.0]
+  K: [59, 5.0]
+  L: [255, 2.6]
+  M: [211, 4.9]
+  N: [285, 4.4]
+  O: [329, 5.2]
+  P: [20, 5.2]
+
+# Illustration only.
+pencil: [17, 0.4]
+table: [90, 60]

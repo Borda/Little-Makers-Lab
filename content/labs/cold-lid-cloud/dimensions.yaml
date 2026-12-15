@@ -1,0 +1,31 @@
+# Centimetres. A clear bowl of lukewarm tap water stands on a tray and is covered by a glass pot lid.
+bowl_top: 10
+bowl_base: 5.5
+bowl_height: 9
+bowl_wall: 0.4
+bowl_floor: 0.6
+water_depth: 3
+headspace_min: 4
+
+# The lid underside is a spherical cap rising lid_rise over lid_radius. It rests on the outer edge of the rim.
+lid_radius: 12
+lid_rise: 2.5
+lid_glass: 0.4
+overhang_min: 1
+knob_radius: 1.8
+knob_height: 2
+
+# Six ice cubes in a closed freezer bag lie around the knob.
+ice: 2.5
+ice_count: 6
+ice_ring: 4
+bag_radius: 6.5
+bag_height: 3.4
+bag_sink: 0.3
+slope_max: 15
+
+# Illustration only.
+tray: [36, 28]
+tray_rim: 1.5
+tray_floor: 0.5
+tray_wall: 0.8

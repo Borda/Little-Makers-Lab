@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<!-- Small front view: the chest card hangs from the roof edge, with a face above the box and two slots below. -->
+<path d="M10 125H130V205H10Z" fill="#C98B55" stroke="#183650" stroke-width="3"/>
+<path d="M15 130H125V200H15Z" fill="#9C6538" stroke="#183650" stroke-width="2"/>
+<path d="M30 147H110V183H30Z" fill="#F6F1E0" stroke="#183650" stroke-width="2"/>
+<path d="M10 81H130V153H98V121H90V153H50V121H42V153H10Z" fill="#C9CED3" stroke="#183650" stroke-width="2.5"/>
+<path d="M18 125H122" fill="none" stroke="#ffd23f" stroke-width="5"/>
+<circle cx="54" cy="98" r="6" fill="#ffffff" stroke="#183650" stroke-width="2"/>
+<circle cx="86" cy="98" r="6" fill="#ffffff" stroke="#183650" stroke-width="2"/>
+<path d="M60 112H80" fill="none" stroke="#183650" stroke-width="3"/>
+<!-- Fade the model and keep slot B in full colour inside the ring. -->
+<path d="M0 72H140V212H0Z" fill="#ffffff" fill-opacity="0.55"/>
+<path d="M82 125H106V153H98V121H90V153H82Z" fill="#C9CED3" stroke="#183650" stroke-width="2.5"/>
+<circle cx="94" cy="139" r="22" fill="none" stroke="#ffffff" stroke-width="8"/>
+<circle cx="94" cy="139" r="22" fill="none" stroke="#1265b8" stroke-width="4"/>
+<path d="M112 126L200 40M112 152L200 190" fill="none" stroke="#1265b8" stroke-width="2"/>
+<!-- Enlarged lower right part of the card: cut the slot up from the bottom edge. -->
+<path d="M200 40H330V190H266V126H250V190H200Z" fill="#C9CED3" stroke="none"/>
+<path d="M330 40V190H266M250 190H200" fill="none" stroke="#183650" stroke-width="3"/>
+<path d="M266 190V126H250V190" fill="none" stroke="#d9342b" stroke-width="3"/>
+<path d="M200 40Q195 52 200 64T200 88T200 112T200 136T200 160T200 190" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M200 40Q212 35 224 40T248 40T272 40T296 40T330 40" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M210 48V182" fill="none" stroke="#183650" stroke-width="1.5" stroke-dasharray="10 4 2 4"/>
+<path d="M210 106H258m-48 -5v10m48 -10v10" fill="none" stroke="#1265b8" stroke-width="2.5"/>
+<text x="234" y="98" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="18">3 cm</text>
+<path d="M280 126V190m-5 -64h10m-10 64h10" fill="none" stroke="#1265b8" stroke-width="2.5"/>
+<text x="288" y="164" text-anchor="start" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="18">4 cm</text>
+<path d="M250 202H266m-16 -5v10m16 -10v10" fill="none" stroke="#1265b8" stroke-width="2.5"/>
+<text x="274" y="214" text-anchor="start" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="18">1 cm</text>
+</svg>

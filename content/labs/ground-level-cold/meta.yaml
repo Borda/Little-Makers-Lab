@@ -1,0 +1,12 @@
+model: ground-level-cold
+views:
+  preview: { position: [-45, -330, 92], target: [0, 0, 90], lens: 38, size: [1440, 880] }
+  lab: { position: [-45, -335, 92], target: [0, 0, 90], lens: 38, size: [1440, 760] }
+minutes: 30
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 / 150 cm
+comparison: drawings/compare.svg

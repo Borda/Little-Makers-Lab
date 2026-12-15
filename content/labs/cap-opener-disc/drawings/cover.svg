@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <path data-map="hide" d="M1 276H599V315H1Z" fill="#E7D7B4"/>
+  <!-- The empty 0.5 l bottle stands on the table. Scale 12 px per cm. -->
+  <path d="M161 290V110L184 62H216L239 110V290Z" fill="#D8EEF4" stroke="#153449" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M184 62V50H216V62" fill="#D8EEF4" stroke="#153449" stroke-width="3"/>
+  <path d="M180 48H220V52H180Z" fill="#D8EEF4" stroke="#153449" stroke-width="3"/>
+  <path d="M200 50V62" stroke="#153449" stroke-width="3"/>
+  <!-- The 12 cm disc on the cap, seen from slightly above. -->
+  <path d="M128 42V46A72 18 0 0 0 272 46V42Z" fill="#C98B55" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="42" rx="72" ry="18" fill="#E0B07A" stroke="#153449" stroke-width="4"/>
+  <path d="M182 42V24H218V42Z" fill="#2F6FC0" stroke="#153449" stroke-width="3"/>
+  <ellipse cx="200" cy="24" rx="18" ry="4.5" fill="#5B8FD6" stroke="#153449" stroke-width="3"/>
+  <path d="M180 46L185 26L190 47M190 47L196 26L202 47M202 47L208 26L214 47M214 47L218 26L221 45" fill="#E0B07A" stroke="#153449" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M180 30H221V39H180Z" fill="#FAC151" stroke="#925932" stroke-width="2.5"/>
+  <!-- A fingertip pushes the near rim; the arrow shows the opening turn. -->
+  <circle cx="156" cy="62" r="9" fill="#F3B99A" stroke="#153449" stroke-width="3"/>
+  <path d="M174 74Q214 80 252 68" fill="none" stroke="#1C62A4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M268 62L250 60L256 76Z" fill="#1C62A4"/>
+  <!-- The 8 cm and 4 cm discs wait on the table with their stars cut. -->
+  <ellipse cx="370" cy="284" rx="48" ry="12" fill="#E0B07A" stroke="#153449" stroke-width="3"/>
+  <path d="M352 284H388M370 279.5V288.5M357 281L383 287M357 287L383 281" stroke="#925932" stroke-width="2"/>
+  <ellipse cx="480" cy="292" rx="24" ry="6" fill="#E0B07A" stroke="#153449" stroke-width="3"/>
+  <path d="M462 292H498M480 287.5V296.5M467 289L493 295M467 295L493 289" stroke="#925932" stroke-width="2"/>
+</svg>

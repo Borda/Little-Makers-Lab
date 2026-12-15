@@ -1,0 +1,12 @@
+model: lemon-battery
+views:
+  preview: { position: [1, -74, 42], target: [-3.5, 0, 5], lens: 54, size: [1440, 880] }
+  lab: { position: [0, -76, 36], target: [-3.5, 0, 5], lens: 55, size: [1440, 760] }
+minutes: 40
+age: 8–12
+difficulty: challenging
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 · 2 · 3 · 4
+comparison: drawings/counts.svg

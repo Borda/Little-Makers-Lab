@@ -1,0 +1,12 @@
+model: paddle-boat
+views:
+  preview: { position: [-36, -60, 40], target: [-5, 0, 7], lens: 55, size: [1440, 880] }
+  lab: { position: [-36, -60, 38], target: [-5, 0, 7], lens: 56, size: [1440, 760] }
+minutes: 40
+age: 7–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10×
+comparison: drawings/winding.svg

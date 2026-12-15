@@ -1,0 +1,50 @@
+title: Stejně sladká šťáva
+question: 🔮 Odhadni – Které dvě směsi budou stejně sladké a stejně barevné?
+materials:
+  - item: 🍼 Ovocný sirup
+    detail: 5 lžic, výrazná barva
+  - item: 💧 Pitná voda
+    detail: 20 lžic
+  - item: 📄 1 bílá čtvrtka A4
+    alternative: bílý papír
+tools:
+  - item: 🥛 3 stejné průhledné sklenice
+    detail: 2 dl, Ø 6 cm
+  - item: 🥄 2 polévkové lžíce a 3 lžičky
+    detail: lžíce 15 ml
+  - item: ✏️ Tužka
+steps:
+  - 📄 Přelož čtvrtku jako stan. ✏️ Napiš na něj 1 + 4, 2 + 8 a 2 + 4. 🥛 Před něj postav tři sklenice.
+  - 💧 Nalij do sklenic 4, 8 a 4 lžíce vody. 🧑 Dospělý nalévá sirup do lžíce. Přidej 1, 2 a 2 lžíce.
+  - 🥄 Zamíchej každou sklenici její lžičkou. Dívej se zboku. Které dvě mají stejnou barvu?
+  - Ochutnej trochu z každé lžičky. Zapiš sílu 1 až 3, 1 je nejslabší. Vyšel ti tip?
+rows: [Směs, Můj tip, Síla (1–3)]
+variants: ["1 + 4", "2 + 8", "2 + 4"]
+reason: V 1 + 4 i 2 + 8 vychází na lžíci sirupu 4 lžíce vody, sirup se ředí stejně. Ve 2 + 4 má lžíce sirupu vody míň, směs je silnější. Stejně ředíš džus.
+help: Pomozte se sirupem a rozlité hned utřete. Použijte čisté sklenice a lžičky. Zkontrolujte sirup kvůli alergii.
+challenges:
+  - Ukaž dvě sklenice, které vypadají stejně.
+  - Kolikrát víc je vody než sirupu v každé směsi?
+  - Dolij do směsi 2 + 4 ještě 4 lžíce vody. Kterým směsím bude teď podobná? Tipni a ověř.
+how: 🛠️ Připrav směsi
+why: 💡 Pochop ředění
+test: 🧪 Vyzkoušej tři směsi
+improve: 🚀 Vylepši pokus
+gap: Jedna lžíce
+construction:
+  - [
+      "Papírový stan",
+      "Přelož čtvrtku napůl a rozevři ji jako stříšku. Postav ji na stůl. Napiš nahoru 1 + 4, 2 + 8 a 2 + 4, každý nad jednu sklenici. Stojí stan pevně?",
+    ]
+  - [
+      "Voda do sklenic",
+      "Postav sklenice před stan, každou pod jeden nápis. Lžící nalij vodu: 4, 8 a 4 lžíce. Počítej nahlas. Drž lžíci vodorovně.",
+    ]
+  - [
+      "Sirup po lžících",
+      "🧑 Dospělý nalije sirup po okraj lžíce. Ty ji vlij do sklenice. Dej 1, 2 a 2 lžíce. Je lžíce vždy po okraj? Sedí počty s nápisy?",
+    ]
+  - [
+      "Zamíchej a dívej se",
+      "Zamíchej každou sklenici její lžičkou, až zmizí šmouhy. Lžičky nech ve sklenicích. Dívej se zboku na bílý stan. Kterým dvěma sklenicím je barva stejná?",
+    ]

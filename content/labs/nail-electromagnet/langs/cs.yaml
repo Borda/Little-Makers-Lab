@@ -1,0 +1,53 @@
+title: Elektromagnet z hřebíku
+question: 🔮 Odhadni – Kolik sponek zvedne hřebík s 10 závity a kolik s 20?
+materials:
+  - item: 🔩 1 ocelový hřebík
+    detail: 10 cm, ne nerezový
+  - item: ➰ Izolovaný zvonkový drát
+    detail: 2 m, měděný
+  - item: 🔋 1 alkalická baterie AA
+    detail: 1,5 V, ne nabíjecí
+  - item: 🟨 1 proužek pásky
+    detail: 5 cm
+tools:
+  - item: 🔋 Držák na 1 AA se 2 vodiči
+  - item: 📎 20 ocelových sponek
+    detail: po 3 cm
+  - item: 🥣 2 misky
+  - item: ✂️ Odizolovací kleště pro dospělého
+    alternative: nůžky
+steps:
+  - 🟨 Přilep drát 30 cm od konce pod hlavičku. Navin 10 těsných závitů k hrotu.
+  - 🧑 Dospělý spojí kratší konec s držákem. Zapiš tipy.
+  - 🧑 Dospělý spojí obvod na 5 s. Hrotem naber sponky nad miskou. 🧑 Odpojí. Spočítej je.
+  - ⏳ Po každém odpojení čekej 1 min. Teplou baterii nepřipojuj. Dovin 10, zopakuj. Pak 10 odviň.
+rows: [Závity, Můj tip, Sponky]
+variants: [10 závitů, 20 závitů, 10 znovu]
+reason: Proud v závitech dělá z hřebíku magnet. Každý závit přidá pole, takže 20 závitů táhne víc. Vyšel ti tip? Stejně zvedá šrot jeřáb.
+help: Jen 1 alkalická AA, nikdy lithiová ani zásuvka. Spojte nejvýš na 5 s, hřeje-li, hned odpojte. Hrot od obličeje, sponky od malých dětí, mobil a karty dál.
+challenges:
+  - Ukaž, kde na hřebíku visí nejvíc sponek.
+  - Porovnej 10 a 20 závitů. O kolik sponek víc?
+  - Odlep pásku a vysuň hřebík z cívky. Zvedne cívka sama sponku? Tipni, 🧑 dospělý spojí.
+how: 🛠️ Postav elektromagnet
+why: 💡 Pochop magnet z proudu
+test: 🧪 Vyzkoušej dva počty závitů
+improve: 🚀 Vylepši pokus
+gap: Počet závitů
+construction:
+  - [
+      "Připrav drát",
+      "🧑 Dospělý odizoluje 1 cm na obou koncích drátu. Od jednoho konce odměř 30 cm. 🟨 Tam přilep drát páskou k hřebíku těsně pod hlavičku.",
+    ]
+  - [
+      "Navin 10 závitů",
+      "Drž hřebík za hlavičku hrotem od sebe. Veď drát kolem hřebíku k hrotu, závit těsně vedle závitu, stále stejným směrem. Napočítej 10. Zbytek drátu nech volně.",
+    ]
+  - [
+      "Připoj baterii",
+      "🧑 Dospělý vloží baterii do držáku podle + a −. Stočí kratší konec drátu s jedním vodičem držáku. Delší konec nechá ležet 2 cm od druhého vodiče.",
+    ]
+  - [
+      "Zkontroluj obvod",
+      "Leží závity těsně vedle sebe bez křížení? Je hrot holý? Leží držák aspoň 20 cm od hřebíku? Ve všech pokusech použij stejnou baterii. Obvod zůstane rozpojený. Dospělý ho spojí jen na chvíli, nikdy natrvalo.",
+    ]

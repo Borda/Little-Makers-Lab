@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="104" viewBox="0 0 500 104">
+  <path d="M235 4V100" stroke="#C1D5DD" stroke-width="3"/>
+  <!-- 15 cm: the balloon reaches the 15 mark on a 30 cm ruler. Scale 2.9 px per cm. -->
+  <ellipse cx="41.75" cy="40" rx="21.75" ry="25" fill="#F0533D" stroke="#153449" stroke-width="3"/>
+  <path d="M38 65L37 72H47L46 65Z" fill="#E0442F" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M33 72H51V79H33Z" fill="#E7B36F" stroke="#153449" stroke-width="2.5"/>
+  <path d="M20 36H107V45H20Z" fill="#F6E7B0" stroke="#153449" stroke-width="2.5"/>
+  <path d="M34.5 36V40M49 36V40M78 36V40M92.5 36V40" stroke="#153449" stroke-width="2"/>
+  <path d="M20 30V51M63.5 30V51" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  <text x="160" y="50" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">15 cm</text>
+  <!-- 25 cm: the same ruler and the same balloon blown up further. -->
+  <ellipse cx="306.25" cy="46" rx="36.25" ry="42" fill="#F0533D" stroke="#153449" stroke-width="3"/>
+  <path d="M302 88L301 95H311L310 88Z" fill="#E0442F" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M297 95H315V102H297Z" fill="#E7B36F" stroke="#153449" stroke-width="2.5"/>
+  <path d="M270 42H357V51H270Z" fill="#F6E7B0" stroke="#153449" stroke-width="2.5"/>
+  <path d="M284.5 42V46M299 42V46M313.5 42V46M328 42V46M357 42V46" stroke="#153449" stroke-width="2"/>
+  <path d="M270 36V57M342.5 36V57" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  <text x="432" y="56" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">25 cm</text>
+</svg>

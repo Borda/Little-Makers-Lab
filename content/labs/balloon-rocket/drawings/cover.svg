@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <!-- The first chair: the back post carries the string, the seat points away from the lane. -->
+  <g stroke="#153449" stroke-width="4" stroke-linejoin="round">
+    <path d="M18 176H96V188H18Z" fill="#C98B55"/>
+    <path d="M24 188H34V290H24Z" fill="#C98B55"/>
+    <path d="M86 70H98V290H86Z" fill="#C98B55"/>
+    <path d="M80 64H104V80H80Z" fill="#B0703F"/>
+  </g>
+  <!-- The second chair stands far down the lane. -->
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M554 96H562V244H554Z" fill="#C98B55"/>
+    <path d="M550 92H566V102H550Z" fill="#B0703F"/>
+    <path d="M556 174H598V182H556Z" fill="#C98B55"/>
+  </g>
+  <path d="M98 72L554 97" fill="none" stroke="#925932" stroke-width="3"/>
+  <!-- The tape flag marks the start. -->
+  <path d="M146 72L162 73V98L146 97Z" fill="#FAC151" stroke="#925932" stroke-width="2.5"/>
+  <!-- The straw hangs on the string with the balloon taped beneath it. -->
+  <path d="M165 69L301 77V88L165 80Z" fill="#249492" stroke="#153449" stroke-width="3"/>
+  <ellipse cx="234" cy="148" rx="88" ry="62" fill="#F0533D" stroke="#153449" stroke-width="4"/>
+  <ellipse cx="205" cy="122" rx="20" ry="13" fill="#FF8D78"/>
+  <path d="M147 143L127 137V159L147 153Z" fill="#E0442F" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M112 130H128V166H112Z" fill="#E7B36F" stroke="#153449" stroke-width="3"/>
+  <path d="M203 70L219 71V103L203 104Z" fill="#FAC151" stroke="#925932" stroke-width="2.5"/>
+  <path d="M249 73L265 74V104L249 103Z" fill="#FAC151" stroke="#925932" stroke-width="2.5"/>
+  <!-- The tape measure lies on the floor with zero under the flag. -->
+  <path d="M154 282H592V296H154Z" fill="#FFD23F" stroke="#925932" stroke-width="2.5"/>
+  <path d="M128 272H154V298H128Z" fill="#4A5560" stroke="#153449" stroke-width="3"/>
+  <path d="M154 282V296M227 282V296M300 282V296M373 282V296M446 282V296M519 282V296" stroke="#153449" stroke-width="2.5"/>
+  <path d="M154 104V278" fill="none" stroke="#153449" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <path d="M340 50H430" fill="none" stroke="#1C62A4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M446 50L428 41V59Z" fill="#1C62A4"/>
+  <text x="154" y="268" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">0</text>
+</svg>

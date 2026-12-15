@@ -1,0 +1,22 @@
+# Centimetres. x runs east along the wall, y runs north, z is up. The wall corner is the origin.
+# One step is the child's step, taken as 45 cm. Marks lie on a line south of the wall.
+step: 45
+steps: [15, 30, 45]
+wall_length: 1400
+wall_depth: 600
+wall_height: 300
+min_wall: 1200
+path_offset: 120
+listener_x: 100
+listener_y: 135
+adult_x: 300
+adult_y: -250
+stone_width: 40
+stone_height: 9
+child_height: 105
+adult_height: 172
+seated_height: 78
+ear_gap_steps: 15
+
+# Illustration only. The marks are drawn larger than pebbles so that they show at this scale.
+lawn: 7000

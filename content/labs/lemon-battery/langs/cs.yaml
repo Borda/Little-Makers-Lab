@@ -1,0 +1,49 @@
+title: Citronová baterie
+question: 🔮 Odhadni – Kolik citronů za sebou rozsvítí červenou LED?
+materials:
+  - item: 🍋 4 šťavnaté citrony
+    detail: potom je nejez
+  - item: 4 pozinkované hřebíky a 4 holé měděné dráty
+    detail: 5 cm a 8 cm
+  - item: 1 červená LED
+    detail: 5 mm
+tools:
+  - item: 🍽️ Tác a 5 vodičů s krokosvorkami
+    detail: 50 cm
+  - item: Multimetr
+    detail: nepovinný, půjčený
+steps:
+  - 🍋 Polož citrony na tác. 🧑 Dospělý do každého ⬇️ zapíchne hřebík a drát, 3 cm hluboko a 3 cm od sebe.
+  - Spoj vodičem drát 1. citronu s hřebíkem 2. Stejně 2. s 3. a 3. se 4.
+  - Krátkou nožku LED připni k hřebíku 1. citronu, dlouhou k jeho drátu. Zhasni, ⏳ 1 min.
+  - Přepínej dlouhou nožku na drát 2., 3. a 4. citronu. Dívej se z boku. Zapiš každou záři, i slabou. Umyj si ruce.
+rows: [Citrony, Můj tip, Záře LED]
+variants: [2 citrony, 3 citrony, 4 citrony]
+reason: Zinek z hřebíku se v kyselé šťávě rozpouští a žene proud přes LED. Citrony za sebou svá postrčení sčítají. Vyšel ti tip? Tak se sčítají i články v baterce.
+help: Kovy zapichujte vy. Bez zásuvky a baterií. Kovy a svorky mimo ústa a malé děti. Na LED z boku, ne zblízka.
+challenges:
+  - Ukaž cestu proudu přes citrony a LED.
+  - Porovnej záři u 3 a 4 citronů. Nebo změř napětí.
+  - Otoč LED nožkami naopak. Co udělá? Tipni si a zkus to.
+how: 🛠️ Postav baterii
+why: 💡 Pochop, odkud jde proud
+test: 🧪 Vyzkoušej 1 až 4 citrony
+improve: 🚀 Vylepši pokus
+gap: Počet citronů
+construction:
+  - [
+      "Polož citrony do řady",
+      "Polož 4 citrony na tác vedle sebe, 10 cm od sebe. První citron je vlevo. Leží každý citron pevně a nekutálí se?",
+    ]
+  - [
+      "Zapíchni kovy",
+      "🧑 Dospělý zapíchne do každého citronu hřebík vlevo a měděný drát vpravo. Oba jdou 3 cm hluboko a 3 cm od sebe. Nedotýkají se?",
+    ]
+  - [
+      "Spoj citrony za sebou",
+      "Připni vodič na drát 1. citronu. Druhý konec připni na hřebík 2. citronu. Stejně spoj 2. s 3. a 3. se 4. Vede každý vodič od drátu k hřebíku?",
+    ]
+  - [
+      "Připoj LED",
+      "Najdi delší nožku LED. Krátkou nožku připni vodičem k hřebíku 1. citronu. Dlouhou připni k drátu 4. citronu. V šeru LED svítí, nebo slabě září. Nic? Otoč LED.",
+    ]

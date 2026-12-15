@@ -1,0 +1,53 @@
+title: Nail electromagnet
+question: 🔮 Predict – How many clips will the nail lift with 10 turns, and how many with 20?
+materials:
+  - item: 🔩 1 steel nail
+    detail: 10 cm, not stainless
+  - item: ➰ Insulated bell wire
+    detail: 2 m, copper
+  - item: 🔋 1 alkaline AA
+    detail: 1.5 V, not rechargeable
+  - item: 🟨 1 strip of tape
+    detail: 5 cm
+tools:
+  - item: 🔋 Holder for 1 AA with 2 leads
+  - item: 📎 20 steel paper clips
+    detail: 3 cm each
+  - item: 🥣 2 dishes
+  - item: ✂️ Wire strippers for the adult
+    alternative: scissors
+steps:
+  - 🟨 Tape the wire under the head, 30 cm from its end. Wind 10 turns to the point.
+  - 🧑 An adult joins the shorter end to the holder. Write down your guesses.
+  - 🧑 An adult closes the circuit for 5 s. Lift clips over the dish. 🧑 Disconnect. Count them.
+  - ⏳ Wait 1 min per disconnect. Never reconnect it warm. Wind 10 more. Unwind 10.
+rows: [Turns, My guess, Clips]
+variants: [10 turns, 20 turns, 10 again]
+reason: Current in the turns makes the nail a magnet. Each turn adds a field, so 20 turns pull harder. Was your guess right? Scrapyard cranes work so.
+help: Only 1 alkaline AA, never lithium or mains. Connect 5 s at most; unplug if it warms. Point away from faces. Clips from small children; phones, cards away.
+challenges:
+  - Point to where most clips hang.
+  - 10 or 20 turns, how many more clips?
+  - Peel off tape, slide nail out. Will the coil alone lift a clip? Guess; 🧑 an adult connects.
+how: 🛠️ Build the electromagnet
+why: 💡 Understand the magnet
+test: 🧪 Test two numbers of turns
+improve: 🚀 Improve the test
+gap: Number of turns
+construction:
+  - [
+      "Prepare the wire",
+      "🧑 An adult strips 1 cm of insulation from both ends of the wire. Measure 30 cm from one end. 🟨 Tape the wire there to the nail, just under the head.",
+    ]
+  - [
+      "Wind 10 turns",
+      "Hold the nail by the head with the point away from you. Wrap the wire round the nail towards the point, each turn tight against the last, always the same way. Count to 10. Leave the rest of the wire loose.",
+    ]
+  - [
+      "Connect the battery",
+      "🧑 An adult puts the battery in the holder matching + and −. The adult twists the shorter wire end with one holder lead and leaves the longer end 2 cm from the other lead.",
+    ]
+  - [
+      "Check the circuit",
+      "Do the turns lie side by side without crossing? Is the point bare? Is the holder at least 20 cm from the nail? Use the same battery in every trial. The circuit stays open. The adult closes it only briefly, never for long.",
+    ]

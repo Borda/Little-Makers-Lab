@@ -1,0 +1,49 @@
+title: Material detective
+question: 🔮 Predict – How many of six home things bend, pass light or soak up a drop?
+materials:
+  - item: 🩶 Foil, 🎞️ bag, 🧵 cloth
+    detail: 5 × 12 cm
+  - item: 🧾 Tissue, 📦 card, 🔳 bottle plastic
+    detail: 5 × 12 cm
+  - item: 💧 A little water
+tools:
+  - item: 🔦 Torch and 🧴 dropper
+    alternative: phone torch
+  - item: 🥏 Saucer and 🥛 cup
+  - item: 🗃️ 3 shoeboxes
+    detail: window, towel, raincoat
+steps:
+  - Guess the counts in the table. 📏 Press a strip down, 5 cm over the table edge. Does the end hang down? Try all 6.
+  - 🔦 Cover the torch with a strip, light up. Look at the ceiling or white paper, never the torch. Is there a light patch? Try all 6.
+  - 🧑 An adult pours water. 🧴 Put one drop on from 1 cm high. ⏳ Count to 10. Did it vanish? Try all 6.
+  - 📦 Sort the strips into the boxes window, towel, raincoat. Fits two? Pick the better one. Count the results.
+rows: [Test, My guess, How many of 6]
+variants: [Bends, Lets light through, Soaks up a drop]
+reason: Water soaks in when it wets fibres and fills gaps. Smooth plastic has none, so the drop stays on top. Light passes only through what does not stop it. Was your guess right?
+help: An adult cuts the strips and rounds the corners. Help with the water. No torch in eyes. Small bits not for under-3s.
+challenges:
+  - Point to a strip where the drop stayed.
+  - Compare counts with guesses. Where was the gap biggest?
+  - Add a seventh thing. Guess its box, check.
+how: 🛠️ Try three tests
+why: 💡 Light and water
+test: 🧪 Note the results
+improve: 🚀 Improve the test
+gap: Things × tests
+construction:
+  - [
+      "Prepare six strips",
+      "🧑 An adult cuts a 5 × 12 cm strip from each thing and rounds the corners. Lay the strips in a row. Are they all the same size?",
+    ]
+  - [
+      "Try bending",
+      "📏 Lay a strip on the table with 7 cm on the table and 5 cm over the edge. Press it down with a finger at the edge. Does the end hang down or stick out straight?",
+    ]
+  - [
+      "Try light",
+      "🔦 Stand the torch with its light up. Cover the lens with a strip on all sides. Hold the strip down with a hand. Look at the ceiling or white paper above, never the torch. Is there a light patch?",
+    ]
+  - [
+      "Try a drop",
+      "🥏 Lay a strip on the saucer. 🧴 Put one drop on it from 1 cm high. ⏳ Count to 10. Did the drop vanish? Dry the saucer and take the next strip.",
+    ]

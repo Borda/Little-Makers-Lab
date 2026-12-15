@@ -1,0 +1,49 @@
+title: Mokrá ponožka
+question: "🔮 Odhadni – Ve které ponožce zůstane lahev teplejší?"
+materials:
+  - item: 🍼 2 stejné plastové lahve s víčkem
+    detail: 0,5 l
+  - item: 🧦 2 stejné ponožky
+    detail: stejné
+  - item: 💧 Teplá voda z kohoutku
+    detail: ne horká
+tools:
+  - item: 🥣 Miska a 🥛 džbán
+  - item: 🌡️ Kuchyňský teploměr
+    alternative: tvoje ruka
+  - item: 🕒 Hodiny nebo časovač
+steps:
+  - 🧑 Dospělý nalije z jednoho 🥛 džbánu stejné množství teplé 💧 vody do obou 🍼 lahví a zavře je.
+  - 🧑 Dospělý namočí jednu 🧦 ponožku v 🥣 misce teplé vody ze stejného džbánu a vyždímá ji. Druhá zůstane suchá.
+  - Obleč každou lahev do jedné ponožky. Postav je na stůl 20 cm od sebe.
+  - ⏳ Za 20 minut vyndej lahve a osuš je. Chyť je do dlaní. Která je chladnější?
+rows: [Ponožka, Můj tip, Po 20 min (°C)]
+variants: [Suchá, Mokrá, Rozdíl]
+reason: Vzduch v suché ponožce vede teplo špatně. V mokré ho nahradila voda, která teplo odvádí rychleji. Vyšel ti tip? Proto zebe v mokrých ponožkách.
+help: Při vodě buďte s dospělým. Ten nalévá teplou vodu z kohoutku, ne horkou. Skonči, když ruka zebe.
+challenges:
+  - Ukaž lahev, která je chladnější.
+  - 🌡️ Změř vodu v obou lahvích. O kolik °C se liší?
+  - Postav lahve na karton. Změní se rozdíl? Odhadni a zkus.
+how: 🛠️ Obleč lahve
+why: 💡 Pochop, kudy uniká teplo
+test: 🧪 Porovnej dvě ponožky
+improve: 🚀 Vylepši pokus
+gap: Čekání
+construction:
+  - [
+      "Nalij vodu",
+      "🧑 Dospělý nalije z jednoho džbánu do obou lahví stejné množství teplé vody z kohoutku. Vyzkouší ji na zápěstí a lahve zavře. Sahá voda v obou lahvích stejně vysoko?",
+    ]
+  - [
+      "Namoč ponožku",
+      "🧑 Dospělý namočí jednu ponožku v misce vody z téhož džbánu. Pak ji vyždímá. Druhá ponožka zůstane suchá. Kape z mokré ponožky?",
+    ]
+  - [
+      "Obleč lahve",
+      "Natáhni suchou ponožku na jednu lahev a mokrou na druhou. Ponožka sahá od dna přes víčko. Je každá lahev celá zakrytá?",
+    ]
+  - [
+      "Postav a čekej",
+      "Postav obě lahve 20 cm od sebe, daleko od topení a okna. Mokrou dej napravo. ⏳ Počkej 20 minut. Pak lahve vyndej z ponožek a osuš je.",
+    ]

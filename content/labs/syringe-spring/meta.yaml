@@ -1,0 +1,12 @@
+model: syringe-spring
+views:
+  preview: { position: [-6, -44, 26], target: [-9, 3, 1], lens: 52, size: [1440, 880] }
+  lab: { position: [-6, -45, 22], target: [-9, 3, 1], lens: 55, size: [1440, 760] }
+minutes: 15
+age: 5–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/inside.svg

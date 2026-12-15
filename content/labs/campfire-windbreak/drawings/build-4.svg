@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<!-- Whole set-up from above: the ring of 8 stones round the dish, the dryer on the 60 cm line. Scale 2.5 px per cm. -->
+<path d="M6 40H196V196H6Z" fill="#C9CED1" stroke="none"/>
+<circle cx="50" cy="118" r="12.5" fill="#D5DBE0" stroke="#183650" stroke-width="2"/>
+<circle cx="50" cy="118" r="4.75" fill="#FFF8E8" stroke="#183650" stroke-width="1.5"/>
+<ellipse cx="75.4" cy="128.5" rx="7.5" ry="10" transform="rotate(22.5 75.4 128.5)" fill="#8C7B6B" stroke="#183650" stroke-width="2"/>
+<ellipse cx="60.5" cy="143.4" rx="7.5" ry="10" transform="rotate(67.5 60.5 143.4)" fill="#9A8877" stroke="#183650" stroke-width="2"/>
+<ellipse cx="39.5" cy="143.4" rx="7.5" ry="10" transform="rotate(112.5 39.5 143.4)" fill="#8C7B6B" stroke="#183650" stroke-width="2"/>
+<ellipse cx="24.6" cy="128.5" rx="7.5" ry="10" transform="rotate(157.5 24.6 128.5)" fill="#9A8877" stroke="#183650" stroke-width="2"/>
+<ellipse cx="24.6" cy="107.5" rx="7.5" ry="10" transform="rotate(202.5 24.6 107.5)" fill="#8C7B6B" stroke="#183650" stroke-width="2"/>
+<ellipse cx="39.5" cy="92.6" rx="7.5" ry="10" transform="rotate(247.5 39.5 92.6)" fill="#9A8877" stroke="#183650" stroke-width="2"/>
+<ellipse cx="60.5" cy="92.6" rx="7.5" ry="10" transform="rotate(292.5 60.5 92.6)" fill="#8C7B6B" stroke="#183650" stroke-width="2"/>
+<ellipse cx="75.4" cy="107.5" rx="7.5" ry="10" transform="rotate(337.5 75.4 107.5)" fill="#9A8877" stroke="#183650" stroke-width="2"/>
+<path d="M100 106V130M150 106V130" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="6" y="40" width="190" height="156" fill="#ffffff" fill-opacity="0.55"/>
+<!-- The active spot: the joint between the dish and the stone on the dryer side. -->
+<circle cx="50" cy="118" r="4.75" fill="#FFF8E8" stroke="#183650" stroke-width="1.5"/>
+<ellipse cx="75.4" cy="107.5" rx="7.5" ry="10" transform="rotate(337.5 75.4 107.5)" fill="#9A8877" stroke="#183650" stroke-width="2"/>
+<circle cx="68" cy="114" r="20" fill="none" stroke="#ffffff" stroke-width="8"/>
+<circle cx="68" cy="114" r="20" fill="none" stroke="#1265b8" stroke-width="4"/>
+<path d="M84 102L214 30M84 126L214 196" fill="none" stroke="#1265b8" stroke-width="2"/>
+<!-- Enlarged side view: the unlit tealight in the dish, a 3 cm gap and the stone taller than the wick. Scale 10 px per cm. -->
+<path d="M214 190H392" fill="none" stroke="#183650" stroke-width="3"/>
+<path d="M214 184Q208 190 214 196T214 208" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M392 184Q386 190 392 196T392 208" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M214 170H293L291 190H214" fill="#D5DBE0" stroke="#183650" stroke-width="3"/>
+<path d="M214 164Q208 170 214 176T214 188T214 194" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M224 174H262V189H224Z" fill="#E4E8EC" stroke="#183650" stroke-width="2.5"/>
+<path d="M243 174V168" fill="none" stroke="#183650" stroke-width="3"/>
+<path d="M323 190C323 140 337 120 353 120C369 120 383 140 383 190Z" fill="#9A8877" stroke="#183650" stroke-width="3"/>
+<path d="M293 150v12m0 -6H323m0 -6v12" fill="none" stroke="#1265b8" stroke-width="3"/>
+<text x="296" y="140" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="22">3 cm</text>
+<path d="M390 190V120m-5 0h10m-10 70h10" fill="none" stroke="#1265b8" stroke-width="3"/>
+<text x="362" y="108" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="22">7 cm</text>
+</svg>

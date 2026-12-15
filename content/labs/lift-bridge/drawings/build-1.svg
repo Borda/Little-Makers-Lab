@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Left: one roll seen along the skewer line, with a 1 cm notch at the front and one at the back. -->
+  <path d="M45 50V180A40 12 0 0 0 125 180V50" fill="#D9BE94" stroke="#183650" stroke-width="3"/>
+  <path d="M45 50A40 12 0 0 1 79 38.2L85 52L91 38.2A40 12 0 0 1 125 50" fill="#B99B70" stroke="#183650" stroke-width="2.5"/>
+  <path d="M45 50A40 12 0 0 0 76 61.7L85 80L94 61.7A40 12 0 0 0 125 50" fill="none" stroke="#183650" stroke-width="3"/>
+  <path d="M76 61.7L85 80L94 61.7Z" fill="#E8F4F7" stroke="#183650" stroke-width="2"/>
+  <path d="M85 20L85 100" fill="none" stroke="#1265B8" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M100 62H112M100 80H112M106 62V80" fill="none" stroke="#153449" stroke-width="2"/>
+  <text x="116" y="78" fill="#153449" font-family="Noto Sans, sans-serif" font-size="14" font-weight="bold">1 cm</text>
+  <!-- Right: top view of the base board. Two notched rolls 13 cm apart, the far roll 22 cm away, the river between. -->
+  <path d="M170 35H395V185H170Z" fill="#C79B66" stroke="#183650" stroke-width="2.5"/>
+  <path d="M300 35H365V185H300Z" fill="#4D8FDB" stroke="#1C62A4" stroke-width="1.5"/>
+  <path d="M260 52V168" fill="none" stroke="#1265B8" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="260" cy="77.5" r="11.25" fill="#D9BE94" stroke="#183650" stroke-width="2.5"/>
+  <circle cx="260" cy="142.5" r="11.25" fill="#D9BE94" stroke="#183650" stroke-width="2.5"/>
+  <circle cx="381.25" cy="110" r="11.25" fill="#D9BE94" stroke="#183650" stroke-width="2.5"/>
+  <path d="M255 66.25L260 71L265 66.25M255 88.75L260 84L265 88.75" fill="none" stroke="#183650" stroke-width="2"/>
+  <path d="M255 131.25L260 136L265 131.25M255 153.75L260 149L265 153.75" fill="none" stroke="#183650" stroke-width="2"/>
+  <path d="M236 77.5H244M236 142.5H244M240 77.5V142.5" fill="none" stroke="#153449" stroke-width="2"/>
+  <text x="232" y="115" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-size="14" font-weight="bold">13 cm</text>
+  <path d="M260 196V204M370 196V204M260 200H370" fill="none" stroke="#153449" stroke-width="2"/>
+  <text x="315" y="216" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="14" font-weight="bold">22 cm</text>
+</svg>

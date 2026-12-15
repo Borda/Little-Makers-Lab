@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<!-- Whole oven from the front and above, film stretched over the opening. -->
+<path d="M45 31H159V86H45Z" fill="#d5dee4" stroke="#183650" stroke-width="2"/>
+<path d="M20 166H132L157 86H45Z" fill="#2b2f36"/>
+<path d="M78 132H88L91 122H81Z" fill="#9a5b33" stroke="#f2e2c8" stroke-width="1"/>
+<path d="M20 166H132V205H20Z" fill="#c98b55" stroke="#183650" stroke-width="2"/>
+<path d="M132 166L157 86V125L132 205Z" fill="#b0703f" stroke="#183650" stroke-width="2"/>
+<path d="M20 166H132L157 86H45Z" fill="#cdebf7" fill-opacity="0.4" stroke="#4fa9d6" stroke-width="2"/>
+<path d="M20 166H132V185H20Z" fill="#cdebf7" fill-opacity="0.5"/>
+<path d="M44 170H54V190H44Z" fill="#ffc65a" stroke="#925932" stroke-width="1.5"/>
+<path d="M98 170H108V190H98Z" fill="#ffc65a" stroke="#925932" stroke-width="1.5"/>
+<rect x="8" y="24" width="160" height="188" fill="#ffffff" fill-opacity="0.55"/>
+<!-- The back edge of the film on the foil stays in full colour. -->
+<path d="M45 70H159V86H45Z" fill="#cdebf7" stroke="#4fa9d6" stroke-width="2"/>
+<path d="M70 70H80V84H70Z" fill="#ffc65a" stroke="#925932" stroke-width="1.5"/>
+<path d="M124 70H134V84H124Z" fill="#ffc65a" stroke="#925932" stroke-width="1.5"/>
+<circle cx="101" cy="78" r="16" fill="none" stroke="#ffffff" stroke-width="8"/>
+<circle cx="101" cy="78" r="16" fill="none" stroke="#1265b8" stroke-width="4"/>
+<path d="M114 68L212 22M114 90L212 204" fill="none" stroke="#1265b8" stroke-width="2"/>
+<!-- Detail from the side: the film runs over the top of the back wall and up the foil, taped there. -->
+<path d="M300 110H306V200H300Z" fill="#c98b55" stroke="#183650" stroke-width="3"/>
+<path d="M296 200Q300 205 303 200T310 200" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M308 22H314V150H308Z" fill="#b0703f" stroke="#183650" stroke-width="3"/>
+<path d="M306 22H308V150H306Z" fill="#d5dee4" stroke="#7e8f9b" stroke-width="1"/>
+<path d="M304 22Q309 17 312 22T318 22" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M226 108H303V56" fill="none" stroke="#4fa9d6" stroke-width="4"/>
+<path d="M226 98Q221 103 226 108T226 118" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M294 60H303V84H294Z" fill="#ffc65a" stroke="#925932" stroke-width="2"/>
+</svg>

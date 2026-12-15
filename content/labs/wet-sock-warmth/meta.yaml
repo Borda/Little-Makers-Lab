@@ -1,0 +1,12 @@
+model: wet-sock-warmth
+views:
+  preview: { position: [0, -75, 38], target: [0, 0, 8], scale: 46, size: [1440, 880] }
+  lab: { position: [0, -75, 34], target: [0, 0, 8], scale: 46, size: [1440, 760] }
+minutes: 35
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 min
+comparison: drawings/sections.svg

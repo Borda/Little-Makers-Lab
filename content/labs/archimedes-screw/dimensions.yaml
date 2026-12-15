@@ -1,0 +1,39 @@
+# Centimetres. A 1.5 l PET bottle wound with clear tubing rests in a bowl on a tray, top end over a catch box; a cup measures the catch.
+bottle_radius: 4.5
+foot: 0.7
+wall_start: 2
+wall_end: 21
+bottle_length: 31
+shoulder_end: 26
+neck_radius: 1.35
+cap_radius: 1.6
+cap_length: 2.2
+tube_length: 130
+tube_radius: 0.4
+tube_bore: 0.3
+first_dot: 3
+pitch: 4
+turns: 4
+tail: 1
+tape_length: 18
+tape_width: 1.9
+tilt: 35
+turns_per_test: 20
+
+# The bowl stands on the tray floor; the bottle base touches the bowl floor 4 cm from its far edge.
+bowl_floor_radius: 7
+bowl_top_radius: 10
+bowl_height: 6
+bowl_wall: 0.3
+base_from_back: 5
+water_depth: 3
+cup_radius_top: 3.6
+cup_radius_bottom: 2.8
+cup_height: 9
+cup_gap: 0.5
+catch: [16, 12]
+catch_height: 6
+drip_sweep: 60
+tray: [44, 28]
+tray_rim: 2
+clearance: 1

@@ -1,0 +1,12 @@
+model: bottle-diaphragm
+views:
+  preview: { position: [40, -64, 40], target: [0, 0, 17], lens: 35, size: [1440, 880] }
+  lab: { position: [38, -66, 36], target: [0, 0, 17], lens: 37, size: [1440, 760] }
+minutes: 35
+age: 7–12
+difficulty: challenging
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 0 / 2 / 4 cm
+comparison: drawings/pulls.svg

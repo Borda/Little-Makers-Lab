@@ -1,0 +1,28 @@
+# Centimetres. Two kitchen funnels stand mouth down on the table, joined by one hose that arches between the stems.
+mouth_radius: 3.5
+cone_height: 5
+stem_length: 4
+stem_radius: 0.5
+stem_bore: 0.4
+wall: 0.1
+hose_length: 50
+hose_bore: 0.45
+hose_wall: 0.2
+overlap: 3
+tape_length: 10
+tape_width: 2
+tape_below: 0.5
+tape_turns_min: 1.5
+mouth_min: 6
+mouth_max: 8
+cone_min: 4
+
+# Illustration only.
+mat: [70, 45]
+paper: [21, 14.8]
+paper_x: -8
+paper_y: -7
+pencil_length: 14
+timer_x: 25
+timer_y: -6
+timer_radius: 3.2

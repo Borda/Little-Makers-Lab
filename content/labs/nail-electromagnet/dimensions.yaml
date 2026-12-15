@@ -1,0 +1,30 @@
+# Centimetres. A 10 cm steel nail lies on a table with a single-layer coil of bell wire near its head.
+nail_length: 10
+shank_diameter: 0.45
+head_diameter: 1.0
+head_thickness: 0.2
+point_length: 0.8
+coil_start: 1
+free_tip: 5
+turns: [10, 20]
+wire_length: 200
+wire_diameter: 0.11
+strip: 1
+lead_a: 30
+holder_clearance: 20
+contact_gap: 2
+
+# AA holder with its own two leads, and the two dishes for the clip test.
+holder: [6.0, 1.9, 1.6]
+holder_at: [-20, 0]
+holder_lead: 8
+cell_diameter: 1.45
+cell_length: 5.0
+clip_length: 3
+clip_width: 0.85
+clip_wire: 0.08
+clips: 8
+bowl_diameter: 10
+bowl_height: 1.8
+clip_bowl_at: [17, -8]
+empty_bowl_at: [17, -20]

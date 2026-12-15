@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<!-- Whole row of three envelopes, faded -->
+<path d="M14 40H44V86H14Z" fill="#efe3cf" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M14 40L29 56L44 40Z" fill="#e5d3b6" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M50 40H80V86H50Z" fill="#efe3cf" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M50 40L65 56L80 40Z" fill="#e5d3b6" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M86 40H116V86H86Z" fill="#efe3cf" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M86 40L101 56L116 40Z" fill="#e5d3b6" stroke="#9fb6c0" stroke-width="2.5"/>
+<!-- Pile of spare cards -->
+<path d="M30 124H56V150H30Z" fill="#fff3d4" stroke="#9fb6c0" stroke-width="2"/>
+<path d="M38 132H64V158H38Z" fill="#fff3d4" stroke="#9fb6c0" stroke-width="2"/>
+<!-- Focus ring and leader lines -->
+<path d="M106 28L158 14M106 100L158 206" fill="none" stroke="#1265b8" stroke-width="2"/>
+<circle cx="65" cy="64" r="58" fill="none" stroke="#ffffff" stroke-width="9"/>
+<circle cx="65" cy="64" r="58" fill="none" stroke="#1265b8" stroke-width="5"/>
+<!-- Enlarged row: the same number of cards stands in every open envelope -->
+<path d="M158 14H392V206H158Z" fill="#eff6f9" stroke="#c1d5db" stroke-width="2"/>
+<path d="M172 100H236V180H172Z" fill="#d9a867" stroke="#183650" stroke-width="3"/>
+<path d="M244 100H308V180H244Z" fill="#d9a867" stroke="#183650" stroke-width="3"/>
+<path d="M316 100H380V180H316Z" fill="#d9a867" stroke="#183650" stroke-width="3"/>
+<path d="M180 100V70H200V100M190 100V76H210V100M200 100V82H220V100" fill="#fff3d4" stroke="#183650" stroke-width="2.5"/>
+<path d="M252 100V70H272V100M262 100V76H282V100M272 100V82H292V100" fill="#fff3d4" stroke="#183650" stroke-width="2.5"/>
+<path d="M324 100V70H344V100M334 100V76H354V100M344 100V82H364V100" fill="#fff3d4" stroke="#183650" stroke-width="2.5"/>
+<path d="M172 100L204 88L236 100M244 100L276 88L308 100M316 100L348 88L380 100" fill="#c98b55" stroke="#183650" stroke-width="3"/>
+<path d="M176 52H376M176 46V58M376 46V58" fill="none" stroke="#1265b8" stroke-width="3"/>
+<text x="276" y="38" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="22">2–6</text>
+</svg>

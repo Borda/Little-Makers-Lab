@@ -1,0 +1,12 @@
+model: bottle-jets
+views:
+  preview: { position: [-150, -85, 82], target: [0, -32, 33], lens: 38, size: [1440, 880] }
+  lab: { position: [-150, -85, 80], target: [0, -32, 34], lens: 38, size: [1440, 760] }
+minutes: 25
+age: 5–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 / 10 / 15 cm
+comparison: drawings/depths.svg

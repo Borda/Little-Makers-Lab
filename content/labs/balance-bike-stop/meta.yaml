@@ -1,0 +1,12 @@
+model: balance-bike-stop
+views:
+  preview: { position: [-90, -250, 125], target: [140, 60, 15], lens: 30, size: [1440, 880] }
+  lab: { position: [-90, -250, 115], target: [140, 60, 15], lens: 32, size: [1440, 760] }
+minutes: 30
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 m
+comparison: drawings/surfaces.svg

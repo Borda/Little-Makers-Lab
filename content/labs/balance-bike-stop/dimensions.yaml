@@ -1,0 +1,34 @@
+# Centimetres. The brake line lies at x = 0 and the bike rides towards +x on each lane.
+run_up: 500
+stop_zone: 500
+lane_width: 150
+side_margin: 200
+end_margin: 200
+chalk_width: 5
+bottle_radius: 3.5
+bottle_height: 22
+bottle_offset: 15
+tape_length: 500
+tape_width: 1.9
+tape_offset: 25
+
+# A 12-inch balance bike for ages 3–6.
+wheel_diameter: 30
+tyre_width: 5
+wheelbase: 56
+seat_height: 38
+seat: [22, 10, 4]
+bar_height: 55
+bar_width: 46
+tube_radius: 1.6
+bar_margin: 40
+
+# Fair test: the same number of pushes from the start line on both surfaces.
+pushes: 3
+stride: 100
+
+# Heel-to-toe step lengths for the youngest and oldest reader.
+foot_lengths: [16, 24]
+
+# Illustration only. The opening view freezes one stop, not a measured result.
+stop_shown: 140

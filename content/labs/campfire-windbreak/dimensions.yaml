@@ -1,0 +1,33 @@
+# Centimetres. A tealight in a tin dish stands on paving. A hair dryer lies on its side with its nozzle at a chalk mark.
+dish_radius: 5
+dish_height: 2
+dish_wall: 0.08
+tealight_radius: 1.9
+tealight_height: 1.6
+wick: 0.6
+flame_base: 0.2
+flame_height: 2.5
+flame_width: 0.9
+stones: 8
+stone_length: 8
+stone_depth: 6
+stone_height: 7
+clearance: 3
+max_joint: 1.5
+min_flame_cover: 2
+distances: [60, 40, 20]
+shown: 20
+dryer_radius: 3.5
+dryer_length: 18
+nozzle_radius: 2.5
+nozzle_length: 4
+handle_width: 3
+handle_length: 10
+handle_height: 3.5
+min_dryer_gap: 5
+chalk_width: 1
+chalk_length: 14
+
+# Illustration only.
+slab: 40
+lid_radius: 11

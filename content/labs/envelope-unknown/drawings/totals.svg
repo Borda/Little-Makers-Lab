@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="123" viewBox="0 0 500 123">
+  <path d="M250 8V115" stroke="#C1D5DD" stroke-width="3"/>
+  <!-- Left game: three envelopes and two loose cards, 20 cards in total. -->
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M12 22H54V88H12Z" fill="#D9A867"/>
+    <path d="M12 22L33 46L54 22Z" fill="#C98B55"/>
+    <path d="M62 22H104V88H62Z" fill="#D9A867"/>
+    <path d="M62 22L83 46L104 22Z" fill="#C98B55"/>
+    <path d="M112 22H154V88H112Z" fill="#D9A867"/>
+    <path d="M112 22L133 46L154 22Z" fill="#C98B55"/>
+    <path d="M172 30H198V56H172Z" fill="#FFF3D4"/>
+    <path d="M178 62H204V88H178Z" fill="#FFF3D4"/>
+  </g>
+  <text x="33" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
+  <text x="83" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
+  <text x="133" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
+  <text x="226" y="68" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold">20</text>
+  <!-- Right game: the same row with another secret share, 14 cards in total. -->
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M262 22H304V88H262Z" fill="#D9A867"/>
+    <path d="M262 22L283 46L304 22Z" fill="#C98B55"/>
+    <path d="M312 22H354V88H312Z" fill="#D9A867"/>
+    <path d="M312 22L333 46L354 22Z" fill="#C98B55"/>
+    <path d="M362 22H404V88H362Z" fill="#D9A867"/>
+    <path d="M362 22L383 46L404 22Z" fill="#C98B55"/>
+    <path d="M422 30H448V56H422Z" fill="#FFF3D4"/>
+    <path d="M428 62H454V88H428Z" fill="#FFF3D4"/>
+  </g>
+  <text x="283" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
+  <text x="333" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
+  <text x="383" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
+  <text x="476" y="68" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold">14</text>
+</svg>

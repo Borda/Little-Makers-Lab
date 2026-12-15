@@ -1,0 +1,35 @@
+# Centimetres. A hand magnifier is taped over a hole in the front of an adult shoebox.
+# A child's shoebox with a tracing-paper screen slides inside. Card walls are 0.3 cm thick.
+outer_length: 32
+outer_width: 20
+outer_height: 11.2
+outer_skirt: 2.5
+inner_length: 25
+inner_width: 16
+inner_height: 8.7
+inner_skirt: 2
+wall: 0.3
+window_width: 13
+window_height: 5
+window_bottom: 1.5
+paper_width: 15
+paper_height: 7
+lens: 7.5
+lens_range: [5, 8]
+lens_rim: 0.45
+lens_offset: 0.5
+hole_margin: 1.5
+handle_length: 10
+handle_radius: 0.7
+focal: 15
+focal_lengths: [10, 15, 20]
+far: 1000
+near: 100
+grip: 2
+overlap: 7
+min_shift: 0.8
+
+# Illustration only.
+table: [140, 90]
+window: [100, 120]
+sill: 5

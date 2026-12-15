@@ -1,0 +1,30 @@
+# Centimetres. A card rests on four cardboard tubes on the floor, and five paper stars hang from it.
+card_width: 38
+card_depth: 22
+card_thickness: 0.4
+tube_radius: 2.2
+tube_height: 10
+tube_x: 16.5
+tube_y: [6, 16]
+rows: [4, 10, 16]
+hang_near: 6
+hang_far: 2
+star_radius: 1.25
+thread_radius: 0.05
+tape_square: 2
+eye_distance: 30
+eye_height: 8
+shift: 20
+tape_width: 2
+tape_length: 56
+min_gap_deg: 2.5
+stars:
+  - { name: red, x: -10, row: 16 }
+  - { name: yellow, x: -5, row: 4 }
+  - { name: blue, x: 0, row: 10 }
+  - { name: green, x: 5, row: 4 }
+  - { name: orange, x: 10, row: 16 }
+expected:
+  centre: [red, yellow, blue, green, orange]
+  left: [red, yellow, blue, orange, green]
+  right: [yellow, red, blue, green, orange]

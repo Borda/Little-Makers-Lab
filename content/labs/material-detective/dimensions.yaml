@@ -1,0 +1,25 @@
+# Centimetres. Six equal strips lie on a kitchen table; one table edge, a torch, a saucer and three shoeboxes serve the tests.
+strip_width: 5
+strip_length: 12
+overhang: 5
+droop_angle: 65
+strip_names: [foil, bag, cloth, tissue, card, bottle]
+thickness: { foil: 0.02, bag: 0.04, cloth: 0.06, tissue: 0.03, card: 0.15, bottle: 0.04 }
+torch_lens: 3.5
+torch_body: 4.2
+torch_height: 13
+lens_margin: 0.5
+saucer: 15
+saucer_rim: 1
+saucer_height: 1.6
+drop_radius: 0.28
+drop_height: 1
+dropper_radius: 0.5
+dropper_length: 11
+cup_radius: 3.5
+cup_height: 8
+box_size: [24, 14, 9]
+box_wall: 0.5
+box_gap: 2
+table: [132, 80, 3]
+row_gap: 0.8

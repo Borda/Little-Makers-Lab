@@ -1,0 +1,23 @@
+# Centimetres. A clean 1 l drink carton lies on its broad side with its top wall cut away.
+hull: [19.5, 9.5, 6.5]
+wall: 0.05
+# The paddle is cut from the removed top wall: width along the band, height across the axle.
+paddle: [6, 8]
+paddle_thickness: 0.05
+# Bamboo skewers after the adult cuts off the points.
+skewer: [24, 0.3]
+skewer_overhang: 7
+skewer_height: 2
+min_taped: 10
+band_from_stern: 6.5
+band_flat: 6
+band_thickness: 0.15
+tape_stop: 0.4
+# Grams for the finished boat. A planning estimate used only to place the waterline.
+mass: 35
+basin: [70, 40, 12]
+water_depth: 6
+min_clearance: 1
+min_dip: 1.5
+min_floor_gap: 2
+render_angle: 25

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="104" viewBox="0 0 500 104">
+  <path d="M250 4V100" stroke="#C1D5DD" stroke-width="3"/>
+  <!-- Far: houses and a tree well beyond the window. -->
+  <path d="M6 86H96" stroke="#153449" stroke-width="2"/>
+  <path d="M14 86V66L26 56L38 66V86Z" fill="#FFF1D8" stroke="#153449" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M42 86V72L50 64L58 72V86Z" fill="#FFF1D8" stroke="#153449" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M76 86V74" stroke="#925932" stroke-width="3"/>
+  <circle cx="76" cy="66" r="10" fill="#4C9A5B" stroke="#153449" stroke-width="2"/>
+  <path d="M100 52H150" stroke="#1C62A4" stroke-width="3" stroke-dasharray="6 5"/>
+  <path d="M150 46L162 52L150 58Z" fill="#1C62A4"/>
+  <text x="124" y="40" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">10 m</text>
+  <!-- The same camera, lens facing left. -->
+  <path d="M188 40H232V78H188Z" fill="#E8742A" stroke="#153449" stroke-width="2.5"/>
+  <path d="M170 34H220V86H170Z" fill="#2E7D8C" stroke="#153449" stroke-width="2.5"/>
+  <path d="M168 30H222V40H168Z" fill="#F2F0E8" stroke="#153449" stroke-width="2.5"/>
+  <ellipse cx="167" cy="64" rx="4" ry="15" fill="#CDE8F2" stroke="#153449" stroke-width="2.5"/>
+  <!-- Near: the window frame 1 m from the lens. -->
+  <path d="M268 10H304V96H268Z" fill="#CDE8F2" stroke="#153449" stroke-width="3"/>
+  <path d="M286 10V96M268 53H304" stroke="#153449" stroke-width="3"/>
+  <path d="M312 60H400" stroke="#1C62A4" stroke-width="3"/>
+  <path d="M312 52V68M410 52V68" stroke="#1C62A4" stroke-width="3"/>
+  <text x="356" y="48" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">1 m</text>
+  <path d="M430 40H474V78H430Z" fill="#E8742A" stroke="#153449" stroke-width="2.5"/>
+  <path d="M412 34H462V86H412Z" fill="#2E7D8C" stroke="#153449" stroke-width="2.5"/>
+  <path d="M410 30H464V40H410Z" fill="#F2F0E8" stroke="#153449" stroke-width="2.5"/>
+  <ellipse cx="409" cy="64" rx="4" ry="15" fill="#CDE8F2" stroke="#153449" stroke-width="2.5"/>
+</svg>

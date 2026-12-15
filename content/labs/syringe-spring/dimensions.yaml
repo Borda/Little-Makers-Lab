@@ -1,0 +1,28 @@
+# Centimetres, except volumes in millilitres. A 20 ml needle-free syringe lies on a folded towel on a kitchen table.
+# The syringe sizes are design assumptions for a common 20 ml syringe. Measure the real syringe before relying on them.
+bore: 1.91
+barrel_wall: 0.12
+barrel_length: 9.0
+tip_length: 1.0
+tip_od: 0.42
+tip_bore: 0.2
+flange: [0.25, 4.0, 1.4]
+seal_length: 0.9
+rod_length: 10.0
+rod_fin: [1.6, 0.15]
+plate_diameter: 2.2
+plate_thickness: 0.25
+start_ml: 20
+push: 2.0
+tape_width: 1.0
+band_thickness: 0.3
+fingertip: 1.2
+ruler: [30, 2.8, 0.2]
+towel: [36, 22, 0.3]
+mat: [50, 36]
+bowl: [6, 5, 3.4]
+
+# Estimates for the printed checks, not measurements.
+air_pressure_kpa: 101.3
+water_bulk_gpa: 2.2
+push_limit_n: 20

@@ -1,0 +1,49 @@
+title: Lemon battery
+question: 🔮 Predict – How many lemons in a row will light a red LED?
+materials:
+  - item: 🍋 4 juicy lemons
+    detail: do not eat them afterwards
+  - item: 4 galvanised nails and 4 bare copper wires
+    detail: 5 cm and 8 cm
+  - item: 1 red LED
+    detail: 5 mm
+tools:
+  - item: 🍽️ Tray and 5 crocodile-clip leads
+    detail: 50 cm
+  - item: Multimeter
+    detail: optional, borrowed
+steps:
+  - 🍋 Lay the lemons on the tray. 🧑 An adult ⬇️ pushes a nail and a wire into each, 3 cm deep and 3 cm apart.
+  - Join the wire of lemon 1 to the nail of lemon 2 with a lead; likewise 2 to 3, 3 to 4.
+  - Clip the short LED leg to the nail of lemon 1, the long leg to its wire. Lights off, ⏳ 1 min.
+  - Move the long leg to the wire of lemon 2, 3, 4. Look from the side. Note any glow, even faint. Wash your hands.
+rows: [Lemons, My guess, LED glow]
+variants: [2 lemons, 3 lemons, 4 lemons]
+reason: The nail's zinc dissolves in the sour juice and drives a current through the LED. Lemons in a row add their pushes. Was your guess right? Torch cells add up so.
+help: Only you push in the metals; no sockets or batteries. Metal, clips away from mouths and small children. Look at the LED from the side at arm’s length.
+challenges:
+  - Trace the path of the current through the lemons and the LED.
+  - Compare the glow at 3 and 4 lemons, or measure volts.
+  - Turn the LED round, legs swapped. What will it do? Guess and try.
+how: 🛠️ Build the battery
+why: 💡 Understand the current
+test: 🧪 Try 1 to 4 lemons
+improve: 🚀 Improve the test
+gap: Number of lemons
+construction:
+  - [
+      "Line up the lemons",
+      "Lay the 4 lemons side by side on the tray, 10 cm apart. Lemon 1 is on the left. Does each lemon lie still without rolling?",
+    ]
+  - [
+      "Push in the metals",
+      "🧑 An adult pushes a nail into the left of each lemon and a copper wire into the right. Both go 3 cm deep and 3 cm apart. Are they apart?",
+    ]
+  - [
+      "Join the lemons in a row",
+      "Clip a lead to the wire of lemon 1. Clip its other end to the nail of lemon 2. Join 2 to 3 and 3 to 4 the same way. Does each lead run from a wire to a nail?",
+    ]
+  - [
+      "Connect the LED",
+      "Find the longer leg of the LED. Clip the short leg with a lead to the nail of lemon 1. Clip the long leg to the wire of lemon 4. In a dim room it glows or faintly glows. None? Turn the LED round.",
+    ]

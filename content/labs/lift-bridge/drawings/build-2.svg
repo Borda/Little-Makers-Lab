@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Top row: the underside of the 30 x 7 cm card, tail on the left, straw taped across 6 cm from the tail end. -->
+  <path d="M50 12H350V82H50Z" fill="#C99A68" stroke="#183650" stroke-width="2.5"/>
+  <path d="M106.5 12H113.5V82H106.5Z" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2"/>
+  <path d="M100 18H120V28H100Z" fill="#FFD23F" stroke="#925932" stroke-width="1.5"/>
+  <path d="M100 66H120V76H100Z" fill="#FFD23F" stroke="#925932" stroke-width="1.5"/>
+  <path d="M50 88V96M110 88V96M50 92H110" fill="none" stroke="#153449" stroke-width="2"/>
+  <text x="80" y="110" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="14" font-weight="bold">6 cm</text>
+  <!-- Turn the card over along its long edge; the tail stays on the left. -->
+  <path d="M42 40C14 64 14 140 42 160" fill="none" stroke="#1265B8" stroke-width="3"/>
+  <path d="M30 156L42 160L40 148" fill="none" stroke="#1265B8" stroke-width="3"/>
+  <!-- Bottom row: the top side. The straw is hidden below the dashed line; mark 4 cm towards the tail. String taped at the tip. -->
+  <path d="M50 128H350V198H50Z" fill="#D9AE7E" stroke="#183650" stroke-width="2.5"/>
+  <path d="M110 128V198" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M64 157L76 169M76 157L64 169" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M340 163H395" fill="none" stroke="#7A8A96" stroke-width="2.5"/>
+  <path d="M330 156H348V170H330Z" fill="#FFD23F" stroke="#925932" stroke-width="1.5"/>
+  <path d="M70 204V212M110 204V212M70 208H110" fill="none" stroke="#153449" stroke-width="2"/>
+  <text x="118" y="214" fill="#153449" font-family="Noto Sans, sans-serif" font-size="14" font-weight="bold">4 cm</text>
+</svg>

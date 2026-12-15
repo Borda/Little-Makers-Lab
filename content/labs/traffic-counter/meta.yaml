@@ -1,0 +1,12 @@
+model: traffic-counter
+views:
+  preview: { position: [-5, -19, 28], target: [0, -0.8, 0], lens: 42, size: [1440, 880] }
+  lab: { position: [-5, -19, 28], target: [0, -0.8, 0], lens: 42, size: [1440, 760] }
+minutes: 35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 / 12 cm
+comparison: drawings/cars.svg

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<!-- Whole sheet, faded, with one cell in colour -->
+<path d="M16 14H106V140H16Z" fill="#f4f8fa" stroke="#9fb6c0" stroke-width="3"/>
+<path d="M21 19V119M41 19V119M61 19V119M81 19V119M101 19V119" fill="none" stroke="#bcd0d8" stroke-width="1.5"/>
+<path d="M21 19H101M21 39H101M21 59H101M21 79H101M21 99H101M21 119H101" fill="none" stroke="#bcd0d8" stroke-width="1.5"/>
+<path d="M81 19H101V39H81Z" fill="#fff3d4" stroke="#183650" stroke-width="2.5"/>
+<!-- Stack of cut cards -->
+<path d="M22 160H46V184H22Z" fill="#fff3d4" stroke="#9fb6c0" stroke-width="2"/>
+<path d="M28 166H52V190H28Z" fill="#fff3d4" stroke="#9fb6c0" stroke-width="2"/>
+<path d="M34 172H58V196H34Z" fill="#fff3d4" stroke="#9fb6c0" stroke-width="2"/>
+<text x="86" y="192" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="24">20</text>
+<!-- Focus ring and leader lines -->
+<path d="M101 22L158 14M101 46L158 74" fill="none" stroke="#1265b8" stroke-width="2"/>
+<circle cx="91" cy="29" r="19" fill="none" stroke="#ffffff" stroke-width="9"/>
+<circle cx="91" cy="29" r="19" fill="none" stroke="#1265b8" stroke-width="5"/>
+<!-- Enlarged corner of the sheet -->
+<path d="M158 14H392V206H158Z" fill="#eff6f9" stroke="#c1d5db" stroke-width="2"/>
+<path d="M214 42H376V200H214Z" fill="#ffffff" stroke="#183650" stroke-width="3" stroke-linejoin="round"/>
+<path d="M226 52H366V192H226Z" fill="none" stroke="#1265b8" stroke-width="2.5"/>
+<path d="M296 52V192M226 122H366" fill="none" stroke="#1265b8" stroke-width="2.5"/>
+<path d="M296 52H366V122H296Z" fill="#fff3d4" stroke="#183650" stroke-width="3"/>
+<path d="M296 40V204" fill="none" stroke="#d6402b" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M296 30H366M296 24V36M366 24V36" fill="none" stroke="#1265b8" stroke-width="3"/>
+<text x="331" y="22" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="18">5 cm</text>
+<!-- Wavy break lines where the sheet continues -->
+<path d="M214 42q-7 16 0 32t0 32t0 32t0 32t0 30" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M214 200q16 7 32 0t32 0t32 0t32 0t30 0" fill="none" stroke="#183650" stroke-width="2"/>
+</svg>

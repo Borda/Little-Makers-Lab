@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<!-- Whole oven from the side: front on the left, the lid upright behind the back wall. -->
+<path d="M14 200H186" fill="none" stroke="#b1c9ca" stroke-width="2"/>
+<path d="M40 156H116V200H40Z" fill="#c98b55" stroke="#183650" stroke-width="2"/>
+<path d="M116 94H119V172H116Z" fill="#b0703f" stroke="#183650" stroke-width="1.5"/>
+<path d="M115 95V155" fill="none" stroke="#9fb0bc" stroke-width="3"/>
+<path d="M119 94H131V97H119Z" fill="#b0703f" stroke="#183650" stroke-width="1"/>
+<path d="M119 169H131V172H119Z" fill="#b0703f" stroke="#183650" stroke-width="1"/>
+<rect x="8" y="84" width="182" height="122" fill="#ffffff" fill-opacity="0.55"/>
+<!-- The joint stays in full colour. -->
+<path d="M106 156H116V178H106Z" fill="#c98b55" stroke="#183650" stroke-width="2"/>
+<path d="M116 146H119V172H116Z" fill="#b0703f" stroke="#183650" stroke-width="1.5"/>
+<path d="M119 160V176" fill="none" stroke="#ffc65a" stroke-width="3"/>
+<circle cx="117" cy="162" r="16" fill="none" stroke="#ffffff" stroke-width="8"/>
+<circle cx="117" cy="162" r="16" fill="none" stroke="#1265b8" stroke-width="4"/>
+<path d="M128 150L214 24M128 174L214 206" fill="none" stroke="#1265b8" stroke-width="2"/>
+<!-- Detail: the lid overlaps the outside of the back wall by 4 cm and is taped on. -->
+<path d="M250 110H262V200H250Z" fill="#c98b55" stroke="#183650" stroke-width="3"/>
+<path d="M248 200Q253 205 256 200T264 200" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M264 22H270V142H264Z" fill="#b0703f" stroke="#183650" stroke-width="3"/>
+<path d="M262 22H264V142H262Z" fill="#d5dee4" stroke="#7e8f9b" stroke-width="1"/>
+<path d="M260 22Q265 17 268 22T274 22" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M270 139H294V142H270Z" fill="#b0703f" stroke="#183650" stroke-width="1.5"/>
+<path d="M273 112V144Q273 150 266 150H264V172" fill="none" stroke="#ffc65a" stroke-width="5"/>
+<path d="M240 110V142" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M234 110H246M234 142H246" fill="none" stroke="#183650" stroke-width="2"/>
+<text x="232" y="132" text-anchor="end" fill="#183650" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold">4 cm</text>
+<path d="M330 120V40" fill="none" stroke="#1265b8" stroke-width="5"/>
+<path d="M330 28L322 42H338Z" fill="#1265b8"/>
+</svg>

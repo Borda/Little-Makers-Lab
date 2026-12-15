@@ -1,0 +1,27 @@
+# Centimetres. A 1.5 l PET bottle stands on a plastic stool on dry paving outdoors.
+bottle_radius: 4.5
+bottle_height: 31
+wall_from: 2
+wall_to: 22
+wall: 0.03
+holes: [5, 10, 15]
+hole_shift: 1
+hole_diameter: 0.2
+fill: 20
+stand: 30
+inset: 1
+tape_length: 20
+tape_width: 5
+tape_from: 3
+tape_tab: 2
+min_gap: 3
+min_crossing: 1
+measure_length: 100
+
+# Illustration only.
+seat: 30
+seat_thickness: 3
+leg: 3
+tile: 40
+cap_radius: 1.5
+cap_height: 1.2

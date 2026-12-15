@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <!-- The open box seen from the front: back wall inside, both sides and the roof. -->
+  <path d="M170 120H430V296H170Z" fill="#C98B55" stroke="#153449" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M180 130H420V286H180Z" fill="#9C6538" stroke="#153449" stroke-width="2.5"/>
+  <!-- The skewer passes through both sides and carries the knob on the right. -->
+  <path d="M154 210H462" fill="none" stroke="#D9A55B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M444 158H452V262H444Z" fill="#B0703F" stroke="#153449" stroke-width="3"/>
+  <circle cx="448" cy="134" r="5" fill="#153449"/>
+  <!-- The drum: end discs and the program sheet with its fold lines. -->
+  <path d="M213 171H387V249H213Z" fill="#F6F1E0" stroke="#153449" stroke-width="3"/>
+  <path d="M205 171H215V249H205Z" fill="#C98B55" stroke="#153449" stroke-width="2.5"/>
+  <path d="M385 171H395V249H385Z" fill="#C98B55" stroke="#153449" stroke-width="2.5"/>
+  <path d="M215 182H385M215 210H385M215 238H385M300 171V249" fill="none" stroke="#153449" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Straw bumps sit on the sheet, one in each column. -->
+  <rect x="236" y="190" width="40" height="12" rx="6" fill="#1F9E6E" stroke="#153449" stroke-width="2.5"/>
+  <rect x="324" y="226" width="40" height="12" rx="6" fill="#1F9E6E" stroke="#153449" stroke-width="2.5"/>
+  <!-- The chest card hangs from the roof and rises above the box as the robot's head. -->
+  <path d="M170 26H430V182H364V114H346V182H254V114H236V182H170Z" fill="#C9CED3" stroke="#153449" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="262" cy="60" r="14" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
+  <circle cx="338" cy="60" r="14" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
+  <circle cx="266" cy="62" r="6" fill="#153449"/>
+  <circle cx="334" cy="62" r="6" fill="#153449"/>
+  <path d="M266 94H334" fill="none" stroke="#153449" stroke-width="5" stroke-linecap="round"/>
+  <!-- Lever A is lifted and its hand is up; lever B still rests on the drum. -->
+  <path d="M245 150L150 110" fill="none" stroke="#1F9E6E" stroke-width="12" stroke-linecap="round"/>
+  <path d="M355 168L456 178" fill="none" stroke="#1F9E6E" stroke-width="12" stroke-linecap="round"/>
+  <path d="M120 80Q112 62 124 58Q128 44 140 50Q150 44 154 58Q168 62 160 80L150 112H132Z" fill="#FAC151" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M476 158Q492 150 494 166Q506 172 498 184Q502 198 486 198L456 190V166Z" fill="#FAC151" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <text x="140" y="96" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">A</text>
+  <text x="480" y="186" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">B</text>
+</svg>

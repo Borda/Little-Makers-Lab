@@ -1,0 +1,48 @@
+title: Vzduchová pružina ve stříkačce
+question: 🔮 Odhadni – Kam odskočí píst se vzduchem a kam s vodou?
+materials:
+  - item: ➰ 1 malá gumička
+    detail: Ø 3–4 cm
+  - item: 🟨 1 proužek pásky
+    detail: 8 cm
+  - item: 💧 Studená voda
+tools:
+  - item: 🧴 Stříkačka bez jehly
+    detail: 20 ml
+  - item: 📏 Pravítko 30 cm
+  - item: 🥣 Miska a 🧵 utěrka
+steps:
+  - Vytáhni píst, až je těsnění na čárce 20. 🟨 2 cm blíž ke špičce nalep pásku. ➰ Gumičku 3× obtoč kolem pístu u okraje válce.
+  - Nad 🥣 miskou ucpi špičku prstem. Tlač lehce, až těsnění dojede k pásce nebo nejde dál. Pusť jen píst, špičku drž dál ucpanou.
+  - 📏 Změř mezeru mezi gumičkou a válcem. To je odskok. Vrať gumičku, odkryj špičku, vytáhni píst na 20 a zopakuj.
+  - 🧑 Dospělý nasaje 20 ml 💧 vody bez bublin. Zopakuj a změř odskok.
+rows: [Uvnitř, Můj tip, Odskok (cm)]
+variants: [Vzduch, Vzduch znovu, Voda]
+reason: Píst stlačí vzduch do menšího místa. Stlačený vzduch tlačí zpátky, a tak píst odskočí. Voda se skoro nestlačí. Vyšel ti tip? Tak pruží i míč.
+help: Jen bez jehly. Nemiřte na obličej ani na lidi. Vodu nasajte vy, tlačte lehce, mokro utřete. Gumička mimo batolata.
+challenges:
+  - Ukaž, kam se píst vrátí, když ho pustíš.
+  - Porovnej odskok vzduchu a vody. O kolik cm se liší?
+  - 🧑 Půl vody, půl vzduchu. Kam odskočí teď? Ověř tip.
+how: 🛠️ Připrav stříkačku
+why: 💡 Pochop pružení vzduchu
+test: 🧪 Porovnej vzduch a vodu
+improve: 🚀 Vylepši pokus
+gap: Zatlač píst o
+construction:
+  - [
+      "Nastav start",
+      "Polož stříkačku na utěrku. Vytáhni píst, až je přední okraj černého těsnění přesně na čárce 20. Je píst venku a válec prázdný?",
+    ]
+  - [
+      "Nalep cíl",
+      "📏 Přilož pravítko k válci. Od těsnění odměř 2 cm směrem ke špičce. 🟨 Tam obtoč pásku kolem válce. Je mezi páskou a těsněním mezera 2 cm?",
+    ]
+  - [
+      "Navleč gumičku",
+      "➰ Přetáhni gumičku přes konec pístu a ještě 2× ji obtoč kolem pístu. Posuň ji po pístu až k okraji válce. Drží gumička na pístu a jde ještě posunout?",
+    ]
+  - [
+      "Nasaj vodu",
+      "🧑 Dospělý ponoří špičku do misky a nasaje vodu kousek za čárku 20. Otočí špičku nahoru a ťukne. Vytlačí bublinu do misky, až je těsnění na 20. Je ve válci jen voda?",
+    ]

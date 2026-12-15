@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="286" viewBox="0 30 600 286">
+  <rect data-map="hide" x="1" y="31" width="598" height="284" rx="18" fill="#E8F4F7"/>
+  <!-- Kitchen table edge and the tray. Scale about 10.6 px per cm. -->
+  <path data-map="hide" d="M1 276H599V315H1Z" fill="#D9B48A"/>
+  <path d="M110 246H490L478 266H122Z" fill="#C9D3DA" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M104 240H496V248H104Z" fill="#DFE6EA" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <!-- The clear bowl: 20 cm across inside, 9 cm tall. -->
+  <path d="M190 150H410L363 240H237Z" fill="#E3F1F6" fill-opacity="0.75" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Lukewarm water 3 cm deep. -->
+  <path d="M224 206H376L360 234H240Z" fill="#9FD3E8" stroke="#1C62A4" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M234 214Q252 210 270 214" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- The dry glass lid, 24 cm across, resting on the rim. -->
+  <path d="M173 153Q300 99 427 153Q300 107 173 153Z" fill="#CFE6EE" fill-opacity="0.85" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M281 108H319V127H281Z" fill="#2A2F36" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Ice cubes in a closed freezer bag around the knob. -->
+  <path d="M244 99H270V125H244Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M330 99H356V125H330Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M265 92H289V114H265Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M312 92H336V114H312Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M236 124Q232 86 300 84Q368 86 364 124Q300 132 236 124Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M286 84L284 74H316L314 84" fill="#FFFFFF" fill-opacity="0.6" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+</svg>

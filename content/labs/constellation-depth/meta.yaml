@@ -1,0 +1,12 @@
+model: constellation-depth
+views:
+  preview: { position: [-30, -92, 30], target: [0, -4, 2], lens: 42, size: [1440, 880] }
+  lab: { position: [-30, -92, 30], target: [0, -4, 2], lens: 44, size: [1440, 760] }
+minutes: 30
+age: 6–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 0 / 20 cm
+comparison: drawings/views.svg

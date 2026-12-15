@@ -1,0 +1,35 @@
+# Centimetres. An open box lies on a table with its open side towards the child.
+box: [15, 10, 10]
+wall: 0.3
+axle_height: 5
+skewer_length: 20
+skewer_diameter: 0.3
+axle_hole: 0.5
+skewer_left: 1.5
+roll_diameter: 4.5
+roll_range: [4.2, 4.8]
+roll_length: 10
+disc_thickness: 0.2
+track_offset: 3
+first_row: 45
+bump_diameter: 0.7
+bump_length: 2
+straw_length: 20
+straw_diameter: 0.7
+straw_behind: 1
+pivot_height: 7.5
+pivot_hole: 0.9
+plate: [15, 9]
+plate_bottom: 6.5
+notch: [1, 4]
+card: 0.05
+knob_diameter: 6
+knob_gap: 1
+min_tip_rise: 2
+rest_share: 0.15
+render_turn: 45
+programs:
+  - [[A, 1], [B, 3]]
+  - [[B, 2], [A, 3]]
+  - [[A, 2], [B, 2]]
+expected: ["A B", "B A", "AB"]

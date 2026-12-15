@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <path data-map="hide" d="M1 200H599V297Q599 315 581 315H19Q1 315 1 297Z" fill="#E3C49B"/>
+  <!-- The sun shines in from the front, over the open side of the box. -->
+  <circle cx="56" cy="52" r="24" fill="#FFC94A" stroke="#E09A1A" stroke-width="3"/>
+  <path d="M56 14V22M56 82V90M18 52H26M86 52H94M29 25L35 31M77 73L83 79M83 25L77 31M35 73L29 79" stroke="#E09A1A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M88 74L176 140" fill="none" stroke="#E09A1A" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M86 112L170 176" fill="none" stroke="#E09A1A" stroke-width="3" stroke-dasharray="8 6"/>
+  <!-- The lid stands upright behind the back wall, foil facing forwards. -->
+  <path d="M152 9H348V103H152Z" fill="#D5DEE4" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M172 20L198 96M222 16L250 98M276 14L302 96M318 22L336 74" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <!-- The inside: the back wall and the black paper on the floor. -->
+  <path d="M110 240H302L344 103H152Z" fill="#D9A774"/>
+  <path d="M152 103H344V169H152Z" fill="#E2B47F" stroke="#925932" stroke-width="2"/>
+  <path d="M110 306H302L344 169H152Z" fill="#2B2F36"/>
+  <!-- One square of chocolate lies nearer the lid. -->
+  <path d="M228 213H242L247 197H233Z" fill="#9A5B33" stroke="#F2E2C8" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M228 213H242V218H228Z" fill="#6B3A1E" stroke="#F2E2C8" stroke-width="1.5"/>
+  <path d="M242 213L247 197V202L242 218Z" fill="#5A2F17" stroke="#F2E2C8" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- The cardboard front and end walls. -->
+  <path d="M110 240H302V306H110Z" fill="#C98B55" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M302 240L344 103V169L302 306Z" fill="#B0703F" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M110 240L152 103H344" fill="none" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cling film over the opening, taped to the front wall. -->
+  <path d="M110 240H302L344 103H152Z" fill="#CDEBF7" fill-opacity="0.35" stroke="#4FA9D6" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M150 226L178 132M270 230L292 160" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.8" stroke-linecap="round"/>
+  <path d="M140 236H156V256H140Z" fill="#FAC151" stroke="#925932" stroke-width="2"/>
+  <path d="M256 236H272V256H256Z" fill="#FAC151" stroke="#925932" stroke-width="2"/>
+  <!-- The control: a folded black sheet beside the oven with the same square. -->
+  <path d="M330 293H456L489 186H363Z" fill="#2B2F36" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M403 240H417L422 224H408Z" fill="#9A5B33" stroke="#F2E2C8" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M403 240H417V245H403Z" fill="#6B3A1E" stroke="#F2E2C8" stroke-width="1.5"/>
+  <path d="M417 240L422 224V229L417 245Z" fill="#5A2F17" stroke="#F2E2C8" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

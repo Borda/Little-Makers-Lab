@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#2C6A80"/>
+  <rect data-map="hide" x="30" y="260" width="540" height="2" fill="#4D8DA3"/>
+  <!-- Three identical closed envelopes stand in a row with their flaps towards the player. -->
+  <g stroke="#153449" stroke-width="4" stroke-linejoin="round">
+    <path d="M70 36H190V206H70Z" fill="#D9A867"/>
+    <path d="M70 36L130 108L190 36Z" fill="#C98B55"/>
+    <path d="M240 36H360V206H240Z" fill="#D9A867"/>
+    <path d="M240 36L300 108L360 36Z" fill="#C98B55"/>
+    <path d="M410 36H530V206H410Z" fill="#D9A867"/>
+    <path d="M410 36L470 108L530 36Z" fill="#C98B55"/>
+  </g>
+  <!-- Two loose cards lie in front of the row. -->
+  <g stroke="#153449" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M150 226H202V278H150Z" fill="#FFF3D4" transform="rotate(-6 176 252)"/>
+    <path d="M226 230H278V282H226Z" fill="#FFF3D4" transform="rotate(8 252 256)"/>
+  </g>
+  <!-- A pencil lies to the right. -->
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M356 252H478V266H356Z" fill="#FAC151"/>
+    <path d="M478 252L500 259L478 266Z" fill="#F6E7B0"/>
+    <path d="M356 252H346V266H356Z" fill="#F0533D"/>
+  </g>
+</svg>

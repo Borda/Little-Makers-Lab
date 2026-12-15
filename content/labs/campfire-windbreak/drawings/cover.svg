@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <!-- Concrete paving is the non-flammable test site. -->
+  <path data-map="hide" d="M1 118H599V297Q599 315 581 315H19Q1 315 1 297Z" fill="#C9CED1"/>
+  <path d="M1 176H599M1 250H599M150 118L120 315M420 118L450 315" fill="none" stroke="#AEB5BA" stroke-width="3"/>
+  <!-- The steel lid for putting the tealight out waits beside the site. -->
+  <ellipse cx="62" cy="140" rx="44" ry="17" fill="#B9C0C6" stroke="#153449" stroke-width="3"/>
+  <path d="M54 130H70V138H54Z" fill="#2B2F33" stroke="#153449" stroke-width="2"/>
+  <!-- Back stones of the ring. -->
+  <path d="M80 188C80 152 92 137 108 137C124 137 136 152 136 188Z" fill="#8C7B6B" stroke="#153449" stroke-width="3"/>
+  <path d="M129 156C129 120 145 106 162 106C179 106 195 120 195 156Z" fill="#9A8877" stroke="#153449" stroke-width="3"/>
+  <path d="M205 156C205 121 221 107 238 107C255 107 271 121 271 156Z" fill="#8C7B6B" stroke="#153449" stroke-width="3"/>
+  <path d="M263 188C263 151 276 137 291 137C307 137 319 151 319 188Z" fill="#9A8877" stroke="#153449" stroke-width="3"/>
+  <!-- The tin dish holds the tealight. -->
+  <path d="M155 195V210A45 27 0 0 0 245 210V195Z" fill="#AEB7BF" stroke="#153449" stroke-width="3"/>
+  <ellipse cx="200" cy="195" rx="45" ry="27" fill="#D5DBE0" stroke="#153449" stroke-width="3"/>
+  <path d="M183 198V208A17 10 0 0 0 217 208V198Z" fill="#E4E8EC" stroke="#153449" stroke-width="2.5"/>
+  <ellipse cx="200" cy="198" rx="17" ry="10" fill="#FFF8E8" stroke="#153449" stroke-width="2.5"/>
+  <path d="M200 198V192" fill="none" stroke="#153449" stroke-width="2.5"/>
+  <path d="M200 168C206 179 208 188 200 194C192 188 194 179 200 168Z" fill="#FF9F1C" stroke="#C2410C" stroke-width="2"/>
+  <path d="M200 180C203 185 203 189 200 192C197 189 197 185 200 180Z" fill="#FFD23F"/>
+  <!-- Front stones of the ring. -->
+  <path d="M80 232C80 194 92 181 108 181C124 181 136 194 136 232Z" fill="#9A8877" stroke="#153449" stroke-width="3"/>
+  <path d="M129 264C129 226 145 213 162 213C179 213 195 226 195 264Z" fill="#8C7B6B" stroke="#153449" stroke-width="3"/>
+  <path d="M205 264C205 227 221 214 238 214C255 214 271 227 271 264Z" fill="#9A8877" stroke="#153449" stroke-width="3"/>
+  <path d="M263 232C263 195 276 181 291 181C307 181 319 195 319 232Z" fill="#8C7B6B" stroke="#153449" stroke-width="3"/>
+  <!-- Chalk lines mark where the dryer nozzle may stand. -->
+  <path d="M380 196V226M560 196V226" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  <!-- The hair dryer lies on its side with the nozzle on the nearest line. -->
+  <path d="M380 172H416V196H380Z" fill="#1E8584" stroke="#153449" stroke-width="3"/>
+  <path d="M416 160H566Q580 160 580 184Q580 208 566 208H416Z" fill="#249492" stroke="#153449" stroke-width="3"/>
+  <path d="M488 206L472 268H508L524 206Z" fill="#249492" stroke="#153449" stroke-width="3"/>
+  <path d="M490 268C500 292 560 292 598 300" fill="none" stroke="#2B2F33" stroke-width="4"/>
+  <path d="M372 150H336" fill="none" stroke="#1C62A4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M322 150L340 141V159Z" fill="#1C62A4"/>
+  <text x="380" y="250" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">20</text>
+  <text x="560" y="250" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">40</text>
+</svg>

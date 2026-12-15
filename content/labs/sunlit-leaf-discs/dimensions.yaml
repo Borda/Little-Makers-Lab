@@ -1,0 +1,32 @@
+# Centimetres, except volumes in millilitres. Two matching glasses stand on a table. A lamp hangs over A and a box covers B.
+glass_radius: 3.5
+glass_height: 9
+wall: 0.25
+spacing: 18
+solution_ml: 100
+disc_diameter: 0.55
+disc_thickness: 0.05
+discs_per_glass: 10
+disc_gap: 0.2
+lamp_distance: 15
+lamp_radius: 5
+lamp_thickness: 2.4
+box_inner: 10.5
+box_inner_height: 10.5
+box_wall: 0.3
+syringe_ml: 20
+syringe_radius: 0.95
+syringe_wall: 0.15
+syringe_load_ml: 10
+syringe_tip_bore: 0.3
+leaf_length: 8
+leaf_width: 5
+leaf_margin: 0.3
+midrib_clear: 0.4
+punch_pitch: 0.9
+straw_length: 20
+straw_radius: 0.3
+
+# Design estimates for the README, not measurements.
+soda_g: 0.6
+mix_ml: 300

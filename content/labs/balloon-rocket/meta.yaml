@@ -1,0 +1,12 @@
+model: balloon-rocket
+views:
+  preview: { position: [-215, -200, 120], target: [-125, 0, 70], lens: 46, size: [1440, 880] }
+  lab: { position: [-210, -205, 115], target: [-125, 0, 70], lens: 48, size: [1440, 760] }
+minutes: 25
+age: 6–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 15 / 25 cm
+comparison: drawings/sizes.svg

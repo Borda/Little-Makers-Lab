@@ -1,0 +1,21 @@
+# Centimetres, except volumes in millilitres. A clear straight-sided jar stands on a table with a ruler beside it.
+jar_radius: 3.3
+jar_height: 12
+wall: 0.18
+bean_length: 1.4
+bean_width: 0.85
+bean_thickness: 0.6
+layers: 5
+pitch_long: 1.42
+pitch_short: 0.9
+water_above: 4
+tape_width: 2.2
+tape_height: 0.9
+ruler_width: 2.6
+ruler_length: 30
+headroom: 1
+
+# Design estimates, not measurements. A real bean bed packs looser than the model and swelling needs a trial.
+real_packing: 0.62
+swell_volume: 2
+cover_min: 0.8

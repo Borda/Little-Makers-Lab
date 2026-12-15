@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<!-- Whole scene, faded: closed envelopes, loose cards and the friend's note -->
+<path d="M14 24H44V70H14Z" fill="#efe3cf" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M14 24L29 40L44 24Z" fill="#e5d3b6" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M50 24H80V70H50Z" fill="#efe3cf" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M50 24L65 40L80 24Z" fill="#e5d3b6" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M86 24H116V70H86Z" fill="#efe3cf" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M86 24L101 40L116 24Z" fill="#e5d3b6" stroke="#9fb6c0" stroke-width="2.5"/>
+<path d="M30 90H54V114H30Z" fill="#fbf4e4" stroke="#9fb6c0" stroke-width="2"/>
+<path d="M64 94H88V118H64Z" fill="#fbf4e4" stroke="#9fb6c0" stroke-width="2"/>
+<!-- The friend's note with the guess is the focus -->
+<path d="M26 142H86V186H26Z" fill="#ffffff" stroke="#183650" stroke-width="2.5"/>
+<text x="56" y="176" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="30">?</text>
+<path d="M92 132L158 14M82 190L158 206" fill="none" stroke="#1265b8" stroke-width="2"/>
+<circle cx="56" cy="164" r="40" fill="none" stroke="#ffffff" stroke-width="9"/>
+<circle cx="56" cy="164" r="40" fill="none" stroke="#1265b8" stroke-width="5"/>
+<!-- Enlarged: the total is spoken and the friend writes a guess -->
+<path d="M158 14H392V206H158Z" fill="#eff6f9" stroke="#c1d5db" stroke-width="2"/>
+<path d="M174 30H290V100H174Z" fill="#ffffff" stroke="#1265b8" stroke-width="4"/>
+<path d="M196 100L184 126L220 100Z" fill="#ffffff" stroke="#1265b8" stroke-width="4"/>
+<path d="M198 99H218" fill="none" stroke="#ffffff" stroke-width="6"/>
+<text x="232" y="82" text-anchor="middle" fill="#1265b8" font-family="sans-serif" font-weight="bold" font-size="46">20</text>
+<path d="M276 134H376V190H276Z" fill="#ffffff" stroke="#183650" stroke-width="3"/>
+<text x="326" y="178" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="40">?</text>
+<path d="M176 168H252V178H176Z" fill="#fac151" stroke="#183650" stroke-width="3"/>
+<path d="M252 168L266 173L252 178Z" fill="#f6e7b0" stroke="#183650" stroke-width="3"/>
+</svg>

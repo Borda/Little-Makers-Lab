@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <!-- Mown lawn behind the tarmac lane, with the second lane marked by bottles only. -->
+  <path d="M1 150H599V214H1Z" fill="#8CC255"/>
+  <path d="M1 150H599" fill="none" stroke="#6FA63E" stroke-width="3"/>
+  <g stroke="#153449" stroke-width="2">
+    <path d="M70 168H78V184H70Z" fill="#CFEAF5"/>
+    <path d="M71 164H77V168H71Z" fill="#1C62A4"/>
+    <path d="M300 168H308V184H300Z" fill="#CFEAF5"/>
+    <path d="M301 164H307V168H301Z" fill="#1C62A4"/>
+  </g>
+  <!-- Dry tarmac lane in front. -->
+  <path d="M1 214H599V314H1Z" fill="#7D858D"/>
+  <path d="M1 214H599" fill="none" stroke="#5E666E" stroke-width="3"/>
+  <!-- Chalk start line and chalk brake line across the lane. -->
+  <path d="M58 222L66 222L58 300L50 300Z" fill="#FFFFFF" stroke="#C5CCD2" stroke-width="1.5"/>
+  <path d="M290 222L298 222L294 300L286 300Z" fill="#FFFFFF" stroke="#C5CCD2" stroke-width="1.5"/>
+  <!-- A bottle at each end of both lines. -->
+  <g stroke="#153449" stroke-width="2.5">
+    <path d="M58 196H70V218H58Z" fill="#CFEAF5"/>
+    <path d="M60 190H68V196H60Z" fill="#1C62A4"/>
+    <path d="M288 196H300V218H288Z" fill="#CFEAF5"/>
+    <path d="M290 190H298V196H290Z" fill="#1C62A4"/>
+    <path d="M40 276H58V306H40Z" fill="#CFEAF5"/>
+    <path d="M43 268H55V276H43Z" fill="#1C62A4"/>
+    <path d="M272 276H290V306H272Z" fill="#CFEAF5"/>
+    <path d="M275 268H287V276H275Z" fill="#1C62A4"/>
+  </g>
+  <!-- The tape measure runs from zero on the brake line past the stopped front wheel. -->
+  <path d="M292 282H592V294H292Z" fill="#FFD23F" stroke="#925932" stroke-width="2.5"/>
+  <path d="M292 282V294M352 282V294M412 282V294M472 282V294M532 282V294" stroke="#153449" stroke-width="2"/>
+  <text x="300" y="312" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold">0</text>
+  <!-- The balance bike stands where it stopped. -->
+  <g transform="translate(360 268) scale(2.2)">
+    <circle cx="0" cy="-15" r="13" fill="#D9E1E6" stroke="#2B2F33" stroke-width="4"/>
+    <circle cx="56" cy="-15" r="13" fill="#D9E1E6" stroke="#2B2F33" stroke-width="4"/>
+    <circle cx="0" cy="-15" r="2.5" fill="#153449"/>
+    <circle cx="56" cy="-15" r="2.5" fill="#153449"/>
+    <path d="M0 -15L15 -25L47 -39M56 -15L47 -43L45 -54M15 -25L13 -36" fill="none" stroke="#F0533D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M4 -38H22" stroke="#153449" stroke-width="5" stroke-linecap="round"/>
+    <path d="M39 -54H51" stroke="#153449" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M484 268V300" fill="none" stroke="#153449" stroke-width="2.5" stroke-dasharray="5 5"/>
+</svg>

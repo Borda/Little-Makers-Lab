@@ -1,0 +1,12 @@
+model: funnel-stethoscope
+views:
+  preview: { position: [-4, -92, 46], target: [0, 0, 9], lens: 53, size: [1440, 880] }
+  lab: { position: [-4, -92, 44], target: [0, 0, 10], lens: 54, size: [1440, 760] }
+minutes: 30
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 0 / 20 / 0
+comparison: drawings/jumps.svg

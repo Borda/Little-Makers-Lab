@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<!-- Side view. The large box is drawn see-through so the small box shows inside. -->
+<path d="M6 200H396" fill="none" stroke="#b1c9ca" stroke-width="2"/>
+<path d="M160 135H337V198H160Z" fill="#E8742A" stroke="#153449" stroke-width="2.5"/>
+<path d="M158 133H339V147H158Z" fill="#D2601C" stroke="#153449" stroke-width="2"/>
+<path d="M161 150V184" fill="none" stroke="#F4F1E4" stroke-width="4"/>
+<path d="M40 122H264V200H40Z" fill="#2E7D8C" fill-opacity="0.4" stroke="#153449" stroke-width="2.5"/>
+<path d="M40 122H44V200H40Z" fill="#2E7D8C" stroke="#153449" stroke-width="2"/>
+<!-- The lens on the front wall. -->
+<ellipse cx="34" cy="170" rx="5" ry="27" fill="#2B2B2B"/>
+<ellipse cx="34" cy="170" rx="3" ry="22" fill="#CDE8F2"/>
+<!-- The lid goes on; lift it only to measure. -->
+<path d="M38 82H266V100H38Z" fill="#F2F0E8" stroke="#153449" stroke-width="2.5"/>
+<path d="M152 102V110" fill="none" stroke="#1C62A4" stroke-width="4"/>
+<path d="M144 108L152 120L160 108Z" fill="#1C62A4"/>
+<!-- The ruler measures the gap from the front wall to the small box. -->
+<path d="M44 186H160V194H44Z" fill="#FAC151" stroke="#153449" stroke-width="1.5"/>
+<path d="M58 186V190M72 186V190M86 186V190M100 186V192M114 186V190M128 186V190M142 186V190M156 186V192" fill="none" stroke="#153449" stroke-width="1.2"/>
+<!-- Slide the small box in and out. -->
+<path d="M352 166H386" fill="none" stroke="#1C62A4" stroke-width="4"/>
+<path d="M354 158L342 166L354 174Z" fill="#1C62A4"/>
+<path d="M384 158L396 166L384 174Z" fill="#1C62A4"/>
+</svg>

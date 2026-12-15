@@ -1,0 +1,45 @@
+title: Brzdná dráha odrážedla
+question: 🔮 Odhadni – Kde zastavíš za čárou na asfaltu a kde na trávě?
+materials:
+  - item: 🖍️ Křída na chodník
+tools:
+  - item: Odrážedlo nebo kolo
+    detail: tvoje vlastní
+  - item: Přilba a pevné zavřené boty
+  - item: 📏 Metr 5 m a 🍼 4 prázdné lahve
+    alternative: 4 boty
+steps:
+  - 🧑 S dospělým najdi rovné suché místo bez aut a lidí. Nasaď si přilbu.
+  - 📏 Odměř 5 m. 🖍️ Nakresli start a čáru brzdy. Na jejich kraje postav 🍼 lahve.
+  - Od startu se 3× odraz a zvedni nohy. Na čáře zastav nohama, na kole zadní brzdou.
+  - Jdi od čáry k přednímu kolu pata-špička a počítej kroky. 🧑 Zopakuj na trávě a znovu na asfaltu.
+rows: [Jízda, Můj tip, Dojezd (kroky)]
+variants: [Asfalt, Tráva, Asfalt znovu]
+reason: Boty se třou o zem (na kole brzda) a berou rychlost. Na trávě měkká zem kola brzdí. Vyšel ti tip? Proto se kočárek v písku tlačí ztěžka.
+help: Buďte u dítěte celou dobu. Jen rovina bez aut a svahů, přilba vždy. Ověřte pravidla místa a počasí. Za mokra, náledí nebo když jde někdo, končete. Kolo brzdit jen jemně zadní brzdou.
+challenges:
+  - Ukaž, kde stálo kolo na trávě a kde na asfaltu.
+  - Změř oba dojezdy metrem. O kolik cm se liší?
+  - Odraz se jen 2×. Tipni, kde zastavíš, a ověř to.
+how: 🛠️ Připrav dráhu
+why: 💡 Pochop brzdění
+test: 🧪 Změř dojezd
+improve: 🚀 Vylepši pokus
+gap: Rozjezd
+construction:
+  - [
+      "Vyber bezpečné místo",
+      "🧑 Dospělý je celou dobu s tebou. Najděte rovný suchý asfalt bez aut a vedle něj posekanou trávu. Je kolem volno a nikdo tam nejde? Nasaď si přilbu a pevné boty. Na kole s brzdami brzdi jen jemně zadní brzdou.",
+    ]
+  - [
+      "Vyznač dráhu na asfaltu",
+      "📏 Natáhni metr rovně na 5 m. 🖍️ Na začátku nakresli start, na konci čáru brzdy. Na kraje obou čar postav 🍼 lahve. Za čárou brzdy nech volno aspoň 5 m.",
+    ]
+  - [
+      "Vyznač dráhu na trávě",
+      "Na trávě křída není vidět. 📏 Odměř zase 5 m. Start a čáru brzdy označ jen 🍼 lahvemi. Je dráha stejně dlouhá a stejně rovná jako na asfaltu?",
+    ]
+  - [
+      "Změř dojezd",
+      "Po zastavení nech kolo stát. Postav patu na čáru brzdy. Jdi pata-špička k přednímu kolu a počítej kroky. Dotkne se poslední krok kola? 🧑 Dospělý přiloží metr od čáry a přečte cm.",
+    ]

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280" stroke-linecap="round" stroke-linejoin="round">
+<!-- Step 1: ice into the bag, bowl on the tray, an adult pours lukewarm water 3 cm deep. -->
+<g transform="translate(7 7)">
+<rect x="0" y="0" width="188" height="126" rx="12" fill="#EFF6F9"/>
+<path d="M50 104H162V110H50Z" fill="#C9D3DA" stroke="#153449" stroke-width="2.5"/>
+<path d="M64 62H148L130 104H82Z" fill="#E3F1F6" stroke="#153449" stroke-width="3"/>
+<path d="M75 88H137L132 100H80Z" fill="#9FD3E8" stroke="#1C62A4" stroke-width="2"/>
+<path d="M18 22L44 14L52 40L26 48Z" fill="#E3F1F6" stroke="#153449" stroke-width="3"/>
+<path d="M44 14L56 10" fill="none" stroke="#153449" stroke-width="3"/>
+<path d="M57 12Q92 30 100 86" fill="none" stroke="#6EC1E4" stroke-width="4"/>
+<path d="M137 88H142" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+<text x="187" y="95" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">3 cm</text>
+<path d="M132 12H178V44Q155 50 132 44Z" fill="#FFFFFF" fill-opacity="0.7" stroke="#153449" stroke-width="2.5"/>
+<path d="M140 24H152V36H140Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2"/>
+<path d="M157 26H169V38H157Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2"/>
+<path d="M132 18H178" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+</g>
+<!-- Step 2: lid on for 3 minutes, then lift it and look underneath. -->
+<g transform="translate(205 7)">
+<rect x="0" y="0" width="188" height="126" rx="12" fill="#EFF6F9"/>
+<path d="M50 104H162V110H50Z" fill="#C9D3DA" stroke="#153449" stroke-width="2.5"/>
+<path d="M64 62H148L130 104H82Z" fill="#E3F1F6" stroke="#153449" stroke-width="3"/>
+<path d="M75 88H137L132 100H80Z" fill="#9FD3E8" stroke="#1C62A4" stroke-width="2"/>
+<g transform="rotate(-14 106 34)">
+<path d="M58 42Q106 22 154 42Q106 28 58 42Z" fill="#CFE6EE" stroke="#153449" stroke-width="3"/>
+<path d="M100 24H112V32H100Z" fill="#2A2F36" stroke="#153449" stroke-width="2"/>
+</g>
+<path d="M166 52V30M166 30L160 38M166 30L172 38" fill="none" stroke="#1C62A4" stroke-width="3"/>
+<ellipse cx="28" cy="66" rx="14" ry="9" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
+<circle cx="32" cy="63" r="4" fill="#153449"/>
+<path d="M44 60L64 48" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-dasharray="4 4"/>
+<text x="10" y="22" fill="#153449" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold">3 min</text>
+</g>
+<!-- Step 3: dry lid back on, bag of ice on top for 3 minutes. -->
+<g transform="translate(7 147)">
+<rect x="0" y="0" width="188" height="126" rx="12" fill="#EFF6F9"/>
+<path d="M50 104H162V110H50Z" fill="#C9D3DA" stroke="#153449" stroke-width="2.5"/>
+<path d="M64 62H148L130 104H82Z" fill="#E3F1F6" stroke="#153449" stroke-width="3"/>
+<path d="M75 88H137L132 100H80Z" fill="#9FD3E8" stroke="#1C62A4" stroke-width="2"/>
+<path d="M58 64Q106 44 154 64Q106 50 58 64Z" fill="#CFE6EE" stroke="#153449" stroke-width="3"/>
+<path d="M100 46H112V54H100Z" fill="#2A2F36" stroke="#153449" stroke-width="2"/>
+<path d="M84 40H96V52H84Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2"/>
+<path d="M116 40H128V52H116Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2"/>
+<path d="M78 54Q76 34 106 33Q136 34 134 54Q106 58 78 54Z" fill="#FFFFFF" fill-opacity="0.55" stroke="#153449" stroke-width="2.5"/>
+<path d="M106 8V26M106 26L100 18M106 26L112 18" fill="none" stroke="#1C62A4" stroke-width="3"/>
+<text x="10" y="22" fill="#153449" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold">3 min</text>
+</g>
+<!-- Step 4: dry the lid, lay it beside the bowl, wait 10 minutes, then repeat step 2 without ice. -->
+<g transform="translate(205 147)">
+<rect x="0" y="0" width="188" height="126" rx="12" fill="#EFF6F9"/>
+<path d="M62 104H174V110H62Z" fill="#C9D3DA" stroke="#153449" stroke-width="2.5"/>
+<path d="M76 62H160L142 104H94Z" fill="#E3F1F6" stroke="#153449" stroke-width="3"/>
+<path d="M87 88H149L144 100H92Z" fill="#9FD3E8" stroke="#1C62A4" stroke-width="2"/>
+<path d="M4 112Q29 99 54 112Q29 105 4 112Z" fill="#CFE6EE" stroke="#153449" stroke-width="3"/>
+<path d="M25 98H33V104H25Z" fill="#2A2F36" stroke="#153449" stroke-width="2"/>
+<path d="M14 78H44V88H14Z" fill="#FFFFFF" stroke="#925932" stroke-width="2"/>
+<path d="M8 70H50M8 70L14 66M8 70L14 74M50 70L44 66M50 70L44 74" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+<path d="M14 10H32M14 42H32M16 10Q16 26 23 26Q16 26 16 42M30 10Q30 26 23 26Q30 26 30 42" fill="none" stroke="#153449" stroke-width="2.5"/>
+<text x="40" y="33" fill="#153449" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold">10 min</text>
+</g>
+</svg>

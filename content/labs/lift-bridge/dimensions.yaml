@@ -1,0 +1,38 @@
+# Centimetres. A card lift bridge on a cardboard base board on a kitchen table.
+# x runs along the bridge from the skewer towards the far roll, y across the river, z up from the table.
+board: [45, 30, 0.4]
+board_start: -18
+core_radius: 2.25
+core_height: 10
+core_wall: 0.1
+core_spacing: 13
+notch_depth: 1
+notch_width: 1
+skewer_length: 22
+skewer_radius: 0.15
+straw_radius: 0.35
+straw_bore: 0.3
+straw_length: 7
+deck: [30, 7, 0.4]
+tail: 6
+far_gap: 22
+string_inset: 0.5
+cord_radius: 0.06
+counterweight_at: 4
+ball_diameter: 2
+balls: [0, 1, 2]
+tower: [7, 20, 30]
+tower_gap: 8
+hook_height: 20
+bundle: 3
+river: [8, 21]
+boat_lane: 14.5
+cap: [3, 1.2]
+mast_length: 17.5
+mast_radius: 0.35
+mast_embed: 0.5
+
+# Estimates for the moment check only, not measurements.
+card_density: 0.05
+clay_density: 1.7
+clip_mass: 0.45

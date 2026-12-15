@@ -1,0 +1,12 @@
+model: focus-box-camera
+views:
+  preview: { position: [70, -125, 52], target: [-25, 0, 18], lens: 35, size: [1440, 880] }
+  lab: { position: [70, -125, 48], target: [-25, 0, 18], lens: 36, size: [1440, 760] }
+minutes: 45
+age: 10–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 m
+comparison: drawings/distances.svg

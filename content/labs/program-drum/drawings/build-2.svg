@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<!-- Small front view: the open box with the drum on the skewer and the knob outside the right side. -->
+<path d="M10 100H145V190H10Z" fill="#C98B55" stroke="#183650" stroke-width="3"/>
+<path d="M16 106H139V185H16Z" fill="#9C6538" stroke="#183650" stroke-width="2"/>
+<path d="M2 145H176" fill="none" stroke="#D9A55B" stroke-width="3"/>
+<path d="M32 125H122V165H32Z" fill="#F6F1E0" stroke="#183650" stroke-width="2.5"/>
+<path d="M28 125H34V165H28Z" fill="#C98B55" stroke="#183650" stroke-width="2"/>
+<path d="M120 125H126V165H120Z" fill="#C98B55" stroke="#183650" stroke-width="2"/>
+<path d="M32 135H122M32 155H122M77 125V165" fill="none" stroke="#183650" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M132 190V145m-5 45h10m-10 -45h10" fill="none" stroke="#1265b8" stroke-width="2.5"/>
+<text x="126" y="183" text-anchor="end" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="16">5 cm</text>
+<path d="M151 118H157V172H151Z" fill="#B0703F" stroke="#183650" stroke-width="2.5"/>
+<!-- Fade the box and keep the knob in full colour inside the ring. -->
+<path d="M0 92H184V200H0Z" fill="#ffffff" fill-opacity="0.55"/>
+<path d="M151 118H157V172H151Z" fill="#B0703F" stroke="#183650" stroke-width="2.5"/>
+<path d="M146 145H164" fill="none" stroke="#D9A55B" stroke-width="3"/>
+<circle cx="154" cy="145" r="32" fill="none" stroke="#ffffff" stroke-width="8"/>
+<circle cx="154" cy="145" r="32" fill="none" stroke="#1265b8" stroke-width="4"/>
+<path d="M176 122L215 40M176 168L215 190" fill="none" stroke="#1265b8" stroke-width="2"/>
+<!-- Enlarged right side of the box: the knob with its arrow points at the dot. Turn so the top moves to the open front. -->
+<path d="M215 20H395V200H215Z" fill="#C98B55" stroke="#183650" stroke-width="3"/>
+<circle cx="305" cy="110" r="54" fill="#B0703F" stroke="#183650" stroke-width="3"/>
+<circle cx="305" cy="110" r="4" fill="#D9A55B" stroke="#183650" stroke-width="2"/>
+<path d="M305 104V66M295 76L305 62L315 76" fill="none" stroke="#183650" stroke-width="5"/>
+<circle cx="305" cy="32" r="6" fill="#183650"/>
+<path d="M356 66A68 68 0 0 0 254 66" fill="none" stroke="#1265b8" stroke-width="4"/>
+<path d="M248 52L254 66L268 62" fill="none" stroke="#1265b8" stroke-width="4"/>
+<path d="M221 26V194" fill="none" stroke="#183650" stroke-width="2" stroke-dasharray="7 5"/>
+</svg>

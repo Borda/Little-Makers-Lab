@@ -1,0 +1,12 @@
+model: lift-bridge
+views:
+  preview: { position: [70, -68, 34], target: [3, 0, 13], lens: 40, size: [1440, 880] }
+  lab: { position: [70, -70, 32], target: [3, 0, 14], lens: 42, size: [1440, 760] }
+minutes: 45
+age: 7–12
+difficulty: challenging
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 0 / 1 / 2
+comparison: drawings/balls.svg

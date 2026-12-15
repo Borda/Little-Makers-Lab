@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="84" viewBox="0 0 500 84">
+  <path d="M166 4V80M333 4V80" stroke="#C1D5DD" stroke-width="3"/>
+  <!-- Pull 0 cm: the knot reaches the 0 cm line on the strip. Scale 5 px per cm. -->
+  <path d="M17.5 8H62.5V36H17.5Z" fill="#DDEFF6"/>
+  <path d="M17.5 8V36M62.5 8V36" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M17.5 8Q23.125 4 28.75 8T40 8T51.25 8T62.5 8" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M17.5 36Q40 36 62.5 36" fill="none" stroke="#F28C28" stroke-width="4"/>
+  <path d="M40 36V43" fill="none" stroke="#F28C28" stroke-width="3"/>
+  <circle cx="40" cy="46" r="3" fill="#F28C28" stroke="#153449" stroke-width="1.5"/>
+  <path d="M68 21H78V71H68Z" fill="#FFFFFF" stroke="#153449" stroke-width="1.5"/>
+  <path d="M68 46H78M68 56H78M68 66H78" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M43 46H68" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="118" y="54" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">0 cm</text>
+  <!-- Pull 2 cm: the knot reaches the 2 cm line on the strip. Scale 5 px per cm. -->
+  <path d="M183.5 8H228.5V36H183.5Z" fill="#DDEFF6"/>
+  <path d="M183.5 8V36M228.5 8V36" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M183.5 8Q189.125 4 194.75 8T206 8T217.25 8T228.5 8" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M183.5 36Q206 56 228.5 36" fill="none" stroke="#F28C28" stroke-width="4"/>
+  <path d="M206 46V53" fill="none" stroke="#F28C28" stroke-width="3"/>
+  <circle cx="206" cy="56" r="3" fill="#F28C28" stroke="#153449" stroke-width="1.5"/>
+  <path d="M234 21H244V71H234Z" fill="#FFFFFF" stroke="#153449" stroke-width="1.5"/>
+  <path d="M234 46H244M234 56H244M234 66H244" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M209 56H234" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="284" y="54" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">2 cm</text>
+  <!-- Pull 4 cm: the knot reaches the 4 cm line on the strip. Scale 5 px per cm. -->
+  <path d="M350.5 8H395.5V36H350.5Z" fill="#DDEFF6"/>
+  <path d="M350.5 8V36M395.5 8V36" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M350.5 8Q356.125 4 361.75 8T373 8T384.25 8T395.5 8" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M350.5 36Q373 76 395.5 36" fill="none" stroke="#F28C28" stroke-width="4"/>
+  <path d="M373 56V63" fill="none" stroke="#F28C28" stroke-width="3"/>
+  <circle cx="373" cy="66" r="3" fill="#F28C28" stroke="#153449" stroke-width="1.5"/>
+  <path d="M401 21H411V71H401Z" fill="#FFFFFF" stroke="#153449" stroke-width="1.5"/>
+  <path d="M401 46H411M401 56H411M401 66H411" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M376 66H401" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="451" y="54" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">4 cm</text>
+</svg>

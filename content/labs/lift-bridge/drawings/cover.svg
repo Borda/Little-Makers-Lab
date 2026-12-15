@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316" stroke-linecap="round" stroke-linejoin="round">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <!-- Side view, 9 px per cm. The open stop is 56.9 degrees from make model. -->
+  <path data-map="hide" d="M40 296H560V314H40Z" fill="#D8A86E" stroke="#925932" stroke-width="2"/>
+  <path d="M97.5 292.4H502.5V296H97.5Z" fill="#C79B66" stroke="#183650" stroke-width="2"/>
+  <path d="M331.5 290.6H448.5V292.4H331.5Z" fill="#4D8FDB" stroke="#1C62A4" stroke-width="1.5"/>
+  <!-- The cereal box tower with a straw on each top edge. -->
+  <path d="M125.5 22.4H188.5V292.4H125.5Z" fill="#F28A2E" stroke="#183650" stroke-width="3"/>
+  <path d="M134 150H180V182H134Z" fill="#FFD23F" stroke="#925932" stroke-width="2"/>
+  <circle cx="184.35" cy="19.25" r="3.15" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2"/>
+  <circle cx="127.65" cy="19.25" r="3.15" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2"/>
+  <!-- The string runs from the deck tip over both straws and down to the clip bundle resting on the board. -->
+  <path d="M370.47 29.92L184.35 16.1H127.65M123.96 19.25V256.4" fill="none" stroke="#7A8A96" stroke-width="2"/>
+  <path d="M123.96 256.4V265.4" fill="none" stroke="#5E6B75" stroke-width="2.5"/>
+  <path d="M117 266H122V292H117Z" fill="none" stroke="#5E6B75" stroke-width="2"/>
+  <path d="M121 266H126V292H121Z" fill="none" stroke="#5E6B75" stroke-width="2"/>
+  <path d="M125 266H130V292H125Z" fill="none" stroke="#5E6B75" stroke-width="2"/>
+  <!-- The far roll carries the deck tip when the bridge is closed. -->
+  <path d="M457.5 202.4H498V292.4H457.5Z" fill="#D9BE94" stroke="#183650" stroke-width="3"/>
+  <!-- The open deck turns about the skewer; the red ball sits on the tail. -->
+  <path d="M228.5 254.3L375.95 28.12L372.94 26.15L225.48 252.33Z" fill="#A87A4C" stroke="#183650" stroke-width="2.5"/>
+  <circle cx="227.78" cy="232.34" r="9" fill="#D8311F" stroke="#183650" stroke-width="2.5"/>
+  <!-- The front notched roll with the skewer resting in its notch. -->
+  <path d="M239.25 202.4H255L259.5 211.4L264 202.4H279.75V292.4H239.25Z" fill="#D9BE94" stroke="#183650" stroke-width="3"/>
+  <circle cx="259.5" cy="210.05" r="2" fill="#DDB36F" stroke="#183650" stroke-width="1.5"/>
+  <!-- The boat waits in the river lane with its pencil mast. -->
+  <path d="M377.5 281.6H404.5V292.4H377.5Z" fill="#1C62A4" stroke="#183650" stroke-width="2.5"/>
+  <ellipse cx="391" cy="278" rx="10" ry="5" fill="#3E9B44" stroke="#183650" stroke-width="2"/>
+  <path d="M387.85 286V132.5H394.15V286Z" fill="#FFC21A" stroke="#183650" stroke-width="2"/>
+  <path d="M387.85 132.5L391 123.5L394.15 132.5Z" fill="#E7B36F" stroke="#183650" stroke-width="2"/>
+  <path d="M396 262Q408 256 420 262" fill="none" stroke="#1C62A4" stroke-width="2"/>
+  <path d="M414 256L421 262L412 265" fill="none" stroke="#1C62A4" stroke-width="2"/>
+</svg>

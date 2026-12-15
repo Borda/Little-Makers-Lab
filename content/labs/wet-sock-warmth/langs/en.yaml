@@ -1,0 +1,49 @@
+title: Wet sock warmth
+question: "🔮 Predict – Which sock keeps the bottle warmer?"
+materials:
+  - item: 🍼 2 matching PET bottles
+    detail: 0.5 l, with lids
+  - item: 🧦 2 matching socks
+    detail: identical
+  - item: 💧 Warm tap water
+    detail: not hot
+tools:
+  - item: 🥣 Bowl and 🥛 jug
+  - item: 🌡️ Kitchen thermometer
+    alternative: your hand
+  - item: 🕒 Clock or timer
+steps:
+  - 🧑 An adult pours the same amount of warm 💧 water from one 🥛 jug into both 🍼 bottles and closes them.
+  - 🧑 An adult dips one 🧦 sock in a 🥣 bowl of warm water from the same jug and wrings it out. The other stays dry.
+  - Dress each bottle in one sock. Stand them on the table 20 cm apart.
+  - ⏳ After 20 minutes take the bottles out and dry them. Hold them in your hands. Which is colder?
+rows: [Sock, My guess, After 20 min (°C)]
+variants: [Dry, Wet, Difference]
+reason: Air in a dry sock conducts heat badly. In a wet sock water has replaced it and carries heat away faster. Was your guess right? That is why wet socks feel cold.
+help: Stay with an adult near water. The adult pours warm tap water, not hot. Stop when your hand feels cold.
+challenges:
+  - Point to the colder bottle.
+  - 🌡️ Measure the water in both bottles. How many °C apart?
+  - Stand the bottles on cardboard. Does the gap change? Predict and try.
+how: 🛠️ Dress the bottles
+why: 💡 Understand heat loss
+test: 🧪 Compare two socks
+improve: 🚀 Improve the test
+gap: Waiting
+construction:
+  - [
+      "Pour the water",
+      "🧑 An adult pours the same amount of warm tap water from one jug into both bottles. The adult tests it on the wrist and closes the bottles. Is the water level equally high in both?",
+    ]
+  - [
+      "Wet one sock",
+      "🧑 An adult dips one sock in a bowl of water from the same jug. Then the adult wrings it out. The other sock stays dry. Does the wet sock drip?",
+    ]
+  - [
+      "Dress the bottles",
+      "Pull the dry sock over one bottle and the wet sock over the other. The sock reaches from the base over the lid. Is each bottle covered completely?",
+    ]
+  - [
+      "Stand and wait",
+      "Stand the bottles 20 cm apart, away from a radiator and a window. Put the wet one on the right. ⏳ Wait 20 minutes. Then take the bottles out of the socks and dry them.",
+    ]

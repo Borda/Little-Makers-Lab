@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<!-- Side view of the paving with the tin dish in the middle and the tealight standing in it. -->
+<path d="M8 160H392V196H8Z" fill="#C9CED1" stroke="#183650" stroke-width="3"/>
+<path d="M136 160V196M264 160V196" fill="none" stroke="#8A9299" stroke-width="3"/>
+<path d="M8 154Q2 160 8 166T8 178T8 190T8 196" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M392 154Q398 160 392 166T392 178T392 190T392 196" fill="none" stroke="#183650" stroke-width="2"/>
+<path d="M130 126L140 160H260L270 126Z" fill="#D5DBE0" stroke="#183650" stroke-width="3"/>
+<path d="M130 126H270" fill="none" stroke="#183650" stroke-width="3"/>
+<path d="M174 134H226V156H174Z" fill="#E4E8EC" stroke="#183650" stroke-width="3"/>
+<path d="M178 134H222V140H178Z" fill="#FFF8E8" stroke="#183650" stroke-width="2"/>
+<path d="M200 134V124" fill="none" stroke="#183650" stroke-width="3"/>
+<!-- The dish is at least 10 cm across. -->
+<path d="M130 98v12m0 -6H270m0 -6v12" fill="none" stroke="#1265b8" stroke-width="3"/>
+<text x="200" y="88" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="26">10 cm</text>
+<!-- A level check: the dish stands flat on the slab. -->
+<path d="M300 40H380" fill="none" stroke="#183650" stroke-width="3"/>
+<path d="M300 34H380V46H300Z" fill="#ffd23f" stroke="#925932" stroke-width="2.5"/>
+<circle cx="340" cy="40" r="4" fill="#1265b8"/>
+<path d="M330 34V46M350 34V46" fill="none" stroke="#183650" stroke-width="2"/>
+</svg>

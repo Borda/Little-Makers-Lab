@@ -1,0 +1,12 @@
+model: sunlit-leaf-discs
+views:
+  preview: { position: [-7, -72, 32], target: [-7, 0, 12], scale: 60, size: [1440, 880] }
+  lab: { position: [-7, -74, 28], target: [-7, 0, 12.5], scale: 64, size: [1440, 760] }
+minutes: 60
+age: 9–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A / B
+comparison: drawings/sizes.svg

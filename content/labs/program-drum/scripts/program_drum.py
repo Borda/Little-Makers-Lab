@@ -1,0 +1,282 @@
+"""Build the program drum box and check that each program lifts the two straw levers in order.
+
+Purpose: Check the box frame, the drum on its skewer, the straw bumps, both straw levers, the chest plate notches
+    and the order in which the three printed programs lift lever A and lever B.
+Scope: Work in centimetres from the prepared geometry. The drum turns so its top moves towards the child. Each
+    straw lever pivots in a hole in the back wall and rests on the drum by its own weight. The sweep finds the
+    lowest straw angle that clears every point of the rotated drum and bumps, for the nominal roll and for the
+    thinnest and thickest roll in the allowed range. It does not simulate friction, tape stiffness, bending of
+    the straw or the play of hand-made holes beyond the stated hole sizes.
+Usage: Run make model program-drum or make render program-drum from the project root.
+Outputs: Print the lever rise, the clearances and the order for each program, then leave program 1 a quarter
+    of a row into its first lift in the shared Blender studio.
+Failure: Reject a lever that leaves its notch, touches the roof, stays up between rows or rises too little, a
+    bump that reaches the other lever or a wall, a wrong order and a footprint that would tip.
+Used by: The studio for the program drum card and the chapter preview.
+"""
+
+from math import acos, atan2, cos, hypot, pi, radians, sin
+
+import bpy
+from geometry import beveled_cylinder, check_length, mesh_bounds
+from playroom import kitchen_table
+from studio import box, dimensions, light, material
+
+SIDES = {"A": -1, "B": 1}
+
+
+def _row_angle(d, row):
+    """Return the angle of a row centre behind the drum top at the start, in radians."""
+    return radians(d["first_row"] + 90 * (row - 1))
+
+
+def _profile(d, radius, rows):
+    """Sample the drum circle and the straw bumps of one track as (y, z) points around the axle."""
+    points = [(radius * sin(2 * pi * i / 360), radius * cos(2 * pi * i / 360)) for i in range(360)]
+    r = d["bump_diameter"] / 2
+    for row in rows:
+        a = _row_angle(d, row)
+        cy, cz = (radius + r) * sin(a), (radius + r) * cos(a)
+        points += [(cy + r * sin(2 * pi * i / 72), cz + r * cos(2 * pi * i / 72)) for i in range(72)]
+    return points
+
+
+def _pivot(d):
+    """Return the pivot point of both levers inside the back wall."""
+    return d["box"][1] / 2 - d["wall"] / 2, d["pivot_height"]
+
+
+def _elevation(d, points, turn):
+    """Return the lowest straw elevation, in radians, whose underside clears every rotated point."""
+    yp, zp = _pivot(d)
+    r = d["straw_diameter"] / 2
+    best = -pi / 2
+    for y, z in points:
+        y1 = y * cos(turn) - z * sin(turn)
+        z1 = y * sin(turn) + z * cos(turn) + d["axle_height"]
+        u, dz = yp - y1, z1 - zp
+        best = max(best, acos(-r / hypot(u, dz)) - atan2(u, dz))
+    return best
+
+
+def _height(d, elevation, y):
+    """Return the height of the straw axis above the table at position y."""
+    yp, zp = _pivot(d)
+    return zp + (yp - y) * sin(elevation) / cos(elevation)
+
+
+def _tip(d, elevation):
+    """Return the height of the straw tip in front of the box."""
+    return d["pivot_height"] + (d["straw_length"] - d["straw_behind"]) * sin(elevation)
+
+
+def _sweep(d, radius, rows):
+    """Turn the drum once in half-degree steps and return the straw elevations."""
+    points = _profile(d, radius, rows)
+    return [_elevation(d, points, radians(i / 2)) for i in range(720)]
+
+
+def _check_track(d, radius):
+    """Check rest, rise, roof, notch and the drop between neighbouring rows for one roll size."""
+    rest = _sweep(d, radius, [])[0]
+    full = _sweep(d, radius, [1, 2, 3, 4])
+    top = max(full)
+    rise = _tip(d, top) - _tip(d, rest)
+    if rise < d["min_tip_rise"]:
+        raise ValueError(f"Roll {2 * radius:g} cm: the hand rises only {rise:.2f} cm")
+    # Between two neighbouring rows the hand must fall back most of the way, so the child sees two lifts.
+    between = max(_tip(d, full[(row * 180 + 180) % 720]) - _tip(d, rest) for row in range(4))
+    if between > d["rest_share"] * rise:
+        raise ValueError(f"Roll {2 * radius:g} cm: the hand stays {between:.2f} cm up between rows")
+    front = -d["box"][1] / 2
+    low, high = _height(d, rest, front), _height(d, top, front)
+    r = d["straw_diameter"] / 2
+    if low - r < d["plate_bottom"] or high + r > d["plate_bottom"] + d["notch"][1]:
+        raise ValueError(f"Roll {2 * radius:g} cm: the straw spans {low - r:.2f}–{high + r:.2f} cm, outside its notch")
+    roof = d["box"][2] - d["wall"] - (_height(d, top, 0) + r)
+    if roof <= 0.2:
+        raise ValueError(f"Roll {2 * radius:g} cm: the straw touches the roof")
+    print(
+        f"Roll {2 * radius:g} cm: hand rises {rise:.2f} cm, straw in notch {low - r:.2f}–{high + r:.2f} cm, "
+        f"{roof:.2f} cm under the roof, {between:.2f} cm up between rows"
+    )
+
+
+def _order(d, radius, program):
+    """Return the lift order of one program, joining levers that rise together."""
+    starts = []
+    rest = _sweep(d, radius, [])[0]
+    for lever in SIDES:
+        rows = [row for name, row in program if name == lever]
+        tips = [_tip(d, e) - _tip(d, rest) for e in _sweep(d, radius, rows)]
+        high = max(tips) / 2
+        starts += [(i, lever) for i in range(1, 720) if tips[i] > high >= tips[i - 1]]
+    starts.sort()
+    order = []
+    for i, lever in starts:
+        if order and i - order[-1][0] <= 6:
+            order[-1] = (order[-1][0], order[-1][1] + lever)
+        else:
+            order.append((i, lever))
+    return " ".join(name for _, name in order)
+
+
+def _check_frame(d):
+    """Check the axle, the drum ends, the bump tracks and the clearance of the bumps from the walls."""
+    width, depth, _ = d["box"]
+    wall, r = d["wall"], d["roll_diameter"] / 2
+    if d["axle_hole"] <= d["skewer_diameter"] or d["pivot_hole"] <= d["straw_diameter"]:
+        raise ValueError("Holes need running clearance")
+    end_gap = width / 2 - wall - d["roll_length"] / 2 - d["disc_thickness"]
+    reach = max(d["roll_range"]) / 2 + d["bump_diameter"]
+    floor = d["axle_height"] - reach - wall
+    back = depth / 2 - wall - reach
+    play = (d["notch"][0] - d["straw_diameter"]) / 2
+    track_gap = 2 * d["track_offset"] - d["bump_length"] - d["straw_diameter"] - 2 * play
+    if min(end_gap, floor, back, track_gap) <= 0.5:
+        raise ValueError("The drum, bumps and tracks need at least 0.5 cm of clearance")
+    if d["roll_length"] / 2 < d["track_offset"] + d["bump_length"] / 2:
+        raise ValueError("Both tracks must sit on the roll")
+    print(
+        f"Drum ends {end_gap:.2f} cm from the sides, bumps {floor:.2f} cm above the floor and "
+        f"{back:.2f} cm from the back, {track_gap:.2f} cm between a bump and the other lever, r = {r:g} cm"
+    )
+
+
+def _check_balance(d):
+    """Check that the estimated centre of mass lies well inside the footprint of the box."""
+    width, depth, height = d["box"]
+    # Grams, estimated from 0.06 g/cm² corrugated board, 0.03 g/cm² card and typical part masses.
+    parts = [
+        (0.06 * (width * depth * 2 + 2 * depth * height + width * height), 0, 0.5),
+        (0.03 * d["plate"][0] * d["plate"][1], 0, -depth / 2),
+        (7, 0, 0),
+        (0.03 * pi * (d["knob_diameter"] / 2) ** 2, width / 2 + d["knob_gap"], 0),
+        (2, d["skewer_length"] / 2 - width / 2 - d["skewer_left"], 0),
+        (1.2, -d["track_offset"], -3),
+        (1.2, d["track_offset"], -3),
+    ]
+    mass = sum(m for m, _, _ in parts)
+    x = sum(m * px for m, px, _ in parts) / mass
+    y = sum(m * py for m, _, py in parts) / mass
+    if abs(x) > width / 2 - 2 or abs(y) > depth / 2 - 2:
+        raise ValueError("The box would tip; move the parts towards its centre")
+    print(f"Estimated {mass:.0f} g, centre of mass {x:.2f} cm across and {y:.2f} cm deep from the box centre")
+
+
+def _frame(d, board):
+    """Place the open box with its back, floor, roof and both sides."""
+    width, depth, height = d["box"]
+    wall = d["wall"]
+    box("Floor", (0, 0, wall / 2), (width, depth, wall), board, 0.05)
+    box("Roof", (0, 0, height - wall / 2), (width, depth, wall), board, 0.05)
+    box("Back", (0, depth / 2 - wall / 2, height / 2), (width, wall, height), board, 0.05)
+    for side in (-1, 1):
+        box("Side", (side * (width / 2 - wall / 2), 0, height / 2), (wall, depth, height), board, 0.05)
+
+
+def _plate(d, card, ink):
+    """Tape the chest plate to the front of the roof with two notches for the levers and a face above the box."""
+    _, depth, height = d["box"]
+    plate_w, plate_h = d["plate"]
+    y, bottom = -depth / 2 - d["card"] / 2, d["plate_bottom"]
+    notch_w, notch_h = d["notch"]
+    top = bottom + notch_h
+    box("Chest plate", (0, y, (top + bottom + plate_h) / 2), (plate_w, d["card"], bottom + plate_h - top), card, 0)
+    edges = [-plate_w / 2, -d["track_offset"] - notch_w / 2, -d["track_offset"] + notch_w / 2]
+    edges += [-e for e in reversed(edges)]
+    for left, right in zip(edges[::2], edges[1::2]):
+        box("Chest plate", ((left + right) / 2, y, (bottom + top) / 2), (right - left, d["card"], notch_h), card, 0)
+    face = height + (bottom + plate_h - height) / 2
+    for side in (-1, 1):
+        box("Eye", (side * 2.2, y - 0.04, face + 0.6), (1.2, 0.03, 1.2), ink, 0.3)
+    box("Mouth", (0, y - 0.04, face - 1.2), (4, 0.03, 0.4), ink, 0.1)
+
+
+def _drum(d, turn, program, finishes):
+    """Add the skewer, roll, end discs, program sheet, straw bumps and knob turned by the given angle."""
+    width = d["box"][0]
+    z, r = d["axle_height"], d["roll_diameter"] / 2
+    wood, paper, board, straw, ink = finishes
+    left = -width / 2 - d["skewer_left"]
+    beveled_cylinder(
+        "Skewer",
+        (left + d["skewer_length"] / 2, 0, z),
+        d["skewer_diameter"] / 2,
+        d["skewer_length"],
+        wood,
+        horizontal=True,
+    )
+    sheet = beveled_cylinder("Program sheet", (0, 0, z), r, d["roll_length"], paper, horizontal=True)
+    (_, _), (y0, y1), _ = mesh_bounds(sheet)
+    check_length("Roll diameter", round(y1 - y0, 2), d["roll_diameter"])
+    for side in (-1, 1):
+        x = side * (d["roll_length"] + d["disc_thickness"]) / 2
+        beveled_cylinder("End disc", (x, 0, z), r, d["disc_thickness"], board, horizontal=True)
+    for k in range(4):
+        b = radians(90 * k) - turn
+        line = box("Fold", (0, r * sin(b), z + r * cos(b)), (d["roll_length"], 0.06, 0.02), ink, 0)
+        line.rotation_euler.x = -b
+    beveled_cylinder("Column fold", (0, 0, z), r + 0.01, 0.06, ink, horizontal=True)
+    rb = r + d["bump_diameter"] / 2
+    for lever, row in program:
+        b = _row_angle(d, row) - turn
+        centre = (SIDES[lever] * d["track_offset"], rb * sin(b), z + rb * cos(b))
+        beveled_cylinder("Straw bump", centre, d["bump_diameter"] / 2, d["bump_length"], straw, horizontal=True)
+    x = width / 2 + d["knob_gap"]
+    beveled_cylinder("Knob", (x, 0, z), d["knob_diameter"] / 2, 0.3, board, horizontal=True)
+    arrow = box("Knob arrow", (x + 0.17, -sin(turn) * 2, z + cos(turn) * 2), (0.02, 0.5, 1.6), ink, 0)
+    arrow.rotation_euler.x = -turn
+
+
+def _lever(d, name, elevation, straw, hand):
+    """Lay one straw lever through its pivot at the given elevation with a paper hand on its tip."""
+    yp, zp = _pivot(d)
+    x = SIDES[name] * d["track_offset"]
+    along = d["straw_length"] / 2 - d["straw_behind"]
+    centre = (x, yp - along * cos(elevation), zp + along * sin(elevation))
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=32, radius=d["straw_diameter"] / 2, depth=d["straw_length"], location=centre
+    )
+    tube = bpy.context.object
+    tube.name = f"Lever {name}"
+    tube.rotation_euler.x = pi / 2 - elevation
+    tube.data.materials.append(straw)
+    reach = d["straw_length"] - d["straw_behind"]
+    tip = (x, yp - reach * cos(elevation), zp + reach * sin(elevation))
+    palm = box(f"Hand {name}", (tip[0], tip[1] - 0.2, tip[2] + 1.2), (2.6, 0.05, 2.6), hand, 0.4)
+    palm.rotation_euler.x = elevation
+
+
+def assemble() -> None:
+    """Check the frame, every roll size and all three programs, then show program 1 lifting lever A."""
+    d = dimensions()
+    _check_frame(d)
+    for diameter in sorted({*d["roll_range"], d["roll_diameter"]}):
+        _check_track(d, diameter / 2)
+        for program, expected in zip(d["programs"], d["expected"]):
+            found = _order(d, diameter / 2, program)
+            if found != expected:
+                raise ValueError(f"Roll {diameter:g} cm, program {program}: order {found}, expected {expected}")
+        print(f"Roll {diameter:g} cm: programs lift {', '.join(d['expected'])}")
+    _check_balance(d)
+
+    board = material("Corrugated carton", (0.53, 0.30, 0.15), (16, 16, 26), 0.045)
+    card = material("Grey card", (0.78, 0.80, 0.82), (14, 14, 14), 0.01)
+    paper = material("Program paper", (0.95, 0.94, 0.88), (14, 14, 14), 0.004)
+    wood = material("Bamboo skewer", (0.86, 0.58, 0.24), (15, 15, 2), 0.012)
+    straw = material("Green straw", (0.05, 0.55, 0.35), (20, 20, 20), 0.004, 0.3)
+    ink = material("Marker ink", (0.04, 0.05, 0.08), (10, 10, 10), 0.001)
+    hand = material("Yellow paper hand", (0.98, 0.72, 0.12), (15, 15, 15), 0.01)
+    _frame(d, board)
+    _plate(d, card, ink)
+    turn = radians(d["render_turn"])
+    program = d["programs"][0]
+    _drum(d, turn, program, (wood, paper, board, straw, ink))
+    r = d["roll_diameter"] / 2
+    for name in SIDES:
+        rows = [row for lever, row in program if lever == name]
+        _lever(d, name, _elevation(d, _profile(d, r, rows), turn), straw, hand)
+    kitchen_table(40, 32, material("Pale blue mat", (0.54, 0.71, 0.75), (8, 8, 8), 0.009))
+    light((-30, -45, 45), (0, -3, 7), 26000, 18)
+    light((35, -20, 35), (0, -3, 7), 14000, 18)

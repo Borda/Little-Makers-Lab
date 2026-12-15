@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="112" viewBox="0 0 500 112">
+  <!-- Example only, wind towards 3: no eruption on the map uses this direction. -->
+  <path d="M392 6A400 400 0 0 1 392 106" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M384 60H400" stroke="#153449" stroke-width="3"/>
+  <text x="430" y="70" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">3</text>
+  <path d="M30 70L42 46L54 70Z" fill="#8A5A3C" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42 60H392V76H42Z" fill="#FFD23F" fill-opacity="0.75" stroke="#925932" stroke-width="2.5"/>
+  <circle cx="110" cy="48" r="10" fill="#9AA3AA" stroke="#153449" stroke-width="3"/>
+  <circle cx="215" cy="69" r="10" fill="#9AA3AA" stroke="#153449" stroke-width="3"/>
+  <circle cx="310" cy="53" r="10" fill="#9AA3AA" stroke="#153449" stroke-width="3"/>
+  <circle cx="160" cy="96" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
+  <circle cx="270" cy="20" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
+  <circle cx="42" cy="60" r="3" fill="#153449"/>
+</svg>

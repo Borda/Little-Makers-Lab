@@ -1,0 +1,45 @@
+title: Programový váleček
+question: 🔮 Odhadni – V jakém pořadí zvedne robot ruce A a B?
+materials:
+  - item: 📦 Otevřená krabice
+    detail: 15 × 10 × 10 cm
+  - item: 🧻 Rulička, 🪵 špejle 20 cm, 🥤 3 brčka
+  - item: 📦 Karton, 📄 papír 14 × 10 cm, 🟨 páska
+tools:
+  - item: 📏 Pravítko, ✂️ nůžky, 🖊️ fix
+  - item: 🧑 Šídlo pro dospělého
+steps:
+  - 🛠️ Postav robota podle obrázků. 🧑 Otvory dělá dospělý. Leží obě brčka na válečku?
+  - ✂️ Ze třetího brčka ustřihni 3 kousky po 2 cm. To jsou výstupky.
+  - 🟨 Přilep 2 výstupky do políček programu 1. Zapiš tip, v jakém pořadí se ruce zvednou.
+  - 🔄 Šipku knoflíku dej k tečce. Otoč jednou dokola, vršek válečku jde k tobě. Zapiš pořadí. Přelep na program 2 a 3.
+rows: [Program, Můj tip, Pořadí rukou]
+variants: ["1", "2", "3"]
+reason: Výstupek nadzvedne brčko, jen když pod ním projede. Ruce se proto zvednou v tom pořadí, v jakém výstupky stojí dokola válečku. Vyšel ti tip? Stejně váleček v hracím strojku drnká tóny.
+help: Šídlem dělejte otvory jen vy. Zastřihněte hrot špejle. Kousky brčka mimo batolata.
+challenges:
+  - Ukaž výstupek, který právě zvedá ruku.
+  - Porovnej program 1 a 2. Který výstupek se přesunul?
+  - Přidej třetí výstupek, aby robot zvedl A, B, A. Ověř tip.
+how: 🛠️ Postav robota
+why: 💡 Pochop program
+test: 🧪 Vyzkoušej tři programy
+improve: 🚀 Vylepši program
+gap: Kousek brčka měří
+construction:
+  - [
+      "Postav programový váleček",
+      "Obkresli ruličku dvakrát na karton a kolečka vystřihni. 🧑 Dospělý propíchne jejich středy. Přilep kolečka na konce ruličky. Papír přelož na 8 políček. Řádky očísluj 1 až 4, sloupce A a B. Oviň ho kolem ruličky a přilep.",
+    ]
+  - [
+      "Nasaď osu a knoflík",
+      "🧑 Dospělý zastřihne hrot špejle a propíchne boky krabice 5 cm nade dnem, uprostřed hloubky. Prostrč špejli bokem, válečkem a druhým bokem. Přilep váleček ke špejli tak, aby šev papíru byl nahoře a řádek 1 vzadu hned za ním. Venku přilep knoflík o průměru 6 cm šipkou nahoru. Nad šipku nakresli na krabici tečku. Točí se váleček volně?",
+    ]
+  - [
+      "Přidej hruď robota",
+      "Na přední hranu stropu přilep kartu 15 × 9 cm. Dole visí 3,5 cm pod stropem. Zespodu do ní vystřihni dva zářezy 1 × 4 cm, 3 cm vlevo a vpravo od středu. Nahoru nakresli obličej.",
+    ]
+  - [
+      "Zasuň páčky A a B",
+      "🧑 Dospělý propíchne zadní stěnu 7,5 cm nade dnem, přímo za zářezy. Prostrč brčko zezadu otvorem, přes váleček a zářezem ven. Vzadu nech 1 cm. Na přední konce přilep papírové ruce A vlevo a B vpravo. Leží obě brčka volně na válečku?",
+    ]

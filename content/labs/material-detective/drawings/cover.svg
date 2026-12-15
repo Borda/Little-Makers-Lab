@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <!-- The kitchen table: top, and the front edge in the foreground. -->
+  <path d="M30 128H570L596 288H4Z" fill="#EBCB9E" stroke="#925932" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M4 288H596V306H4Z" fill="#C98B55" stroke="#925932" stroke-width="3"/>
+  <!-- Three open shoeboxes with a window, a towel and a raincoat sign. -->
+  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M88 82H212V128H88Z" fill="#E3C48E"/>
+    <path d="M98 70H202L212 82H88Z" fill="#8C6A3F"/>
+    <path d="M238 82H362V128H238Z" fill="#E3C48E"/>
+    <path d="M248 70H352L362 82H238Z" fill="#8C6A3F"/>
+    <path d="M388 82H512V128H388Z" fill="#E3C48E"/>
+    <path d="M398 70H502L512 82H388Z" fill="#8C6A3F"/>
+  </g>
+  <path d="M126 90H174V120H126Z" fill="#BFE3F5" stroke="#153449" stroke-width="2.5"/>
+  <path d="M150 90V120M126 105H174" fill="none" stroke="#153449" stroke-width="2.5"/>
+  <path d="M276 90H324V120H276Z" fill="#FFE08A" stroke="#153449" stroke-width="2.5"/>
+  <path d="M276 100H324M276 110H324" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+  <path d="M440 98L450 90H462L472 98V120H440Z" fill="#F2A900" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="456" cy="88" r="7" fill="#F2A900" stroke="#153449" stroke-width="2.5"/>
+  <!-- Six equal strips lie in a row. -->
+  <g stroke="#153449" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M150 142H192L196 168H146Z" fill="#CBD3D8"/>
+    <path d="M202 142H244L248 168H198Z" fill="#CFE8F5"/>
+    <path d="M254 142H296L300 168H250Z" fill="#3E7DBB"/>
+    <path d="M306 142H348L352 168H302Z" fill="#F5ECD7"/>
+    <path d="M358 142H400L404 168H354Z" fill="#B98A58"/>
+    <path d="M410 142H452L456 168H406Z" fill="#DDF2F8"/>
+  </g>
+  <!-- The torch stands under a strip. -->
+  <path d="M74 216H102V282H74Z" fill="#34495E" stroke="#153449" stroke-width="3"/>
+  <path d="M70 204H106V216H70Z" fill="#FFE9A0" stroke="#153449" stroke-width="3"/>
+  <path d="M54 190H124L132 204H46Z" fill="#DDF2F8" stroke="#6AA9C0" stroke-width="3" stroke-linejoin="round"/>
+  <!-- A strip on a saucer waits for one drop from the dropper. -->
+  <path d="M236 262Q300 292 364 262Q364 276 300 282Q236 276 236 262Z" fill="#FFFFFF" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M236 262Q300 242 364 262Q300 276 236 262Z" fill="#F3F6F8" stroke="#153449" stroke-width="3"/>
+  <path d="M266 252H334L340 266H260Z" fill="#CFE8F5" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M292 188H308V224H292Z" fill="#DDF2F8" stroke="#153449" stroke-width="3"/>
+  <path d="M286 170Q300 160 314 170V192H286Z" fill="#F0533D" stroke="#153449" stroke-width="3"/>
+  <path d="M300 234Q306 244 300 250Q294 244 300 234Z" fill="#8FC3E8" stroke="#1C62A4" stroke-width="2"/>
+  <path d="M296 224H304V234H296Z" fill="#DDF2F8" stroke="#153449" stroke-width="2"/>
+  <path d="M380 226H420V282H380Z" fill="#E4F3FA" stroke="#153449" stroke-width="3"/>
+  <path d="M381 246H419V281H381Z" fill="#8FC3E8"/>
+  <!-- One strip sticks out over the table edge, another hangs down from it. -->
+  <path d="M498 258H548L554 288H492Z" fill="#B98A58" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M492 288H554L560 304H486Z" fill="#B98A58" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M440 258H484L488 288H436Z" fill="#CBD3D8" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M436 288H488L486 312H438Z" fill="#9DA7AE" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M452 296Q462 304 472 296" fill="none" stroke="#1C62A4" stroke-width="3" stroke-linecap="round"/>
+</svg>

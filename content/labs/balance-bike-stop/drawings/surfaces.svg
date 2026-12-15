@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="116" viewBox="0 0 500 116">
+  <path d="M250 4V112" stroke="#C1D5DD" stroke-width="3"/>
+  <!-- Tarmac lane: chalk start, chalk brake line, a bottle at each, the bike at the line. -->
+  <path d="M6 92H242V106H6Z" fill="#7D858D" stroke="#153449" stroke-width="2"/>
+  <path d="M18 92H24V106H18Z" fill="#FFFFFF"/>
+  <path d="M150 92H156V106H150Z" fill="#FFFFFF"/>
+  <path d="M15 72H27V92H15Z" fill="#CFEAF5" stroke="#153449" stroke-width="2"/>
+  <path d="M147 72H159V92H147Z" fill="#CFEAF5" stroke="#153449" stroke-width="2"/>
+  <path d="M24 30H150M24 24V36M150 24V36" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <text x="87" y="22" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="20" font-weight="bold">5 m</text>
+  <g transform="translate(97 92)">
+    <circle cx="0" cy="-15" r="13" fill="#D9E1E6" stroke="#2B2F33" stroke-width="4"/>
+    <circle cx="56" cy="-15" r="13" fill="#D9E1E6" stroke="#2B2F33" stroke-width="4"/>
+    <path d="M0 -15L15 -25L47 -39M56 -15L47 -43L45 -54M15 -25L13 -36" fill="none" stroke="#F0533D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M4 -38H22M39 -54H51" stroke="#153449" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M164 80H226" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="200" y="70" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
+  <!-- Grass lane: the same 5 m run-up, bottles only, the same bike at the line. -->
+  <path d="M258 92H494V106H258Z" fill="#8CC255" stroke="#153449" stroke-width="2"/>
+  <path d="M262 92l3 -5l3 5M292 92l3 -5l3 5M322 92l3 -5l3 5M352 92l3 -5l3 5M382 92l3 -5l3 5M412 92l3 -5l3 5M442 92l3 -5l3 5M472 92l3 -5l3 5" fill="none" stroke="#5E9A35" stroke-width="2"/>
+  <path d="M267 72H279V92H267Z" fill="#CFEAF5" stroke="#153449" stroke-width="2"/>
+  <path d="M399 72H411V92H399Z" fill="#CFEAF5" stroke="#153449" stroke-width="2"/>
+  <path d="M276 30H402M276 24V36M402 24V36" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <text x="339" y="22" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="20" font-weight="bold">5 m</text>
+  <g transform="translate(349 92)">
+    <circle cx="0" cy="-15" r="13" fill="#D9E1E6" stroke="#2B2F33" stroke-width="4"/>
+    <circle cx="56" cy="-15" r="13" fill="#D9E1E6" stroke="#2B2F33" stroke-width="4"/>
+    <path d="M0 -15L15 -25L47 -39M56 -15L47 -43L45 -54M15 -25L13 -36" fill="none" stroke="#F0533D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M4 -38H22M39 -54H51" stroke="#153449" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M416 80H478" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="452" y="70" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
+</svg>

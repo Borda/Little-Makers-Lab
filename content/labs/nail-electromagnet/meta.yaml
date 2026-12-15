@@ -1,0 +1,12 @@
+model: nail-electromagnet
+views:
+  preview: { position: [2, -40, 30], target: [1, -6, 0], lens: 36, size: [1440, 880] }
+  lab: { position: [2, -38, 26], target: [1, -6, 0], lens: 36, size: [1440, 760] }
+minutes: 30
+age: 8–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 / 20
+comparison: drawings/turns.svg

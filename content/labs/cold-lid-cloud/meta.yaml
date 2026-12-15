@@ -1,0 +1,12 @@
+model: cold-lid-cloud
+views:
+  preview: { position: [20, -62, 48], target: [0, 0, 7], lens: 50, size: [1440, 880] }
+  lab: { position: [18, -66, 46], target: [0, 0, 7], lens: 54, size: [1440, 686] }
+minutes: 25
+age: 4–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 min
+comparison: drawings/drops.svg

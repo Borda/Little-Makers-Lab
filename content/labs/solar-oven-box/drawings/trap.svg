@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="104" viewBox="0 0 500 104">
+  <path d="M250 4V100" stroke="#C1D5DD" stroke-width="3"/>
+  <!-- The oven from the side at 3.5 px per cm: sun in front (left), lid upright behind (right). -->
+  <path d="M40 100H170" fill="none" stroke="#925932" stroke-width="2"/>
+  <path d="M60 61.5H126.5V100H60Z" fill="#C98B55" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M63 63H123.5V97H63Z" fill="#F6E3C6"/>
+  <path d="M63 95H123.5V97H63Z" fill="#2B2F36"/>
+  <path d="M102 91H110V95H102Z" fill="#6B3A1E" stroke="#153449" stroke-width="1"/>
+  <path d="M126.5 6.5H130V75.5H126.5Z" fill="#B0703F" stroke="#153449" stroke-width="1.5"/>
+  <path d="M125.5 7V61" fill="none" stroke="#9FB0BC" stroke-width="3"/>
+  <path d="M58 61.5H127" fill="none" stroke="#4FA9D6" stroke-width="3"/>
+  <!-- Light enters directly and from the foil; warm air stays under the film. -->
+  <path d="M30 6L82 80" fill="none" stroke="#E09A1A" stroke-width="3"/>
+  <path d="M82 80L72 75L79 70Z" fill="#E09A1A"/>
+  <path d="M96 2L124 40L102 72" fill="none" stroke="#E09A1A" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M102 72L101 61L109 66Z" fill="#E09A1A"/>
+  <path d="M70 88C70 72 92 72 92 86" fill="none" stroke="#E8743B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M92 88L87 80L96 80Z" fill="#E8743B"/>
+  <!-- The control beside the oven: the same black paper and the same square, open to the air. -->
+  <path d="M290 100H480" fill="none" stroke="#925932" stroke-width="2"/>
+  <path d="M330 97H400V100H330Z" fill="#2B2F36"/>
+  <path d="M361 93H369V97H361Z" fill="#6B3A1E" stroke="#153449" stroke-width="1"/>
+  <path d="M300 10L352 84" fill="none" stroke="#E09A1A" stroke-width="3"/>
+  <path d="M352 84L342 79L349 74Z" fill="#E09A1A"/>
+  <path d="M372 86C366 72 386 64 380 48C376 38 388 30 386 22" fill="none" stroke="#E8743B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M386 14L381 24L391 24Z" fill="#E8743B"/>
+</svg>

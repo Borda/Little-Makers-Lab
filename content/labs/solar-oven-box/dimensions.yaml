@@ -1,0 +1,27 @@
+# Centimetres. A shoebox on a garden table; the sun shines in from the front over the open side.
+box: [32, 19, 11]
+wall: 0.3
+# The shoebox lid: length, width and rim depth. It stands upright behind the back wall, foil facing forwards.
+lid: [32.6, 19.6, 3]
+lid_overlap: 4
+foil: 0.02
+# One A4 black sheet lines the floor; its extra width folds up the front wall.
+paper: [29.7, 21]
+paper_thickness: 0.03
+# Cling film from a 30 cm roll, torn 40 cm long.
+film: [40, 30]
+film_min_overlap: 3
+# One square from a 100 g bar.
+chocolate: [2.4, 2.2, 0.7]
+# Centre of the square measured from the box centre towards the lid.
+chocolate_y: 4
+# The control: a second A4 black sheet folded in half, beside the box.
+control_x: 30.5
+control_gap_min: 3
+# Sun elevations for the checks (degrees), from spring and autumn to midsummer at 50° N.
+sun_elevations: [45, 55, 63]
+reflection_min: 0.9
+scene_sun: 55
+
+# Illustration only.
+table_rear: 30

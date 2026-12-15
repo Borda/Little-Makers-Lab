@@ -1,0 +1,49 @@
+title: Obal pro plastelínové vajíčko
+question: 🔮 Odhadni – Který obal zploští vajíčko nejméně?
+materials:
+  - item: 🟤 3 vajíčka z plastelíny
+    detail: každé 3 cm
+  - item: 🧵 Látka, 📄 papír, 🔳 bublinky
+    detail: 15 × 15 cm
+  - item: 🟨 3 proužky pásky
+    detail: po 6 cm
+tools:
+  - item: 🟫 Dřevěné prkénko
+    alternative: tvrdá podložka
+  - item: 🪑 Stůl
+  - item: 📏 Pravítko a ✂️ nůžky
+steps:
+  - 🟤 Uválej tři vajíčka 3 cm. 🧑 Dospělý ustřihne čtverce.
+  - Zabal vajíčka do čtverců. Rohy stáhni a 🟨 slep.
+  - 🟫 Prkénko polož k hraně 🪑 stolu. Drž balíček u desky a pusť ho.
+  - Rozbal vajíčko. 📏 Změř plošku v mm.
+rows: [Obal, Můj tip, Ploška (mm)]
+variants: [Papír, Látka, Bublinky]
+reason: Měkký obal se stlačí, vajíčko zastaví na delší dráze a podlaha ho tlačí slaběji. Vyšel ti tip? Stejně chrání řidiče airbag.
+help: Plastelína a fólie ne pro děti do tří let. Nohy mimo prkénko.
+challenges:
+  - Ukaž vajíčko s největší ploškou.
+  - Porovnej nejširší a nejužší plošku v mm.
+  - Zabal vajíčko do papíru přeloženého harmonikou. Ověř tip.
+how: 🛠️ Zabal vajíčko
+why: 💡 Pochop, jak obal chrání
+test: 🧪 Vyzkoušej tři obaly
+improve: 🚀 Vylepši obal
+gap: Šířka vajíčka
+construction:
+  - [
+      "Uválej vajíčko",
+      "Uválej z plastelíny kuličku. Přilož ji k pravítku: má být široká 3 cm. Uválej tři stejná vajíčka. Jsou všechna stejně široká?",
+    ]
+  - [
+      "Zabal vajíčko",
+      "🧑 Dospělý ustřihne tři čtverce 15 × 15 cm. Polož vajíčko na střed čtverce. Zvedni všechny čtyři rohy nad vajíčko a stáhni je do stopky. Drží vajíčko uvnitř?",
+    ]
+  - [
+      "Slep stopku",
+      "🟨 Omotej stopku proužkem pásky 6 cm. Zabal stejně i zbylá dvě vajíčka. Má každý balíček stopku nahoře a vajíčko uvnitř?",
+    ]
+  - [
+      "Pusť u stolu",
+      "🟫 Prkénko polož na podlahu těsně k hraně stolu. Drž balíček nad prkénkem, spodkem ve výšce desky stolu. Pusť ho a nepostrkuj. Dopadl na prkénko?",
+    ]

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <path data-map="hide" d="M1 300H599V315H1Z" fill="#E3D2B5"/>
+  <!-- The cut-off base is the stand. Its cut edge is taped. -->
+  <path d="M274.4 300L266.4 295.2L264 284V196H336V284L333.6 295.2L325.6 300Z" fill="#DDEFF6" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M263 196H337V204H263Z" fill="#FAC151" stroke="#925932" stroke-width="2"/>
+  <!-- The kept top of the bottle stands on the base. -->
+  <path d="M264 196V124L266.4 108L279.2 76L288.8 64.8V52H311.2V64.8L320.8 76L333.6 108L336 124V196Z" fill="#DDEFF6" stroke="#153449" stroke-width="4" stroke-linejoin="round"/>
+  <!-- The straw passes through the plasticine plug in the neck. -->
+  <path d="M297.6 28H302.4V108H297.6Z" fill="#249492" stroke="#153449" stroke-width="2"/>
+  <path d="M291.4 52V68H308.6V52Z" fill="#8A5A3B" stroke="#153449" stroke-width="2"/>
+  <path d="M287.2 52H312.8L310 46H290Z" fill="#8A5A3B" stroke="#153449" stroke-width="2" stroke-linejoin="round"/>
+  <!-- The small balloon hangs limp from the straw. -->
+  <path d="M296.4 92H303.6V110H296.4Z" fill="#E0442F" stroke="#153449" stroke-width="2"/>
+  <path d="M295 92H305V99H295Z" fill="#FAC151" stroke="#925932" stroke-width="1.5"/>
+  <ellipse cx="300" cy="140" rx="12" ry="32" fill="#F0533D" stroke="#153449" stroke-width="3"/>
+  <!-- The big balloon is stretched over the cut edge as a sheet, taped round, knot outside. -->
+  <path d="M261 172H264V196H261Z" fill="#F28C28" stroke="#153449" stroke-width="1.5"/>
+  <path d="M336 172H339V196H336Z" fill="#F28C28" stroke="#153449" stroke-width="1.5"/>
+  <path d="M261 196H339V199H261Z" fill="#F28C28" stroke="#153449" stroke-width="1.5"/>
+  <path d="M259 176H341V192H259Z" fill="#FAC151" stroke="#925932" stroke-width="2"/>
+  <path d="M300 199V207" fill="none" stroke="#F28C28" stroke-width="4"/>
+  <circle cx="300" cy="212" r="5" fill="#F28C28" stroke="#153449" stroke-width="2"/>
+  <!-- The paper strip carries the pull lines 0, 2 and 4 cm; zero is level with the knot. -->
+  <path d="M322 172H338V252H322Z" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <path d="M320 174H340V186H320Z" fill="#FAC151" stroke="#925932" stroke-width="1.5"/>
+  <path d="M324 212H336M324 228H336M324 244H336" fill="none" stroke="#153449" stroke-width="2"/>
+  <text x="344" y="216" fill="#153449" font-family="Noto Sans, sans-serif" font-size="12" font-weight="bold">0</text>
+  <text x="344" y="232" fill="#153449" font-family="Noto Sans, sans-serif" font-size="12" font-weight="bold">2</text>
+  <text x="344" y="248" fill="#153449" font-family="Noto Sans, sans-serif" font-size="12" font-weight="bold">4</text>
+  <path d="M305 212H322" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="3 3"/>
+  <!-- The clear ruler is taped level across the balloon. -->
+  <path d="M240 128H360V152H240Z" fill="#F4FBFF" fill-opacity="0.55" stroke="#153449" stroke-width="2"/>
+  <path d="M240 128V140M248 128V134M256 128V134M264 128V134M272 128V134M280 128V140M288 128V134M296 128V134M304 128V134M312 128V134M320 128V140M328 128V134M336 128V134M344 128V134M352 128V134M360 128V140" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M296 124H304V156H296Z" fill="#FAC151" fill-opacity="0.8" stroke="#925932" stroke-width="1.5"/>
+</svg>

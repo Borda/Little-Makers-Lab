@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <!-- The ground and the toe mark 3 m from the post. -->
+  <path d="M18 270H582" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M492 267H500V273H492Z" fill="#FAC151" stroke="#925932" stroke-width="2"/>
+  <!-- The post carries the rope at waist height. -->
+  <path d="M78 147H90V270H78Z" fill="#C98B55" stroke="#153449" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M74 187H94V193H74Z" fill="#3BA55D" stroke="#153449" stroke-width="2.5"/>
+  <path d="M90 190H467" fill="none" stroke="#3BA55D" stroke-width="4"/>
+  <!-- The ribbon hangs at the middle of the free rope. -->
+  <path d="M276 190H281V226H276Z" fill="#F0533D" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M274 186H283V194H274Z" fill="#F0533D" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- The child holds the handle in front of the toes. -->
+  <path d="M467 186H489V194H467Z" fill="#1C62A4" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M505 203H517V263H505Z" fill="#26397A" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M497 262H525V270H497Z" fill="#1C8A4B" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M499 126H523V205H499Z" fill="#F28A3B" stroke="#153449" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="511" cy="108" r="13" fill="#E9B79C" stroke="#153449" stroke-width="3.5"/>
+  <path d="M508 142L504 206L482 191" fill="none" stroke="#F28A3B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="480" cy="191" rx="6" ry="5" fill="#E9B79C" stroke="#153449" stroke-width="2.5"/>
+  <!-- The dimension from the post to the toes. -->
+  <path d="M90 74V176M497 74V256" fill="none" stroke="#153449" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <path d="M90 84H497M90 84l10 -6m-10 6l10 6M497 84l-10 -6m10 6l-10 6" fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round"/>
+  <text x="293" y="70" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">3 m</text>
+</svg>

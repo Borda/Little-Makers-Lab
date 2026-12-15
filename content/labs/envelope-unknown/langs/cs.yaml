@@ -1,0 +1,47 @@
+title: Honba za neznámou
+question: 🔮 Odhadni – Kolik kartiček ukrývá jedna obálka, když znáš jen počet celkem?
+materials:
+  - item: 📄 3 stejné obálky
+    detail: aspoň 11 × 16 cm
+    alternative: papírové sáčky
+  - item: 📄 1 list papíru A4
+    detail: na 20 kartiček
+tools:
+  - item: ✂️ Nůžky
+  - item: 📏 Pravítko 30 cm
+  - item: ✏️ Tužka
+steps:
+  - 📏 Na A4 narýsuj mřížku 4 × 5 po 5 cm. ✂️ Vystřihni 20 kartiček. 🧑 Dospělý dohlédne na nůžky.
+  - Kamarád se otočí. Dej do každé obálky stejný počet kartiček, 2 až 6. Dvě nech volné, zbylé schovej. 🧑 Sám? Naplní je dospělý.
+  - Spočítej kartičky v obálkách i dvě volné a řekni jen číslo celkem. Kamarád zapíše tip na jednu obálku.
+  - ✅ Otevřete obálky. Vyšel tip? Zapiš, jak jste na to přišli.
+rows: [Hra, Celkem, Tip / pravda]
+variants: ["1.", "2.", "3."]
+reason: Dvě volné kartičky v obálkách nejsou, proto je odložíš. Zbytek jsou tři stejné hromádky, takže obálka je jeho třetina. Takhle se hledá neznámé číslo.
+help: Když je dítě samo, naplňte obálky vy a dvě kartičky nechte venku. Dohlédněte na nůžky. Papírky držte dál od batolat.
+challenges:
+  - Ukaž kartičky mimo obálky.
+  - Porovnej dvě hry. O kolik se liší celkem a obálka?
+  - Přidej čtvrtou obálku a tři volné kartičky.
+how: 🛠️ Připrav hru
+why: 💡 Pochop neznámou
+test: 🧪 Zahraj tři hry
+improve: 🚀 Vylepši hádanku
+gap: Celkem kartiček
+construction:
+  - [
+      "Vystřihni kartičky",
+      "📏 Na list A4 narýsuj čtyři sloupce a pět řad po 5 cm. Dole zbude volný pruh. ✂️ Vystřihni čtverce podle čar. 🧑 Dospělý dohlédne na nůžky. Je jich dvacet a každý má 5 cm?",
+    ]
+  - [
+      "Naplň obálky",
+      "Kamarád se otočí. Do první obálky dej 2 až 6 kartiček. Do druhé i třetí dej stejně. Zavři klopy. 🧑 Sám? Obálky naplní dospělý. Jsou všechny stejně naběhlé?",
+    ]
+  - [
+      "Přidej volné",
+      "Obálky polož do řady, klopou k sobě. Dvě kartičky polož před ně. Spočítej kartičky v obálkách i ty dvě venku. Zbylé schovej mimo hru. Zapiš číslo do sloupce Celkem.",
+    ]
+  - [
+      "Řekni celkem",
+      "Otoč se ke kamarádovi. Řekni mu jen číslo celkem. Kamarád zapíše tip na jednu obálku. Teprve pak obálku otevřete. Sedí tip?",
+    ]
