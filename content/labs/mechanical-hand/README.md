@@ -29,6 +29,27 @@ These are approach poses before squeezing. The thumb hinges opposite the fingers
 - [American Academy of Ophthalmology, Children’s Eye Injuries](https://www.aao.org/eye-health/symptoms/injuries-children) identifies risks from sharp tools and rubber bands. The adult alone pierces the card on a thick board and cuts relaxed bands. Keep faces away and stop for fraying, tearing or loose tape. Lower the palm and ease off tension slowly.
 - [Health Canada, Safety tips for specific toy types](https://www.canada.ca/en/health-canada/services/toy-safety/safety-advice-specific-toy-types.html) covers small parts and cords. Keep scraps, strings and the model away from toddlers. Use loose ends without loops around fingers.
 
+## 🔬 Checked science
+
+- Opposition is the thumb movement that touches the thumb tip to a fingertip, so the thumb can work against the fingers.[^1] The source defines the movement; that it helps hold a ball against the fingers is the standard reading of that movement and is not stated in these words. The model hinges the thumb opposite the fingers, a simplification.
+- Flexor tendons connect forearm muscles to the finger bones and bend the fingers, as strings do in the model.[^2] Other tendons straighten the fingers, which the elastic bands imitate on the back of the hand.[^3] Rubber bands only imitate the return; a real hand straightens with muscles.
+- Tongs act as levers, so a small movement of the fingertips makes the jaws move more.[^4] The source describes sugar tongs. The card's wording that kitchen tongs grip a potato from two sides is a plain description and needs no source.
+- Rubber bands can cause eye injuries, so the model is kept away from faces.[^5] The publisher is a medical society, outside the strict allowed list; a government source for the same statement was not found.
+- Long strings can wrap around a child's neck and cause strangulation, so strings are never wound around fingers or left near toddlers.[^6] (WebFetch only; curl cannot negotiate the page.)
+
 ## 📝 Changelog
 
+- **v1.1** — Change the materials to two straws and 100 cm cord, and add checked-science sources.
 - **v1.0** — Introduce *Mechanical hand* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 9.5 Types of Body Movements, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements>. "Opposition is the thumb movement that brings the tip of the thumb in contact with the tip of a finger." Fetched 2026-12-15.
+
+[^2]: Flexor tendon injury, The British Society for Surgery of the Hand. <https://www.bssh.ac.uk/patients/conditions/26/flexor_tendon_injury>. "The flexor tendons are strong smooth cords that connect the muscles of the forearm to the bones in the fingers and thumb." Fetched 2026-12-15.
+
+[^3]: Extensor tendon injury, The British Society for Surgery of the Hand. <https://www.bssh.ac.uk/_userfiles/pages/files/Patients/Conditions/extensor_tendon_injury_2.pdf>. "The extensor tendons are strong smooth cords that straighten the fingers by connecting the muscles of the forearm and hand to the bones" Fetched 2026-12-15.
+
+[^4]: Levers, Ask a Physicist, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/295>. "(When you use sugar tongs, a small movement of the fingertips makes the jaws of the tongs move a lot.)" Fetched 2026-12-15.
+
+[^5]: Children’s Eye Injuries, American Academy of Ophthalmology. <https://www.aao.org/eye-health/symptoms/injuries-children>. "even things you think are safe can cause eye injury. These include paper clips, bungee cords, wire coat hangers, rubber bands and fishhooks" Fetched 2026-12-15.
+
+[^6]: Safety tips for specific toy types, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/safety-advice-specific-toy-types.html>. "Long cords, strings or ribbons can wrap around a child’s neck and cause strangulation." Fetched 2026-12-15.

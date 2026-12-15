@@ -23,8 +23,21 @@ The open end measures 10 × 18 cm. If all the water collects there with no sand 
 ## 💡 Sources
 
 - The [National Park Service guide to meandering streams](https://www.nps.gov/articles/meandering-stream.htm) explains how faster flow near the outer bank can remove sediment and slower flow inside can leave sand behind. The card adapts this observation to a single tabletop bend.
-- [Early Learning Victoria’s water safety policy](https://earlylearning.vic.gov.au/water-safety-policy) informs close adult supervision and emptying the tray after play. [NHMRC guidance on sandpits](https://www.nhmrc.gov.au/about-us/publications/staying-healthy-guidelines/healthy-environment) informs the use of clean sand. The [Northern Ireland Department of Education](https://www.education-ni.gov.uk/articles/frequently-asked-questions-education-restart) recommends washing hands after sand play.
+- [Early Learning Victoria’s water safety policy](https://earlylearning.vic.gov.au/water-safety-policy) informs close adult supervision and emptying the tray after play. The [Northern Ireland Department of Education](https://www.education-ni.gov.uk/articles/frequently-asked-questions-education-restart) recommends washing hands after sand play.
+
+## 🔬 Checked science
+
+- The water on the outside of a bend moves faster and wears that bank away, so outer bank A loses sand.[^1] The page describes real stream bends, so the tray is a small model of the same effect.
+- The slower current on the inside of a bend drops its sand, so inner bank B gains it.[^2] The page names coarse sediment, especially sand, which matches the play sand in the tray.
+- A real stream moves sideways by eroding the outer bank and building up the inner bank, without getting wider.[^3] This is why a bend keeps its shape and slowly shifts.
 
 ## 📝 Changelog
 
+- **v1.1** — Reword the reason on bank erosion, drop the Victoria link, and add checked-science sources on bends.
 - **v1.0** — Introduce *A river in a baking tray* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Fluvial Features—Meandering Stream, National Park Service. <https://www.nps.gov/articles/meandering-stream.htm>. "the outer edge of water is moving faster than the inner. This creates an erosional surface on the outer edge." Fetched 2026-12-15.
+
+[^2]: Fluvial Features—Meandering Stream, National Park Service. <https://www.nps.gov/articles/meandering-stream.htm>. "the reduced current at the inside of the meander results in the deposition of coarse sediment, especially sand." Fetched 2026-12-15.
+
+[^3]: Fluvial Features—Meandering Stream, National Park Service. <https://www.nps.gov/articles/meandering-stream.htm>. "by eroding its outer bank and depositing material along its inner bank, a stream moves sideways without changing its width." Fetched 2026-12-15.

@@ -2,7 +2,7 @@ title: Cucumber juice
 question: 🔮 Predict – Which slice will leave a larger puddle?
 materials:
   - item: 🪴 6 slices from one cucumber
-    detail: 5 mm each
+    detail: 5 mm
   - item: 🥄 3 equal pinches of salt
 tools:
   - item: 🥏 6 matching dry saucers
@@ -10,19 +10,19 @@ tools:
   - item: 🕒 Clock and 🖊️ pencil
 steps:
   - 🧑 An adult cuts 6 adjacent slices. On a level table, make pairs, each slice on its own saucer.
-  - In each pair, leave A unsalted. Sprinkle one pinch on B.
-  - ⏳ After 15 min, lift the slices with a clean fork. Which saucer has more juice?
+  - In each pair, leave the left slice A unsalted. Sprinkle one pinch on the right slice B.
+  - ⏳ 🧑 An adult watches the 15 min. Then look at the top of the slices. Lift them with a clean fork and check the saucer. Which has more juice?
   - ✅ For every pair, write what you see under A and B – dry, drops or puddle. Did your prediction match?
 rows: [Pair, A unsalted, B salted]
 variants: ["1", "2", "3"]
-reason: Salt dissolves on the cut surface. Water moves from the cells into the saltier surroundings.
+reason: Salt dissolves on the cut and makes a salty layer. Water from the cucumber cells moves into it, so slice B gets wetter. Salted cucumber in a salad does the same.
 help: Do the cutting. Skip if sensitive. No tasting. If liquid spills, stop and wipe it up.
 challenges:
   - Point to the wetter saucer.
-  - Did you get the same answer across all pairs?
-  - Is half a pinch enough? Compare it with a full pinch.
+  - Did all pairs give the same answer?
+  - Is half a pinch enough? Compare with a full one.
 how: 🛠️ Set up pairs
-why: 💡 Understand where water comes from
+why: 💡 Find the water's source
 test: 🧪 Compare the juice
 improve: 🚀 Improve the comparison
 gap: Thickness of both slices

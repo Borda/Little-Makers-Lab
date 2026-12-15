@@ -6,16 +6,16 @@ materials:
   - item: 📄 1 paper scrap for the pointer
     detail: 2 × 1 cm
 tools:
-  - item: 📏 1 ruler
-  - item: ✏️ 1 pencil
+  - item: 📏 Ruler and pencil
+  - item: ✂️ Round-ended scissors
 steps:
   - At a table, mark ticks 1 cm apart. Above 0 write +1 to +5, below it −1 to −5.
-  - Draw an arrow on the scrap. Set its tip at +3 °C.
+  - 🧑 ✂️ Cut out the 2 × 1 cm scrap. Draw an arrow on it and set its tip at +3 °C.
   - Guess each result. Slide the pointer down and count the spaces.
   - ✅ Write the result, using − if needed. Compare it with your guess. Reset to +3 °C.
 rows: [Drop (°C), Guess (°C), Result (°C)]
 variants: ["2", "3", "5"]
-reason: Use a minus sign below zero. One space down from 0 °C leads to −1 °C.
+reason: Below zero it is freezing. Each space down is one degree colder, so we write a minus.
 help: Help with the signs. If the pointer slips, begin again at +3 °C.
 challenges:
   - Put your finger on zero. Point towards colder temperatures.

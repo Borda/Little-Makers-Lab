@@ -14,7 +14,15 @@ The model measures aligned 8 × 8 cm faces and a total thickness of 0.564 cm in 
 - An adult cuts clean, dry cardboard with scissors. Use labelled school glue suitable for cardboard. [CPSC Art and Craft Safety Guide](https://www.cpsc.gov/s3fs-public/5015.pdf#page=5)
 - Reuse an uncreased section of a single-wall packaging box. Estimated consumables are CZK 30–40 when buying a whole glue stick, with a lower shared cost. Scissors, a ruler and pencil are household tools. [Koh-i-Noor school glue](https://eshop.koh-i-noor.cz/cs/%70rodukt/lepici-tycinka-36g)
 
+## 🔬 Checked science
+
+- How easily corrugated board bends depends on the direction of the board.[^1] The source tests C-flute board bent at several angles to the machine direction. Its abstract does not say which direction is the flute direction, so it supports only that the angle matters.
+- Along the flutes the board folds between them; across them every flute must bend: unable to verify. No source read states this mapping, so it stays on the card as the family's reading of the test and not as a checked fact.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on bending direction and clarify the ruler lift and reason text.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Layered cardboard* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Experimental and numerical performance of corrugated fibreboard at different orientations under four-point bending test, Packaging Technology and Science, Wiley (abstract read from the Crossref record because the publisher page blocks scripts). <https://api.crossref.org/works/10.1002/pts.2471>. "the 90° sample had the highest bending stiffness with the lowest maximum bending force while the 0° sample had the opposite." Fetched 2026-12-15.

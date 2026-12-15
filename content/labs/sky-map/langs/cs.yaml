@@ -10,21 +10,21 @@ tools:
 steps:
   - 🧑 Obkresli talíř a vystřihni kruh. Přelož ho dvakrát napůl. Kde se sklady kříží, je střed.
   - Označ hvězdy A, B, C ve 2, 4 a 7 cm od středu. Ke každé přidej dvě bližší ke středu.
-  - Hranu karty dej 5 cm od středu. Přidrž střed prstem a otoč kruh o celou otáčku.
-  - ✅ Schovala se některá hvězda? Zapiš ano či ne u A, B i C. Kartu neposouvej.
+  - 🧑 Dospělý drží hranu kartonu 5 cm od středu, těsně nad papírem. Přidrž střed prstem. Druhou rukou otoč kruh o celou otáčku.
+  - ✅ Schovala se některá hvězda? Zapiš ano či ne u A, B i C. Karton neposouvej.
 rows: [Skupina, Můj tip, "Schová se?"]
 variants: [A · 2 cm, B · 4 cm, C · 7 cm]
-reason: Hvězdy zdánlivě krouží kolem Polárky. Ty s malým kruhem u nás nezapadají.
-help: Podle potřeby pomozte se stříháním. Držte kartu kousek nad papírem.
+reason: Země se otáčí, proto se obloha zdánlivě točí kolem Polárky. Hvězdy blízko ní opisují malé kruhy a za obzor nezajdou. Velký vůz u nás uvidíš každou jasnou noc.
+help: Podle potřeby pomozte se stříháním. Držte karton kousek nad papírem.
 challenges:
-  - Ukaž hvězdu, která se za kartou znovu objeví.
+  - Ukaž hvězdu, která zpoza kartonu znovu vyjde.
   - Najdi u C okamžik, kdy vidíš jen část skupiny.
   - Posuň hranu na 3 cm od středu. Co se změní?
 how: 🛠️ Sestav otáčivou mapu
 why: 💡 Pochop zdánlivý pohyb
 test: 🧪 Sleduj hvězdy
 improve: 🚀 Vylepši mapu
-gap: Od středu k hraně karty
+gap: Od středu k hraně kartonu
 construction:
   - [
       "Vystřihni oblohu",
@@ -40,5 +40,5 @@ construction:
     ]
   - [
       "Přidej obzor",
-      "Od křížku odměř 5 cm dolů. Tam přidrž dlouhou hranu kartonu těsně nad papírem. Druhou rukou přitiskni střed prstem. Proklouzne kruh pod kartonem?",
+      "Od křížku odměř 5 cm dolů. 🧑 Dospělý tam přidrží dlouhou hranu kartonu těsně nad papírem. Přitiskni střed prstem. Proklouzne kruh pod kartonem?",
     ]

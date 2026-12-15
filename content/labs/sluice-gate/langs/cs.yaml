@@ -9,16 +9,16 @@ materials:
 tools:
   - item: 🍽️ Hluboký plastový tác
     detail: aspoň 31 × 17 × 2 cm
-  - item: 📏 Pravítko, 🕒 stopky
+  - item: 📏 Pravítko, 🖊️ fix, 🕒 stopky
   - item: 🔪 Nůž pro dospělého
 steps:
   - 🧑 Dospělý vyřízne v krátké stěně u dna otvor 3 × 2 cm. Dózu dej na kraj tácu, otvorem dovnitř.
   - Přitiskni destičku na otvor zevnitř. Do dózy nalij 3 cm vody a do tácu 5 mm.
-  - Lístek dej 2 cm před otvor. Zvedni destičku podle tabulky. Po 2 s změř posun.
+  - Lístek dej 2 cm před otvor. Zvedni destičku k čárce z tabulky. 🧑 Dospělý hlásí 2 s. Ukaž prstem, kde je lístek, a změř posun.
   - Pro každý pokus obnov hladiny i start lístku. Narazí-li do okraje, připiš ×.
 rows: [Mezera, Tip (cm), Posun (cm)]
 variants: [0 mm, 5 mm, 10 mm]
-reason: Stavidlo mění otvor pro vodu. Lístek ukazuje, kam voda proudí po hladině.
+reason: Voda v dóze je hlubší než na tácu a tlačí se otvorem ven. Stavidlo mění velikost otvoru. Lístek ukazuje, kam voda proudí po hladině.
 help: Pomáhejte u stolu. Začistěte řezy. Zastavte, uniká-li voda z tácu nebo zavřeným stavidlem.
 challenges:
   - Ukaž, kam lístek plul při otevření.
@@ -40,7 +40,7 @@ construction:
     ]
   - [
       "Zasuň stavidlo",
-      "Spusť destičku užší stranou napřed dovnitř dózy až na dno. Přitiskni ji zevnitř na otvor. Zvenčí zkontroluj, že zakrývá celý otvor a nahoře se dá uchopit.",
+      "Spusť destičku užší stranou napřed dovnitř dózy až na dno. Přitiskni ji zevnitř na otvor. Zvenčí zkontroluj, že zakrývá celý otvor a nahoře se dá uchopit. Zvenku vedle otvoru udělej fixem čárky 5 a 10 mm nad jeho dolním okrajem.",
     ]
   - [
       "Nastav hladiny",

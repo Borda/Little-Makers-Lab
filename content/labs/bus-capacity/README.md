@@ -20,6 +20,14 @@ The [model](scripts/bus_capacity.py) checks that the [dimensions](dimensions.yam
 
 The trip counts follow from the rules. A family trial still needs to check glue strength, sliding behaviour and the time estimate.
 
+## 🔬 Checked science
+
+- The trip count is arithmetic, not a fact about nature: 12 passengers take 6 trips with 2 seats, 3 trips with 4 seats and 2 trips with 6 seats, and a last trip carries the rest. No source is needed.
+- Small parts are a choking risk for children under 3, so the card keeps the tiles away from toddlers.[^1]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources for the small-parts choking warning.
 - **v1.0** — Introduce *How many bus trips?* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "Don't give toys with small parts or accessories to children under 3 years old." (WebFetch only) Fetched 2026-12-15.

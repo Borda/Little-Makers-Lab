@@ -17,6 +17,20 @@ The [model](scripts/soil_erosion.py) measured three identical 10 × 12 cm soil w
 - USDA Natural Resources Conservation Service explains how leaf litter shields soil from raindrop impact and movement. [Soil health on forestland](https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-on-forestland)
 - CDC guidance informs the use of clean bagged soil and handwashing. Early Learning Victoria informs the adult's tabletop water role and emptying trays after use. [soilSHOP guide](https://stacks.cdc.gov/view/cdc/111387/cdc_111387_DS1.pdf#page=15), [Water safety policy](https://www.earlylearning.vic.gov.au/water-safety-policy)
 
+## 🔬 Checked science
+
+- Raindrops hitting bare soil knock soil particles loose.[^1]
+- Cover such as crop residue helps prevent soil erosion.[^2] The source describes residue on farm fields, so leaves on a tray are a model of the same protection.
+- Slower runoff has less energy and is less likely to erode soil.[^3] The source names plant stems as the thing that slows the water, so leaves on a slope stand in for it.
+- Gardeners cover bare beds: unable to verify. No source found in the allowed kinds for gardens in two searches, only for farm fields. Listed for the family.
+
 ## 📝 Changelog
 
+- **v2.0** — Swap the improve challenge for yarn roots on slope A and add checked sources.
 - **v1.0** — Introduce *Erosion on a slope* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: How to reduce potential soil erosion early in the spring, Iowa State University Extension and Outreach. <https://crops.extension.iastate.edu/encyclopedia/how-reduce-potential-soil-erosion-early-spring>. "The impact of millions of raindrops hitting the bare soil surface can be incredible, dislodging soil particles." Fetched 2026-12-15.
+
+[^2]: How to reduce potential soil erosion early in the spring, Iowa State University Extension and Outreach. <https://crops.extension.iastate.edu/encyclopedia/how-reduce-potential-soil-erosion-early-spring>. "Residue cover is not only good for preventing soil erosion." Fetched 2026-12-15.
+
+[^3]: Concentrated Flow Paths: An Introduction, Penn State Extension. <https://extension.psu.edu/concentrated-flow-paths-an-introduction>. "Slowing water runoff velocity reduces the energy of the water, lessening the chances of soil erosion." Fetched 2026-12-15.

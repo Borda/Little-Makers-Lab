@@ -16,7 +16,7 @@ steps:
   - ✅ Nakresli barvy jader v brčkách od modré vrstvy dolů. Vyšel ti tip?
 rows: [Vrt, Tip na zelenou, Barvy jádra]
 variants: [A · vlevo, B · uprostřed, C · vpravo]
-reason: Vrtné jádro ukazuje vrstvy pod vrtem. Co ti prozradila až tři jádra?
+reason: Brčko vytáhne vrstvy v pořadí, v jakém leží. Jádro ukáže jen místo pod sebou, proto se před stavbou tunelu vrtá vícekrát.
 help: Použijte plastelínu dle věku. Hladce zkraťte brčko. Brčko do úst nepatří. Při ohnutí zastavte. Umyjte si ruce.
 challenges:
   - Ukaž horní vrstvu jádra.
@@ -42,5 +42,5 @@ construction:
     ]
   - [
       "Najdi místa pro vrty",
-      "Dívej se jen shora. Uprostřed šířky najdi A, 1,5 cm od levého kraje. O 3 cm dál je B a za další 3 cm C. Tipni, kde je zelená. 🧑 U vrtání s dospělým zastav, když se brčko ohne.",
+      "Dívej se shora. Tužkou rozděl modrý plát na tři díly po 3 cm. Doprostřed každého dej tečku A, B, C. Tipni, kde je zelená. 🧑 Vrtej s dospělým. Ohne-li se brčko, zastav.",
     ]

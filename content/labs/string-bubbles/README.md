@@ -10,6 +10,24 @@ Use a wide household tray, cotton string and two straight drinking straws. The e
 
 The assembled loop spans 20 × 16 cm with a measured 72 cm cord path inside a 25 × 20 cm tray opening. The remaining 2 cm of the cut string is allowed for the knot. The scene does not verify how long the film lasts or which walking pace works best.
 
+## 🔬 Checked science
+
+- Soap reduces surface tension, and that is what lets water stretch into a thin film.[^1] Without soap, the water pulls in too strongly to form a film.
+- A soap film pulls in as tightly as it can, like a stretched balloon, so a trapped pocket of air takes a rounded shape.[^2] Wind can distort the shape.
+- Diluted dish soap is unlikely to be toxic if swallowed or splashed in the eye, but it may upset the stomach.[^3][^4] The card still keeps the solution away from eyes and mouths.
+- Most bubble recipes use 6 to 8 times as much water as dish soap.[^5] The card's 1 part soap to 7 parts water is a design choice inside that range.
+
 ## 📝 Changelog
 
+- **v1.1** — Make the adult help and pace steps clearer, and rewrite the bubble reason.
 - **v1.0** — Introduce *Bubbles on a string* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Bubble Tray, Exploratorium. <https://www.exploratorium.edu/snacks/bubble-tray>. "Soap reduces surface tension and allows a film to form." Fetched 2026-12-15.
+
+[^2]: Bubble Tray, Exploratorium. <https://www.exploratorium.edu/snacks/bubble-tray>. "Because of surface tension, a soap film always pulls in as tightly as it can, just like a stretched balloon." Fetched 2026-12-15.
+
+[^3]: Bubble Solution, Poison Control (National Capital Poison Center). <https://www.poison.org/articles/bubble-solution>. "Since the dish soap is diluted in water, it is unlikely to cause toxicity if swallowed or splashed in the eye." Fetched 2026-12-15.
+
+[^4]: Bubble Solution, Poison Control (National Capital Poison Center). <https://www.poison.org/articles/bubble-solution>. "Bubble solution may cause mild upset stomach if swallowed." Fetched 2026-12-15.
+
+[^5]: Bubble Solution, Poison Control (National Capital Poison Center). <https://www.poison.org/articles/bubble-solution>. "In most “recipes” there is 6-8 times as much water as dish soap." Fetched 2026-12-15.

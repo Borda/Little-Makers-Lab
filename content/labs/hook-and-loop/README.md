@@ -20,7 +20,20 @@ The colours distinguish textures. The backing thickness and fibre profiles are i
 - [MarLen](https://www.marlen.cz/suchy-zip) lists a 20 mm two-part set at CZK 29 per metre. The 12 cm used costs about CZK 3.50 at that rate, or nothing with scraps. Reuse household scissors, a ruler and a pencil. Borrow a magnifier or use a fingertip.
 - [University of Maine Extension](https://extension.umaine.edu/4h/youth/cloverbud-policies/) recommends direct supervision with scissors. Here the adult cuts the tape. Work indoors at a shaded table. Put the lens away if direct sunlight reaches it, following [Essex County Fire and Rescue Service](https://www.essex-fire.gov.uk/incidents/sunlight-reflecting-magnifying-glass-causes-fire-2025-01-07-15-57).
 
+## 🔬 Checked science
+
+- Hooks on one tape catch loops on the other, so a hooks-to-loops pair holds.[^1] The page is a manufacturer's, which is not an allowed science source kind; the like-with-like pairs (hooks on hooks, loops on loops) are the card's own test and no source covers them.
+- Pulling the strap back from one end frees the hooks row by row, so they let go a few at a time.[^2] The source defines peel as disengaging the loops from each row of hooks; it is a manufacturer's page too.
+- A shoe strap is an everyday hook-and-loop fastener.[^3]
+
 ## 📝 Changelog
 
+- **v2.0** — Replace the touch-only challenge with a magnifier look at a jacket zip.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Hooks and loops* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Hook and Loop, Velcro Companies. <https://www.velcro.com/hook-and-loop/>. "Hook and loop fasteners work by interlocking tiny hooks on one side with loops on the other side." Fetched 2026-12-15.
+
+[^2]: How Do VELCRO Brand Fasteners Work, Velcro Companies. <https://www.velcro.com/news-and-blog/2023/02/how-do-velcro-brand-fasteners-work/>. "Peel is the force applied to the fastener as defined by disengaging the loops from each individual row of hooks." Fetched 2026-12-15.
+
+[^3]: Hook and Loop, Velcro Companies. <https://www.velcro.com/hook-and-loop/>. "You may know it from sneakers, diaper tabs and blood pressure bands, among many other applications." Fetched 2026-12-15.

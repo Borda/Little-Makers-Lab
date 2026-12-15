@@ -19,7 +19,17 @@ The [model](scripts/sediment_jar.py) checked the cap disc on the rim, the skirt 
 - USDA Natural Resources Conservation Service shows how sand, silt and clay settle at different rates. This card uses a short qualitative observation rather than measuring soil texture percentages. [Basic soil properties, sediment diagram on page 20](https://www.nrcs.usda.gov/sites/default/files/2023-03/Soils2023_Day1_BasicSoilProperties.pdf#page=20)
 - Use the water and soil handling guidance for the table activity. [Early Learning Victoria water safety policy](https://www.earlylearning.vic.gov.au/water-safety-policy), [CDC soilSHOP guide](https://stacks.cdc.gov/view/cdc/111387/cdc_111387_DS1.pdf#page=15)
 
+## 🔬 Checked science
+
+- Large particles settle out more readily than small ones.[^1] The page describes rivers and lakes, and the jar shows the same order in still water.
+- Clay, silt and other very tiny matter make water cloudy, and rain washes particles from the land into rivers.[^2] This is why a river looks brown after rain. The card's wording that water slows light soil more than heavy sand is a simplified version of the particle-size rule.
+
 ## 📝 Changelog
 
+- **v2.0** — Add a drain-and-sieve step to check what settles from the soil.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Sediment settling in a jar* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Fluvial sediments: a summary of source, transportation, deposition, and measurement of sediment discharge, U.S. Geological Survey. <https://pubs.usgs.gov/publication/b1181A>. "In general, large particles are deposited more readily than small particles." Fetched 2026-12-15.
+
+[^2]: Turbidity and Water, USGS Water Science School. <https://www.usgs.gov/special-topics/water-science-school/science/turbidity-and-water>. "Materials that cause water to be turbid include clay, silt, very tiny inorganic and organic matter." Fetched 2026-12-15.

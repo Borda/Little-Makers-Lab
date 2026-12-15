@@ -16,7 +16,17 @@ Run `make model trail-schedule` from the repository root. The model fitted 10 ce
 
 Checked the standalone illustrated and vector A4 pages in `build/labs/cs/trail-schedule.pdf` and `build/labs/vector/cs/trail-schedule.pdf`, including diagram labels, navigation and comparison panels. English was checked against the Czech source. Physical trials, printing and child trials remain pending.
 
+## 🔬 Checked science
+
+- Hikers should set a turnaround time and stick to it, which is why the card works back from a fixed arrival time.[^1] The card uses invented times and simple arithmetic, so it does not estimate real walking speed or terrain.
+- Watching the clock matters because a late finish can leave hikers outside in the dark.[^2] The 09:50 deadline on the card is fictional.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked hiking-turnaround sources behind each claim.
 - **v1.0** — Split drawing sources onto one element per line. Rendered artwork is unchanged.
 - **v1.0** — Introduce *Time for a hike* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Hike Smart, U.S. National Park Service. <https://home.nps.gov/articles/hiking-safety.htm>. "Set a turn around time if your trip is taking longer than planned and make sure you stick to it." Fetched 2026-12-15.
+
+[^2]: Hike Smart, U.S. National Park Service. <https://home.nps.gov/articles/hiking-safety.htm>. "Be aware of the time you set out and turn around so you don’t get stuck outside in the dark." Fetched 2026-12-15.

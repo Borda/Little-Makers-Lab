@@ -10,13 +10,13 @@ tools:
   - item: ✏️ Pencil
   - item: ✂️ Scissors for an adult
 steps:
-  - 🧑 Draw squares with sides of 14, 11, 8 and 5 cm. Ask an adult to cut them out.
-  - Stack them from largest to smallest. Leave a 1 cm step on the right and a 1.5 cm step at the front.
-  - Mark the bottom right corners on paper. From the largest, move 1 cm left and 1.5 cm up each time.
-  - Trace from the marks. ✅ Measure gaps A, B and C on the left and right.
+  - On cardboard draw squares 14, 11, 8 and 5 cm and number them. 🧑 An adult cuts them out.
+  - Build the hill on the paper. Leave a 1 cm step on the right and 1.5 cm at the front.
+  - Trace square 1 and set the hill aside. From the bottom right corner mark a dot 1 cm left and 1.5 cm up. Mark two more the same way.
+  - Put squares 2, 3 and 4 by their corners on the dots and trace them. ✅ Measure gaps A, B and C on the left and on the right.
 rows: [Line pair, Left (cm), Right (cm)]
 variants: [A, B, C]
-reason: Contours join places at the same height. Closer lines mark a steeper slope.
+reason: A line joins places of equal height. A steep slope rises fast, so the lines sit closer together. Did your guess hold?
 help: Cut the cardboard. Line the layers up again on a flat table if they shift.
 challenges:
   - Point to the highest layer on the map.
@@ -27,3 +27,17 @@ why: 💡 Understand the map
 test: 🧪 Compare the gaps
 improve: 🚀 Change the slope
 gap: Gaps between lines
+construction:
+  - ["Cut the layers", "On cardboard draw squares 14, 11, 8 and 5 cm. Number them 1 to 4. 🧑 An adult cuts them out."]
+  - [
+      "Build the hill",
+      "Put square 1 on the paper. Put 2 on top so a 1 cm step stays on the right and 1.5 cm at the front. Add 3 and 4 the same way.",
+    ]
+  - [
+      "Mark the corners",
+      "Trace square 1. Set the hill aside. From the bottom right corner of the outline mark a dot 1 cm left and 1.5 cm up. Mark two more from that dot the same way.",
+    ]
+  - [
+      "Trace the layers",
+      "Put square 2 by its bottom right corner on the first dot and trace it. Trace 3 and 4 the same way. Label the gaps A, B and C.",
+    ]

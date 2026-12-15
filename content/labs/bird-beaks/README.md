@@ -14,8 +14,13 @@ The peg closes around an item, while the spoon supports it from below. A bird’
 
 The [Blender model](scripts/bird_beaks.py) checked 30 non-overlapping 5 × 1 cm strips resting on the tray with a 0.65 cm fold rise, a separate bowl with a 10.34 cm inner opening, a 7.5 cm clothes peg with touching jaws and a 6.4 × 4.1 cm spoon head with an attached handle. The [dimensions](dimensions.yaml) describe the depicted setup. The spoon and peg share one tray and bowl in the physical trial. The static scene establishes arrangement and dimensions. Catch counts, whether a given spoon slides under the paper smoothly and age suitability remain for family testing.
 
+## 🔬 Checked science
+
+- A bird's beak shape suits the food it hunts: unable to verify. The Cornell Lab pages named in this README refused both curl and WebFetch with HTTP 403, so no page was read.
+
 ## 📝 Changelog
 
+- **v1.2** — Rewrite the steps, reason and help text, and add checked-science sources.
 - **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers and mesh construction.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Model bird beaks* with Czech and English instructions, printable illustrations and a 3D assembly model.

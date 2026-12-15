@@ -28,8 +28,24 @@ All three bands passed the mesh fit and separation checks with `make model rubbe
 - [OpenStax on standing waves](https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance) relates frequency on an ideal string to the vibrating length, tension and linear density. The model establishes static fit. Pitch order, audibility and handling remain for the family trial.
 - The [American Academy of Ophthalmology's children's eye injury guidance](https://www.aao.org/eye-health/symptoms/injuries-children) identifies rubber bands as an eye hazard. The card adds adult fitting, slight stretch, eye protection and clear stop conditions.
 
+## 🔬 Checked science
+
+- A plucked rubber band makes sound while it vibrates, and the sound stops when the vibration stops.[^1]
+- A slower vibration, meaning a lower frequency, is heard as a lower pitch.[^2]
+- On an ideal string the wave speed depends on the tension and the mass per length, so a tighter or lighter band can change the pitch.[^3] The source treats an ideal string fixed at both ends. A stretchy band changes both tension and mass per length when stretched, so the card only ranks the notes heard and does not predict which width is lowest.
+- Rubber bands can injure eyes, so both people wear glasses and the adult fits the bands.[^4] The source names rubber bands in a list of everyday eye hazards.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources behind each claim.
 - **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rubber band guitar* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10, activity 10.1), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "Once the vibration stops, so does the sound." Fetched 2026-12-15.
+
+[^2]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "In general, high pitch sounds have higher frequency and low pitch sounds have lower frequency". Fetched 2026-12-15.
+
+[^3]: University Physics Volume 1, section 16.6 Standing Waves and Resonance, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance>. "the speed of the waves on the string is proportional to the square root of the tension divided by the linear mass density". Fetched 2026-12-15.
+
+[^4]: Eye injuries in children, American Academy of Ophthalmology (a medical society, not a listed source kind). <https://www.aao.org/eye-health/symptoms/injuries-children>. "even things you think are safe can cause eye injury. These include paper clips, bungee cords, wire coat hangers, rubber bands and fishhooks." Fetched 2026-12-15.

@@ -12,7 +12,17 @@ Choose a smooth, level indoor floor with a clear lane and a soft boundary well b
 
 The [scene](scripts/ball_transfer.py) checks the floor contact at both balls and the ramp, the 5 cm ramp rise and 5 cm ball-centre separation at collision. The stationary ball is 10 cm beyond the foot. The static scene establishes alignment only. Rollout, physical assembly, print and child use await trials.
 
+## 🔬 Checked science
+
+- When two balls bounce off each other, the kinetic energy of the pair is the same before and after, so energy that ball A loses can only go to ball B.[^1] The source states the total; the card's "A gives B some of its energy" is the same idea for a ball that starts at rest.
+- A real collision is never perfectly elastic: some energy is lost to friction, so B rolls less far than a perfect hand-over of A's energy would suggest.[^2] The card's simple picture of a hand-over therefore holds only roughly for rolling balls.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources behind each claim, including energy loss in real collisions.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Passing motion between balls* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 9.4 Types of Collisions, OpenStax University Physics Volume 1. <https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions>. "resulting in the same kinetic energy of the system before and after the collision" Fetched 2026-12-15.
+
+[^2]: 8.3 Elastic and Inelastic Collisions, OpenStax Physics. <https://openstax.org/books/physics/pages/8-3-elastic-and-inelastic-collisions>. "some kinetic energy is always lost, as it is converted into heat transfer due to friction" Fetched 2026-12-15.

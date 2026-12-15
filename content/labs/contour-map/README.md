@@ -12,6 +12,16 @@ The model uses four squares of 14, 11, 8 and 5 cm with a nominal thickness of 0.
 
 Estimated consumables cost is CZK 0–20 using packaging cardboard and graph paper. Reuse a pencil, ruler and scissors. Physical assembly, printing and child trials are pending.
 
+## 🔬 Checked science
+
+- Each contour line connects points of equal elevation.[^1]
+- On a steep slope the contour lines are closely spaced.[^2] The cardboard hill is a model with equal layer heights, so the line spacing shows the steepness of each side.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and rewrite the hill-building steps around numbered layers.
 - **v1.0** — Introduce *Cardboard contour map* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 3.4: Contour Lines, Geosciences LibreTexts. <https://geo.libretexts.org/Learning_Objects/Laboratory/Book%3A_Laboratory_Manual_For_Introductory_Geology_(Deline_Harris_and_Tefend)/03%3A_Topographic_Maps/3.4%3A_Contour_Lines>. "each individual contour line connects points of equal elevation." Fetched 2026-12-15.
+
+[^2]: 3.4: Contour Lines, Geosciences LibreTexts. <https://geo.libretexts.org/Learning_Objects/Laboratory/Book%3A_Laboratory_Manual_For_Introductory_Geology_(Deline_Harris_and_Tefend)/03%3A_Topographic_Maps/3.4%3A_Contour_Lines>. "the contour lines representing such a steep slope will be closely spaced on a topographic map." Fetched 2026-12-15.

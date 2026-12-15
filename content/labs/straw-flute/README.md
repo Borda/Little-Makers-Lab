@@ -17,6 +17,22 @@ The [model](scripts/straw_flute.py) uses [centimetres](dimensions.yaml). The 7, 
 - [Griffin Museum of Science and Industry, *Let's Play*, I Am Pan!](https://legacy.msichicago.org/fileadmin/assets/online_science/summer_brain_games/2019/SBG19_activity_guide.pdf#page=30) shows sealed straws and blowing across their open ends. This activity compares three chosen lengths while keeping the bore and blowing technique the same.
 - [NIDCD, *Protect Your Child’s Hearing*](https://www.nidcd.nih.gov/health/protect-your-childs-hearing) advises reducing noise and increasing distance. The card uses gentle breaths and stops if anyone is bothered.
 
+## 🔬 Checked science
+
+- Blowing across the open end of a straw makes the air inside vibrate.[^1]
+- A shorter straw gives a higher note and a longer straw a lower one.[^2] The source states the rule for straws of any width. The card compares straws of the same width, because width and how the end is sealed also change the pitch.
+- Organ pipes are air columns that resonate like the straws.[^3] The source names organ pipes as resonating tubes but does not say that their lengths differ, so "organ pipes vary in length for this reason" is unable to verify here and is left for the family to check.
+- Loud sound can damage hearing, and moving away from it helps, which is why the card says to stop if the sound bothers anyone.[^4]
+
 ## 📝 Changelog
 
+- **v2.0** — Replace the Improve idea with a bottle-neck comparison and add checked-science sources.
 - **v1.0** — Introduce *Panpipes made from drinking straws* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Let's Play (Summer Brain Games activity guide, "I Am Pan!", p. 30), Museum of Science and Industry, Chicago. <https://legacy.msichicago.org/fileadmin/assets/online_science/summer_brain_games/2019/SBG19_activity_guide.pdf>. "As air is blown over the open end of the straw, it vibrates." Fetched 2026-12-15.
+
+[^2]: Let's Play (Summer Brain Games activity guide, "I Am Pan!", p. 30), Museum of Science and Industry, Chicago. <https://legacy.msichicago.org/fileadmin/assets/online_science/summer_brain_games/2019/SBG19_activity_guide.pdf>. "A long straw produces a low note, while a short straw produces a high note." Fetched 2026-12-15.
+
+[^3]: 17.5 Sound Interference and Resonance: Standing Waves in Air Columns, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns>. "Examples are some organ pipes, flutes, and oboes." Fetched 2026-12-15.
+
+[^4]: Protect Your Child's Hearing, National Institute on Deafness and Other Communication Disorders (NIDCD). <https://www.nidcd.nih.gov/health/protect-your-childs-hearing>. "The louder the sound, the more damage it can cause, and the faster the damage can happen." Fetched 2026-12-15.

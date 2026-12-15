@@ -18,6 +18,22 @@ The [geometry check](scripts/droplet_lens.py) measured a 0.70 cm air gap from pa
 - Science Buddies explains how the convex water surface redirects light and why drop geometry affects the view. [Science Buddies water-drop lens](https://www.sciencebuddies.org/stem-activities/water-drop-lens).
 - Fire service guidance supports keeping lenses out of direct sun. [Hereford and Worcester Fire and Rescue Service](https://www.hwfire.org.uk/advice/safety-in-the-home/window-and-mirror-fire-safety/).
 
+## 🔬 Checked science
+
+- The curved surface of a lens is what bends light.[^1]
+- A drop of water on plastic curves outwards and works as a magnifying lens.[^2]
+- Bending of light at a surface (refraction) makes lenses and magnifying glasses possible.[^3]
+- A lens in direct sun is a fire risk.[^4] Simplified: the page names glass objects and mirrors, not water drops, so “stop in direct sun” is a cautious choice.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources for water-drop lenses and the direct-sun fire warning.
 - **v1.0** — Introduce *Water Drop Magnifier* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Water drop magnifier from Exploratopia, Exploratorium. <https://annex.exploratorium.edu/exploratopia/activity_curves.html>. "The surface of the lens is the most important part because that’s what bends light as it moves into and out of the lens." Fetched 2026-12-15.
+
+[^2]: Water drop magnifier from Exploratopia, Exploratorium. <https://annex.exploratorium.edu/exploratopia/activity_curves.html>. "You just made yourself a bunch of convex, or magnifying, lenses." Fetched 2026-12-15.
+
+[^3]: Refraction of light, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/49-refraction-of-light>. "This bending by refraction makes it possible for us to have lenses, magnifying glasses, prisms and rainbows." Fetched 2026-12-15.
+
+[^4]: Window and Mirror Fire Safety, Hereford and Worcester Fire and Rescue Service. <https://www.hwfire.org.uk/advice/safety-in-the-home/window-and-mirror-fire-safety/>. "it is dangerous to leave glass objects, like magnifying mirrors, too close to windows" Fetched 2026-12-15.

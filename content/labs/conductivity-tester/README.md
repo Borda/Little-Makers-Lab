@@ -15,9 +15,28 @@ The [assembly](scripts/conductivity_tester.py) uses the [dimensions](dimensions.
 ## 📚 Sources
 
 - [New Zealand Curriculum conductivity activity](https://newzealandcurriculum.tahurangi.education.govt.nz/teaching-activity-conducting-electricity/5637152076.p) uses a lamp, battery holder and interruption for testing sample materials. The spoons and open reference here make the three comparisons at one pair of contacts.
-- [California Department of Education electrical safety](https://www.cde.ca.gov/ci/pl/electricalsafety.asp) identifies short circuits, heat and damaged insulation as risks. It calls for dry surfaces, classroom-rated equipment and disconnected power during adjustments. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) supplies representative AA dimensions.
+- [OpenStax on electric hazards](https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body) describes short circuits, heat from worn insulation and how wet skin lowers resistance. Dry surfaces, classroom-rated equipment and disconnected power during adjustments are design choices of this lab. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) supplies representative AA dimensions.
+
+## 🔬 Checked science
+
+- Metals let charge move through them easily, so a bare metal spoon completes the circuit.[^1]
+- Glass, rubber and plastic do not let charge move through them; cables use metal wire with a plastic cover.[^2] A plastic spoon stays dark because it passes far too little current to light the bulb, not because it passes exactly none.
+- Current flows only along a closed path from one battery terminal through the load to the other, so the open gap stays dark.[^3]
+- A short circuit is a low-resistance path across a source, so the two holder poles are never linked directly.[^4]
+- Heat from a short circuit can melt or ignite nearby material, so the adult stops at heating or damage.[^5] The page describes a 120 V short; a 1.5 V AA is far weaker, but the same rule is kept for the kit.
 
 ## 📝 Changelog
 
+- **v1.1** — Make adult steps clearer, reword the science reason and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for rounded electrical contacts, insulated leads and single-axis mesh measurements.
 - **v1.0** — Introduce *Conductivity tester* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: College Physics 2e, 18.2 Conductors and Insulators, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators>. "Some substances, such as metals and salty water, allow charges to move through them with relative ease." Fetched 2026-12-15.
+
+[^2]: College Physics 2e, 18.2 Conductors and Insulators, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators>. "The conducting wires allow electrons to move freely through the cables, which are shielded by rubber and plastic." Fetched 2026-12-15.
+
+[^3]: College Physics 2e, 20.1 Current, OpenStax. <https://openstax.org/books/college-physics-2e/pages/20-1-current>. "A closed path for current to flow through is supplied by conducting wires connecting a load to the terminals of a battery." Fetched 2026-12-15.
+
+[^4]: College Physics 2e, 20.6 Electric Hazards and the Human Body, OpenStax. <https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body>. "A short circuit is an undesired low-resistance path across a voltage source." Fetched 2026-12-15.
+
+[^5]: College Physics 2e, 20.6 Electric Hazards and the Human Body, OpenStax. <https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body>. "Thermal energy delivered at this rate will very quickly raise the temperature of surrounding materials, melting or perhaps igniting them." Fetched 2026-12-15.

@@ -12,11 +12,11 @@ tools:
 steps:
   - 🧑 Z kartonu vystřihni tělo. Pod každý dlouhý okraj přilep 3 nohy, jak ukazuje obrázek.
   - ↪️ Za hranou ohni každou nohu 1 cm ven, 3 cm dolů a zbytek ven jako chodidlo.
-  - Vždy ohni tři nohy nahoru. Na rovném stole brouka pusť. Která trojice ho udrží rovně?
+  - Trojici A tvoří přední a zadní noha na jedné straně a prostřední na druhé. Zbylé tři jsou B. Ohni nahoru tři nohy, které zrovna netestuješ. Pusť brouka na rovný stůl.
   - ✅ Nech dole postupně A, B a tři nohy na jedné straně. Pro každou zapiš tip a výsledek ano/ne.
 rows: [Nohy dole, Můj tip, Výsledek]
 variants: [Trojice A, Trojice B, Jedna strana]
-reason: Při chůzi některé druhy hmyzu střídají dvě trojice. Tělo modelu udrží rovně opory rozložené kolem středu.
+reason: Většina hmyzu při chůzi zvedá tři nohy a opírá se o druhé tři. Trojúhelník mezi chodidly obklopí střed těla, proto brouk nepadne. Tři nohy na jedné straně střed neobklopí.
 help: Podle potřeby přidržte karton při stříhání a pomozte s prvními ohyby.
 challenges:
   - Ukaž, které nohy zůstaly ve vzduchu.

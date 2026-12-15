@@ -16,7 +16,15 @@ Allow an estimated 20 minutes for ages 7–12. Estimate CZK 0–10 for reused ca
 
 Ideal folds and rigid surfaces determine the model gaps. Actual card stiffness, tape adhesion, friction, measurement precision and child usability require a physical trial.
 
+## 🔬 Checked science
+
+- A wedge is two inclined planes back to back, so the part under the book gets taller the deeper the wedge goes.[^1] The source states only that a wedge is two inclined planes. The rise for each depth comes from the wedge’s own geometry and is measured in the trial.
+- A wedge steadies a wobbly table: unable to verify. No allowed source found in two attempts, so the family should decide whether to keep this example.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science source and shorten the step text and card cut instructions.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Wedge under a book* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 9.3 Simple Machines, Physics, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "A wedge is simply two inclined planes back to back." Fetched 2026-12-15.

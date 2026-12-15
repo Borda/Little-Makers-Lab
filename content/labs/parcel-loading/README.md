@@ -14,6 +14,14 @@ The estimated extra cost is CZK 0–10 with reused packaging, a strip of tape an
 
 The [model](scripts/parcel_loading.py) uses the [dimensions](dimensions.yaml) to measure the 7 cm opening, confirm floor contact and check that each parcel fits through alone. Two cannot fit across the opening in their starting orientations. The longest parcel is 5 cm. The test only allows straight sliding in one row. The model checks clearance and the stated rules. Grip and handling need a physical family trial.
 
+## 🔬 Checked science
+
+- Scissors belong out of children's reach, so the adult cuts the box and puts the scissors away.[^1]
+- unable to verify: that a courier loads a delivery van so the first stop's parcel is by the door (last in, first out). Two searches found only patents, software documentation and trade articles, none from an allowed source. The card keeps the sentence for the family to decide.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, a scissors-safety note and an extra loading reason sentence.
 - **v1.0** — Introduce *Parcels in a delivery van* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Baby and toddler safety, NHS. <https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/>. "Keep scissors, knives and razors out of children's reach." Fetched 2026-12-15.

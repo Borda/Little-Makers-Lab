@@ -25,6 +25,22 @@ Each extra row costs one column to keep the sum of the two adjacent side lengths
 
 The model assumes sharp corners and touching ends. Real string can curve at a bend. Simulation, physical assembly and trials with children are pending.
 
+## 🔬 Checked science
+
+- Area is found by counting the squares inside a shape.[^1] The card counts whole 1 cm squares inside the rectangle.
+- Shapes with the same perimeter can have different areas.[^2] The 16 cm string encloses 12, 15 or 16 squares.
+- Among rectangles cut from the same length of fence, the one closest to a square encloses the most.[^3] The source tests rectangles with 40 m of fence, so the rule on the card is for rectangles only.
+- Strings and cords can strangle young children, so an adult cuts the string and it is put away afterwards.[^4] The source stresses children under three.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the grid and string steps for clarity.
 - **v1.0** — Introduce *Fences with the same perimeter* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: National curriculum in England: mathematics programmes of study (Year 4, measurement), Department for Education. <https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study>. "find the area of rectilinear shapes by counting squares". Fetched 2026-12-15.
+
+[^2]: National curriculum in England: mathematics programmes of study (Year 6, measurement), Department for Education. <https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study>. "recognise that shapes with the same areas can have different perimeters and vice versa". Fetched 2026-12-15.
+
+[^3]: Fence It, NRICH, University of Cambridge. <https://nrich.maths.org/problems/fence-it>. "the table shows the less gap between the two numbers the larger the area and there isn't a gap between 10 and 10". Fetched 2026-12-15.
+
+[^4]: Strings and Straps on Toys Can Strangle Young Children, US Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5100.pdf>. "CPSC also knows of strangulation deaths that resulted from necklaces, cords, or ribbons being wrapped around a child's neck." Fetched 2026-12-15.

@@ -16,7 +16,21 @@ The [model](scripts/paper_pizza.py) checked the common centre, shared radial edg
 
 Estimated extra cost is CZK 0 with two scrap sheets of paper and a borrowed plate, pencil and scissors.
 
+## 🔬 Checked science
+
+- A circle split into eight equal pieces gives eighths, and eight eighths make the whole circle.[^1]
+- Fractions need equal parts: each piece is a named fraction of the circle only when the parts have equal size.[^2] Hand-cut slices are only nearly equal, as the geometry note says.
+- Four eighths equal one half, so four slices cover half the pizza.[^3]
+- Three folds in half cut a circle into eight equal pieces: unable to verify, no source from the allowed kinds states it. It follows from each fold halving every piece, so keep the creases through the centre.
+
 ## 📝 Changelog
 
+- **v1.2** — Clarify the folding steps and reason, and add checked-science sources on eighths and halves.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Dividing a paper pizza* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 4.1 Visualize Fractions, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions>. "Draw a circle divided into eight pieces and shade all of them. This takes care of eight eighths". Fetched 2026-12-15.
+
+[^2]: 4.1 Visualize Fractions, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions>. "the circle has been divided into three parts of equal size." Fetched 2026-12-15.
+
+[^3]: Closest to 1/2, Illustrative Mathematics. <https://tasks.illustrativemathematics.org/content-standards/tasks/171>. "the middle tickmark has been labelled with both of the equal representations $\\frac{4}{8}$ and $\\frac{1}{2}$" Fetched 2026-12-15.

@@ -1,16 +1,16 @@
-"""Show a warm-air parcel climbing a paper cross-section of a warm front.
+"""Compare warm and cold fronts on one A5 card.
 
 Purpose: Let the illustrator and family see how three equal horizontal steps produce a rise on the wedge.
 Scope: Make a layered paper model in centimetres from out/geometry.json. The exaggerated diagram represents
     the boundary of air masses. The loose cloud marker represents a possible cloud where moist air rises.
 Usage: Run make model weather-fronts or make render weather-fronts from the book root.
-Outputs: Add an A5 board, wedge, tick marks, paper arrow and cloud to the studio. Log the three measured rises
-    for both the main and taller challenge wedges.
+Outputs: Add an A5 board, two wedges, tick marks, paper arrow and cloud to the studio. Log the three measured
+    rises for each wedge at the same horizontal distances.
 Failure: Raise ValueError when a wedge or arrow leaves the board or a mark misses the expected position.
 Used by: tools/studio.py to check the lab and render the Czech and English publication openings.
 """
 
-from math import isclose
+from math import atan, isclose
 
 import bpy
 from studio import box, dimensions, light, material
@@ -30,12 +30,12 @@ def _cutout(name, points, z, thickness, paper):
     return shape
 
 
-def _check_path(d, wedge, arrow, *, origin_y):
+def _check_path(d, wedge, arrow, *, origin_y, expected_height):
     """Check that the arrow tip reaches the wedge edge at all sample positions."""
     tip, right, high = (v.co for v in wedge.data.vertices)
     width = right.x - tip.x
     height = high.y - origin_y
-    if not (isclose(width, d["wedge_width"], abs_tol=1e-5) and 0 < height <= d["challenge_height"]):
+    if not (isclose(width, d["wedge_width"], abs_tol=1e-5) and isclose(height, expected_height, abs_tol=1e-5)):
         raise ValueError("Check the wedge dimensions against the cutting instructions")
     positions = d["travel"]
     if (
@@ -72,7 +72,7 @@ def assemble() -> None:
     box("A5 board", (0, 0, 0.10), (d["board_width"], d["board_depth"], 0.20), chipboard, 0.035)
 
     left = -d["wedge_width"] / 2
-    origin_y = -3.4
+    tape = material("Yellow tape", (0.95, 0.6, 0.09), (20, 20, 20), 0.01)
     length, width, thickness = d["arrow_length"], d["arrow_width"], d["paper"]
     arrow = _cutout(
         "Warm-air paper arrow",
@@ -89,7 +89,13 @@ def assemble() -> None:
         thickness,
         warm,
     )
-    for height in (d["challenge_height"], d["wedge_height"]):
+    # Leave room between the two baselines for the loose cloud and tape.
+    top = d["board_depth"] / 2 - 1
+    bottom = -top
+    upper_base = top - d["wedge_height"]
+    if bottom + d["challenge_height"] >= upper_base or -left >= d["board_width"] / 2:
+        raise ValueError("Both wedges must fit separately on the A5 card")
+    for height, origin_y in ((d["wedge_height"], upper_base), (d["challenge_height"], bottom)):
         wedge = _cutout(
             "Cold-air paper wedge",
             [(left, origin_y), (-left, origin_y), (-left, origin_y + height)],
@@ -97,23 +103,22 @@ def assemble() -> None:
             thickness,
             blue,
         )
-        _check_path(d, wedge, arrow, origin_y=origin_y)
-        if height == d["challenge_height"]:
-            bpy.data.objects.remove(wedge, do_unlink=True)
+        arrow.rotation_euler.z = atan(height / d["wedge_width"]) - atan(d["wedge_height"] / d["wedge_width"])
+        _check_path(d, wedge, arrow, origin_y=origin_y, expected_height=height)
+        for x in (-2, 6):
+            box("Tape", (x, origin_y, 0.2 + thickness), (1.3, 0.65, 0.01), tape, 0)
 
-    for step in d["travel"]:
-        # Small paper-width strokes preserve the paper layer and keep the last arrow visible.
-        stop = step * d["wedge_height"] / d["wedge_width"]
-        for i in range(round(4 * stop)):
+        for step in d["travel"]:
+            stop = step * height / d["wedge_width"]
             box(
-                "Graphite tick",
-                (left + step, origin_y + (i + 0.5) * 0.25, 0.20 + thickness),
-                (0.045, 0.12, 0.006),
+                "Graphite guideline",
+                (left + step, origin_y + stop / 2, 0.20 + thickness),
+                (0.09, stop, 0.006),
                 pencil,
                 0,
             )
 
-    _cutout(
+    cloud = _cutout(
         "Loose paper cloud",
         [
             (4.35, 1.18),
@@ -137,6 +142,7 @@ def assemble() -> None:
         thickness,
         white,
     )
+    cloud.location = (-2.4, -1.05, 0)
     surface = material("Pale green table", (0.55, 0.65, 0.58), (14, 14, 14), 0.018)
     box("Table", (0, 0, -0.5), (72, 72, 1), surface, 0.3)
     light((-12, -9, 23), (0, 0, 0), 6500, 19)

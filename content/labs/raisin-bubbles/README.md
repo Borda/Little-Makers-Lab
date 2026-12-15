@@ -26,6 +26,25 @@ The [Blender scene](scripts/raisin_bubbles.py) uses the [dimensions in centimetr
 - [Project Exploration](https://projectexploration.org/stembooks/dancing-raisins/) uses plain water as a control. This adaptation compares the first visible site in three timed pairs.
 - [CDC choking guidance](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html) identifies raisins as a hazard for young children. Follow [American Chemical Society guidance](https://www.acs.org/education/celebrating-chemistry-editions/2023-ncw/science-safety-tips.html) on avoiding food and drink during experiments and the [family water precautions](../../guide/langs/en.md).
 
+## 🔬 Checked science
+
+- In sparkling water, bubbles of carbon dioxide gas form on the surface of a raisin.[^1]
+- A raisin's surface is not smooth: it has many tiny fibres where bubbles start to form.[^2] The source names fibres, not creases, so whether the first bubble shows at a crease is the question the card tests, not a stated fact.
+- In a glass of sparkling water, gas gets trapped on small dust particles and fibres, the same way as on the raisin.[^3] The card compares this with a lemonade glass.
+- When enough gas bubbles cling to a raisin, it starts to rise.[^4] The card does not rely on this, because the test can finish with every raisin on the bottom.
+- Dried fruit such as raisins is a choking hazard for young children.[^5]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and tighten the setup and magnifier wording.
 - **v1.0** — Introduce *Bubbles on a raisin* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: States of matter & phase transitions, Science in School (CERN teaching module). <https://scienceinschool.org/article/2021/states-matter-phase-transitions/>. "Hence, tiny bubbles of carbon dioxide gas form at the surface of the raisins." Fetched 2026-12-15.
+
+[^2]: States of matter & phase transitions, Science in School (CERN teaching module). <https://scienceinschool.org/article/2021/states-matter-phase-transitions/>. "the surface of raisins includes many tiny fibres that act as nucleation sites" Fetched 2026-12-15.
+
+[^3]: States of matter & phase transitions, Science in School (CERN teaching module). <https://scienceinschool.org/article/2021/states-matter-phase-transitions/>. "small amounts of gas get trapped inside or around small dust particles such as cellulose fibres" Fetched 2026-12-15.
+
+[^4]: States of matter & phase transitions, Science in School (CERN teaching module). <https://scienceinschool.org/article/2021/states-matter-phase-transitions/>. "When enough gas bubbles are attached to the surface of a raisin, it will start to rise to the surface" Fetched 2026-12-15.
+
+[^5]: Choking Hazards, Centers for Disease Control and Prevention. <https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html>. "Uncooked dried vegetables or fruit, such as raisins." Fetched 2026-12-15.

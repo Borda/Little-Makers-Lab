@@ -19,9 +19,25 @@ These positions illustrate how to measure. The scene uses a single directional l
 
 ## 💡 Science and precautions
 
-[NASA’s Sun Tracking activity, page 24](https://eclipse2017.nasa.gov/static/img/other-education-resources/NASA_Eclipse_Activity_Guide.pdf#page=24) links shadow movement to Earth’s rotation and suggests marking the end of a shadow. This version uses a short pencil indoors and adds two intermediate readings. [NASA’s sundial explanation](https://spdf.gsfc.nasa.gov/pub/documents/archived_websites/pwg.gsfc.nasa.gov/stargaze/Sundial.htm) describes seasonal changes with a vertical pointer. [UCAR’s Sunshine and Shadows](https://scied.ucar.edu/activity/sunshine-shadows) explains why the light direction changes and warns against looking directly at the Sun.
+[UCAR’s Sunshine and Shadows](https://scied.ucar.edu/activity/sunshine-shadows) has children trace a shadow at different times of day and links its movement to Earth’s rotation. This version marks only the shadow tip, uses a short pencil indoors and adds two intermediate readings. [NASA’s sundial explanation](https://spdf.gsfc.nasa.gov/pub/documents/archived_websites/pwg.gsfc.nasa.gov/stargaze/Sundial.htm) describes seasonal changes with a vertical pointer. UCAR’s activity also warns against looking directly at the Sun.
+
+## 🔬 Checked science
+
+- A shadow changes during the day because Earth spins and the Sun appears to move across the sky.[^1]
+- The Sun does not move, Earth spins on its axis.[^2]
+- In the northern hemisphere a pointer's shadow turns clockwise, like a clock hand.[^3] The source describes the northern hemisphere, where the clock-hand comparison on the card holds.
+- Never look directly at the Sun.[^4]
 
 ## 📝 Changelog
 
+- **v1.1** — Replace the NASA reference with UCAR, clarify the shift measurement, and rewrite the Earth rotation reason.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Pencil sundial* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Sunshine and Shadows, UCAR Center for Science Education. <https://scied.ucar.edu/activity/sunshine-shadows>. "Students learn how their shadow changes during the day as the Sun appears to move across the sky." Fetched 2026-12-15.
+
+[^2]: Sunshine and Shadows, UCAR Center for Science Education. <https://scied.ucar.edu/activity/sunshine-shadows>. "Earth is moving. It’s spinning on its axis." Fetched 2026-12-15.
+
+[^3]: The Sundial, NASA Goddard Space Physics Data Facility (archived). <https://spdf.gsfc.nasa.gov/pub/documents/archived_websites/pwg.gsfc.nasa.gov/stargaze/Sundial.htm>. "the shadow rotates around the stick in a clockwise direction, and its position can be used to mark time…" Fetched 2026-12-15.
+
+[^4]: Sunshine and Shadows, UCAR Center for Science Education. <https://scied.ucar.edu/activity/sunshine-shadows>. "Instruct students to never look directly at the Sun. The light can cause eye damage." Fetched 2026-12-15.

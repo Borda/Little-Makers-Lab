@@ -19,6 +19,21 @@ The [model](scripts/uphill_track.py) measured a 42 cm track with a 10 cm clear b
 - [OpenStax, Rolling Motion](https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion) explains the conversion between gravitational energy and the energy of rolling motion. Slipping and air resistance can take energy out of mechanical motion. A compliant track and ball can also dissipate energy. The card asks children to judge the size of the difference from their own run.
 - [U.S. Consumer Product Safety Commission, Child Safety Protection Act fact sheet](https://www.cpsc.gov/s3fs-public/282.pdf) identifies balls up to 44.4 mm in diameter as small balls for its choking-hazard guidance. The lab uses a 50 mm play ball in place of a marble.
 
+## 🔬 Checked science
+
+- A rolling object starts with only potential energy at the top and turns it into motion energy going down, and without friction the total energy stays the same.[^1][^2]
+- Friction takes energy out of the motion as heat, so the ball climbs lower than its start.[^3] Air resistance and a soft card also take some, and the source does not say how much, so the card has the child compare the heights.
+- Balls up to 44.4 mm across count as small balls for children under 3, so the card uses a 50 mm ball.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Reword the steps and reason on energy, add a walkthrough picture, and add checked-science sources.
 - **v1.0** — Introduce *Uphill track* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: University Physics Volume 1, section 11.1 Rolling Motion, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion>. "At the top of the hill, the wheel is at rest and has only potential energy." Fetched 2026-12-15.
+
+[^2]: University Physics Volume 1, section 11.1 Rolling Motion, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion>. "the total energy of a rolling object without slipping is conserved and is constant throughout the motion". Fetched 2026-12-15.
+
+[^3]: University Physics Volume 1, section 11.1 Rolling Motion, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion>. "In the absence of any nonconservative forces that would take energy out of the system in the form of heat". Fetched 2026-12-15.
+
+[^4]: Child Safety Protection Act fact sheet, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/282.pdf>. "(44.4mm) or less that is intended for use by children younger than 3 years of age is banned". Fetched 2026-12-15.

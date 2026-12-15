@@ -10,11 +10,11 @@ tools:
 steps:
   - 📏 🧑 Narýsuj síť 12 × 6 polí po 1 cm. Podle obrázku přidej studny a domky s tečkami.
   - 🖍️ Každou studnu vybarvi jinak. Ke každému domku zapiš tip A, B nebo C.
-  - Od tečky každého domku změř přímo ke všem třem tečkám studní.
+  - Od tečky každého domku změř přímo ke třem studním. Délku napiš k čáře.
   - ✅ Zapiš písmeno nejbližší studny. Vybarvi každý domek podle výsledku.
 rows: [Domek, Můj tip, Nejblíž]
 variants: ["1", "2", "3"]
-reason: Přímá čára měří nejkratší cestu od tečky k tečce. Při shodě použij všechny nejbližší barvy.
+reason: Nejkratší cesta mezi dvěma tečkami je přímka. Při shodě použij všechny nejbližší barvy.
 help: U stolu pomozte se sítí a odečtem milimetrů.
 challenges:
   - Najdi domek se stejnou barvou jako studna C.

@@ -11,12 +11,12 @@ tools:
   - item: 📏 Pravítko
 steps:
   - 🧑 Popros dospělého, ať vystřihne dopisy. Označ je A až D. Podložku dej na stůl.
-  - Dopisy z tabulky polož zleva doprava. Pak je doručuj zleva.
-  - Stejné dopisy skládej ve stejném pořadí navrch hromádky. Doručuj shora.
-  - ✅ Zapiš obě pořadí. Další pokus začni s prázdnou řadou i hromádkou.
+  - Dopisy z tabulky polož zleva doprava. Doručuj vždy ten úplně vlevo. Odlož ho pod podložku do nové řady.
+  - Stejné dopisy skládej ve stejném pořadí navrch hromádky. Doručuj shora a odkládej dopisy pod podložku do druhé řady.
+  - ✅ Zapiš obě pořadí z odložených řad. Další pokus začni s prázdnou řadou i hromádkou.
 rows: [Příchod, Z řady, Z hromádky]
 variants: [ABCD, BDAC, DCBA]
-reason: Z řady bereš nejstarší dopis. Na hromádce leží nahoře ten nejnovější.
+reason: Z řady bereš nejstarší dopis. Na hromádce leží nahoře ten nejnovější. Takhle čekají auta ve frontě u mýtné brány.
 help: Vystřihněte dopisy. Ukažte, odkud dítě bere další dopis.
 challenges:
   - Ukaž, odkud vezmeš další dopis.

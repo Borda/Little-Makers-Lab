@@ -9,12 +9,12 @@ tools:
   - item: 📏 Pravítko a ✏️ tužka
 steps:
   - 📏 Na list nakresli cestu podle obrázku. Dej krabici dovnitř ohybu, 3 cm od obou čar.
-  - Označ start 7 cm před ohybem a body 3, 7 a 12 cm za ním. Tipni si, co uvidíš.
-  - 🧑 Dívej se jedním okem asi 4 cm nad startem. Kamarád překládá kostku na další bod.
+  - Označ start 7 cm před ohybem a body 3, 7 a 12 cm za ním. Od startu jsou to rozestupy 10, 14 a 19 cm. Tipni si, co uvidíš.
+  - 🧑 Dospělý drží pravítko svisle na startu. Ty se dívej jedním okem asi 4 cm nad startem. Kamarád přeloží kostku na další bod.
   - ✅ Zapiš, kde vidíš celou kostku. Pokus zopakuj ze stejné výšky.
 rows: [Rozestup, Můj tip, Celá vidět]
 variants: [10 cm, 14 cm, 19 cm]
-reason: Výhled vede přímo. Po posunu značky se mezi ni a oko může dostat krabice.
+reason: Oko vidí po přímce. Na některých místech se krabice dostane na přímku mezi okem a kostkou a kostku zakryje. Na jiných je přímka volná, takže kostku uvidíš.
 help: Pomozte s výškou oka u stabilního stolu. Při nepohodlí zvedněte hlavu a skončete.
 challenges:
   - Přesuň kostku na viditelný bod.
@@ -25,3 +25,11 @@ test: 🧪 Prověř rozestupy
 why: 💡 Pochop výhled za ohyb
 improve: 🚀 Vylepši viditelnost
 gap: Vzdálenost podél cesty
+construction:
+  - ["Nakresli cestu", "Podle obrázku nakresli na papír cestu se zatáčkou. Čáry táhni podél pravítka."]
+  - ["Postav krabici", "Dej krabici do vnitřního rohu cesty. Od obou čar ji odsuň na 3 cm."]
+  - ["Označ body", "Odměř 7 cm zpět od ohybu a udělej start. Za ohybem udělej tři tečky 3, 7 a 12 cm od ohybu."]
+  - [
+      "Najdi výšku oka",
+      "🧑 Dospělý drží pravítko svisle na startu. Skloň hlavu, až je oko 4 cm nad startem. Druhé oko zavři.",
+    ]

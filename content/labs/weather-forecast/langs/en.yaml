@@ -1,4 +1,4 @@
-title: Checking temperature forecasts
+title: Forecast contest
 question: 🔮 Predict – Which forecast is within 2 °C of the reading most often?
 materials:
   - item: 📄 1 paper strip
@@ -13,8 +13,8 @@ steps:
   - ✅ Score 1 point for each gap of 2 °C or less. Total each forecast’s points for 3 days.
 rows: [Forecast, Guess, Score out of 3]
 variants: [A, B, C]
-reason: Match forecasts and readings by day and place. Who won?
-help: At the table, help with the first difference. Subtract the smaller number from the larger.
+reason: A forecast guesses tomorrow and the reading shows what happened. Compare them for the same day and place. Which won?
+help: Help with the first difference. Subtract the smaller number.
 challenges:
   - Find two equal numbers in a column.
   - Which missed by most? How far off?

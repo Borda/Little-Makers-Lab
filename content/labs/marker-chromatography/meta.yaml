@@ -1,11 +1,11 @@
-version: v1.1
+version: v1.2
 model: marker-chromatography
 views:
   preview: { position: [-2, -40, 22], target: [0.8, -0.5, 4], scale: 31, size: [1440, 880] }
   lab: { position: [-2, -42, 17], target: [0.8, -0.8, 4.1], scale: 31, size: [1440, 560] }
 minutes: 20
 age: 7–12
-difficulty: easy
+difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg

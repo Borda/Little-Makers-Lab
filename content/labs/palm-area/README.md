@@ -12,6 +12,16 @@ Trace one hand on a centimetre grid, including the fingers, and close the outlin
 
 `make model palm-area` checked the example hand against a 14 × 20 grid on A4 paper. The 1 cm cells give 56 whole and 73 partial squares. The exact area of the 32-point tracing is 94.94 cm², verified by summing the clipped areas of all 280 grid cells. This checks the bounds of 56 and 129 cm² and the units used in the three counts. The paired method is an estimate made by the child. The example dimensions are a drawing, with physical tracing and child testing pending.
 
+## 🔬 Checked science
+
+- Area on a centimetre grid is found by counting squares, and edge pieces that are only part of a square have to be estimated.[^1] The card stays with whole squares, then estimates the partial pieces.
+- Counting only whole squares gives too little and counting every touched square gives too much, so the true area lies between the two counts.[^2] The source shows this lower and upper bound for a circle covered with square tiles, the same reasoning as for a hand. The exact area in the Geometry section comes from the lab model, not from a source.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and rewrite the counting step to use dots in whole squares.
 - **v1.0** — Introduce *Area of a handprint* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Mathematics guidance: year 5, Department for Education (England). <https://assets.publishing.service.gov.uk/media/6009a99be90e0747975b4ba8/Maths_guidance_year_5.pdf>. "find the area of shapes drawn on square-centimetre grids by counting squares" Fetched 2026-12-15.
+
+[^2]: Estimating Area of the Circle Using Excel, University of Georgia (EMAT 6680 course pages). <https://jwilson.coe.uga.edu/EMAT6680Fa05/Mercimek/AreaOfCircle/AreaPI.htm>. "Then we have a lower bound and upper bound for area of the circle." Fetched 2026-12-15.

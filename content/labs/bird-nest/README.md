@@ -12,6 +12,21 @@ The 1, 2 and 3 cm rims share a measured 6 × 6 cm base. A 9 × 9 cm backing leav
 
 [Cornell Lab of Ornithology describes cup nests and other nest forms](https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/). Keep the paper model indoors and leave real nests undisturbed. [NestWatch guidance on avoiding disturbance](https://nestwatch.org/learn/how-to-nestwatch/faqs/can-i-move-a-birds-nest/)
 
+## 🔬 Checked science
+
+- Weight acts as a downward pull on the object's centre, and without support it can turn the object, while an object whose centre lies over its support stays upright.[^1][^2] The egg also rolls and rubs on paper, which this simple rule leaves out, so the tilt test needs a trial.
+- A higher rim keeps eggs in when wind rocks a branch: unable to verify, no allowed source found for this everyday example.
+- Real nests are left alone.[^3][^4] The first source is Czech protected-area guidance and the second is US nest guidance, which treats an active nest as protected by law there.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the reason on weight and rim.
 - **v1.0** — Introduce *Bird’s nest* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 12.1 Conditions for Static Equilibrium, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium>. "This gravitational torque may rotate the object if there is no support present to balance it." Fetched 2026-12-15.
+
+[^2]: 12.1 Conditions for Static Equilibrium, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium>. "If the center of gravity is within the area of support, the truck returns to its initial position after tipping." Fetched 2026-12-15.
+
+[^3]: Základní pravidla chování v CHKO, Agentura ochrany přírody a krajiny ČR (CHKO Lužické hory). <https://zezivotahmyzu.nature.cz/web/chko-luzicke-hory/zakladni-pravidla-chovani-v-chko>. "Nerušte zvířata, nechte rostliny růst, kameny ležet a skály stát." Fetched 2026-12-15.
+
+[^4]: Can I move a bird's nest?, NestWatch (Cornell Lab of Ornithology). <https://nestwatch.org/learn/how-to-nestwatch/faqs/can-i-move-a-birds-nest/>. "any active nest of a native bird is protected by federal law in North America." Fetched 2026-12-15.

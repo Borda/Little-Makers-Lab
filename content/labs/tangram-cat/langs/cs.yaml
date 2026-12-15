@@ -15,7 +15,7 @@ steps:
   - ✅ Měř odspodu nahoru podle šipek. Výšku zapiš vedle tipu.
 rows: [Tvar, Tip (cm), Výška (cm)]
 variants: [Ocas nahoru, Čtverec, Ocas dolů]
-reason: Výška se mění, ale stejných 7 dílků pokryje pořád stejnou plochu.
+reason: Dílky jen přesouváš, žádný nepřibude ani neubude. Proto pokryjí pořád stejnou plochu, i když se výška mění.
 help: Doma u stolu opravte chybné čáry před stříháním. Nůžky pak ukliďte.
 challenges:
   - Najdi obě uši. Kam se schovaly ve čtverci?

@@ -18,9 +18,28 @@ The [assembly](scripts/series_bulbs.py) fits a 5.00 × 1.44 cm representative AA
 
 - [Teach Engineering series activity](https://www.teachengineering.org/activities/cub_electricity_lesson05_activity1) removes each bulb in turn in a two-bulb circuit. The three traced diagrams make this comparison available without a kit.
 - [Institute of Physics teaching guide](https://spark.iop.org/collections/adding-elements-circuits-teaching-and-learning-issues) explains reduced brightness when a second identical bulb is added. A drawn path shows continuity even when the real lamps are too dim to see.
-- [California Department of Education electrical safety](https://www.cde.ca.gov/ci/pl/electricalsafety.asp) identifies short circuits, heat and damaged insulation as risks. It calls for dry surfaces, classroom-rated equipment and disconnected power during adjustments. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) supplies representative AA dimensions.
+- [OpenStax on electric hazards](https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body) describes short circuits, heat from worn insulation and how wet skin lowers resistance. Dry surfaces, classroom-rated equipment and disconnected power during adjustments are design choices of this lab. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) supplies representative AA dimensions.
+
+## 🔬 Checked science
+
+- The same current flows through each part of a series circuit.[^1]
+- Take one bulb out of a series circuit and the remaining bulb does not light.[^2]
+- A string of Christmas lights wired in series can stop when one bulb goes out.[^3] The same page notes that many newer strings have extra wiring, so only a section goes out; the card names an old string.
+- Two bulbs in series share the source voltage, so each glows dimmer than a single bulb would.[^4] This is the simplified model; the page gives the voltage division for resistors, and real lamps change resistance as they warm.
+- A short circuit is a low-resistance path across a source, so the supply poles are never linked directly.[^5]
 
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the shared path reason and challenge wording.
 - **v1.0** — Reuse shared 3D helpers for rounded electrical contacts, insulated leads and single-axis mesh measurements.
 - **v1.0** — Introduce *Two bulbs in series* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: College Physics 2e, 21.1 Resistors in Series and Parallel, OpenStax. <https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel>. "The same current flows through each resistor in series." Fetched 2026-12-15.
+
+[^2]: Series Circuits activity, TeachEngineering. <https://www.teachengineering.org/activities/cub_electricity_lesson05_activity1>. "What happens to the light bulb in the circuit? (Answer: The remaining light bulb does not light up.)" Fetched 2026-12-15.
+
+[^3]: Series Circuits activity, TeachEngineering. <https://www.teachengineering.org/activities/cub_electricity_lesson05_activity1>. "if one light goes out on a strand of Christmas lights then half of the strand or the entire strand stops working" Fetched 2026-12-15.
+
+[^4]: College Physics 2e, 21.1 Resistors in Series and Parallel, OpenStax. <https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel>. "Individual resistors in series do not get the total source voltage, but divide it." Fetched 2026-12-15.
+
+[^5]: College Physics 2e, 20.6 Electric Hazards and the Human Body, OpenStax. <https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body>. "A short circuit is an undesired low-resistance path across a voltage source." Fetched 2026-12-15.

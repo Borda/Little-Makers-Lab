@@ -10,13 +10,13 @@ tools:
   - item: 📏 Pravítko
     detail: aspoň 20 cm
 steps:
-  - ✏️ Obkresli ruku i prsty. Uzavři obrys čárou přes zápěstí. Zapiš tipy.
-  - ✅ Spočítej a zapiš celá políčka uvnitř obrysu.
+  - ✏️ Obkresli ruku i prsty. 📏 Pravítkem uzavři obrys čárou přes zápěstí. Zapiš tipy.
+  - ✅ Do každého celého políčka uvnitř dej tečku. Počítej tečky po řadách a zapiš součet.
   - Odhadni, kolik celých složíš z dílků u obrysu. Přičti je a zapiš součet.
   - Teď k celým přičti každý dílek jako 1 políčko. Zapiš součet.
 rows: [Jak počítáš, Tip (cm²), Výsledek (cm²)]
 variants: [Celá, Celá a složená, Celá a načatá]
-reason: Odhad z dílků leží mezi oběma počty. Každé celé políčko uvnitř má plochu 1 cm².
+reason: Celá políčka nezakryjí kraje ruky, a tak je jich málo. Když počítáš každý dílek jako celé políčko, přidáš víc, než ruka zakryje. Skutečná plocha proto leží mezi oběma počty.
 help: U stolu pomozte obkreslit prsty. Když se ruka nevejde na síť, použijte větší list.
 challenges:
   - Najdi jedno celé a jedno načaté políčko.

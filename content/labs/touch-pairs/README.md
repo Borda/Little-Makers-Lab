@@ -21,6 +21,19 @@ The [model](scripts/touch_pairs.py) adapts the pleated paper bag from [Colour dr
 
 Running `make model touch-pairs` verified two 8 × 8 cm squares per 8 × 16 cm strip. The finished meshes rest on the table. Each diagonal measures 11.31 cm and clears the 13 × 13 cm opening. The stack of one jersey, one denim and one terry piece measures 0.08 + 0.14 + 0.42 = 0.64 cm inside a 14 cm tall bag. All nine searches use the same set. A physical trial still needs to check hand room, fabric handling, print legibility and the timing with a child.
 
+## 🔬 Checked science
+
+- The skin has receptors that respond to pressure and touch.[^1] The sentence names the skin in general and one receptor type; it does not say fingertips specifically.
+- One of the main pathways up the spinal cord is responsible for touch sensations.[^2] Proprioception is the sense of body position.
+- Pathways from the body connect the periphery with the brain, so touch signals reach the brain.[^3] Simplified: the page describes the route through the spinal cord and thalamus to the cortex; the card says only that signals reach the brain.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on skin receptors and touch pathways to the brain.
 - **v1.0** — Introduce *Match by touch* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 14.1 Sensory Perception, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception>. "Also located in the dermis of the skin are lamellated corpuscles, neurons with encapsulated nerve endings that respond to pressure and touch." Fetched 2026-12-15.
+
+[^2]: 14.2 Central Processing, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing>. "The dorsal column system is primarily responsible for touch sensations and proprioception" Fetched 2026-12-15.
+
+[^3]: 14.2 Central Processing, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing>. "The dorsal column system and spinothalamic tract are the major ascending pathways that connect the periphery with the brain." Fetched 2026-12-15.

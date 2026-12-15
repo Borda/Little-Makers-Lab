@@ -8,12 +8,28 @@ Skip this activity for milk or citrus sensitivity. Dairy-free drinks need their 
 
 ## 💡 Evidence
 
-Acid makes casein, a milk protein, gather into clumps that can be strained. A plain-water comparison helps distinguish the effect of lemon juice from stirring and diluting the milk. [Mississippi State University casein activity and chemistry](https://4h.extension.msstate.edu/resources/publications/experiments-food-science-laboratory-manual#experiment-2-casein-milk-protein) and [Scientific American comparison including lemon juice](https://www.scientificamerican.com/article/a-milk-curdling-activity/).
+Acid makes casein, a milk protein, gather into clumps that can be strained. A plain-water comparison helps distinguish the effect of lemon juice from stirring and diluting the milk. [Mississippi State University casein activity and chemistry](https://4h.extension.msstate.edu/resources/publications/experiments-food-science-laboratory-manual) and [Scientific American comparison including lemon juice](https://www.scientificamerican.com/article/a-milk-curdling-activity/).
 
 ## 📐 Geometry
 
 The 8.96 cm outside diameter sieve sat on the bowl rim. The 34.98 ml receiving mesh had 2.02 cm of clearance under the wire basket. The displayed clumps are illustrative. Curd formation and paper and family trials remain pending.
 
+## 🔬 Checked science
+
+- An acid makes the milk protein casein come out of the milk as curds.[^1][^2] The source uses vinegar, so lemon juice as the acid is a close case.
+- Cottage cheese is made from this acid casein.[^3]
+- Cow milk allergy is the most common food allergy in infants and young children.[^4] This source is a food allergy charity, not on the usual list, so it supports only the reason for the skip-if-sensitive line.
+- The old card sentence that sour milk curdles the same way was `unable to verify` and was replaced by the cottage cheese example.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and the cottage cheese example to the reason.
 - **v1.0** — Introduce *Milk curds* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Experiments in Food Science Laboratory Manual, Mississippi State University Extension, Center for 4-H Youth Development. <https://4h.extension.msstate.edu/resources/publications/experiments-food-science-laboratory-manual>. "the precipitation of protein (casein) from milk with an acid (vinegar)" Fetched 2026-12-15.
+
+[^2]: Experiments in Food Science Laboratory Manual, Mississippi State University Extension, Center for 4-H Youth Development. <https://4h.extension.msstate.edu/resources/publications/experiments-food-science-laboratory-manual>. "When casein loses its negative charge, it precipitates as curds." Fetched 2026-12-15.
+
+[^3]: Experiments in Food Science Laboratory Manual, Mississippi State University Extension, Center for 4-H Youth Development. <https://4h.extension.msstate.edu/resources/publications/experiments-food-science-laboratory-manual>. "This acid casein is the basis for the manufacture of cottage cheese and cream cheese." Fetched 2026-12-15.
+
+[^4]: Milk, Food Allergy Research & Education (FARE). <https://www.foodallergy.org/living-food-allergy/food-allergy-essentials/common-allergens/milk>. "Cow’s milk allergy is the most common food allergy in infants and young children." Fetched 2026-12-15.

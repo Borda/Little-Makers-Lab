@@ -1,36 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
   <g stroke-linecap="round" stroke-linejoin="round">
-    <rect x="13" y="100" width="49" height="61" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
-    <rect x="62" y="100" width="49" height="61" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
-    <path d="M13 130h49" fill="none" stroke="#153449" stroke-width="13"/>
-    <path d="M16 130h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M62 130h49" fill="none" stroke="#153449" stroke-width="13"/>
-    <path d="M65 130h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
+    <rect x="13" y="96" width="49" height="80" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
+    <rect x="62" y="96" width="49" height="80" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
+    <path d="M13 136h49" fill="none" stroke="#153449" stroke-width="13"/>
+    <path d="M16 136h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M62 136h49" fill="none" stroke="#153449" stroke-width="13"/>
+    <path d="M65 136h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M46 119h16M46 102h16" fill="none" stroke="#BC3B25" stroke-width="5"/>
     <text x="62" y="203" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">A</text>
     <text x="62" y="247" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">0 cm</text>
-    <rect x="142" y="100" width="49" height="61" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
-    <rect x="191" y="83" width="49" height="61" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
-    <path d="M142 130h49" fill="none" stroke="#153449" stroke-width="13"/>
-    <path d="M145 130h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M191 113h49" fill="none" stroke="#153449" stroke-width="13"/>
-    <path d="M194 113h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M257 104 L257 65" fill="none" stroke="#066E69" stroke-width="5"/>
-    <path d="M257 65 L263.1 76.5 250.9 76.5Z" fill="#066E69" stroke="#066E69" stroke-width="3"/>
-    <path d="M191 113v17" fill="none" stroke="#BC3B25" stroke-width="5"/>
+    <rect x="142" y="96" width="49" height="80" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
+    <rect x="191" y="79" width="49" height="80" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
+    <path d="M142 136h49" fill="none" stroke="#153449" stroke-width="13"/>
+    <path d="M145 136h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M191 119h49" fill="none" stroke="#153449" stroke-width="13"/>
+    <path d="M194 119h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M175 119h16M175 102h16" fill="none" stroke="#BC3B25" stroke-width="5"/>
+    <path d="M191 119v17" fill="none" stroke="#BC3B25" stroke-width="5"/>
+    <path d="M257 96 L257 56" fill="none" stroke="#066E69" stroke-width="5"/>
+    <path d="M257 56 L263.1 67.5 250.9 67.5Z" fill="#066E69" stroke="#066E69" stroke-width="3"/>
     <text x="191" y="203" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">B</text>
     <text x="191" y="247" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">2 cm</text>
-    <rect x="271" y="100" width="49" height="61" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
-    <rect x="320" y="66" width="49" height="61" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
-    <path d="M271 130h49" fill="none" stroke="#153449" stroke-width="13"/>
-    <path d="M274 130h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M320 96h49" fill="none" stroke="#153449" stroke-width="13"/>
-    <path d="M323 96h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M386 104 L386 48" fill="none" stroke="#066E69" stroke-width="5"/>
-    <path d="M386 48 L392.1 59.5 379.9 59.5Z" fill="#066E69" stroke="#066E69" stroke-width="3"/>
-    <path d="M320 96v34" fill="none" stroke="#BC3B25" stroke-width="5"/>
+    <rect x="271" y="96" width="49" height="80" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
+    <rect x="320" y="62" width="49" height="80" rx="0" fill="#E4BA74" stroke="#153449" stroke-width="4"/>
+    <path d="M271 136h49" fill="none" stroke="#153449" stroke-width="13"/>
+    <path d="M274 136h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M320 102h49" fill="none" stroke="#153449" stroke-width="13"/>
+    <path d="M323 102h43" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M304 119h16M304 102h16" fill="none" stroke="#BC3B25" stroke-width="5"/>
+    <path d="M320 102v34" fill="none" stroke="#BC3B25" stroke-width="5"/>
+    <path d="M386 96 L386 39" fill="none" stroke="#066E69" stroke-width="5"/>
+    <path d="M386 39 L392.1 50.5 379.9 50.5Z" fill="#066E69" stroke="#066E69" stroke-width="3"/>
     <text x="320" y="203" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">C</text>
     <text x="320" y="247" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">4 cm</text>
-    <path d="M55 115L85 41l12 5l-30 73l-11 12Z" fill="#FAC151" stroke="#153449" stroke-width="4"/>
-    <path d="M55 115l-2 17l14-13Z" fill="#FFD2B4" stroke="#153449" stroke-width="4"/>
+    <path d="M55 120L85 46l12 5l-30 73l-11 12Z" fill="#FAC151" stroke="#153449" stroke-width="4"/>
+    <path d="M55 120l-2 17l14-13Z" fill="#FFD2B4" stroke="#153449" stroke-width="4"/>
   </g>
 </svg>

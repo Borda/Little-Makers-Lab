@@ -2,8 +2,8 @@ title: Volume in cubes
 question: 🔮 Predict – How many cubes fit in 3 equal layers?
 materials:
   - item: 📦 1 open box
-    detail: room for 3 layers
-    alternative: shoe box
+    detail: inside 8 × 8 × 12 cm
+    alternative: tea box
   - item: 🧱 12 matching cube blocks
     detail: edge about 4 cm long
     alternative: identical cube-shaped cartons
@@ -11,13 +11,13 @@ tools:
   - item: 📏 Ruler
   - item: ✏️ Pencil
 steps:
-  - Place 2 rows of 2 cubes in a corner of the box. Bring them together.
+  - Place 2 rows of 2 cubes on the bottom of the box. Push them together.
   - Count the first layer. Use it to guess the total for 1, 2 and 3 layers.
   - Add equal layers. ✅ After each one, record the total cube count and compare it with your guess.
   - 📏 Measure the height of 3 layers. Do the cubes fill the whole box or just part of it?
 rows: [Layers, Guess (cubes), Result (cubes)]
 variants: ["1", "2", "3"]
-reason: To find the volume filled, multiply the number of cubes in one layer by the number of layers.
+reason: Each layer rests on the same floor, so it has the same number of cubes. Three layers hold three times as many.
 help: Offer light cubes at a table. If the layers wobble, take them apart and straighten the base.
 challenges:
   - Point to the first layer, then the third.

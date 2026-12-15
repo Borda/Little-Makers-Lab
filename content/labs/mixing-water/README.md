@@ -20,7 +20,20 @@ The [Blender assembly](scripts/mixing_water.py) checks the source portions and 2
 
 The model represents fit. Water temperatures, probe response, physical execution, print and child trials remain pending.
 
+## 🔬 Checked science
+
+- Heat flows from warmer water to colder water until both have the same temperature.[^1]
+- The heat the colder water gains equals the heat the warmer water loses, so equal amounts of water land about halfway.[^2] This holds when the cup and the room take little heat, and the card's figures are about, not exact.
+- Hot tap water can scald a child in seconds, so the card keeps the lukewarm water at 35 °C or less.[^3] The 35 °C limit is a design choice for this card, not a figure from the source.
+
 ## 📝 Changelog
 
+- **v1.2** — Rename the title, add checked-science sources and explain the heat transfer reason.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Mixing lukewarm and cold water* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: University Physics Volume 2, section 1.4 Heat Transfer, Specific Heat, and Calorimetry, OpenStax. <https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry>. "energy is transferred from the hotter to the colder object until the bodies reach thermal equilibrium". Fetched 2026-12-15.
+
+[^2]: University Physics Volume 2, section 1.4 Heat Transfer, Specific Heat, and Calorimetry, OpenStax. <https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry>. "the heat gained by the colder object must equal the heat lost by the hotter object, due to conservation of energy". Fetched 2026-12-15.
+
+[^3]: Water temperature and scalds, Public Health Agency of Canada. <https://www.canada.ca/en/public-health/services/water-temperature-burns-scalds.html>. "hot tap water can burn a young child in seconds". Fetched 2026-12-15 (WebFetch only).

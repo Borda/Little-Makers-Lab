@@ -15,7 +15,13 @@ The [model](scripts/pace_distance.py) includes two lanes scaled 1:20. Start and 
 - The calibration walk adapts [Scouts' pacing exercise](https://www.scouts.org.uk/activities/learn-how-to-pace/) to a short level segment and counts each footfall.
 - Site checks follow the [project's outdoor instructions](../../guide/langs/en.md#-taking-the-workshop-outside).
 
+## 🔬 Checked science
+
+- Step length equals a known distance divided by the number of steps, and distance equals steps times step length: unable to verify (no source found).
+- Hikers judge distance by counting steps without a tape: unable to verify (no source found).
+
 ## 📝 Changelog
 
+- **v1.2** — Switch the pace estimates to centimetres and add checked-science notes.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Distance by footsteps* with Czech and English instructions, printable illustrations and a 3D assembly model.

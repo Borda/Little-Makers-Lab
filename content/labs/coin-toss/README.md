@@ -8,7 +8,7 @@ Use one coin and a rimmed tray or box lid on a level indoor table. Show a low to
 
 A fair, independent toss gives each side probability ½ whatever came before. Small samples can differ from one another, and a single run cannot establish fairness. [NRICH, Independence and Dependence](https://nrich.maths.org/articles/independence-and-dependence)
 
-The adult keeps the small coin away from younger siblings. [Health Canada, Is Your Child Safe? Play Time](https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/consumer-education/your-child-safe-play-time.html)
+The adult keeps the small coin away from younger siblings. [Health Canada, Is Your Child Safe? Play Time](https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/consumer-education/your-child-safe/play-time.html)
 
 ## 📐 Geometry
 
@@ -20,5 +20,6 @@ Estimated extra cost is CZK 0 with a borrowed coin, pencil, tray or reused box l
 
 ## 📝 Changelog
 
+- **v1.1** — Repair the Health Canada link in the safety note.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers and flat disc construction.
 - **v1.0** — Introduce *Tossing a coin* with Czech and English instructions, printable illustrations and a 3D assembly model.

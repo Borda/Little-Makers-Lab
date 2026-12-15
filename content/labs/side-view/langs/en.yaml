@@ -10,11 +10,11 @@ tools:
 steps:
   - Draw two 3 × 2 grids and copy the arrows. Build the pictured stairs behind a book.
   - Draw the top, front and right views straight on. Draw each visible cube as a square.
-  - Write your guesses. Give your friend views 1, 2, 3 one by one. They rebuild with 8 cubes each time.
+  - Write your guesses. Give an adult or a friend view 1, then views 1 and 2, then views 1 to 3. Each time they build a copy from 8 cubes.
   - ✅ Align the arrows. Record how many cubes match by position. Reveal the original at the end.
 rows: [Views, My guess, Match (cubes)]
 variants: ["1", 1 and 2, 1 to 3]
-reason: The top shows stack positions. The front and right show heights from two sides.
+reason: From above you see where the stacks stand, not how tall they are. The front and right show the heights, so each view rules out more wrong builds.
 help: Offer large, light cubes. Stop if the stack wobbles.
 challenges:
   - Point to the same cube from two sides.
@@ -25,3 +25,17 @@ why: 💡 Understand the views
 test: 🧪 Compare the builds
 improve: 🚀 Improve your drawing
 gap: Number of cubes
+construction:
+  - [
+      "Draw the grids",
+      "Draw two 3 × 2 grids. The arrow at the bottom points to the front, the arrow on the right points to the right view. Both grids have the same arrows.",
+    ]
+  - [
+      "Build the stairs",
+      "Build the stairs from 8 cubes on the first grid behind the book. The tallest stack stands at the front on the right.",
+    ]
+  - [
+      "Draw the views",
+      "Draw straight from above (1), the front (2) and the right (3). Draw each visible cube as a square.",
+    ]
+  - ["Compare the copy", "The copy stands on the second grid. Align the arrows and count the cubes in matching places."]

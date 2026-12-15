@@ -10,6 +10,19 @@ Estimated consumables are CZK 5–25 for one chalk stick and reused dark paper. 
 
 The model placed three separate 3 × 1.45 × 1.45 cm chalk pieces inside the 15 × 9.5 × 5 cm cavity. The measured clearance above each piece was 3.55 cm and the lid seated 5.22 cm above table level. Dust containment, abrasion, print and family trials are pending.
 
+## 🔬 Checked science
+
+- Water moving particles rounds them, so a river rounds pebbles.[^1]
+- The corners are hit first and worn down.[^2] The source is about sediment in water in general; chalk in a tub is a fast tabletop model, not a river (simplified).
+- A piece of chalk can get stuck in a child's throat and block the windpipe, so the card says to keep chalk out of mouths.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Reword the chalk steps and add checked-science sources on rounding and chalk safety.
 - **v1.0** — Introduce *How pebbles round* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Unique Characteristics of Lithogenous Deposits and Rounding of Sediment Grains, Geosciences LibreTexts (MiraCosta Oceanography 101). <https://geo.libretexts.org/Bookshelves/Oceanography/Oceanography_101_(Miracosta)/06%3A_Marine_Sediments/6.13%3A_Unique_Characteristics_of_Lithogenous_Deposits_and_Rounding_of_Sediment_Grains>. "When particles are moved by running water they become rounded". Fetched 2026-12-15.
+
+[^2]: Unique Characteristics of Lithogenous Deposits and Rounding of Sediment Grains, Geosciences LibreTexts (MiraCosta Oceanography 101). <https://geo.libretexts.org/Bookshelves/Oceanography/Oceanography_101_(Miracosta)/06%3A_Marine_Sediments/6.13%3A_Unique_Characteristics_of_Lithogenous_Deposits_and_Rounding_of_Sediment_Grains>. "The corners hit first and are worn down." Fetched 2026-12-15.
+
+[^3]: Safe use of art products, Poison Control (National Capital Poison Center). <https://www.poison.org/articles/safe-use-of-art-products>. "It can be a problem if the chalk gets stuck in the throat causing pain with swallowing or a lot of drooling." Fetched 2026-12-15.

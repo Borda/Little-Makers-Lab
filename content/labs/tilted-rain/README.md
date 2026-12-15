@@ -11,6 +11,19 @@ Compare two mock radar frames with the same four towns, use the position of the 
 
 Run `make model tilted-rain` to check the frame and cover fit and that the rain band encloses only one town per frame. Three 10 × 7 cm frames put the band centres at −3, 0 and 3 cm and cover towns A, B and C respectively. The concealing sheet overlaps the covered map by 0.20 cm on each side. The result is a check of the authored model, with the printed reading task and child trial pending.
 
+## 🔬 Checked science
+
+- Wind carries rain clouds along, so a rain band moves.[^1] The source says clouds can also stay in place while the wind passes through them.
+- A radar map estimates where rain clouds are and is meant to be played as an animation to judge their motion.[^2]
+- Real rain can weaken, because clouds form and dissipate and change shape.[^3] That it can also speed up or change direction: unable to verify, no source found in two attempts. The card keeps the sentence and the family can decide.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on rain-band motion and reword the reason on moving clouds.
 - **v1.0** — Introduce *Tracking rain* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Clouds, NOAA JetStream. <https://www.noaa.gov/jetstream/clouds>. "Clouds can be carried along by winds of up to 150 mph (240 km/h) or can remain stationary while the wind passes through them." Fetched 2026-12-15.
+
+[^2]: Jak používat meteorologické radary?, Czech Hydrometeorological Institute (ČHMÚ). <https://www.chmi.cz/-/jak-pou%C5%BE%C3%ADvat-meteorologick%C3%A9-radary->. "Pro vyhodnocení pohybu srážkové oblačnosti je vhodné radarová data animovat." Fetched 2026-12-15.
+
+[^3]: How clouds form, NOAA JetStream. <https://www.noaa.gov/jetstream/clouds/how-clouds-form>. "This is why clouds appear and disappear as well as constantly change shape." Fetched 2026-12-15.

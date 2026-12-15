@@ -14,7 +14,24 @@ Send a small squeeze along a toy spring. Compare a launch from the left with one
 - One A4 page in each Czech PDF at `build/labs/cs/spring-wave.pdf` and `build/labs/vector/cs/spring-wave.pdf`. The English source matches the instructions, quantities and precautions.
 - Physical, print and child trials remain pending. Visibility and reflection depend on the borrowed spring and the floor.
 
+## 🔬 Checked science
+
+- A push along a stretched spring squeezes the coils into a bunch that travels along the spring as a longitudinal wave.[^1] The card shows a bunch that runs and reflects. A real toy spring also loses energy, so the bunch fades.
+- Sound in air is the same kind of wave: squeezed and stretched regions of air (compressions and rarefactions) move out as a longitudinal pressure wave.[^2] The spring is a large, slow model of the air, not air itself.
+- The air only rocks about its resting place while the wave passes on, just as each coil does.[^3] The source describes air molecules, so the "each coil only rocks back and forth" line is the card's model of that.
+- A stretched spring lying on a bench or floor with a compression pulse sent along it is a standard classroom demonstration of a longitudinal wave.[^4]
+- Keep fingertips outside the coils and release the tension slowly: unable to verify. No opened source states this precaution, so it stays a design choice of the card.
+
 ## 📝 Changelog
 
+- **v1.2** — Rewrite the travelling-bunch wording and add checked-science sources and safety notes.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Sound wave in a spring* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Slinky (oscillations and waves demonstration), University of California Santa Cruz, Physics Demonstrations. <https://ucscphysicsdemo.sites.ucsc.edu/physics-5b6b-demos/oscillations-and-waves/slinky/>. "Give the slinky a push along its axis; the spring will compress and dilate as the longitudinal wave travels through it." Fetched 2026-12-15.
+
+[^2]: 17.1 Sound Waves, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves>. "These compressions (high-pressure regions) and rarefactions (low-pressure regions) move out as longitudinal pressure waves having the same frequency as the speaker" Fetched 2026-12-15.
+
+[^3]: 17.1 Sound Waves, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves>. "The air molecules oscillate in simple harmonic motion about their equilibrium positions" Fetched 2026-12-15.
+
+[^4]: Wave Pulse on a Slinky, Idaho State University Physics Outreach. <https://www.isu.edu/physics/outreach/physics-class-demos/oscillation-and-wave-demonstrations/wave-pulse-on-a-slinky/>. "A long slinky is stretched along a bench or the floor, and a compression pulse is used to show a longitudinal wave." Fetched 2026-12-15.

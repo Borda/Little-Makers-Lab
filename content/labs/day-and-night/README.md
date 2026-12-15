@@ -20,8 +20,30 @@ The mesh check found the centre of the town mark 11.80 cm above the table at all
 
 [NASA’s Earth rotation activity, page 13](https://assets.science.nasa.gov/content/dam/science/hpd/heat/teacher-lessons/Why%20Do%20We%20Have%20Seasons_%20by%20Tanya%20Anderson_0.pdf?emrc=6aea048fe40bc#page=13) follows a marked location as Earth spins in sunlight. Here a cup replaces the axis through the sphere. The mark stays at the equator and the torch stays close. Use the model for the sequence of daylight and darkness only. The width of the bright patch cannot tell us the length of a real day.
 
-The [Swiss Federal Office of Public Health](https://www.bag.admin.ch/en/light-lighting-and-screens) advises keeping torch beams away from eyes. An adult holds the torch, uses the lowest steady setting and switches it off at any glare. Use AA cells and check the cover before starting, following [Newcastle City Council’s advice on secure battery compartments](https://www.newcastle.gov.uk/services/business-and-commerce/business-commerce/trading-standards/product-safety).
+The [Swiss Federal Office of Public Health](https://www.bag.admin.ch/en/light-lighting-and-screens) advises keeping torch beams away from eyes. An adult holds the torch, uses the lowest steady setting and switches it off at any glare. Use AA cells and check the cover before starting, because [CPSC lists other battery sizes, such as AAA, as a swallowing hazard for young children](https://www.cpsc.gov/s3fs-public/buttonbattery.pdf).
+
+## 🔬 Checked science
+
+- Earth's spin turns each place toward the Sun (day) and then away from it (night).[^1] The card turns a ball in front of a torch. The real Sun is far away and its light arrives as nearly parallel rays.
+- The Sun appears at dawn because Earth spins towards the east.[^2]
+- One day-night cycle on Earth takes about 24 hours, so one full turn of the ball brings one sunrise.[^3] The ball's turn is a model of a day, not a clock. A solar day is only about 24 hours.
+- A satellite that flies from pole to pole passes over new places as Earth turns under it.[^4]
+- Never aim an LED torch at someone's eyes.[^5]
+- Batteries other than button cells are also a swallowing hazard for young children, so the torch cover must stay closed.[^6] The source names AAA cells and is written for parents. Checking the torch cover is a design precaution that follows from it.
 
 ## 📝 Changelog
 
+- **v2.0** — Add a satellite pole-to-pole challenge and add checked-science sources.
 - **v1.0** — Introduce *Day and night* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Why is there day and night?, NASA StarChild. <https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question31.html>. "When where you are is pointed toward the Sun, it is day. Then the Earth rotates you away from the Sun, and it is night." Fetched 2026-12-15.
+
+[^2]: Sunshine and Shadows, UCAR Center for Science Education. <https://scied.ucar.edu/activity/sunshine-shadows>. "The Earth spins to the east, which is why the Sun appears in the eastern sky at dawn." Fetched 2026-12-15.
+
+[^3]: How Long Is One Day on Other Planets?, NASA Space Place. <https://spaceplace.nasa.gov/days/en/>. "On Earth, a solar day is around 24 hours." Fetched 2026-12-15.
+
+[^4]: Why Do Satellites Have Different Orbits?, NOAA NESDIS. <https://www.nesdis.noaa.gov/about/k-12-education/satellites-technology/why-do-satellites-have-different-orbits>. "Earth rotates under these satellites as they move from pole to pole." Fetched 2026-12-15.
+
+[^5]: Light, lighting and screens, Swiss Federal Office of Public Health. <https://www.bag.admin.ch/en/light-lighting-and-screens>. "Never aim the beam of an LED flashlight at the eyes of another person or animal." Fetched 2026-12-15.
+
+[^6]: How Much Do You Know About Button Battery Safety?, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/buttonbattery.pdf>. "Other sizes, such as AAA batteries, are also an ingestion hazard and should be kept out of reach of young children." Fetched 2026-12-15.

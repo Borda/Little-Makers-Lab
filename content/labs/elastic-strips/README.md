@@ -25,6 +25,17 @@ The [Blender model](scripts/elastic_strips.py) uses the [dimensions in centimetr
 
 The extended pose keeps the grip lengths and strip width fixed for illustration. Recovery, edge curl, friction, ease of reading and child usability require physical trials.
 
+## 🔬 Checked science
+
+- A fabric that was stretched and then released can stay longer than it started, which testers call fabric growth.[^1] The standard measures growth after a known extension is removed; the card's 11 cm pull and 10 s rest are our own choices.
+- Some fabrics are chosen because they stretch and then recover to their original shape.[^2]
+- Elastic threads pull the knitted loops back, as in a sock top, and without them the loops return only partly: unable to verify, no allowed source found.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and measure the extra millimetres past 10 cm instead of the gap.
 - **v1.0** — Introduce *Elasticity of strips* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: ASTM D2594/D2594M Standard Test Method for Stretch Properties of Knitted Fabrics Having Low Power, ASTM International. <https://store.astm.org/d2594_d2594m-21.html>. "Fabric growth is evaluated after a known extension is applied and subsequently removed." Fetched 2026-12-15.
+
+[^2]: ASTM D2594/D2594M Standard Test Method for Stretch Properties of Knitted Fabrics Having Low Power, ASTM International. <https://store.astm.org/d2594_d2594m-21.html>. "Fabric stretch and fabric growth are useful in selection of fabrics that are required to stretch, but also recover to their original shape." Fetched 2026-12-15.

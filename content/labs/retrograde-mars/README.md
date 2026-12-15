@@ -11,7 +11,20 @@ At an indoor table, keep the same two circles and star line throughout. Move Ear
 
 The model checked orbit radii of 5 and 6 cm, a star line 14 cm from the centre, and five crossings at −6.93, +1.34, 0, −1.34 and +6.93 cm from the star-line midpoint. The calculated comparison goes right, left, then right. Physical build, print and child trials are pending.
 
+## 🔬 Checked science
+
+- Earth moves faster on its inner orbit and overtakes Mars, which makes Mars look as if it slides backwards against the stars.[^1] The paper model uses flat circles and a straight screen; it does not predict dates or the exact loop shape.
+- Mars never really reverses; it keeps moving forward on its orbit.[^2]
+- Passing a slower car works the same way: Earth is on the inner, faster track and overtakes the slower Mars.[^3] NASA uses cars on a racetrack for the planets; the card’s car on a road is the same idea.
+
 ## 📝 Changelog
 
+- **v1.2** — Add step-by-step orbit construction and raise the difficulty to advanced.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Retrograde motion of Mars* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: APOD 2025 May 30: Mars in the Loop, NASA Science. <https://science.nasa.gov/image-article/apod-2025-may-30-mars-in-the-loop/>. "Retrograde motion can be seen each time Earth overtakes and laps planets orbiting farther from the Sun, the Earth moving more rapidly." Fetched 2026-12-15.
+
+[^2]: APOD 2025 May 30: Mars in the Loop, NASA Science. <https://science.nasa.gov/image-article/apod-2025-may-30-mars-in-the-loop/>. "Of course Mars didn't actually reverse the direction of its orbit." Fetched 2026-12-15.
+
+[^3]: What’s Up: October 2022, NASA Science. <https://science.nasa.gov/resource/whats-up-october-2022/>. "like cars on a racetrack, and Earth is on the inner, faster track." Fetched 2026-12-15.

@@ -13,7 +13,23 @@ Compare a fresh soap film on three matching room-temperature bottles. Keep one u
 - Set up on an indoor tray with an adult present. Wear splash goggles and keep solution out of eyes and mouths. Stop and clean spills. Wash hands afterwards. [Bubble-o-meter safety guidance](https://www.acs.org/content/dam/acsorg/education/outreach/celebrating-chemistry/2003-ncw-celebrating-chemistry-english.pdf#page=3) and [Poison Control's bubble solution guidance](https://www.poison.org/articles/bubble-solution).
 - Estimated consumables cost CZK 10–30 for the portion of solution and water. Reuse three bottles, a bowl, a saucer and tray. Use a kitchen timer and borrow splash goggles. No purchases recorded.
 
+## 🔬 Checked science
+
+- Warm air expands, so the air in a warmed bottle pushes the soap film outward.[^1]
+- Cooling air shrinks, so the film sinks into a chilled bottle.[^2] The source uses a warm and a cold water bath; the card also warms with hands.
+- At fixed pressure the volume of a gas grows with its temperature.[^3] This is the ideal-gas model, so a hand-warmed bottle gives only a small shift, and squeezing the bottle can move the film too.
+- Bubble solution is mildly harmful if swallowed, so the card keeps it away from mouths.[^4] The source also says it is unlikely to be toxic if splashed in the eye; the card keeps goggles as a precaution.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources on warm and cold air in bubbles and bubble-solution safety.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Bubble on a bottle* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Modeling the Behavior of Air with Bottles, UCAR Center for Science Education. <https://scied.ucar.edu/activity/modeling-the-behavior-of-air-with-bottles>. "The warm water causes the air inside the bubble to warm and expand, thus increasing the volume of air" Fetched 2026-12-15.
+
+[^2]: Modeling the Behavior of Air with Bottles, UCAR Center for Science Education. <https://scied.ucar.edu/activity/modeling-the-behavior-of-air-with-bottles>. "The cold water causes the air inside the bottle to cool and shrink, thus decreasing the volume of air" Fetched 2026-12-15.
+
+[^3]: 13.3 The Ideal Gas Law, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law>. "that volume occupied by a gas is proportional to temperature at a fixed pressure" Fetched 2026-12-15.
+
+[^4]: Is bubble solution toxic?, Poison Control. <https://www.poison.org/articles/bubble-solution>. "Bubble solution may cause mild upset stomach if swallowed." Fetched 2026-12-15.

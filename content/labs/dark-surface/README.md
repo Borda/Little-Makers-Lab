@@ -18,7 +18,17 @@ Reuse cardboard and borrow the probe thermometers. Paper and tape cost an estima
 
 The [geometry check](scripts/dark_surface.py) measured two 10 cm squares spaced 1.4 cm apart on a 24 × 18 cm board. The sensing tips touch the underside at each square's centre and each paper clears the matching display housing by 0.6 cm. The [dimensions](dimensions.yaml) describe the depicted setup. The model establishes fit. The four-minute response, physical setup, print proof and child-led trial remain to be tested.
 
+## 🔬 Checked science
+
+- Dark surfaces absorb most of the sunlight that reaches them and contribute to warming.[^1] The figure is for land surfaces, so it supports the direction of the effect, not the size of the difference between two paper squares.
+- Light surfaces reflect most of the sunlight, so they absorb little.[^2] The figure is for ice and snow, so it is a guide for white paper, not a measured value for it.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources for dark and light surface absorption.
 - **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Comparing dark and light surfaces* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Looking Into Surface Albedo, UCAR Center for Science Education. <https://scied.ucar.edu/activity/looking-surface-albedo>. "Dark-colored land surfaces, are strongly absorptive and contribute to warming, reflecting only 10-20% of the incoming solar energy." Fetched 2026-12-15.
+
+[^2]: Looking Into Surface Albedo, UCAR Center for Science Education. <https://scied.ucar.edu/activity/looking-surface-albedo>. "Light-colored ice and snow are very weakly absorptive, reflecting 80-90% of incoming solar energy." Fetched 2026-12-15.

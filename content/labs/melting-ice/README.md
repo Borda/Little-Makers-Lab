@@ -25,6 +25,25 @@ The [Blender assembly](scripts/melting_ice.py) uses [illustrative dimensions in 
 
 The static scene checks placement only. Heat flow, puddle visibility, timing, physical trials and completion by children remain unverified.
 
+## 🔬 Checked science
+
+- Heat flows from a warmer object into a colder one because of the temperature difference, so heat flows from each surface into the ice.[^1]
+- Metals such as aluminium are good heat conductors, so the ice on metal gets heat faster.[^2] The demonstration compares aluminium with plastic, not with wood, and a tray of steel conducts less well than aluminium, so the order holds but the size of the gap depends on your tray.
+- Wood is a poor heat conductor, so the ice on wood gets heat slowly.[^3]
+- Wood takes up and gives off water, which is why the card says it can soak up water too.[^4] The source does not say how much this changes the melting time here.
+- A small hard object can block a child's airway, so an adult handles the ice.[^5] The NHS page names marbles, beads and button batteries, not ice, so the 3 cm cube is a precaution.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and a choking precaution, and clarify the timing and reason wording.
 - **v1.0** — Introduce *Ice on metal and wood* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: University Physics Volume 2, section 1.4 Heat Transfer, Specific Heat, and Calorimetry, OpenStax. <https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry>. "heat is transferred from the drink to the ice due to the difference in temperatures". Fetched 2026-12-15.
+
+[^2]: Conduction Plates, University of Oregon Physics Demonstrations. <https://pages.uoregon.edu/physdemo/Additional_Resources/Lund_Writeups/ConductionPlates.html>. "The “cold” block is aluminum and has a much greater ability to transfer heat to the ice cube or the hand." Fetched 2026-12-15.
+
+[^3]: College Physics 2e, section 14.5 Conduction, OpenStax. <https://openstax.org/books/college-physics-2e/pages/14-5-conduction>. "insulators of electricity (wood, plastic, and rubber) are poor heat conductors". Fetched 2026-12-15.
+
+[^4]: Wood and Moisture Relationships (EM 8600), Oregon State University Extension. <https://extension.oregonstate.edu/catalog/pub/em8600>. "Even after being dried, solid wood products shrink and swell as they lose or gain moisture." Fetched 2026-12-15.
+
+[^5]: How to stop a child from choking, NHS. <https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/>. "are just the right size to get stuck in a child's airway and cause choking". Fetched 2026-12-15.

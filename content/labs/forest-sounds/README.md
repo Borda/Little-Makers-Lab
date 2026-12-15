@@ -12,6 +12,22 @@ The Blender model measures three concentric ring diameters of 4, 8 and 12 cm on 
 
 The activity adapts [National Park Service sound mapping](https://www.nps.gov/kefj/learn/education/classrooms/upload/8-Sound-Map_508.pdf) to three bands and one fixed orientation. Follow [AOPK ČR guidance on staying on paths and leaving wildlife undisturbed](https://zezivotahmyzu.nature.cz/web/chko-luzicke-hory/zakladni-pravidla-chovani-v-chko) and the rules of the actual site.
 
+## 🔬 Checked science
+
+- A sound gets weaker with distance because its energy spreads over a larger area.[^1] The source assumes a spherical wave in open air. In a forest, objects and the air also absorb sound, so it fades faster than the ideal rule.[^2]
+- A rustle of leaves is a very faint sound: it is rated 10 dB, just above 0 dB, the threshold of hearing, so far away it falls below what you can hear while louder sounds still reach you.[^3] The table gives typical levels, not a measurement of this site. The quoted table row reads level 10 dB, then intensity, then the example, and the row above it is the threshold of hearing at 0 dB.
+- Do not disturb animals in the wild: the Czech nature-protection agency states the rule for a protected landscape area.[^4] The rules of the actual site still apply.
+- Stay home in strong wind or storms, and do not lure animals: unable to verify. No opened source states these two precautions, so they stay design choices of the card.
+
 ## 📝 Changelog
 
+- **v1.1** — Add saucer and mug tools, reword the steps and reason, and add checked-science sources on sound distance.
 - **v1.0** — Introduce *Forest sound map* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 17.3 Sound Intensity, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity>. "the energy of the sound wave is spread over a larger area as distance increases, so the intensity decreases." Fetched 2026-12-15.
+
+[^2]: 17.1 Sound Waves, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves>. "The energy is also absorbed by objects and converted into thermal energy by the viscosity of the air." Fetched 2026-12-15.
+
+[^3]: 17.3 Sound Intensity, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity>. "10 1 × 10 − 11 1 × 10 − 11 Rustle of leaves" Fetched 2026-12-15.
+
+[^4]: Základní pravidla chování v CHKO, Agentura ochrany přírody a krajiny ČR (CHKO Lužické hory). <https://zezivotahmyzu.nature.cz/web/chko-luzicke-hory/zakladni-pravidla-chovani-v-chko>. "Nerušte zvířata, nechte rostliny růst, kameny ležet a skály stát." Fetched 2026-12-15.

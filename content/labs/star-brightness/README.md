@@ -29,7 +29,23 @@ All four mesh placements passed. The beam angle is a design choice. Real optics,
 
 The [Smithsonian Science Education Center’s flashlight exploration](https://ssec.si.edu/sites/default/files/images/How%20to%20Win%20Flashlight%20Tag-.pdf) suggests viewing a spot on a surface from 15 cm. This version adds two shorter distances and a width comparison. Follow the [Hirshhorn Museum’s safety guidance](https://hirshhorn.si.edu/explore/mini-art-lesson-illumination-station/). Keep the torch pointed at the paper, never into eyes. An adult checks the battery cover and switches off at any discomfort.
 
+## 🔬 Checked science
+
+- Light from a source spreads over a bigger area as the distance grows, so each part of that area gets less light.[^1] This holds for a point source (inverse-square law). A torch beam is not a point source, so the card measures widths and does not check the 1/4 rule.
+- A star looks dimmer when it is farther away.[^2] Real stars also differ in true brightness, so a close dim star can outshine a far bright one.
+- Never shine a torch into eyes.[^3]
+- Batteries other than button cells are also a swallowing hazard for young children, so the torch cover must stay closed.[^4] The source names AAA cells and is written for parents. Checking the torch cover is a design precaution that follows from it.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on light spread and reword the brightness reason.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Star brightness* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Astronomy 1 Fall 2019 Lecture 9, UC Santa Barbara Department of Physics. <https://web.physics.ucsb.edu/~astro/f2019/f2019_lecture9.pdf>. "Radiation from a light source illuminates an area that increases as the square of the distance from the source." Fetched 2026-12-15.
+
+[^2]: Sun As A Star: Science Learning Activities for Afterschool, NASA. <https://science.nasa.gov/wp-content/uploads/2023/09/Sun_as_a_Star-_Afterschool_Learning_Activities.pdf>. "how bright a star appears to be also depends on how far away from us it is." Fetched 2026-12-15.
+
+[^3]: Light, lighting and screens, Swiss Federal Office of Public Health. <https://www.bag.admin.ch/en/light-lighting-and-screens>. "Never aim the beam of an LED flashlight at the eyes of another person or animal." Fetched 2026-12-15.
+
+[^4]: How Much Do You Know About Button Battery Safety?, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/buttonbattery.pdf>. "Other sizes, such as AAA batteries, are also an ingestion hazard and should be kept out of reach of young children." Fetched 2026-12-15.

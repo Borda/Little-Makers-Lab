@@ -26,6 +26,19 @@ The [US Consumer Product Safety Commission alert on cords](https://www.cpsc.gov/
 
 [TeachEngineering’s inclined plane lesson](https://www.teachengineering.org/lessons/cub_simple_lesson04) explains how slope affects the component of weight along a surface. The card applies this to a straw sliding on string. A steeper line gives gravity a larger pull along the line. Friction can prevent a start.
 
+## 🔬 Checked science
+
+- Friction pushes against the motion, so it slows the cabin.[^1]
+- Down a slope, a part of the weight pulls the object along the slope and friction acts against it. On a shallow slope friction can balance that pull, and the cabin stops.[^2] The card simplifies the string and the slide to a plain slope with constant friction.
+- Keep long strings away from toddlers and necks: partly supported. The Health Canada checklist names long cords and strings as a toy hazard, and it does not state strangulation for them.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the friction explanation and reason text, and add checked-science sources.
 - **v1.0** — Introduce *Cable car* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 6.2 Friction, OpenStax University Physics Volume 1. <https://openstax.org/books/university-physics-volume-1/pages/6-2-friction>. "is always in a direction that opposes motion or attempted motion of the systems relative to each other." Fetched 2026-12-15.
+
+[^2]: 6.2 Friction, OpenStax University Physics Volume 1. <https://openstax.org/books/university-physics-volume-1/pages/6-2-friction>. "These forces act in opposite directions, so when they have equal magnitude, the acceleration is zero." Fetched 2026-12-15.
+
+[^3]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "Toys can be recalled for a variety of safety reasons, like small parts, accessible batteries and long cords." (WebFetch only) Fetched 2026-12-15.

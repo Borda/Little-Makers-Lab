@@ -10,13 +10,13 @@ tools:
   - item: 📏 Ruler
     detail: at least 20 cm
 steps:
-  - ✏️ Trace your hand and fingers. Close the outline at the wrist. Write your guesses.
-  - ✅ Count and record the whole squares inside the outline.
+  - ✏️ Trace your hand and fingers. 📏 Close the outline with a ruled line across the wrist. Write your guesses.
+  - ✅ Put a dot in each whole square inside. Count the dots row by row and record the total.
   - Estimate how many squares the edge pieces make together. Add them and record the total.
   - Now add 1 square for each partial piece to the whole count. Record the total.
 rows: [How you count, Guess (cm²), Result (cm²)]
 variants: [Whole, Whole and paired, Whole and partial]
-reason: The estimate from pieces sits between the two counts. Each whole square inside has an area of 1 cm².
+reason: Whole squares miss the edges of your hand, so that count is too small. Counting every piece as a whole square adds more than your hand covers. The real area lies between the two counts.
 help: Help trace the fingers at a table. Use a larger sheet if the hand extends past the grid.
 challenges:
   - Find one whole square and one partial square.

@@ -1,4 +1,4 @@
-title: Ventilating a model house
+title: House ventilation
 question: 🔮 Predict – Which window lets air out when you fan the doorway?
 materials:
   - item: 📦 Shoebox with lid
@@ -12,14 +12,14 @@ tools:
   - item: ✂️ Scissors
     detail: for the adult
 steps:
-  - 🧑 Mark a 6 × 6 cm door and windows A and B (4 × 3 cm) as shown. Ask an adult to cut them out.
-  - 🟨 Tape 2 cm tissue fringes above each window. Fit the covers inside. Close the lid to test.
-  - Open only A. Fan air into the door three times from 10 cm away. Repeat with only B, then both.
+  - Mark a 6 × 6 cm door and windows A and B (4 × 3 cm) as shown. 🧑 Ask an adult to cut them out.
+  - 🟨 Tape tissue fringes 2 cm long above the windows. Tape a cover inside over B and close the lid.
+  - Now only A is open. Fan the door three times from 10 cm. Lift the lid, move the cover onto A, close the lid. Try only B. Then remove the cover, close the lid and try A + B.
   - ✅ Record which fringes move out. Use a dash if neither does.
 rows: [Open, My guess, Moves out]
 variants: [A, B, A + B]
-reason: Moving air bends the fringes. A cover blocks its route.
-help: Cut the openings away from the child. Use a table in a room without draughts.
+reason: Air from the door seeks a way out through an open window and bends its fringes. A covered window blocks it, so those fringes stay still. That is a draught.
+help: Cut the openings away from the child. Use a table out of draughts.
 challenges:
   - Point to the fringes that moved out.
   - Repeat the test. Do the results agree?
@@ -44,5 +44,5 @@ construction:
     ]
   - [
       "Close the lid",
-      "Tape a cover over B on the inside. Leave A open. Put the lid on and check that the fringes hang freely. On a draught-free table measure 10 cm from the door for the fan.",
+      "Tape a cover inside over B. Leave A open. For the next trial move the cover to A. Close the lid and check the fringes hang freely. On a draught-free table, measure 10 cm from the door for the fan.",
     ]

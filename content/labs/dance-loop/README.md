@@ -17,8 +17,18 @@ The [model](scripts/dance_loop.py) reads the [card sizes in centimetres](dimensi
 
 Estimated extra cost is CZK 0 with scrap paper and a borrowed dark marker or pencil. The shapes, rather than the paper colours, specify the gestures.
 
-[Code.org’s Getting Loopy lesson](https://code.org/curriculum/course2/5/Teacher.pdf) introduces counted repetitions through dance. This version uses two seated gestures, one card showing the pair and repeat count, and three matched comparisons without music or electronics.
+[Teach Computing’s primary glossary](https://teachcomputing.org/primary-computing-glossary) defines a count-controlled loop as a command that repeats a section of code a set number of times. This version uses two seated gestures, one card showing the pair and repeat count, and three matched comparisons without music or electronics.
+
+## 🔬 Checked science
+
+- A loop repeats a defined section a set number of times, as the repeat count on the loop card does.[^1] The source defines it for program code; the dance card is an unplugged model of it.
+- A dance written as cards is an ordered set of steps, so the order of the pair must be kept.[^2]
 
 ## 📝 Changelog
 
+- **v1.1** — Replace the Code.org reference with a primary computing glossary and add checked-science sources.
 - **v1.0** — Introduce *Dance loop cards* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Primary computing glossary, Teach Computing (National Centre for Computing Education). <https://teachcomputing.org/primary-computing-glossary>. "A command that repeatedly runs a defined section of code a predefined number of times." Fetched 2026-12-15.
+
+[^2]: Primary computing glossary, Teach Computing (National Centre for Computing Education). <https://teachcomputing.org/primary-computing-glossary>. "A precise set of ordered steps that can be followed by a human and implemented on a computer to achieve a task." Fetched 2026-12-15.

@@ -1,5 +1,5 @@
 title: Length of a winding trail
-question: 🔮 Predict – Are two trails with the same start and finish equally long?
+question: 🔮 Predict – Are two trails equally long?
 materials:
   - item: 📄 1 sheet of paper
   - item: 🧵 30 cm of thin string
@@ -9,18 +9,18 @@ tools:
   - item: 📏 Ruler
     detail: 30 cm
 steps:
-  - Draw 2 points 12 cm apart. Join them with a straight line and 2 trails as shown. Keep the trails within the string length.
+  - Draw 2 points 12 cm apart. Join them by a straight line and 2 trails as shown, none longer than the string.
   - Lay the string along the line. Pinch at the end, straighten without stretching and measure from zero.
   - Measure both trails the same way. Follow each bend’s centre with the string.
-  - ✅ Write the lengths in cm. Each centimetre on paper equals 10 m on the ground. Convert and compare.
+  - ✅ Round each to whole cm. 1 cm on paper is 10 m on the ground, so add a zero. Which trail is longer?
 rows: [Route, Plan (cm), Ground (m)]
 variants: [Straight, Trail 1, Trail 2]
-reason: The string follows each bend. Straighten it to read the length on a ruler.
+reason: The string follows each bend. Straighten it to read the length on a ruler. Every bend makes a trail longer, because it leaves the straight way.
 help: Work at a table. Help hold the string in the bends and convert the lengths.
 challenges:
   - Trace the trail with the most bends.
-  - How many metres longer is it than the straight line?
-  - Measure a trail from its other end. Did you get the same length?
+  - How much longer is it, in metres?
+  - Measure from the other end. Same length?
 how: 🛠️ Draw and measure the trails
 why: 💡 Understand the bends
 test: 🧪 Compare distances

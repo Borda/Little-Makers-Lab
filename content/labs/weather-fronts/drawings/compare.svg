@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 132">
-<path d="M18 94l318-77v77z" fill="#a5d7e8" stroke="#2b729b" stroke-width="3"/>
-<path d="M97 94v-19m80 19v-38m79 38v-58" fill="none" stroke="#276989" stroke-width="3" stroke-dasharray="5 4"/>
-<path d="M97 75l-9-5 0 3-13 3 1 4 13-3 0 3zM177 55l-9-5 0 3-13 3 1 4 13-3 0 3zM256 36l-9-5 0 3-13 3 1 4 13-3 0 3z" fill="#cf6a37" stroke="#974323" stroke-width="1.5"/>
-<text x="97" y="124" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25" fill="#19324a">4</text><text x="177" y="124" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25" fill="#19324a">8</text><text x="256" y="124" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25" fill="#19324a">12</text><text x="331" y="124" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25" fill="#19324a">cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 162" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 130L298 10V130Z" fill="#8fb6e6" stroke="#2f5f9e" stroke-width="3"/>
+<path d="M88 130V100M158 130V70M228 130V40" fill="none" stroke="#2f5f9e" stroke-width="3" stroke-dasharray="5 4"/>
+<path d="M18 130L298 70V130Z" fill="#a5d7e8" stroke="#2b729b" stroke-width="3"/>
+<path d="M88 130V115M158 130V100M228 130V85" fill="none" stroke="#276989" stroke-width="3" stroke-dasharray="5 4"/>
+<path d="M88 100l-9-5 0 3-13 3 1 4 13-3 0 3zM158 70l-9-5 0 3-13 3 1 4 13-3 0 3zM228 40l-9-5 0 3-13 3 1 4 13-3 0 3z" fill="#cf6a37" stroke="#974323" stroke-width="1.5"/>
+<path d="M88 115l-9-5 0 3-13 3 1 4 13-3 0 3zM158 100l-9-5 0 3-13 3 1 4 13-3 0 3zM228 85l-9-5 0 3-13 3 1 4 13-3 0 3z" fill="#cf6a37" stroke="#974323" stroke-width="1.5"/>
+<path d="M314 130V10M308 10H320M308 70H320M308 130H320" fill="none" stroke="#19324a" stroke-width="2.5"/>
+<text x="326" y="106" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" fill="#19324a">4</text>
+<text x="326" y="36" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" fill="#19324a">8</text>
+<text x="88" y="158" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25" fill="#19324a">4</text>
+<text x="158" y="158" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25" fill="#19324a">8</text>
+<text x="228" y="158" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25" fill="#19324a">12</text>
+<text x="298" y="158" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25" fill="#19324a">cm</text>
 </svg>

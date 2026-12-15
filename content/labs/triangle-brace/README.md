@@ -26,7 +26,24 @@ This is a geometry check. Tape adhesion, crease stiffness, hand pressure and the
 - [Structures, Unit 1 and Technology Study File 7](https://assets.ctfassets.net/pc40tpn1u6ef/file-24076/476c98b646e962301a643b89ecdf00b2/21141-16Structures.pdf#page=6) explains how reversing the push changes a diagonal from tension to compression and why opposing ties help. The flexible tape here works as a tie.
 - [Nottinghamshire County Council, Perlethorpe Safety Codes of Practice](https://www.nottinghamshire.gov.uk/media/1494905/perlethorpe-codes-of-practice.pdf#page=28) specifies rounded scissor ends. An adult supervises cutting in this activity.
 
+## 🔬 Checked science
+
+- A shape with four or more straight sides can be bent out of shape by changing its corner angles, but a triangle cannot change shape because its third side holds the other two in place.[^1]
+- A square or rectangle frame tends to collapse sideways when its corner joints can move, and a diagonal member across it turns the frame into two triangles.[^2]
+- A diagonal acts as a tie (pulled) for a push in one direction and as a strut (squeezed) for a push in the other direction. This is a simplified model for the card: the paper tape can only pull, so on the squeezed side it wrinkles instead of pushing back, which is the card's own reading of the source.[^3]
+- Scaffold frames are braced with diagonal braces.[^4]
+- Shelves also have slanted braces: unable to verify, so the card now names only scaffolding.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and a scaffolding example behind the diagonal brace explanation.
 - **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Triangular braces* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Spaghetti towers, Royal Institution. <https://www.rigb.org/sites/default/files/attachments/spaghettitowers_infosheet_0_1.pdf>. "Triangles cannot change shape like this because the corners are not like hinges; the third side holds the other two in place." Fetched 2026-12-15.
+
+[^2]: Structures Post 16, The Engineering Council (Technology Enhancement Programme). <https://assets.ctfassets.net/pc40tpn1u6ef/file-24076/476c98b646e962301a643b89ecdf00b2/21141-16Structures.pdf>. "Both squares and rectangles have a tendency to collapse sideways when compressed, particularly if the corner joints are free to move." Fetched 2026-12-15.
+
+[^3]: Structures Post 16, The Engineering Council (Technology Enhancement Programme). <https://assets.ctfassets.net/pc40tpn1u6ef/file-24076/476c98b646e962301a643b89ecdf00b2/21141-16Structures.pdf>. "By placing just one member in the position shown it is possible for it to act as a strut or a tie depending upon the direction of collapse." Fetched 2026-12-15.
+
+[^4]: 29 CFR 1926.452, additional requirements for specific types of scaffolds, Occupational Safety and Health Administration. <https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.452>. "Frames and panels shall be braced by cross, horizontal, or diagonal braces" Fetched 2026-12-15.

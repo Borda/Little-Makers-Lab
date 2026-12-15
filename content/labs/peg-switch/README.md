@@ -21,8 +21,22 @@ The [Blender assembly](scripts/peg_switch.py) uses the [representative sizes](di
 - [PLAN primary science assessment](https://www.milllane.org.uk/wp-content/uploads/2023/01/PLAN-Examples-of-Work-Y4-Electricity-FV.pdf#page=12) shows homemade switches with wooden pegs and two metal contacts.
 - [Energizer battery care](https://oem.energizer.com/english/dos-donts/) covers battery condition, correct polarity and the risk of heating from a short circuit.
 
+## 🔬 Checked science
+
+- A lamp lights only when there is a complete path for the current from + to −.[^1]
+- A switch controls a circuit by closing or opening that path, as in a light switch.[^2]
+- Joining the poles directly makes heat, so the card says never to join them and to stop if anything heats up.[^3] The source describes a short circuit in mains wiring.
+- Aluminium foil carries the current: unable to verify. The card relies on it but states it only through the path “+ through foil and bulb to −”. No source was opened for it.
+
 ## 📝 Changelog
 
+- **v2.0** — Add an unclip-lead test as a new Improve idea and checked-science sources.
 - **v1.1** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Clothes peg switch* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Electrical Current, University Physics Volume 2, OpenStax (Rice University). <https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current>. "In order for the lamp to light, there must be a complete path for current flow." Fetched 2026-12-15.
+
+[^2]: Electrical Current, University Physics Volume 2, OpenStax (Rice University). <https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current>. "The switch is there to control the circuit." Fetched 2026-12-15.
+
+[^3]: Household Wiring and Electrical Safety, University Physics Volume 2, OpenStax (Rice University). <https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety>. "thermal energy can quickly raise the temperature of surrounding materials, melting the insulation and perhaps causing a fire" Fetched 2026-12-15.

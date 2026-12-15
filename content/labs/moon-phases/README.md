@@ -18,6 +18,19 @@ The Blender fit check measured the angle at the ball between the observer and th
 
 The nearby lamp gives diverging rays, so the middle view need not show exactly half a disc. This model checks placement only. The contrast, stand stability, print legibility and usability for a child still need a family trial.
 
+## 🔬 Checked science
+
+- The Sun always lights half of the Moon.[^1]
+- The phases come from how much of that lit half we see as the Moon orbits Earth.[^2]
+- Do not look into an LED light at close range.[^3] The source states this for LED flashlights. For household LED lamps it advises a distance of at least 20 cm, so the card aims the lamp across the table and away from eyes.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on lit halves and LED lamp distance.
 - **v1.0** — Introduce *Phases of the Moon* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Moon Phases, NASA Science. <https://science.nasa.gov/moon/moon-phases/>. "The Sun always illuminates half of the Moon while the other half remains dark…" Fetched 2026-12-15.
+
+[^2]: Moon Phases, NASA Science. <https://science.nasa.gov/moon/moon-phases/>. "how much we are able to see of that illuminated half changes as the Moon travels through its orbit…" Fetched 2026-12-15.
+
+[^3]: Light, lighting and screens, Swiss Federal Office of Public Health. <https://www.bag.admin.ch/en/light-lighting-and-screens>. "You should never look directly into the light beam of an LED flashlight when it's close to you." Fetched 2026-12-15.

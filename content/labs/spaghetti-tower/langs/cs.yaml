@@ -1,28 +1,29 @@
 title: Věž ze špaget
-question: 🔮 Odhadni – Jak vysoko dosáhne věž, když roztáhneš nožky dál od sebe?
+question: 🔮 Odhadni – Kolik mincí unese věž, když roztáhneš nožky dál od sebe?
 materials:
-  - item: 🍝 3 suché špagety po 25 cm
+  - item: 🍝 12 suchých špaget po 25 cm
   - item: 🟤 Plastelína pro děti
     detail: 4 kuličky, Ø 2 cm
 tools:
   - item: 📏 Pravítko 30 cm
     alternative: skládací metr
   - item: ✏️ Tužka
+  - item: 🧢 Víčko a ⚪ 20 mincí 1 Kč
 steps:
   - 📏 Doma na stole dej tři kuličky do trojúhelníku. Středy vždy 10 cm od sebe.
-  - 🧑 Dospělý ti přidrží špagety. Do středu každé kuličky zasuň jednu. Horní konce spoj uprostřed čtvrté kuličky.
-  - Zapiš tip. Pusťte věž a počítej do pěti. Stojí? Měř svisle od stolu až po vršek.
-  - 📝 Zapiš výšku, při pádu křížek. Vše zopakuj se stejnými díly pro 20 a 30 cm.
-rows: [Rozestup, Tip (cm), Výška (cm)]
+  - 🧑 Dospělý ti přidrží špagety. Do středu každé kuličky zasuň jednu. Horní konce spoj ve čtvrté kuličce.
+  - Zapiš tip. Přitlač na kuličku víčko. Dávej mince, dokud věž nespadne, nebo jich není 20.
+  - 📝 Zapiš mince při pádu, bez pádu 20+. Pro 20 a 30 cm zopakuj se 3 novými špagetami.
+rows: [Rozestup, Tip (mince), Mince při pádu]
 variants: [10 cm, 20 cm, 30 cm]
-reason: Rozkroč se. Klesla ti hlava? I nožky věže jsou pořád stejně dlouhé. Když se víc nakloní, vršek klesne.
-help: Přidržte špagety dál od očí. Nelámejte je. Při prasknutí zastavte a ukliďte úlomky. Nic nejezte.
+reason: Mince tlačí na tři špagety. Čím šikměji stojí, tím víc je ohýbají a tlačí nožky do stran. Stejně se v rozkroku podlamují nohy.
+help: Špagety držte dál od očí, při pádu stranou. Nelámejte je, úlomky ukliďte. Špagety a mince nejezte.
 challenges:
   - Ukaž na obrázku, kde jsou nožky nejdál od sebe.
-  - O kolik se liší výška nejvyšší a nejnižší stojící věže?
-  - Tipni si výšku při rozestupu 15 cm. Ověř ji a vysvětli svůj tip.
+  - O kolik mincí unesla nejpevnější věž víc než nejslabší?
+  - Tipni si počet mincí při rozestupu 15 cm. Ověř ho a vysvětli svůj tip.
 how: 🛠️ Postav věž
-why: 💡 Pochop výšku věže
+why: 💡 Pochop, co věž unese
 test: 🧪 Vyzkoušej tři rozestupy
 improve: 🚀 Vylepši věž
 gap: Rozestup nožek
@@ -42,5 +43,5 @@ construction:
     ]
   - [
       "Spoj volné konce",
-      "🧑 S dospělým zasuň tři volné konce do čtvrté kuličky. Konce schovej uvnitř těsně vedle sebe. Ověř, že všechny nožky zůstaly na svých místech.",
+      "🧑 S dospělým zasuň tři volné konce do čtvrté kuličky. Konce schovej uvnitř těsně vedle sebe. Přitlač na ni víčko otvorem nahoru. Ověř, že všechny nožky zůstaly na svých místech.",
     ]

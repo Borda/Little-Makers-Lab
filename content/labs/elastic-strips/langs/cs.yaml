@@ -1,5 +1,5 @@
 title: Pružnost pásků
-question: 🔮 Odhadni – Kde budou čárky po povolení zase 10 cm od sebe?
+question: 🔮 Odhadni – O kolik milimetrů dál než 10 cm zůstanou čárky po povolení?
 materials:
   - item: 🧵 3 různé pružné látky
     detail: ze starých triček nebo legín, z každé pásek 14 × 2 cm
@@ -10,12 +10,12 @@ tools:
     alternative: stopky
 steps:
   - 🧑 Popros dospělého o nastříhání pásků. Polož je doma na stůl a označ je A, B, C.
-  - 📏 Bez tahu vyznač 2 cm od obou konců. Dělí čárky 10 cm? Zapiš tipy.
+  - 📏 Bez tahu vyznač 2 cm od obou konců. Dělí čárky 10 cm? Zapiš tipy v mm navíc.
   - Levou čárku drž u nuly. Pravou zlehka posuň na 11 cm a drž 5 s. Jde to ztuha? Přestaň.
-  - Pomalu povol tah. ⏳ Za 10 s změř a zapiš rozestup bez tahu. Stejně zkus další pásky.
-rows: [Pásek, Tip (cm), Po 10 s (cm)]
+  - Pomalu povol. ⏳ Za 10 s přilož levou čárku k nule. Zapiš, o kolik malých dílků je pravá za 10 cm. Stejně zkus další pásky.
+rows: [Pásek, Tip (mm navíc), Po 10 s (mm navíc)]
 variants: [A, B, C]
-reason: Pružná látka se po povolení tahu stáhne jako lem ponožky. Který rozestup je nejblíž 10 cm?
+reason: Tah protáhne očka pleteniny. Pružné nitky v látce je pak stáhnou zpátky jako lem ponožky. Bez nich se očka vrátí jen zčásti a čárky zůstanou dál od sebe.
 help: Pružnou látku stříhejte napříč oděvem mimo švy. Pásky držte za konce. Napnuté je nepouštějte.
 challenges:
   - Ukaž, která čárka se při tahu posouvá.

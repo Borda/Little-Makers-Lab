@@ -19,7 +19,20 @@ Estimated extra cost is CZK 0 with paper scraps or squared paper, a borrowed rul
 
 [CS Unplugged’s picture-compression activity](https://www.csunplugged.org/en/topics/image-representation/squeezing-pictures-into-less-space/) uses alternating white and black run lengths. This card uses three original 6 × 3 patterns, a fixed white-first convention and a partner comparison to show how the number of colour changes affects the count.
 
+## 🔬 Checked science
+
+- Run-length encoding works because images tend to have clusters of the same colour, so one number can stand for a whole stretch.[^1] The source applies it to black and white images; photographs need other methods.
+- Frequent colour changes make the code longer, so an alternating image gains nothing from run-length encoding.[^2] That is why the checkerboard needs more numbers than squares.
+- Starting every row with white, even at 0, still lets a row begin with a black square.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and a solo-play option for the friend challenge.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Picture code by rows* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Squeezing pictures into less space, CS Unplugged (University of Canterbury). <https://www.csunplugged.org/en/topics/image-representation/squeezing-pictures-into-less-space/>. "run-length encoding works because images tend to have a pattern of clusters (runs) of black or white pixels." Fetched 2026-12-15.
+
+[^2]: Squeezing pictures into less space, CS Unplugged (University of Canterbury). <https://www.csunplugged.org/en/topics/image-representation/squeezing-pictures-into-less-space/>. "You could guide them towards images that have alternating black and white pixels." Fetched 2026-12-15.
+
+[^3]: Squeezing pictures into less space, CS Unplugged (University of Canterbury). <https://www.csunplugged.org/en/topics/image-representation/squeezing-pictures-into-less-space/>. "the assumption that each code line begins with white pixels does not prevent the first pixel from being black." Fetched 2026-12-15.

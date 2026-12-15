@@ -16,11 +16,11 @@ steps:
   - ✅ Record cross, edge or star. Try rows 2 and 3 from the circle. Change only the second arrow.
 rows: [Row, My guess, End]
 variants: ["1", "2", "3"]
-reason: Once you find the first faulty command, try changing that one. Fixing commands is called debugging.
+reason: The robot stops at the command that would send it onto the cross. So you know which card to swap and can leave the rest. Fixing commands is called debugging.
 help: Help copy the marks into the right squares. If the map shifts, put it back and start again.
 challenges:
   - Point to the square the robot must avoid.
-  - Act as the robot. Which command stops you? Show a friend.
+  - Count the turns on your fixed path. Does another path to the star have fewer?
   - Move the cross. Propose a fix and test it.
 how: 🛠️ Make a map and commands
 why: 💡 Understand debugging

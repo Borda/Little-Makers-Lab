@@ -22,7 +22,26 @@ Allow 20 minutes for ages 8–12. The estimated extra cost is CZK 0 with loaned 
 
 `make model compass-north` checked the 8.00 cm closed bar at starts 90°, 0° and 180°. It measured the 15.00 cm thread, at least 5.28 cm clearance to the stand through a full turn and 5.78 cm below the case to the direction card in all three starting poses. The model tests fit. Magnetic settling, build stability, printed readability and a child's trial remain open.
 
+## 🔬 Checked science
+
+- A freely suspended magnet turns so that one pole points toward the north.[^1]
+- Earth acts like a very large bar magnet.[^2] The pole near the geographic North Pole is a magnetic south pole; the card calls the end that points north the N end, as classroom magnets do.
+- A compass follows the local horizontal direction of the magnetic field, not a single point.[^3] Nearby steel, other magnets and electronics can bend the local field, which is why the trial keeps them away.
+- A compass shows the way in a forest, once its reading is corrected for the angle between true north and the field.[^4] The card simplifies this to the N end pointing towards magnetic north; magnetic and geographic north differ by the declination at each place.
+- Swallowed magnets need immediate medical care.[^5]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, tape the paper down and explain the forest compass.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Magnetic north* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: College Physics 2e, 22.1 Magnets, OpenStax. <https://openstax.org/books/college-physics-2e/pages/22-1-magnets>. "If freely suspended, one pole will point toward the north." Fetched 2026-12-15.
+
+[^2]: College Physics 2e, 22.1 Magnets, OpenStax. <https://openstax.org/books/college-physics-2e/pages/22-1-magnets>. "Earth acts like a very large bar magnet with its south-seeking pole near the geographic North Pole." Fetched 2026-12-15.
+
+[^3]: Geomagnetism Frequently Asked Questions, NOAA National Centers for Environmental Information. <https://www.ncei.noaa.gov/products/geomagnetism-frequently-asked-questions>. "The compass points in the directions of the horizontal component of the magnetic field where the compass is located" Fetched 2026-12-15.
+
+[^4]: Geomagnetism Frequently Asked Questions, NOAA National Centers for Environmental Information. <https://www.ncei.noaa.gov/products/geomagnetism-frequently-asked-questions>. "Knowing the magnetic declination (the angle between true north and the horizontal trace of the magnetic field) for your location" Fetched 2026-12-15.
+
+[^5]: Magnets, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/magnets.html>. "Seek immediate medical attention if someone swallows, or is suspected of swallowing, one or more magnets." Fetched 2026-12-15.

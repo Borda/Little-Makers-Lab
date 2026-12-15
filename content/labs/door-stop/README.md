@@ -8,6 +8,13 @@ The [scene](scripts/door_stop.py) measures a 12 × 7 cm leaf with a single verti
 
 The render shows the 8 cm setup. The Blender scene checks first corner contact, vertical overlap and the free-edge gap. Card stiffness, tape hinge slop, installation, actual figure passage, print quality and child-led use need a physical trial.
 
+## 🔬 Checked science
+
+- The free-edge gap follows from the sides of a right triangle (door length, offset and the cube corner), which is what the radii and gaps in the model use.[^1] The model treats the door as a rigid leaf with a perfect hinge, so real card and tape hinges give slightly different gaps.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources behind the trigonometry claim.
 - **v1.0** — Introduce *Adjustable doorstop* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Right Triangle Trigonometry (section 7.2), Algebra and Trigonometry 2e, OpenStax. <https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-2-right-triangle-trigonometry>. "The opposite side is the side across from the angle" Fetched 2026-12-15.

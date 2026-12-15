@@ -25,6 +25,21 @@ The middle support measured 5 × 10 × 4 cm. Its top touches the underside of th
 
 The extension borrows the idea of measuring how far a structure deflects under a load. The bridge's block serves as the measuring point. [Deformation under load](https://engineeringstatics.org/Chapter_08-internal-forces.html)
 
+## 🔬 Checked science
+
+- A flat strip of paper sags between two supports, and folding the paper into a shape makes a stronger bridge.[^1]
+- A folded edge that stands tall makes the sheet bend less. The source confirms that folding strengthens a paper bridge but does not state the depth rule behind it, so the card's cause chain (a taller edge bends less) stays a simplified model.[^2]
+- Engineers judge a structure by how far it bends (its deformation), which is why the extension measures the bend in millimetres.[^3]
+- A middle support carries part of the load straight down to the table: unable to verify.
+- Metal shelves have folded edges for the same reason: unable to verify.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, reword the folded-edge steps and clarify the adult measuring.
 - **v1.0** — Introduce *A one-sheet bridge* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Building Bridges, The Franklin Institute. <https://www.fi.edu/node/3223>. "When it’s just a flat strip, your paper isn’t very strong, and it sags between the two blocks." Fetched 2026-12-15.
+
+[^2]: Building Bridges, The Franklin Institute. <https://www.fi.edu/node/3223>. "Test how folding your paper into different structures can make a stronger bridge." Fetched 2026-12-15.
+
+[^3]: Statics: Internal Forces, Engineering Statics: Open and Interactive (D. W. Baker and W. Haynes). <https://engineeringstatics.org/Chapter_08-internal-forces.html>. "The controlling design parameter for most engineering systems is deformation." Fetched 2026-12-15.

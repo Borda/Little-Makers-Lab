@@ -25,9 +25,22 @@ Reusing two scraps of paper and borrowing a pencil, millimetre ruler and childre
 ## 📚 Sources
 
 - [Illustrative Mathematics, Scale drawings, lesson summary](https://cms-assets.illustrativemathematics.org/ho1948xmw5yvm6t4zemihcwp5ke9#page=4) explains the common factor for all lengths in a floor plan. The desk matches the [geometry lesson](../../chapters/geometry/langs/en.yaml). The room, bed and three placements are original design choices.
-- [Gloucestershire Health and Care NHS, Scissor Skills](https://www.ghc.nhs.uk/our-teams-and-services/children-and-young-people/physical-health/childrens-occupational-therapy/) recommends supervision, suitable scissors and a good sitting position.
+- [Leicestershire Partnership NHS Trust, Let me cut with scissors](https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2) recommends supervision and a good sitting position.
+
+## 🔬 Checked science
+
+- On a scale drawing every length is enlarged or reduced by the same factor, so at 1:50 a 200 cm bed becomes 4 cm and one 2 mm square stands for 10 cm.[^1] The source also says a drawing may leave out details, which is why the plan ignores doors, bed height and walking room.
+- A child with scissors needs an adult watching all the time.[^2]
+- Sitting well at a table helps a child control the scissors.[^3]
 
 ## 📝 Changelog
 
+- **v1.1** — Replace the scissor source and add checked scale and scissor sources.
 - **v1.0** — Reuse shared 3D helpers for length checks and bounding-box measurements after modifiers.
 - **v1.0** — Introduce *A bedroom plan* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Lesson 4 Summary, Scale Drawings, Illustrative Mathematics. <https://cms-assets.illustrativemathematics.org/ho1948xmw5yvm6t4zemihcwp5ke9#page=4>. "Lengths on the drawing are enlarged or reduced by the same scale factor." Fetched 2026-12-15.
+
+[^2]: Let me cut with scissors, Leicestershire Partnership NHS Trust. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2>. "Children with scissors should be supervised at all times." Fetched 2026-12-15.
+
+[^3]: Let me cut with scissors, Leicestershire Partnership NHS Trust. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=3>. "Sitting well at a table and propping elbows onto the table can help with controlling scissors." Fetched 2026-12-15.

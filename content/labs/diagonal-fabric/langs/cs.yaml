@@ -4,23 +4,24 @@ materials:
   - item: 🧵 Čtverec tkaniny 10 × 10 cm
     alternative: stará utěrka
 tools:
-  - item: 📏 Pravítko
-  - item: 🖊️ Fix
+  - item: ✂️ Nůžky pro dospělého
+  - item: ✏️ Tužka a 3 papíry
+  - item: 🟨 Lepicí páska
 steps:
-  - 🧑 Na stole si prohlédni nitě. Míří stejně jako hrany čtverce?
-  - Podle obrázku udělej 3 páry teček. Každou tečku dej 3 cm od středu.
-  - Tipni délky. Chyť protější okraje v ose prvního páru. Lehce táhni. 🧑 Popros o odečet.
-  - ✅ Zapiš mezeru mezi tečkami v mm. Látku uvolni. Táhni stejně lehce napříč a pak šikmo za rohy.
-rows: [Tah, Tip (mm), Délka (mm)]
+  - 🧑 Dospělý vystřihne čtverec podél nití. Míří nitě stejně jako hrany?
+  - Polož čtverec na papír a obkresli ho. Připrav 3 papíry.
+  - Tipni tvary. Přilep páskou střed hrany. Za protější střed lehce táhni podél nití. Druhou rukou obkresli látku.
+  - ✅ Totéž napříč. Pak šikmo – přilep roh a táhni za protější. Zapiš, jestli je obrys čtverec, nebo kosočtverec.
+rows: [Tah, Tip (tvar), Obrys]
 variants: [Podél, Napříč, Šikmo]
-reason: Při šikmém tahu se nitě vůči sobě pootočí. Mřížka se zešikmí a látka se může protáhnout.
-help: Vystřihněte čtverec podél nití a při tahu odečtěte délku. Začne se látka párat? Zastavte.
+reason: Podél nití táhneš přímo za nitě a ty se skoro nenatáhnou, obrys zůstane čtverec. Šikmý tah čtverečky mřížky zešikmí a čtverec se protáhne v kosočtverec. Proto se šátek natáhne podél úhlopříčky.
+help: Vystřihněte čtverec podél nití. Začne se látka párat? Zastavte.
 challenges:
   - Ukaž, kde nitě mění směr.
-  - O kolik mm se nejvíc vzdálily tečky?
-  - Zkus druhou úhlopříčku. Naměříš stejně?
-how: 🛠️ Vyznač směry tahu
+  - Kterým směrem je obrys delší než čtverec?
+  - Zkus druhou úhlopříčku. Je obrys stejný?
+how: 🛠️ Obkresli a táhni
 why: 💡 Pozoruj nitě
-test: 🧪 Porovnej délky
+test: 🧪 Porovnej obrysy
 improve: 🚀 Zkus další směr
-gap: Mezera bez tahu
+gap: Strana čtverce

@@ -16,6 +16,21 @@ Reyssat and Mahadevan measured how unequal swelling in the tissues bends pine sc
 
 The model shows the two cones and the saucer lifted at observation time. Scale angles illustrate possible states. `make model damp-pinecone` checked attachment for 40 scales per cone. The dry and wet meshes reached 2.89 cm and 3.07 cm from their bowl centres and stood 3.27 cm and 2.07 cm tall respectively. Both cones and the 3.65 cm radius saucer fit inside a bowl with a 3.82 cm inner floor radius. The 4.15 cm waterline covers both modelled poses beneath the 4.60 cm rim. Closure time, physical performance, child testing and print proofing with the family remain pending.
 
+## 🔬 Checked science
+
+- A pine cone closes when wet and opens when dry.[^1]
+- The scale has an active outer layer that responds to humidity and an inner layer that responds less, so it bends like a bimetallic strip.[^2] "Soaks up water" and "swells" on the card are the simplified wording of that humidity response.
+- Fallen dry cones close in damp air and open again when dried, and the experiment can be repeated.[^3] Cones still on the tree are closed, so the old card line about cones on trees closing before rain was removed.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, wool tie-on setup and new walkthrough and scale drawings.
 - **v1.0** — Introduce *Wet and dry pine cones* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Hygromorphs: from pine cones to biomimetic bilayers, Reyssat and Mahadevan, Harvard University, J R Soc Interface 2009;6:951-957, hosted by PubMed Central. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2838359/>. "Using the pine cone as an example that opens when dried and closes when wet" Fetched 2026-12-15.
+
+[^2]: Hygromorphs: from pine cones to biomimetic bilayers, Reyssat and Mahadevan, Harvard University, J R Soc Interface 2009;6:951-957, hosted by PubMed Central. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2838359/>. "shrinking when dried, while the inner passive layer does not respond as strongly. Consequently, the tissue behaves like a thermally actuated bimetallic strip" Fetched 2026-12-15.
+
+[^3]: Hygromorphs: from pine cones to biomimetic bilayers, Reyssat and Mahadevan, Harvard University, J R Soc Interface 2009;6:951-957, hosted by PubMed Central. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2838359/>. "But when dead fallen dry cones are moved into a humid environment, they close and open again when dried" Fetched 2026-12-15.
+
+[^4]: Hygromorphs: from pine cones to biomimetic bilayers, Reyssat and Mahadevan, Harvard University, J R Soc Interface 2009;6:951-957, hosted by PubMed Central. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2838359/>. "While tree-bound cones are closed, fallen cones are invariably open." Fetched 2026-12-15.

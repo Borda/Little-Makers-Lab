@@ -12,6 +12,19 @@ Use an indoor table or counter next to a white wall. A matte white card on a sta
 
 The studio stages two lenses 20 cm from the wall and compares two single spots and their overlap. `make model mixing-lights` confirmed contact on 1.5 cm rests and both spots inside the screen, with a nominal 2 cm of overlap along the line between their centres. The diffuse red spot in the render illustrates one trial. The actual overlap hue, print and family trials remain pending.
 
+## 🔬 Checked science
+
+- Red and green light mixed together look yellow to our eyes.[^1] The card says "can look yellow" and the hue depends on the filters and relative brightness; the source describes a museum exhibit with controlled red and green light, not torch filters.
+- Overlapping spotlights add their light, so the overlap is the sum of both beams.[^2]
+- Bright LED light can harm the retina above a certain intensity and time, so the card says to aim at the wall and stop at glare.[^3] The source gives no limit for a low-power torch; the card's "low-power, diffuse" wording is a design choice.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on additive colour mixing and blue light.
 - **v1.0** — Introduce *Mixing coloured light* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Disagreeing About Color, Exploratorium. <https://www.exploratorium.edu/exhibits/disagreeing-about-color>. "Red and green light mixed together appear yellow to our eyes." Fetched 2026-12-15.
+
+[^2]: Additive Color Mixing, HyperPhysics, Georgia State University. <http://hyperphysics.phy-astr.gsu.edu/hbase/vision/addcol.html>. "Additive color mixing is the kind of mixing you get if you overlap spotlights in a dark room" Fetched 2026-12-15.
+
+[^3]: Light, lighting and screens, Federal Office of Public Health FOPH (Switzerland). <https://www.bag.admin.ch/en/light-lighting-and-screens>. "Since blue light poses a risk to the retina of the eye above a certain intensity and irradiation time" Fetched 2026-12-15.

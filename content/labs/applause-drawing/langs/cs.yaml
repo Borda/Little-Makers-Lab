@@ -5,6 +5,8 @@ materials:
 tools:
   - item: 📏 Pravítko
   - item: ✏️ Tužka
+  - item: 🧰 Telefon s nahráváním zvuku
+    detail: volitelně, půjčený
 steps:
   - U stolu si prohlédni A, B a C. Tipni si, které tlesknutí bylo nejsilnější.
   - 📏 Změř u každého největší výkyv od středové čáry nahoru nebo dolů.
@@ -12,7 +14,7 @@ steps:
   - 🧑 Vlastní graf? Tleskni 3× různě silně s pauzami z jednoho místa. Telefon nech ležet.
 rows: [Tlesknutí, Můj tip, Pořadí]
 variants: [A, B, C]
-reason: U podobných tlesknutí větší výkyv obvykle patří silnějšímu zvuku.
+reason: Silnější tlesknutí rozkmitá vzduch víc a mikrofon zachytí větší výkyv. U podobných tlesknutí proto silnější poznáš podle většího výkyvu.
 help: V tichu spusťte volitelný záznam s grafem. Tleskejte jemně a dál od uší. Pokud zvuk ruší, přestaňte.
 challenges:
   - Ukaž tiché mezery mezi tlesknutími.

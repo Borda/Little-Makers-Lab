@@ -20,6 +20,25 @@ The [model](scripts/apple_browning.py) shows the instant before spreading the ju
 - The American Chemical Society explains the role of oxygen and acidity in [A is for Apple](https://www.acs.org/education/whatischemistry/adventures-in-chemistry/science-abc/apples-with-appeal.html). Its [Slowing Apple Browning](https://www.acs.org/education/celebrating-chemistry-editions/2021-ncw/slowing-apple-browning.html) compares treatments against an untreated slice. This card uses a single divided slice and an adult-only cut. Three drops and the observation schedule are design choices. Comparing lemon juice with a dry surface cannot isolate the effect of acidity alone.
 - The FDA covers [washing hands and rinsing fruit](https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables) and [clean kitchen equipment](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
+## 🔬 Checked science
+
+- A cut apple browns because oxygen from the air reaches the cut flesh.[^1] The source names an enzyme and phenols behind the colour; the card says only that substances in the apple join with oxygen.
+- The acid in lemon juice can slow the browning.[^2] The source says an acid can stop the enzymes working properly, so the card says "can slow".
+- Water with sugar, as in jam, keeps air away from the enzymes and prevents browning.[^3] A coat of juice may also act as a barrier to air, so the lemon-against-dry comparison cannot show that acidity alone is the cause.
+- Wash hands with soap and warm water for 20 seconds before and after preparing fresh produce.[^4]
+- Rinse produce under plain running water, rubbing gently.[^5]
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the browning cause, add checked-science sources and reword the colour-check step.
 - **v1.0** — Introduce *Apple browning* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Fruit and vegetables: enzymic browning, Institute of Food Science and Technology. <https://www.ifst.org/lovefoodlovescience/resources/fruit-and-vegetables-enzymic-browning>. "Oxygen in the air can cause sliced fruit to brown, a process called enzymic browning (an oxidation reaction)." Fetched 2026-12-15.
+
+[^2]: Fruit and vegetables: enzymic browning, Institute of Food Science and Technology. <https://www.ifst.org/lovefoodlovescience/resources/fruit-and-vegetables-enzymic-browning>. "Lemon juice contains an acid which can stop enzymes working properly as enzymes often work best at a certain pH." Fetched 2026-12-15.
+
+[^3]: Fruit and vegetables: enzymic browning, Institute of Food Science and Technology. <https://www.ifst.org/lovefoodlovescience/resources/fruit-and-vegetables-enzymic-browning>. "Water and sugar, in jam for example, stops oxygen in the air getting to the enzymes and prevents the browning." Fetched 2026-12-15.
+
+[^4]: 7 Tips for Cleaning Fruits, Vegetables, U.S. Food and Drug Administration. <https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables>. "Wash your hands for 20 seconds with warm water and soap before and after preparing fresh produce" Fetched 2026-12-15.
+
+[^5]: 7 Tips for Cleaning Fruits, Vegetables, U.S. Food and Drug Administration. <https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables>. "Gently rub produce while holding under plain running water" Fetched 2026-12-15.

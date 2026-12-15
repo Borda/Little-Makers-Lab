@@ -16,7 +16,7 @@ steps:
   - ✅ U každé nakládky zapiš tip i počet doručených. Vrať všechny a zkus 3–2–1 a 1–3–2.
 rows: [Od dveří, Můj tip, Doručeno]
 variants: [1–2–3, 3–2–1, 1–3–2]
-reason: Který balík patří ke dveřím? Ten, který vyndáš na první zastávce.
+reason: Který balík patří ke dveřím? Ten, který vyndáš na první zastávce. Balík vzadu projde jen tehdy, když před ním nic nestojí. Stejně nakládá kurýr.
 help: Vystřihněte čelo, zakryjte ostré hrany a ukliďte nůžky. Při zaseknutí netlačte silou.
 challenges:
   - Ukaž cestu balíku ven.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+  <title>Earth and Mars tokens on one hour pair with a line through both to the star line</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 10H293V210H10Z" fill="#EFF6F9" stroke="#AAC1CC" stroke-width="3"/>
+    <ellipse cx="151.5" cy="148.1" rx="57.2" ry="57.2" fill="none" stroke="#BC3B25" stroke-width="2.5"/>
+    <ellipse cx="151.5" cy="148.1" rx="47.6" ry="47.6" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+    <path d="M24 20.8L279 20.8" fill="none" stroke="#697C89" stroke-width="3"/>
+    <path d="M40 11.8l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2Z" fill="#FAC151" stroke="none"/>
+    <path d="M90 11.8l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2Z" fill="#FAC151" stroke="none"/>
+    <path d="M140 11.8l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2Z" fill="#FAC151" stroke="none"/>
+    <path d="M190 11.8l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2Z" fill="#FAC151" stroke="none"/>
+    <path d="M240 11.8l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2Z" fill="#FAC151" stroke="none"/>
+    <path d="M110.2 171.9L86.4 20.8" fill="none" stroke="#066E69" stroke-width="4"/>
+    <ellipse cx="86.4" cy="20.8" rx="5" ry="5" fill="#066E69" stroke="none" stroke-width="0"/>
+    <ellipse cx="110.2" cy="171.9" rx="9" ry="9" fill="#1C62A4" stroke="#153449" stroke-width="3"/>
+    <ellipse cx="102" cy="119.5" rx="9" ry="9" fill="#E88D7B" stroke="#BC3B25" stroke-width="3"/>
+    <ellipse cx="151.5" cy="148.1" rx="5" ry="5" fill="#FAC151" stroke="#153449" stroke-width="2"/>
+    <path d="M299 10L299 14.8" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M293 10L305 10" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M293 14.8L305 14.8" fill="none" stroke="#153449" stroke-width="3"/>
+    <text x="352" y="40" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22" fill="#153449">0,5 cm</text>
+  </g>
+</svg>

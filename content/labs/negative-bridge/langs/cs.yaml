@@ -6,16 +6,16 @@ materials:
   - item: 📄 1 papírek na ukazatel
     detail: 2 × 1 cm
 tools:
-  - item: 📏 1 pravítko
-  - item: ✏️ 1 tužka
+  - item: 📏 Pravítko a tužka
+  - item: ✂️ Nůžky se zaoblenou špičkou
 steps:
   - U stolu narýsuj stupnici po 1 cm. Nad 0 piš +1 až +5, pod 0 piš −1 až −5.
-  - Nakresli na papírek šipku a přilož ji k rysce +3 °C.
+  - 🧑 ✂️ Vystřihni papírek 2 × 1 cm. Nakresli na něj šipku a přilož ji k rysce +3 °C.
   - U každého poklesu tipni výsledek. Posouvej šipku dolů a počítej mezery mezi ryskami.
   - ✅ Zapiš teplotu i s případným minusem a porovnej ji s tipem. Vrať šipku na +3 °C.
 rows: [Pokles (°C), Tip (°C), Výsledek (°C)]
 variants: ["2", "3", "5"]
-reason: Pod nulou píšeme minus. Jedna mezera dolů z 0 °C vede na −1 °C.
+reason: Pod nulou je mráz. Každá mezera dolů je o stupeň chladněji, proto píšeme minus.
 help: Pomozte se znaménky. Posunula se značka? Začněte znovu u +3 °C.
 challenges:
   - Polož prst na nulu. Ukaž, kudy je větší zima.

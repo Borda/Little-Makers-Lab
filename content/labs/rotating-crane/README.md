@@ -22,7 +22,17 @@ Reuse packaging for the tower, arm, folded cab and landing box. Borrow scissors 
 
 The load radius is the horizontal distance from the pivot to the hoist line. A fixed-length arm keeps that radius while it turns. The end moves around a circle, which is why the middle landing position can line up with the cord. Lowering the cube changes its height. The adult-held tower has no variable-reach boom or load rating. [OSHA load radius definition](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.180)
 
+## 🔬 Checked science
+
+- A crane moves loads sideways by rotating about a vertical axis.[^1]
+- The radius of a load is measured from the axis of rotation, so a fixed-length arm keeps the cube at the same distance from the pivot as it swings.[^2] The standard defines the radius to the centre of the hoist line. Real cranes change the radius by raising the boom or moving the trolley, and a loaded line swings. The card has a rigid arm and a short line.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources, move the hit marks to 8 and 12 cm from the wall and clarify setup.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rotating crane* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 29 CFR 1910.180 Crawler locomotive and truck cranes, eCFR, US Government. <https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-29?part=1910&section=1910.180>. "Swing means the rotation of the superstructure for movement of loads in a horizontal direction about the axis of rotation." Fetched 2026-12-15.
+
+[^2]: 29 CFR 1910.180 Crawler locomotive and truck cranes, eCFR, US Government. <https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-29?part=1910&section=1910.180>. "Radius of the load is the horizontal distance from a projection of the axis of rotation" Fetched 2026-12-15.

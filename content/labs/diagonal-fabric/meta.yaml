@@ -1,3 +1,4 @@
+version: v2.0
 model: diagonal-fabric
 views:
   preview: { position: [4, -11, 24], target: [0, 0, 0], scale: 22, size: [1440, 880] }
@@ -8,5 +9,5 @@ difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 6 cm
+caption: 10 cm
 comparison: drawings/directions.svg

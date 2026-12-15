@@ -12,11 +12,11 @@ steps:
   - 🧑 Ask an adult to snip the long edges 2 cm deep every 3 cm. Fold the tabs up.
   - 🟨 Move the stacks until the middle touches the floor smoothly. Tape the ends to the stacks.
   - 📏 Measure the bed vertically from the floor. Mark starts at 3, 5 and 7 cm and the far side every 1 cm.
-  - ✅ Predict the height. Release the same ball from each mark without pushing. Record the last mark it reaches on its first climb (0 if none).
+  - ✅ For each start, predict the height. Set the ball’s bottom on the mark and let go. Watch the right-hand marks from the side. Record the highest mark (0 if none).
 rows: [Start (cm), Guess (cm), Climb (cm)]
 variants: ["3", "5", "7"]
-reason: The ball speeds up downhill and slows uphill. Friction converts some energy into heat.
-help: Snip the card. Clear the floor and secure the stacks. If the ball rolls out sideways, stop and straighten the track.
+reason: Downhill, height turns into speed. Uphill, speed turns back into height, but friction turns some energy into heat. So the ball never climbs as high as it started.
+help: Snip the card. Clear the floor, secure the stacks. Ball rolls sideways? Stop and straighten the track.
 challenges:
   - Point to where the ball speeds up.
   - Compare the release and climb heights.

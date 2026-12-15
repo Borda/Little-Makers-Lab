@@ -8,7 +8,18 @@ Change the airflow over one damp cotton square. Compare the visible wet widths a
 - Wind can remove water vapour from near a wet surface, so evaporation can proceed faster. This family adaptation uses wet spot width as an indirect measure. Smaller width means a smaller visible patch. It gives no measurement of water mass. A trial may find the same width in both samples if too little water has evaporated or if both have already dried. [U.S. Geological Survey evaporation study](https://pubs.usgs.gov/pp/0272c/report.pdf).
 - Estimated material cost CZK 10–40 with reused cotton. Use room-temperature water and washable saucers. An adult can help dispense equal drops. Stop and dry spills, and fan gently enough to keep the cloth flat. Physical testing and child trials are pending.
 
+## 🔬 Checked science
+
+- Moving air replaces the more humid air next to a wet surface with drier air.[^1] USGS states this for leaves, and the card uses it for a wet cloth.
+- The rate of evaporation grows with the speed of the air at the water surface.[^2] That 1960 review also mentions a study that found no effect below about 10.8 miles per hour, so a gentle fan may show a small difference, which is why the card compares widths over several minutes.
+- Washing dries faster in wind: unable to verify. No allowed source was found for the clothes example. It is listed for the family.
+
 ## 📝 Changelog
 
+- **v1.2** — Lengthen the fanning time to 5 min, reword steps, reason and challenges, and add sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Drying in the wind* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Evapotranspiration and the Water Cycle, U.S. Geological Survey. <https://www.usgs.gov/special-topics/water-science-school/science/evapotranspiration-and-water-cycle>. "Wind will move the air around, with the result that the more saturated air close to the leaf is replaced by drier air." Fetched 2026-12-15.
+
+[^2]: Review of Literature on Evaporation Suppression (Professional Paper 272-C), G. B. Magin and L. E. Randall, U.S. Geological Survey. <https://pubs.usgs.gov/pp/0272c/report.pdf>. "the rate of evaporation of water is proportional to the velocity of the air current at the water surface." Fetched 2026-12-15.

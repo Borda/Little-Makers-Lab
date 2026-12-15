@@ -14,12 +14,32 @@ Blade shape and margin are common features in identification. The key adapts thi
 
 The model depicts needle-shaped rosemary, toothed spearmint and one smooth-edged form of basil. Real leaves differ with cultivar and growing conditions. [Rosemary](https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/), [spearmint](https://plants.ces.ncsu.edu/plants/mentha-spicata/) and [basil](https://plants.ces.ncsu.edu/plants/ocimum-basilicum/)
 
-Use kitchen herbs of known origin and observe without tasting. [NSW Poisons Information Centre](https://www.poisonsinfo.nsw.gov.au/poisonous-plants)
+Use kitchen herbs of known origin and observe without tasting. [NHS on poisoning](https://www.nhs.uk/conditions/poisoning/)
 
 ## 📐 Geometry
 
 The [model](scripts/leaf_key.py) uses the [illustrative dimensions](dimensions.yaml) to lay out the three reference samples. Leaf shape and card fit describe the scene. The model check measured rosemary at 2.4 × 0.28 cm, spearmint at 4.5 × 1.8 cm and basil at 5.1 × 3.2 cm. Minimum margins on the reference cards were 2.05, 1.00 and 0.70 cm. Each blade was 0.012 cm above its card at its lowest point.
 
+## 🔬 Checked science
+
+- Leaf edges are useful for telling some plants apart.[^1] The claim that a field guide names trees by splitting choices in the same way is unable to verify, so the card no longer states it.
+- Rosemary has needle-like leaves.[^2]
+- Spearmint leaves look wrinkled and have toothed edges.[^3] The source calls the toothing dentate and serrate, so the edge is a sawlike row of teeth.
+- Sweet basil has a smooth leaf edge and a glossy leaf.[^4] The card shows one smooth-edged form, and the source does not say that every cultivar looks alike.
+- Certain plants can cause poisoning, so the herbs are kitchen herbs of known origin and are not tasted.[^5]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and replace the mint challenge with a leaf-pair direction question.
 - **v1.0** — Introduce *Leaf identification key* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]:
+    3. Botany, NC State Extension. <https://content.ces.ncsu.edu/extension-gardener-handbook/3-botany>. "Leaf margins are especially useful in the identification of some plants" Fetched 2026-12-15.
+
+[^2]: Salvia rosmarinus (Rosemary), North Carolina Extension Gardener Plant Toolbox, NC State Extension. <https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/>. "Linear, needle-like, opposite leaves are green on the upper surface and white and tomentose on the undersides" Fetched 2026-12-15.
+
+[^3]: Mentha spicata (Spearmint), North Carolina Extension Gardener Plant Toolbox, NC State Extension. <https://plants.ces.ncsu.edu/plants/mentha-spicata/>. "it has a wrinkled appearance because of the indentations along its veins" Fetched 2026-12-15.
+
+[^4]: Ocimum basilicum (Basil), North Carolina Extension Gardener Plant Toolbox, NC State Extension. <https://plants.ces.ncsu.edu/plants/ocimum-basilicum/>. "Ovate in shape with smooth margins and slight bulging between the veins." Fetched 2026-12-15.
+
+[^5]: Poisoning, NHS. <https://www.nhs.uk/conditions/poisoning/>. "certain plants and mushrooms" Fetched 2026-12-15.

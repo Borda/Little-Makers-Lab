@@ -12,7 +12,18 @@ Pull three paper strips under the same hanging felt-tip pen while the board stay
 
 Run `make model homemade-seismograph` to check the marker reaches the paper and the guides clear the three modelled board positions. The guides open to 5.30 cm for 5 cm paper and the free string measures 3.55 cm. After the 10 cm pull, the strip still extends 2.10 cm behind the nib. At the maximum modelled shake offset of 1 cm, the nib centre stays 1.50 cm inside the paper edge. Suspension dynamics and printed traces still need physical testing.
 
+## 🔬 Checked science
+
+- In a seismograph the suspended mass stays at rest while the instrument moves.[^1] The source describes a spring and pivot, while the card hangs the pen on a string, so the pen stays only almost still.
+- The pen fixed to the mass records the motion between itself and the rest of the instrument, which gives the wavy line.[^2] The card's millimetres are not calibrated ground motion.
+- The card compares the pen to a bus pulling away and swaying you backwards: unable to verify. No allowed source was found for that comparison.
+
 ## 📝 Changelog
 
+- **v1.2** — Rename to Home seismograph, add checked-science sources, and add a sideways slide step.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Homemade seismograph* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Seismograph: Horizontal, Incorporated Research Institutions for Seismology (IRIS). <https://www.iris.edu/hq/inclass/animation/seismograph_horizontal>. "The suspended mass remains at rest as the spring and pivoting knife absorb most of the motion during an earthquake." Fetched 2026-12-15.
+
+[^2]: Seismograph: Horizontal, Incorporated Research Institutions for Seismology (IRIS). <https://www.iris.edu/hq/inclass/animation/seismograph_horizontal>. "records the relative motion between itself and the rest of the instrument, thus recording the ground motion." Fetched 2026-12-15.

@@ -16,6 +16,19 @@ The [U.S. Forest Service's pollination guide](https://www.fs.usda.gov/wildflower
 
 The illustrative paper strip measures 26 × 10.6 cm. All four drawn flower centres have the same size, with 6 cm between positions. The Blender model [reads the dimensions](dimensions.yaml). Running `make model flower-pollination` measured a 4.40 cm span and 1.52 cm centre for each flower, with 1.60 cm gaps. The 0.56 cm brush tip fits over the 1.00 cm paint source.
 
+## 🔬 Checked science
+
+- Pollination means moving pollen from the male anther of a flower to the female stigma.[^1]
+- Animals such as bees move pollen between flowers, as the brush does in the model.[^2] The card's "bee carries pollen" fits the source, which lists bees among many pollinators and does not say that each next flower gets less pollen.
+- A flower that gets pollen on its stigma can go on to make seeds and fruit.[^3] The source says this is only one possible outcome: a flower can also be only partly fertilised or fail to be pollinated.
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the pollen transfer reason, add a new-strip step and cite checked-science sources.
 - **v1.0** — Introduce *Flower pollen transfer* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: What is Pollination?, USDA Forest Service. <https://www.fs.usda.gov/wildflowers/pollinators/What_is_Pollination/>. "Pollination is the act of transferring pollen grains from the male anther of a flower to the female stigma." Fetched 2026-12-15.
+
+[^2]: The Simple Truth: We Can't Live Without Them, USDA Forest Service. <https://www.fs.usda.gov/wildflowers/pollinators/documents/simpletruthbrochure.pdf>. "Animals that assist plants in their reproduction as pollinators include species of bats, butterflies, moths, flies, birds, beetles, ants, and bees." Fetched 2026-12-15.
+
+[^3]: What is Pollination?, USDA Forest Service. <https://www.fs.usda.gov/wildflowers/pollinators/What_is_Pollination/>. "Successful fertilization of the flower and the growth of seeds and fruit" Fetched 2026-12-15.

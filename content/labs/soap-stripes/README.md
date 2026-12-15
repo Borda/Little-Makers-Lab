@@ -16,7 +16,17 @@ Estimated consumption CZK 5–20 using part of a bubble refill and reused card. 
 
 Three times use one geometrically identical setup. Colours on the model are illustrative. Film visibility under household lighting, lifetime, printing and child use await trials.
 
+## 🔬 Checked science
+
+- The draining solution leaves the film thinner, so the colour bands move as it thins.[^1] The page describes a wedge on a bubble; a flat wand film drains the same way but its bands are not exactly the bubble's.
+- Light reflects from the front and back faces of the film, and which colour is cancelled or strengthened depends on the thickness there.[^2] The page words it as one colour cancelled so the opposite colour is seen; the card says the other colour is strengthened, which is the same effect said from the other side.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources and reword the timing and reflection steps.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Stripes on a soap film* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Bubble Colors, Exploratorium. <https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html>. "As the bubble drains, the wedge of bubble solution gets thinner and thinner." Fetched 2026-12-15.
+
+[^2]: Bubble Colors, Exploratorium. <https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html>. "Given a certain thickness of the bubble wall, a certain wavelength will be cancelled and its complementary color will be seen." Fetched 2026-12-15.

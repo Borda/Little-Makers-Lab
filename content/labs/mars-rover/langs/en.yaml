@@ -16,7 +16,7 @@ steps:
   - ✅ Record the stopping mark. Restart at 0. Send STOP at 3 and 5 at the same pace.
 rows: [Send STOP at, Guess, Stop mark]
 variants: ["1", "3", "5"]
-reason: The rover can keep driving while a signal travels to Mars. Here you act out that time by waiting.
+reason: A signal takes several minutes to reach Mars, even at the speed of light. The rover keeps driving meanwhile, so you must send STOP early. A car also stops well past the spot where you press the brake.
 help: Keep time and count the moves after the command. If you lose your place, restart the trial.
 challenges:
   - Show when the lid went past the rock.

@@ -3,19 +3,19 @@ question: 🔮 Predict – Can your friend read a letter in flashes and gaps?
 materials:
   - item: 📄 White paper and 3 cards
 tools:
-  - item: 🔦 Low-powered torch
-    alternative: yellow card instead of light
+  - item: 🔦 Dim torch
+    alternative: yellow card
   - item: ✏️ Pencil and 🕒 clock with seconds
   - item: 📚 Book to support the torch
 steps:
-  - Write E, T, A on cards. Practise the codes shown. Shine 1 s for a dot, 3 s for a dash.
-  - 🧑 At the table, aim only at the paper. For A, pause 1 s between signals. No torch? Show a yellow card.
+  - "Write E, T, A on cards. Practise the codes shown. Short light: 1 s, count “one”. Long light: 3 s, count “one, two, three”."
+  - 🧑 An adult checks that the torch never points at eyes. Rest it on the book, aimed at the paper. For A, switch off for 1 s and count “one”. No torch? Show a yellow card.
   - Draw a card. Write its letter in secret and send its code. Put it back, shuffle and wait 3 s between codes.
   - ✅ Your friend notes each guess. Compare notes after three draws, then try again.
 rows: [Turn, Letter on card, Friend’s guess]
 variants: ["1", "2", "3"]
-reason: In Morse code, the lengths of flashes and gaps tell you the letter.
-help: Keep the room lit normally. Avoid eyes, lasers and flashing modes. Use the card if anyone feels uncomfortable or is sensitive to flashing.
+reason: A short light is a dot, a long one a dash. E is one dot, T one dash and A a dot, a gap and a dash. Your friend reads the letter from the light and gap lengths. Ships signal by light the same way.
+help: Keep the room lit. Avoid eyes, lasers and flashing modes. Use the card if flashing bothers anyone.
 challenges:
   - Show a dot and dash with your hand.
   - Which letters did your friend mix up?

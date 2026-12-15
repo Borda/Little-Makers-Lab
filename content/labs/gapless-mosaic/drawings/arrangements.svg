@@ -1,12 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="142" viewBox="0 0 480 142">
   <g stroke="#153449" stroke-width="1.7" stroke-linejoin="round">
     <rect x="14" y="12" width="120" height="60" fill="#fffaef"/>
-    <path d="M74 12v60" fill="none"/>
-    <path d="M14 12H74V72Z M74 12H134V72Z" fill="#f3aa49"/>
-    <path d="M14 15H71V70Z M74 15H131V70Z" fill="#57b6b0"/>
-    <rect x="180" y="12" width="120" height="60" fill="#57b6b0"/>
-    <path d="M180 12H240V72Z M240 12H300V72Z" fill="#f3aa49"/>
-    <path d="M240 12v60" fill="none"/>
+    <circle cx="44" cy="42" r="28.5" fill="#f3aa49"/>
+    <circle cx="104" cy="42" r="28.5" fill="#57b6b0"/>
+    <rect x="180" y="12" width="60" height="60" fill="#f3aa49"/>
+    <rect x="240" y="12" width="60" height="60" fill="#57b6b0"/>
     <rect x="346" y="12" width="120" height="60" fill="#57b6b0"/>
     <path d="M346 12H406V72Z M466 12V72H406Z" fill="#f3aa49"/>
     <path d="M406 12v60" fill="none"/>

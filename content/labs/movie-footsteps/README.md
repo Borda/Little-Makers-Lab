@@ -17,7 +17,26 @@ The [model](scripts/movie_footsteps.py) uses [centimetres](dimensions.yaml). Run
 - [Oregon Museum of Science and Industry, *Animationland* education guide, p. 60](https://omsi.edu/wp-content/uploads/2022/10/AL_Education-Guide.pdf#page=60) suggests squeezing cornstarch for snow and crinkling cellophane for leaves. This card uses small sealed bags, dry paper as a rustling comparison and an empty bag to hear the sound of the bag itself.
 - [NHS baby and toddler safety](https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/) advises keeping plastic bags out of reach of young children. An adult helps with filling, seals and cleanup.
 
+## 🔬 Checked science
+
+- Film and animation sound artists (Foley artists) make sound effects from everyday objects.[^1]
+- Footsteps are one of the standard Foley effects, added to make a film or animation sound more realistic.[^2] The source does not say where they are recorded, so the card does not either.
+- Squeezing a box of corn starch makes a crunch that stands in for snow.[^3] The card uses a small sealed bag of cornflour, which is the same material.
+- Crinkling cellophane stands in for leaves and footsteps on leaves.[^4] The card uses dry paper in place of cellophane, so "paper rustles like leaves" is the card's own substitute and the source does not mention paper.
+- Keep plastic bags away from young children: the card keeps the sealed bags with an adult and away from faces.[^5]
+
 ## 📝 Changelog
 
+- **v1.2** — Specify cornflour and paper bags for the sound fillings and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Film footsteps* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Animationland Education Guide, Oregon Museum of Science and Industry (OMSI), p. 57. <https://omsi.edu/wp-content/uploads/2022/10/AL_Education-Guide.pdf>. "All of these sounds are created by Foley artists using everyday objects" Fetched 2026-12-15.
+
+[^2]: Animationland Education Guide, Oregon Museum of Science and Industry (OMSI), p. 56. <https://omsi.edu/wp-content/uploads/2022/10/AL_Education-Guide.pdf>. "Foley effects are the sound effects used in animation such as footsteps, glass shattering, or wings flapping." Fetched 2026-12-15.
+
+[^3]: Animationland Education Guide, Oregon Museum of Science and Industry (OMSI), p. 60. <https://omsi.edu/wp-content/uploads/2022/10/AL_Education-Guide.pdf>. "Corn Starch Squeeze the box until you hear a crunching sound. Snow crunching" Fetched 2026-12-15.
+
+[^4]: Animationland Education Guide, Oregon Museum of Science and Industry (OMSI), p. 60. <https://omsi.edu/wp-content/uploads/2022/10/AL_Education-Guide.pdf>. "Gently crinkle cellophane with your hands so that it makes a light crackling sound. Leaves blowing in the wind, footsteps on leaves, crackling fire" Fetched 2026-12-15.
+
+[^5]: Baby and toddler safety, NHS. <https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/>. "Keep plastic bags, including nappy bags, out of reach and sight of young children." Fetched 2026-12-15.

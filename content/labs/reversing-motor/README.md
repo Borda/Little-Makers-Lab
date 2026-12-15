@@ -16,9 +16,23 @@ The [Blender assembly](scripts/reversing_motor.py) uses the [dimensions in centi
 
 - [SparkFun’s brushed-motor guide](https://learn.sparkfun.com/tutorials/motors-and-selecting-the-right-one/dc-brush-motors---the-classic) explains why reversing polarity at the contacts reverses a brushed DC motor.
 - [Pololu’s motor controller documentation](https://www.pololu.com/docs/0J44/4.1) describes the additional current drawn by an abrupt reversal. The classroom demonstration waits for the motor to stop before reversing.
-- [California Department of Education](https://www.cde.ca.gov/ci/pl/electricalsafety.asp) covers dry workspaces, supervised use and equipment inspection.
+
+## 🔬 Checked science
+
+- Switching the positive and negative connections of a permanent-magnet DC motor reverses the direction it turns.[^1][^2]
+- Which way the motor turns depends on how the power supply is connected to its brushes, which is why the swapped leads on card B give the opposite arrow.[^1]
+- A motor should slow down before its direction is reversed, which is why the adult waits for it to stop between changes.[^3] Simplified model: the source describes a reversal switch that gives time for gentle deceleration, not a battery kit.
+- The example on the card that a battery car reverses this way: unable to verify (no allowed source found); it is kept and listed for the family.
+- Safety limits (a guarded kit, a dry table, no outlets, stop for heat, damage or a jam) are design choices of this card, not science claims; the earlier safety page could not be opened (see report), so no source is cited for them.
 
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on reversing motors and a direction indicator to the kit.
 - **v1.0** — Reuse shared 3D helpers for printed circuit lines.
 - **v1.0** — Introduce *Reversing a motor* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 68.50 Permanent magnet DC motor, Lecture Demonstrations, Department of Physics, University of California Santa Barbara. <https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/68.50.html>. "you can reverse the direction of the motor by switching the positive and negative power supply connections." Fetched 2026-12-15.
+
+[^2]: Current direction and the light emitting diode (LED), Department of Physics and Astronomy, University of Kentucky. <https://www.pa.uky.edu/sciworks/em/preview/volt3.htm>. "when you reverse the current, it turns the other way" Fetched 2026-12-15.
+
+[^3]: Preventing Motor Damage Due to Rapid Reversal, NASA Technical Reports Server. <https://ntrs.nasa.gov/api/citations/19830000676>. "Reversal switch takes more time to operate, allows gentler deceleration before reversal." Fetched 2026-12-15.

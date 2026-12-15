@@ -23,6 +23,16 @@ The saved scene shows A at 2 cm. Foil thickness and shading aid visibility. The 
 
 Allow 25 minutes, about CZK 5–15 for foil, paper and water, and no new tools if a tray, block or box, ruler and dropper or spoon are available to share. These are estimates for household reuse. No purchases or timed trials have been recorded.
 
+## 🔬 Checked science
+
+- Roofing is laid so that the top layer laps over the bottom layer, which stops water from draining behind the lower layer. The source describes metal roofing, and the card uses foil tiles as a tabletop model of the same overlap.[^1]
+- Spilled water must be cleaned up at once and the floor left dry, because wet floors cause slips.[^2]
+
 ## 📝 Changelog
 
+- **v1.1** — Add a dry napkin for drops, reword the wet-paper steps and extend the overlap reason.
 - **v1.0** — Introduce *Tiled roof* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Metal Roofs, Building America Solution Center (U.S. Department of Energy, PNNL). <https://basc.pnnl.gov/resource-guides/metal-roofs>. "where the top layer of the panel or flashing laps over the bottom layer to prevent water from draining behind the bottom layer." Fetched 2026-12-15.
+
+[^2]: Slips and trips, Health and Safety Executive. <https://www.hse.gov.uk/cleaning/topics/slips.htm>. "Ensure spillages are cleaned up immediately and the floor is left dry." Fetched 2026-12-15.

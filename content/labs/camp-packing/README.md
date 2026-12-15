@@ -10,6 +10,13 @@ Run `make model camp-packing`. The three trays held two, three and four packs wi
 
 Use scrap card at a table. An adult cuts the pieces. Allow under CZK 10 in reused stationery and use an ordinary ruler, pencil and scissors. Dimensions are for the hand-drawn puzzle. The illustrations are not cutting templates. Real cutting tolerances, print and family trials remain open.
 
+## 🔬 Checked science
+
+- The area of a rectangle is its length times its width, so each 6 × 4 cm pack covers 24 cm², four packs cover 96 cm² and five would need 120 cm² in a 100 cm² square.[^1] The source gives only the formula; the three products and the fit of four packs are this lab's own arithmetic and geometry model, so they are not claims about the source.
+
 ## 📝 Changelog
 
+- **v1.1** — Add a checked-science source for the rectangle area formula.
 - **v1.0** — Introduce *Packing a lunch box* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 9.4 Use Properties of Rectangles, Triangles, and Trapezoids, Prealgebra 2e, OpenStax. <https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids>. "the area of a rectangle is A = L ⋅ W" Fetched 2026-12-15.

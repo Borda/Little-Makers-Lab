@@ -13,7 +13,7 @@ steps:
   - ✅ Dej 1 bod za rozdíl nejvýš 2 °C. Sečti body ze tří dnů zvlášť pro A, B a C.
 rows: [Předpověď, Tip bodů, Body z 3]
 variants: [A, B, C]
-reason: Předpověď porovnávej s měřením pro stejný den a místo. Která vyhrála?
+reason: Předpověď je tip na zítřek, měření ukáže, co se opravdu stalo. Porovnávej je pro stejný den a místo. Která vyhrála?
 help: U stolu pomozte s prvním rozdílem. Od většího čísla odečtěte menší.
 challenges:
   - Ukaž dvě stejná čísla v jednom sloupci.

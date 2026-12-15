@@ -12,6 +12,21 @@ Use water to grip and release a paper ball. Press the control plunger, then slid
 
 The model checks a 24.00 cm hose with 0.60 cm of overlap at each tip. With the 2.00 cm ball and a 3.00 cm starting gap, the pad reaches the ball after 1.00 cm of travel. That displaces about 1.77 ml with the model's 15 mm bore. The gap returns to 3.00 cm when the same water is moved back. The opening illustration tints the water blue to show its path. Seal grip, actual friction and operation by a child need a bench trial.
 
+## 🔬 Checked science
+
+- Pressure applied to an enclosed fluid is passed on to all of it, so pressing plunger A pushes water to plunger B.[^1]
+- A hydraulic system is modelled with an incompressible fluid.[^2] This is simplified: real liquids squash very slightly, and an excavator study includes a bulk-modulus term for the oil, so "cannot be squashed" is the textbook ideal.[^3]
+- Excavators move their joints with pumped hydraulic oil, so the digger example holds.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, reword the build steps and rename the return and guess labels.
 - **v1.0** — Introduce *Hydraulic arm* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "it is transmitted undiminished to all portions of the fluid and to the walls of its container." Fetched 2026-12-15.
+
+[^2]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "It consists of an incompressible fluid in a U-tube fitted with a movable piston on each side." Fetched 2026-12-15.
+
+[^3]: Optimal motion generation for hydraulic robots (PhD thesis proposal), Murali Krishna, Carnegie Mellon University Robotics Institute. <https://www.ri.cmu.edu/pub_files/pub2/krishna_murali_1998_1/krishna_murali_1998_1.pdf>. "β is the bulk modulus of the oil". Fetched 2026-12-15.
+
+[^4]: Optimal motion generation for hydraulic robots (PhD thesis proposal), Murali Krishna, Carnegie Mellon University Robotics Institute. <https://www.ri.cmu.edu/pub_files/pub2/krishna_murali_1998_1/krishna_murali_1998_1.pdf>. "The hydraulic pumps take low-pressure hydraulic oil and output it at high pressure which is then used to drive the hydraulic actuators." Fetched 2026-12-15.

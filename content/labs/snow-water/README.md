@@ -8,6 +8,19 @@ The Blender fit check measured 3.00 cm from the inner floor to the mark for each
 
 Meltwater depth is the snow water equivalent for an actual snow sample. Crushed ice makes the comparison possible without snow, and neither its packing nor its density should be used to calculate the water content of outdoor snow. [USDA Natural Resources Conservation Service, snow depth and water equivalent](https://www.nrcs.usda.gov/sites/default/files/2022-11/Field%20Office%20Technical%20Guide%20Supplement%20-%20Climate%20Data.pdf#page=10)
 
+## 🔬 Checked science
+
+- Snow is a mix of ice and air, so melted snow gives less water than the snow is deep.[^1] The card says air fills the gaps between grains.
+- Snow can pack more densely, for example when wind breaks the crystals into smaller fragments.[^2] The source describes natural snow. Crushed ice in a cup is a model of it, and its packing is not a measure of outdoor snow.
+- The meltwater depth is the snow water equivalent, the water content if all the snow melted.[^3] That more tightly packed ice gives more water at the same depth follows from this definition and from the denser packing in the previous bullet: the source does not state it for crushed ice.
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the mark-and-measure steps and rewrite the packing reason with sources.
 - **v1.0** — Introduce *Water in snow* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Snow water equivalent, National Snow and Ice Data Center (University of Colorado Boulder). <https://nsidc.org/learn/cryosphere-glossary/snow-water-equivalent>. "snow contains a mix of water (ice and liquid) and air". Fetched 2026-12-15.
+
+[^2]: Science of snow, National Snow and Ice Data Center. <https://nsidc.org/learn/parts-cryosphere/snow/science-snow>. "the snow crystals are broken into smaller fragments that can become more densely packed." Fetched 2026-12-15.
+
+[^3]: Snow water equivalent, National Snow and Ice Data Center. <https://nsidc.org/learn/cryosphere-glossary/snow-water-equivalent>. "the water content obtained if all snowpack at a location melted instantly." Fetched 2026-12-15.

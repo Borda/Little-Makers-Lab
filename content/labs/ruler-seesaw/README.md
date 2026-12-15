@@ -31,6 +31,22 @@ The [University of Michigan equilibrium exercise](https://structures1.tcaup.umic
 
 The table gives ideal model positions. A pencil has a flat contact surface, so several nearby positions may work. Differences in block mass and placement can also affect the readings. The static scene checks fit only. Motion, physical results, print handling and independent use by a child remain unverified.
 
+## 🔬 Checked science
+
+- A block placed farther from the pivot turns the ruler harder, because the turning effect grows with the distance from the pivot.[^1]
+- The ruler stays level when the turning effects on both sides cancel, so one block balances two at about twice the distance.[^2] The “twice as far” value is the ideal case. The ruler’s own weight and the flat contact with the pencil shift it a little, as the card admits.
+- A door pushed close to its hinges is hard to open, so the handle sits far from them.[^3]
+- Small blocks and parts are a choking hazard for children under three.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add a tape line marking the pivot, a third tape strip and checked-science sources.
 - **v1.0** — Introduce *Ruler seesaw* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 9.2 The Second Condition for Equilibrium, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium>. "Also, the magnitude of the torque is greater when the lever arm is longer." Fetched 2026-12-15.
+
+[^2]: 9.2 The Second Condition for Equilibrium, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium>. "Now, the second condition necessary to achieve equilibrium is that the net external torque on a system must be zero." Fetched 2026-12-15.
+
+[^3]: 9.2 The Second Condition for Equilibrium, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium>. "If you apply your force too close to the hinges, the door will open slowly, if at all." Fetched 2026-12-15.
+
+[^4]: Small Parts for Toys and Children’s Products, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Small-Parts-For-Toys-And-Childrens-Products>. "that present a choking, aspiration, or ingestion hazard because of small parts are banned hazardous substances" Fetched 2026-12-15.

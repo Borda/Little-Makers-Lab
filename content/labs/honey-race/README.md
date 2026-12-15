@@ -14,6 +14,16 @@ Work over a dry tray on a level indoor table. An adult should prepare only lukew
 
 The [model](scripts/honey_race.py) checks the illustrated [22 × 16 cm plate](dimensions.yaml), support and start line. The plate contacts the tray at 0 cm and the book at 4 cm. The measured 3 cm start inset and 5 cm lane spacing are example placements. All trials use the same positions and plate angle. The static scene and illustrative paths predict no travel distance. Family comparison, physical print proof and child testing remain pending.
 
+## 🔬 Checked science
+
+- Warmer liquids flow more easily than cold ones, because their molecules have more energy and escape each other's pull more readily.[^1] The card's "tiny particles slide past each other" is a simplified picture of that.
+- Honey in particular gets thinner as it warms.[^2] The study measured seven honeys from 5 °C to 40 °C, so the lukewarm bath sits inside that range; the card compares trail lengths, not true viscosity.
+
 ## 📝 Changelog
 
+- **v2.0** — Replace the lower-support challenge with a ketchup-against-honey race at room temperature.
 - **v1.0** — Introduce *Honey race* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 14.2: Surface Tension and Viscosity, Chemistry LibreTexts (College of the Canyons). <https://chem.libretexts.org/Courses/College_of_the_Canyons/Chem_151:_Preparatory_General_Chemistry_OER/14:_Liquids_Solids_and_Intermolecular_Forces/14.02:_Surface_Tension_and_Viscosity>. "The viscosity of a liquid always decreases as temperature increases. As the molecules acquire more energy, they can escape from their mutual attraction more readily." Fetched 2026-12-15.
+
+[^2]: Rheology of Indian Honey: Effect of Temperature and Gamma Radiation, International Journal of Food Science (via PubMed Central, NIH). <https://pmc.ncbi.nlm.nih.gov/articles/PMC4745488/>. "The viscosity of honey generally decreases with the increase in the temperature." Fetched 2026-12-15.

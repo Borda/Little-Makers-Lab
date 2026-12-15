@@ -16,7 +16,7 @@ steps:
   - ✅ Record your guess and deliveries for each load. Put them all back and try 3–2–1 and 1–3–2.
 rows: [From door, My guess, Delivered]
 variants: [1–2–3, 3–2–1, 1–3–2]
-reason: Which parcel goes by the door? The one you need at the first stop.
+reason: Which parcel goes by the door? The one you need at the first stop. A parcel at the back can leave only when nothing stands in front of it. A courier loads a van the same way.
 help: Cut the end off, cover sharp edges and put away the scissors. If a parcel jams, stop pushing.
 challenges:
   - Point to the way out.

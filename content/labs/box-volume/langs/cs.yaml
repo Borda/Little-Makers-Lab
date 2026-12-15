@@ -2,8 +2,8 @@ title: Objem krabičky v kostkách
 question: 🔮 Odhadni – Kolik kostek se vejde do 3 stejných vrstev?
 materials:
   - item: 📦 1 krabice bez víka
-    detail: na 3 vrstvy
-    alternative: krabice od bot
+    detail: vnitřek 8 × 8 × 12 cm
+    alternative: krabička od čaje
   - item: 🧱 12 stejných krychlí
     detail: hrana asi 4 cm
     alternative: stejné krychlové krabičky
@@ -11,13 +11,13 @@ tools:
   - item: 📏 Pravítko
   - item: ✏️ Tužka
 steps:
-  - Do rohu krabice dej 2 řady po 2 kostkách. Sraz je k sobě.
+  - Na dno krabice dej 2 řady po 2 kostkách. Sraz je k sobě.
   - Spočítej první vrstvu. Podle ní tipni celkový počet pro 1, 2 a 3 vrstvy.
   - Přidávej stejné vrstvy. ✅ Po každé zapiš celkový počet kostek a porovnej ho s tipem.
   - 📏 Změř výšku 3 vrstev. Vyplní kostky celou krabici, nebo jen její část?
 rows: [Vrstvy, Tip (kostky), Výsledek (kostky)]
 variants: ["1", "2", "3"]
-reason: Počet kostek v jedné vrstvě vynásob počtem vrstev. Získáš objem v kostkách.
+reason: Každá vrstva leží na stejném dně, má proto stejně kostek. Tři vrstvy jich mají třikrát tolik.
 help: U stolu nabídněte lehké kostky. Když se vrstvy viklají, rozeberte je a srovnejte základnu.
 challenges:
   - Ukaž první vrstvu, potom třetí.

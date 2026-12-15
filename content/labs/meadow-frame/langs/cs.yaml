@@ -2,19 +2,19 @@ title: Louka v rámečku
 question: 🔮 Odhadni – Najdeš víc druhů rostlin na trávníku, nebo pod stromem?
 materials:
   - item: 🧶 Asi 210 cm provázku
-  - item: 📄 1 list papíru
+  - item: 📄 1 list papíru a 🪵 4 klacíky
 tools:
-  - item: 📏 Metr
-  - item: ✏️ Tužka
+  - item: 📏 Metr a ✏️ tužka
+  - item: 🖊️ Fix a ⏳ minutka
 steps:
-  - Svaž provázek do smyčky. Uprav uzel, aby strany čtverce měly 50 cm.
-  - 🧑 Připrav si 3 dvojice míst na trávníku a pod stromem. Doma porovnej stejně velké výřezy z obrázků rostlin.
-  - Na každém místě hledej uvnitř čtverce 2 min. Rozlišuj rostliny podle listů a květů.
-  - ✅ Stejný druh počítej jen jednou v každém čtverci. Zapiš počty a seber provázek.
+  - Z provázku a 4 klacíků udělej čtverec 50 cm podle obrázků.
+  - 🧑 S dospělým vyber 3 dvojice míst, vždy jedno na trávníku a jedno pod stromem.
+  - ⏳ Na každém místě hledej 2 min uvnitř čtverce. Rozlišuj rostliny podle listů a květů.
+  - ✅ Stejný druh počítej jen jednou v každém čtverci. Zapiš počty a vše sbal.
 rows: [Dvojice, Trávník, Pod stromem]
 variants: ["1", "2", "3"]
-reason: Ve větším čtverci se může objevit víc druhů. Proto porovnej stejně velké čtverce.
-help: Ověřte pravidla a počasí. V bouřce zůstaňte doma. Rostliny nechte růst a neochutnávejte je.
+reason: Rostliny rostou tam, kde mají světlo. Pod stromem je stín, na trávníku slunce. Stejné čtverce srovnají počty spravedlivě.
+help: Ověřte pravidla a počasí. V bouřce zůstaňte doma s obrázky rostlin. Rostliny neochutnávejte.
 challenges:
   - Nakresli dva odlišné listy.
   - Vyhrálo stejné místo ve všech dvojicích?
@@ -24,3 +24,11 @@ why: 💡 Pochop stejnou plochu
 test: 🧪 Porovnej počty druhů
 improve: 🚀 Vylepši průzkum
 gap: Strana čtverce
+construction:
+  - ["Svaž smyčku", "Svaž konce provázku 210 cm pevným uzlem. Konce za uzlem nech krátké."]
+  - [
+      "Vyznač rohy",
+      "Od uzlu odměř po provázku 50, 100 a 150 cm. Na každé místo udělej fixou značku. Uzel je čtvrtý roh.",
+    ]
+  - ["Napni čtverec", "Do trávy zapíchni 4 klacíky. Provázek napni kolem nich, u každého je značka nebo uzel."]
+  - ["Zkontroluj strany", "Metrem změř všechny 4 strany. Každá má 50 cm."]

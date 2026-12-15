@@ -12,6 +12,21 @@ The [model](scripts/rain_shadow.py) gives the mountain two 14.85 cm faces and an
 
 Moist air pushed over a mountain can cool enough for clouds and precipitation to form. Descending air on the far side warms, and prevailing winds can leave that side drier. The token model presets the uphill rain and has no rule for other causes of precipitation. [NOAA, Windward and Leeward](https://oceanservice.noaa.gov/facts/windward-leeward.html)
 
+## 🔬 Checked science
+
+- Damp air that is pushed up a mountain forms clouds and rain.[^1] The rising air cools, and its water vapour condenses.[^2]
+- On the far side the air warms and dries out, so that side is drier.[^3] NOAA does not say the air sinks there. The card's word "sinks" is the Met Office's "descending air", which reduces cloud formation.[^4]
+- The three-counter-per-stop rule is a token model, not a rainfall measurement, and other causes of rain are left out.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, rewrite the flat-route step and explain why the leeward side stays dry.
 - **v1.0** — Introduce *Rain behind a mountain* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: What do leeward and windward mean?, NOAA National Ocean Service. <https://oceanservice.noaa.gov/facts/windward-leeward.html>. "Once the damp air makes landfall on an island, it ascends hills and mountains to form condensation, clouds, and precipitation." Fetched 2026-12-15.
+
+[^2]: High and low pressure, Met Office. <https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure>. "The rising air cools, causing water vapour to condense into clouds and precipitation." Fetched 2026-12-15.
+
+[^3]: What do leeward and windward mean?, NOAA National Ocean Service. <https://oceanservice.noaa.gov/facts/windward-leeward.html>. "Thus, an island’s windward side is wetter and more verdant than its drier leeward side." Fetched 2026-12-15.
+
+[^4]: High and low pressure, Met Office. <https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure>. "The descending air reduces cloud formation, resulting in settled weather." Fetched 2026-12-15.

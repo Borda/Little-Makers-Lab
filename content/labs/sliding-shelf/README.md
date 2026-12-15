@@ -16,7 +16,14 @@ The [model](scripts/sliding_shelf.py) uses the [nominal cardboard dimensions](di
 
 Reuse packaging card and a rigid box. Allow an estimated CZK 10–30 for cloth tape from household supplies and borrow scissors and a ruler. Work at a level indoor table. An adult holds the parts during taping and helps read the ruler. Keep fingers clear of the folding joints and keep the deck empty. Stop if tape peels or the box moves.
 
+## 🔬 Checked science
+
+- In a parallelogram four-bar linkage the shelf back, which is the coupler, keeps its orientation while the arms swing, so it stays upright.[^1] The source describes an ideal linkage with rigid bars and exact hinges. A taped cardboard version only approximates it, so a small tilt is possible.
+
 ## 📝 Changelog
 
+- **v1.2** — Rewrite the measuring step with drawn lines, and add checked-science sources on the linkage.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Swing-out shelf* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Examples of Mechanisms, section 1.1.3 Parallelogram mechanism, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html>. "In a parallelogram four-bar linkage, the orientation of the coupler does not change during the motion." Fetched 2026-12-15.

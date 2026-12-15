@@ -8,6 +8,19 @@ Use a table indoors. An adult handles the compass point as needed and makes the 
 
 The model measured a 14.00 cm outer diameter, a 6.20 cm hole around the 6.00 cm ball and 1.52 cm of table clearance in the display pose. The same ring projected apparent heights of 14.00 cm face-on, 9.94 cm at 45° and 0.06 cm edge-on. Reproduce with `make model saturn-rings`. The printed diagram shows the ring before and after the turn. Tape is modelled as folded tabs. A physical trial should check that the tabs hold during tilt and that the card stays flat.
 
+## 🔬 Checked science
+
+- Seen edge-on, Saturn’s rings almost vanish because they are very thin.[^1] The card’s ring is a thick paper disc; the real rings are far thinner compared with their width.
+- As the viewing angle changes, the rings tilt, narrow and collapse to a thin line.[^2]
+- The rings are made of billions of chunks of ice and rock, not a solid sheet.[^3] The paper ring is a single solid piece that stands for the overall plane of the rings.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and clarify the edge-on reason.
 - **v1.0** — Introduce *Saturn’s rings* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Saturn’s Rings Edge-On, NASA Science. <https://science.nasa.gov/resource/saturns-rings-edge-on/>. "When viewed edge-on, the rings are so dim they almost disappear because they are very thin -- probably less than a mile thick." Fetched 2026-12-15.
+
+[^2]: The Great Crossing, NASA Science. <https://science.nasa.gov/resource/the-great-crossing/>. "the rings appear to tilt downward and collapse to a thin plane." Fetched 2026-12-15.
+
+[^3]: Saturn: Facts, NASA Science. <https://science.nasa.gov/saturn/facts/>. "They are made of billions of small chunks of ice and rock coated with other materials such as dust." Fetched 2026-12-15.

@@ -1,20 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="132" viewBox="0 0 480 132">
-  <g fill="#fffdf3" stroke="#96aabd" stroke-width="2">
-    <rect x="4" y="23" width="144" height="103" rx="9"/>
-    <rect x="168" y="23" width="144" height="103" rx="9"/>
-    <rect x="332" y="23" width="144" height="103" rx="9"/>
+  <rect x="4" y="4" width="472" height="124" rx="6" fill="#fffef8" stroke="#153449" stroke-width="4"/>
+  <path d="M4 45H476M4 87H476M240 5V127" fill="none" stroke="#bfced7" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#153449">
+    <text x="28" y="35" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28">A</text>
+    <text x="28" y="76" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28">B</text>
+    <text x="28" y="118" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28">C</text>
   </g>
-  <g fill="#314765">
-    <text x="76" y="44" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="31">A</text>
-    <text x="240" y="44" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="31">B</text>
-    <text x="404" y="44" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="31">C</text>
-  </g>
-  <g fill="none" stroke-width="7">
-    <circle cx="42" cy="84" r="20" stroke="#1b7189"/>
-    <circle cx="206" cy="84" r="20" stroke="#1b7189"/>
-    <circle cx="273" cy="84" r="20" stroke="#ac4a17"/>
-    <circle cx="370" cy="84" r="20" stroke="#1b7189"/>
-    <path d="M415 64h40v40h-40z" stroke="#ac4a17"/>
-    <path d="M97 84h23" stroke="#77899b"/>
+  <g fill="none" stroke-width="6">
+    <circle cx="110" cy="25" r="13" stroke="#066e69"/>
+    <circle cx="110" cy="66" r="13" stroke="#066e69"/>
+    <circle cx="110" cy="108" r="13" stroke="#066e69"/>
+    <circle cx="350" cy="66" r="13" stroke="#ac4a17"/>
+    <path d="M338 96h24v24h-24z" stroke="#ac4a17" stroke-linejoin="round"/>
   </g>
 </svg>

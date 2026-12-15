@@ -20,6 +20,22 @@ The [scene](scripts/dissolving_sugar.py) shows the dry portions before timing. T
 - [Journal of Chemical Education](https://doi.org/10.1021/acs.jchemed.4c00089) relates the surface exposed to water to the rate of dissolving. Here an adult presses a wrapped cube with a spoon and the child uses room-temperature water.
 - [American Chemical Society safety tips](https://www.acs.org/education/celebrating-chemistry-editions/2023-ncw/science-safety-tips.html) inform the adult role, no tasting and cleanup. Follow the [family water guidance](../../guide/langs/en.md) for supervision and spills.
 
+## 🔬 Checked science
+
+- Granulated sugar dissolves faster than a sugar cube, because it exposes more surface to the water, so a crushed cube may do the same.[^1] The source compares granulated sugar with a cube, not a crushed cube, so the card says "may".
+- Dissolving happens at the surface of the sugar, where the water touches it.[^2]
+- Small pieces have more surface for their volume than one big piece.[^3] The source shows this with an antacid tablet; the same property applies to sugar.
+- Stirring makes sugar dissolve faster, which is why the card fixes one stirring pace for both cups.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and explain why granulated sugar dissolves faster than a cube.
 - **v1.0** — Introduce *Dissolving sugar* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 3.2: Solubility, Chemistry LibreTexts (Brevard College). <https://chem.libretexts.org/Courses/Brevard_College/CHE_104%3A_Principles_of_Chemistry_II/03%3A_Solutions_and_Colloids/3.02%3A_Solubility>. "The packet of granulated sugar exposes far more surface area to the solvent and dissolves more quickly than the sugar cube." Fetched 2026-12-15.
+
+[^2]: 3.2: Solubility, Chemistry LibreTexts (Brevard College). <https://chem.libretexts.org/Courses/Brevard_College/CHE_104%3A_Principles_of_Chemistry_II/03%3A_Solutions_and_Colloids/3.02%3A_Solubility>. "Dissolving is a surface phenomenon, since it depends on solvent molecules colliding with the outer surface of the solute." Fetched 2026-12-15.
+
+[^3]: Surface Area, The Franklin Institute. <https://fi.edu/en/science-and-education/science-recipes/surface-area>. "Small things have more surface area for their volume than larger things do." Fetched 2026-12-15.
+
+[^4]: 3.2: Solubility, Chemistry LibreTexts (Brevard College). <https://chem.libretexts.org/Courses/Brevard_College/CHE_104%3A_Principles_of_Chemistry_II/03%3A_Solutions_and_Colloids/3.02%3A_Solubility>. "Dissolving sugar in water will occur more quickly if the water is stirred." Fetched 2026-12-15.

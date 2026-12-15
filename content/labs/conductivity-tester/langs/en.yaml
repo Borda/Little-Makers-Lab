@@ -12,13 +12,13 @@ tools:
     detail: fused AA holder, 1.5 V bulb, 3 insulated clip leads
 steps:
   - Predict light or dark. Trace from + through the bulb to − with your finger.
-  - 🧑 Show A to an adult. Ask them to wire the circuit. Watch the bulb.
-  - 🧑 Ask them to clip to the dry handle. In C, leave the clips apart.
+  - 🧑 Show the adult the metal handle (A). The adult clips on both leads and briefly fits the AA. Watch the bulb.
+  - 🧑 The adult removes the AA, clips both leads onto plastic handle (B) and briefly fits the AA. In C the clips stay apart.
   - ✅ Record light or dark. With paper alone, draw a possible path.
 rows: [In the gap, My guess, Light]
 variants: [A · Metal, B · Plastic, C · Empty]
-reason: Bare metal conducts current. A plastic spoon and an empty gap leave the path open.
-help: Wire it yourself on a dry table. No mains. Keep the bulb in circuit. Fit the AA briefly and remove before changes. Stop on heat or damage.
+reason: Current must pass from one clip to the other. Bare metal lets it through, so the bulb lights. Plastic and an empty gap block it. So cables have metal wire and plastic cover.
+help: Wire it dry, no mains. Bulb stays in circuit. AA in briefly, out before changes. Stop if hot or faulty.
 challenges:
   - Point to both ends of the gap.
   - Compare plastic with the empty gap.

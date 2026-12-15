@@ -4,7 +4,7 @@ Predict and measure the height of the visible colour front above the same waterl
 
 ## 📚 Sources and setup
 
-- Water adheres to paper fibres and draws more water into the small gaps between them. The card adapts the walking-water demonstration to a single strip and timed readings. Food colouring makes the moving front easier to see. Mark the top edge of the visible colour with a light pencil dot without moving the strip. [USGS Capillary Action and Water](https://www.usgs.gov/water-science-school/science/capillary-action-and-water) · [Questacon Walking Water](https://www.questacon.edu.au/learn-and-play/activities/walking-water)
+- Water adheres to paper fibres and draws more water into the small gaps between them. The card adapts the walking-water demonstration to a single strip and timed readings. Food colouring makes the moving front easier to see. Mark the top edge of the visible colour with a light pencil dot without moving the strip. [USGS Capillary Action and Water](https://www.usgs.gov/water-science-school/science/capillary-action-and-water) · [Chemistry LibreTexts Capillary Action](<https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/States_of_Matter/Properties_of_Liquids/Capillary_Action>)
 - Use a dry level indoor table. The adult helps with scissors, holds the ruler beside the strip and wipes spills. Use a clear plastic cup as an alternative to a clear plastic mug. If the colour reaches the rim early, use fresh paper for a repeat with earlier readings. [Czech State Health Institute home injury prevention](https://szu.gov.cz/wp-content/uploads/2023/12/prevenceurazdomacnostech2008.pdf)
 - Reuse the vessel, plastic tray, scissors, ruler, pencil and timer. Estimated consumables cost under CZK 10 using water, food colouring, tape and a piece of kitchen roll. No purchases recorded.
 
@@ -12,6 +12,21 @@ Predict and measure the height of the visible colour front above the same waterl
 
 The 2 × 14 cm strip dips 1.00 cm into 2 cm of water. From the waterline it rises 8.05 cm to the rim, clearing the inner wall by 0.32 cm and leaving a 4.00 cm tail for tape. The 15 cm ruler fits on the tray. The position of the coloured front in the illustration is a teaching example. Material suitability, useful timing, print and child trials require a family check.
 
+## 🔬 Checked science
+
+- Water sticks to the paper and pulls more water into it, so the colour climbs.[^1] A second source says the same for a dipped paper towel.[^2]
+- Water rises through narrow spaces, not only along a surface.[^3] This is simplified: the source speaks of slim tubes and permeable materials, and the picture of narrow gaps between fibres is the card's own model of paper.
+- A paper towel soaking up a spill is an everyday case of the same effect.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, a walkthrough towel illustration and adult-timed measuring steps.
 - **v1.0** — Introduce *Water climbing uphill* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Capillary Action, Chemistry LibreTexts. <https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/States_of_Matter/Properties_of_Liquids/Capillary_Action>. "The cohesive and adhesive properties draw the fluid into the paper towel." Fetched 2026-12-15.
+
+[^2]: Capillary action and water, USGS Water Science School. <https://www.usgs.gov/water-science-school/science/capillary-action-and-water>. "Dip a paper towel into a glass of water and the water will 'climb' onto the paper towel." Fetched 2026-12-15 (WebFetch only; the site blocks curl).
+
+[^3]: Capillary Action, Chemistry LibreTexts. <https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/States_of_Matter/Properties_of_Liquids/Capillary_Action>. "Capillary action can be defined as the ascension of liquids through slim tube, cylinder or permeable substance". Fetched 2026-12-15.
+
+[^4]: Capillary Action, Chemistry LibreTexts. <https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/States_of_Matter/Properties_of_Liquids/Capillary_Action>. "The fundamental properties are used to absorb water by using paper towels." Fetched 2026-12-15.

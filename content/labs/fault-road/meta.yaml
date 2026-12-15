@@ -1,9 +1,10 @@
+version: v1.1
 model: fault-road
 views:
   preview: { position: [12, -32, 46], target: [0, 1, 0.9], scale: 23, size: [1440, 880] }
   lab: { position: [12, -32, 46], target: [0, 1, 0.9], scale: 25, size: [1440, 760] }
 minutes: 20
-age: 4–12
+age: 6–12
 difficulty: easy
 verification: geometry
 layout: card

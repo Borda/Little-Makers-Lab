@@ -1,6 +1,6 @@
 # 🚁 Paper helicopter
 
-Can you change the spin of a falling paper strip by reversing two folds? This comparison with a picture guide and optional printable cutout is designed for ages 7–12 with an adult. Allow an estimated 20 minutes.
+Can you change the spin of a falling paper strip by reversing two folds? This comparison with a picture guide and optional printable cutout is designed for ages 7–12 with an adult. Allow an estimated 20 minutes. The plants chapter's windborne-seeds lab also drops paper fliers, but it compares wing size and drift distance, not fold direction. Keep the two labs separate.
 
 ## 📐 Geometry
 
@@ -20,6 +20,19 @@ Follow [NHS Lothian’s cutting advice](https://children.nhslothian.scot/wp-cont
 
 Estimated additional spend is CZK 0 when using a clean paper offcut, one household clip and a borrowed ruler, pencil and scissors. No retail purchase was priced.
 
+## 🔬 Checked science
+
+- Air pushes up on the falling strip's slanted blades, and part of that push is sideways.[^1] The source describes a one-slit Roto-Copter with a clip, not this exact strip, so the dimensions here stay design choices.
+- The two blades get the same push in opposite directions, so the strip spins instead of drifting sideways.[^2] The source only asks the reader to bend the blades the other way and drop it again; it does not state which way the copter then spins, and the card keeps that as a prediction.
+- Cutting is supervised, seated at a table, with scissors that have blunt ends.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add a plant-chapter cross-reference, checked-science sources and reworded steps.
 - **v1.0** — Introduce *Paper helicopter* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Make a Mini-Helicopter From Paper!, Exploratorium. <https://annex.exploratorium.edu/science-explorer/roto-copter.html>. "When air pushes upward on the slanted blade, some of that thrust becomes a sideways, or horizontal, push." Fetched 2026-12-15.
+
+[^2]: Make a Mini-Helicopter From Paper!, Exploratorium. <https://annex.exploratorium.edu/science-explorer/roto-copter.html>. "That's because there are two blades, each getting the same push, but in opposite directions." Fetched 2026-12-15.
+
+[^3]: Learning to Cut with Scissors, NHS Lothian. <https://children.nhslothian.scot/wp-content/uploads/2022/05/Learning-to-cut-with-scissors.pdf>. "Always supervise while your child is learning to use scissors." Fetched 2026-12-15.

@@ -18,7 +18,19 @@ The [Exploratorium periscope activity](https://annex.exploratorium.edu/science-e
 
 The adult cuts cardboard and secures intact mirrors. Use plastic mirrors when available. Stop if a mirror slips, chips or cracks. Keep the periscope indoors and aim at the message in ordinary room light. [Exploratorium's instructions for adult and child construction](https://annex.exploratorium.edu/science-explorer/periscope.html).
 
+## 🔬 Checked science
+
+- Light reflects away from a mirror at the same angle at which it hits it.[^1]
+- In a periscope the light hits the top mirror at 45 degrees, bounces down to the second mirror and reflects into your eye.[^2] The card's rails and 24 cm gap are this lab's own geometry; the source builds a milk-carton version and notes a longer tube gives a smaller image.
+- Covering the top mirror breaks the light path, so the message disappears: this follows directly from the two-mirror path in the source, and no separate claim needs a source.
+- Have an adult cut the cardboard and use intact mirrors, ideally plastic: the source asks a grown-up to do all the cutting, but gives no rule for glass mirrors, so the plastic advice is a design choice.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources and reword the mirror assembly steps for clarity.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cardboard periscope* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Make a Periscope, Exploratorium. <https://annex.exploratorium.edu/science-explorer/periscope.html>. "Light always reflects away from a mirror at the same angle that it hits the mirror." Fetched 2026-12-15.
+
+[^2]: Make a Periscope, Exploratorium. <https://annex.exploratorium.edu/science-explorer/periscope.html>. "That reflected light hits the second mirror at a 45-degree angle and reflects away at the same angle, right into your eye." Fetched 2026-12-15.

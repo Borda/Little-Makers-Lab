@@ -13,7 +13,7 @@ steps:
   - ✅ Zapiš, kdy se B zhoupne víc než A, nebo „ne“ po 30 s. Obě zastav a pokus ještě dvakrát zopakuj.
 rows: [Pokus, Tip (s), B vede (s)]
 variants: ["1", "2", "3"]
-reason: Když se A houpe, tahá za společnou šňůru. Její pohyb předává energii kyvadlu B.
+reason: Když se A houpe, tahá za společnou šňůru. Šňůra postrkuje B ve stejném rytmu, jakým se B sám houpá, protože kyvadla jsou stejně dlouhá. Proto se B rozhoupe, i když na něj nesaháš.
 help: Upevněte šňůru a zajistěte židle. Pohnou-li se židle nebo uzly, zastavte.
 challenges:
   - Ukaž kyvadlo, které se rozkývalo samo.
@@ -31,7 +31,7 @@ construction:
     ]
   - [
       "Přivaž dva závěsy",
-      "Najdi střed napnuté šňůry. Po jeho stranách přivaž dva provázky dlouhé 30 cm. Mezi uzly naměř 15 cm. Oba volné konce nech viset dolů.",
+      "🧑 Najdi střed napnuté šňůry. S dospělým přivaž po jeho stranách dva provázky dlouhé 30 cm. Mezi uzly naměř 15 cm. Volné konce nech viset.",
     ]
   - [
       "Vyrob závaží",
@@ -39,5 +39,5 @@ construction:
     ]
   - [
       "Srovnej délky",
-      "Změř od šňůry ke středu každé ponožky 20 cm. Podle potřeby posuň spodní uzly a utáhni je. Nech ponožky ustát. Když se židle nebo uzel pohne, zastav.",
+      "Změř od šňůry ke středu každé ponožky 20 cm. 🧑 Dospělý posune spodní uzel a utáhne ho. Nech ponožky ustát. Když se židle nebo uzel pohne, zastav.",
     ]

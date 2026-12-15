@@ -24,6 +24,22 @@ Estimated additional cost is CZK 0 with coloured paper offcuts and a borrowed ru
 - [NCETM, Pattern](https://www.ncetm.org.uk/classroom-resources/ey-pattern/) describes finding a repeating unit and spotting missing objects in ABB patterns. This activity pairs each colour with a mark and checks predictions by aligning groups.
 - [Leicestershire Partnership NHS Trust, Let me cut with scissors](https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2) gives guidance on supervising cutting and putting scissors down before changing activities. In this activity the adult cuts all twelve squares.
 
+## 🔬 Checked science
+
+- The key to a pattern is its smallest repeating part, called the unit of repeat.[^1] Here the unit is a dot followed by two crosses.
+- A pattern whose unit has two equal items and one different item, such as red, blue, blue, is a recognised pattern type (ABB).[^2] The source says it is harder than a plain alternating pattern.
+- A child with scissors needs an adult watching all the time.[^3] The adult cuts all twelve squares here.
+- Scissors are put down before the next activity.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on repeating patterns and reword the reason and scissors safety.
 - **v1.0** — Introduce *Tile pattern* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Pattern, NCETM (National Centre for Excellence in Teaching Mathematics). <https://www.ncetm.org.uk/classroom-resources/ey-pattern/>. "The key aspect of understanding patterns is identifying the smallest part of the pattern, or the ‘unit of repeat’". Fetched 2026-12-15.
+
+[^2]: Pattern, NCETM (National Centre for Excellence in Teaching Mathematics). <https://www.ncetm.org.uk/classroom-resources/ey-pattern/>. "ABB is more challenging because they have two items within the same unit of repeat, e.g. red, blue, blue; red, blue, blue…". Fetched 2026-12-15.
+
+[^3]: Let me cut with scissors, Leicestershire Partnership NHS Trust. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2>. "Children with scissors should be supervised at all times." Fetched 2026-12-15.
+
+[^4]: Let me cut with scissors, Leicestershire Partnership NHS Trust. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2>. "Scissors should be put down before moving onto the next activity." Fetched 2026-12-15.

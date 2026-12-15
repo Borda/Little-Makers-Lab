@@ -9,13 +9,13 @@ tools:
     alternative: pěnové kostky
   - item: ✏️ Tužka
 steps:
-  - Označ tři lístky 1 (jablko), 2 (hruška) a 3 (hrozny). Dej je vedle sebe na rovný stůl.
+  - Na tři lístky napiš 1, 2 a 3. Nakresli k nim jablko, hrušku a hrozny. Dej je vedle sebe na rovný stůl.
   - 🧑 Každý z devíti lidí dá na lístek jedno číslo. Je vás méně? Vymysli devět hlasů.
   - Čti lístky po jednom. Za každý hlas přidej kostku za jeho číslo, od stolu nahoru.
   - ✅ Po 3, 6 a 9 hlasech zapiš všechna vedoucí čísla a jejich počet kostek. Vyšel ti tip?
 rows: [Hlasů celkem, Vede číslo, Má hlasů]
 variants: ["3", "6", "9"]
-reason: Vyšší věž má víc hlasů. Místo bez kostek znamená nulu.
+reason: Každý hlas je jedna kostka, a tak víc hlasů dá vyšší věž. Věže porovnáš pohledem od stolu, stejně jako sloupce v grafu na zdi třídy. Místo bez kostek znamená nulu hlasů.
 help: Pomozte s lístky. Když se věž viklá, porovnejte délky řad od stejné čáry.
 challenges:
   - Ukaž, které ovoce má nejméně kostek.

@@ -10,6 +10,14 @@ Run `make model bearing-crossing`. Each 19 × 9 cm model map uses a centre origi
 
 Use leftover yarn or paper, an ordinary ruler and a pencil at a table. Estimated consumption under CZK 10. An adult can hold the ends steady. No field trip, electronics or full-size template are needed. Printed readability and child testing remain unverified.
 
+## 🔬 Checked science
+
+- Straight lines in a plane that never meet are parallel, so two parallel threads give no crossing and no position.[^1] The source defines parallel lines; the card uses it for the challenge about parallel lines.
+- Two crossing threads meet at one point, which fixes the site: unable to verify (no source found).
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science section with sources on parallel lines and crossing threads.
 - **v1.0** — Introduce *Finding my position* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 1.2: Book 1 Definitions, Modern Geometry by Wayne Bishop, LibreTexts Mathematics. <https://math.libretexts.org/Bookshelves/Geometry/Modern_Geometry_(Bishop)/01:_Euclids_Elements_Props_1-28_of_Book_1/1.02:_Book_1_Definitions>. "straight lines which, being in the same plane and being produced indefinitely in both directions, do not meet one another in either direction" Fetched 2026-12-15.

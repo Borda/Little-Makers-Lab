@@ -12,12 +12,12 @@ tools:
     detail: jištěný držák AA, žárovka 1,5 V, 3 izolované svorkové vodiče
 steps:
   - Tipni světlo či tmu. Prstem sleduj cestu od + přes žárovku k −.
-  - 🧑 Ukaž dospělému A. Ať zapojí obvod. Sleduj žárovku.
-  - 🧑 Ať sepne svorky na suchém držadle. V C je nechá od sebe.
+  - 🧑 Ukaž dospělému kovové držadlo (A). Dospělý připne obě svorky a na chvíli vloží AA. Sleduj žárovku.
+  - 🧑 Dospělý vyjme AA a připne svorky na plastové držadlo (B). Na chvíli vloží AA. V C nechá svorky od sebe.
   - ✅ Zapiš světlo či tmu. Bez stavebnice zakresli možnou cestu.
 rows: [V mezeře, Můj tip, Světlo]
 variants: [A · Kov, B · Plast, C · Nic]
-reason: Holý kov vede proud. Plastová lžička a prázdná mezera cestu neuzavřou.
+reason: Proud musí projít z jedné svorky do druhé. Holý kov ho pustí, a proto žárovka svítí. Plast a prázdná mezera ho nepustí. Proto je drát v kabelu z kovu a obal z plastu.
 help: Zapojte sami na suchu, bez zásuvky. Žárovka v obvodu. AA jen krátce, ven před změnou. Při vadě či zahřátí stop.
 challenges:
   - Ukaž dva konce mezery.

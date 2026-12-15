@@ -16,9 +16,19 @@ The [centimetre model](dimensions.yaml) places a 3.80 cm needle on the 5.20 cm c
 
 - [OpenStax Physics, Magnetic Fields, Field Lines, and Force](https://openstax.org/books/physics/pages/20-1-magnetic-fields-field-lines-and-force) describes the deflection of a compass needle near a current-carrying wire.
 - [Institute of Physics classroom teaching guidance](https://spark.iop.org/collections/magnetic-fields-due-currents-wires) illustrates how compass position relates to the field around a wire. The paper comparison shows the sequence without requiring wiring.
-- [California Department of Education electrical safety](https://www.cde.ca.gov/ci/pl/electricalsafety.asp) identifies short circuits, heat and damaged insulation as risks and recommends using low-voltage classroom equipment within its rated limits.
+
+## 🔬 Checked science
+
+- A current in a wire deflects a compass needle.[^1]
+- The magnetic field of a current in a long straight wire forms circles around the wire, so the needle turns away from north when it is placed beside the wire.[^2] Simplified model: the card shows one illustrative angle; the real angle depends on the current and the distance from the wire.
+- Safety limits (a kit rated up to 3 V, a dry table, no mains, stop for heat or damage) are design choices of this card, not science claims; the earlier safety page could not be opened (see report), so no source is cited for them.
 
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources on magnetic fields around a current-carrying wire.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Current and a compass* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Physics, 20.1 Magnetic Fields, Field Lines, and Force, OpenStax. <https://openstax.org/books/physics/pages/20-1-magnetic-fields-field-lines-and-force>. "who found that a compass needle was deflected by a current-carrying wire." Fetched 2026-12-15.
+
+[^2]: Physics, 20.1 Magnetic Fields, Field Lines, and Force, OpenStax. <https://openstax.org/books/physics/pages/20-1-magnetic-fields-field-lines-and-force>. "The magnetic field lines form concentric circles around the wire." Fetched 2026-12-15.

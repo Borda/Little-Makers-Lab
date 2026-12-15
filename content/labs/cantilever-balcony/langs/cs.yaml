@@ -4,6 +4,7 @@ materials:
   - item: 📦 Karton 25 × 6 cm
     alternative: z krabice od cereálií
   - item: 🟤 Kousek plastelíny
+  - item: 🟨 Kousek pásky
 tools:
   - item: 📚 2 pevné knihy
     detail: asi 18 × 12 cm
@@ -11,12 +12,12 @@ tools:
   - item: ✂️ Nůžky s kulatou špičkou
 steps:
   - 🧑 Vystřihni karton. Vymodeluj 2 cm vysokou figurku s plochým spodkem. Zapiš tip v cm.
-  - Na stole sevři karton mezi knihy. Hrany srovnej. Vysuň 5 cm. Změř výšku konce nad stolem.
-  - Dej figurku na kraj. Po 3 s změř, o kolik konec klesl. Drží figurka a je pokles do 1 cm? Zapiš.
-  - Zopakuj měření při 10 a 15 cm se stejnou figurkou. Najdi nejdelší vyhovující přesah.
+  - Na stole sevři karton mezi knihy. Hrany srovnej. Vysuň 5 cm. Na pravítku označ páskou výšku konce.
+  - Dej figurku na kraj. Po 3 s změř, o kolik je konec pod páskou. Drží figurka a je pokles do 1 cm? Zapiš.
+  - Vysuň karton na 10 a pak na 15 cm. Pokaždé přelep pásku a změř se stejnou figurkou. Najdi nejdelší přesah, který obstál.
 rows: [Přesah, Pokles (cm), "Drží?"]
 variants: [5 cm, 10 cm, 15 cm]
-reason: Čím dál je figurka od knih, tím víc stejnou vahou ohýbá karton u jejich hrany.
+reason: Figurka tlačí konec dolů a karton se ohýbá hlavně u hrany knih. Čím dál od knih stojí, tím víc ho tam ohne, stejně jako dveře snáz otevřeš za kliku. Proto unese balkon víc váhy blízko zdi.
 help: Dohlédněte na střih. Zastavte, pokud figurka klouže nebo se karton zalomí.
 challenges:
   - Ukaž, co drží balkon.

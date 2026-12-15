@@ -8,6 +8,16 @@ Slide and turn the same cutout of South America beside a fixed cutout of Africa 
 - A Blender geometry check held Africa fixed and checked no overlap at the three settings. Minimum horizontal shore gaps measured 1.075 cm apart and 0.075 cm at both close settings. Marker gaps in centimetres were 1.054, 1.733 and 3.152 apart, then 0.843, 0.938 and 2.158 after sliding, then 0.120, 0.121 and 0.603 after a 43° turn and slide. The modeled scores at 4 mm were 0, 0 and 2. Tracing, physical fitting and child use remain to be tested.
 - Estimated materials cost is CZK 0–10 for a sheet or reused card. Borrow scissors, a pencil and a millimetre ruler. The adult cuts the complex outlines on the table and hands back the pieces for the child to move. [NHS Lothian occupational therapy guidance](https://children.nhslothian.scot/wp-content/uploads/2022/05/Learning-to-cut-with-scissors.pdf)
 
+## 🔬 Checked science
+
+- The South American and African coasts show a remarkable fit that was noticed centuries before Wegener.[^1] The card uses a flat sketch of today's coasts, so the fit is approximate and does not reconstruct the old shores.
+- Identical fossil species on the matching coasts of Africa and South America were Wegener's most compelling evidence that the two continents were once joined.[^2] The card's reason calls this evidence, not proof, of neighbouring continents.
+
 ## 📝 Changelog
 
+- **v1.1** — Replace gap measuring with a 4 mm strip fit test and add checked-science sources.
 - **v1.0** — Introduce *Drifting continents* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Historical perspective (This Dynamic Earth), U.S. Geological Survey. <https://pubs.usgs.gov/gip/dynamic/historical.html>. "the remarkable fit of the South American and African continents, first noted by Abraham Ortelius three centuries earlier" Fetched 2026-12-15.
+
+[^2]: Historical perspective (This Dynamic Earth), U.S. Geological Survey. <https://pubs.usgs.gov/gip/dynamic/historical.html>. "identical fossil species along the coastal parts of Africa and South America was the most compelling evidence that the two continents were once joined" Fetched 2026-12-15.

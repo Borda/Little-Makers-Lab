@@ -10,7 +10,20 @@ The [model](scripts/trail_bends.py) checks matching endpoints, available thread 
 
 - [BBC Teach and Ordnance Survey map-distance activity](https://teach.files.bbci.co.uk/teach/geography/maps_and_navigation/using-map-to-calculate-distance-notes.pdf) uses string to trace a winding route and a map scale to convert the resulting measurement. This version uses a hand-drawn map and holds the endpoints fixed.
 
+## 🔬 Checked science
+
+- The shortest distance between two points is the straight line joining them, so a trail with a bend between the same two points is longer.[^1] The source states it for a triangle; a smoothly curved trail follows the same rule.
+- A path measured along its twists is longer than the straight gap between its ends: the distance travelled is the length of the path.[^2]
+- A map is drawn to scale, so a small length on paper stands for a larger length on the ground.[^3] The 1 cm to 10 m ratio is this lab's own choice, not a standard map scale.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources and reword the trail-length steps and reason.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Length of a winding trail* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 1.2: Book 1 Definitions, Modern Geometry by Wayne Bishop, LibreTexts Mathematics. <https://math.libretexts.org/Bookshelves/Geometry/Modern_Geometry_(Bishop)/01:_Euclids_Elements_Props_1-28_of_Book_1/1.02:_Book_1_Definitions>. "the shortest distance between any two points is (surprise, surprise) the length of the line segment that joins them." Fetched 2026-12-15.
+
+[^2]: 2.1 Displacement, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/2-1-displacement>. "Distance traveled is the total length of the path traveled between two positions" Fetched 2026-12-15.
+
+[^3]: Designing a coherent geography curriculum for 11-16 year olds, Ordnance Survey. <https://www.ordnancesurvey.co.uk/documents/resources/designing-a-geography-curriculum-secondary-greyscale.pdf>. "Maps are drawn to scale, reducing the size of objects on the ground so that the object can be represented" Fetched 2026-12-15.

@@ -9,6 +9,8 @@ materials:
     detail: 1.5 V, for the kit only
 tools:
   - item: ✏️ Pencil
+  - item: 🔩 Awl or skewer
+    detail: adult only
   - item: 🔆 Borrowed kit
     detail: fused AA holder, 1.5 V bulb in a socket, 6 insulated clip leads
 steps:
@@ -19,10 +21,10 @@ steps:
 rows: [Answer, Guess, Light]
 variants: [A, B, C]
 reason: Current flows through the bulb when the pair is linked on the back. Solve the first row.
-help: Wire it yourself on a dry table. No mains. Keep the bulb in circuit. Fit the AA briefly and remove before changes. Stop on heat or damage.
+help: Wire it yourself, dry, no mains. Bulb in circuit. AA briefly, out before changes. Stop if hot or damaged.
 challenges:
   - Point to a pair on the back.
-  - Ask a friend the second question. Show why the bulb lights.
+  - Quiz a friend. Show why it lights.
   - Swap two answers and draw the new joins.
 how: 🛠️ Set up the quiz
 why: 💡 Find the hidden joins
@@ -36,7 +38,7 @@ construction:
     ]
   - [
       "Turn the card over",
-      "🧑 An adult inserts the pins and spreads their legs on the back. Turn the card like a book page. Mark A–C on the left and 1–3 on the right. Without a kit, copy the points too.",
+      "🧑 An adult pierces the card at the marks, pushes in the pins and spreads their legs on the back. Turn the card like a book page. Mark A–C on the left and 1–3 on the right. Without a kit, copy the points too.",
     ]
   - [
       "Match the pairs",

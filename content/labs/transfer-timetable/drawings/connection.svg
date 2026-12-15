@@ -1,16 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 112">
   <rect x="1" y="1" width="398" height="110" rx="12" fill="#e1eff7"/>
-  <path d="M56 48H174M224 48H343" fill="none" stroke="#167889" stroke-width="5"/>
-  <path d="M153 41L164 48L153 55ZM319 41L330 48L319 55Z" fill="#167889"/>
-  <circle cx="44" cy="48" r="15" fill="#f3b64c" stroke="#a06d32" stroke-width="3"/>
-  <circle cx="356" cy="48" r="15" fill="#fbf4df" stroke="#324f5b" stroke-width="3"/>
-  <circle cx="199" cy="48" r="24" fill="#fbf4df" stroke="#324f5b" stroke-width="4"/>
-  <path d="M199 32V48L210 55" stroke="#324f5b" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M60 38H146M252 38H336" fill="none" stroke="#167889" stroke-width="5"/>
+  <path d="M130 32L141 38L130 44ZM322 32L333 38L322 44Z" fill="#167889"/>
+  <circle cx="40" cy="38" r="16" fill="#f3b64c" stroke="#a06d32" stroke-width="3"/>
+  <circle cx="360" cy="38" r="16" fill="#fbf4df" stroke="#324f5b" stroke-width="3"/>
+  <circle cx="199" cy="38" r="16" fill="#fbf4df" stroke="#324f5b" stroke-width="3"/>
   <g fill="#263544">
-    <text x="44" y="95" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28" text-anchor="middle">A</text>
-    <text x="199" y="95" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28" text-anchor="middle">B</text>
-    <text x="356" y="95" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28" text-anchor="middle">C</text>
-    <text x="114" y="35" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25" text-anchor="middle">7 min</text>
-    <text x="285" y="35" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25" text-anchor="middle">8 min</text>
+    <text x="40" y="45" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20" text-anchor="middle">A</text>
+    <text x="199" y="45" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20" text-anchor="middle">B</text>
+    <text x="360" y="45" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20" text-anchor="middle">C</text>
+    <text x="103" y="25" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20" text-anchor="middle">7 min</text>
+    <text x="296" y="25" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20" text-anchor="middle">8 min</text>
+  </g>
+  <path d="M28.0 62H258.0" fill="none" stroke="#167889" stroke-width="5" stroke-linecap="round"/>
+  <path d="M28.0 74H108.5M131.5 74H223.5" fill="none" stroke="#a06d32" stroke-width="5" stroke-linecap="round"/>
+  <path d="M108.5 74H131.5" fill="none" stroke="#324f5b" stroke-width="3" stroke-dasharray="2 3"/>
+  <circle cx="28.0" cy="68" r="5" fill="#f3b64c" stroke="#a06d32" stroke-width="2"/>
+  <circle cx="258.0" cy="62" r="5" fill="#fbf4df" stroke="#324f5b" stroke-width="2.5"/>
+  <circle cx="223.5" cy="74" r="5" fill="#fbf4df" stroke="#324f5b" stroke-width="2.5"/>
+  <path d="M28.0 86H373.0" stroke="#324f5b" stroke-width="3"/>
+  <g>
+    <path d="M28.0 86V94" stroke="#324f5b" stroke-width="3"/>
+    <path d="M39.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M51.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M62.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M74.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M85.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M97.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M108.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M120.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M131.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M143.0 86V94" stroke="#324f5b" stroke-width="3"/>
+    <path d="M154.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M166.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M177.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M189.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M200.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M212.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M223.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M235.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M246.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M258.0 86V94" stroke="#324f5b" stroke-width="3"/>
+    <path d="M269.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M281.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M292.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M304.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M315.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M327.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M338.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M350.0 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M361.5 86V91" stroke="#324f5b" stroke-width="2"/>
+    <path d="M373.0 86V94" stroke="#324f5b" stroke-width="3"/>
+  </g>
+  <g fill="#263544">
+    <text x="28.0" y="108" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle">9.00</text>
+    <text x="143.0" y="108" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle">9.10</text>
+    <text x="258.0" y="108" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle">9.20</text>
+    <text x="373.0" y="108" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle">9.30</text>
   </g>
 </svg>

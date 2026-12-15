@@ -9,6 +9,8 @@ materials:
     detail: 1,5 V, jen se sadou
 tools:
   - item: ✏️ Tužka
+  - item: 🔩 Šídlo nebo špejle
+    detail: jen dospělý
   - item: 🔆 Půjčená sada
     detail: jištěný držák AA, žárovka 1,5 V v objímce, 6 izolovaných svorkových vodičů
 steps:
@@ -36,7 +38,7 @@ construction:
     ]
   - [
       "Otoč karton",
-      "🧑 Dospělý zasune do bodů spojky a na rubu rozevře nožky. Otoč karton jako stránku knihy. Na rubu označ vlevo A–C a vpravo 1–3. Bez sady překresli i body.",
+      "🧑 Dospělý v bodech propíchne karton, zasune spojky a na rubu rozevře nožky. Otoč karton jako stránku knihy. Na rubu označ vlevo A–C a vpravo 1–3. Bez sady překresli i body.",
     ]
   - [
       "Spoj správné páry",

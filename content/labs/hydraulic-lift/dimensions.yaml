@@ -1,5 +1,6 @@
 # Centimetres, except syringe volumes in millilitres. Check the real dispenser tips before fitting a tube.
 bore: 1.5
+capacity_ml: 10
 barrel_wall: 0.1
 barrel_top: 16.3
 barrel_base: 9.7
@@ -12,10 +13,25 @@ tube_length: 24
 tip_insertion: 0.6
 barrel_spacing: 12
 shaft_length: 6.6
+tape_heights: [10.4, 15.2]
+# ASSUMED, not measured. Typical 20 ml Luer-slip bore, estimated body and mounting heights.
+# Heights are above the tray. Check the actual tip, stroke and marks before using this option.
+second_20ml:
+  capacity_ml: 20
+  bore: 1.905
+  barrel_wall: 0.1
+  barrel_top: 17.75
+  barrel_base: 9.65
+  barrel_zero: 10.05
+  tip_end: 8.75
+  tip_od: 0.42
+  shaft_length: 8
+  tape_heights: [10.15, 15.3]
 support: [16, 8, 16]
 tray: [28, 19]
 platform: [4, 4, 0.15]
 ruler: 20
+# A after the hose is full, then A at the reference height for either B.
 primed_ml: 6.8
 start_ml: 6
 trials_ml: [1, 2, 3]

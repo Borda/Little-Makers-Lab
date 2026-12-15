@@ -16,6 +16,19 @@ The [model](scripts/one_way_flap.py) checks four aperture walls and an open path
 
 Use a flat section of a clean cereal box, scrap copy paper and a short strip of ordinary tape. Estimated materials used are under CZK 10 when using scraps. Borrow scissors, a pencil and a ruler. No purchases recorded.
 
+## 🔬 Checked science
+
+- A check valve opens when the flow goes the right way and closes when the flow reverses.[^1] The source is about pipes and fluids; the paper flap shows the same idea with breath, and a leaky card is not a sealed valve.
+- A swing check valve has a disk hinged at the top, like the taped paper.[^2]
+- Home exhaust fans use a back-draft damper that is pushed open by the airflow and shuts when the fan is off.[^3] The source covers exhaust fans in homes and links to its bathroom exhaust guide; it does not say every bathroom vent has this flap.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the blow test and tape steps.
 - **v1.0** — Introduce *One-way flap* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: DOE Fundamentals Handbook, Mechanical Science, Volume 2 (Valves), U.S. Department of Energy. <https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL2.pdf#page=55>. "The pressure of the fluid passing through the system opens the valve, while any reversal of flow will close the valve." Fetched 2026-12-15.
+
+[^2]: DOE Fundamentals Handbook, Mechanical Science, Volume 2 (Valves), U.S. Department of Energy. <https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL2.pdf#page=56>. "Straight body swing check valves contain a disk that is hinged at the top." Fetched 2026-12-15.
+
+[^3]: Back-Draft Dampers at Shared Common Exhaust Duct, Building America Solution Center (U.S. Department of Energy). <https://basc.pnnl.gov/resource-guides/back-draft-dampers-shared-common-exhaust-duct>. "When the exhaust fan is operating, the back-draft damper is pushed open by airflow to allow air to exit through the exhaust duct" Fetched 2026-12-15.

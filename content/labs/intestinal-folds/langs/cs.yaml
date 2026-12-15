@@ -11,17 +11,17 @@ tools:
   - item: 📏 Pravítko a ✏️ tužka
 steps:
   - 🧑 U stolu stoč pevný papír do trubky. Překryj krátké okraje o 1 cm a slep je.
-  - Na proužcích udělej 0, 1 a 2 záhyby. Na každý sevři papír do 1 cm vysokého hřebínku.
+  - Na proužcích udělej 0, 1 a 2 záhyby. Pro každý udělej dvě čárky 2 cm od sebe. Přilož je k sobě a sevři hřebínek.
   - Proužek přitiskni ke stěně, záhyby dovnitř. Označ, kam dosáhl jeho začátek.
-  - ✅ Rozlož ho, změř a zapiš šířku ke značce. Opakuj ve stejné trubce.
-rows: [Záhyby, Tip (cm), Šířka (cm)]
+  - ✅ Rozlož ho, změř a zapiš délku od začátku ke značce. Opakuj ve stejné trubce.
+rows: [Záhyby, Tip (cm), Délka (cm)]
 variants: ["0", "1", "2"]
-reason: Záhyby vměstnají víc papíru do stejné trubky. Záhyby v tenkém střevě zvětšují plochu pro vstřebávání živin.
+reason: Záhyby vměstnají víc papíru do stejné trubky. V tenkém střevě záhyby zvětšují plochu, a čím víc plochy, tím víc živin se vstřebá.
 help: Pomozte s nůžkami a přidržením záhybů. Pokud se papír trhá, zastavte a vyměňte proužek.
 challenges:
   - Ukaž, kam se schoval papír navíc.
   - Kolik cm přidaly dva záhyby?
-  - Zkus hlubší záhyb. Jak se změní šířka?
+  - Zkus hlubší záhyb. Jak se změní délka?
 how: 🛠️ Sestav trubku a výstelku
 why: 💡 Pochop výhodu záhybů
 test: 🧪 Porovnej tři proužky
@@ -38,7 +38,7 @@ construction:
     ]
   - [
       "Sevři hřebínky",
-      "První proužek nech hladký. Na druhém 3 cm od začátku sevři napříč hřebínek vysoký 1 cm. Na třetím udělej stejný a o 6 cm dál ještě jeden na téže straně.",
+      "První proužek nech hladký. Na druhém udělej 3 cm od začátku dvě čárky 2 cm od sebe, přilož je k sobě a sevři hřebínek vysoký 1 cm. Na třetím udělej stejný a o 6 cm dál ještě jeden na téže straně.",
     ]
   - [
       "Najdi konec kolečka",

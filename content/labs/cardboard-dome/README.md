@@ -20,7 +20,17 @@ The [model](scripts/cardboard_dome.py) builds an 18 cm square footprint, a 12 cm
 - [Auroville Earth Institute, Stability Notions](https://dev.earth-auroville.com/stability-notions/) describes load transfer from crown toward base in domes. The shell here makes the four paths visible and provides no quantitative analogy to masonry.
 - [Acresfield Primary School, Design and Technology Risk Assessment](https://www.acresfield.cheshire.sch.uk/wp-content/uploads/2023/01/DT-Risk-Assessment-June-2023.pdf#page=7) covers the hazards of cutting and age-appropriate scissor use. An adult does all cutting in this activity.
 
+## 🔬 Checked science
+
+- A dome carries its weight down along its sloping shell, and it also pushes outward at the base.[^1] The cardboard shell is a light folded model, so it shows the path of the weight but not how masonry works, and the table, tape and friction hold the base in place.
+- Every dome has an outward push at the base that has to be balanced.[^2]
+
 ## 📝 Changelog
 
+- **v1.2** — Shorten the steps and reason, and add checked-science sources on dome thrust.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cardboard dome* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Stability Notions, Auroville Earth Institute. <https://dev.earth-auroville.com/stability-notions/>. "the dome’s thrust is also the resultant of its weight and the horizontal thrust of the basic arch section" Fetched 2026-12-15.
+
+[^2]: Stability Notions, Auroville Earth Institute. <https://dev.earth-auroville.com/stability-notions/>. "there will always be a thrust in arches, vaults and domes" Fetched 2026-12-15.

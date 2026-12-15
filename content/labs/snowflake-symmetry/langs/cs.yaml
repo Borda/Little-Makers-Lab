@@ -1,27 +1,27 @@
 title: Geometrie vloček
-question: 🔮 Odhadni – Kolikrát se zopakuje zářez?
+question: 🔮 Odhadni – Kde zrcátko doplní celou vločku?
 materials:
   - item: 📄 2 listy tenkého papíru A4
     alternative: odřezky
 tools:
-  - item: 🥣 Miska a tužka
+  - item: 🥣 Miska, tužka a zrcátko
     detail: miska široká asi 12 cm
   - item: ✂️ Nůžky pro dospělého
 steps:
   - 🧑 U stolu obkresli 3 kruhy podle misky. Popros dospělého, ať je vystřihne.
-  - Kruhy přelož napůl jednou, dvakrát a třikrát. Řiď se obrázkem a rovnej okraje.
+  - Kruhy přelož napůl. První ještě napůl (90°), druhý na třetiny (60°), třetí na třetiny a napůl (30°). Řiď se obrázkem.
   - 🧑 Vyznač stejné V uprostřed každého oblouku, asi 2 cm hluboké. Dospělý ho vystřihne všemi vrstvami.
-  - ✅ Zapiš tipy. Rozlož vločky a spočítej zářezy po obvodu. Porovnej počty s tipy.
-rows: [Přeložení, Můj tip, Zářezy]
-variants: [1 × napůl, 2 × napůl, 3 × napůl]
-reason: Každý přehyb zdvojnásobí počet vrstev. Jeden střih zanechá stopu v každé vrstvě.
+  - ✅ Zapiš tipy. Rozlož vločky. Spočítej přehyby, kde zrcátko doplní celou vločku.
+rows: [Přeložení, Můj tip, Zrcadlové osy]
+variants: [90° · čtvrtina, 60° · šestina, 30° · dvanáctina]
+reason: Obě strany přehybu dostanou stejný zářez, protože leží na sobě. Přehyb je proto zrcadlová osa. Šestina kruhu se zopakuje šestkrát, jako u mnoha vloček.
 help: Vystřihněte kruhy i zářezy. Když papír klouže, zastavte a srovnejte vrstvy.
 challenges:
-  - Ukaž první zářez, od kterého začneš počítat.
-  - O kolik zářezů přibylo po třetím přeložení?
-  - Přelož nový kruh čtyřikrát. Kolik výsečí má po rozložení?
+  - Ukaž přehyb a stejné zářezy po jeho stranách.
+  - Která vločka je nejvíc jako skutečná?
+  - Přelož další kruh třikrát napůl. Kolik přehybů vede středem?
 how: 🛠️ Slož papírové vločky
-why: 💡 Pochop opakování
-test: 🧪 Spočítej zářezy
+why: 💡 Pochop zrcadlení
+test: 🧪 Najdi zrcadlové osy
 improve: 🚀 Vylepši vločku
 gap: Průměr kruhu asi

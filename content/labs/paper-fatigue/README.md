@@ -16,6 +16,13 @@ Estimated consumables are CZK 0–10 using offcuts and a reused bag. Borrow scis
 
 The [scene](scripts/paper_fatigue.py) checks all nine material and pose combinations in [dimensions.yaml](dimensions.yaml). Measured geometry passed for 12 × 2 cm strips with 6 cm halves, nominal shell thicknesses of 0.010, 0.008 and 0.014 cm, and poses of 0°, 48° and −48° from flat. Each finished mesh touches the table and stays within its own 4.8 cm lane. The opening displays one pose per paper and shows the opposing folds partway through the action. In the trial, bring the ends all the way together. The model establishes geometry only. The first tear and any differences between samples require a physical trial.
 
+## 🔬 Checked science
+
+- Folding a paper strip back and forth at the same crease damages the fibres until it splits, which is called material fatigue: unable to verify, the allowed sources found were blocked or missing.
+- A bent wire breaks the same way: unable to verify, no allowed source opened.
+- ISO 5626 describes folding endurance by repeated back-and-forth folding of a strip, which the README says this trial adapts: unable to verify, the ISO page blocks automated readers.
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the strip-cutting step and the fatigue reason, and mark unverified claims.
 - **v1.0** — Introduce *Paper fatigue* with Czech and English instructions, printable illustrations and a 3D assembly model.

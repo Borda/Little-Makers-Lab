@@ -10,11 +10,11 @@ tools:
 steps:
   - 📏 🧑 Draw a 12 × 6 grid of 1 cm squares. Use the picture to add wells and houses with dots.
   - 🖍️ Give each well a different colour. Guess A, B or C for each house.
-  - Measure straight from each house dot to all three well dots.
+  - Measure straight from each house dot to the three wells. Write the length by the line.
   - ✅ Write the nearest well’s letter. Colour each house to match its result.
 rows: [House, My guess, Nearest]
 variants: ["1", "2", "3"]
-reason: A straight line gives the shortest path from dot to dot. For a tie, use all the closest colours.
+reason: The shortest way between two dots is a straight line. For a tie, use all the closest colours.
 help: Help with the grid and millimetre readings at a table.
 challenges:
   - Find the house with the same colour as well C.

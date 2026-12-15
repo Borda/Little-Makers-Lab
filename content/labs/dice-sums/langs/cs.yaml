@@ -11,12 +11,12 @@ tools:
   - item: ✏️ Tužka
 steps:
   - Napiš čísla 2 až 12 pod sebe. Zakroužkuj svůj tip.
-  - 🧑 Hoď oběma na tác. Je některá mimo nebo šikmo? Hoď oběma znovu.
-  - Sečti horní tečky a u součtu udělej čárku. Kostky neměň.
+  - Hoď oběma kostkami na tác. Je některá mimo nebo šikmo? Hoď oběma znovu.
+  - 🧑 Dospělý ti pomůže s prvními součty. Sečti horní tečky a u součtu udělej čárku. Kostky neměň.
   - ✅ Po 12, 24 a 36 čárkách zapiš vedoucí součty i počet jejich čárek.
 rows: [Hodů celkem, Vede součet, Má čárek]
 variants: ["12", "24", "36"]
-reason: K součtu 7 vede víc dvojic než k 12. V krátké sérii přesto může vyhrát jiný součet.
+reason: Každá dvojice čísel padá stejně často. Sedmičku složíš z více dvojic než dvanáctku, a proto padá častěji. V krátké sérii ale může vyhrát i jiný součet.
 help: Pomozte s prvními součty. Držte malé kostky mimo dosah malých dětí.
 challenges:
   - Zůstal některý součet bez čárky?

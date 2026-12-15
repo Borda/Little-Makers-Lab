@@ -18,7 +18,7 @@ steps:
   - Return the car to the start. Turn the sail diagonally, then edge-on to the wind. Fan the same way each time.
 rows: [Sail position, My guess, Movement (cm)]
 variants: [Across, Diagonal, Edge-on]
-reason: The wind pushes the sail. With just the narrow edge facing it, the air pushes forward less.
+reason: The wind pushes the sail. Less air hits the narrow edge, so the car is pushed less.
 help: Clear the lane. Hold the car during the build. Stop if the sail comes loose.
 challenges:
   - Show where the wind came from.

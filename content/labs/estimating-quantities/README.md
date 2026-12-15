@@ -20,6 +20,22 @@ The [model](scripts/estimating_quantities.py) uses [example dimensions](dimensio
 
 The saved view shows the first ten caps on the table, in two rows of five with centres 3.6 cm apart. The 14 remaining caps clear the rim by 6.04 cm. The fit checks cover overlap, vertical support, cup clearance and the counted rows. This static packing cannot predict how caps fall when poured, how accurately a child estimates or how long the activity takes. Physical, print and child trials are pending.
 
+## 🔬 Checked science
+
+- Small objects can cause choking in children under three, so the caps stay out of their reach.[^1]
+- A small part is one that fits inside the official small-parts cylinder, which approximates the throat of a child under three.[^2] We did not measure these caps against the cylinder: the card keeps them away from under-threes as a precaution.
+- Counting large collections by making piles of ten, counting the piles and adding the loose ones is a recognised counting step.[^3]
+- Arranging objects in small groups helps a child see how many there are.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and clarify the grouping step for tens.
 - **v1.0** — Introduce *Caps in a cup* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Small Parts and Choking Hazard Labeling FAQs, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs>. "prevents deaths and injuries to children under three from choking on, inhaling, or swallowing small objects." Fetched 2026-12-15.
+
+[^2]: Small Parts and Choking Hazard Labeling FAQs, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs>. "approximates the size of the fully expanded throat of a child under three years old." Fetched 2026-12-15.
+
+[^3]: National Numeracy Learning Progression version 3, NSW Department of Education. <https://education.nsw.gov.au/content/dam/main-education/en/home/teaching-and-learning/curriculum/literacy-and-numeracy/resources-for-schools/lnlp/national-numeracy-learning-progression-v3-for-publication.pdf>. "grouping items into piles of ten, then counts the piles, adding on the residual to quantify the whole collection." Fetched 2026-12-15.
+
+[^4]: Handfuls, NSW Department of Education. <https://education.nsw.gov.au/teaching-and-learning/curriculum/mathematics/everyday-maths/primary/resources/handfuls>. "putting the items into groups of 5 in the same layout as a dice pattern is one way to describe how many they have." Fetched 2026-12-15.

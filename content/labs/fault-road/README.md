@@ -12,6 +12,19 @@ The scene represents two matching 8 × 10 × 2.5 cm boxes and a 1 cm road. Use t
 
 Estimated consumables cost is CZK 0–10 with reused packaging. Reuse an existing ruler and marker. Physical and child trials and the print check are pending.
 
+## 🔬 Checked science
+
+- Two blocks of crust can slide horizontally past each other along a fault, so the crust is neither made nor destroyed.[^1] The boxes show one clean seam and a fixed centre of slip, while real fault zones are broad and slip unevenly.
+- A road, fence or row of trees that crosses such a fault is cut and its two halves end up displaced sideways, as the road at Tomales Bay did in 1906.[^2] The card's 2 and 4 cm are tabletop numbers, not earthquake sizes.
+- The two sides can stay locked while strain builds and then let go in a sudden lurch.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, raise the minimum age to 6 and clarify the sliding tick positions.
 - **v1.0** — Introduce *Road across a fault* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Understanding plate motions (This Dynamic Earth), U.S. Geological Survey. <https://pubs.usgs.gov/gip/dynamic/understanding.html>. "Transform boundaries -- where crust is neither produced nor destroyed as the plates slide horizontally past each other." Fetched 2026-12-15.
+
+[^2]: The San Andreas Fault, U.S. Geological Survey. <https://pubs.usgs.gov/gip/earthq3/safaultgip.html>. "roads, fences, and rows of trees and bushes that crossed the fault were offset several yards" Fetched 2026-12-15.
+
+[^3]: The San Andreas Fault, U.S. Geological Survey. <https://pubs.usgs.gov/gip/earthq3/safaultgip.html>. "then, in great lurches, the strain is released, producing great earthquakes." Fetched 2026-12-15.

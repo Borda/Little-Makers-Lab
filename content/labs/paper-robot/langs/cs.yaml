@@ -16,11 +16,11 @@ steps:
   - ✅ Zapiš křížek, okraj či hvězdu. Měň jen šipku 2. Řady 2 a 3 zkus z kolečka.
 rows: [Řada, Můj tip, Konec]
 variants: ["1", "2", "3"]
-reason: Když najdeš první chybný povel, stačí zkusit změnit právě ten. Opravě povelů se říká ladění.
+reason: Robot zastaví u povelu, který by ho poslal na křížek. Proto víš, kterou kartu vyměnit, a ostatní necháš. Opravě povelů se říká ladění.
 help: Pomozte přenést značky do správných políček. Při posunutí mapy ji srovnejte a začněte znovu.
 challenges:
   - Ukaž, kam robot nesmí.
-  - Hraj robota. Který povel tě zastaví? Ukaž ho kamarádovi.
+  - Spočítej zatáčky na opravené cestě. Má jiná cesta ke hvězdě méně?
   - Přesuň křížek. Navrhni opravu a ověř ji.
 how: 🛠️ Připrav mapu a povely
 why: 💡 Pochop ladění

@@ -12,6 +12,15 @@ At a dry indoor table, an adult pierces the holes and checks that the box is sta
 
 The model checked 4, 8 and 12 cm starting depths. The cup had 8.75, 4.75 and 0.75 cm of bottom clearance respectively and there was 3.10 cm between the cup handle and the axle at the rim. Recheck with `make model well-winch`. The figures describe design geometry. Cord grip, fit in reused cardboard, measured turn counts, child trials and the print check are pending.
 
+## 🔬 Checked science
+
+- A hand crank on an axle with rope wrapped around it is a wheel and axle.[^1] The source gives the ideal force ratio of a wheel and axle. The card compares turns, not force, and keeps one layer of cord so the axle size stays the same.
+- Each turn winds up about the same length of string: unable to verify. No allowed source stating the cord length per turn was found in two attempts. The card says "about" and asks for side-by-side winding, which keeps the layers from growing the axle.
+- A bucket comes up from a well the same way: unable to verify. The source names a hand-powered windlass as a wheel-and-axle example but does not mention wells. Listed for the family.
+
 ## 📝 Changelog
 
+- **v1.1** — Add a checked-science source on wheel and axle and reword the steps and prompts.
 - **v1.0** — Introduce *Well winch* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 9.3 Simple Machines, Physics, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "Any crank-operated device is an example of a wheel and axle." Fetched 2026-12-15.

@@ -16,6 +16,19 @@ For an optional local rain observation, leave the water at zero, stand the colle
 
 The [model](scripts/rain_gauge.py) uses [centimetres](dimensions.yaml) and the stated 50 ml dose. Its upper section is 8 cm across, its base transition ends at 1.2 cm and its zero lies at 2 cm. Amounts in the irregular base are outside the scale. The modeled cross section is 49.11 cm², giving three 10.18 mm rises of 50 ml each and 5.95 cm clearance below the rim after the last dose. The final water surface meets the last mark. A physical family trial is needed to check the assembled gauge, edge protection, mark precision and print use.
 
+## 🔬 Checked science
+
+- A straight-sided cylinder has the same base area at every height, so equal doses of water make equal rises.[^1] The rule fails in a bottle that narrows or bulges, which is why the card tells the child to check the three gaps.
+- A bottle gauge needs a flat bottom to measure rainfall properly.[^2] The Met Office fills the bottom with jelly. The card instead covers the uneven base with water and marks that level as zero, which is a design choice and not a quoted method.
+- An open collector loses water to evaporation.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Reword the prediction question to ask about the first, second and third dose.
 - **v1.0** — Introduce *Bottle rain gauge* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Prealgebra 2e, section 9.6 Solve Geometry Applications: Volume and Surface Area, OpenStax. <https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area>. "can also be used to find the volume of a cylinder" (the page states V = Bh, base area times height, for the rectangular solid and the cylinder). Fetched 2026-12-15.
+
+[^2]: Make your own rain gauge, Met Office. <https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/weather-station/rain-gauge>. "Your bottle needs a flat bottom to be able to measure the rainfall properly." Fetched 2026-12-15.
+
+[^3]: How we measure rainfall, Met Office. <https://weather.metoffice.gov.uk/guides/observations/how-we-measure-rainfall>. "The entrance to the gauge through the funnel is narrow to avoid debris clogging the mechanism and undesirable evaporation in hot weather." Fetched 2026-12-15.

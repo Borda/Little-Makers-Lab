@@ -13,6 +13,16 @@ Reverse the same two-hoop airframe and compare its horizontal travel to first fl
 
 The local Blender model measured both hoops flush with the straw ends and each seam on top of the straw. The 12 cm and 24 cm strips each have a 1 cm overlap and are 2.5 cm wide. The resulting mid-surface diameters are 3.50 cm and 7.32 cm. The two hoop sleeves leave 15 cm of straw uncovered between them. The static check covers fit. Flight, launch repeatability and child use await physical trials.
 
+## 🔬 Checked science
+
+- A larger hoop meets more air resistance than a smaller one, because drag grows with the area of the object.[^1] NASA states the area rule for a whole object; the hoop pair also changes balance, so the trial compares complete orientations and cannot isolate drag alone.
+- Fins at the back of a model rocket make it fly straighter, so a rear surface can hold a flying object on course.[^2] NASA describes stability for a model rocket through the centre of pressure; full-size rockets do not rely on fins. The card's earlier arrow example had no allowed source and was replaced by this one.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the hoop build, launch and comparison steps.
 - **v1.0** — Introduce *Hoop glider* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Size Effects on Drag, NASA Glenn Research Center Beginner's Guide to Aeronautics. <https://nasa.gov/aeronautics/aeronautics-stem/bga/size-effects-on-drag>. "Doubling the area doubles the drag." Fetched 2026-12-15.
+
+[^2]: Rocket Stability Condition, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/conditions-for-rocket-stability/>. "To increase the stability of your rocket, add weight to the nose, or increase the area of the fins." Fetched 2026-12-15.

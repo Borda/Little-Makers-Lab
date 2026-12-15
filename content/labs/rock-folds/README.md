@@ -20,6 +20,16 @@ The [model](scripts/rock_folds.py) uses the [dimensions](dimensions.yaml) to dra
 
 `make model rock-folds` checked end spacings of 12, 10 and 8 cm. Each strip measured 12 cm along its profile and 2 cm across with a volume of 7.2 cm³. The 6 mm challenge strips each measured 14.4 cm³ at an 8 cm span. Both ends of the bottom strip met the table and the adjoining layers met along their shared faces. The opening shows the 10 cm stage. Actual clay may thicken, slip or form several folds. Physical assembly, printing and child trials remain pending.
 
+## 🔬 Checked science
+
+- Rock layers bend into folds when tectonic forces put stress on them and the rock bends instead of breaking.[^1] The model uses soft clay pushed by hand, while real rock folds slowly, deep underground, often under heat and great pressure, so the model shows the shape only.
+- Pushing the ends of layers together makes them wrinkle up in the middle.[^2] The same source uses a stack of blankets pushed together, which is the idea the clay strips copy.
+
 ## 📝 Changelog
 
+- **v1.1** — Add paper to the supplies, clarify the push steps and rewrite the fold reason.
 - **v1.0** — Introduce *Model of rock folding* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Tectonic Folding, National Park Service. <https://www.nps.gov/articles/tectonic-folding.htm>. "Folding occurs when tectonic processes put stress on a rock, and the rock bends, instead of breaking." Fetched 2026-12-15.
+
+[^2]: Tectonic Folding, National Park Service. <https://www.nps.gov/articles/tectonic-folding.htm>. "Think of a stack of blankets on a table top that you push together so that they wrinkle up." Fetched 2026-12-15.

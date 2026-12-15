@@ -22,7 +22,18 @@ Reuse stiff packaging card and paper straws. Allow an estimated CZK 5–20 for a
 
 The cross pin joins the two strips halfway up. The horizontal distance and the height are two perpendicular sides of a triangle whose diagonal stays the same length. When the bottom rails come closer, the strips stand steeper and the top rails push the platform up. The open-top mechanism here uses one crossed pair and a lightweight deck so a child can see both motions. [Science Buddies scissor linkage activity](https://www.sciencebuddies.org/stem-activities/build-a-cardboard-scissor-lift?from=Blog) · [IIT Delhi scissor-lift geometry](https://web.iitd.ac.in/~sbhasin/docs/AmarenThesis.pdf#page=61)
 
+## 🔬 Checked science
+
+- A scissor lift raises its platform with crossed beams that work like scissors.[^1]
+- Bringing the bottom rails closer makes the strips stand up and lifts the deck: unable to verify. No allowed source was found in two attempts. The nominal heights of 10.00, 12.36 and 14.01 cm in the lab geometry model support it for this card.
+- A garage jack lifts a car this way: unable to verify for the scissor shape.[^2] The source supports a screw jack lifting the corner of a car. It does not cover scissor-shaped jacks, so "this way" is stronger than the source. Listed for the family.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources and reword the height-reading steps.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cardboard scissor lift* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: eTool Scaffolding: Scissor Lifts, Occupational Safety and Health Administration. <https://www.osha.gov/etools/scaffolding/scissor-lifts>. "the lifting mechanism moves the work platform straight up and down using crossed beams functioning in a scissor-like fashion" Fetched 2026-12-15.
+
+[^2]: 9.3 Simple Machines, Physics, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "The screw shown here is used to lift very heavy objects, like the corner of a car or a house a short distance." Fetched 2026-12-15.

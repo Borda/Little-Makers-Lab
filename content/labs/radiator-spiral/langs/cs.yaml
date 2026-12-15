@@ -1,20 +1,20 @@
 title: Papírová spirála nad radiátorem
-question: 🔮 Odhadni – Roztočí spirálu vzduch nad vlažnou vodou?
+question: 🔮 Odhadni – Nad kterou vodou se spirála otočí víckrát?
 materials:
   - item: 📄 Tenký papír, 🧶 nit a 🟨 páska
   - item: 💧 Voda pokojové teploty a o 38 °C
 tools:
-  - item: ✂️ Nůžky, 📏 pravítko a 🖍️ fix
+  - item: ✂️ Nůžky, 📏 pravítko, 🖍️ fix a 🍽️ talířek
   - item: 📚 Knihy a 🥣 2 stejné misky (asi 18 cm)
   - item: 🌡️ Digitální teploměr a ⏳ stopky
 steps:
-  - Vystřihni z kruhu (12 cm) spirálu širokou asi 1,4 cm. Označ konec.
+  - Obkresli talířek (12 cm). Vystřihni kruh a v něm spirálu (pás 1,4 cm). Označ konec.
   - Nit přilep ke středu a přivaž k pravítku na knihách. Konec nech 2 cm nad miskou.
   - 🧑 Popros o 3 cm vody pokojové teploty. Po zklidnění počítej celé otáčky za 1 min.
   - ✅ Stejně měř nad vodou o 38 °C. Obě měření udělej 3×. Vodu vždy obnov.
 rows: [Pokus, Pokojová (otáčky), Vlažná (otáčky)]
 variants: ["1", "2", "3"]
-reason: Voda ohřívá vzduch. Stoupající vzduch se opře do závitů a může spirálu roztočit.
+reason: Vlažná voda ohřeje vzduch. Teplý vzduch je lehčí, proto stoupá a opře se do závitů. Stejně stoupá nad radiátorem.
 help: Postavte stabilní opěry na stole bez průvanu. Připravte a měňte vodu. Při rozlití měření zastavte a stůl osušte.
 challenges:
   - Sleduj označený konec. Ukaž jednu celou otáčku.
@@ -28,7 +28,7 @@ gap: Délka měření
 construction:
   - [
       "Vystřihni spirálu",
-      "Z tenkého papíru vystřihni kruh o průměru 12 cm. Od kraje stříhej ke středu do spirály. Nech pás široký asi 1,4 cm. Vnější konec označ tečkou.",
+      "Obkresli fixem talířek na tenký papír. Vystřihni kruh. Od kraje nakresli spirálu, kola 1,4 cm od sebe. Stříhej po čáře. Vnější konec označ tečkou.",
     ]
   - [
       "Připevni nit",

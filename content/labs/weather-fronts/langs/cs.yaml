@@ -1,5 +1,5 @@
-title: Model teplé fronty
-question: 🔮 Odhadni – Kam vystoupá teplý vzduch nad studeným?
+title: Studený klín
+question: 🔮 Odhadni – Který klín vynese teplý vzduch výš?
 materials:
   - item: 📦 Karton A5 a 🟨 páska
   - item: 📄 3 barevné papíry na klín, šipku a oblak
@@ -7,20 +7,37 @@ materials:
 tools:
   - item: ✂️ Nůžky, 📏 pravítko a ✏️ tužka
 steps:
-  - 🧑 Vystřihni modrý pravoúhlý klín široký 16 cm a vysoký 4 cm. Přilep ho na podložku špičkou doleva.
-  - Podél dna vyznač od špičky 4, 8 a 12 cm. Veď rysky kolmo vzhůru ke svahu. Odhadni výšky.
-  - Vystřihni šipku a obláček. Veď hrot šipky od špičky po svahu. Na každé rysce změř výšku hrotu nad dnem.
-  - ✅ Porovnej tři výšky s tipem. Polož obláček k poslední poloze šipky.
-rows: [Posun (cm), Tip (cm), Výška (cm)]
+  - Postav klín 16 × 4 cm podle obrázků. 🧑 Stříhá dospělý. Špička míří doleva.
+  - Na dně odměř od špičky 4, 8 a 12 cm. Podle rohu sešitu veď z teček čáry ke svahu. Odhadni výšky.
+  - Vystřihni šipku a obláček. Veď hrot šipky po svahu a na rysce změř výšku nad dnem.
+  - Postav strmý klín 16 × 8 cm a změř stejné výšky. Obláček polož nad šipku. ✅ Porovnej s tipem.
+rows: [Posun (cm), Teplá (cm), Studená (cm)]
 variants: ["4", "8", "12"]
-reason: Při teplé frontě teplý vzduch stoupá nad ustupující studený. Když je dost vlhký a ochladí se, může vzniknout oblak.
+reason: Studený vzduch je těžší, zůstává dole jako klín a teplý vzduch po něm stoupá. Cestou chladne, pára se srazí a vznikne oblak. Strmý klín ho vynese výš.
 help: Pomozte se stříháním a ryskami. Pracujte na rovném stole.
 challenges:
-  - Prstem ukaž, kudy šipka stoupá.
+  - Prstem ukaž, který klín je strmější.
   - O kolik stoupne po kroku?
-  - Zkus klín vysoký 8 cm.
+  - O kolik výš je šipka u 12 na strmém klínu?
 how: 🛠️ Sestav model fronty
 why: 💡 Pochop vznik oblaků
 test: 🧪 Porovnej výšku šipky
 improve: 🚀 Vylepši porovnání
 gap: Šířka klínu
+construction:
+  - [
+      "Nakresli klín",
+      "Na modrý papír nakresli podle pravítka čáru 16 cm. Na jejím pravém konci veď nahoru čáru 4 cm, rovně jako roh sešitu. Spoj její horní konec s levým koncem dlouhé čáry. Strmý klín nakresli stejně, jen nahoru veď 8 cm.",
+    ]
+  - [
+      "Vystřihni a přilep",
+      "🧑 S dospělým vystřihni trojúhelník. Polož ho na karton dlouhou stranou dolů a špičkou doleva. Přilep ho páskou.",
+    ]
+  - [
+      "Vyznač rysky",
+      "Od špičky odměř na dně 4, 8 a 12 cm. Udělej tečky. Přilož roh sešitu ke dnu a veď z teček čáry nahoru ke svahu.",
+    ]
+  - [
+      "Změř výšku šipky",
+      "Vystřihni šipku a obláček. Polož hrot šipky na svah nad ryskou. Postav pravítko na dno a přečti výšku hrotu.",
+    ]

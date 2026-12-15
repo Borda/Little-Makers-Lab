@@ -18,6 +18,25 @@ Select known culinary garden or snap peas. Ornamental sweet peas can be poisonou
 
 The [model](scripts/pea_pod.py) uses the [illustrative dimensions](dimensions.yaml) to lay out two opened halves and the six attached peas in one half. The model check measured an 8 cm pod, a 0.42 cm gap between its opened halves and margins of at least 0.19 cm between the peas and the pod outline. The visible lengths of the six stalks ranged from 0.21 to 0.46 cm. The model describes this illustrated pod only. Natural pod size and pea count vary.
 
+## 🔬 Checked science
+
+- A short stalk, the funiculus, attaches the developing seed to the fruit wall.[^1]
+- The funiculus carries food and water to the developing seed.[^2]
+- When the stalk is detached it leaves a scar on the seed coat called the hilum.[^3]
+- Ornamental sweet peas are poisonous, so the card uses edible garden peas.[^4]
+- Small, hard foods are a choking risk for young children.[^5] The page names whole nuts and seeds and does not name peas.
+
 ## 📝 Changelog
 
+- **v1.1** — Add a clean-pod adult step and checked seed-anatomy sources.
 - **v1.0** — Introduce *Peas in a pod* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Seeds, Funiculus, University of Florida IFAS. <https://propg.ifas.ufl.edu/04-seeds/01-development/07-seedsdevelopment-funiculus.html>. "The funiculus is the tissue that attaches the developing seed with the mother plant (fruit)." Fetched 2026-12-15.
+
+[^2]: Seeds, Funiculus, University of Florida IFAS. <https://propg.ifas.ufl.edu/04-seeds/01-development/07-seedsdevelopment-funiculus.html>. "It is the conduit for food and water to the developing seed." Fetched 2026-12-15.
+
+[^3]: Seeds, Funiculus, University of Florida IFAS. <https://propg.ifas.ufl.edu/04-seeds/01-development/07-seedsdevelopment-funiculus.html>. "The scar left on the seed coat by the funiculus is called the hilum." Fetched 2026-12-15.
+
+[^4]: Lathyrus odoratus (Sweet Pea), North Carolina Extension Gardener Plant Toolbox, NC State Extension. <https://plants.ces.ncsu.edu/plants/lathyrus-odoratus/>. "Sweet Peas are poisonous and should not be planted near edible peas" Fetched 2026-12-15.
+
+[^5]: Choking hazards, Centers for Disease Control and Prevention. <https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html>. "Avoid small, sticky, or hard foods that are difficult to chew and swallow." Fetched 2026-12-15.

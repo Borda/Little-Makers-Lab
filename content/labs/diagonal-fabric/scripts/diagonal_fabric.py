@@ -1,10 +1,10 @@
 """Build and measure a small woven fabric square and an illustrative sheared pose.
 
-Purpose: Show the change in angle between two sets of woven threads when a square is tugged across its diagonal.
-Scope: Read centimetres from out/geometry.json and place three pairs of measurement marks on the cloth. The geometry
+Purpose: Show the change in angle between two sets of woven threads when a square is tugged across its diagonal, so the square outline becomes a rhombus.
+Scope: Read centimetres from out/geometry.json and check three reference gauge lengths on the cloth. The geometry
     preserves the length along both thread directions as the angle changes. There is no physical stretch simulation.
 Usage: Run make model diagonal-fabric or make render diagonal-fabric from the repository root.
-Outputs: Add the model cloth, measurement dots, tabletop, and lighting to the shared Blender scene.
+Outputs: Add the model cloth, tabletop, and lighting to the shared Blender scene.
 Failure: Raise an error when the mark positions or the thread lengths disagree with the geometric setup.
 Used by: The local Blender workflow for the fabric-on-the-bias lab.
 """
@@ -74,8 +74,7 @@ def assemble() -> None:
         raise ValueError("All three initial gauge lengths must match")
     angle = radians(d["illustrated_angle"])
     cross = Vector((cos(angle), sin(angle), 0))
-    ink = material("Dark blue textile ink", (0.015, 0.029, 0.080), (6, 6, 6), 0)
-    changed = _marks(side, gauge, angle, ink)
+    changed = _marks(side, gauge, angle)
     if not all(isclose(distance, gauge, abs_tol=0.00001) for distance in changed[:2]) or changed[2] <= gauge:
         raise ValueError("Shearing must preserve both thread directions and extend the chosen diagonal")
     print(

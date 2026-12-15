@@ -17,6 +17,14 @@ The miniature [model](scripts/landmark_map.py) uses a 20 × 15 cm ground tile an
 - Aligning a map with what the observer sees is an explicit fieldwork skill in the [Ordnance Survey geography curriculum guide](https://www.ordnancesurvey.co.uk/documents/resources/designing-a-geography-curriculum-secondary-greyscale.pdf). This activity adapts it to a fixed station and a third check target.
 - The weather and permitted-site checks follow the [project's outdoor instructions](../../guide/langs/en.md#-taking-the-workshop-outside).
 
+## 🔬 Checked science
+
+- Turning a map to match the direction you are looking is a basic map skill used in fieldwork.[^1] The source names the skill; it does not show that every direction on a turned sketch plan points at the real place, which depends on how well the two landmarks are drawn.
+- One landmark turns the plan and the second shows whether it fits: unable to verify.
+
 ## 📝 Changelog
 
+- **v1.1** — Rewrite the prediction question and turn test steps, and add checked-science sources.
 - **v1.0** — Introduce *Map by landmarks* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Designing a coherent geography curriculum for 11-16 year olds, Ordnance Survey. <https://www.ordnancesurvey.co.uk/documents/resources/designing-a-geography-curriculum-secondary-greyscale.pdf>. "An important map skill is orientating the map to match the location and direction of view of the map user, either whilst conducting fieldwork" Fetched 2026-12-15.

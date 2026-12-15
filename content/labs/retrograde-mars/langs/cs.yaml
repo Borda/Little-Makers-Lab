@@ -9,13 +9,13 @@ tools:
   - item: ✏️ Tužka a kružítko
     alternative: misky Ø 10 a 12 cm
 steps:
-  - 🧑 Uprostřed šířky listu najdi bod 6,5 cm odspodu. Rýsuj kružnice s poloměry 5 a 6 cm. Vyznač hodiny, 12 nahoře.
-  - 📏 Půl cm pod horním okrajem nakresli čáru hvězd. Tipni si směry v tabulce.
-  - Podle obrázku dej Zemi na vnitřní hodiny a Mars na vnější. Od středu Země veď přímku přes střed Marsu až ke hvězdám.
+  - 🧑 Dospělý pomůže s kružítkem. Uprostřed listu označ tečku 6,5 cm od spodu. Narýsuj kolem ní kružnice o poloměru 5 a 6 cm.
+  - Podle stavby označ hodiny na obou kružnicích. Nahoře je 12. Mars potřebuje i 11 a 1.
+  - 📏 Půl cm pod horním okrajem nakresli čáru hvězd. Tipni směry. Dej žetony podle obrázku a veď přímku od Země přes Mars ke hvězdám. Pět dvojic.
   - ✅ Průsečíky čísluj 1 až 5. Šipkou zapiš, kterým směrem se posunuly.
 rows: [Body, Můj tip, Posun]
 variants: [1–2, 2–4, 4–5]
-reason: Při předjíždění se pohled na Mars stáčí zpět. Obě planety dál obíhají stejným směrem.
+reason: Země je na vnitřní dráze rychlejší než Mars. Když ho předjíždí, vidíme Mars proti hvězdám couvat, ačkoli jede dál. Stejně couvá pomalejší auto, které předjíždíš.
 help: Pomozte s kružítkem na stole. Po kreslení ho zavřete.
 challenges:
   - Ukaž, kde Země Mars předjíždí.
@@ -26,3 +26,20 @@ why: 💡 Pochop zdánlivý obrat
 test: 🧪 Sleduj Mars mezi hvězdami
 improve: 🚀 Vylepši pozorování Marsu
 gap: Poloměry drah
+construction:
+  - [
+      "Narýsuj dráhy",
+      "List polož na šířku. Uprostřed odměř 6,5 cm odspodu a udělej tečku. 🧑 S dospělým narýsuj kolem tečky kružítkem kružnice o poloměru 5 a 6 cm.",
+    ]
+  - [
+      "Rozděl hodiny",
+      "Tečkou veď svislou čáru, nahoře je 12. Kružítko na 6 cm zapíchni do 12 na vnější kružnici a krokuj dokola. Dostaneš 2, 4, 6, 8 a 10. Hodiny 11 a 1 dej doprostřed mezi sousední značky.",
+    ]
+  - [
+      "Přenes hodiny dovnitř",
+      "Od středu veď pravítkem čáry ke značkám. Kde protnou vnitřní kružnici, napiš stejné číslo.",
+    ]
+  - [
+      "Spoj planety",
+      "Půl cm pod horním okrajem narýsuj čáru hvězd. Podle tabulky polož modrý žeton na Zemi a červený na Mars. Veď přímku od Země přes Mars až k hvězdám.",
+    ]

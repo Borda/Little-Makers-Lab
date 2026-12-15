@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+  <title>Paper with a dot 6,5 cm from the bottom and two circles of 5 and 6 cm radius</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 10H293V210H10Z" fill="#EFF6F9" stroke="#AAC1CC" stroke-width="3"/>
+    <ellipse cx="151.5" cy="148.1" rx="57.2" ry="57.2" fill="none" stroke="#BC3B25" stroke-width="3"/>
+    <ellipse cx="151.5" cy="148.1" rx="47.6" ry="47.6" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <ellipse cx="151.5" cy="148.1" rx="6" ry="6" fill="#FAC151" stroke="#153449" stroke-width="2"/>
+    <path d="M159.5 148.1L305 148.1" fill="none" stroke="#697C89" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M299 148.1L311 148.1" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M299 210L311 210" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M305 148.1L305 210" fill="none" stroke="#153449" stroke-width="3"/>
+    <text x="352" y="190" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22" fill="#153449">6,5 cm</text>
+    <path d="M151.5 148.1L197.5 135.7" fill="none" stroke="#1C62A4" stroke-width="4"/>
+    <path d="M151.5 148.1L188.3 104.3" fill="none" stroke="#BC3B25" stroke-width="4"/>
+    <path d="M312 52L197.5 135.7" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <path d="M312 100L188.3 104.3" fill="none" stroke="#BC3B25" stroke-width="2"/>
+    <text x="355" y="56" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22" fill="#1C62A4">5 cm</text>
+    <text x="355" y="104" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22" fill="#BC3B25">6 cm</text>
+  </g>
+</svg>

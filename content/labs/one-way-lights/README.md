@@ -16,9 +16,20 @@ The [Blender assembly](scripts/one_way_lights.py) uses the [dimensions in centim
 
 - [Institution of Engineering and Technology](https://education.theiet.org/primary/teaching-resources/drawing-electrical-circuit-diagram-symbols/) shows the symbols for a series LED circuit and its protective resistor.
 - [SparkFun’s LED tutorial](https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds/all) explains the direction of current, forward voltage and limiting current. The paper trace shows the allowed direction.
-- [California Department of Education](https://www.cde.ca.gov/ci/pl/electricalsafety.asp) provides classroom electrical precautions, including dry work areas and using equipment within its rated limits.
+
+## 🔬 Checked science
+
+- An LED lets current through in one direction only; the triangle in its symbol shows that direction.[^1]
+- Connected backward, an LED will not light, so a reversed card gives a dark LED.[^2]
+- The example on the card that LED torch batteries are fitted by the + and − marks: unable to verify (no allowed source found); the claim is kept because it follows from the one-way rule, and it is listed for the family.
+- Safety limits (a prewired kit with built-in current limiting, a dry table, no outlets) are design choices of this card, not science claims; the earlier safety page could not be opened (see report), so no source is cited for them.
 
 ## 📝 Changelog
 
+- **v1.1** — Reword the Predict question and the LED reason, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for printed circuit lines.
 - **v1.0** — Introduce *One-way light* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Current direction and the light emitting diode (LED), Department of Physics and Astronomy, University of Kentucky. <https://www.pa.uky.edu/sciworks/em/preview/volt3.htm>. "The triangle is meant to indicate that current flows only one way" Fetched 2026-12-15.
+
+[^2]: 2.1.11 Exercise: LED with current limiter, IDeATe, Carnegie Mellon University. <https://courses.ideate.cmu.edu/16-223/f2016/text/ex/electronics/led-current-limiter/led-current-limiter.html>. "will not light up if connected backward" Fetched 2026-12-15.

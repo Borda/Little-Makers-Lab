@@ -28,6 +28,19 @@ The practice diagram preserves the order and proportions along those three direc
 
 [NOAA’s Be a Tree Ring Detective](https://oceanservice.noaa.gov/education/dyw-tree-detective.html) explains lighter earlywood, darker latewood and missing or extra rings. [Reading Between the Rings, sheets 1–3](https://gml.noaa.gov/outreach/info_activities/pdfs/PSA_tree_rings.pdf) illustrates uneven growth around a trunk. The card adapts these observations to one visible surface and three directions. Ring widths alone cannot establish the tree's age or the cause of uneven growth.
 
+## 🔬 Checked science
+
+- A tree adds one ring of wood for each year of growth.[^1]
+- One light band and one dark band make a ring.[^2] The source calls them earlywood and latewood; the card says "usually" because missing or extra rings occur, as the README notes.
+- In a good year the ring grows wider.[^3] Narrow rings may also come from drought or disease, so ring width alone does not prove the cause.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and clarify the ruler measuring steps.
 - **v1.0** — Introduce *Tree rings on a stump* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Be a Tree Ring Detective, NOAA National Ocean Service. <https://oceanservice.noaa.gov/education/dyw-tree-detective.html>. "Each ring corresponds to one year of growth." Fetched 2026-12-15.
+
+[^2]: Be a Tree Ring Detective, NOAA National Ocean Service. <https://oceanservice.noaa.gov/education/dyw-tree-detective.html>. "“earlywood” appears light in color and its cells have thin walls; “latewood” appears dark in color" Fetched 2026-12-15.
+
+[^3]: Be a Tree Ring Detective, NOAA National Ocean Service. <https://oceanservice.noaa.gov/education/dyw-tree-detective.html>. "If the rings are wide, then conditions were probably favorable for tree growth." Fetched 2026-12-15.

@@ -34,7 +34,18 @@ The six-page Czech guide was proofed in both editions. The PDF cutting sheet ret
 - [NASA’s Bore and Stroke](https://www.grc.nasa.gov/www/K-12/airplane/stroke.html) describes the two extremes of piston travel half a revolution apart. The cardboard linkage isolates that geometry. Two pin holes let the child change the crank radius while keeping the connecting rod length fixed.
 - The US Consumer Product Safety Commission’s [Art and Craft Safety Guide](https://www.cpsc.gov/Safety-Education/Safety-Guides/hobbies/art-and-craft-safety-guide) and [small parts guidance](https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Small-Parts-for-Toys-and-Childrens-Products) inform the supervision and storage precautions. Cutting cardboard, piercing holes and handling split pins are adult jobs here.
 
+## 🔬 Checked science
+
+- For a slider whose rails run through the crank centre, the stroke is twice the crank length, so the stroke is twice the distance from O to the pin.[^1] This holds only for the in-line layout of the card. The loose pin holes can change the reading a little.
+- A crank and rod turn round-and-round motion into back-and-forth motion.[^2]
+- A crank inside a sewing machine moves the needle up and down: unable to verify. The pages found did not state this, so the family should decide whether to keep this example.
+
 ## 📝 Changelog
 
+- **v1.1** — Add a check-square step, correct the rail offset to 21 mm and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Piston and crank* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 7.2 Slider Crank Mechanisms, METU OpenCourseWare. <https://ocw.metu.edu.tr/pluginfile.php/3960/mod_resource/content/9/ch7/7-2.htm>. "the stroke is twice the crank length (s = 2a2)" Fetched 2026-12-15.
+
+[^2]: 7.2 Slider Crank Mechanisms, METU OpenCourseWare. <https://ocw.metu.edu.tr/pluginfile.php/3960/mod_resource/content/9/ch7/7-2.htm>. "It is mainly used to convert rotary motion to a reciprocating motion or vice versa." Fetched 2026-12-15.

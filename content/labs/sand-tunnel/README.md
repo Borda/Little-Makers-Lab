@@ -23,6 +23,23 @@ The illustrative trapezoidal bank is 5 cm tall with a 5.7 cm crest. Subtracting 
 - [Pakpour and colleagues, How to construct the perfect sandcastle](https://www.nature.com/articles/srep00549) explains how tiny water bridges between grains give moist sand stiffness. The tunnel test adapts this idea to a removable support. It does not measure moisture or predict a collapse.
 - [Arizona Department of Health Services guidance on dust](https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/adhs-dust-2025.pdf) informs the choice of clean sand and the stop rule. [New York State Department of Health](https://www.health.ny.gov/prevention/nutrition/resources/cleansafety.htm) recommends handwashing after sand play.
 
+## 🔬 Checked science
+
+- Tiny bridges of liquid between the grains give damp sand its strength, and soaking the sand in water destroys them.[^1]
+- Sand is strongest with only a little water, about 1 % of the volume in the paper's test. The tunnel card says only "slightly damp" and does not measure moisture.[^2]
+- A sandbox with clean sand that can be covered is advised for children's play.[^3]
+- Children should wash their hands after playing in sand and before eating.[^4]
+- Official New York State Department of Health advice on handwashing after sand play (cited in Sources above): unable to verify, the page refused automated access.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on damp sand and clarify the tube placement.
 - **v1.0** — Introduce *Tunnel under sand* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: How to construct the perfect sandcastle, Scientific Reports (Nature Portfolio). <https://www.nature.com/articles/srep00549>. "For normal sand however, this will destroy the liquid bridges between grains and thus the strength of the material." Fetched 2026-12-15.
+
+[^2]: How to construct the perfect sandcastle, Scientific Reports (Nature Portfolio). <https://www.nature.com/articles/srep00549>. "we find that the optimum strength is achieved at a very low liquid volume fraction of about 1%." Fetched 2026-12-15.
+
+[^3]: Dust fact sheet, Arizona Department of Health Services. <https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/adhs-dust-2025.pdf>. "Consider using a sandbox with clean sand that can be covered when not in use." Fetched 2026-12-15.
+
+[^4]: Dust fact sheet, Arizona Department of Health Services. <https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/adhs-dust-2025.pdf>. "Make sure kids wash their hands when they come inside and before eating." Fetched 2026-12-15.

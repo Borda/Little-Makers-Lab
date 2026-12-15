@@ -20,6 +20,16 @@ Rolling, bounce, tape stiffness and landing in the cups need a physical trial. T
 
 Estimated materials cost is CZK 0 with salvaged card, two clean dessert tubs, borrowed household items and a marble the family already has. Expected consumable cost is under CZK 15 for tape if it comes from a new roll. The adult cuts the pieces. Keep the marble away from young children because small round objects can cause choking. [American Academy of Pediatrics choking guidance](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx)
 
+## 🔬 Checked science
+
+- Railway points move trains from one track to another at a junction, so a switch chooses between routes.[^1] The source describes what points do, not a flap, so the card’s flap that closes one lane is a simplified model of a route switch.
+- Marbles are a leading choking hazard, so the marble stays away from young children.[^2]
+
 ## 📝 Changelog
 
+- **v1.1** — Shorten the build steps and add checked-science sources behind each claim.
 - **v1.0** — Introduce *Marble track switch* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Signals and points failure, Network Rail. <https://www.networkrail.co.uk/rail-travel/delays-explained/signals-and-points-failure/>. "Points, also called switches or turnouts, are devices that let trains move from one track to another at junctions." Fetched 2026-12-15.
+
+[^2]: Choking Prevention for Babies & Children, HealthyChildren.org (American Academy of Pediatrics). <https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx>. "Balloons, balls, marbles, pieces of toys and foods (small round objects) cause the most choking deaths." Fetched 2026-12-15.

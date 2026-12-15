@@ -17,7 +17,20 @@ The [Blender script](scripts/foil_boat.py) checked all three [square sizes](dime
 
 The model treats the foil as a thin surface and shows the outside of each corner pleat. Waterline and pose are illustrative. Leaks, stability, load capacity, printed readability and child use await physical trials.
 
+## 🔬 Checked science
+
+- A floating object gets an upward push equal to the weight of the water it pushes aside.[^1]
+- A wide, flat shape pushes aside more water, so at the same depth the wider boat is pushed up harder.[^2] The source speaks of hull shapes in general; the card compares only the base width and ignores that wider boats also weigh a little more.
+- A boat floats while the upward push is at least the weight of the boat and its load.[^3] The card stops at the first water inside, which is where this floating model ends.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources behind each buoyancy claim.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Aluminium foil boat* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 14.4 Archimedes’ Principle and Buoyancy, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy>. "The buoyant force on an object equals the weight of the fluid it displaces." Fetched 2026-12-15.
+
+[^2]: Build a Boat, NOAA. <https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/build-a-boat>. "Flat, wide shapes displace more water, increasing buoyancy." Fetched 2026-12-15.
+
+[^3]: Build a Boat, NOAA. <https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/build-a-boat>. "If the upward buoyant force is greater than or equal to the weight of the boat and its load, it will float." Fetched 2026-12-15.

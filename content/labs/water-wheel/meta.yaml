@@ -1,10 +1,11 @@
+version: v1.1
 model: water-wheel
 views:
   preview: { position: [32, -40, 25], target: [0, 0, 4.5], scale: 35, size: [1440, 880] }
   lab: { position: [32, -40, 25], target: [0, 0, 4.5], scale: 39, size: [1440, 740] }
 minutes: 35
 age: 7–12
-difficulty: medium
+difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg

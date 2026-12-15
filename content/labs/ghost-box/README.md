@@ -18,7 +18,17 @@ The [History of Science Museum’s Pepper’s Ghost](https://www.hsm.ox.ac.uk/fi
 
 Use a clean plastic lid and check its edges. The adult steadies it. Keep the visible-light torch pointed at the paper. Stop if dazzled or if the lid slips. Turn the room lights on before moving away from the table. [Swiss Federal Office of Public Health guidance on LED torches](https://www.bag.admin.ch/en/light-lighting-and-screens).
 
+## 🔬 Checked science
+
+- A flat clear plate both reflects an image and lets you see an object behind it, so the reflection seems to sit among the things behind the glass.[^1] The plastic lid reflects far less than a half-silvered mirror, so the ghost is faint and the room must be dim.[^2]
+- A reflector that is part mirror lets some light through and sends some back, and the brighter side wins what you see.[^2] The card says shop windows do the same; unable to verify that example from an allowed source, so it is listed for the family.
+
 ## 📝 Changelog
 
+- **v1.2** — Add an adult-held lid step, a 20 × 5 cm strip and checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Ghost in a box* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Cold Candle, Physics Undergraduate Laboratories, University of Colorado Boulder. <https://physicslabs.colorado.edu/demos/optics/geometrical-optics/reflection-from-flat-surfaces/cold-candle/>. "A glass plate reflects the flame of a lit candle so that it appears to coincide with an unlit candle behind the glass." Fetched 2026-12-15.
+
+[^2]: Half-silvered Mirror, Physics Undergraduate Laboratories, University of Colorado Boulder. <https://physicslabs.colorado.edu/demos/optics/geometrical-optics/reflection-from-flat-surfaces/half-silvered-mirror/>. "A half-silvered mirror simultaneously reflects and transmits light." Fetched 2026-12-15.

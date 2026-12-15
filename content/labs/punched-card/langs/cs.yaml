@@ -9,12 +9,12 @@ tools:
   - item: 🔪 Nůž a podložka pro dospělého
 steps:
   - 📏 Vyznač kolem středu karty mřížku 3 × 3 po 3 cm. Na čtečce vyznač jen prostřední řadu.
-  - 🧑 Ukaž dospělému otvory z obrázku. Ohni konce čtečky volně kolem karty.
+  - 🧑 Ukaž dospělému otvory z obrázku. Dospělý je vyřízne. Ohni konce čtečky volně kolem karty.
   - Tipni vzor. Srovnej řadu 1 s okénky a namiř na světlou stěnu. Zleva piš 1 (světlo) či 0 (tma).
   - ✅ Posuň kartu a přečti i řady 2 a 3. Čtečku drž stále stejně.
 rows: [Poloha, Můj tip, Vidím]
 variants: [Řada 1, Řada 2, Řada 3]
-reason: Otvorem projde světlo. Stín znamená 0. Tři okénka přečtou jeden řádek kódu.
+reason: Otvorem projde světlo, proto okénko svítí a píšeš 1. Plná karta světlo zastaví, a tak píšeš 0. Podobně četly údaje z děrných štítků staré počítače.
 help: Vyřízněte čtverce 1 cm na podložce. Hned ukliďte nůž.
 challenges:
   - Ukaž tmavé a světlé okénko.

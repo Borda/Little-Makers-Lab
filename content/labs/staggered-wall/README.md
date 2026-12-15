@@ -19,7 +19,22 @@ The number of falling pieces depends on friction, soft foam and the accuracy of 
 - [Concrete Masonry & Hardscapes Association, Annotated Design and Construction Details, section 2A](https://www.cmha.org/wp-content/uploads/2024/03/CMU-MAN-001-03.pdf#page=62) distinguishes aligned and offset bonds. The card isolates overlap with dry foam, a different system from mortared or reinforced masonry.
 - The [CPSC Art and Craft Safety Guide](https://www.cpsc.gov/Safety-Education/Safety-Guides/hobbies/art-and-craft-safety-guide) informs adult supervision and cutting guidance.
 
+## 🔬 Checked science
+
+- Masonry walls are normally laid in running bond, where the vertical joints of one course are offset from the course below.[^1] This is a trade source, so read it as a building practice, not as a measurement.
+- Walls with aligned vertical joints (stack bond) need extra horizontal reinforcing steel to keep the wall continuous.[^2][^3][^4] The card uses dry foam without mortar, and "does not split into columns" is shorthand for losing that continuity.
+- An adult cuts the foam with a craft knife: unable to verify (the CPSC guide page returned no readable text on children and knives).
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on running bond and reword the reason about offset blocks.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Staggered brickwork* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Annotated Design and Construction Details, section 2A Bond Patterns, Concrete Masonry & Hardscapes Association. <https://www.cmha.org/wp-content/uploads/2024/03/CMU-MAN-001-03.pdf#page=62>. "the most common is half bond, where vertical head joints of successive courses are offset by one-half the unit length." Fetched 2026-12-15.
+
+[^2]: Annotated Design and Construction Details, section 2A Bond Patterns, Concrete Masonry & Hardscapes Association. <https://www.cmha.org/wp-content/uploads/2024/03/CMU-MAN-001-03.pdf#page=62>. "Stack bond construction typically refers to masonry laid such that the head joints are vertically aligned." Fetched 2026-12-15.
+
+[^3]: Annotated Design and Construction Details, section 2A Bond Patterns, Concrete Masonry & Hardscapes Association. <https://www.cmha.org/wp-content/uploads/2024/03/CMU-MAN-001-03.pdf#page=62>. "To ensure structural continuity along the length of a wall constructed in stack bond" Fetched 2026-12-15.
+
+[^4]: Annotated Design and Construction Details, section 2A Bond Patterns, Concrete Masonry & Hardscapes Association. <https://www.cmha.org/wp-content/uploads/2024/03/CMU-MAN-001-03.pdf#page=62>. "requires a minimum amount of horizontal reinforcing steel to be included." Fetched 2026-12-15.

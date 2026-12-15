@@ -27,6 +27,23 @@ These fit checks project mesh vertices from an ideal point just in front of the 
 
 Follow the [Smithsonian Hirshhorn Museum’s torch safety advice](https://hirshhorn.si.edu/explore/mini-art-lesson-illumination-station/). Never look into the light or aim it at eyes. An adult checks that the battery cover is secure and switches off the torch if the screen falls or anyone is dazzled.
 
+## 🔬 Checked science
+
+- An opaque object stops light, so a shadow forms behind it.[^1] The bear is the opaque object.
+- Light travels in straight lines, so the shadow follows the outline the bear presents to the torch.[^2]
+- The shape of the object decides the shape of its shadow, so turning the bear changes the ears you see.[^3]
+- A point-like light gives a sharp shadow.[^4] Simplified: the torch is a wide beam, not a point, so real shadow edges are softer than the card model.
+- Never aim the torch at anyone’s eyes: unable to verify with a source opened in this session.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources behind each shadow claim.
 - **v1.0** — Introduce *Shadow theatre* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Light and shadows, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/2771-light-and-shadows>. "If the object they hit is opaque, the light cannot pass through, and a shadow forms." Fetched 2026-12-15.
+
+[^2]: Light and shadows, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/2771-light-and-shadows>. "light rays travel in a straight line at nearly 300,000 kilometres per second." Fetched 2026-12-15.
+
+[^3]: Light and shadows, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/2771-light-and-shadows>. "The shape of the object determines the shape of the shadow." Fetched 2026-12-15.
+
+[^4]: Law of Geometric Propagation, Geometric Optics lecture notes, University of Texas at Austin. <https://farside.ph.utexas.edu/teaching/316/lectures/node126.html>. "an opaque object illuminated by a point source of light casts a sharp shadow whose dimensions can be calculated using geometry." Fetched 2026-12-15.

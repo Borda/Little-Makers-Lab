@@ -24,7 +24,20 @@ Use the [original car](../rubber-band-car/README.md) with its 16 × 8 cm deck, 1
 
 The model checks the conversion separately from the rendered buggy. With the original bearings 12 cm apart along the deck, the new front stack raises the nose. The deck pitches up 5.19° on the flat. Both rear wheels stay seated and the free axle keeps all four contacts on 0.5 cm and 1 cm steps. At 1 cm the deck pitches up 7.63°, the axle rolls 6.16° and the brace clears the deck by 0.52 cm. The centred wheels have 4 mm of space beside their straws and over 3 mm between the tilted front wheels and the deck. Locking the pivot gives 9.95° of pitch and a 1 cm gap under the opposite front wheel. These static poses assume straight parts and centred shafts. Sideways play, tape thickness and wheel rubbing need a physical check.
 
+## 🔬 Checked science
+
+- A suspension with pivot points keeps a relatively constant weight on each wheel over uneven ground, as on the Mars 2020 rover.[^1] The rover has six wheels and several pivots; the card's one lengthwise pin is a simpler version of the same idea, and the page does not describe a four-wheel axle.
+- Toys for children under 3 should have no small parts, so detached caps, skewers and straws are kept from toddlers.[^2]
+- Toys should have no sharp edges or points, so the adult blunts the cut skewer ends.[^3]
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources, reword the axle steps and raise difficulty to advanced.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Pivoting axle* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Mars 2020 Stands on Its Own Six Wheels, NASA. <https://www.nasa.gov/solar-system/mars-2020-stands-on-its-own-six-wheels/>. "maintains a relatively constant weight on each wheel for stability" Fetched 2026-12-15.
+
+[^2]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "Don't give toys with small parts or accessories to children under 3 years old." Fetched 2026-12-15.
+
+[^3]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "There should be no sharp edges or points." Fetched 2026-12-15.

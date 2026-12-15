@@ -13,7 +13,20 @@ This dry model asks whether a linked series of gentle squeezes can move a soft b
 
 `make model food-pipe` checked the 35 cm held length, 15 cm rise and 6.4 cm cuff opening for a 6 cm ball. The assembled inner mesh cleared the ball by 0.06 cm at each of the 6, 12 and 24 cm illustrative centre positions. The two squeezed poses each had a 0.86 cm gap across the compressed sock behind the ball. These are geometric measurements. A physical build needs to check that the chosen sock fits, holds the starting position and advances the ball with gentle squeezes.
 
+## 🔬 Checked science
+
+- Food moves through the digestive tract by peristalsis.[^1]
+- The muscle behind the food squeezes it forward while the muscle in front relaxes.[^2] The source describes the whole digestive tract; the oesophagus works the same way.
+- Waves of peristalsis in the oesophagus push the food toward the stomach.[^3] In the model, fingers do the squeezing.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources on peristalsis and clarify the six-second count and pinch steps.
 - **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Food through the Oesophagus* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Your Digestive System & How It Works, National Institute of Diabetes and Digestive and Kidney Diseases. <https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works>. "Food moves through your GI tract by a process called peristalsis." Fetched 2026-12-15.
+
+[^2]: Your Digestive System & How It Works, National Institute of Diabetes and Digestive and Kidney Diseases. <https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works>. "The muscle behind the food contracts and squeezes the food forward, while the muscle in front of the food relaxes" Fetched 2026-12-15.
+
+[^3]: 23.3 The Mouth, Pharynx, and Esophagus, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus>. "Rhythmic waves of peristalsis, which begin in the upper esophagus, propel the bolus of food toward the stomach." Fetched 2026-12-15.

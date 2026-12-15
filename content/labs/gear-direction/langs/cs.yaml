@@ -38,14 +38,14 @@ runsub: "Dívej se shora. V obou sestavách otoč modrým kolem stejně, pomalu 
 trial_steps:
   - [
       🔄 Roztoč dvě kola,
-      "Polož prst na plochu modrého kola. Otoč jím vpravo a sleduj čárku na oranžovém kole. Zapiš směr a zopakuj pokus.",
+      "Polož prst na plochu modrého kola. Otoč jím jako ručičky hodin a sleduj čárku na oranžovém kole. Zapiš, jestli se otáčí po směru hodin, nebo proti němu, a pokus zopakuj.",
     ]
   - [
       ⬇️ Vlož kolo mezi ně,
-      "Posuň oranžové kolo i s podstavcem o 6 cm dál a do mezery dej zelené. Všechny osy nech v jedné řadě, vždy 6 cm od sousední. Znovu otoč modrým vpravo. Sleduj oranžové a pokus zopakuj.",
+      "Posuň oranžové kolo i s podstavcem o 6 cm dál a do mezery dej zelené. Všechny osy nech v jedné řadě, vždy 6 cm od sousední. Znovu otoč modrým jako ručičky hodin. Sleduj oranžové a pokus zopakuj.",
     ]
 log: Kam se otočilo oranžové kolo?
-measure: Do každého políčka zapiš vpravo nebo vlevo. Který výsledek tě překvapil?
+measure: Do každého políčka zapiš po směru, nebo proti směru hodin. Který výsledek tě překvapil?
 columns: [Počet kol, Můj tip, 1. pokus, 2. pokus]
 stop: Při záseku zastav. Zkontroluj, zda se osy nenaklonily, a srovnej zub s mezerou.
 science: 💡 Pochop směr kol
@@ -55,7 +55,7 @@ checks:
   - [Zuby na sebe nedosáhnou, "Přisuň podstavce blíž. Změř vzdálenost mezi středy. Zkus znovu pomalu otočit."]
   - [Jedno kolo se naklonilo, "Sundej kolo. Narovnej brčko v modelíně a zplošti podstavec. Vrať kolo na podložku."]
 tasks: 🚀 Vylepši pokus
-improve: "Otoč modrým kolem doleva. Tipni si a ověř, kam se otočí oranžové."
+improve: "Otoč modrým kolem proti směru hodin. Tipni si a ověř, kam se otočí oranžové."
 challenges:
   - Ukaž směry sousedů oběma rukama.
   - Nech kamaráda hádat směr posledního kola. Ukaž každou změnu směru u tří kol.

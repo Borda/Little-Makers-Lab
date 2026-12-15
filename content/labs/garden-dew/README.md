@@ -25,6 +25,19 @@ Estimated additional cost is CZK 0 with scrap paper, a shared pencil and a table
 - The [US National Weather Service notes on dew and frost](https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm) explain heat loss under clear skies. The comparison under a tabletop tests whether a local cover might change the pattern on this lawn.
 - The [Health and Safety Executive on outdoor slips](https://www.hse.gov.uk/logistics/slips-trips.htm) identifies wet ground, frost and poor light as hazards. This is why the adult checks the route in daylight and the child stays on dry ground.
 
+## 🔬 Checked science
+
+- Dew forms when a surface cools below the dew point of the air next to it, and water vapour then condenses into droplets.[^1]
+- On a clear night the ground loses heat to space, so grass gets cold.[^2]
+- Clouds send heat back to the surface and slow that cooling.[^3] The source speaks of clouds, not tables, so "the table holds back some heat" is a simplified model, and the card's "often fewer drops" is the right strength.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and clarify the table placement and the dew reason.
 - **v1.0** — Introduce *Dew in the garden* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Dew, Met Office. <https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/temperature/dew>. "Dew forms when the temperature of a surface cools down to a temperature that is cooler than the dew point" Fetched 2026-12-15.
+
+[^2]: Dew and frost development, National Weather Service (Houston/Galveston training page). <https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm>. "Clear skies allow for the maximum release of longwave radiation to space." Fetched 2026-12-15.
+
+[^3]: Dew and frost development, National Weather Service (Houston/Galveston training page). <https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm>. "Cloudy skies will reflect and absorb while re-emitting longwave radiation back to the surface" Fetched 2026-12-15.

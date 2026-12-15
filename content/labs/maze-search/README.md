@@ -10,6 +10,19 @@ The board holds 10 points and nine 3 cm corridors, connected without loops. The 
 
 Use one sheet of paper, a pencil, eraser, ruler and toy counter. Estimated cost of consumed supplies is below CZK 5. Work on a clear table so play can pause without losing the last position.
 
+## 🔬 Checked science
+
+- In depth-first search you go back to the most recent choice point and try another path after a dead end.[^1]
+- Keeping a record of the places already visited stops you from looping around.[^2] The source marks vertices in a graph; the paper maze marks both ends of each stretch.
+- A different order of choices can lead to many more steps before the goal is reached.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add a walkthrough drawing and a junction rule for trying directions, with checked-science sources.
 - **v1.0** — Introduce *Backtracking maze* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: CS 2110 Graph Traversals, Cornell University. <https://courses.cs.cornell.edu/cs2110/2026fa/lectures/lec22/>. "we backtrack to the most recent decision point, revise our choice, and explore an alternate path." Fetched 2026-12-15.
+
+[^2]: CS 2110 Graph Traversals, Cornell University. <https://courses.cs.cornell.edu/cs2110/2026fa/lectures/lec22/>. "keep track of the vertices that we have already discovered so that we do not get caught looping." Fetched 2026-12-15.
+
+[^3]: CS 2110 Graph Traversals, Cornell University. <https://courses.cs.cornell.edu/cs2110/2026fa/lectures/lec22/>. "if we are unlucky with our initial choices, then it may take a while before we backtrack all the way to the start." Fetched 2026-12-15.

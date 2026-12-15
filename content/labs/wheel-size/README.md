@@ -26,7 +26,20 @@ The [model](scripts/wheel_size.py) checks each wheel at the start, measures its 
 
 These are static measurements from `make model wheel-size`. Each polygonal rim length is within 0.001 cm of π times the diameter. The model omits the cavities under the lids. Slipping and the accuracy of the child's stopping point remain untested. Simulation, physical assembly and a child-led trial are pending.
 
+## 🔬 Checked science
+
+- A wheel that rolls without slipping lays its rim on the ground, so one full turn moves it exactly one rim length.[^1] Only true with no slip, which is why the card says to redo a run when a lid slides.
+- The length of rim laid on the ground grows with the wheel's radius, so a bigger lid travels further in one turn.[^2] The page gives the arc length for any turn angle, so the card's bigger-rim statement follows from it. The card does not state the exact rule (rim length is pi times the diameter), only the comparison.
+- Toys and reused plastic should have no sharp edges or points, so cracked or sharp lids are rejected.[^3]
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources behind the rolling-distance and safe-edge claims.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Wheel size test* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: University Physics Volume 1, 11.1 Rolling Motion, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion>. "its outer surface maps onto the ground by exactly the distance travelled" Fetched 2026-12-15.
+
+[^2]: University Physics Volume 1, 11.1 Rolling Motion, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion>. "the length of the outer surface that maps onto the ground is the arc length" Fetched 2026-12-15.
+
+[^3]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "There should be no sharp edges or points." Fetched 2026-12-15.

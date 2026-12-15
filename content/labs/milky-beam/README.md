@@ -12,7 +12,18 @@ Look from the side while you add milk to the same container of water. Test indoo
 
 `make model milky-beam` measured fills of 200.00, 200.15 and 200.50 mL at 0, 3 and 10 nominal drops, each with at least 3.41 cm of headroom. The liquid mesh leaves a 0.02 cm rendering clearance at the container surfaces to prevent coincident faces. The model confirmed the horizontal torch axis and nominal beam clearance in each fill and a 1 cm gap at the lens. The standalone Czech illustrated and vector cards were proofed at A4. Physical beam visibility, assembly, printing and a child-led trial remain pending.
 
+## 🔬 Checked science
+
+- Milk is a colloid, so its tiny particles scatter light in all directions and the beam shows from the side, while in clear water it does not.[^1][^2] Fog works the same way.[^3]
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources explaining why milk scatters light.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Beam in milky water* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Tyndall Effect, LibreTexts (Chemistry). <https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Solutions_and_Mixtures/Colloid/Tyndall_Effect>. "the substance in the dispersed phases scatters the light in all directions, making it readily seen." Fetched 2026-12-15.
+
+[^2]: Tyndall Effect, LibreTexts (Chemistry). <https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Solutions_and_Mixtures/Colloid/Tyndall_Effect>. "light being shined through water and milk" Fetched 2026-12-15.
+
+[^3]: Tyndall Effect, LibreTexts (Chemistry). <https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Solutions_and_Mixtures/Colloid/Tyndall_Effect>. "the beam of light can be easily seen because the fog is a colloid" Fetched 2026-12-15.

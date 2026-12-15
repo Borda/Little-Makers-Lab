@@ -1,11 +1,11 @@
-version: v1.1
+version: v1.2
 model: cube-dispenser
 views:
   preview: { position: [-26, -40, 28], target: [-5, 0, 7], scale: 45, size: [1440, 587] }
   lab: { position: [-26, -40, 28], target: [-5, 0, 7], scale: 45, size: [1440, 587] }
 minutes: 35–45
 age: 7–12
-difficulty: medium
+difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg

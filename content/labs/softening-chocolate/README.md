@@ -29,6 +29,24 @@ The static model establishes fit only. Buoyancy, heat transfer, the smear test, 
 
 [Purdue Extension’s guide to tempering](https://extension.purdue.edu/extmedia/FS/FS-153-W.pdf) describes the different melting temperatures of cocoa butter crystals. The [Open University explanation of chocolate fats](https://www.open.edu/openlearn/mod/oucontent/view.php?id=98501&section=_unit2.3.3) connects melting near body temperature with the texture of chocolate. The fixed wait and single spoon stroke are design choices for observing softening at home.
 
+## 🔬 Checked science
+
+- Chocolate softens because its fat, cocoa butter, melts, and chocolate melts at about the temperature of the mouth.[^1][^2] The source lists crystal forms that melt anywhere from 16 to 36 °C, so a curl can soften below mouth temperature and the water reading does not give an exact melting point.
+- Cocoa butter forms several kinds of crystals that melt at different temperatures.[^3]
+- Metals are good heat conductors, so heat from the water bath passes through the metal bowl to the curl.[^4]
+- Hot tap water can scald a child in seconds, so the bath stays at most lukewarm and an adult checks it.[^5]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources for melting, cocoa butter, conduction and scald safety.
 - **v1.0** — Introduce *Softening chocolate* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Cocoa Processing: Tempering (FS-153-W), Purdue Extension. <https://extension.purdue.edu/extmedia/FS/FS-153-W.pdf>. "It yields a glossy product with a melting temperature close to the temperature of the mouth". Fetched 2026-12-15.
+
+[^2]: OpenLearn chocolate unit, section 2.3.3, The Open University. <https://www.open.edu/openlearn/mod/oucontent/view.php?id=98501&section=_unit2.3.3>. "Thus it melts in your mouth (36.9 °C) but not in your hand, which is usually cooler." Fetched 2026-12-15 (WebFetch only).
+
+[^3]: Cocoa Processing: Tempering (FS-153-W), Purdue Extension. <https://extension.purdue.edu/extmedia/FS/FS-153-W.pdf>. "Cocoa butter is the fat component of chocolate that forms crystals with different structures". Fetched 2026-12-15.
+
+[^4]: College Physics 2e, section 14.5 Conduction, OpenStax. <https://openstax.org/books/college-physics-2e/pages/14-5-conduction>. "good conductors of electricity (metals like copper, aluminum, gold, and silver) are also good heat conductors". Fetched 2026-12-15.
+
+[^5]: Water temperature and scalds, Public Health Agency of Canada. <https://www.canada.ca/en/public-health/services/water-temperature-burns-scalds.html>. "hot tap water can burn a young child in seconds". Fetched 2026-12-15 (WebFetch only).

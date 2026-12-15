@@ -10,8 +10,19 @@ Use a stable indoor table and ask an adult to pour and measure water. Stop and w
 
 The studio stages a 2.45 cm coin centred on the floor of a bowl 12 cm across inside the rim. The model checks the dry condition and levels of 2 and 4 cm with respective clearances of 3 and 1 cm. The opening shows the wet setup from above. Observe the actual onset of visibility from the lower position during a family trial.
 
+## 🔬 Checked science
+
+- Light that leaves the water is bent at the surface, so a submerged coin looks higher than it is.[^1] The source states the general effect only; the 2 and 4 cm depths on the card come from this lab's own model and a family trial.
+- Going from water into air, light bends away from the line standing straight up from the surface, which lets a ray from the coin clear the rim.[^2] The source shows the bending angle, not the bowl rim, so the path over the rim is this lab's own geometry.
+- Keep the coin away from toddlers, since a small object can be swallowed or choke a small child: unable to verify. The only page opened (a US consumer-safety agency page on toy small parts) names no coin, so no source is cited and the family may add one.
+
 ## 📝 Changelog
 
+- **v2.0** — Add a ray drawing and chin-rest viewing steps, and cite checked-science sources behind each claim.
 - **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Refraction in a bowl* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Refraction of Light by Water, HyperPhysics, Georgia State University. <http://hyperphysics.phy-astr.gsu.edu/hbase/geoopt/refr2.html>. "Submerged objects always appear to be shallower than they are because the light from them changes angle at the surface" Fetched 2026-12-15.
+
+[^2]: Refraction of Light, HyperPhysics, Georgia State University. <http://hyperphysics.phy-astr.gsu.edu/hbase/geoopt/refr.html>. "If the incident medium has the larger index of refraction, then the angle with the normal is increased by refraction." Fetched 2026-12-15.

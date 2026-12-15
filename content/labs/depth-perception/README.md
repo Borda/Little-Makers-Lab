@@ -21,6 +21,19 @@ Running `make model depth-perception` checked the [straw meshes](scripts/depth_p
 
 The static poses leave out the hands. Motion, printed legibility, handling and trial results with children remain unverified.
 
+## 🔬 Checked science
+
+- Two eyes help you judge depth and distance, so touching two pencil ends together is harder with one eye closed.[^1]
+- Each eye sends a slightly different view of the same object, and the brain uses the difference to judge how far away things are.[^2] The source describes the full stereo process, which the card shortens to "two different views".
+- With one eye you can still judge depth from clues such as light and shadow.[^3] This is why the one-eye rounds are harder, not impossible.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources behind each depth claim.
 - **v1.0** — Introduce *Depth perception* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Cool Eye Tricks, NEI for Kids, National Eye Institute. <https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/cool-eye-tricks>. "Having two eyes helps you judge depth and distance." Fetched 2026-12-15.
+
+[^2]: Perception of Depth, Webvision, University of Pittsburgh. <https://www.webvision.pitt.edu/book/part-viii-psychophysics-of-vision/perception-of-depth/>. "it is the lateral displacement of the eyes that provides two slightly different views of the same object (disparate images)" Fetched 2026-12-15.
+
+[^3]: Perception of Depth, Webvision, University of Pittsburgh. <https://www.webvision.pitt.edu/book/part-viii-psychophysics-of-vision/perception-of-depth/>. "Highlights and shadows can provide information about an object’s dimensions and depth" Fetched 2026-12-15.

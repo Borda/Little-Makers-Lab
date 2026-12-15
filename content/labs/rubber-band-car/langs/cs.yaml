@@ -1,5 +1,5 @@
 title: Autíčko na gumičku
-subtitle: 🔮 Odhadni – Kolik centimetrů ujede autíčko na jednu otočku kola?
+subtitle: 🔮 Odhadni – Jak daleko dojede autíčko na dvě otočky kola místo jedné?
 young_task: Je ti 4–6 let? Vyber start a označ ho páskou. Odhadni, kam auto dojede.
 materials:
   - item: 📦 Vlnitý karton
@@ -110,11 +110,11 @@ trial_steps:
       "Postav auto na kola přídí doprava. Nahoře na zadním kole udělej značku tužkou. Pomalu couvej doleva, až se značka vrátí nahoru. Pusť auto bez postrčení. Dvě otočky zkus, jen když jde vše lehce.",
     ]
 log: Kolik centimetrů ujede?
-measure: "Před puštěním označ polohu přídě. Po zastavení změř její posun v cm. Na stejné podlaze zkus tři jízdy na jednu otočku. Která byla nejblíž tvému tipu? Pokud to jde lehce, zkus tři jízdy na dvě otočky."
+measure: "Před puštěním označ polohu přídě. Po zastavení změř její posun v cm. Na stejné podlaze zkus tři jízdy na jednu otočku. Pokud to jde lehce, zkus tři jízdy na dvě otočky. Vyšel ti tip?"
 columns: [Otočky, 1. jízda, 2. jízda, 3. jízda]
 stop: "Když gumička klade velký odpor, páska se zvedá nebo se karton prohýbá, přestaň navíjet. Přidrž kola a pomalu je nech odvinout."
 science: 💡 Pochop, jak gumička pohání auto
-explain: "Co se změnilo při dvou otočkách? Při couvání se gumička navíjí na zadní osu a natahuje se. Ukládáš do ní energii. Po puštění se zkracuje a roztáčí osu. Kola tlačí podlahu dozadu a podlaha tlačí auto dopředu. Když kola proklouznou, auto ujede méně."
+explain: "Co se změnilo při dvou otočkách? Při couvání se gumička navíjí na zadní osu a natahuje se. Ukládáš do ní energii. Dvě otočky ji natáhnou víc, a tak uloží víc energie. Po puštění se zkracuje a roztáčí osu. Kola tlačí podlahu dozadu a podlaha tlačí auto dopředu. Když kola proklouznou, auto ujede méně."
 fix: Když auto nejede
 checks:
   - [
@@ -132,7 +132,7 @@ improve: Vyměň jen gumičku. Zkus znovu jednu otočku na stejné podlaze. Co s
 challenges:
   - "Dej na místo svého tipu papírek. Kdo z vás tipne dojezd přesněji?"
   - "Najdi nejkratší a nejdelší jízdu. O kolik cm se liší?"
-  - "Spočítej obvod kola (3,14 × 5 cm). Ověř ho jednou otáčkou bez skluzu."
+  - "Spočítej, o kolik cm dál dojelo auto na dvě otočky. Odhadni dojezd na jednu a půl otočky a ověř ho."
 legend: "A  podvozek   /   B  osm vrstev na čtyři kola   /   Zelené plochy nestříhej."
 everyday_title: Letadélko na gumičku
 everyday: "Zkroucená gumička se rozmotává a roztáčí vrtuli letadélka. Najdi na obrázku, kde je přichycený druhý konec gumičky."

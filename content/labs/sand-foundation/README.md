@@ -22,9 +22,25 @@ The slight weight difference among cardboard bases remains in this comparison. S
 
 - [Pressure under footings, OhioLINK thesis, section 2.1](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ohiou1179259867&disposition=inline#page=19) defines contact pressure as force per unit area. This trial changes the contact area at approximately constant load.
 - [The influence of foundation stiffness on surface strip foundations on sand](https://www.scielo.org.za/scielo.php?pid=S1021-20192017000200003&script=sci_arttext) shows that the local pressure in sand can also depend on the footing's stiffness. Use card stiff enough to remain flat under the pot.
-- [Peel Region Public Health](https://www.peelregion.ca/business/early-years-child-care-providers/infection-prevention-control/preventing-illnesses-child-care) recommends handwashing after indoor sand play. [Australian NHMRC guidance on sandpits](https://www.nhmrc.gov.au/about-us/publications/staying-healthy-guidelines/healthy-environment) covers keeping sand clean.
+- [CDC, How to Safely Visit Oceans, Lakes, and Rivers](https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html) recommends keeping sand away from mouths and washing hands after playing in sand.
+
+## 🔬 Checked science
+
+- Pressure is force divided by area, and for a footing it is the contact force per unit area along its base.[^1][^2]
+- A larger contact area gives less pressure for the same weight, which is why snowshoes keep a walker from sinking.[^3] The source treats snow loosely; the card measures sand, where a stiff base and the sand's packing also matter.
+- Keep sand away from mouths and wash hands after playing in sand.[^4]
+- The warning to stop if dust rises: unable to verify (no allowed source found for dust from play sand).
 
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and replace the sand-safety link with CDC handwashing guidance.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Foundation on sand* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Pressure under Footings (section 2.1), Ohio University thesis via OhioLINK. <https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ohiou1179259867&disposition=inline#page=19>. "This is the contact force per unit area along the bottom of the footing." Fetched 2026-12-15.
+
+[^2]: Snow Shoes, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/99>. "Pressure is defined as force/unit area." Fetched 2026-12-15.
+
+[^3]: Snow Shoes, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/99>. "Their area is much larger than yours, so the pressure that you exert on the snow is much less" Fetched 2026-12-15.
+
+[^4]: How to Safely Visit Oceans, Lakes, and Rivers, Centers for Disease Control and Prevention. <https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html>. "Wash your hands for 20 seconds before eating food, especially if you have been playing in or touching sand." Fetched 2026-12-15.

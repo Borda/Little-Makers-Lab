@@ -2,7 +2,7 @@ title: Míchání vlažné a studené vody
 question: 🔮 Jak teplá bude směs?
 materials:
   - item: 💧 350 ml vlažné vody
-    detail: z pokoje, nejvýš 35 °C
+    detail: z kohoutku, nejvýš 35 °C
   - item: 💧 350 ml studené vody
     detail: z lednice
   - item: 🟨 Páska na označení odměrek
@@ -14,11 +14,11 @@ tools:
 steps:
   - 🧑 Na tácu označ odměrky 1 (vlažná) a 2 (studená). Nalej dávky z prvního řádku.
   - Tipni teplotu směsi. 🌡️ Máš teploměr? Změř obě dávky uprostřed do ustálení.
-  - V kelímku směs zamíchej. ✅ Změř ji stejně, nebo popiš, jak studí kelímek v dlani.
+  - Vlij obě dávky do kelímku a zamíchej. ✅ Změř směs stejně, nebo popiš, jak studí kelímek v dlani.
   - Vypláchni kelímek vodou z pokoje a osuš. Další řádky zkus při stejných teplotách.
 rows: [1 + 2 (ml), Tip, °C či popis]
 variants: [50 + 150, 100 + 100, 150 + 50]
-reason: Vlažná voda ohřívá studenou. U stejných dílů čekej asi průměr obou teplot.
+reason: Teplejší voda předává teplo studenější, dokud nemají stejnou teplotu. Stejné díly dají asi průměr obou teplot. Proto se vana ohřeje, když do ní doliješ teplou vodu.
 help: Voda do 35 °C. Pomozte lít i měřit. Při rozlití zastavte a vodu utřete.
 challenges:
   - Ukaž nejstudenější směs.

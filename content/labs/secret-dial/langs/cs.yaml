@@ -15,7 +15,7 @@ steps:
   - ✅ Tipni si, co vyjde z W, X a Z. Najdi je venku a zapiš znaky naproti uvnitř.
 rows: [Původní znak, Můj tip, Nový znak]
 variants: [W, X, Z]
-reason: Použij 26 znaků A–Z, bez háčků a čárek. Za Z pokračuj zase od A.
+reason: Po 26 písmenech se kruh uzavře, a proto za Z přijde A. Otočený vnitřní kotouč posune všechna písmena stejně, takže šifruješ pořád stejně.
 help: Dohlédněte na stříhání a pomozte rozložit 26 znaků kolem kruhu.
 challenges:
   - Ukaž, kde abeceda začíná znovu.
@@ -37,7 +37,7 @@ construction:
     ]
   - [
       "Spáruj písmena",
-      "Polož menší kotouč do obrysu. 🧑 S dospělým rozmísti po obvodu 26 značek. Od horní značky piš na oba kotouče ve dvojicích A až Z po směru hodinových ručiček.",
+      "Polož menší kotouč do obrysu. 🧑 S dospělým napiš A nahoru a N dolů. Do pravé půlky rozmísti B až M, do levé O až Z, v každé čtvrtině 6 písmen. Piš je ve dvojicích na oba kotouče po směru hodinových ručiček.",
     ]
   - [
       "Nastav posun",

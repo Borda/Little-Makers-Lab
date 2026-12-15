@@ -9,22 +9,22 @@ materials:
   - item: 🔋 1 alkalická AA
     detail: 1,5 V, jen ke stavebnici
 tools:
-  - item: ✂️ Nůžky
+  - item: ✂️ Nůžky a 📏 pravítko
   - item: 🔆 Půjčená stavebnice
     detail: držák AA, žárovka 1,5 V v objímce, 3 izolované vodiče s krokosvorkami
 steps:
   - Přelož alobaly na 2 × 3 cm. 🟨 Přilep je dovnitř čelistí jako na obrázku. Konce nech vyčnívat na opačné strany a místa dotyku odkrytá.
   - Tipni si, kdy žárovka svítí. Bez stavebnice tipni a sleduj dotyk alobalů.
-  - 🧑 Ukaž cestu od + přes alobaly a žárovku k −. Dospělý zapojí obvod a zkouší.
+  - 🧑 Ukaž cestu od + přes alobaly a žárovku k −. Dospělý zapojí obvod. Ty stiskni držadla a pusť je.
   - ✅ Dospělý hned vyjme AA. Zapiš ano či ne v každé poloze. Vyšel tip?
 rows: [Kolíček, Můj tip, Výsledek]
 variants: [V klidu, Stisk držadel, Po puštění]
-reason: Dotyk alobalů uzavře cestu pro proud. Mezera mezi nimi ji přeruší.
+reason: Pružina uzavře cestu po alobalu od + k −. Stisk otevře mezeru a cestu přeruší. Tak pracuje i vypínač.
 help: Zapojte bez AA na suchém stole. Nikdy do zásuvky. Nespojte póly přímo. Při zahřátí skončete.
 challenges:
   - Ukaž rozevřené čelisti.
   - Shoduje se první a třetí zápis?
-  - Bez AA vlož papír. Potkají se alobaly?
+  - 🧑 Dospělý odepne jeden vodič. Svítí dál? Tipni si.
 how: 🛠️ Postav vypínač
 why: 💡 Pochop vypínač
 test: 🧪 Zkus tři polohy
@@ -33,7 +33,7 @@ gap: Do držáku
 construction:
   - [
       "Přelož dva proužky",
-      "Připrav si dva proužky alobalu 2 × 6 cm. U každého přilož krátké strany k sobě a uhlaď ohyb. Oba obdélníky teď měří 2 × 3 cm.",
+      "Odměř na alobalu dva proužky 2 × 6 cm a ustřihni je. Každý přelož napůl a uhlaď ohyb. Teď měří 2 × 3 cm.",
     ]
   - [
       "Přilep kontakty",

@@ -29,7 +29,23 @@ The [Blender model](scripts/pendulum_clock.py) uses [centimetres](dimensions.yam
 
 The static checks assume a fixed pivot and a centred knot. Tape grip, clay retention, friction at the edge, visibility of the last turn and timing accuracy need a family trial. No motion simulation, physical build or child trial is recorded.
 
+## 🔬 Checked science
+
+- The time of one swing of a simple pendulum depends on its length and on gravity, not on the mass.[^1] For a shorter string the time is shorter: with the standard formula and g = 9.81 m/s², ten swings take about 11.0 s at 30 cm, 9.0 s at 20 cm and 6.3 s at 10 cm. These numbers are our own arithmetic. A clay ball on a taped string is not an ideal point mass on a weightless string, so real times come out a little longer.
+- For small starting angles the swing time hardly depends on how far the ball is pulled back.[^2] The card's offsets (3, 2 and 1 cm on 30, 20 and 10 cm) all give an angle of about 5.7°, well inside the range the source gives.
+- At the same angle the pull-back force from gravity is the same on a long and a short string, so the shorter one covers a shorter path.[^3] The source gives the force as depending on the angle and the mass, with no length in it; the "shorter path" part is our own reading.
+- Long strings and cords are a strangulation hazard for infants and very young children.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources with computed swing times for each string length.
 - **v1.0** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.
 - **v1.0** — Introduce *Timing a pendulum* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 16.4 The Simple Pendulum, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum>. "The only things that affect the period of a simple pendulum are its length and the acceleration due to gravity." Fetched 2026-12-15.
+
+[^2]: 16.4 The Simple Pendulum, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum>. "for a pendulum is nearly independent of amplitude." Fetched 2026-12-15.
+
+[^3]: 16.4 The Simple Pendulum, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum>. "a net restoring force back toward the equilibrium position." Fetched 2026-12-15.
+
+[^4]: For Kids' Sake: Think Toy Safety, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_281.pdf>. "Toys with long strings or cords are dangerous for infants and very young children." Fetched 2026-12-15.

@@ -1,18 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="162" viewBox="0 0 500 162">
-  <!-- Top views. Each patch marks the triangle between the three clay feet. -->
-  <g fill="#C4E4DF">
-    <path d="M62 110L81 77.1L100 110Z"/>
-    <path d="M212 110L250 44.2L288 110Z"/>
-    <path d="M362 110L419 11.3L476 110Z"/>
-  </g>
-  <g fill="#38C2B2" stroke="#153449" stroke-width="2.5">
-    <circle cx="62" cy="110" r="8"/><circle cx="81" cy="77.1" r="8"/><circle cx="100" cy="110" r="8"/>
-    <circle cx="212" cy="110" r="8"/><circle cx="250" cy="44.2" r="8"/><circle cx="288" cy="110" r="8"/>
-    <circle cx="362" cy="110" r="8"/><circle cx="419" cy="11.3" r="8"/><circle cx="476" cy="110" r="8"/>
-  </g>
-  <g fill="#1C62A4">
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="36" y="154">10 cm</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="205" y="154">20 cm</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="374" y="154">30 cm</text>
-  </g>
+  <!-- Side views of three towers loaded with the same coin stack. Legs spread 10, 20 and 30 cm. -->
+  <path d="M83 105.4L83 27.1" fill="none" stroke="#153449" stroke-width="5"/>
+  <path d="M83 105.4L83 27.1" fill="none" stroke="#FAC151" stroke-width="3"/>
+  <path d="M66 110L83 27.1M100 110L83 27.1" fill="none" stroke="#153449" stroke-width="5"/>
+  <path d="M66 110L83 27.1M100 110L83 27.1" fill="none" stroke="#FAC151" stroke-width="3"/>
+  <circle cx="83" cy="105.4" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <circle cx="66" cy="110" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <circle cx="100" cy="110" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <circle cx="83" cy="27.1" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <path d="M74 22.5V14.5h2.5V20H89.5V14.5h2.5V22.5Z" fill="#38C2B2" stroke="#153449" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="77.5" y="16.4" width="11" height="3.6" rx="1.4" fill="#D6DCE0" stroke="#153449" stroke-width="1.5"/>
+  <rect x="77.5" y="12.8" width="11" height="3.6" rx="1.4" fill="#D6DCE0" stroke="#153449" stroke-width="1.5"/>
+  <rect x="77.5" y="9.2" width="11" height="3.6" rx="1.4" fill="#D6DCE0" stroke="#153449" stroke-width="1.5"/>
+  <path d="M66 121V131M66 126H100M100 121V131" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="83" y="157" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">10 cm</text>
+  <path d="M250 105.4L250 34.3" fill="none" stroke="#153449" stroke-width="5"/>
+  <path d="M250 105.4L250 34.3" fill="none" stroke="#FAC151" stroke-width="3"/>
+  <path d="M216 110L250 34.3M284 110L250 34.3" fill="none" stroke="#153449" stroke-width="5"/>
+  <path d="M216 110L250 34.3M284 110L250 34.3" fill="none" stroke="#FAC151" stroke-width="3"/>
+  <circle cx="250" cy="105.4" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <circle cx="216" cy="110" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <circle cx="284" cy="110" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <circle cx="250" cy="34.3" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <path d="M241 29.7V21.7h2.5V27.1H256.5V21.7h2.5V29.7Z" fill="#38C2B2" stroke="#153449" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="244.5" y="23.5" width="11" height="3.6" rx="1.4" fill="#D6DCE0" stroke="#153449" stroke-width="1.5"/>
+  <rect x="244.5" y="19.9" width="11" height="3.6" rx="1.4" fill="#D6DCE0" stroke="#153449" stroke-width="1.5"/>
+  <rect x="244.5" y="16.3" width="11" height="3.6" rx="1.4" fill="#D6DCE0" stroke="#153449" stroke-width="1.5"/>
+  <path d="M216 121V131M216 126H284M284 121V131" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="250" y="157" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">20 cm</text>
+  <path d="M417 105.4L417 48.1" fill="none" stroke="#153449" stroke-width="5"/>
+  <path d="M417 105.4L417 48.1" fill="none" stroke="#FAC151" stroke-width="3"/>
+  <path d="M366 110L417 48.1M468 110L417 48.1" fill="none" stroke="#153449" stroke-width="5"/>
+  <path d="M366 110L417 48.1M468 110L417 48.1" fill="none" stroke="#FAC151" stroke-width="3"/>
+  <circle cx="417" cy="105.4" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <circle cx="366" cy="110" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <circle cx="468" cy="110" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <circle cx="417" cy="48.1" r="4.6" fill="#F57955" stroke="#BC3B25" stroke-width="2"/>
+  <path d="M408 43.5V35.5h2.5V40.9H423.5V35.5h2.5V43.5Z" fill="#38C2B2" stroke="#153449" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="411.5" y="37.3" width="11" height="3.6" rx="1.4" fill="#D6DCE0" stroke="#153449" stroke-width="1.5"/>
+  <rect x="411.5" y="33.7" width="11" height="3.6" rx="1.4" fill="#D6DCE0" stroke="#153449" stroke-width="1.5"/>
+  <rect x="411.5" y="30.1" width="11" height="3.6" rx="1.4" fill="#D6DCE0" stroke="#153449" stroke-width="1.5"/>
+  <path d="M366 121V131M366 126H468M468 121V131" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="417" y="157" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">30 cm</text>
 </svg>

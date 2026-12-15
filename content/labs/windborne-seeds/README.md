@@ -25,7 +25,20 @@ Running `make model windborne-seeds` checked the [Blender model](scripts/windbor
 
 Only geometry is verified. Airflow, landing distances, print readability and use by children still need physical trials. No flight simulation was run.
 
+## 🔬 Checked science
+
+- The more area a body presents to moving air, the more the air pushes it.[^1] The source gives drag as growing with the size of the body; folding the paper also changes its stiffness and where its mass sits, and the push also depends on speed and shape, so the card's area-only story is simplified.
+- Wind carries seeds that have wings or fluff.[^2] The source says it of fruits, such as the dandelion's, not of single seeds; the card treats them alike.
+- A wing slows a falling seed, so the wind has longer to carry it.[^3] The source studies a spinning maple fruit; a flat paper strip does not spin, so it is only a rough model.
+
 ## 📝 Changelog
 
+- **v1.1** — Note the adult cutting, clarify where the paper landed and rewrite the reason.
 - **v1.0** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.
 - **v1.0** — Introduce *Windborne seeds* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Drag Equation, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/>. "The drag depends directly on the size of the body." Fetched 2026-12-15.
+
+[^2]: Biology 2e, section 32.2 Pollination and Fertilization, OpenStax. <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>. "Wind-dispersed fruit are lightweight and may have wing-like appendages that allow them to be carried by the wind." Fetched 2026-12-15.
+
+[^3]: Maple Seeds and Animals Exploit the Same Trick to Fly, Caltech. <https://www.caltech.edu/about/news/maple-seeds-and-animals-exploit-same-trick-fly-1540>. "Because the seeds descend slowly as they swirl, they can be carried aloft by the wind and dispersed over great distances." Fetched 2026-12-15.

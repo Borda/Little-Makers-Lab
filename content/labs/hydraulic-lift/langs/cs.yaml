@@ -1,28 +1,28 @@
 title: Hydraulický zvedák
-question: 🔮 Odhadni – Co udělá plošina, když přetlačíš víc vody?
+question: 🔮 Odhadni – O kolik mm zvedne 1 ml vody plošinu?
 materials:
-  - item: 🧴 2 stejné ústní stříkačky
-    detail: 10 ml, bez jehly
-  - item: 🌀 Čirá hadička 24 cm
-    detail: měkká, těsný spoj
-  - item: 🟨 Páska, 📦 karton 4 × 4 cm, 💧 voda
+  - item: 🧴 2 stejné ústní stříkačky po 10 ml
+  - item: 🧴 20 ml stříkačka
+    detail: jen na výzvu
+  - item: 🌀 Čirá měkká hadička 24 cm, uvnitř 4 mm
+  - item: 🟨 Páska, 📦 karton 4 × 4 cm, 💧 voda
 tools:
-  - item: 🗃️ Pevná krabička 16 × 8 × 16 cm
-  - item: 🍽️ Plastový tác, 📏 pravítko aspoň 20 cm
+  - item: 🗃️ Pevná krabička 16 × 8 × 16 cm
+  - item: 🍽️ Plastový tác, 📏 pravítko aspoň 20 cm
   - item: ✂️ Nůžky a ✏️ tužka
 steps:
-  - 🧑 Dospělý plní první stříkačku a hadičku vodou bez bublin. Připojte druhou s pístem nadoraz.
-  - 🟨 Těla přilep na bok špičkami dolů, 12 cm od sebe. Na druhý píst přilep karton.
-  - Stlač první píst k nižší celé rysce. U svislého pravítka změř výšku plošiny. Tipni zdvihy.
-  - Stlač o 1, 2 a 3 ml celkem. Zdvih v mm měř od první výšky. Porovnej s tipy.
-rows: [Voda, Tip (mm), Zdvih (mm)]
-variants: [1 ml, 2 ml, 3 ml]
-reason: Voda ve druhé stříkačce vytlačí píst. Více vody zvedne plošinu výš.
-help: Pomozte u stolu. Jen studená voda, žádné jehly. Tlačte lehce. Při odporu či úniku vody zastavte.
+  - 🧑 Dospělý naplní A a hadičku bez bublin. V A nechá 6,8 ml. Spolu připojte prázdnou B (10 ml).
+  - 🟨 Přilep válce ke krabičce špičkami dolů. Na píst B přilep karton.
+  - Stlač A k rysce 6 ml. Změř první výšku plošiny. Tipni si tři zdvihy.
+  - Pokračuj po 1 ml až ke 3 ml. Pokaždé změř výšku. Odečti od ní první výšku. Vyšel ti tip?
+rows: [Z A celkem, Tip (mm), Zdvih (mm)]
+variants: [1 ml (zbývá 5 ml), 2 ml (zbývají 4 ml), 3 ml (zbývají 3 ml)]
+reason: Vodu skoro nestlačíš, a tak vysune píst B. Stejná dávka se pod širším pístem rozprostře víc do stran. Proto píst stoupne míň. Stejně zvedá auto zvedák v dílně.
+help: S vodou určitě pomozte. Jen studená voda a stříkačky bez jehel. Tlačte lehce. Při odporu či úniku vody přestaňte.
 challenges:
-  - Ukaž, co se zvedlo, když jsi zatlačil.
-  - Ukaž zdvih při 1 a 2 ml. Je druhý dvojnásobný?
-  - Tipni pokles při návratu 1 ml vody. Ověř ho.
+  - Zatlač na píst A. Co se zvedne?
+  - Porovnej zdvih při 1 a 2 ml.
+  - Vyměň B za 20ml stříkačku. Změř šířku. Tipni zdvih při 3 ml.
 how: 🛠️ Sestav zvedák
 why: 💡 Pochop zdvih
 test: 🧪 Změř tři zdvihy
@@ -31,17 +31,17 @@ gap: Rozestup středů válců
 construction:
   - [
       "Naplň hadičku",
-      "🧑 Dospělý natáhne do první stříkačky studenou vodu, nasadí hadičku 24 cm a vytlačí vzduch. Na konci hledej kapku. V celé hadičce nemá být bublinka.",
+      "🧑 Postav tác na stůl. Dospělý naplní stříkačku A studenou vodou. Nasadí hadičku. Vytlačí vzduch i pár kapek vody. V A nechá asi 6,8 ml, těsně pod 7 ml. Zkontroluj, že v hadičce nejsou bublinky.",
     ]
   - [
-      "Spoj obě stříkačky",
-      "Zasuň druhý píst až na doraz. S dospělým navlhči špičku a nasuň na ni volný konec plné hadičky. Nad tácem zkontroluj, že oba spoje drží a nekape z nich voda.",
+      "Připoj stříkačku B",
+      "🧑 Vezmi 10ml stříkačku B. Zasuň píst nadoraz. S dospělým namoč špičku B. Nasuň na ni plnou hadičku. Spoje nesmějí klouzat ani kapat. Pro výzvu začněte krokem 1 s širší B. Hadička musí těsnit i na ní.",
     ]
   - [
       "Připevni válce",
-      "Postav krabičku na tác. Na širší stěně vyznač dva středy 12 cm od sebe. Přilep přes ně těla stříkaček špičkami dolů. Hadička se má volně stáčet do U.",
+      "Postav krabičku na tác. Na širší stěně vyznač středy 12 cm od sebe. Obrať špičky dolů. Srovnej je asi 8,8 cm nad tác. Přelep každý válec nahoře i dole páskou. Písty nech volné. Visí hadička nad tácem do U?",
     ]
   - [
-      "Přidej plošinu",
-      "Přilep čtverec kartonu 4 × 4 cm středem na druhý píst. Vedle postav pravítko. Lehce stlač první píst k nižší celé rysce. Při odporu nebo úniku vody přestaň.",
+      "Změř výšku plošiny",
+      "Přilep střed kartonu na píst B. Postav pravítko nulou na tác. Stlač A na 6 ml. U každé sestavy změř výšku horní hrany kartonu. Chceš pokus zopakovat? Jemně stlač B, až A ukáže 6 ml. Zdvih u širší B na obrázku je odhad.",
     ]

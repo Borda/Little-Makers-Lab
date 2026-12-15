@@ -16,7 +16,7 @@ steps:
   - ✅ Predict the first hole. Test from the smallest. Do not push. Record and retrieve.
 rows: [Ball, My guess, First hole]
 variants: [5 cm, 7 cm, 9 cm]
-reason: Diameter is the width through the middle. A ball falls through a hole wider than itself.
+reason: Diameter is the width through the middle. A ball falls through a hole wider than itself. A coin machine sorts coins in a similar way.
 help: Cut on a mat. Put the knife away. Use balls at least 5 cm across. Stop if the lid bends.
 challenges:
   - Find the largest hole.
@@ -34,7 +34,7 @@ construction:
     ]
   - [
       "Draw the openings",
-      "From left to right, draw circles 6, 8 and 10 cm across around the marks. Set the compass to half each diameter. Check for 2 cm of card between neighbouring circles.",
+      "🧑 With an adult, set the compass to half each diameter: 3, 4 and 5 cm. From left to right, draw circles 6, 8 and 10 cm across around the marks. Check for 2 cm of card between neighbouring circles.",
     ]
   - [
       "Attach the lid",

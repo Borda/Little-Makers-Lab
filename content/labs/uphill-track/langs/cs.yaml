@@ -12,10 +12,10 @@ steps:
   - 🧑 Nech nastříhat dlouhé okraje 2 cm hluboko po 3 cm. Zoubky ohni nahoru.
   - 🟨 Posuň stohy, ať střed hladce dosedne na podlahu. Přilep konce.
   - 📏 Měř výšku dna svisle od podlahy. Vyznač 3, 5 a 7 cm na startu a po 1 cm naproti.
-  - ✅ Tipni výšku. Pusť stejný míček ze značky bez strčení. Při prvním výjezdu zapiš poslední dosaženou značku (0, pokud žádné nedosáhl).
+  - ✅ Pro každý start tipni výšku. Polož spodek míčku na značku a pusť ho. Sleduj z boku jen pravou stranu. Zapiš nejvyšší značku (0, když žádnou).
 rows: [Start (cm), Tip (cm), Výjezd (cm)]
 variants: ["3", "5", "7"]
-reason: Z kopce míček zrychlí, do kopce zpomalí. Třením se část energie mění na teplo.
+reason: Z kopce míček zrychlí, výška se mění na rychlost. Do kopce ji mění zpět, jenže tření část energie změní na teplo. Proto nevyjede tak vysoko.
 help: Nastříhejte karton. Uvolněte podlahu a zajistěte stohy. Když míček vyjede bokem, zastavte a srovnejte žlábek.
 challenges:
   - Ukaž, kde míček zrychluje.

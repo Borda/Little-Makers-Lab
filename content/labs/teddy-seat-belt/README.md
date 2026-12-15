@@ -26,7 +26,20 @@ Estimated time is 20 minutes for ages 7–12. Reuse cloth offcuts and masking ta
 
 With the [example dimensions](dimensions.yaml), the [Blender model](scripts/teddy_seat_belt.py) passed `make model teddy-seat-belt`. The unbelted bear’s body and feet touch the deck 3.2 cm above the floor, with zero initial clearance behind its back. Across the 10 cm bed, a 16 cm strip leaves a 3 cm fold at each end. The mesh checks confirmed clearance of 2 cm, 1 cm and 0 cm at the tummy, room above the feet and space to tape each fold. The saved model shows the touching position. Motion, tape adhesion, physical fit and child usability remain untested.
 
+## 🔬 Checked science
+
+- Teddy keeps moving when the wagon stops because an object resists any change in its motion (inertia).[^1]
+- A seat belt lowers the risk of dying in a crash, which is why we buckle up in a car.[^2] The card shows only that a strap shortens the toy's shift. The source gives the effect of real belts on people, and it says "up to 50%".
+- Small parts are a choking risk for children under 3, so the card keeps loose parts away from toddlers.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the wagon steps and reason.
 - **v1.0** — Reuse shared 3D helpers for length checks and bounding-box measurements after modifiers.
 - **v1.0** — Introduce *A seat belt for Teddy* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Newton's Laws of Motion, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "This tendency to resist changes in a state of motion is inertia" Fetched 2026-12-15.
+
+[^2]: Road traffic injuries, World Health Organization. <https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries>. "Wearing a seat-belt can reduce the risk of death among vehicle occupants by up to 50%." Fetched 2026-12-15.
+
+[^3]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "Don't give toys with small parts or accessories to children under 3 years old." (WebFetch only) Fetched 2026-12-15.

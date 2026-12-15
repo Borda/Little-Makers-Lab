@@ -17,6 +17,22 @@ The [model](scripts/applause_drawing.py) uses [centimetres](dimensions.yaml). Ru
 - [Audacity manual, *The Waveform*](https://www.audacityteam.org/manual/waveform/) describes a trace on a linear amplitude scale, peak measurements and the difference between peaks and perceived loudness. This card makes a relative comparison of three similar, brief sounds and provides an illustrative paper trace.
 - [NIDCD, *Protect Your Child’s Hearing*](https://www.nidcd.nih.gov/health/protect-your-childs-hearing) advises reducing noise and increasing distance from loud sources. The card uses gentle claps without headphones and well away from ears.
 
+## 🔬 Checked science
+
+- A stronger sound moves the air more: the greater a sound wave's pressure amplitude, the more the air is compressed.[^1] The card applies this only to similar claps recorded the same way, because the size of a recorded swing also depends on the microphone and its distance.
+- A waveform plots the recorded level against time, so a bigger swing is a bigger recorded level.[^2]
+- A peak is not the same as loudness: the swing of the highest peak does not match how loud a sound seems, so the card compares three similar, brief claps and does not give a loudness figure.[^3]
+- Loud sound can damage hearing, and moving away from it helps, which is why the card says to clap gently, away from ears.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the reason on swing size.
 - **v1.0** — Introduce *Claps on screen* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 17.3 Sound Intensity, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity>. "the greater its pressure amplitude, the more the air is compressed in the sound it creates." Fetched 2026-12-15.
+
+[^2]: The waveform, Audacity Manual, Audacity Team. <https://www.audacityteam.org/manual/waveform/>. "The waveform is the default way an audio track draws its audio: level plotted against time, running left to right along the timeline." Fetched 2026-12-15.
+
+[^3]: The waveform, Audacity Manual, Audacity Team. <https://www.audacityteam.org/manual/waveform/>. "it tracks perceived loudness far better than peaks do" Fetched 2026-12-15.
+
+[^4]: Protect Your Child's Hearing, National Institute on Deafness and Other Communication Disorders (NIDCD). <https://www.nidcd.nih.gov/health/protect-your-childs-hearing>. "The louder the sound, the more damage it can cause, and the faster the damage can happen." Fetched 2026-12-15.

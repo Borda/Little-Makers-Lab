@@ -14,7 +14,7 @@ steps:
   - ✅ Zapiš počet nohou v kráteru. Počítej i dotyk okraje. Kde přistaneš?
 rows: [Místo, Můj tip, Nohy v kráteru]
 variants: [A, B, C]
-reason: Když jedna noha dosedne níž, modul se může naklonit.
+reason: Noha v kráteru dosedne níž než ostatní, a modul se nakloní. Stejně se kymácí stůl, když má jednu nohu v dolíku. Proto hledej místo, kde mají všechny nohy rovnou zem.
 help: Připravte hladký kus fólie. Má ostrý okraj? Vyměňte ho.
 challenges:
   - Ukaž nohu, která se dotkne kráteru.

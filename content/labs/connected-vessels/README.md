@@ -30,6 +30,20 @@ Only geometry has been checked. Kinking, tape adhesion, visibility, settling, th
 - The [American Chemical Society’s elementary science safety guide](https://www.acs.org/content/dam/acsorg/about/governance/committees/chemicalsafety/safetypractices/safety-in-the-elementary-school-science-classroom.pdf) advises keeping materials away from the mouth and reporting spills. Follow the [family water guidance](../../guide/langs/en.md) and have an adult fill the tube from above. Never use mouth suction.
 - [Drátek lists clear 8 × 10 mm tubing](https://dratek.cz/arduino-platforma/232112-pvc-hadicka-8-x-10-mm-1-metr.html) at CZK 35 per metre. Allow about CZK 40 with tape if buying a metre and reusing a box, tray, ruler and dropper. Ask for a 54 cm offcut or have an adult prepare it beforehand. This estimate excludes delivery. No purchase or physical test is recorded.
 
+## 🔬 Checked science
+
+- Water in connected open tubes stands at the same level whatever their shape.[^1]
+- In still water the pressure depends only on depth, not on the shape of the container.[^2]
+- The pressure at a depth is the air pressure plus the pressure from the weight of the water above, so a taller column pushes harder below.[^3]
+- The card’s example of a watering-can spout: unable to verify. No source we may use was found in the checks, so the family decides whether to keep it.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, reword the question and steps, and flag the unverified watering-can example.
 - **v1.0** — Introduce *Connected vessels* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Equilibrium Tubes, UC Santa Cruz Physics Demonstration Room. <https://ucscphysicsdemo.sites.ucsc.edu/physics-5b6b-demos/equilibrium-tubes/>. "the fluid level in all the connected tubes is the same regardless of the shape." Fetched 2026-12-15.
+
+[^2]: F1-06 Water Seeks Its Own Level, Stony Brook University Physics Lab Demo. <https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level>. "To show that pressure is dependent only on depth, not the shape of the container." Fetched 2026-12-15.
+
+[^3]: 14.1 Fluids, Density, and Pressure, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure>. "the pressure of the atmosphere plus the pressure due to the weight of the fluid" Fetched 2026-12-15.

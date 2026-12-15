@@ -22,7 +22,21 @@ The 15-minute duration and ages 5–12 with assistance are estimates. Allow abou
 - [Sesame Workshop, Science Experiments Using Water](https://sesameworkshop.org/resources/science-experiments-using-water/) describes adult help and the contrast between a bead on waxed paper and water soaking into absorbent paper.
 - [US Consumer Product Safety Commission, Art Materials](https://www.cpsc.gov/FAQ/art-materials) covers children's crayons and safety labelling. Follow the [family water guidance](../../guide/langs/en.md) during the trial.
 
+## 🔬 Checked science
+
+- A drop on waxed paper stays a drop because the wax repels the water and the water sticks to itself.[^1] The source uses wax paper, not a wax crayon layer, so gaps in the crayon can still let water through.
+- Absorbent paper soaks the drop in.[^2]
+- A drop pulls into a rounded shape because of the cohesive forces of the water surface.[^3] This quote was read through WebFetch only, because the page blocks curl.
+- Drops can seep through gaps in the wax: unable to verify, no allowed source found.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on drop shape and seepage through wax gaps.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Waxed paper* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Science Experiments Using Water, Sesame Workshop. <https://sesameworkshop.org/resources/science-experiments-using-water/>. "The wax paper repels the water, and the water molecules continue to stick to themselves" Fetched 2026-12-15.
+
+[^2]: Science Experiments Using Water, Sesame Workshop. <https://sesameworkshop.org/resources/science-experiments-using-water/>. "The paper towel attracts the water and it soaks in." Fetched 2026-12-15.
+
+[^3]: Surface Tension and Water, U.S. Geological Survey. <https://www.usgs.gov/water-science-school/science/surface-tension-and-water>. "droplets of water tend to be pulled into a spherical shape by the cohesive forces of the surface layer." Fetched 2026-12-15. (WebFetch only)

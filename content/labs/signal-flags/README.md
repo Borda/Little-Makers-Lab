@@ -15,6 +15,13 @@ Use scrap paper, crayons and two blunt pencils at a clear table. Help with sciss
 
 The model checks tape overlap across the flag and pencil and separation between the two assemblies in all four pose pairs. The 5 × 5 cm flags leave 7 cm of each pencil free, with 1.86 cm minimum clearance. It shows the triangle pose. Pattern recognition, assembly on real pencils, print and family trials remain open.
 
+## 🔬 Checked science
+
+- Two independent choices multiply: 2 positions of the left flag and 2 of the right flag give 2 × 2 = 4 pairs.[^1] The page shows the rule with a dinner menu (2 × 3 × 2 = 12); the flag case is the same rule with two choices.
+
 ## 📝 Changelog
 
+- **v1.1** — Add a counting-principle source and reword the flag steps and reason.
 - **v1.0** — Introduce *Two-flag language* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 11.5 Counting Principles, Precalculus, OpenStax. <https://openstax.org/books/precalculus/pages/11-5-counting-principles>. "there are a total of 12 possible choices of one each" Fetched 2026-12-15.

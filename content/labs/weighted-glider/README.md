@@ -12,6 +12,16 @@ Move the same piece of sticky tack along one folded glider and compare the appar
 
 The Blender build checked a 2 cm spine, a 17 cm spread across the wings and the same 0.70 cm tack ball straddling the spine at 4, 8 and 12 cm from the nose. Flight behaviour, repeatability and child use await physical trials.
 
+## 🔬 Checked science
+
+- When the balance point of a paper glider is in front of the point where air lifts it, the nose drops.[^1] The page describes the nose dropping; how steep the glide becomes with the weight at 4, 8 or 12 cm is left to the child's own trials.
+- Extra weight near the nose moves the balance point forward.[^2]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the prediction, steps and challenges.
 - **v1.0** — Introduce *Glider with a sliding weight* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Exploring Paper: Paper Airplanes, page 2 of 2, Exploratorium. <https://annex.exploratorium.edu/exploring/paper/airplanes2.html>. "In a properly designed glider, the center of gravity is in front of the center of lift so that the nose of the glider drops." Fetched 2026-12-15.
+
+[^2]: Exploring Paper: Paper Airplanes, page 2 of 2, Exploratorium. <https://annex.exploratorium.edu/exploring/paper/airplanes2.html>. "The folds of paper near the front of the airplane move the center of gravity forward." Fetched 2026-12-15.

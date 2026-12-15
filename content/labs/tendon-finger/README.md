@@ -25,6 +25,19 @@ The posed geometry establishes fit. A hands-on trial is needed to evaluate which
 - The Kansas Children’s Discovery Center illustrates the use of tape, cardboard, straws and string in a simple moving hand. This activity adapts the method to one finger and puts the comparison on the endpoint. [Robotic Hand: Discovery at Home](https://kansasdiscovery.org/robotic-hand-discovery-at-home/)
 - The British Society for Surgery of the Hand describes how finger tendons connect muscle to bone, pass through tunnels and bend the fingers. [Flexor tendons](https://www.bssh.ac.uk/patients/conditions/26/flexor_tendon_injury)
 
+## 🔬 Checked science
+
+- Finger tendons are strong cords that connect the muscles of the forearm to the bones of the fingers.[^1] The card's 'forearm muscles pull tendons' wording is supported.
+- Tendons bend the fingers the way a cable pulls a bicycle brake lever, which is the idea behind the string.[^2] One string and two tape hinges simplify the real finger, which has two flexor tendons per finger and tunnels of tissue.
+- The muscles that bend the fingers into a fist sit in the forearm.[^3] The sentence names the forearm compartment; it does not say the muscle sits only there, because small muscles in the hand also act.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, name the joints in the steps and raise difficulty to medium.
 - **v1.0** — Introduce *Finger with a string tendon* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Flexor tendon injury, The British Society for Surgery of the Hand. <https://www.bssh.ac.uk/patients/conditions/26/flexor_tendon_injury>. "The flexor tendons are strong smooth cords that connect the muscles of the forearm to the bones in the fingers and thumb." Fetched 2026-12-15.
+
+[^2]: Flexor tendon injury, The British Society for Surgery of the Hand. <https://www.bssh.ac.uk/patients/conditions/26/flexor_tendon_injury>. "they bend your fingers in the manner of a bicycle brake cable" Fetched 2026-12-15.
+
+[^3]: 11.5 Muscles of the Pectoral Girdle and Upper Limbs, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs>. "The deep anterior compartment produces flexion and bends fingers to make a fist." Fetched 2026-12-15.

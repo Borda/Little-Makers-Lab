@@ -22,8 +22,27 @@ Allow 20 minutes for ages 8–12. Estimated extra cost is CZK 0 with loaned tool
 
 `make model pole-map` verified that a 4.00 cm compass lies flat and fits on A5 at all three stations. Its centre sits 3.00 cm from the nearest magnet edge and its rim clears the case by 1.00 cm. The 2.80 cm needle fits inside the compass. The illustration shows a schematic direction at the middle station. Actual field direction, tool durability, print usability and child trials remain open.
 
+## 🔬 Checked science
+
+- A compass needle is a small magnet that can rotate freely.[^1]
+- The direction of a magnetic field at a point is the direction in which the north pole of a compass needle points.[^2]
+- Like poles repel and unlike poles attract, so the bar magnet turns the needle.[^3]
+- The needle follows the local field, which near the bar magnet is mostly the magnet.[^4] Earth still adds to the local field; the card says Earth turns the needle the same way, which holds far from the magnet, not beside it.
+- Swallowed magnets need immediate medical care.[^5]
+
 ## 📝 Changelog
 
+- **v1.2** — Retitle the lab, reword the steps and reason, and add checked-science sources on magnetic poles.
 - **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Mapping magnetic poles with a compass* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Physics, 20.1 Magnetic Fields, Field Lines, and Force, OpenStax. <https://openstax.org/books/physics/pages/20-1-magnetic-fields-field-lines-and-force>. "the compass, which is simply a small, elongated magnet mounted so that it can rotate freely" Fetched 2026-12-15.
+
+[^2]: Physics, 20.1 Magnetic Fields, Field Lines, and Force, OpenStax. <https://openstax.org/books/physics/pages/20-1-magnetic-fields-field-lines-and-force>. "the direction of magnetic field lines is defined to be the direction in which the north pole of a compass needle points" Fetched 2026-12-15.
+
+[^3]: College Physics 2e, 22.1 Magnets, OpenStax. <https://openstax.org/books/college-physics-2e/pages/22-1-magnets>. "It is a universal characteristic of all magnets that like poles repel and unlike poles attract." Fetched 2026-12-15.
+
+[^4]: Geomagnetism Frequently Asked Questions, NOAA National Centers for Environmental Information. <https://www.ncei.noaa.gov/products/geomagnetism-frequently-asked-questions>. "The compass points in the directions of the horizontal component of the magnetic field where the compass is located" Fetched 2026-12-15.
+
+[^5]: Magnets, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/magnets.html>. "Seek immediate medical attention if someone swallows, or is suspected of swallowing, one or more magnets." Fetched 2026-12-15.

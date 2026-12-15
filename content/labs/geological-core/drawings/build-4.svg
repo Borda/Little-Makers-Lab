@@ -8,10 +8,11 @@
 <text x="200" y="125" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">B</text>
 <ellipse cx="290" cy="143" rx="10" ry="10" fill="#def2f8" stroke-width="2"/>
 <text x="290" y="125" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">C</text>
-<path d="M65 76v-9h45v9m0-9h90v9m0-9h90v9" fill="none" stroke="#17394b" stroke-width="3"/>
-<text x="72" y="51" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">1,5 cm</text>
-<text x="158" y="51" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">3 cm</text>
-<text x="248" y="51" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">3 cm</text>
+<path d="M65 76v-9h90v9m0-9h90v9m0-9h90v9" fill="none" stroke="#17394b" stroke-width="3"/>
+<text x="110" y="51" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">3 cm</text>
+<text x="200" y="51" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">3 cm</text>
+<text x="290" y="51" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">3 cm</text>
+<path d="M155 98v90M245 98v90" fill="none" stroke="#17394b" stroke-width="2" stroke-dasharray="6 6"/>
 <path d="M355 36l10 10 23-26" fill="none" stroke="#007976" stroke-width="5"/>
 <path d="M107 143h6m-3-3v6M197 143h6m-3-3v6M287 143h6m-3-3v6" fill="none" stroke="#17394b" stroke-width="3"/>
 </g>

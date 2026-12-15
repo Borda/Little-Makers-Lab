@@ -14,7 +14,7 @@ steps:
   - ✅ Record the complete paths. List the lights that came on in the kit separately.
 rows: [Switches, My guess, Complete paths]
 variants: [A · Both paths, B · Kitchen off, C · Bedroom off]
-reason: Each light has its own branch. Break one path and current can still flow through the other.
+reason: Each light has its own branch, its own path from + to −. Break one and current still flows through the other. That is why you can switch off the kitchen and the room stays lit.
 help: Operate the prewired kit yourself on a dry table. Keep away from outlets. Switch off if damaged or warm.
 challenges:
   - Point to the kitchen light.

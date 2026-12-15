@@ -18,14 +18,19 @@
     <circle cx="242" cy="25" r="11" fill="#FF755C"/>
   </g>
   <path d="M85 204Q86 199 91 198M235 120Q236 115 241 114M385 204Q386 199 391 198M235 24Q236 19 241 18" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
-  <!-- Measure vertically to the tabletop directly below the crown. -->
+  <!-- The question is how many coins the crown carries before the tower falls. -->
   <g stroke="#1C62A4" stroke-width="2.4" fill="none">
-    <path d="M257 14h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10M242 186h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m9 0h10m28 0h10m9 0h10m9 0h10"/>
-    <path d="M437 17V183M430 28L437 17L444 28M430 172L437 183L444 172"/>
     <path d="M92 220V246M392 220V246M94 235H193M291 235H390M105 228L94 235L105 242M379 228L390 235L379 242"/>
+  </g>
+  <g>
+    <ellipse cx="474" cy="188" rx="24" ry="8" fill="#D6DCE0" stroke="#153449" stroke-width="2.5"/>
+    <ellipse cx="474" cy="174" rx="24" ry="8" fill="#D6DCE0" stroke="#153449" stroke-width="2.5"/>
+    <ellipse cx="474" cy="160" rx="24" ry="8" fill="#D6DCE0" stroke="#153449" stroke-width="2.5"/>
+    <ellipse cx="474" cy="146" rx="24" ry="8" fill="#D6DCE0" stroke="#153449" stroke-width="2.5"/>
+    <ellipse cx="474" cy="132" rx="24" ry="8" fill="#D6DCE0" stroke="#153449" stroke-width="2.5"/>
   </g>
   <g fill="#1C62A4">
     <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" x="205" y="244">30 cm</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30" x="461" y="107">?</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30" x="474" y="125" text-anchor="middle">?</text>
   </g>
 </svg>

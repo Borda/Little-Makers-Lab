@@ -29,7 +29,13 @@
     <circle cx="256.53767051362394" cy="228.26931083836058" r="2.5" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
     <circle cx="254.3647233452108" cy="246.8060959470515" r="2.5" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
     <circle cx="251.56353202979716" cy="215.40339815964643" r="17" fill="none" stroke="#1C62A4" stroke-width="4"/>
-    <path d="M268.6 215.4L292 205.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text x="342" y="216.4" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">≤4 mm</text>
+    <path d="M268.6 215.4L298 212" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <rect x="298" y="176" width="98" height="92" rx="9" fill="#FFFBEA" stroke="#153449" stroke-width="3"/>
+    <path d="M304 192 L330 192 L330 250 L304 250Z" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+    <path d="M366 192 L390 192 L390 250 L366 250Z" fill="#53996B" stroke="#153449" stroke-width="3"/>
+    <rect x="330" y="212" width="36" height="16" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
+    <circle cx="330" cy="220" r="4" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
+    <circle cx="366" cy="220" r="4" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
+    <text x="348" y="262" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">4 mm</text>
   </g>
 </svg>

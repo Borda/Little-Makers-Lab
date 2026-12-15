@@ -16,7 +16,22 @@ The [model](scripts/crank_propeller.py) checks a 16 × 4 cm blank, mirrored 45°
 
 Use scrap paper and card, part of a tissue, a bendy straw and tape. Estimated materials used are under CZK 15. Reuse two stable empty boxes and borrow a pencil, scissors and a ruler. No purchases recorded.
 
+## 🔬 Checked science
+
+- A propeller acts like a rotating wing, and the air that passes through it is the gas being pushed.[^1][^2] The card's blades are two flat tilted flaps, not a real twisted airfoil, and "like an oar in water" is only an analogy: air is not water.
+- Reversing the direction of rotation reverses the airflow.[^3] This source is a fan maker, so it is a design reference, not a science text; a hand-cranked paper rotor may show a much weaker effect.
+- Rotating parts can grip clothing and pull skin and limbs into a dangerous position.[^4] The source covers machinery; the card applies the same caution to a light paper rotor and keeps hair and fingers away.
+
 ## 📝 Changelog
 
+- **v1.1** — Add a paper sleeve item, reword the steps and reason, and add a walkthrough drawing.
 - **v1.0** — Reuse shared 3D helpers for mesh construction.
 - **v1.0** — Introduce *Hand-cranked propeller* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Propeller Propulsion, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/propeller.html>. "the propeller acts like a rotating wing creating a lift force by moving through the air." Fetched 2026-12-15.
+
+[^2]: Propeller Propulsion, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/propeller.html>. "the gas that is accelerated, or the working fluid, is the surrounding air that passes through the propeller." Fetched 2026-12-15.
+
+[^3]: Axial Flow Fans, Fantech. <https://www.fantech.com.au/Content.aspx?ContentID=L1&category=axial-flow-fans>. "Air flow direction can be reversed on fans fitted with standard three-phase motors by simply reversing the direction of rotation." Fetched 2026-12-15.
+
+[^4]: Machine Guarding, University of Chicago Environmental Health and Safety. <https://safety.uchicago.edu/occupational-health-safety/occupational-safety/machine-guarding/>. "Rotating motion can be dangerous because it can grip clothing, and through mere skin contact force an arm or hand into a dangerous position." Fetched 2026-12-15.

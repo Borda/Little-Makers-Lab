@@ -18,8 +18,24 @@ The [model](scripts/toy_parachute.py) checks two bare balls 5 cm high at the sam
 ## 💡 Sources
 
 - [Science Buddies, Make a Parachute](https://www.sciencebuddies.org/stem-activities/parachutes) explains drag and a square canopy with four suspension lines. This version uses paper balls and taped corners, with an adult holding the canopy open for a low drop.
-- [CPSC toy safety guidance](https://www.cpsc.gov/Safety-Education/Safety-Education-Materials) covers cord entanglement and keeping strings away from young children. [NHS home safety advice](https://www.nhs.uk/baby/first-aid-and-safety/baby-and-toddler-safety/) informs the choice to avoid climbing on furniture.
+- [CPSC toy safety guidance](https://www.cpsc.gov/Safety-Education/Safety-Education-Materials) covers cord entanglement and keeping strings away from young children. [NHS home safety advice](https://www.nhs.uk/conditions/baby/first-aid-and-safety/safety/baby-and-toddler-safety/) informs the choice to avoid climbing on furniture.
+
+## 🔬 Checked science
+
+- Air pushes back against an object moving through it, and that push is drag, which slows the fall.[^1]
+- A parachute's large cross-sectional area lowers its steady falling speed.[^2] The source describes a rocket parachute reaching a steady speed; a waist-height drop is too short for that, so the card compares finishing order only and the README says a close finish may be a tie.
+- Strings and cords on toys can strangle a young child, so the threads stay away from babies and toddlers.[^3]
+- Crawling babies climb onto sofas and other furniture, which raises the risk of falling, so the card keeps everyone standing on the floor.[^4]
 
 ## 📝 Changelog
 
+- **v1.1** — Add a checked-science section with sources on drag, falling speed and safety.
 - **v1.0** — Introduce *Toy parachute* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Parachute Plummet: Physics and Aerodynamics Science Activity, Exploratorium. <https://www.exploratorium.edu/snacks/parachute-plummet>. "air is made of matter and will push back against an object moving through it." Fetched 2026-12-15.
+
+[^2]: Velocity During Recovery, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rktvrecv.html>. "The terminal velocity depends on the weight, the drag coefficient, the air density and the reference area." Fetched 2026-12-15.
+
+[^3]: Strings and Straps on Toys Can Strangle Young Children, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5100.pdf>. "Parents should never give young children toys with cords, strings, or straps that fit around the neck." Fetched 2026-12-15.
+
+[^4]: Baby and toddler safety, NHS. <https://www.nhs.uk/conditions/baby/first-aid-and-safety/safety/baby-and-toddler-safety/>. "Once they learn to crawl, babies may try to climb onto things, such as sofas, which increases the risk of falling." Fetched 2026-12-15.

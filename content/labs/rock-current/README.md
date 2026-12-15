@@ -13,7 +13,23 @@ Predict surface motion upstream, beside and downstream of one exposed rock. Draw
 
 The 32 × 20 cm molded plastic tray leaves at least 6.76 cm open on each side of the 6.42 cm wide stone. The three leaf starts clear the stone by 4.64, 2.93 and 3.67 cm. A conservative level calculation leaves at least 2.33 cm of rim headroom after a 100 ml pour into the 1 cm starting depth. The tray model verifies clearances only. Indoor flow, observation timing, site conditions, print and child trials require a family check.
 
+## 🔬 Checked science
+
+- Water forms eddies downstream of an obstruction that partly blocks the current.[^1]
+- Inside an eddy the water recirculates, with a strong flow back upstream.[^2] This is simplified: the source measures river-channel eddies behind large obstructions, not one small stone, and in a tray the water may only turn or slow, as the setup notes say.
+- Rivers show such eddies below rapids, which replaced the bridge-pier example that had no source.[^3]
+- Adults keep children under direct supervision near water.[^4]
+
 ## 📝 Changelog
 
+- **v1.2** — Reword the prediction and steps, add a reset step and checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Current behind a rock* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Effects of Three High-Flow Experiments on the Colorado River Ecosystem Downstream from Glen Canyon Dam, Arizona (Circular 1366), U.S. Geological Survey. <https://pubs.usgs.gov/circ/1366/c1366.pdf>. "Most sandbars in Grand Canyon are present in eddies downstream from obstructions that partially block the channel." Fetched 2026-12-15.
+
+[^2]: Effects of Three High-Flow Experiments on the Colorado River Ecosystem Downstream from Glen Canyon Dam, Arizona (Circular 1366), U.S. Geological Survey. <https://pubs.usgs.gov/circ/1366/c1366.pdf>. "The recirculating cell of eddy flow is clearly depicted in these measurements, as is the strong upstream flow near the left bank". Fetched 2026-12-15.
+
+[^3]: Effects of Three High-Flow Experiments on the Colorado River Ecosystem Downstream from Glen Canyon Dam, Arizona (Circular 1366), U.S. Geological Survey. <https://pubs.usgs.gov/circ/1366/c1366.pdf>. "Large, recirculating eddies are present downstream from virtually every rapid". Fetched 2026-12-15.
+
+[^4]: Světový den prevence tonutí u vody: rozhodují vteřiny, Státní zdravotní ústav. <https://szu.gov.cz/centra/centrum-podpory-verejneho-zdravi/svetovy-den-prevence-tonuti-u-vody-rozhoduji-vteriny/>. "Mějte děti u vody vždy pod přímým dohledem." Fetched 2026-12-15 (WebFetch only; the site blocks curl).

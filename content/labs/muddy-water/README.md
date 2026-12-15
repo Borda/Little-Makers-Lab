@@ -16,7 +16,19 @@ Run `make model muddy-water` from the repository root. Two funnels seated on 5.6
 
 Checked the standalone illustrated and vector A4 pages in `build/labs/cs/muddy-water.pdf` and `build/labs/vector/cs/muddy-water.pdf`, including diagram labels, navigation and comparison panels. English was checked against the Czech source. Physical trials, printing and child trials remain pending.
 
+## 🔬 Checked science
+
+- Clear-looking water can still carry germs, so it can be unsafe to drink.[^1][^2]
+- Cloudy water is first filtered through a clean cloth, paper towel or coffee filter to take out the particles.[^3] The source supports pre-filtering cloudy water, not that every fine clay particle is caught, so the lab compares visibility instead of promising clear water.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science section with sources on cloudy and clear-looking water safety.
 - **v1.0** — Split drawing sources onto one element per line. Rendered artwork is unchanged.
 - **v1.0** — Introduce *Cloudy water* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Water treatment for hiking, camping and travelling, U.S. Centers for Disease Control and Prevention. <https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html>. "Water containing germs that can make you sick—including bacteria, viruses, and parasites—sometimes looks clean." Fetched 2026-12-15.
+
+[^2]: Water treatment for hiking, camping and travelling, U.S. Centers for Disease Control and Prevention. <https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html>. "Drinking water straight from a clear mountain stream is generally not safe." Fetched 2026-12-15.
+
+[^3]: Making water safe in an emergency, U.S. Centers for Disease Control and Prevention. <https://www.cdc.gov/water-emergency/about/index.html>. "If the water is cloudy, first filter it through a clean cloth, paper towel, or coffee filter." Fetched 2026-12-15.

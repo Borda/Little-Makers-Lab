@@ -18,7 +18,20 @@ Estimated extra cost is CZK 0 with paper scraps, a borrowed ruler and a dark mar
 
 [Teach Computing’s Robot algorithms unit](https://teachcomputing.org/curriculum/key-stage-1/programming-a-robot-algorithms) includes predicting and debugging instruction sequences. This card uses a paper token and sets one fault on a fixed map so the effects of three choices for the same command can be compared.
 
+## 🔬 Checked science
+
+- Fixing the commands is called debugging: finding and correcting errors in a program.[^1]
+- A row of commands run in order is an algorithm, a set of ordered steps a person can follow.[^2]
+- Predicting what a sequence of commands does, then debugging it, is taught as primary computing.[^3]
+
 ## 📝 Changelog
 
+- **v2.0** — Replace the Improve idea with a path-counting challenge and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Lost paper robot* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Primary computing glossary, Teach Computing (National Centre for Computing Education). <https://teachcomputing.org/primary-computing-glossary>. "The process of finding and correcting errors in a program." Fetched 2026-12-15.
+
+[^2]: Primary computing glossary, Teach Computing (National Centre for Computing Education). <https://teachcomputing.org/primary-computing-glossary>. "A precise set of ordered steps that can be followed by a human and implemented on a computer to achieve a task." Fetched 2026-12-15.
+
+[^3]: Programming A: Robot algorithms, Teach Computing (National Centre for Computing Education). <https://teachcomputing.org/curriculum/key-stage-1/programming-a-robot-algorithms>. "the use of logical reasoning to predict outcomes." Fetched 2026-12-15.

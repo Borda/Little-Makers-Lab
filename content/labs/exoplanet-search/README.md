@@ -14,6 +14,22 @@ The [model](scripts/exoplanet_search.py) lays out three rows of seven 2.45 × 2.
 
 When a planet passes between us and its star, it blocks some of the starlight. If the geometry stays the same, this transit recurs each orbit. Equal intervals between dips suggest a candidate for follow-up. Other events or instrument effects can mimic this pattern. The activity uses two deliberately simplified brightness levels with complete coverage, and the symbols mark levels rather than star sizes. See [NASA's description of transits](https://science.nasa.gov/exoplanets/whats-a-transit/) and its [search and follow-up process](https://science.nasa.gov/universe/exoplanets/how-do-you-find-and-confirm-a-planet-10-things-about-the-search-for-exoplanets/).
 
+## 🔬 Checked science
+
+- A planet passing in front of its star dims the starlight very slightly.[^1]
+- Dips of the same size that repeat on a regular schedule may indicate a planet, and the gap between dips is its orbital period. The source says "may": the pattern is a candidate, not proof.[^2]
+- Not every dip comes from a planet: a companion star, asteroids or dust can also make a regular dip. The card uses only two brightness levels and complete data, which real surveys do not have.[^3]
+- The card compares the dimming to an ant in front of a searchlight, which is the comparison NASA uses. The real dip is far smaller than the card's brightness symbols suggest.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked NASA sources for the dip and the ant-in-searchlight comparison.
 - **v1.0** — Introduce *Planet hunt* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: What's a Transit?, NASA Science. <https://science.nasa.gov/exoplanets/whats-a-transit/>. "the planet passing in front of its star ever so slightly dims its light." Fetched 2026-12-15.
+
+[^2]: How Do You Find and Confirm a Planet? 10 Things About the Search for Exoplanets, NASA Science. <https://science.nasa.gov/universe/exoplanets/how-do-you-find-and-confirm-a-planet-10-things-about-the-search-for-exoplanets/>. "If the star’s light lessens by the same amount on a regular basis -- for example, every 10 days -- this may indicate a planet". Fetched 2026-12-15.
+
+[^3]: How Do You Find and Confirm a Planet? 10 Things About the Search for Exoplanets, NASA Science. <https://science.nasa.gov/universe/exoplanets/how-do-you-find-and-confirm-a-planet-10-things-about-the-search-for-exoplanets/>. "Not all dips in a star's brightness are caused by transiting planets." Fetched 2026-12-15.
+
+[^4]: May's Night Sky Notes: How Do We Find Exoplanets?, NASA Science. <https://science.nasa.gov/solar-system/skywatching/night-sky-network/may2025-night-sky-notes/>. "If you can imagine trying to detect the dip in light from a massive searchlight when an ant crosses in front of it". Fetched 2026-12-15.

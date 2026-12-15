@@ -18,8 +18,19 @@ An adult supervises, checks the cases and tape, and holds the fixed carriage. Us
 
 The [model](scripts/magnetic_train.py) checked all three configurations at a 1.00 cm gap. Each 6 cm case projects 0.35 cm past the facing end of its 8 cm deck. The eight wheels contact the floor and have 0.18 cm side clearance from the decks. The illustration shows the initial N–N setup. The model establishes fit and alignment. The free carriage’s movement, print output and use by a child need family trials.
 
+## 🔬 Checked science
+
+- Like magnetic poles push apart and unlike poles pull together, so the carriages approach at N-S and move away at N-N and S-S.[^1] Whether the free carriage visibly rolls also depends on wheel drag and the gap, which the card says in its trial.
+- Swallowed magnets are dangerous and need immediate medical care, which is why the card allows only large, weak, sealed magnets.[^2] Health Canada warns about small, powerful magnets; the card uses large, weak, enclosed ones, so the rule is stricter than the page requires.
+- A magnetic bag clasp closes only with the right side facing: unable to verify. No allowed source found for this everyday example, so the family decides whether to keep it.
+
 ## 📝 Changelog
 
+- **v1.2** — Add magnet safety sources and reword the carriage setup and pole-pair steps.
 - **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Carriages without a coupling* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: College Physics 2e, 22.1 Magnets, OpenStax. <https://openstax.org/books/college-physics-2e/pages/22-1-magnets>. "It is a universal characteristic of all magnets that like poles repel and unlike poles attract." Fetched 2026-12-15.
+
+[^2]: Magnets, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/magnets.html>. "Seek immediate medical attention if someone swallows, or is suspected of swallowing, one or more magnets." Fetched 2026-12-15.

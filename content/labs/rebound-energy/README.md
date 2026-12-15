@@ -12,7 +12,17 @@ Choose a clear, dry indoor floor. An adult attaches the measure securely and che
 
 The [scene](scripts/rebound_energy.py) checks the scale zero against the floor and the [6 cm ball](dimensions.yaml) at floor contact and both release heights. The scale zero matched the floor, and the ball bottom measured 0, 60 and 80 cm with 5.5 cm lateral clearance from the scale. The three peaks in the comparison drawing are schematic. Bounce heights, use by children and printed legibility await a family trial.
 
+## 🔬 Checked science
+
+- Falling turns height into motion energy: the gain in motion energy equals the loss in height energy.[^1]
+- In a collision that is not perfectly elastic, the system loses motion energy, and the lost part goes into squashing and into heat and sound.[^2] The source's example is a car and a truck, not a ball. A ball follows the same rule, and the card's wording is a simplified model.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources and reword the slow-motion video step and the bounce explanation.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Energy in a bounce* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: University Physics Volume 1, section 8.3 Conservation of Energy, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy>. "This increase in kinetic energy equals the decrease in the gravitational potential energy". Fetched 2026-12-15.
+
+[^2]: University Physics Volume 1, section 9.4 Types of Collisions, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions>. "converted some of the initial kinetic energy to other forms (presumably the deformation of the car and truck and some heat and sound)". Fetched 2026-12-15.

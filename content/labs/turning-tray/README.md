@@ -12,6 +12,19 @@ Compare how much a tray resists the same quarter turn when it slides on a box li
 
 `make model turning-tray` measured six ball seats, 1.6 cm of lift on the marbles, and 1.5 cm minimum centred side clearance. The same tray rests on the lid floor in the control. The model establishes static placement. Rolling, tactile differences, child use and print trials remain open.
 
+## 🔬 Checked science
+
+- Rolling on balls needs far less force than sliding.[^1] The source compares a sliding crate with one on a few balls. The marble turntable has loose marbles in a cardboard cage, not a precision bearing.
+- Wheel hubs use rolling bearings.[^2] The source describes a car's hub bearing, which uses balls or rollers in a precise ring. The card's "use them too" holds for rolling balls or rollers in a bearing, not for loose marbles.
+- Marbles are a choking hazard for young children.[^3] The source is about labelling toys. It supports the card's advice to supervise and store marbles out of younger children's reach.
+
 ## 📝 Changelog
 
+- **v1.1** — Turn the tray between two taped markers instead of one mark, and add checked-science sources.
 - **v1.0** — Introduce *Marble turntable* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 10.11 Bearings, Applied Mechanics (Machine Elements), Jönköping University. <https://mechanics.ju.se/MachineElements/bearings.html>. "A crate pushed over a floor needs a large force, the same crate on a few balls a small one" Fetched 2026-12-15.
+
+[^2]: 10.11 Bearings, Applied Mechanics (Machine Elements), Jönköping University. <https://mechanics.ju.se/MachineElements/bearings.html>. "or a car’s wheel hub, whose bearing unit is a double-row angular contact bearing mounted back to back" Fetched 2026-12-15.
+
+[^3]: Small Parts and Choking Hazard Labeling FAQs, US Consumer Product Safety Commission. <https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs>. "those children could choke on the small part, balloon pieces, small ball, or marble." Fetched 2026-12-15.

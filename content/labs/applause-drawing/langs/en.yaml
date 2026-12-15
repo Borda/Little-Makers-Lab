@@ -5,6 +5,8 @@ materials:
 tools:
   - item: 📏 Ruler
   - item: ✏️ Pencil
+  - item: 🧰 Phone that records sound
+    detail: optional, borrowed
 steps:
   - At a table, look at A, B and C. Guess which clap was strongest.
   - 📏 For each clap, measure the furthest point above or below the centre line.
@@ -12,7 +14,7 @@ steps:
   - 🧑 Want your own graph? Make 3 claps of different strengths from one spot, with pauses. Leave the phone still.
 rows: [Clap, My guess, Rank]
 variants: [A, B, C]
-reason: For similar claps a larger swing usually means a stronger sound.
+reason: A stronger clap shakes the air more, so the microphone records a larger swing. For similar claps you can tell the stronger one by its larger swing.
 help: Start the optional waveform recording in a quiet room. Clap gently, away from ears. Stop if anyone is bothered by the sound.
 challenges:
   - Point to the quiet gaps between the claps.

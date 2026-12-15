@@ -32,6 +32,23 @@ These are geometry checks. With equal gaps, the centre line continues the same v
 
 Follow the [Smithsonian’s guidance on torch use](https://hirshhorn.si.edu/explore/mini-art-lesson-illumination-station/). Use only the LED torch indoors, never sunlight. Keep the light away from faces. Never look through the hole. Switch off if dazzled or if a card falls. Check that the battery cover is secure. Following the [Fenton History Center’s guidance on making holes in card](https://fentonhistorycenter.org/wp-content/uploads/2021/04/Fenton-Kids-Activity-Whirlygig-Instructions.pdf), only the adult uses the pointed skewer.
 
+## 🔬 Checked science
+
+- Light travels in straight lines, so a ray from a high torch slopes down to the hole and keeps going down.[^1]
+- A pinhole camera makes a small upside-down image.[^2]
+- Each point of light makes its own inverted image point, so a higher torch gives a lower spot.[^3] Simplified: the source shows an array of LEDs, while the card moves a single torch and treats its lens as a point.
+- A larger hole gives a brighter but less focused image, which is why the card uses a small 2 mm hole.[^4] Simplified: the source gives the trend only, not the 2 mm figure.
+- Keep the torch light out of eyes: unable to verify with a source opened in this session.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on the pinhole image and note the unverified torch-light safety point.
 - **v1.0** — Introduce *Indoor pinhole camera* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Light and shadows, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/2771-light-and-shadows>. "light rays travel in a straight line at nearly 300,000 kilometres per second." Fetched 2026-12-15.
+
+[^2]: Pinhole cameras and eyes, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/58-pinhole-cameras-and-eyes>. "describe how a pinhole camera produces a small upside-down image" Fetched 2026-12-15.
+
+[^3]: Introducing a pinhole, Physics Lab demonstrations, University of Colorado Boulder. <https://physicslabs.colorado.edu/demos/optics/geometrical-optics/pinhole/introducing-a-pinhole/>. "each point source creates a distinct inverted image point" Fetched 2026-12-15.
+
+[^4]: Pinhole cameras and eyes, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/58-pinhole-cameras-and-eyes>. "explain why a larger hole produces a brighter but less focused image" Fetched 2026-12-15.

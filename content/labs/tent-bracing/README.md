@@ -12,8 +12,16 @@ The [geometry file](dimensions.yaml) specifies the fold and anchor distances. Bl
 
 ## 💡 Sources
 
-- [REI tent setup](https://www.rei.com/learn/expert-advice/tent-set-up.html) explains how tent guy points and line direction help stabilise a shelter. The model applies a gentle repeatable pull at one point in place of wind on an entire tent.
+- The model applies a gentle repeatable pull at one point in place of wind on an entire tent. The guy-line cause is anchored in the Checked science section.
+
+## 🔬 Checked science
+
+- A string or rope can only pull along its own length, so a guy line can hold the roof only by pulling back along its own length, against the pull on the tent.[^1] The source treats an ideal flexible connector; real string stretches and sags a little, which is why the card tapes the line only just taut.
+- A tent rope at a peg works the same way: unable to verify. No allowed source for tent guy lines was found, so the sentence is listed for the family as an unsupported everyday example.
 
 ## 📝 Changelog
 
+- **v1.1** — Reword the materials and steps, add a guy-line explanation and checked-science sources.
 - **v1.0** — Introduce *A tent with a guy line* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 4.5 Normal, Tension, and Other Examples of Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces>. "Any flexible connector, such as a string, rope, chain, wire, or cable, can exert pulls only parallel to its length" Fetched 2026-12-15.

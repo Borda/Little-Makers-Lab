@@ -1,5 +1,5 @@
 title: Coat hanger scales
-question: 🔮 Predict – Will three coloured pencils balance the eraser?
+question: 🔮 Predict – How many coloured pencils will balance the eraser?
 materials:
   - item: 🥛 2 matching cups
     detail: Ø 7 cm, 7.5 cm tall
@@ -11,12 +11,12 @@ tools:
   - item: ✏️ Matching coloured pencils (9 cm) and 🧽 eraser
 steps:
   - 🧑 Hang the hanger on the drying rack. The notches must be equally far from the hook.
-  - 🟨 Tape the ends of each string on opposite sides below the cup rim and the midpoints into the notches. Adjust the mounts to level the empty scales.
+  - 🟨 Tape the ends of each string on opposite sides below the cup rim and the midpoints into the notches. Does one empty cup hang higher? Stick a bit of tape on it.
   - Put the eraser on the left. Record your guess. Add pencils one at a time on the right and let the scales settle.
   - ✅ Record the count at balance or both counts at the tipping point. Take out the pencils and repeat.
 rows: [Trial, Guess (pencils), Result (pencils)]
 variants: ["1", "2", "3"]
-reason: With equal arms, the heavier side dips. When did the eraser dip?
+reason: Both arms are the same length, so the heavier cup turns the hanger harder and dips. The hanger hangs level only when both cups carry the same weight. Old balance scales worked this way.
 help: Secure the rack. Stop if it moves. Put strings away.
 challenges:
   - Point to the heavier side.
@@ -42,5 +42,5 @@ construction:
     ]
   - [
       "Level the empty scales",
-      "Let the empty cups hang freely. Compare the rim heights and adjust the attachments until they match. The bottoms should clear the rack even when the hanger tilts a little.",
+      "Let the empty cups hang freely. Compare the rim heights. Stick a bit of tape on the cup that hangs higher. Add more until the rims are level. The bottoms should clear the rack even when the hanger tilts a little.",
     ]

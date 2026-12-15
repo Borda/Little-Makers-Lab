@@ -16,6 +16,21 @@ The [model](scripts/mandarin_sections.py) uses the [illustrative dimensions](dim
 - [Anatomical aspects of juice sacs of Satsuma mandarin](https://www.jstage.jst.go.jp/article/jjshs1925/56/4/56_4_375/_article) describes a sac's shape and its connection to the segment. This lab uses a paper wet spot to make the released juice visible.
 - [FDA produce handling](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) covers washing hands, rinsing before peeling and using a clean work surface.
 
+## 🔬 Checked science
+
+- A juice sac is built from layers of cells, and the juice sits in a very large compartment (the vacuole) inside the sac's cells.[^1][^2] The card's picture of a sealed sac is simplified: the source calls "sac of juice" misleading, so the card now says the juice is shut inside tiny cells.
+- Wash your hands and rinse the fruit under running water before preparing it.[^3][^4] The source says no soap or produce wash for the fruit, so the card says only "rinse".
+- A spoon crushes the cells, so the juice runs out onto the napkin, and juice squirts out the same way when you bite a segment: unable to verify, no allowed source found that describes the cells breaking.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the juice sac steps, prediction and reason.
 - **v1.0** — Introduce *Inside a mandarin* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Primary Metabolism in Citrus Fruit as Affected by Its Unique Structure, Frontiers in Plant Science via PubMed Central (NIH). <https://pmc.ncbi.nlm.nih.gov/articles/PMC6775482/>. "It is often referred to as a “sac of juice,” but this is misleading; the juice sac is composed of various layers of cells." Fetched 2026-12-15.
+
+[^2]: Primary Metabolism in Citrus Fruit as Affected by Its Unique Structure, Frontiers in Plant Science via PubMed Central (NIH). <https://pmc.ncbi.nlm.nih.gov/articles/PMC6775482/>. "the vacuole of the juice sac cell becomes greatly enlarged, occupying over 90% of the total cell volume." Fetched 2026-12-15.
+
+[^3]: Selecting and Serving Produce Safely, U.S. Food and Drug Administration. <https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely>. "Wash your hands for at least 20 seconds with soap and warm water before and after preparation." Fetched 2026-12-15.
+
+[^4]: Selecting and Serving Produce Safely, U.S. Food and Drug Administration. <https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely>. "Wash all produce thoroughly under running water before preparing and/or eating." Fetched 2026-12-15.

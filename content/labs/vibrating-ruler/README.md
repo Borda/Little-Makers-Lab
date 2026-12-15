@@ -28,6 +28,19 @@ All four settings passed the static mesh checks. Both opening views show the 10 
 - The [National Science Teaching Association’s Sound All Around guide, p. 27](https://static.nsta.org/pdfs/EbookTeachersGuideSample-SoundAllAround.pdf#page=27) links a shorter projecting length to faster vibration and higher pitch and calls for eye protection.
 - [Sensational Science, Good Vibrations, p. 26](https://www.scdi.org.uk/wp-content/uploads/Sensational-Science.pdf#page=26) warns about slipping and snapping. Here an adult holds the ruler directly, following the hand placement in [Cal Poly Pomona’s sound lesson, p. 10](https://www.cpp.edu/respect/resources/documents_1st/sound/gr1.sound_lesson1a.pdf#page=10). The selected marks and small fingertip movement are design choices.
 
+## 🔬 Checked science
+
+- A shorter free end of a ruler vibrates faster and gives a higher note.[^1] The source shows the order of the notes only. The earlier card wording that a shorter end "is stiffer" is not in any source read, so the card now says only that a shorter end vibrates faster.
+- Faster vibration, meaning a higher frequency, is heard as a higher pitch.[^2]
+- A flexible strip held at a table edge can slip or snap, so eye protection is advised.[^3] The adult hold and the 2 mm press are design choices of this card, not science.
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the 2 mm press as two marks and rewrite the pitch reason.
 - **v1.0** — Introduce *Ruler on the table edge* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Sound All Around, Teacher's Guide (p. 27), National Science Teaching Association (a teachers' association, not a listed source kind). <https://static.nsta.org/pdfs/EbookTeachersGuideSample-SoundAllAround.pdf>. "will increase in speed of vibration and rise in pitch according to the length of the ruler overhanging the table". Fetched 2026-12-15.
+
+[^2]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "In general, high pitch sounds have higher frequency and low pitch sounds have lower frequency". Fetched 2026-12-15.
+
+[^3]: Sound All Around, Teacher's Guide (p. 27), National Science Teaching Association. <https://static.nsta.org/pdfs/EbookTeachersGuideSample-SoundAllAround.pdf>. "Students must wear eye protection (safety glasses or goggles) when participating in this activity." Fetched 2026-12-15.

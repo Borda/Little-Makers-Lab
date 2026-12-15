@@ -13,6 +13,25 @@ Compare one light brush across the outside tip of your own nose with the index a
 
 `make model two-noses` checked that the 1.3 cm pads contact opposite sides of one 2.1 cm nose-tip sphere in both poses. The same fingers exchange contact sides in the crossed pose. Minimum clearance at measured sections is 0.18 cm in each pose. The clay shapes model contact only. The reported sensation and comfort depend on the person. Family and print trials are pending.
 
+## 🔬 Checked science
+
+- With crossed fingers, one object touching where the two fingertips meet is felt as two objects.[^1] Aristotle's illusion is the usual name for this.
+- The crossed fingertips touch skin areas that are not neighbours and usually send signals to separate spots in the brain.[^2] The card says the touch comes from different finger sides.
+- The same illusion works on one's own nose: rubbing the nose tip with crossed index and middle fingers feels like two noses.[^3]
+- The illusion is stronger with closed eyes, because seeing the object gives information of one object.[^4] The source states this about the pebble version.
+- The CDC advises washing hands before touching the face.[^5]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on the crossed-finger illusion and hand hygiene.
 - **v1.0** — Introduce *Two noses* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Aristotle's illusion reveals interdigit functional somatosensory alterations in focal hand dystonia (Tinazzi et al.), Brain 2013, PubMed, National Library of Medicine. <https://pubmed.ncbi.nlm.nih.gov/23404333/>. "In this illusion, one object touching the contact point of two crossed fingertips is perceived as two objects by a blindfolded subject." Fetched 2026-12-15.
+
+[^2]: Aristotle's illusion reveals interdigit functional somatosensory alterations in focal hand dystonia (Tinazzi et al.), Brain 2013, PubMed, National Library of Medicine. <https://pubmed.ncbi.nlm.nih.gov/23404333/>. "The illusory doubling sensation is because of the fact that the contact point between the crossed fingers consists of non-adjacent and functionally unrelated skin regions" Fetched 2026-12-15.
+
+[^3]: Classic Illusions of Auditory Time Perception (ten Hoopen), Journal of the Human-Environmental System 11(1), Japan Society of Human-Environment System. <https://www.jstage.jst.go.jp/article/jhes/11/1/11_1_27/_pdf>. "Rubbing the tip of one’s nose up and down with crossed index and middle fingers yields the sensation of touching two noses." Fetched 2026-12-15.
+
+[^4]: Classic Illusions of Auditory Time Perception (ten Hoopen), Journal of the Human-Environmental System 11(1), Japan Society of Human-Environment System. <https://www.jstage.jst.go.jp/article/jhes/11/1/11_1_27/_pdf>. "stronger with closed eyes, because seeing the pebble gives information of one object" Fetched 2026-12-15.
+
+[^5]: Healthy Habits: Facial Cleanliness, Centers for Disease Control and Prevention. <https://www.cdc.gov/hygiene/about/facial-cleanliness.html>. "Protect yourself by washing your hands before touching your face and by washing your face regularly." Fetched 2026-12-15.

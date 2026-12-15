@@ -16,6 +16,16 @@ Allow about 20 minutes for ages 6–12. Estimate CZK 10–30 for part of a head 
 
 The [model](scripts/animal_camouflage.py) uses 8.4 × 4.8 cm illustrative leaves and six matching 4 × 1.2 cm paper outlines. Running `make model animal-camouflage` measured a minimum 0.94 cm margin to the sides for each paper outline and confirmed that the leaf footprints were separate. Sizes other than the cutout length are illustrative.
 
+## 🔬 Checked science
+
+- Background matching, a similar colour and pattern to the surroundings, is a common way for animals to avoid being detected.[^1] The source tests birds and people, not paper cutouts, and the red and green papers also differ in lightness.
+- An animal that matches its background looks like part of it, so a searcher passes over it.[^2] A green grasshopper hiding in grass and the idea that the eye finds an animal by the edge where colour changes are unable to verify, so the card no longer states them.
+
 ## 📝 Changelog
 
+- **v1.1** — Rewrite the caterpillar test steps and reason to explain how background matching hides shapes.
 - **v1.0** — Introduce *Camouflage in nature* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Optimal background matching camouflage, The Royal Society (Proceedings B), full text via Europe PMC. <https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5524497/fullTextXML>. "Background matching is the most familiar and widespread camouflage strategy: avoiding detection by having a similar colour and pattern to the background." Fetched 2026-12-15.
+
+[^2]: Optimal background matching camouflage, The Royal Society (Proceedings B), full text via Europe PMC. <https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5524497/fullTextXML>. "the animal looks like and, if successful, is indistinguishable from a sample of the background" Fetched 2026-12-15.

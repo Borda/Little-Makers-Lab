@@ -7,8 +7,8 @@ materials:
   - item: 📄 4 opaque paper scraps
     detail: 5 × 6 cm
 tools:
-  - item: 📏 1 ruler
-  - item: ✏️ 1 pencil
+  - item: 📏 Ruler and pencil
+  - item: ✂️ Scissors for the adult
 steps:
   - At a table, divide the card into four equal spaces. Write 8, 4, 2, 1 from the left.
   - For each target, write which numbers you’d leave visible.
@@ -16,7 +16,7 @@ steps:
   - ✅ Missed the target? Move the covers and retry. Uncover all before the next target.
 rows: [Target, My guess, Sum]
 variants: ["10", "7", "0"]
-reason: Visible spaces add their value. Covered ones add zero.
+reason: Each space is worth double its neighbour. Visible adds its value, covered adds zero.
 help: Prepare the scraps. If one slips, help cover the whole number again.
 challenges:
   - Cover only 8. How much does the sum fall?

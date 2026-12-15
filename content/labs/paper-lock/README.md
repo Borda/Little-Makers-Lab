@@ -4,7 +4,7 @@ Build a paper lock and find which pair of bolt settings lets the same key throug
 
 ## 🧪 Family trial
 
-Work at a dry, level indoor table. An adult supervises age-appropriate scissors and cuts the three enclosed openings on a cutting mat. Put the blade away immediately. This follows Health Canada's guidance on the risk of cuts and close supervision during children's crafts. [Health Canada, Arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html#s5)
+Work at a dry, level indoor table. An adult supervises age-appropriate scissors and cuts the three enclosed openings on a cutting mat. Put the blade away immediately. This follows Health Canada's guidance on the risk of cuts and close supervision during children's crafts. [Health Canada, Arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html)
 
 The template uses one A4 sheet of light card and four short strips of tape. Use ordinary printer paper mounted with a glue stick on light card if the printer cannot take card. The estimated material cost is CZK 5–20 using existing household supplies and existing or borrowed tools. Ages 7–12 and 25–35 minutes are design estimates.
 
@@ -25,6 +25,19 @@ The [geometry check](scripts/paper_lock.py) measures evaluated mesh bounds and c
 
 The rigid model checks fit and obstruction. Cutting accuracy, paper stiffness, hand placement and a child following the instructions still need a printed family trial. Keep the mat flat and stop if a bolt shifts or the key folds.
 
+## 🔬 Checked science
+
+- An “and” statement is true only if both parts are true, so the key passes only when both bolt windows are over the mat window.[^1]
+- Scissors and blades cause cuts in children’s crafts.[^2]
+- An adult supervises children closely during crafts, so the adult cuts the windows.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on logic and craft safety, and reword the safety text.
 - **v1.0** — Introduce *Two-condition paper lock* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Basic Forms of Statements, Stanford University (philosophy course page). <https://web.stanford.edu/~bobonich/terms.concepts/basic.statements.html>. "a conjunction is true only if both its conjuncts are true, but false otherwise." Fetched 2026-12-15.
+
+[^2]: Use arts and crafts materials safely, Health Canada. <https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html>. "cuts from scissors or blades" Fetched 2026-12-15.
+
+[^3]: Use arts and crafts materials safely, Health Canada. <https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html>. "Supervise children closely at all times." Fetched 2026-12-15.

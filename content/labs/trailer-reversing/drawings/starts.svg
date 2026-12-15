@@ -25,9 +25,14 @@
     <circle cx="85" cy="32" r="2"/>
     <circle cx="145" cy="32" r="2"/>
   </g>
-  <path d="M107 14v10m60-10v12" fill="none" stroke="#416c86" stroke-width="1.5"/>
+  <g fill="none" stroke="#416c86" stroke-width="1.2" stroke-linecap="round">
+    <path d="M113 28.2H119M116 28.2V32M113.5 32H118.5" stroke-dasharray="none"/>
+    <path d="M173 35.8H179M176 35.8V32M173.5 32H178.5"/>
+    <path d="M119 26V16"/>
+    <path d="M177 38V46"/>
+  </g>
   <g font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" fill="#26465e">
-    <text x="106" y="12" text-anchor="middle">1 cm</text>
-    <text x="163" y="12" text-anchor="middle">1 cm</text>
+    <text x="119" y="13" text-anchor="middle">1 cm</text>
+    <text x="179" y="58" text-anchor="end">1 cm</text>
   </g>
 </svg>

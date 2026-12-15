@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<text x="30" y="33" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">0</text>
-<path d="M60 25h49h6h151h6H370" stroke="#8546A4" stroke-width="6" fill="none" />
-<text x="30" y="112" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">1</text>
-<path d="M60 104h49l3 -40 3 40h151h6H370" stroke="#8546A4" stroke-width="6" fill="none" />
-<text x="30" y="205" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">2</text>
-<path d="M60 197h49l3 -40 3 40h151l3 -40 3 40H370" stroke="#8546A4" stroke-width="6" fill="none" />
-<path d="M141 64h12v40h-12" stroke="#153449" stroke-width="3" fill="none" />
-<text x="203" y="94" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">1 cm</text>
-<path d="M112 121v25m-9 -10l9 10 9 -10" stroke="#066E69" stroke-width="5" fill="none" />
-<path d="M269 121v25m-9 -10l9 10 9 -10" stroke="#066E69" stroke-width="5" fill="none" />
+<path d="M40 64H360" stroke="#8546A4" stroke-width="6" fill="none" />
+<path d="M170 46V82M230 46V82" stroke="#bc3b25" stroke-width="4" fill="none" />
+<path d="M118 22H156m-14 -9l14 9 -14 9" stroke="#066E69" stroke-width="5" fill="none" />
+<path d="M282 22H244m14 -9l-14 9 14 9" stroke="#066E69" stroke-width="5" fill="none" />
+<path d="M170 98H230M170 92V104M230 92V104" stroke="#153449" stroke-width="3" fill="none" />
+<text x="200" y="128" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">2 cm</text>
+<path d="M80 84V138m-10 -12l10 12 10 -12" stroke="#066E69" stroke-width="5" fill="none" />
+<path d="M40 196H197l3 -34 3 34H360" stroke="#8546A4" stroke-width="6" fill="none" />
+<path d="M198 196V166M202 196V166" stroke="#bc3b25" stroke-width="3" fill="none" />
+<path d="M222 162H234M222 196H234M228 162V196" stroke="#153449" stroke-width="3" fill="none" />
+<text x="248" y="187" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">1 cm</text>
 </svg>

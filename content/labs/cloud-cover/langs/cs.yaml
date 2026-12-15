@@ -9,11 +9,11 @@ tools:
 steps:
   - Prohlédni si obrázky dole. Ke každému zapiš tip, kolik ze 16 teček leží v mraku.
   - ↪️ Přehni papír na proužek s rovnou hranou. Přilož ji těsně pod první řadu teček.
-  - Spočítej jen tečky v bílém mraku. Posouvej proužek pod další řady a počty sečti.
+  - Za každou tečku v bílém mraku udělej na proužek čárku. Okrajová tečka se počítá, když je víc než půlka v bílé. Posouvej proužek pod další řady. Čárky spočítej.
   - ✅ Zapiš součet z 16. Stejně projdi B i C. Vyšel ti tip, kde je mraků nejvíc?
 rows: [Obrázek, Tip z 16, Počet z 16]
 variants: [A, B, C]
-reason: Každá tečka zastupuje stejně velký dílek oblohy. Kolik jich leží v mraku?
+reason: Každá tečka zastupuje stejně velký dílek oblohy, proto víc teček v mraku znamená víc zakrytého nebe.
 help: Pracujte uvnitř s obrázky. Připomeňte dítěti, aby se nikdy nedívalo přímo do Slunce.
 challenges:
   - Ukaž tečku v mraku a tečku v modré obloze.

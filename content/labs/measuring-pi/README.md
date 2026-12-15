@@ -27,6 +27,19 @@ The [model](scripts/measuring_pi.py) checks the diameter and follows the 256 edg
 
 These are geometry checks from `make model measuring-pi`. Each polygonal turn differs from π times the diameter by less than 0.001 cm. The fit calculation treats the paper as a surface. Real paper thickness, tension and the accuracy of the mark can change the reading. Simulation, a physical trial and a child-led test are pending.
 
+## 🔬 Checked science
+
+- The circumference divided by the diameter is the same number, pi, for every circle, big or small.[^1] Paper strips give a scatter around it because of slack and an off-centre diameter, so the three quotients will not match exactly.
+- Pi is about 3.14 for everyday work.[^2] The card says "about 3.14" because pi never ends.
+- Children need supervision with sharp scissors, and scissors should have rounded ends.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Rewrite the reason around pi and add checked-science sources on the circle ratio.
 - **v1.0** — Introduce *Discovering pi* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: What Is Pi?, NASA. <https://www.nasa.gov/learning-resources/what-is-pi/>. "Pi is the circumference of a circle divided by the circle’s diameter. Pi is the same for any circle, no matter how big or small." Fetched 2026-12-15.
+
+[^2]: What Is Pi?, NASA. <https://www.nasa.gov/learning-resources/what-is-pi/>. "Usually, the approximation of 3.14 is precise enough." Fetched 2026-12-15.
+
+[^3]: Scissor Skills, pre-scissor activities and types of scissors, Children and Family Health Devon (NHS). <https://childrenandfamilyhealthdevon.nhs.uk/resources/scissor-skills-pre-scissor-activities-and-types-of-scissors/>. "Children will need supervision for sharp scissors. Make sure that scissors have rounded rather than pointy ends for safety." Fetched 2026-12-15.

@@ -20,6 +20,21 @@ Measure the space filled by a stack. Count the cubes in the base layer and use i
 
 The opening displays the assembly beside its carton so the row and layer divisions are visible. Physical print and family trials are pending.
 
+## 🔬 Checked science
+
+- Volume is the number of unit cubes a shape can hold, counted in cubic units.[^1][^2]
+- The volume of a stack of equal layers is the cubes in one layer times the number of layers.[^3] This is the reason on the card: every layer rests on the same floor.
+- A 4 cm cube holds 4 × 4 × 4 = 64 cubes of 1 cm because volume multiplies length, width and height.[^4] The product is our arithmetic from the stated rule.
+
 ## 📝 Changelog
 
+- **v1.1** — Correct the layer reason, use an inside size and tea box alternative, and add checked-science sources.
 - **v1.0** — Introduce *Volume in cubes* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 9.14: Volume of Rectangular Prisms, K12 LibreTexts. <https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/09%3A_Solid_Figures/9.14%3A_Volume_of_Rectangular_Prisms>. "One way to find the volume of a prism is to consider how many unit cubes it can contain." Fetched 2026-12-15.
+
+[^2]: 9.14: Volume of Rectangular Prisms, K12 LibreTexts. <https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/09%3A_Solid_Figures/9.14%3A_Volume_of_Rectangular_Prisms>. "You measure volume in cubic units , because you are multiplying three dimensions: length, width, and height." Fetched 2026-12-15.
+
+[^3]: Grade 5, Unit 1, Lesson 4 preparation, Illustrative Mathematics (Kendall Hunt). <https://im.kendallhunt.com/k5/teachers/grade-5/unit-1/lesson-4/preparation.html>. "Describe and represent the volume of a rectangular prism as the product of the number of cubes in one layer and the number of layers." Fetched 2026-12-15.
+
+[^4]: 9.14: Volume of Rectangular Prisms, K12 LibreTexts. <https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/09%3A_Solid_Figures/9.14%3A_Volume_of_Rectangular_Prisms>. "because you are multiplying three dimensions: length, width, and height" Fetched 2026-12-15.

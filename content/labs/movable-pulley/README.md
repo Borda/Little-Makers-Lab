@@ -21,6 +21,19 @@ Reuse a small open box, an empty spool and a blunt pencil. Allow an estimated CZ
 
 The fixed end in B stops one end from paying out. As the spool rises, each vertical leg shortens by the amount that the box rises. The moving hand takes up both lengths. The result concerns distance and assumes a taut line. The family activity does not measure effort. [Northwest Territories basic machines module](https://www.ece.gov.nt.ca/sites/ece/files/resources/asm_-_science_module_1.pdf) · [RMIT pulley constraints](https://learninglab.rmit.edu.au/physics/advanced-dynamics-statics/blocks-pulleys/)
 
+## 🔬 Checked science
+
+- With two strands holding the box, each strand carries half the weight.[^1] The source counts supporting ropes for the ideal case. Real strings, a spool with friction and the weight of the box and spool make the share uneven. The card measures distance, not force.
+- Raising the box by 5 cm means pulling about 10 cm of string with two strands.[^2] N is the number of supporting ropes, so 2 here. It holds for a taut string with no stretch.
+- Pulley systems are part of crane hooks.[^3] The source says cranes use pulley systems. It does not name the hook block, so the card's "crane hook" is a small step beyond it.
+
 ## 📝 Changelog
 
+- **v1.1** — Replace the hand-rise measurement with a flag on the string, and add checked-science sources.
 - **v1.0** — Introduce *Block and tackle* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 9.3 Simple Machines, Physics, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "Of all simple machines, mechanical advantage is easiest to calculate for pulleys. Simply count the number of ropes supporting the load." Fetched 2026-12-15.
+
+[^2]: 9.3 Simple Machines, Physics, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "To raise a load 1 meter with a pulley system you have to pull N meters of rope." Fetched 2026-12-15.
+
+[^3]: 9.3 Simple Machines, Physics, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "Pulley systems are often used to raise flags and window blinds and are part of the mechanism of construction cranes." Fetched 2026-12-15.

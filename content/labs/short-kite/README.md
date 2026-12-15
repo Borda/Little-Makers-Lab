@@ -12,6 +12,19 @@ The A4 sheet, tape and cotton line are household supplies. Estimated consumed ma
 
 The assembled model joins both corners to the 6.5 cm staple and leaves 6 mm holes centred at 8, 9 and 10 cm from the nose. The measured cotton line is 150 cm. The illustrative curl does not predict flight or the most stable hole.
 
+## 🔬 Checked science
+
+- Where the line is tied (the bridle point) sets the balance of torques on the kite and the angle at which it flies, so a different hole tilts the kite differently.[^1] The page gives the geometry for a bridle; the card's three holes on a folded sheet are a simplification, and the best hole needs a flight trial.
+- A kite's covering deflects the wind downward, which creates lift and drag.[^2] The card's "pushed down, so the kite rises" is this idea in child words.
+- Never fly near high-tension wires: touching the lines can kill.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Reword the steps and reason, add a bridle point note and cite checked-science sources.
 - **v1.0** — Introduce *Short-string kite* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Bridle Point Geometry, NASA. <https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bridle-point/>. "determines the balance of torques on the kite and the trim angle at which the kite flies." Fetched 2026-12-15.
+
+[^2]: Kite Construction, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/airplane/kitepart.html>. "which deflects the wind downward and creates the aerodynamic forces of lift and drag on the kite." Fetched 2026-12-15.
+
+[^3]: Kite Safety, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/airplane/kitesafe.html>. "never, ever fly near high tension wires. If your kite touches the lines you can be killed by the electricity." Fetched 2026-12-15.

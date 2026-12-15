@@ -16,6 +16,22 @@ The [scene](scripts/sand_separation.py) models a lined funnel with retained sand
 - [American Chemical Society, Dissolving and Back Again](https://www.acs.org/education/resources/k-8/inquiryinaction/fifth-grade/chapter-1-investigating-matter-at-the-particle-level/lesson-1-3--dissolving-and-back-again.html) shows how dissolved salt remains after water evaporates overnight.
 - [American Chemical Society, Science Safety Tips](https://www.acs.org/education/celebrating-chemistry-editions/2023-ncw/science-safety-tips.html) supports adult supervision, goggles, avoiding tasting and prompt cleanup. See the [family water guidance](../../guide/langs/en.md).
 
+## 🔬 Checked science
+
+- Sand that does not dissolve can be separated from salt that does by filtering the mixture and evaporating the filtrate to get the salt back.[^1] The card dries the drops at room temperature, not over a flame as the school experiment does.
+- Sand stays in the filter paper while the salt solution runs through.[^2] The cause on the card, that the filter holes are smaller than the sand grains and bigger than the dissolved salt particles, is `unable to verify` (no readable source found for pore size).
+- Salt stays behind when the water of the solution dries.[^3]
+- Wear eye protection for the experiment.[^4] Not tasting the samples is a precaution of this card, not a sourced fact.
+
 ## 📝 Changelog
 
+- **v1.1** — Add goggles to the steps, reword the prediction and reason, and add checked-science sources.
 - **v1.0** — Introduce *Separating sand and salt* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Separating sand and salt by filtering and evaporation, Royal Society of Chemistry (RSC Education). <https://edu.rsc.org/experiments/separating-sand-and-salt-by-filtering-and-evaporation/386.article>. "Task students to separate an insoluble material from a soluble one in this experiment using sand and salt" Fetched 2026-12-15.
+
+[^2]: Separating sand and salt by filtering and evaporation, Royal Society of Chemistry (RSC Education). <https://edu.rsc.org/experiments/separating-sand-and-salt-by-filtering-and-evaporation/386.article>. "the damp sand in the filter paper can be transferred to another sheet of dry filter paper" Fetched 2026-12-15.
+
+[^3]: Separating sand and salt by filtering and evaporation, Royal Society of Chemistry (RSC Education). <https://edu.rsc.org/experiments/separating-sand-and-salt-by-filtering-and-evaporation/386.article>. "Turn off the Bunsen burner and let the damp salt dry in the dish." Fetched 2026-12-15.
+
+[^4]: Separating sand and salt by filtering and evaporation, Royal Society of Chemistry (RSC Education). <https://edu.rsc.org/experiments/separating-sand-and-salt-by-filtering-and-evaporation/386.article>. "Wear eye protection throughout this experiment." Fetched 2026-12-15.

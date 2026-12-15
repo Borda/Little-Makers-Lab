@@ -23,6 +23,20 @@ The pencil width, paper thickness, pleats and band dimensions represent one poss
 
 The [Melbourne Symphony Orchestra’s kazoo activity](https://melbournesymphonyorchestra-assets.s3.amazonaws.com/assets/File/5768.pdf) uses baking paper, a rubber band and a pencil hole. [BBC Children in Need](https://www.bbcchildreninneed.co.uk/changing-lives/pudsey-crafts/pudsey-crafts-homemade-kazoos/) assigns cutting and piercing to adults. [Scientific American](https://www.scientificamerican.com/article/can-you-kazoo/) explains how a vibrating membrane adds a buzz to the voice and tests a central vent and fingertip contact. This card keeps the vent open and compares three moments in one note.
 
+## 🔬 Checked science
+
+- A kazoo has a hole covered by a membrane that vibrates and adds a buzz when a person sings, speaks or hums into the pipe.[^1] The page is a magazine article, not a listed source kind.
+- The voice itself comes from vibrating vocal cords, not from the paper.[^2]
+- The hole in the tube relieves the pressure inside it and lets air escape.[^3] The claim that a covered hole makes the paper shake less is only partly supported, because the source tests pressing on the membrane, not covering the hole. The card now says "may shake less".
+- Sharing a tube between players: unable to verify. No usable source of a listed kind was found, so the family should keep the rule "do not share tubes" as a precaution.
+
 ## 📝 Changelog
 
+- **v1.1** — Reword the covered-hole prediction and reason, and add checked-science sources on the membrane.
 - **v1.0** — Introduce *Paper buzzer* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Can You Kazoo? A buzzworthy science activity, Scientific American with Science Buddies. <https://www.scientificamerican.com/article/can-you-kazoo/>. "The hole is covered by a membrane that vibrates, resulting in a buzzing sound when people sing, speak or hum into the pipe." Fetched 2026-12-15.
+
+[^2]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "In humans and some other animals, sound is produced by the vibration of vocal cords". Fetched 2026-12-15.
+
+[^3]: Can You Kazoo? A buzzworthy science activity, Scientific American with Science Buddies. <https://www.scientificamerican.com/article/can-you-kazoo/>. "The hole in the tube relieves the pressure inside the tube, allowing air (and sound) to escape and reach your ears." Fetched 2026-12-15.

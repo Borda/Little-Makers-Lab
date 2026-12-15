@@ -12,7 +12,27 @@ Aim an ordinary low-powered flashlight down at dull white paper. Skip lasers and
 
 The model checks the lens fit in one example flashlight, the contact of its barrel with the drawn support and the aim point within the 21 × 14.8 cm sheet. The measured lens clearance is 0.70 cm, the angle is 21.4° down, and the aim point clears the nearest sheet edge by 5.50 cm. The render illustrates the setup and a lit state. It supplies no measurements of brightness or reading accuracy. Physical play, print and child trials remain pending.
 
+## 🔬 Checked science
+
+- In international Morse code a dash is three dots long, the gap inside a letter is one dot and the gap between letters is three dots.[^1][^2][^3]
+- A is a dot and a dash, T is a dash and E is a dot.[^4][^5]
+- Flashing lights can trigger seizures in some people, so the card keeps the room lit and offers a yellow card instead.[^6] The source lists flashing lights among possible triggers and does not say how common this is.
+- Ships signalling by light the same way is unable to verify; no page of an allowed publisher that could be opened supported it.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources, dim-torch wording and clearer Morse timing for the child.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Light alphabet* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Recommendation ITU-R M.1677-1, International Morse code, International Telecommunication Union. <https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-1-200910-I!!PDF-E.pdf>. "A dash is equal to three dots." Fetched 2026-12-15.
+
+[^2]: Recommendation ITU-R M.1677-1, International Morse code, International Telecommunication Union. <https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-1-200910-I!!PDF-E.pdf>. "The space between the signals forming the same letter is equal to one dot." Fetched 2026-12-15.
+
+[^3]: Recommendation ITU-R M.1677-1, International Morse code, International Telecommunication Union. <https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-1-200910-I!!PDF-E.pdf>. "The space between two letters is equal to three dots." Fetched 2026-12-15.
+
+[^4]: Recommendation ITU-R M.1677-1, International Morse code, International Telecommunication Union. <https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-1-200910-I!!PDF-E.pdf>. "1.1.1 Letters a . − i . . r" Fetched 2026-12-15.
+
+[^5]: Recommendation ITU-R M.1677-1, International Morse code, International Telecommunication Union. <https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-1-200910-I!!PDF-E.pdf>. "k − . − t − d − . . l . − . . u . . − e . m" Fetched 2026-12-15.
+
+[^6]: Epilepsy, National Health Service. <https://www.nhs.uk/conditions/epilepsy/>. "things that might trigger a seizure, such as tiredness, stress, your period, flashing lights, food or drink" Fetched 2026-12-15.

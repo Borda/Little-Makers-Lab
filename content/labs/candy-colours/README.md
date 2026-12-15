@@ -18,9 +18,27 @@ All three trials share the same six positions. Only their colours change. The [B
 
 ## 📚 Sources
 
-- The [Canada Agriculture and Food Museum](https://ingeniumcanada.org/sites/default/files/2020-10/CAFM-crazy-rainbow-experiment.pdf) uses a ring of sweets and a gentle central pour. This version compares three colour orders at the same spacing and room temperature.
-- The [Royal Society of Chemistry](https://edu.rsc.org/download?ac=537210) describes how dissolved sugar and colouring spread along the bottom. Its guidance informs the white plate, no tasting and disposal of used sweets.
+- The [Royal Society of Chemistry](https://edu.rsc.org/download?ac=537210) places sweets around the edge of a dish and pours water slowly into the centre. This version compares three colour orders at the same spacing and room temperature. It also describes how dissolved sugar and colouring spread along the bottom. Its guidance informs the white plate, no tasting and disposal of used sweets.
+
+## 🔬 Checked science
+
+- Dissolved sugar and colouring sink and spread along the base of the plate as clearly defined bands of colour that tend not to blend.[^1]
+- Dissolved sugar makes the solution denser, so it sinks and spreads along the base.[^2]
+- Without stirring, small molecules such as sugar and colouring mix very slowly, so the colours stay in bands.[^3] The source gives a rate for a liquid in general, not for this plate.
+- Pouring water slowly into the centre until the sweets are almost covered keeps the bands in place.[^4]
+- The kind of sweet changes the speed, so all sweets in a test should be of one kind.[^5] The card also needs the sweets to have a sugar coating.
 
 ## 📝 Changelog
 
+- **v1.1** — Add a checked-science section and reword the setup and reason to describe slow mixing.
 - **v1.0** — Introduce *Sweet colour wheel* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Dissolve coloured sweets to create a rainbow, Royal Society of Chemistry (Education in Chemistry). <https://edu.rsc.org/download?ac=537210>. "spread along the base of the plate leading to clearly defined bands of colour that tend not to blend with one another" Fetched 2026-12-15.
+
+[^2]: Dissolve coloured sweets to create a rainbow, Royal Society of Chemistry (Education in Chemistry). <https://edu.rsc.org/download?ac=537210>. "The denser solution then sinks to the bottom of the container and spreads along the base" Fetched 2026-12-15.
+
+[^3]: Dissolve coloured sweets to create a rainbow, Royal Society of Chemistry (Education in Chemistry). <https://edu.rsc.org/download?ac=537210>. "diffusion of small molecules, like our food colouring and sugar, typically happens at millimetres per minute at room temperature" Fetched 2026-12-15.
+
+[^4]: Dissolve coloured sweets to create a rainbow, Royal Society of Chemistry (Education in Chemistry). <https://edu.rsc.org/download?ac=537210>. "Add water from the beaker slowly and carefully to the centre of the dish to almost submerge the sweets" Fetched 2026-12-15.
+
+[^5]: Dissolve coloured sweets to create a rainbow, Royal Society of Chemistry (Education in Chemistry). <https://edu.rsc.org/download?ac=537210>. "Skittles’ sugary centres seem to move more quickly than the chocolatey centres of M&Ms" Fetched 2026-12-15.

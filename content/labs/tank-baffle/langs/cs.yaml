@@ -5,7 +5,7 @@ materials:
     detail: 12 × 10 cm
   - item: 💧 Voda
     detail: do výšky 1 cm
-  - item: 🟨 3 proužky pásky
+  - item: 🟨 5 proužků pásky
 tools:
   - item: 🗃️ Čirá plastová dóza
     detail: uvnitř 24 × 14 × 6 cm
@@ -16,10 +16,10 @@ steps:
   - 🟨 Uprostřed stolu vyznač páskou start a cíl 20 cm vpravo. Na pravý roh dózy nalep zvenku značku se spodní hranou 2 cm nade dnem.
   - 🧑 Spolu nalijte 1 cm vody. Dospělý posune roh ze startu do cíle za 1 s a zastaví.
   - 👀 Jeďte 3× bez víčka. Dosáhla první vlna po zastavení ke značce? Piš ano, nebo ne.
-  - ⬇️ Uprostřed postav víčko napříč na delší hranu. 🧑 Dospělý ho drží u dna. Jeďte znovu třikrát stejným tempem.
+  - ⬇️ Uprostřed postav víčko napříč na delší hranu. 🟨 Nad okrajem ho přilep páskou k oběma stěnám. Jeďte znovu třikrát stejným tempem.
 rows: [Jízda, Bez víčka, S víčkem]
 variants: ["1.", "2.", "3."]
-reason: Vyšel ti tip? Dóza stojí, ale voda se ještě valí dál. Část narazí na víčko, část ho po stranách obteče.
+reason: Vyšel ti tip? Dóza stojí, ale voda se ještě valí dál. Část narazí na víčko, část ho po stranách obteče. Proto voda v kbelíku šplouchne dopředu, když se zastavíš.
 help: U vody stále dohlížejte. Vždy vyjeďte s klidnou hladinou. Při rozlití zastavte a vodu utřete. Po hře dózu vylijte.
 challenges:
   - Ukaž, kam se voda hrne.
@@ -45,5 +45,5 @@ construction:
     ]
   - [
       "Postav víčko napříč",
-      "🧑 Po jízdách bez víčka postav víčko uprostřed na delší hranu napříč dózou. Dospělý ho přidrží u dna. Zkontroluj, že po obou stranách zbývá mezera.",
+      "Po jízdách bez víčka postav víčko uprostřed na delší hranu napříč dózou. Nad okrajem ho přilep dvěma proužky pásky ke stěnám. Zkontroluj, že po obou stranách zbývá mezera.",
     ]

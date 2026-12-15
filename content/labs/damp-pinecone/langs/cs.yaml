@@ -4,19 +4,21 @@ materials:
   - item: 🌳 2 podobné otevřené borové šišky
     detail: 4–6 cm, z jednoho stromu
   - item: 💧 Voda pokojové teploty
+  - item: 🧶 2 kousky barevné vlny
+    detail: asi 30 cm
 tools:
   - item: 🥣 2 stejné plastové misky
   - item: 🥏 Malý těžký podšálek
     detail: vejde se do misky
   - item: 🕒 Minutka
 steps:
-  - Na stole dej každou šišku do misky. Na obou vyber 3 otevřené mezery uprostřed. Zapiš počty k 0 min.
+  - Na stole dej každou šišku do misky. Kolem prostředku obou šišek volně uvaž vlnu. Vyber na obou 3 otevřené mezery hned nad ní. Zapiš počty k 0 min.
   - 🧑 Ponoř jednu šišku do vody. Plave? Přidrž ji podšálkem. Druhou nech nasucho.
   - ⏳ Po 15 min vyndej mokrou šišku. U obou zapiš, kolik z těch 3 mezer je otevřených. Mokrou zase ponoř.
   - ✅ Po 30 min od ponoření znovu zapiš počty. Vylij vodu a ověř tip.
 rows: [Čas, Ve vodě, Nasucho]
 variants: [0 min, 15 min, 30 min]
-reason: Šupina nasákne vodu. Jedna vrstva nabobtná víc než druhá a šupina se ohne.
+reason: Šupina nasákne vodu. Jedna vrstva nabobtná víc než druhá, proto se šupina ohne a mezera se zavře. Spadlé suché šišky se ve vlhku zavírají stejně.
 help: Pomozte s vodou a podšálkem. Při rozlití přerušte pokus a utřete vodu.
 challenges:
   - Ukaž mezeru ve stejném místě na obou šiškách.

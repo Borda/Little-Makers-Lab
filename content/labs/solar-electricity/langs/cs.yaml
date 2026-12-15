@@ -6,7 +6,7 @@ materials:
 tools:
   - item: 🔆 Kalkulačka jen na světlo
     alternative: vzorové nákresy
-  - item: ✏️ Tužka a 📏 pravítko
+  - item: ✏️ Tužka
 steps:
   - 🧑 U zavřeného okna polož kalkulačku do stálého světla. Zadej 8. Je vidět?
   - Zakrývej jen tmavý proužek článku podle A–C. Kalkulačkou nehýbej.
@@ -14,7 +14,7 @@ steps:
   - ✅ Zapiš, kdy přečteš 8. Bez kalkulačky přečti vzor A–C a označ ho jako vzor.
 rows: [Odkryto, Tip, "Vidím 8?"]
 variants: [A · Vše, B · Polovina, C · Nic]
-reason: Článek mění energii světla na elektřinu. Při zakrytí jí může být pro displej málo.
+reason: Článek mění světlo na elektřinu. Zakryješ-li ho, vyrobí jí méně a displej může zhasnout. Větší solární panel vyrobí víc.
 help: Ověřte v návodu napájení jen světlem. Kryt neotevírejte. Zkoušejte na suchu, bez zásuvky.
 challenges:
   - Ukaž, co na kalkulačce chytá světlo.
@@ -31,12 +31,12 @@ construction:
       "🧑 Dospělý v návodu ověří, že kalkulačka běží jen na světlo. Najdi displej a vedle něj tmavý proužek s políčky. To je článek. Bez kalkulačky je najdi ve vzoru A.",
     ]
   - [
-      "Změř proužek",
-      "Přilož nulu pravítka k levému kraji článku. Změř jeho délku a výšku. Vyber neprůsvitný kartonek o trochu delší i vyšší, třeba 5 × 1,7 cm na článek 4 × 1,2 cm.",
+      "Přilož kartonek",
+      "Přilož kartonek pravou hranou k pravému konci článku. Musí být o kousek delší i vyšší. Na levém konci článku udělej na kartonku čárku.",
     ]
   - [
-      "Označ polovinu",
-      "Polož kartonek vedle článku. Na dlouhé hraně kartonku odměř zprava polovinu délky článku, u našeho 2 cm. Udělej tužkou čárku. Když ji srovnáš s levým krajem článku, zakryješ půlku.",
+      "Najdi polovinu",
+      "Přelož kartonek tak, aby pravá hrana dosedla na čárku. Ohyb je v půlce článku. Rozlož ho a ohyb obtáhni tužkou. Když ohyb srovnáš s levým krajem článku, kartonek zakryje půlku.",
     ]
   - [
       "Připrav start",

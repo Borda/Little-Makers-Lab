@@ -9,12 +9,12 @@ tools:
   - item: ✂️ 1 pair of scissors for the adult
 steps:
   - Draw a 4 × 4 grid at a table, with 3 cm squares. Label it as shown.
-  - 🧑 Place 8 counters as shown, two in every row and column.
-  - Turn away. A friend hides one counter. Then find the row and column with an odd count.
+  - 🧑 An adult cuts 9 counters. Lay out 8 of them as shown, two in every row and column.
+  - Turn away. A friend or an adult hides one counter. Then find the row and column with an odd count.
   - ✅ Record the row and column. Check where they cross. Return the counter and play twice more.
 rows: [Round, Row, Column]
 variants: ["1.", "2.", "3."]
-reason: Only the row and column at the gap have one of their pair left.
+reason: Each row and column had two counters. The hidden one took one from its row and column, so each has an odd count left.
 help: Cut out 9 counters about 2 cm across. Keep the ninth spare. Put them away after play.
 challenges:
   - Point to two counters in the same row.

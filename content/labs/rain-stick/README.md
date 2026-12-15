@@ -16,7 +16,18 @@ The foil spiral, taped foil caps and grain impacts come from the [Questacon rain
 
 The [geometry file](dimensions.yaml) specifies a 25 cm tube, a five-turn foil spiral and a 15 mL bulk rice dose. The foil centreline measures 58.12 cm. The fitted coil clears the inner wall by 0.12 cm, the estimated chamber volume after the coil is 329.9 mL and the cap height differences are 12.50, 21.65 and 25.00 cm across the three tilts. The Blender scene includes a small sample of individual rice shapes to show their scale relative to the coil. Check the seal and time the rustle with a real stick.
 
+## 🔬 Checked science
+
+- On a gentler tilt, less of the grains' weight pulls them along the tube, so they fall more slowly and the rustle lasts longer.[^1] The source gives the pull along a slope as the weight times sin θ for a smooth block. Rice also bounces off the coils and rubs the foil, so the card's ranking of the three tilts is an expectation to time, not a calculation.
+- Grains hitting the foil coils make the rustle: unable to verify. The Questacon page the family trial adapts could not be opened here (curl failed with an HTTP/2 error, WebFetch timed out and then returned 403), and no other allowed source was found.
+- Loose rice and small parts are a choking risk for children under three.[^2] The CPSC page states the rule for toys and children's products, so the card applies it to loose rice by analogy.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources and reword the reason for the rain stick rustle.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rice rainstick* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: University Physics Volume 1, 6.2 Friction, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/6-2-friction>. "The component of the weight down the slope is equal to m g sin θ". Fetched 2026-12-15.
+
+[^2]: Small Parts and Choking Hazard Labeling FAQs, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs>. "prevents deaths and injuries to children under three from choking on, inhaling, or swallowing small objects". Fetched 2026-12-15 (WebFetch only).

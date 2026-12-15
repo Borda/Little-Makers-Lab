@@ -9,13 +9,13 @@ tools:
   - item: 📏 Kitchen scale, 🌡️ probe thermometer
   - item: 🥣 Bowl, 🍽️ tray, 🧾 cloth and ⏳ timer
 steps:
-  - Weigh water into one cup and sand into the other. Put on the lids.
-  - 🧑 Set both cups in a bowl with 3 cm of 38 °C water. Lift out when both samples are equally warm and above 30 °C.
-  - Dry the cups and set them on the tray. Measure at each sample’s centre. Replace the lids.
+  - Zero the scale with a cup on it. Weigh in 100 g of water, then 100 g of sand in the other. Put on the lids.
+  - 🧑 Set both cups in the bowl. An adult pours in 3 cm of 38 °C water. Measure every 2 min. Lift them out when both match and are above 30 °C.
+  - Dry the cups, set them on the tray and start the timer. Measure at each sample’s centre and replace the lids.
   - ✅ Record steady readings at 0, 5 and 10 min. Wipe the probe after each reading.
 rows: [Time, Water (°C), Sand (°C)]
 variants: [Start, 5 min, 10 min]
-reason: Water takes more heat per degree than the same mass of sand.
+reason: Water needs more heat than sand to warm up, so it holds more heat and cools more slowly.
 help: Help with the lukewarm bath and the probe. Set up away from draughts. Stop and dry the tray if water spills.
 challenges:
   - Point to a number that went down.
@@ -26,3 +26,17 @@ why: 💡 How water stores heat
 test: 🧪 Measure the cooling
 improve: 🚀 Improve the comparison
 gap: Mass of each sample
+construction:
+  - ["Zero the scale", "Set an empty cup on the scale. Press the zero button. The scale shows 0."]
+  - [
+      "Weigh the samples",
+      "Pour in water until the scale shows 100 g. Pour 100 g of sand into the other cup. Put a lid on each.",
+    ]
+  - [
+      "Warm in the bath",
+      "🧑 Set both cups in the bowl. An adult pours in 3 cm of 38 °C water. Measure every 2 min. Lift them out when both match and show over 30 °C.",
+    ]
+  - [
+      "Start the timer",
+      "Dry the cups and set them on the tray. Start the timer. Measure at the sample’s centre and cover it at once. Wipe the probe each time.",
+    ]

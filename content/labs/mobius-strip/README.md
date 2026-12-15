@@ -12,6 +12,19 @@ In the 3D model each ribbon measures 28 cm along its middle and 3 cm across. The
 
 Work on a dry indoor table. Paper and short strips of paper tape cost an estimated CZK 0–15. Use a household pencil, ruler and round-tipped scissors. The figure is a planning estimate, with no purchase recorded. [The Department for Education's fine motor guidance](https://help-for-early-years-providers.education.gov.uk/areas-of-learning/physical-development/fine-motor-skills) supports adult help with scissors. Stop and re-tape the join if it lifts.
 
+## 🔬 Checked science
+
+- A Möbius strip is made from a flat strip by giving one end a half turn (180 degrees) and joining it to the other end.[^1]
+- A Möbius strip has one side, so a line along its middle goes around twice before it returns to the start.[^2]
+- A plain loop without a twist has two sides, so the line returns after one lap.[^3] The source compares the Möbius strip only with an untwisted loop; it says nothing about the full-turn strip C, so that result (one lap, two sides) rests on the lab model.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and have an adult cut the three strips, with labelled strips A to C.
 - **v1.0** — Introduce *Möbius strip* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Mobius Strip, L.R. Ingersoll Wonders of Physics Museum, University of Wisconsin-Madison. <https://www.physics.wisc.edu/ingersollmuseum/exhibits/mechanics/mobiusstrip/>. "The surface is formed by taking a flat rectangular strip, twisting one end 180 degrees and attaching it to the other end." Fetched 2026-12-15.
+
+[^2]: Mobius Strip, L.R. Ingersoll Wonders of Physics Museum, University of Wisconsin-Madison. <https://www.physics.wisc.edu/ingersollmuseum/exhibits/mechanics/mobiusstrip/>. "Your finger has traced a path all the way around twice to get back to where you started." Fetched 2026-12-15.
+
+[^3]: Mobius Strip, L.R. Ingersoll Wonders of Physics Museum, University of Wisconsin-Madison. <https://www.physics.wisc.edu/ingersollmuseum/exhibits/mechanics/mobiusstrip/>. "Mobius strips only have one side, unlike the loop that has two" Fetched 2026-12-15.

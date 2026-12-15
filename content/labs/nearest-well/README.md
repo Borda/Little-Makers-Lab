@@ -24,6 +24,19 @@ Reusing a scrap and borrowing the crayons, pencil and ruler gives an estimated e
 
 - [Masaryk University, Voronoi Diagrams](https://is.muni.cz/do/sci/UMS/el/geometricke-alg/pages/09-voronoi-diagrams.html) defines nearest sites by Euclidean distance. The card samples three individual houses in a fictional map. The layout and locations were designed for this lab.
 
+## 🔬 Checked science
+
+- The shortest distance between two points is the length of the straight segment that joins them, so measuring dot to dot compares the wells fairly.[^1]
+- Dividing a plane by which point is nearest is a standard idea, the Voronoi diagram, which the three houses sample.[^2] Simplified: the card picks three houses and measures them, and does not draw the whole diagram.
+- A house at equal distance from two wells lies on the border between their regions, and one equally far from three wells is a corner where regions meet, so a tie takes every closest colour.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on shortest distance and ties, and clarify the measuring step.
 - **v1.0** — Introduce *Which well is closest?* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 1.2: Book 1 Definitions, Modern Geometry by Wayne Bishop, LibreTexts Mathematics. <https://math.libretexts.org/Bookshelves/Geometry/Modern_Geometry_(Bishop)/01:_Euclids_Elements_Props_1-28_of_Book_1/1.02:_Book_1_Definitions>. "In other words, the shortest distance between any two points is (surprise, surprise) the length of the line segment that joins them." Fetched 2026-12-15.
+
+[^2]: Voronoi Diagrams — A Survey of a Fundamental Geometric Data Structure, Franz Aurenhammer, 1991, Graz University of Technology (copy hosted by Johns Hopkins University). <https://www.cs.jhu.edu/~misha/Spring20/Aurenhammer91.pdf>. "their Voronoi diagram divides the plane according to the nearest-neighbor" Fetched 2026-12-15.
+
+[^3]: Voronoi Diagrams — A Survey of a Fundamental Geometric Data Structure, Franz Aurenhammer, 1991, Graz University of Technology (copy hosted by Johns Hopkins University). <https://www.cs.jhu.edu/~misha/Spring20/Aurenhammer91.pdf>. "Each point on an edge is equidistant from exactly two sites, and each vertex is equidistant from at least three." Fetched 2026-12-15.

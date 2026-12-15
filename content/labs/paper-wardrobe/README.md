@@ -24,6 +24,22 @@ Use a table indoors. Sit beside the child and supervise cutting with round-tippe
 - [NRICH, The School Trip](https://nrich.maths.org/problems/school-trip) uses clothing choices to practise systematic counting. This version follows the book outline’s three shirts and two pairs of trousers. Shapes and stripes identify pairs without relying on colour.
 - [Gateshead Health NHS Foundation Trust, Scissor Skills](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/) informs the choice of rounded tips, stable seating and supervision. Handing the cutting to the adult if paper slips is a precaution for this activity.
 
+## 🔬 Checked science
+
+- Three shirts with two pairs of trousers make 3 × 2 = 6 outfits, because the number of combinations is the product of the numbers of choices.[^1]
+- A fourth shirt makes 4 × 2 = 8 outfits, two more than before, by the same rule.[^2] The 8 is our own arithmetic from the rule.
+- Round-tipped scissors are the safer choice for a child.[^3]
+- An adult supervises a child who uses scissors.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add an adult cutting step and checked-science sources, and rewrite the outfit reason.
 - **v1.0** — Introduce *Paper doll outfits* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 11.5 Counting Principles, Precalculus, OpenStax. <https://openstax.org/books/precalculus/pages/11-5-counting-principles>. "We can also find the total number of possible dinners by multiplying." Fetched 2026-12-15.
+
+[^2]: 11.5 Counting Principles, Precalculus, OpenStax. <https://openstax.org/books/precalculus/pages/11-5-counting-principles>. "there are a total of 12 possible choices of one each." Fetched 2026-12-15.
+
+[^3]: Scissor Skills, Gateshead Health NHS Foundation Trust. <https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/>. "Make sure that scissors have rounded rather than pointy ends for safety." Fetched 2026-12-15.
+
+[^4]: Let me: cut with scissors, Leicestershire Partnership NHS Trust Children's Occupational Therapy Service. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf>. "Children with scissors should be supervised at all times." Fetched 2026-12-15.

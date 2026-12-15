@@ -21,6 +21,19 @@ Card stiffness, tape adhesion and the visibility of the rocking need a physical 
 - [University of Regina, Math Central, A three-legged stool](https://mathcentral.uregina.ca/qq/database/qq.09.00/teri1.html) explains the support plane and the need to keep weight above the support triangle. The model uses a reproducible bump and two press marks to isolate rocking.
 - [Gateshead Health, Scissor Skills](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/) recommends rounded tips and practice cutting thin card. Adult help covers the stiff card used here.
 
+## 🔬 Checked science
+
+- A three-legged stool always finds a stable position: any third leg of reasonable length touches the floor at one point of the rocking.[^1]
+- With four legs and a raised bump, the fourth leg raises another leg off the floor, so the stool wobbles.[^2] The source also says the weight must sit over the triangle of the three feet, so the card keeps the press dots inside it.
+- A camera tripod uses the same three-leg principle.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and correct the dot positions and the rocking challenge.
 - **v1.0** — Introduce *Stool on a bump* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: A three legged stool, Math Central, University of Regina. <https://mathcentral.uregina.ca/qq/database/qq.09.00/teri1.html>. "any third leg (of a reasonable length) will contact the floor at exactly one of the positions as it pivots about the line." Fetched 2026-12-15.
+
+[^2]: A three legged stool, Math Central, University of Regina. <https://mathcentral.uregina.ca/qq/database/qq.09.00/teri1.html>. "(or the floor has a raised bump) then placing in the fourth leg will have to raise one of the other legs off the floor" Fetched 2026-12-15.
+
+[^3]: A three legged stool, Math Central, University of Regina. <https://mathcentral.uregina.ca/qq/database/qq.09.00/teri1.html>. "The same principle explains why a photographer uses a tripod" Fetched 2026-12-15.

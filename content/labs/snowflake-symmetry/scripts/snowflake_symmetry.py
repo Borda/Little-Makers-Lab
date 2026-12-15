@@ -1,10 +1,10 @@
 """Build the cut paper shapes and measure how the rim notches repeat.
 
-Purpose: Model how the same notch unfolds into different numbers of repeats on a paper circle.
+Purpose: Model how the same notch unfolds into 4, 6 and 12 repeats after 90°, 60° and 30° folded wedges.
 Scope: Read centimetres from out/geometry.json and model the opened paper after each trial. A slight lift at each
     paper crease represents the material in the finished view and leaves the plan dimensions unchanged.
 Usage: Run make model snowflake-symmetry or make lab snowflake-symmetry from the repository root.
-Outputs: Verify the measured cuts and remaining paper, then leave the eight-notch flake in the illustration scene.
+Outputs: Verify the measured cuts and remaining paper, then leave the six-notch flake in the illustration scene.
 Failure: Raise an error for an invalid notch, a wrong repeat count or any misplaced cut.
 Used by: The local Blender geometry and opening render for the snowflake lab.
 """
@@ -62,13 +62,13 @@ def _check_fit(flake, count, radius, depth, width):
 
 
 def assemble() -> None:
-    """Check all the trial flakes and keep the three-fold result for the camera."""
+    """Check all the trial flakes and keep the last one for the camera."""
     d = dimensions()
     radius, depth, width = d["diameter"] / 2, d["notch_depth"], d["notch_width"]
     if not (0 < depth < radius and 0 < width < 2 * radius):
         raise ValueError("The V must fit in the circle and preserve a connected centre")
     half_mouth = asin(width / (2 * radius))
-    counts = [2**folds for folds in d["folds"]]
+    counts = d["sectors"]
     if half_mouth >= tau / (2 * max(counts)):
         raise ValueError("The V would cross a straight fold boundary")
     paper = material("Frost white copy paper", (0.87, 0.94, 1.0), (12, 12, 17), 0.005)

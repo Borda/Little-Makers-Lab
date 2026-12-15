@@ -14,6 +14,21 @@ The [model](scripts/watershed_ridge.py) fits a nominal 26 × 20 cm folded landsc
 
 A drainage divide separates land that drains to different outlets. The foil represents surface runoff and leaves soil and groundwater out of the model. [USGS hydrologic primer, p. 1](https://pubs.usgs.gov/wri/2000/4140/report.pdf#page=10)
 
+## 🔬 Checked science
+
+- The ridges and hills that separate two watersheds are called the drainage divide, the line that sends water to A or to B.[^1][^2] The card said this line is called a watershed, so its English text now says drainage divide.
+- A watershed is the land area that drains to a common outlet, and the word is also used for the drainage basin.[^3][^4] The Czech word rozvodí on the card is left as it was.
+- The card compares the ridge to a roof ridge splitting rain: unable to verify. No allowed source was found for that comparison.
+
 ## 📝 Changelog
 
+- **v1.1** — Rename the ridge to drainage divide and add checked-science sources.
 - **v1.0** — Introduce *A ridge divides runoff* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: A Hydrologic Primer for New Jersey Watershed Management (Water-Resources Investigations Report 00-4140), U.S. Geological Survey. <https://pubs.usgs.gov/wri/2000/4140/report.pdf>. "Ridges and hills that separate two watersheds are called the drainage divide." Fetched 2026-12-15.
+
+[^2]: Glossary, NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=DIVIDE>. "In hydrologic terms, the boundary line, along a topographic ridge or along a subsurface formation, separating two adjacent drainage basins." Fetched 2026-12-15.
+
+[^3]: Glossary, NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=WATERSHED>. "Land area from which water drains toward a common watercourse in a natural basin." Fetched 2026-12-15.
+
+[^4]: A Hydrologic Primer for New Jersey Watershed Management (Water-Resources Investigations Report 00-4140), U.S. Geological Survey. <https://pubs.usgs.gov/wri/2000/4140/report.pdf>. "The word watershed is sometimes used interchangeably with drainage basin or catchment." Fetched 2026-12-15.

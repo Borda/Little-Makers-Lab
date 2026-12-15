@@ -12,6 +12,16 @@ Fold an A4 sheet into a 4 cm high tent. Cut a 5 cm opening along the fold, remov
 
 Estimated consumables cost is CZK 5–20 using household card stock, paper and tape. Reuse an existing ruler, coloured pencils and scissors. Physical feeding and friction, printing and child trials are pending.
 
+## 🔬 Checked science
+
+- Hot rock from deep in the Earth rises at a mid-ocean ridge and forms new ocean floor.[^1] The source describes the floor as being ripped in two along the ridge, so the card says the older floor "moves aside" and no longer says new rock "pushes" it.
+- The rock is youngest at the ridge and gets older with distance from it, which is why the paper bands go from newest to oldest away from the slit.[^2] The paper bands are equal and symmetric, while real spreading can be uneven.
+
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough tent and rewrite the pulling steps and reason with sources.
 - **v1.0** — Introduce *Spreading sea floor* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Developing the theory (This Dynamic Earth), U.S. Geological Survey. <https://pubs.usgs.gov/gip/dynamic/developing.html>. "erupts along the crest of the ridges to create new oceanic crust." Fetched 2026-12-15.
+
+[^2]: Developing the theory (This Dynamic Earth), U.S. Geological Survey. <https://pubs.usgs.gov/gip/dynamic/developing.html>. "at or near the crest of the ridge, the rocks are very young, and they become progressively older away from the ridge crest" Fetched 2026-12-15.

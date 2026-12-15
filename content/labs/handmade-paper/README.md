@@ -10,6 +10,20 @@ Use six squares of clean toilet tissue and 10 tablespoons of cold water, with a 
 
 The model checks the 5.00 cm target diameter for all three portions, 3.35 cm radial drain clearance and 0.50 cm contact at the bowl lip. It shows a representative wet patch and one finished shape. The minimum spoon count that makes a whole sheet and the actual drying time await a physical trial. Child and print trials are pending.
 
+## 🔬 Checked science
+
+- Paper is usually made from plant fibres.[^1]
+- Water drains through a screen and the fibres stay, then pressing and drying make them a solid sheet.[^2] The page does not say how the fibres join, so the card says only that pressing and drying join them.
+- Paper is made the same way by hand and by machine, which is why a small sheet shows how notebook paper forms.[^3]
+- Fibres stick where they touch as they dry, and more layers hold more firmly: unable to verify. The card now says what the museum page supports; the layer count is what the child tests.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on papermaking, redraw the walkthrough and reword the steps.
 - **v1.0** — Introduce *Handmade paper* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Papermaking, Deutsches Technikmuseum Berlin. <https://technikmuseum.berlin/en/program/permanent-exhibitions/papermaking>. "Paper is usually made from plant fibers, as well as fillers, sizing agents, and dyes." Fetched 2026-12-15.
+
+[^2]: Papermaking, Deutsches Technikmuseum Berlin. <https://technikmuseum.berlin/en/program/permanent-exhibitions/papermaking>. "They are then dewatered using a paper-making screen and solidified through pressing and drying." Fetched 2026-12-15.
+
+[^3]: Papermaking, Deutsches Technikmuseum Berlin. <https://technikmuseum.berlin/en/program/permanent-exhibitions/papermaking>. "Regardless of whether paper is made by hand or by machine, the key production steps are virtually the same." Fetched 2026-12-15.

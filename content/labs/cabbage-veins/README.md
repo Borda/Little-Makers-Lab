@@ -16,7 +16,20 @@ The [model](scripts/cabbage_veins.py) uses the [illustrative dimensions](dimensi
 - [Science World](https://www.scienceworld.ca/resource/capillary-action/) explains dye movement in xylem and the role of water loss from leaves. It describes observations from about 30 minutes to overnight for a flower or celery. Actual napa cabbage timing will vary.
 - [FDA produce handling](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) covers clean work surfaces and utensils. Keep the demonstration away from food being prepared to eat.
 
+## 🔬 Checked science
+
+- Dissolved food colouring moves with the water through the xylem tubes into the stalk and leaves.[^1]
+- Water evaporating from the leaves draws more water up from the roots.[^2] The source names celery and plants in general and not cabbage or trees, so the tree example rests on trees being plants with xylem too.
+- Colour can take from about 30 minutes to overnight to show.[^3] The source describes celery or a flower, so napa cabbage timing can differ and the card's check at 1 h and 24 h is a sample, not a rule.
+
 ## 📝 Changelog
 
+- **v1.2** — Rewrite the prediction, steps and reason, add a tree example and cite checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Tracing water through Chinese cabbage* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Capillary Action, Science World. <https://www.scienceworld.ca/resource/capillary-action/>. "the dissolved food colouring moves with the water through the xylem tubes into the celery stalk and leaves" Fetched 2026-12-15.
+
+[^2]: Capillary Action, Science World. <https://www.scienceworld.ca/resource/capillary-action/>. "Water then evaporates from the leaves, helping to draw up more water from the roots." Fetched 2026-12-15.
+
+[^3]: Capillary Action, Science World. <https://www.scienceworld.ca/resource/capillary-action/>. "This could take between 30 minutes (to see a small transformation) and overnight" Fetched 2026-12-15.

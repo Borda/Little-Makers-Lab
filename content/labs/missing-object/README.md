@@ -12,7 +12,18 @@ Use clean, lightweight objects without sharp edges, a shallow tray or box lid an
 
 The model checks 3, 5 and 7 objects on a 32 × 20 cm tray. Each set sits on the 0.6 cm deck with at least 1.00 cm clearance from the inner rim and no overlapping footprints. The household objects may differ from the examples. The printed fit, physical setup and child trials are pending.
 
+## 🔬 Checked science
+
+- Working memory holds only a limited amount of information.[^1] This is why more objects on the tray are harder to remember.
+- Current research puts working memory capacity at about four items, plus or minus one.[^2] The card's 3, 5 and 7 objects climb past that limit, so the 7-object round is the hard one. Older work gave seven plus or minus two.
+- The missing-object tray game itself (Kim's Game) comes from a Girl Guides of Canada camp booklet: unable to verify, the PDF text could not be read by the checker, and the family should treat the game's origin as unconfirmed. It is a game format, not a science claim.
+
 ## 📝 Changelog
 
+- **v1.2** — Count correct answers with tally marks and a partner's count of ten.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Missing object on a tray* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Psychology 2e, section 8.1 How Memory Functions, OpenStax. <https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions>. "The working memory files hold a limited amount of information." Fetched 2026-12-15.
+
+[^2]: Psychology 2e, section 8.1 How Memory Functions, OpenStax. <https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions>. "more contemporary research has found working memory capacity is 4 plus or minus 1" Fetched 2026-12-15.

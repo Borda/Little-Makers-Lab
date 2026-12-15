@@ -15,7 +15,23 @@ The [geometry](dimensions.yaml) uses tiles 5 cm tall, 2.5 cm wide and 0.8 cm thi
 > [!NOTE]
 > Check whether the car actually rolls with the supplied pieces. The model establishes static placement and theoretical reach. A physical family trial is pending.
 
+## 🔬 Checked science
+
+- After a falling domino strikes the next one it keeps pushing on it, so the fall passes down the row.[^1]
+- Only a window of gaps lets the chain run, so a chain with a gap outside it does not run.[^2] The window depends on how thick the dominoes are, so the card’s 2, 3 and 6 cm gaps are a test of the idea, not exact limits.
+- The widest gap is the height of a domino, so a 6 cm gap between 5 cm dominoes is too wide.[^3] The source states the limit as the gap reaching the domino height h; the lab’s own 5.06 cm reach is a geometric estimate for these tiles, and the real limit is a little lower.
+- Small pieces are a choking hazard for children under 3, so the dominoes and car parts are collected after the trial.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources behind the domino spacing and chain claims.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Chain reaction machine* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: The Domino Effect, J. M. J. van Leeuwen, Leiden University (arXiv physics/0401018). <https://arxiv.org/pdf/physics/0401018>. "the domino, after having struck the next one, keeps pushing on it." Fetched 2026-12-15.
+
+[^2]: The Domino Effect, J. M. J. van Leeuwen, Leiden University (arXiv physics/0401018). <https://arxiv.org/pdf/physics/0401018>. "form a window of separations for the existence of the domino effect, which depends on the thickness d/h." Fetched 2026-12-15.
+
+[^3]: The Domino Effect, J. M. J. van Leeuwen, Leiden University (arXiv physics/0401018). <https://arxiv.org/pdf/physics/0401018>. "approaches its maximum s = h." Fetched 2026-12-15.
+
+[^4]: Small Parts Ban and Choking Hazard Labeling, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Small-Parts-for-Toys-and-Childrens-Products>. "Children’s products that are intended for use by children under 3 that present a choking, aspiration, or ingestion hazard" Fetched 2026-12-15.

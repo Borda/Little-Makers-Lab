@@ -13,6 +13,21 @@ Draw circles with the same hand for 10 seconds in each of three trials. Rest the
 
 `make model two-hands` verified a 29.7 × 21 cm sheet, three 7 cm trial rows, two 14.85 cm drawing zones, and 14 cm pencils resting on the tabletop. The five example outlines fit their zones. The example strokes show the three tasks and leave the actual outcomes to the child's own drawing. Family and print trials are pending.
 
+## 🔬 Checked science
+
+- Drawing a circle with one hand and a rectangle with the other makes the two shapes look alike.[^1] The source describes adults and strong interference, and a child's own 10 s trial may show it weakly.
+- In the first study of circles and lines, the circle became more line-like and the line more circle-like.[^2] The two hands stayed tightly locked in time.[^3] The study used lines, and the squares come from the later source.
+- Rubbing the tummy and patting the head at once is a well-known hard pair of movements.[^4] The source offers it as a task to try and gives no cause, so the card uses it only as an everyday example.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on bimanual movement and reword the prediction, steps and challenges.
 - **v1.0** — Introduce *Two hands at once* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Moving to directly cued locations abolishes spatial interference during bimanual actions (Diedrichsen, Hazeltine, Kennerley and Ivry), Psychological Science 12(6), American Psychological Society. <https://www.diedrichsenlab.org/pubs/PsychSci_2001.pdf>. "it is nearly impossible to draw a circle with one hand while simultaneously drawing a rectangle with the other." Fetched 2026-12-15.
+
+[^2]: Spatial topological constraints in a bimanual task (Franz, Zelaznik and McCabe), Acta Psychologica 77(2), PubMed, National Library of Medicine. <https://pubmed.ncbi.nlm.nih.gov/1759589/>. "there was a clear tendency for the movement path of the circle task to become more line-like" Fetched 2026-12-15.
+
+[^3]: Spatial topological constraints in a bimanual task (Franz, Zelaznik and McCabe), Acta Psychologica 77(2), PubMed, National Library of Medicine. <https://pubmed.ncbi.nlm.nih.gov/1759589/>. "In all bimanual conditions, the hands were tightly temporally locked." Fetched 2026-12-15.
+
+[^4]: Multitasking mayhem activity sheet, Royal Institution. <https://www.rigb.org/sites/default/files/attachments/multitasking_mayhem_infosheet_0.pdf>. "you can get them to try rubbing their tummy and patting their head at the same time." Fetched 2026-12-15.

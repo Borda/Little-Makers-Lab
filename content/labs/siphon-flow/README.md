@@ -12,6 +12,22 @@ Work indoors at a level table with matching clear plastic tubs on a deep plastic
 
 The model uses matching molded plastic tubs with a nominal capacity of 1.056 L before rounding the corners. The hose paths measured 35.00 cm and 34.58 cm, with at least 3.25 cm of rim clearance. At the start the outlet is 6.55 cm below the source surface and stays clear of the receiver. The model shows the hose with its inlet at 1 cm. The 2 cm setup uses the same rim and outlet positions and raises only the inlet. The sketches mark the inlet from the inside floor. Flow and physical handling require a trial. Print, prototype and child trials are pending.
 
+## 🔬 Checked science
+
+- A siphon works only when the hose is completely full of water before the flow starts.[^1]
+- Once the hose links the two water surfaces, water flows from the higher water level to the lower one, so the outlet must end below the surface you start from.[^2]
+- The stream stops when air gets into the siphon.[^3]
+- A flushing toilet bowl drains with a siphon, so the card names it as an everyday example.[^4] The earlier aquarium example had no allowed source and was replaced.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, new walkthrough and build-4 drawings, and reword steps and the reason.
 - **v1.0** — Introduce *Siphon over the rim* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Fluids questions and answers (SciWorks), Department of Physics and Astronomy, University of Kentucky. <https://www.pa.uky.edu/sciworks/reveal.htm>. "To make a siphon, Bob needs to completely fill the hose with water." Fetched 2026-12-15.
+
+[^2]: Fluids questions and answers (SciWorks), Department of Physics and Astronomy, University of Kentucky. <https://www.pa.uky.edu/sciworks/reveal.htm>. "Water will then start to flow from the higher water level to the lower water level." Fetched 2026-12-15.
+
+[^3]: Fluids questions and answers (SciWorks), Department of Physics and Astronomy, University of Kentucky. <https://www.pa.uky.edu/sciworks/reveal.htm>. "This starts a siphon action, which drains the bowl -- until the water level gets low enough to let air into the siphon". Fetched 2026-12-15.
+
+[^4]: Fluids questions and answers (SciWorks), Department of Physics and Astronomy, University of Kentucky. <https://www.pa.uky.edu/sciworks/reveal.htm>. "This starts a siphon action, which drains the bowl". Fetched 2026-12-15.

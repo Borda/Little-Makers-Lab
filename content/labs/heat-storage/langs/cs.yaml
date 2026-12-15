@@ -9,13 +9,13 @@ tools:
   - item: 📏 Kuchyňská váha a 🌡️ vpichový teploměr
   - item: 🥣 Miska, 🍽️ tác, 🧾 utěrka a ⏳ stopky
 steps:
-  - Do jednoho kelímku odvaž vodu, do druhého písek. Oba zakryj víčky.
-  - 🧑 Dej je do misky. Přilij 3 cm vody o 38 °C. Vyndej je při shodné teplotě nad 30 °C.
-  - Osuš kelímky a dej je na tác. Měř uprostřed vzorků. Po měření je zakrývej.
+  - Vynuluj váhu s kelímkem. Odvaž 100 g vody, do druhého 100 g písku. Zakryj je.
+  - 🧑 Dej je do misky. Dospělý přileje 3 cm vody o 38 °C. Měř každé 2 min. Vyndej je při shodě nad 30 °C.
+  - Osuš kelímky, dej je na tác a spusť stopky. Měř uprostřed vzorků a zakryj je.
   - ✅ Zapiš ustálené údaje hned, pak po 5 a 10 min od startu. Sondu vždy otři.
 rows: [Čas, Voda (°C), Písek (°C)]
 variants: [Start, 5 min, 10 min]
-reason: Ohřátí vody o jeden stupeň vyžaduje víc tepla než ohřátí stejné hmotnosti písku.
+reason: Voda potřebuje na ohřátí víc tepla než písek, takže víc tepla drží a chladne pomaleji.
 help: Pomozte s vlažnou lázní a sondou. Stůl má být mimo průvan. Při rozlití zastavte a tác osušte.
 challenges:
   - Ukaž, které číslo po čekání kleslo.
@@ -26,3 +26,14 @@ why: 💡 Pochop, jak voda ukládá teplo
 test: 🧪 Změř chladnutí
 improve: 🚀 Vylepši porovnání
 gap: Hmotnost každého vzorku
+construction:
+  - ["Vynuluj váhu", "Postav prázdný kelímek na váhu. Stiskni nulování. Váha ukáže 0."]
+  - ["Odvaž vzorky", "Nalévej vodu, až váha ukáže 100 g. Do druhého kelímku nasyp 100 g písku. Oba zakryj víčkem."]
+  - [
+      "Ohřej v lázni",
+      "🧑 Postav oba kelímky do misky. Dospělý přileje 3 cm vody o 38 °C. Měř každé 2 min. Vyndej je, až oba ukážou stejně a víc než 30 °C.",
+    ]
+  - [
+      "Spusť stopky",
+      "Osuš kelímky a postav je na tác. Spusť stopky. Měř uprostřed vzorku a hned zakryj. Sondu vždy otři.",
+    ]

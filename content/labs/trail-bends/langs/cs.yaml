@@ -12,10 +12,10 @@ steps:
   - Nakresli dva body 12 cm od sebe. Spoj je přímkou a přidej dvě stezky podle obrázku. Ať se vejdou na provázek.
   - Polož provázek po přímce. Stiskni ho v cíli, narovnej bez natahování a měř od nuly.
   - Stejně změř obě stezky. Provázek veď středem každé zatáčky.
-  - ✅ Zapiš délky v cm. Každý centimetr na papíře je 10 m v terénu. Přepočítej délky a porovnej je.
+  - ✅ Zapiš délky na celé cm. 1 cm na papíře je 10 m v terénu, proto k číslu připiš nulu. Která stezka je delší?
 rows: [Cesta, Plán (cm), Terén (m)]
 variants: [Přímka, Stezka 1, Stezka 2]
-reason: Provázek zachytí i zatáčky. Když ho narovnáš, můžeš délku přečíst přímo z pravítka.
+reason: Provázek zachytí i zatáčky. Když ho narovnáš, přečteš délku z pravítka. Každá zatáčka stezku prodlouží, protože se odchýlí od přímé cesty.
 help: Pracujte u stolu. Pomozte přidržet provázek v zatáčkách a přepočítat délky.
 challenges:
   - Prstem projeď nejklikatější stezku.

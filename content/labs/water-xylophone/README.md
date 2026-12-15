@@ -16,6 +16,24 @@ An adult checks for chipped or cracked glass, helps with pouring and handles any
 
 The [dimensions](dimensions.yaml) describe three straight-sided drinking glasses with 7.35 cm of usable depth. The fitted glasses have a 1.88 cm gap. The 75 and 150 mL water meshes measure 2.33 and 4.67 cm deep. They leave 5.02 and 2.68 cm below the rim. The Blender water is blue-tinted for visibility. Use plain water in the trial. A static model checks how the glasses and water fit. The pitch ranking remains a listening test.
 
+## 🔬 Checked science
+
+- A tap makes the glass shake, and the shaking passes to the air and then to your ear.[^1]
+- Slower vibrations make a lower pitch.[^2]
+- Water makes the glass heavier and harder to vibrate, so the pitch gets lower.[^3] The source says the whole container becomes heavier. The card's picture of the water next to the wall moving with the glass is a simplified model, and the real pitch also depends on the glass shape and thickness.
+- Check glasses for chips and cracks before use, and never pick up broken glass with bare hands.[^4][^5] The Western University page is written for laboratory glassware, and the card applies the same checks to drinking glasses.
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the tapping steps and rewrite the water-pitch reason with checked-science sources.
 - **v1.0** — Introduce *Water xylophone* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Do-It-Yourself Crystallophone, Ontario Science Centre. <https://www.ontariosciencecentre.ca/science-at-home/diy-science-fun/do-it-yourself-crystallophone>. "When a mallet strikes a glass container, it causes the glass to shake, which shakes the air inside it and around it". Fetched 2026-12-15.
+
+[^2]: Do-It-Yourself Crystallophone, Ontario Science Centre. <https://www.ontariosciencecentre.ca/science-at-home/diy-science-fun/do-it-yourself-crystallophone>. "Faster sound waves create higher pitches and slower sound waves create lower pitches." Fetched 2026-12-15.
+
+[^3]: Do-It-Yourself Crystallophone, Ontario Science Centre. <https://www.ontariosciencecentre.ca/science-at-home/diy-science-fun/do-it-yourself-crystallophone>. "Adding water makes the container heavier and harder to vibrate, so the pitch gets lower." Fetched 2026-12-15.
+
+[^4]: Working with Glassware, Western University Human Resources. <https://www.uwo.ca/hr/safety/topics/glassware.html>. "inspect integrity glassware prior to each use. Look for chips, cracks, scratches, or star cracks." Fetched 2026-12-15.
+
+[^5]: Working with Glassware, Western University Human Resources. <https://www.uwo.ca/hr/safety/topics/glassware.html>. "Do not pick up broken glass with bare or unprotected hands." Fetched 2026-12-15.

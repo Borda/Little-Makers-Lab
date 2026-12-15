@@ -12,6 +12,22 @@ Use a sturdy plastic basin with a flat bottom on a level indoor table. The adult
 
 The model measured 2 cm and 6 cm openings, a 30 × 18 cm basin, 1 cm water depth and 1.5 cm clearance at both ends of a 15 cm ruler. The dip line sits 10 cm from the wall centre. The model shows the narrow gap and the ruler at the dip line. The narrow and wide variants use the same end blocks and the same water depth. The comparison drawing illustrates possible fronts schematically. Geometry cannot show which wavefront will be visible in a household basin. Print, prototype and child trials are pending.
 
+## 🔬 Checked science
+
+- A wave that passes through a narrow opening spreads out behind it.[^1] The source treats waves in general and gives no ripple-tank numbers; the card's 2 cm and 6 cm gaps are starting choices and the shape of a ripple also depends on the ruler motion.
+- Ocean waves that pass through an opening in a breakwater spread into the water behind it, which is why harbour entrances bend waves.[^2]
+- Diffraction is the bending of a wave around the edges of an opening or an obstacle, so a wide gap changes mainly the edges of the ripple.[^3] The source gives the edge-bending definition; it does not state the card's 2 cm and 6 cm cases, so the straight-middle picture for the wide gap is a simplified model.
+- The effect is strong only when the opening is comparable in size to the wavelength, so a narrower gap spreads the ripple more.[^4] The source states this for light; the card applies it to water ripples by analogy and the child's observation is the test.
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the ripple-marking step and rewrite the ripple-spread reason with checked-science sources.
 - **v1.0** — Introduce *Breakwater in a plastic basin* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 4.1 Single-Slit Diffraction, University Physics Volume 3, OpenStax. <https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction>. "After passing through a narrow aperture (opening), a wave propagating in a specific direction tends to spread out." Fetched 2026-12-15.
+
+[^2]: 4.1 Single-Slit Diffraction, University Physics Volume 3, OpenStax. <https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction>. "ocean waves passing through an opening in a breakwater can spread throughout the bay inside" Fetched 2026-12-15.
+
+[^3]: 4.1 Single-Slit Diffraction, University Physics Volume 3, OpenStax. <https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction>. "the bending of a wave around the edges of an opening or an obstacle" Fetched 2026-12-15.
+
+[^4]: 4.1 Single-Slit Diffraction, University Physics Volume 3, OpenStax. <https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction>. "light must interact with an object comparable in size to its wavelength in order to exhibit significant wave effects" Fetched 2026-12-15.

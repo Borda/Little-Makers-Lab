@@ -33,6 +33,20 @@ The [model](scripts/plumb_line.py) uses the [dimensions](dimensions.yaml) in cen
 
 The mesh assumes straight edges, a knot at the straw tip and a stationary thread. A knot tied slightly inboard shifts both gaps. Tape grip, straw bending, knot retention, settling time and child readability need a family trial. No physical build, motion simulation or child trial is recorded.
 
+## 🔬 Checked science
+
+- A plumb weight that hangs freely and stands still pulls its line vertical, and gravity makes objects fall vertically.[^1]
+- Builders and surveyors use the plumb line to check that walls are straight.[^2]
+- A wider gap at the bottom means the roof leans right and a narrower gap means it leans left: this is the card's own geometry from the model table above, not a sourced claim.
+- Balls 44.4 mm across or smaller are banned for children under 3 because they can be swallowed, which is why the 2 cm clay ball and the thread stay away from toddlers. The source covers toy balls only, so the thread hazard is the card's own caution: unable to verify.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and a bricklayer note to the reason text.
 - **v1.0** — Introduce *Builder’s plumb line* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Measuring Vertical Angles And Slopes, section 4, Food and Agriculture Organization of the United Nations. <https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/x6707e/x6707e04.htm>. "When the plumb hangs freely without moving, the line is vertical." Fetched 2026-12-15.
+
+[^2]: NOAA Reprint of Basic Geodesy, National Oceanic and Atmospheric Administration. <https://geodesy.noaa.gov/PUBS_LIB/basgeo.pdf>. "We use either the plumb line or the level to determine them, for instance, to secure straight walls, horizontal floors" Fetched 2026-12-15.
+
+[^3]: Child Safety Protection Act Fact Sheet, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/282.pdf>. "Any ball with a diameter of 1.75 inches (44.4mm) or less that is intended for use by children younger than 3 years of age is banned." Fetched 2026-12-15.

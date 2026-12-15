@@ -20,6 +20,16 @@ The [model](scripts/earthquake_table.py) checks 9 and 18 cm heights above a 30 �
 - [Seismological Society of America, EduQuakes](https://www.seismosoc.org/Publications/SRL/SRL_78/srl_78-3_eq.html) describes classroom shake tables and calibrated reproduction of earthquake ground motion. The hand-driven activity allows a qualitative comparison of two towers.
 - [Acresfield Primary School, Design and Technology Risk Assessment](https://www.acresfield.cheshire.sch.uk/wp-content/uploads/2023/01/DT-Risk-Assessment-June-2023.pdf#page=7) covers hazards from cutting tools. An adult does the cutting in this activity.
 
+## 🔬 Checked science
+
+- An object tends to keep its state of motion, so a tower top lags when the base moves.[^1]
+- In a real earthquake record the top of a tall building moved farther than its base: on the 49th floor it was five times the basement movement.[^2] That is one building and one quake, so the card claims no winner for a hand-driven board.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on inertia and building sway; clarify the reason sentence.
 - **v1.0** — Introduce *Earthquake shake table* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Newton's Laws of Motion, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "This tendency to resist changes in a state of motion is inertia" Fetched 2026-12-15.
+
+[^2]: Shaking in an Irregular Structure, Fact Sheet 068-03, U.S. Geological Survey. <https://pubs.usgs.gov/fs/2003/fs068-03/irr.html>. "the horizontal displacement on the 49th floor of the building was five times" Fetched 2026-12-15.

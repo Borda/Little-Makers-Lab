@@ -13,6 +13,23 @@ Watch one freshly strained sample at 0, 5 and 15 minutes. Predict whether a pale
 
 `make model potato-starch` measured 4.27 cm of headroom over the 100 ml reference fill in the 7.2 cm internal diameter cup. The sieve rim rests on 0.23 cm of the bowl rim. The basket clears the bowl floor by 1.16 cm and the side by 0.88 cm. Both editions depict a possible settled layer. Yield, visibility, decanting and child use need a physical trial.
 
+## 🔬 Checked science
+
+- Grated potato rinsed through a sieve leaves starch in the water, and after about ten minutes the starch sinks to the bottom.[^1] The card checks at 0, 5 and 15 minutes because settling time varies with the potato.
+- Only particles small enough to pass the sieve go through into the cup with the water.[^2]
+- The solid particles that passed through start to sink within a few minutes.[^3]
+- The sediment can carry other material from the potato, which settling again in clean water can wash away.[^4]
+- Starch is denser than water, which the card gives as the cause of sinking: unable to verify as a stated density. The sources above show only that the starch sinks.
+
 ## 📝 Changelog
 
+- **v2.0** — Add checked-science sources, change the sieve and timing steps, and replace the stirring idea with a drying challenge.
 - **v1.0** — Introduce *Starch from a potato* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Bio-plastics, John Innes Centre. <https://jic.ac.uk/app/uploads/2020/03/Bioplastics-potato-final.pdf>. "Leave the cup to stand for 10 minutes, the starch should sink to the bottom" Fetched 2026-12-15.
+
+[^2]: Extracting starch from potato peel, teacher's notes, Centre for Industry Education Collaboration, University of York. <https://www.york.ac.uk/media/ciec/potatoestoplastics/extractingstarchfrompotatopeel/A4%20T.pdf>. "These are the particles of solid which were small enough to be squeezed through the holes in the tights along with the water." Fetched 2026-12-15.
+
+[^3]: Extracting starch from potato peel, teacher's notes, Centre for Industry Education Collaboration, University of York. <https://www.york.ac.uk/media/ciec/potatoestoplastics/extractingstarchfrompotatopeel/A4%20T.pdf>. "Within a few minutes, they will notice that the solids begin to sink to the bottom of the jug." Fetched 2026-12-15.
+
+[^4]: Extracting starch from potato peel, teacher's notes, Centre for Industry Education Collaboration, University of York. <https://www.york.ac.uk/media/ciec/potatoestoplastics/extractingstarchfrompotatopeel/A4%20T.pdf>. "water can be added and the mixture stirred and allowed to settle again to allow some of the dirt to be washed away" Fetched 2026-12-15.

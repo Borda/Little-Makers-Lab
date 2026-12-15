@@ -6,15 +6,15 @@ materials:
 tools:
   - item: ✏️ Tužka, 📏 pravítko, ✂️ nůžky
   - item: 🔆 Půjčená sada na AA (volitelně)
-    detail: krytý kartáčový motorek s přepínačem
+    detail: krytý kartáčový motorek s ukazatelem směru a přepínačem
 steps:
   - Obkresli motor s baterií. Vystřihni 2 karty 4 × 4 cm. Na A nakresli rovné přívody, na B překřížené.
   - Tipni směr pro A–B–A. Pokaždé vlož kartu a sleduj čáru od +.
   - Porovnej šipky. 🧑 Se sadou zkouší dospělý. Před změnou nechá motor zastavit.
-  - ✅ Zapiš směr šipkou. Ukazatel sleduj vždy ze stejné strany.
+  - ✅ Zapiš směr šipkou. Sleduj ukazatel směru na krytu sady. Dívej se vždy ze stejné strany.
 rows: [Karta, Tip, Směr]
 variants: [A · Rovné, B · Prohozené, C · Zase A]
-reason: Prohození přívodů obrátí proud i chod motorku. První šipka je příklad.
+reason: Motorek se točí podle toho, kudy do něj proud vstupuje. Prohozené přívody pošlou proud opačně, a motorek se točí zpět. Tak couvá autíčko na baterie. První šipka je příklad.
 help: Sadu obsluhujte sami na suchu a s krytem. Bez zásuvky. Při vadě, zahřátí či záseku vypněte.
 challenges:
   - Ukaž, kde se čáry kříží.

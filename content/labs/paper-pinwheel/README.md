@@ -12,7 +12,17 @@ Count marked-blade passes during the same two-second interval for each direction
 
 The model shows the paper blades, shaft and eraser at working scale. The model measured 7.49 cm cuts with a 1 cm stop from the centre, about 0.17 cm of running clearance and 0.52 cm of shaft inside the eraser. All three aiming positions (0°, 45°, 90°) are 20 cm from the axis. The curved blade mesh depicts an approximate paper envelope. Rotation, the effect of puff direction and family use require a physical trial.
 
+## 🔬 Checked science
+
+- Air turned aside by a curved blade pushes the blade the other way, which spins the pinwheel.[^1]
+- Wind turns the blades of a wind turbine, which work like an aeroplane wing.[^2] A turbine blade works through a pressure difference across a wing-shaped blade; a flat curved pinwheel blade is a simpler model of the same push from turned air.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources and clarify the cutting and the lift-and-wind reason.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Paper pinwheel* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: What is Lift?, NASA Glenn Research Center. <https://www.grc.nasa.gov/WWW/K-12/VirtualAero/BottleRocket/airplane/lift1.html>. "The flow is turned in one direction, and the lift is generated in the opposite direction, according to Newton's Third Law of action and reaction." Fetched 2026-12-15.
+
+[^2]: How Do Wind Turbines Work?, US Department of Energy. <https://www.energy.gov/eere/wind/how-do-wind-turbines-work>. "the aerodynamic force from the rotor blades, which work like an airplane wing or helicopter rotor blade." Fetched 2026-12-15.

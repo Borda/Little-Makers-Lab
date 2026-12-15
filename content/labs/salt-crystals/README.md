@@ -17,7 +17,21 @@ The [model](scripts/salt_crystals.py) measured three 4 cm circles on a 16 cm fla
 - Room-temperature evaporation leaves the dissolved salt as crystals. Cubic faces can be visible under magnification. This card adapts the dish observation to equal small samples with a plain-water control and no heater. [Royal Society of Chemistry, Investigating evaporation](https://edu.rsc.org/download?ac=514059#page=2)
 - The American Chemical Society uses shallow containers and observes the residue the next day. Check for dryness and allow longer when necessary. [American Chemical Society, Dissolving and Back Again](https://www.acs.org/education/resources/k-8/inquiryinaction/fifth-grade/chapter-1-investigating-matter-at-the-particle-level/lesson-1-3--dissolving-and-back-again.html)
 
+## 🔬 Checked science
+
+- As water evaporates, the dissolved substance becomes more concentrated.[^1]
+- Table salt forms cubic crystals when a saturated solution evaporates.[^2] The source waits a few days for a saturated solution, while the card dries three small samples overnight or longer, so the crystals may be small or missing.
+- A wider surface loses water faster, which is the guess behind the last challenge.[^3] The source compares dishes of different width, not circles on a plate.
+- Winter boots get white salt marks in the same way: unable to verify; no source was found for this example.
+
 ## 📝 Changelog
 
+- **v1.2** — Rename the table rows, shorten the steps and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Crystals on a saucer* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Investigating evaporation, Royal Society of Chemistry (Education in Chemistry). <https://edu.rsc.org/download?ac=514059>. "Dissolved substances become more concentrated as the solvent evaporates." Fetched 2026-12-15.
+
+[^2]: Investigating evaporation, Royal Society of Chemistry (Education in Chemistry). <https://edu.rsc.org/download?ac=514059>. "Table salt forms cubic crystals over a few days when a saturated solution of the salt evaporates." Fetched 2026-12-15.
+
+[^3]: Investigating evaporation, Royal Society of Chemistry (Education in Chemistry). <https://edu.rsc.org/download?ac=514059>. "more water has been lost from the evaporating dish than the test tube as the water has a larger surface area in the evaporating dish" Fetched 2026-12-15.

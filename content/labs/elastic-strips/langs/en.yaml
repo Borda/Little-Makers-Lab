@@ -1,22 +1,22 @@
-title: Elasticity of strips
-question: 🔮 Predict – Which marks will be 10 cm apart again when you stop pulling?
+title: Strip elasticity
+question: 🔮 Predict – How many mm past 10 cm do the marks stay once released?
 materials:
   - item: 🧵 3 different stretchy fabrics
     detail: from old T-shirts or leggings, one 14 × 2 cm strip of each
 tools:
-  - item: ✂️ Scissors for the adult
+  - item: ✂️ Adult's scissors
   - item: 📏 15 cm ruler and 🖊️ fine felt-tip pen
-  - item: 🕒 Clock with a second hand
+  - item: 🕒 Clock with seconds
     alternative: stopwatch
 steps:
-  - 🧑 Ask an adult to cut the strips. Lay them on a table indoors and label them A, B, C.
-  - 📏 Mark each relaxed strip 2 cm from both ends. Check for 10 cm. Write your guesses.
+  - 🧑 An adult cuts the strips. Lay them on a table indoors; label them A, B, C.
+  - 📏 Mark each relaxed strip 2 cm from both ends. Check for 10 cm. Write your guesses in extra mm.
   - Keep the left mark at zero. Ease the right to 11 cm for 5 s. Stop if it resists.
-  - Ease off slowly. ⏳ After 10 s, record the relaxed gap. Repeat with the other strips.
-rows: [Strip, Guess (cm), At 10 s (cm)]
+  - Ease off slowly. ⏳ After 10 s, put the left mark at zero. Record how many divisions the right mark is past 10 cm. Repeat with the others.
+rows: [Strip, Guess (extra mm), At 10 s (extra mm)]
 variants: [A, B, C]
-reason: Elastic fabric draws back like the top of a sock when you stop pulling. Which gap is closest to 10 cm?
-help: Cut across soft, stretchy garments away from seams. Hold the ends and never let go while pulling.
+reason: Pulling stretches the knitted loops. Elastic threads then pull them back, like a sock top. Without them the loops return only partly and the marks stay farther apart.
+help: Cut stretchy garments across, away from seams. Hold the ends; never let go while pulling.
 challenges:
   - Show which mark moves as you pull.
   - Find the guess closest to your result.
@@ -25,4 +25,4 @@ how: 🛠️ Build a measuring station
 why: 💡 Understand elasticity
 test: 🧪 Test three fabrics
 improve: 🚀 Improve the test
-gap: Starting gap between marks
+gap: Mark gap at start

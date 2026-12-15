@@ -18,7 +18,16 @@ The model checks two 8 × 6 cm footprints at 90° with one end fixed 2 cm from t
 
 The Czech illustrated and vector exports each include two A4 pages at `build/labs/cs/bending-train.pdf` and `build/labs/vector/cs/bending-train.pdf`. Text matches across both editions and the vector export has no embedded bitmaps. The finished train, roof folds, moving carriage and fastened loop were reviewed on the rendered pages. Translation keys, list lengths and measurements match. Independent reconstruction, print and family trials remain pending.
 
+## 🔬 Checked science
+
+- On a tight curve the ends of coupled rail vehicles swing toward each other, so the coupling and the corners must keep a clearance.[^1][^2] The source is an Australian rolling-stock standard that tests exactly this swing at the tightest curves; the toy shows one sharp right-angle bend with cardboard boxes, and which loop length reaches in time is measured in the test, not taken from the standard.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources for the swing test and inter-vehicle clearance.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Train on a bend* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: RSU 200 Series, Minimum Operating Standards for Rolling Stock, section 23, Transport for NSW. <https://standards.transport.nsw.gov.au/_entity/annotation/e48193ab-a435-ed11-9db2-000d3ae019e0>. "A static vehicle-vehicle swing test is designed to ensure adequate inter-vehicle clearances and inter-vehicle coupling compatibility when negotiating the most extreme track curve radii." Fetched 2026-12-15.
+
+[^2]: RSU 200 Series, Minimum Operating Standards for Rolling Stock, section 23.6, Transport for NSW. <https://standards.transport.nsw.gov.au/_entity/annotation/e48193ab-a435-ed11-9db2-000d3ae019e0>. "There shall be no interference or contact between any vehicle-vehicle components." Fetched 2026-12-15.

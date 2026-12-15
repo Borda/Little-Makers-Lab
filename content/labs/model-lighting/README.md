@@ -17,9 +17,19 @@ The [Blender assembly](scripts/model_lighting.py) uses the [dimensions in centim
 ## 📚 Sources
 
 - [The Physics Classroom](https://staging.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Electric-Circuits/Seres-versus-Parallel-Circuits/Lecture-Notes/LessonNotes.pdf) explains how paths branch and rejoin at the source. The house assigns each branch its own paper switch.
-- [California Department of Education](https://www.cde.ca.gov/ci/pl/electricalsafety.asp) covers dry workspaces, supervised use, rated equipment and inspection before use.
+
+## 🔬 Checked science
+
+- Parallel branches are independent: each component has its own current path, so one branch does not depend on another.[^1] Simplified model: the card treats the circuit as ideal; the source notes that real lights can dim for a moment when another load is switched on.
+- House wiring is parallel, so switching one thing on or off usually does not affect the others on the same circuit; this is why one room can go dark while another stays lit.[^2]
+- Safety limits (a prewired kit used on a dry table, no outlets, switch off for damage or warmth) are design choices of this card, not science claims; the earlier safety page could not be opened (see report), so no source is cited for them.
 
 ## 📝 Changelog
 
+- **v1.1** — Expand the parallel-circuit reason and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for printed circuit lines.
 - **v1.0** — Introduce *Doll’s house lighting* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Parallel circuit, Energy Education, University of Calgary. <https://energyeducation.ca/encyclopedia/Parallel_circuit>. "The electric current flowing through each component is based only on the resistance of that component, not on the other components." Fetched 2026-12-15.
+
+[^2]: Parallel circuit, Energy Education, University of Calgary. <https://energyeducation.ca/encyclopedia/Parallel_circuit>. "The electric outlets in a house are all parallel." Fetched 2026-12-15.

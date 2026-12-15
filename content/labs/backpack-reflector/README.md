@@ -12,7 +12,15 @@ Compare one rucksack reflector with the torch held at three lateral offsets. Kee
 
 `make model backpack-reflector` checked the 8 × 5 cm patch against the pocket and aimed each torch lens at its centre from 200 cm. The 5, 40 and 80 cm offsets gave sightline separations of 1.43°, 11.54° and 23.58°. The standalone Czech illustrated and vector cards were proofed at A4. Physical brightness, assembly, printing and a child-led trial remain pending.
 
+## 🔬 Checked science
+
+- A corner reflector made of three mirrors at 90° sends light back toward its source whatever the angle it arrives from.[^1] The card says light goes "mostly" back; real reflectors return a narrow cone, so the torch must be near the eye.
+- A driver sees the reflector because the car's lamps are near the driver's eyes: unable to verify from an allowed source (the road-safety pages tried could not be read), so the card wording stays and is listed for the family.
+
 ## 📝 Changelog
 
+- **v1.2** — Clarify that a driver sees the reflector from the car, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rucksack reflector* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Retroreflector, Physics Undergraduate Laboratories, University of Colorado Boulder. <https://physicslabs.colorado.edu/demos/optics/geometrical-optics/reflection-from-flat-surfaces/retroreflector/>. "Demonstrates that three mutually perpendicular mirrors reflect light directly back toward its source regardless of incident angle." Fetched 2026-12-15.

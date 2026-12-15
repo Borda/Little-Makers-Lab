@@ -12,6 +12,16 @@ Turn one sail across, diagonally and edge-on to the car's direction. Keep the fl
 
 The modeled 9 cm straw seats on the flat cabin roof. The 8 × 6 cm sail clears the clay by 2.30 cm in each position. The mesh projects widths of 8.00, 5.69 and 0.05 cm across the airflow at 90°, 45° and 0° to the airflow. Physical performance, print and child trials are pending.
 
+## 🔬 Checked science
+
+- Moving air pushes on a body in its path, and the push grows with the size of the body.[^1] The card uses this for a sail turned across the wind. NASA describes the drag of a body in a steady flow, while the test uses a hand-fanned gust, so the card claims only the direction of the effect.
+- The area that faces the flow, perpendicular to it, is a sensible measure of how much air a body meets.[^2] NASA notes that other areas are also used, so the narrow edge meeting less air is a simplified picture; the car body and wheels also catch air.
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the sail reason as less air hitting the narrow edge, and add checked-science sources.
 - **v1.0** — Introduce *Sail car* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Drag Equation, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/>. "The drag depends directly on the size of the body." Fetched 2026-12-15.
+
+[^2]: Drag Equation, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/>. "a more logical choice would be the frontal area of the body that is perpendicular to the flow direction." Fetched 2026-12-15.

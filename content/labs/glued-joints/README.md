@@ -12,7 +12,13 @@ The three 2 × 8 cm strip pairs use 0.5, 1 and 2 cm of overlap. The Blender chec
 - Use labelled school glue and follow drying directions. Work at an indoor table, keep the pull away from faces and stop when a jerk would be needed. [CPSC Art and Craft Safety Guide](https://www.cpsc.gov/s3fs-public/5015.pdf#page=5)
 - A Czech supplier lists a school glue stick at CZK 29. Allow CZK 30–40 for a whole stick and paper if bought, with lower consumable cost when shared. Scissors, a ruler and pencil are household tools. [Koh-i-Noor school glue](https://eshop.koh-i-noor.cz/cs/%70rodukt/lepici-tycinka-36g)
 
+## 🔬 Checked science
+
+- A larger glued overlap holds more of the strip together before the joint gives way: unable to verify. The cited single-lap-joint paper could not be opened (the publisher page blocks scripts), so no quote was read.
+- A glued envelope holds the same way: unable to verify. No source for this everyday example was found.
+
 ## 📝 Changelog
 
+- **v1.1** — Add construction steps, a walkthrough drawing and checked-science sources, and reword the glue explanation.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Testing glued joints* with Czech and English instructions, printable illustrations and a 3D assembly model.

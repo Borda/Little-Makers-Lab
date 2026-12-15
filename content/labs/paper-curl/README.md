@@ -12,6 +12,19 @@ Compare one dry strip with two strips dampened on opposite faces. Cut them side 
 
 The model measures a 3 cm width for all three strips. The dry strip is 12.000 cm long and both curved meshes measure 11.999 cm along their centreline. The pencil dot stays on the straight grip and all variants clear the sides of the tray. The curved poses illustrate opposite directions. Actual curl, timing and the response of the printer-paper alternative need a physical trial. Printing and child testing are pending.
 
+## 🔬 Checked science
+
+- When one face of a paper strip gets wet, the fibres on that face swell and the strip curls away from the water.[^1] The paper in the study floats on a water bath, so it is a close model of the brushed strip, not an identical test.
+- A page left in a damp kitchen curls too.[^2]
+- The curl does not last: it fades as water soaks through the paper.[^3] The card asks the child to predict this change as the strip dries.
+
 ## 📝 Changelog
 
+- **v1.1** — Specify three 3 × 12 cm strips to draw and cut, and add checked-science sources.
 - **v1.0** — Introduce *Paper curl* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Reyssat and Mahadevan, "How wet paper curls", EPL 93 (2011), peer-reviewed physics paper, Harvard SEAS. <https://softmath.seas.harvard.edu/wp-content/uploads/2019/10/2011-05.pdf>. "it rapidly curls up from one edge and rolls up due to the swelling of the side in contact with water." Fetched 2026-12-15.
+
+[^2]: Reyssat and Mahadevan, "How wet paper curls", EPL 93 (2011), peer-reviewed physics paper, Harvard SEAS. <https://softmath.seas.harvard.edu/wp-content/uploads/2019/10/2011-05.pdf>. "left in an environment of varying humidity such as a bathroom or kitchen, it curls or wrinkles" Fetched 2026-12-15.
+
+[^3]: Reyssat and Mahadevan, "How wet paper curls", EPL 93 (2011), peer-reviewed physics paper, Harvard SEAS. <https://softmath.seas.harvard.edu/wp-content/uploads/2019/10/2011-05.pdf>. "the paper gradually uncurls itself and eventually straightens out." Fetched 2026-12-15.

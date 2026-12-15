@@ -17,7 +17,7 @@ steps:
   - Test foil and card separately with the same face. Write the results, then sort the samples.
 rows: [Object, My prediction, Result]
 variants: [Steel paper clip, Aluminium foil, Card]
-reason: Aluminium is metal too. The steel clip lifts and the foil stays put.
+reason: Where does the foil go? A magnet pulls iron. The steel clip contains iron, so it lifts. Aluminium foil has none, so it stays put.
 help: Supervise. No small, loose or strong magnets. Stop if the case cracks. Keep parts away from mouths, noses and young children. Suspect a swallowed magnet? Seek medical care now.
 challenges:
   - Point to both spaces. Where’s the foil?

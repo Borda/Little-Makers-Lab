@@ -12,9 +12,25 @@ The [Blender model](scripts/sky_map.py) uses the [dimensions](dimensions.yaml) a
 
 ## 💡 Science
 
-Earth's spin makes stars appear to wheel around the north celestial pole, near Polaris. At a given observing latitude, stars on sufficiently small circles around the visible pole stay above the horizon. The paper edge idealizes the horizon locally. The dots are invented groups, and the wheel does not show real constellations, times or a specific latitude. See the [New Mexico State University account of the celestial sphere](https://astronomy.nmsu.edu/geas/lectures/lecture08/slide01.html) and the [University of Nevada, Las Vegas guide to a planisphere](https://www.physics.unlv.edu/~jeffery/course/c_astlab/sups/001_constellations_sup.html).
+Earth's spin makes stars appear to wheel around the north celestial pole, near Polaris. At a given observing latitude, stars on sufficiently small circles around the visible pole stay above the horizon. The paper edge idealizes the horizon locally. The dots are invented groups, and the wheel does not show real constellations, times or a specific latitude. See the [OpenStax account of the sky above](https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above) and the [University of Nevada, Las Vegas guide to a planisphere](https://www.physics.unlv.edu/~jeffery/course/c_astlab/sups/001_constellations_sup.html).
+
+## 🔬 Checked science
+
+- Earth's turning makes the stars around the pole appear to rotate around the sky.[^1]
+- The farther a star is from the pole, the larger the circle it travels, so the small circles on the wheel are for stars near the pole.[^2]
+- Stars close enough to the pole never set. The source gives the rule for one latitude (38°), so how close is close enough depends on where you stand.[^3]
+- The Big Dipper is in the circumpolar zone for observers in the continental United States. The source names the US only. The Czech Republic lies farther north, where the zone is larger, so the card's "every clear night" follows, but no source here states it for Czech latitudes.[^4]
 
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and specify the adult role in holding the card edge.
 - **v1.0** — Reuse shared 3D helpers for flat disc construction.
 - **v1.0** — Introduce *Night sky wheel* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: What Is the North Star and How Do You Find It?, NASA Science. <https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/>. "As our planet rotates through the night, the stars around the pole appear to rotate around the sky." Fetched 2026-12-15.
+
+[^2]: What Is the North Star and How Do You Find It?, NASA Science. <https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/>. "The farther a star is from the pole, the larger the circle it travels around the sky." Fetched 2026-12-15.
+
+[^3]: 2.1 The Sky Above, Astronomy 2e, OpenStax. <https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above>. "For this observer, stars within 38° of the North Pole can never set." Fetched 2026-12-15.
+
+[^4]: 2.1 The Sky Above, Astronomy 2e, OpenStax. <https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above>. "the Big Dipper, Little Dipper, and Cassiopeia are examples of star groups in the north circumpolar zone" Fetched 2026-12-15.

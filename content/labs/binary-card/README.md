@@ -23,8 +23,21 @@ The [model](scripts/binary_card.py) verifies the 24 × 8 cm board and the fit of
 - [CS Unplugged, How binary digits work](https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/) demonstrates doubling place values on separate two-state cards. Here a single marked card takes loose covers, keeping each position fixed during the test.
 - [Health Canada, Arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html) recommends age-appropriate craft materials and close supervision.
 
+## 🔬 Checked science
+
+- Each card is worth double the one before it: 1, 2, 4, 8.[^1]
+- A binary digit is either on or off, so a card counts when it is visible and adds nothing when it is covered.[^2] Reading visible as 1 and covered as 0 gives 9 as 1001, which is 8 + 1.
+- Four cards (1, 2, 4, 8) can show 16 different totals, from 0 to 15.[^3]
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources and replace the supply list with a ruler, pencil and scissors line.
 - **v1.1** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Binary counting card* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: How binary digits work, CS Unplugged (University of Canterbury). <https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/>. "each card is double the previous one" Fetched 2026-12-15.
+
+[^2]: How binary digits work, CS Unplugged (University of Canterbury). <https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/>. "The only rule is that their card is either completely visible, or not visible (i.e. flipped over)." Fetched 2026-12-15.
+
+[^3]: How binary digits work, CS Unplugged (University of Canterbury). <https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/>. "using 4 cards (1, 2, 4, 8) you can represent 16 different numbers (0-15)" Fetched 2026-12-15.

@@ -4,7 +4,7 @@ Compare three dry 8 × 8 cm swatches on the same clear cup. Use the same dropper
 
 ## 🧪 Method and materials
 
-- [Colorado State University Extension’s 4-H investigation](https://co4h.colostate.edu/wp-content/uploads/2021/11/4-H_After_School_PaperTowelInvestigation.pdf) uses equal paper squares and counts drops over a container. This card uses a cup rim in place of extra hands, compares paper, cotton and microfibre and makes the dose timing and first-drip rule explicit.
+- This card uses equal squares and counts drops over a cup rim in place of extra hands, compares paper, cotton and microfibre and makes the dose timing and first-drip rule explicit.
 - Water can spread along the towel and through its thickness. The first-drip count depends on the fabric structure, thickness and rate of delivery. The card compares individual swatches under its stated conditions. Use fresh pieces from the same towels to see how repeatable the order is. [BioResources study on paper towel absorbency](https://bioresources.cnr.ncsu.edu/resources/dimensional-analysis-of-absorbency-in-paper-towels-a-study-of-three-and-two-dimensional-mechanisms/)
 - Work at the kitchen table with a small amount of water and adult help. Use a plastic cup and wipe up spills before continuing. [Family water guidance](../../guide/langs/en.md#-taking-the-workshop-outside)
 - Estimated consumables are under CZK 50 using clean offcuts. Reuse a clear plastic cup and borrow a clean medicine dropper, scissors, ruler, watch and pencil. These are household-use estimates without purchases.
@@ -13,7 +13,20 @@ Compare three dry 8 × 8 cm swatches on the same clear cup. Use the same dropper
 
 The [local model](scripts/towel_absorption.py) measured a 5.00 cm cup opening and a 5.00 cm rim height with `make model towel-absorption`. For all three swatches it verified 8.00 × 8.00 cm dimensions, flat rim contact and 2.00 cm vertical clearance between the centre of the towel and the dropper tip. The sample thicknesses in [dimensions.yaml](dimensions.yaml) are illustrative. The static scene shows placement. The first-drip count and repeatability require physical tests.
 
+## 🔬 Checked science
+
+- Capillary action is the key mechanism that governs how much a paper towel absorbs.[^1]
+- Capillary action happens when a liquid sticks to the walls more strongly than it sticks to itself, so narrow gaps between fibres can pull water in.[^2] This quote was read through WebFetch only, because the page blocks curl.
+- A towel with more pore space absorbs more through its thickness.[^3] The study tested paper towels; cotton and microfibre cloths follow the card's own comparison.
+
 ## 📝 Changelog
 
+- **v1.2** — Add capillary-action sources, drop the 4-H citation and have an adult cut the squares.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Towel absorbency* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Dimensional Analysis of Absorbency in Paper Towels, BioResources, North Carolina State University. <https://bioresources.cnr.ncsu.edu/resources/dimensional-analysis-of-absorbency-in-paper-towels-a-study-of-three-and-two-dimensional-mechanisms/>. "Capillary action, or capillarity, is considered the key mechanism and basic theory that governs the absorbency of paper towels" Fetched 2026-12-15.
+
+[^2]: Capillary Action and Water, U.S. Geological Survey. <https://www.usgs.gov/water-science-school/science/capillary-action-and-water>. "Capillary action occurs when the adhesion to the walls is stronger than the cohesive forces between the liquid molecules." Fetched 2026-12-15. (WebFetch only)
+
+[^3]: Dimensional Analysis of Absorbency in Paper Towels, BioResources, North Carolina State University. <https://bioresources.cnr.ncsu.edu/resources/dimensional-analysis-of-absorbency-in-paper-towels-a-study-of-three-and-two-dimensional-mechanisms/>. "three-dimensional absorbency is highly correlated with porosity" Fetched 2026-12-15.

@@ -1,6 +1,6 @@
 # 🌬️ Cushion of air
 
-Compare the glide distance of the same balloon hovercraft with the cap closed and open. [Questacon's CD hovercraft](https://www.questacon.edu.au/learn-and-play/activities/cd-hovercraft) uses a pop-up drink cap and does this comparison. [NASA JPL's lesson](https://www.jpl.nasa.gov/edu/resources/lesson-plan/hovering-on-a-cushion-of-air/) documents an airtight glue joint and explains why a flowing layer of air reduces contact with a smooth table. This card keeps the original shutter and uses the same starting balloon width for both conditions.
+Compare the glide distance of the same balloon hovercraft with the cap closed and open. [NASA JPL's lesson](https://www.jpl.nasa.gov/edu/resources/lesson-plan/hovering-on-a-cushion-of-air/) documents an airtight glue joint and explains why a flowing layer of air reduces contact with a smooth table. This card keeps the original shutter and uses the same starting balloon width for both conditions.
 
 ## 🧰 Setup and trial
 
@@ -14,6 +14,23 @@ Mark one start line and push gently on the same part of the rim, in the same dir
 
 The model measured a 12.00 cm CD, a 1.50 cm central hole and a 15.00 cm balloon. The 0.30 cm nozzle closes on a centre stem. Opening the spout by 0.45 cm leaves 0.33 cm of clearance between the nozzle lip and stem. The disc rests on the table when shut. The open view uses a 0.16 cm display gap. An actual lift height, flow time and glide distance require a prototype.
 
+## 🔬 Checked science
+
+- Air that escapes under the disc forms a thin cushion that lifts the CD a little above the table.[^1] The source describes a lift of a few millimetres; this card's model only shows a display gap, so the real lift height needs a trial.
+- Without direct contact with the table, friction is greatly reduced, so the disc glides farther.[^2]
+- An air-hockey puck glides on air in the same way: unable to verify, no source opened.
+- Children under eight can choke or suffocate on uninflated or broken balloons, so an adult inflates and picks up every piece.[^3] The source considers a completely inflated balloon no hazard to young children.
+- Pieces of a broken balloon can be drawn into the throat.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and shorten the steps and reason for the balloon hovercraft.
 - **v1.0** — Introduce *Cushion of air* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Hovering on a Cushion of Air, NASA Jet Propulsion Laboratory. <https://www.jpl.nasa.gov/edu/resources/lesson-plan/hovering-on-a-cushion-of-air/>. "Air from the balloon escapes beneath the hovercraft. It forms a thin cushion that lifts the craft a few millimeters above the table." Fetched 2026-12-15.
+
+[^2]: Hovering on a Cushion of Air, NASA Jet Propulsion Laboratory. <https://www.jpl.nasa.gov/edu/resources/lesson-plan/hovering-on-a-cushion-of-air/>. "Without direct contact with the tabletop, friction is greatly reduced." Fetched 2026-12-15.
+
+[^3]: CPSC Warns Consumers of Suffocation Danger Associated with Children's Balloons, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5087.pdf>. "CPSC recommends that parents and guardians do not allow children under the age of eight to play with uninflated balloons without supervision." Fetched 2026-12-15.
+
+[^4]: CPSC Warns Consumers of Suffocation Danger Associated with Children's Balloons, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5087.pdf>. "Children have drawn pieces of broken balloons that they were playing with into their throats." Fetched 2026-12-15.

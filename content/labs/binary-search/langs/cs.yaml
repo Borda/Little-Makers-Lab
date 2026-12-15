@@ -7,13 +7,13 @@ tools:
   - item: ✏️ 1 tužka
     alternative: pastelka
 steps:
-  - 🧑 Na každou kartu napiš jedno číslo z obrázku. Na stole je seřaď zleva od nejmenšího. Otoč je na místě čísly dolů.
+  - 🧑 S dospělým napiš na každou kartu jedno číslo z obrázku. Na stole je seřaď zleva od nejmenšího. Otoč je na místě čísly dolů.
   - Hledej číslo 3. Zapiš tip a odkryj prostřední kartu. Máš své číslo? Končíš.
   - Hledáš menší číslo? Nech si jen karty vlevo. Větší? Nech si jen ty vpravo. Ostatní odsuň. Znovu odkryj střed. Opakuj až do shody.
   - ✅ Zapiš počet odkrytých karet a porovnej ho s tipem. Vrať celou řadu čísly dolů. Stejně hledej 15 a pak 7.
 rows: [Hledám, Můj tip, Odkryto]
 variants: ["3", "15", "7"]
-reason: V seřazené řadě jsou větší čísla vpravo. Hledáš 10 a odkryješ 7. Které tři karty si necháš?
+reason: Řada je seřazená, takže každé odkrytí vyřadí asi polovinu zbylých karet. Ze 7 karet proto stačí nejvýš 3 odkrytí. Stejně hledáš ve slovníku.
 help: Zkontrolujte pořadí. Karty se pomíchaly? Zastavte hru a řadu znovu sestavte.
 challenges:
   - Ukaž prostřední kartu ze tří.

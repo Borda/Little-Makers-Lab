@@ -1,3 +1,4 @@
+version: v1.1
 model: pinhole-camera
 views:
   preview: { position: [-82, -112, 39], target: [-4, 0, 10.5], scale: 52, size: [1440, 880] }

@@ -12,7 +12,20 @@ This adapts Science Buddies' classroom sound insulation investigation to one lin
 
 `make model quiet-box` checked 84.4 cm of folded towel around the walls and the clock on the bare floor. The lid clears the clock by 1.10 cm and the liner by 1.70 cm. The clock stands at least 5.74 cm clear of the towel, and the lid has 0.14 cm play per side and 1.50 cm of skirt overlap. The opening picture shows the lid set aside to reveal the parts. A family build and child trial remain pending.
 
+## 🔬 Checked science
+
+- When sound hits a surface, part of it is absorbed and part passes into the surface, and the share lost from the room is the absorption coefficient.[^1]
+- Hard poured concrete takes up about 1 to 3 percent of the sound at every pitch listed, so a hard room keeps its sound.[^2] The card says hard walls bounce sound back, which follows from the sound that is not absorbed staying in the room.
+- Medium velour curtains take up 30 to 70 percent from 250 Hz upward, much more than a hard wall.[^3] The same table gives 7 percent at 125 Hz, so a towel muffles high ticks far better than a low rumble. The table covers curtains and carpet, so the card's statement about rooms with curtains and carpets is supported, and the "fibres" picture was removed from the card because no source read here supports that mechanism.
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the towel placement step and rewrite the muffling reason with sources.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Sound-muffling box* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Reverberation time model, HyperPhysics, Georgia State University. <http://hyperphysics.phy-astr.gsu.edu/hbase/Acoustic/revmod.html>. "a certain fraction of it is absorbed, and a certain amount is transmitted into the surface". Fetched 2026-12-15.
+
+[^2]: Reverberation time model, HyperPhysics, Georgia State University. <http://hyperphysics.phy-astr.gsu.edu/hbase/Acoustic/revmod.html>. "Concrete, poured 0.01 0.01 0.02 0.02 0.02 0.03". Fetched 2026-12-15.
+
+[^3]: Reverberation time model, HyperPhysics, Georgia State University. <http://hyperphysics.phy-astr.gsu.edu/hbase/Acoustic/revmod.html>. "Draperies, medium velour 0.07 0.3 0.5 0.7 0.7 0.6". Fetched 2026-12-15.

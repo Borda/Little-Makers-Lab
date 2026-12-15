@@ -24,6 +24,24 @@ The 1 cm limit is the chosen pass criterion. Card deflection, grip, figure stabi
 - [OpenStax University Physics, Torque](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque) explains how the moment of a force increases with its perpendicular lever arm. Here the figure's weight acts farther from the book edge as the overhang increases.
 - [Gateshead Health, Scissor Skills](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/) recommends rounded tips and identifies thin card as a practice material. An adult supervises cutting in this activity.
 
+## 🔬 Checked science
+
+- A cantilever is a structure supported at one end, and it supports loads by bending; it carries more weight closer to its fixed end.[^1]
+- Balconies are examples of cantilevers.[^2]
+- A larger lever arm gives a larger torque, so a door opens slowly if you push close to its hinges.[^3][^4]
+- The bending moment of a loaded cantilever is greatest at the wall.[^5] The sign in the quote is a convention; the size of the moment is largest at the wall. The card's claim that balconies are thickest at the wall had no source and was removed.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and replace the tip-height measuring with a tape mark on the ruler.
 - **v1.0** — Introduce *Balcony without pillars* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Educators' Guide: Hands-On/Mini-Activity: Arm Cantilever, Building Big, PBS and WGBH. <https://www.pbs.org/wgbh/buildingbig/educator/act_mini_cantilever.html>. "A cantilever can support more weight closer to its fixed end." Fetched 2026-12-15.
+
+[^2]: Educators' Guide: Hands-On/Mini-Activity: Arm Cantilever, Building Big, PBS and WGBH. <https://www.pbs.org/wgbh/buildingbig/educator/act_mini_cantilever.html>. "Examples of cantilevers in structures include balconies and awnings." Fetched 2026-12-15.
+
+[^3]: University Physics Volume 1, 10.6 Torque, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/10-6-torque>. "Note that the greater the lever arm, the greater the magnitude of the torque." Fetched 2026-12-15.
+
+[^4]: University Physics Volume 1, 10.6 Torque, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/10-6-torque>. "we know that a door opens slowly if we push too close to its hinges" Fetched 2026-12-15.
+
+[^5]: Appendix (Lecture #2): Review / Summary of Cantilever Beam Theory, MIT 3.052 course reader. <https://web.mit.edu/cortiz/www/3.052/3.052CourseReader/8_AppendixLecture2.pdf>. "varies linearly from a maximum of zero at the free end to a minimum of -FL at the wall" Fetched 2026-12-15.

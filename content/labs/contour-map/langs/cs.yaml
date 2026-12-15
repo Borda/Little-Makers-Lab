@@ -10,13 +10,13 @@ tools:
   - item: ✏️ Tužka
   - item: ✂️ Nůžky pro dospělého
 steps:
-  - 🧑 Narýsuj čtverce 14, 11, 8 a 5 cm. Popros dospělého, ať je vystřihne.
-  - Skládej je od největšího. Vpravo nech schod 1 cm a vpředu 1,5 cm.
-  - Označ pravé dolní rohy na papíře. Od největšího jdi vždy 1 cm vlevo a 1,5 cm vzhůru.
-  - Od značek obkresli patra. ✅ Změř mezery A, B a C vlevo i vpravo.
+  - Na karton narýsuj čtverce 14, 11, 8 a 5 cm a očísluj je. 🧑 Dospělý je vystřihne.
+  - Postav kopec na papíře. Vpravo nech schod 1 cm a vpředu 1,5 cm.
+  - Obkresli čtverec 1 a kopec odlož. Od pravého dolního rohu udělej tečku 1 cm vlevo a 1,5 cm nahoru. Další dvě stejně.
+  - Přilož čtverce 2, 3 a 4 rohem na tečky a obkresli je. ✅ Změř mezery A, B a C vlevo i vpravo.
 rows: [Pár čar, Vlevo (cm), Vpravo (cm)]
 variants: [A, B, C]
-reason: Vrstevnice spojují místa ve stejné výšce. Blíž u sebe značí prudší svah.
+reason: Čára spojuje místa stejné výšky. Prudký svah stoupá rychle, proto jsou tam čáry blíž u sebe. Vyšel ti tip?
 help: Karton stříhejte vy. Na rovném stole srovnejte ujíždějící patra.
 challenges:
   - Ukaž na mapě nejvyšší patro.
@@ -27,3 +27,17 @@ why: 💡 Pochop mapu
 test: 🧪 Porovnej mezery
 improve: 🚀 Změň sklon
 gap: Mezery mezi čarami
+construction:
+  - ["Vystřihni patra", "Na karton narýsuj čtverce 14, 11, 8 a 5 cm. Očísluj je 1 až 4. 🧑 Dospělý je vystřihne."]
+  - [
+      "Postav kopec",
+      "Na papír polož čtverec 1. Navrch dej 2 tak, aby vpravo zbyl schod 1 cm a vpředu 1,5 cm. Stejně přidej 3 a 4.",
+    ]
+  - [
+      "Označ rohy",
+      "Obkresli čtverec 1. Kopec odlož. Od jeho pravého dolního rohu udělej tečku 1 cm vlevo a 1,5 cm nahoru. Od ní stejně další dvě.",
+    ]
+  - [
+      "Obkresli patra",
+      "Přilož čtverec 2 pravým dolním rohem na první tečku a obkresli ho. Stejně obkresli 3 a 4. Mezery označ A, B a C.",
+    ]

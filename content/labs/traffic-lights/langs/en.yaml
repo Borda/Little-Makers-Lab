@@ -1,5 +1,5 @@
 title: Paper traffic lights
-question: 🔮 Predict – Does a long press move the lights farther than a quick press?
+question: 🔮 Predict – Where do the lights go when you hold the button 3 s?
 materials:
   - item: 📄 1 A4 sheet for the cards
     alternative: thin card
@@ -10,18 +10,18 @@ tools:
 steps:
   - 🧑 Cut four 5 × 8 cm cards. Draw and colour 3 lights on each as shown.
   - Lay out cards 1–4. Draw a button on spare paper. Cut out an arrow and put it under card 1.
-  - Press and release the button to move the arrow one card. After 4, go back to 1.
-  - ✅ Start at 1 each time. Guess where you’ll finish, try the presses in the table and record the card numbers. Try a full loop.
+  - Press and release the button to move the arrow. After 4, go to 1.
+  - ✅ Start at 1 each time. Guess the final card, try the table’s presses, record the numbers. Then try a full loop.
 rows: [Button, My guess, Card]
-variants: [Quick press, Hold for 3 s, Two quick presses]
-reason: The arrow remembers the current light. Letting go of the button tells it to move.
+variants: [Short, Hold 3 s, Short ×2]
+reason: The arrow remembers which light is on, so the lights know where to carry on. They move only when you let go, so a long press counts as one.
 help: Help with scissors as needed. Use the model indoors at a table.
 challenges:
   - Point to the card with two lights on.
   - Show the loop. How many presses from green to red?
   - Move as you press. What do you see while holding?
-how: 🛠️ Build the traffic lights
+how: 🛠️ Build the lights
 test: 🧪 Try the button
-why: 💡 Understand the light sequence
+why: 💡 Understand the order
 improve: 🚀 Improve the rule
 gap: One card

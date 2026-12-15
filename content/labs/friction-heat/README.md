@@ -14,6 +14,16 @@ Use a dry indoor table away from drafts. Start with clean, dry hands. Rub gently
 
 The [scene](scripts/friction_heat.py) checks the illustrated [palm sizes and positions](dimensions.yaml) at offsets of −2, 0 and 2 cm in a short backwards and forwards stroke. At three sampling points in each pose, rays from both sides met the palm surface within 0.07 cm of the 9 cm contact plane. The geometry depicts contact. Hands, warmth and comfort vary. The comparison and its timing await family and child testing.
 
+## 🔬 Checked science
+
+- Rubbing hands together warms them by turning work into thermal energy.[^1] The source is a physics exercise, so it supports the energy change, not which side of the hand feels warmer.
+- Friction arises in part from the roughness of surfaces in contact.[^2] The source says "in part", so the card's "tiny bumps catch on each other" is one cause, simplified.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, sharpen the reason, and add a start-with-the-back improve step.
 - **v1.0** — Introduce *Heat from friction* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Ch. 1 Problems, University Physics Volume 2, OpenStax. <https://openstax.org/books/university-physics-volume-2/pages/1-problems>. "Rubbing your hands together warms them by converting work into thermal energy." Fetched 2026-12-15.
+
+[^2]: 6.2 Friction, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/6-2-friction>. "Friction arises in part because of the roughness of the surfaces in contact, as seen in the expanded view." Fetched 2026-12-15.

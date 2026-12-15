@@ -12,7 +12,19 @@ The three pairs measure 8 × 8 cm. Each starts with a 2 cm centred slit through 
 - Use labelled school glue at an indoor table, keep the short threads loose and discard offcuts. An adult makes the starter slits. Pull slowly away from faces and stop before jerking. [CPSC Art and Craft Safety Guide](https://www.cpsc.gov/s3fs-public/5015.pdf#page=5)
 - Estimated consumables are CZK 30–45 if buying a whole glue stick and using scrap thread. Reuse an uncreased sheet and borrow scissors and a ruler. [Koh-i-Noor school glue](https://eshop.koh-i-noor.cz/cs/%70rodukt/lepici-tycinka-36g)
 
+## 🔬 Checked science
+
+- Fibres mixed into a material can make it tougher.[^1] The page names straw in clay bricks. It does not mention paper, threads or tears.
+- How a composite behaves depends on the reinforcement, including its orientation.[^2] The card relies on this to place the threads across or along the slit.
+- A thread across the tear takes the pull so the tear stops or turns along it: unable to verify. No source read describes a tear meeting a thread.
+- Fibre tape holds the same way: unable to verify. No source for this everyday example was found.
+
 ## 📝 Changelog
 
+- **v1.2** — Retitle the lab, rewrite the prediction, reason and steps, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Paper and thread composite* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Composite Materials activity, TeachEngineering, University of Houston. <https://www.teachengineering.org/activities/uoh_matlsci_lesson01_activity1>. "One example is the use of straw and clay to make tougher bricks." Fetched 2026-12-15.
+
+[^2]: Composite Materials activity, TeachEngineering, University of Houston. <https://www.teachengineering.org/activities/uoh_matlsci_lesson01_activity1>. "These material behaviors revolve around the reinforcement phase quantity, shape, orientation, size distribution, strength and toughness." Fetched 2026-12-15.

@@ -20,7 +20,20 @@ The [Blender assembly](scripts/string_compass.py) uses the [dimensions in centim
 
 The model represents ideal traces and a stationary pivot. The family trial still needs to check whether the eraser stays put, the tape grips through each rotation, and the child can draw with the pencil upright. Physical print and child trials are pending.
 
+## 🔬 Checked science
+
+- A circle is the set of points that lie at the same distance from one point, its centre, so a taut string with a fixed end draws one.[^1] Euclid describes a flat circle. In our model the string meets the pencil above the tip, so the drawn radius is slightly longer than the marked string length (table above).
+- A diameter is twice a radius.[^2]
+- Cords can strangle young children, so the cord is kept short and put away from toddlers.[^3] The source stresses children under three.
+
 ## 📝 Changelog
 
+- **v1.2** — Rename to String drawing compass, add checked-science sources, and shorten the reason text.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Drawing compass made from string* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Euclid's Elements, Book I, Definitions 15–18, Clark University (D. Joyce). <https://math.clarku.edu/~djoyce/java/elements/bookI/defI15.html>. "all the straight lines falling upon it from one point among those lying within the figure equal one another." Fetched 2026-12-15.
+
+[^2]: Euclid's Elements, Book I, Definitions 15–18, Clark University (D. Joyce). <https://math.clarku.edu/~djoyce/java/elements/bookI/defI15.html>. "Of course, a diameter is twice a radius" Fetched 2026-12-15.
+
+[^3]: Strings and Straps on Toys Can Strangle Young Children, US Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5100.pdf>. "CPSC also knows of strangulation deaths that resulted from necklaces, cords, or ribbons being wrapped around a child's neck." Fetched 2026-12-15.

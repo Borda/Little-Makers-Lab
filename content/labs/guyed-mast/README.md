@@ -25,6 +25,19 @@ The geometry leaves the mast able to begin tilting. The amount of tilt, feel of 
 - [European Steel Design Education Programme, Guyed Masts](https://fgg-web.fgg.uni-lj.si/~/pmoze/esdep/master/wg15c/l0400.htm) describes masts stabilised by tensioned ropes. The miniature has a clay pivot and low-tension fabric links to show the direction of their combined pull.
 - [Gateshead Health, Scissor Skills](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/) recommends rounded scissor tips. An adult handles anchor release so a line can go slack gradually.
 
+## 🔬 Checked science
+
+- Guy ropes act on a mast as horizontal supports, so loosening one leaves the others pulling the top toward their anchors.[^1] The source treats tall steel masts; the card is a low-tension model that shows only the direction of the pull.
+- The ground anchors of guy ropes are designed to carry the sloping tension force.[^2]
+- Tall masts for radio and TV antennae are built as guyed steel masts.[^3] The earlier card example of a tent has no allowed source, so it was replaced.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the reason about loosening one guy rope.
 - **v1.0** — Introduce *Guyed straw mast* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Lecture 15C.4: Guyed Masts, European Steel Design Education Programme (ESDEP). <https://fgg-web.fgg.uni-lj.si/~/pmoze/esdep/master/wg15c/l0400.htm>. "The guy ropes create elastic bearings with horizontal action on the mast." Fetched 2026-12-15.
+
+[^2]: Lecture 15C.4: Guyed Masts, European Steel Design Education Programme (ESDEP). <https://fgg-web.fgg.uni-lj.si/~/pmoze/esdep/master/wg15c/l0400.htm>. "the foundations in which guy ropes are anchored are calculated to support the sloping tension force." Fetched 2026-12-15.
+
+[^3]: Lecture 15C.4: Guyed Masts, European Steel Design Education Programme (ESDEP). <https://fgg-web.fgg.uni-lj.si/~/pmoze/esdep/master/wg15c/l0400.htm>. "Steel guyed masts may be designed specifically to meet the above needs" Fetched 2026-12-15.

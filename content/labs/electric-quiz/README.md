@@ -17,9 +17,25 @@ The [assembly](scripts/electric_quiz.py) models the [board dimensions](dimension
 ## 📚 Sources
 
 - [MIT Edgerton Center](https://edgerton-dev.mit.edu/k-12-education/classroom-visits/topics/electrical-engineering/quizboards) uses quizboards to explore open and closed circuits. This design gives three child-chosen pairs, a paper option and a classroom bulb kit with fitted leads.
-- [California Department of Education electrical safety](https://www.cde.ca.gov/ci/pl/electricalsafety.asp) identifies short circuits, heat and damaged insulation as risks. It calls for dry surfaces, classroom-rated equipment and disconnected power during adjustments. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) supplies representative AA dimensions.
+- [OpenStax on electric hazards](https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body) describes short circuits, heat from worn insulation and how wet skin lowers resistance. Dry surfaces, classroom-rated equipment and disconnected power during adjustments are design choices of this lab. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) supplies representative AA dimensions.
+
+## 🔬 Checked science
+
+- Current flows through the bulb only along a closed path, so the bulb lights when the pair is linked on the back.[^1]
+- Metals such as the split pins let charge move through them easily.[^2]
+- A short circuit is a low-resistance path across a source, so the holder poles are never linked directly.[^3]
+- Wet skin has a much lower resistance, so the table, hands and parts stay dry.[^4] The page treats 120 V mains; the card uses a single 1.5 V AA and never mains.
 
 ## 📝 Changelog
 
+- **v1.1** — Add an awl or skewer for piercing the card, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for rounded electrical contacts, insulated leads and single-axis mesh measurements.
 - **v1.0** — Introduce *Electric quiz* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: College Physics 2e, 20.1 Current, OpenStax. <https://openstax.org/books/college-physics-2e/pages/20-1-current>. "A closed path for current to flow through is supplied by conducting wires connecting a load to the terminals of a battery." Fetched 2026-12-15.
+
+[^2]: College Physics 2e, 18.2 Conductors and Insulators, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators>. "Some substances, such as metals and salty water, allow charges to move through them with relative ease." Fetched 2026-12-15.
+
+[^3]: College Physics 2e, 20.6 Electric Hazards and the Human Body, OpenStax. <https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body>. "A short circuit is an undesired low-resistance path across a voltage source." Fetched 2026-12-15.
+
+[^4]: College Physics 2e, 20.6 Electric Hazards and the Human Body, OpenStax. <https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body>. "When wet, salts go into ion form, lowering the resistance significantly." Fetched 2026-12-15.

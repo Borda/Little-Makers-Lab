@@ -18,6 +18,22 @@ Estimated material use is CZK 10–40 for modelling clay, a paper straw and scra
 
 The ray check establishes geometric alignment. Torch beam shape, clay stability, shadow visibility and predictions are for physical trials. Family print, prototype and child checks remain pending.
 
+## 🔬 Checked science
+
+- In a solar eclipse the Moon passes between the Sun and Earth and casts its shadow on Earth.[^1]
+- The area with a total eclipse is much smaller than the area with a partial eclipse, so only part of Earth sees a total eclipse.[^2] On the card the shadow is one dark spot. Real shadows have a dark centre (umbra) and a lighter edge (penumbra) where people see a partial eclipse.
+- Never look at the Sun during a partial eclipse without proper eye protection.[^3]
+- Never aim an LED torch at someone's eyes.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and a safety note, and reword the reason about the Moon's shadow.
 - **v1.0** — Introduce *Eclipse model* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Why Do Eclipses Happen?, NASA Science. <https://science.nasa.gov/eclipses/geometry/>. "A solar eclipse occurs when the Moon passes between the Sun and Earth, casting its shadow on Earth." Fetched 2026-12-15.
+
+[^2]: Why Do Eclipses Happen?, NASA Science. <https://science.nasa.gov/eclipses/geometry/>. "That means the area that experiences a total eclipse is much smaller than the area that experiences a partial eclipse." Fetched 2026-12-15.
+
+[^3]: Eclipse Viewing Safety, NASA Science. <https://science.nasa.gov/eclipses/safety/>. "it is never safe to look directly at the eclipse without proper eye protection…" Fetched 2026-12-15.
+
+[^4]: Light, lighting and screens, Swiss Federal Office of Public Health. <https://www.bag.admin.ch/en/light-lighting-and-screens>. "Never aim the beam of an LED flashlight at the eyes of another person or animal." Fetched 2026-12-15.

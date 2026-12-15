@@ -14,6 +14,14 @@ Use packaging scraps and share the ruler, marker, scissors and safety glasses. B
 
 The [geometry](dimensions.yaml) and [Blender assembly](scripts/reel_drive.py) use nominal sizes. The measured waists are 4 and 2 cm with 0.1 cm clearance to each flange face around the centred belt. The adjacent flanges are 0.5 cm apart. The fitted belt measures 18.80 cm at its midline. Both pegs embed 1.5 cm into the clay, have 0.03 cm radial clearance in the reels, and extend beyond their tops. The model checked the order and contact of the clay, washers, flanges and waists. The cardstock uses 2 × 3 cm and 1.5 × 2 cm blanks. The full rotation sweep of each dancer clears its reel edge by 1.01 cm and 0.29 cm respectively, and the cards clear their axles by 0.45 cm and 0.30 cm. Grip, slip, speed, physical stability, child use and print output on paper need a real trial.
 
+## 🔬 Checked science
+
+- For a point on a turning wheel the speed along the rim grows with its distance from the centre, so a smaller reel must turn more times to carry the same length of band.[^1] The source gives the speed-radius rule only. That the band does not slip, so both rims move at the same speed, is the card’s own assumption, and a slipping band breaks it.
+- A belt on a treadle sewing machine runs from a large wheel to a smaller one: unable to verify. No allowed source found in two attempts, so the family should decide whether to keep this example.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources behind the reel speed explanation.
 - **v1.0** — Introduce *Cardboard reel drive* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 6.1 Rotation Angle and Angular Velocity, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/6-1-rotation-angle-and-angular-velocity>. "the linear velocity v is proportional to the distance from the center of rotation" Fetched 2026-12-15.

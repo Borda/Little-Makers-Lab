@@ -25,6 +25,20 @@ Allow an estimated CZK 0–20 in consumed materials with a reused box, leftover 
 - The [Utah Museum of Fine Arts rug activity](https://umfa.utah.edu/third-saturday-online/rug-weaving/) explains the alternating warp and weft. This version uses three individual lengths and taped ends to isolate a single change without a needle or notches.
 - The [Hirshhorn Museum’s cardboard loom](https://hirshhorn.si.edu/explore/make-a-cardboard-loom/) highlights the difficulty of cutting stiff cardboard. Here an adult makes all cuts.
 
+## 🔬 Checked science
+
+- The warp is the set of strings that run up and down on the loom.[^1]
+- Weaving moves the weft over and under each warp string in turn.[^2]
+- Each row of weft goes over different warp strings than the row before it.[^3]
+- Skipping one dip joins two visible stretches and so forms a pattern in woven cloth: unable to verify, the opened page names no such rule. The card's count of the longest run is our own measure.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and explain how a pattern forms in the reason.
 - **v1.0** — Introduce *Cardboard loom* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Rug Weaving, Utah Museum of Fine Arts. <https://umfa.utah.edu/third-saturday-online/rug-weaving/>. "The warp is the set of strings that run vertical or up and down on the loom." Fetched 2026-12-15.
+
+[^2]: Rug Weaving, Utah Museum of Fine Arts. <https://umfa.utah.edu/third-saturday-online/rug-weaving/>. "Weaving involves moving the yarn or weft alternating over and under each warp string." Fetched 2026-12-15.
+
+[^3]: Rug Weaving, Utah Museum of Fine Arts. <https://umfa.utah.edu/third-saturday-online/rug-weaving/>. "Each row of weft changes which yarn it goes over" Fetched 2026-12-15.

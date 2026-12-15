@@ -14,6 +14,22 @@ The [Washington State University Extension activity](https://s3.wp.wsu.edu/uploa
 
 The [geometry](dimensions.yaml) and [Blender model](scripts/cucumber_juice.py) depict the start of three comparisons. Salt grains identify the treated row. The meshes check all six slices for 5 mm thickness, contact with their saucer, 1.25 cm clearance to its sloped rim and at least 0.60 cm separation between saucers. The scene does not estimate how much water will leave the cucumber.
 
+## 🔬 Checked science
+
+- Water moves out of a cell when the liquid around it holds more dissolved matter than the cell does.[^1] The source describes cells in general; it does not say how salt dissolves on a cut cucumber, which the card assumes.
+- Osmosis is the movement of water through a thin membrane toward the side with more dissolved matter.[^2]
+- Salt on cut cucumber slices makes water move out of the cells.[^3] The source activity also sprinkles salt on cucumber slices and compares them after 15 minutes.
+- Cooks salt vegetables on purpose to make a less watery dish, for example cucumbers in sour cream.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, clarify the salt and water explanation, and reword the adult timing step.
 - **v1.0** — Introduce *Cucumber juice* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 5.2 Passive Transport (Biology 2e), OpenStax. <https://openstax.org/books/biology-2e/pages/5-2-passive-transport>. "Because the cell has a relatively higher water concentration, water will leave the cell." Fetched 2026-12-15.
+
+[^2]: 5.2 Passive Transport (Biology 2e), OpenStax. <https://openstax.org/books/biology-2e/pages/5-2-passive-transport>. "Osmosis is the movement of free water molecules through a semipermeable membrane according to the water's concentration gradient across the membrane". Fetched 2026-12-15.
+
+[^3]: What's On Your Plate? Exploring Food Science (Experiment 1: Osmosis in cucumber and apple slices), National 4-H Council and Washington State University Extension. <https://s3.wp.wsu.edu/uploads/sites/2100/2018/07/Whats-On-Your-Plate-Exploring-Food-Science-Craig.pdf>. "Osmotic pressure causes movement of water across the semi-permeable cell membrane." Fetched 2026-12-15.
+
+[^4]: What's On Your Plate? Exploring Food Science (Experiment 1: Osmosis in cucumber and apple slices), National 4-H Council and Washington State University Extension. <https://s3.wp.wsu.edu/uploads/sites/2100/2018/07/Whats-On-Your-Plate-Exploring-Food-Science-Craig.pdf>. "Removing water from vegetables in this way helps them to make a less watery final product, such as cucumbers in sour cream or eggplant parmesan." Fetched 2026-12-15.

@@ -16,6 +16,17 @@ The [Art Museum of Eastern Idaho's leaf-print activity](https://www.theartmuseum
 
 The illustrative paper measures 20 × 10 cm and each silhouette measures 7.5 × 4.3 cm excluding the stalk. The model checks the three example silhouettes against the sheet and one another. Running `make model leaf-prints` measured each silhouette at 4.30 cm wide, with 1.60 cm between the two prints and 1.20 cm between the second print and the fresh leaf. Physical leaves vary in size and shape.
 
+## 🔬 Checked science
+
+- Raised veins on one side of a leaf press onto paper and leave a print.[^1] The page says only that a leaf is bumpy on one side; it does not say which side.
+- Which side of a leaf has the more raised veins: unable to verify. The card no longer states an answer; the two prints are the test.
+- Use only adult-identified kitchen leaves: some plants are poisonous if eaten and others can hurt the skin.[^2]
+
 ## 📝 Changelog
 
+- **v1.1** — Specify three A4 sheets in the materials, clarify the printing steps, and add checked-science sources.
 - **v1.0** — Introduce *Leaf prints* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Create a Leaf Print, The Art Museum (Idaho Falls). <https://www.theartmuseum.org/create-a-leaf-print>. "These bumps are the veins, and they make the leaf easy to print." Fetched 2026-12-15.
+
+[^2]: Poisonous and non-poisonous plants, Poison Control (National Capital Poison Center). <https://www.poison.org/articles/plant>. "Some plants can be poisonous if you eat them. Others can hurt you if you get them on your skin." Fetched 2026-12-15.

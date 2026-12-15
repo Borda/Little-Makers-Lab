@@ -27,7 +27,23 @@ Estimated additional cost is CZK 0 with household paper and pencils. Use an ordi
 - [University of Houston, Sieve of Eratosthenes](https://www.math.uh.edu/~irina/MATH3336/3336Notes/3336S43.pdf#page=3) illustrates the hundred-square sieve and its successive passes. This card adds count predictions before three checkpoints.
 - [Health Canada, Arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html) recommends age-appropriate craft materials and close supervision.
 
+## 🔬 Checked science
+
+- A prime number is greater than 1 and has only two factors, 1 and itself.[^1]
+- A number with more than two factors is composite, so it can be split into equal rows; seven pebbles cannot, so 7 stays.[^2]
+- The number 1 is neither prime nor composite, which is why the sieve crosses it out first.[^3]
+- A composite number has a prime divisor no bigger than its square root, so for numbers up to 100 the passes for 2, 3, 5 and 7 catch every composite.[^4] The source states the theorem; the step to 100 uses the square root of 100, which is 10. Beyond 100 the pass for 11 is needed, for example for 121.
+
 ## 📝 Changelog
 
+- **v1.1** — Change the grid to 20 × 20 cm, add stage guesses, reword the challenge, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Prime number sieve* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 2.4 Find Multiples and Factors, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors>. "A prime number is a counting number greater than 1 whose only factors are 1 and itself." Fetched 2026-12-15.
+
+[^2]: 2.4 Find Multiples and Factors, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors>. "A number with more than two factors is called a composite number." Fetched 2026-12-15.
+
+[^3]: 2.4 Find Multiples and Factors, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors>. "The number 1 is neither prime nor composite. It has only one factor, itself." Fetched 2026-12-15.
+
+[^4]: Primes and Greatest Common Divisor, MATH 3336 Discrete Mathematics, University of Houston. <https://www.math.uh.edu/~irina/MATH3336/3336Notes/3336S43.pdf>. "If n is a composite integer, then n has a prime divisor less than or equal to √n." Fetched 2026-12-15.

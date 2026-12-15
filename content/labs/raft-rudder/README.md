@@ -19,7 +19,18 @@ The [Blender model](scripts/raft_rudder.py) checks the [dimensions](dimensions.y
 
 The draft and balance in the opening view are modeled. Flotation, stability, tape grip in water, steering response and child use await the family trial.
 
+## 🔬 Checked science
+
+- The water flowing past the hull is what turns the boat once the rudder is angled.[^1] The card's picture of water hitting the blade and pushing the stern aside is a simplified model. The source says the rudder sets the hull at an angle to the flow.
+- A rudder deflected to one side produces a sideways force at the tail that turns the vehicle about its centre.[^2] The source is for an aircraft, and the boat rudder works in the same way in water.
+- The water safety advice (a shallow basin, an adult close by, the child out of the water): unable to verify. It is a design choice of the card, and no source was searched in this session.
+
 ## 📝 Changelog
 
+- **v1.2** — Rewrite the rudder reason and steps, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Boat with a rudder* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Ship Maneuverability, Chapter 9, United States Naval Academy. <https://www.usna.edu/NAOE/_files/documents/Courses/EN400/02.09%20Chapter%209.pdf>. "It is a common misconception that the rudder turns a ship. In fact, the rudder is analogous to the flaps on an aircraft wing." Fetched 2026-12-15.
+
+[^2]: Rudder - Yaw, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rud.html>. "With greater rudder deflection to the left as viewed from the back of the aircraft, the force increases to the right." Fetched 2026-12-15.

@@ -15,6 +15,13 @@ The [geometry file](dimensions.yaml) sets the 20 × 12 cm backing and 2 cm low e
 - [DD Hammocks tarp tutorial](https://www.ddhammocks.com/pages/tarp-tutorial) shows draining rain down sloped, taut shelter walls. This lab uses a single tabletop slope and catches the water in a tray.
 - The [family water guidance](../../guide/langs/en.md) applies to each trial.
 
+## 🔬 Checked science
+
+- On a slope, a part of the weight pulls an object down along the slope, so water runs towards the lower edge.[^1] The source's rule holds when friction is negligible, so real drops on cloth can stay put on a shallow slope.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources behind each claim.
 - **v1.0** — Introduce *A sloping tarp* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 4.5 Normal, Tension, and Other Examples of Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces>. "In fact, it is a general result that if friction on an incline is negligible, then the acceleration down the incline is" Fetched 2026-12-15.

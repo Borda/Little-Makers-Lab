@@ -7,14 +7,14 @@ tools:
   - item: 🧱 1 figurka
     alternative: kostka
 steps:
-  - 📏 U stolu překresli mapu s body po 3 cm. Polož figurku na kroužek.
-  - Zkus první volný směr z řádku tabulky. Nový úsek označ čárkou na obou koncích.
+  - 🧑 Dospělý překreslí mapu s body po 3 cm. Ty polož figurku na kroužek.
+  - Na každé křižovatce zkus směry v pořadí z řádku tabulky. Jdi prvním, který ještě nemá čárku. Nový úsek označ čárkou na obou koncích.
   - Zbývají jen označené cesty? Vrať se k poslední volné odbočce. Počítej i kroky zpět.
   - ✅ U křížku zapiš součet. Smaž čárky, vrať figurku na start a zkus další řádek.
 rows: [Pořadí, Můj tip, Kroky]
 variants: [Nahoru · vpravo · dolů, Vpravo · dolů · nahoru, Dolů · nahoru · vpravo]
-reason: Čárky ukazují, kudy jsi prošel. Po návratu zkus další odbočku.
-help: Přidržte pravítko. Při posunutí figurky hru zastavte a obnovte polohu.
+reason: Čárky ukazují, kudy jsi už šel. Slepá ulička tě nepustí dál, proto se vrať na poslední odbočku a zkus jinou.
+help: Překreslete mapu s body po 3 cm. Při posunutí figurky hru zastavte a obnovte polohu.
 challenges:
   - Ukaž slepou uličku a cestu zpět.
   - Jaký byl rozdíl mezi krajními počty kroků?

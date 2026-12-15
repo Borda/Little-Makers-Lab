@@ -16,7 +16,15 @@ Estimated extra cost is CZK 0 with scrap paper, a clean reused lid and borrowed 
 
 The [model](scripts/transfer_timetable.py) checks that the marker fits at all three stops on the [24 × 11 cm map](dimensions.yaml), that the drawn 18.60 cm route through B is shorter than the 21.37 cm direct line and that the alternate departures give earlier, equal and later arrivals. The marker keeps at least 1.00 cm of paper margin at all three stops. The opening render shows the clean marker at A. A child trial still needs to check whether the map and clock notation can be followed unaided.
 
+## 🔬 Checked science
+
+- unable to verify: that a trip with a transfer takes the ride time plus the wait for the next bus. A NACTO page could not be opened (HTTP 403 twice) and a TU Delft record page did not state it. The card keeps the sentence, which is plain arithmetic of the timetable on the card.
+- Small objects such as a lid are kept out of a baby's reach, so the card says to use folded paper when toddlers are near.[^1]
+
 ## 📝 Changelog
 
+- **v1.1** — Add a minute timeline to the map for tracking waits and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for flat disc construction.
 - **v1.0** — Introduce *Can you make the connection?* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Baby and toddler safety, NHS. <https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/>. "Keep small objects, such as buttons, coins and small toy parts, out of your baby's reach." Fetched 2026-12-15.

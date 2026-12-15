@@ -16,6 +16,19 @@ Materials estimate with reused cups and string remnants is CZK 0–10. A househo
 
 `BLENDER_THREADS=2 make model wet-string` checked a 15 cm horizontal reach and a 12 cm difference between the cup rims. Each 30 cm string had a 20.58 cm sloping span and 9.42 cm tail. Including the cord radius, the route cleared the receiving rim by 1.38 cm and ended 2.00 cm below it. A vertical line from the bare pouring lip missed the receiving opening by 11.40 cm. The model shows clear molded cups on a rounded plastic tray, with a schematic stream and a shallow collected pool. Flow, collection depth, the print and child use await physical trials.
 
+## 🔬 Checked science
+
+- Water is pulled to the string (adhesion) and to the water already on it (cohesion).[^1]
+- Together these pulls are stronger than gravity, so the water follows the string instead of falling straight down.[^2] This holds for a slow pour on a taut string; a fast stream breaks away.
+- Raindrops stay on window glass because of adhesion.[^3] The card now gives this example. It shows the sticking only, not the running along a string.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on adhesion and cohesion and clarify the cup check and reason.
 - **v1.0** — Introduce *Water Down a Thread* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Sideways Pour, Science World. <https://www.scienceworld.ca/resource/sideways-pour/>. "adhesion (the attraction between the water and the surface of the string), and the other is cohesion (the attraction of water to itself)" Fetched 2026-12-15.
+
+[^2]: Sideways Pour, Science World. <https://www.scienceworld.ca/resource/sideways-pour/>. "Together, they are stronger than gravity, which pulls the water toward the ground." Fetched 2026-12-15.
+
+[^3]: Sideways Pour, Science World. <https://www.scienceworld.ca/resource/sideways-pour/>. "Adhesion holds the drops to the glass." Fetched 2026-12-15.

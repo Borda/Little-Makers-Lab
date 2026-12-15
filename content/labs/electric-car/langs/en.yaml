@@ -1,8 +1,9 @@
 title: Electric car
-question: 🔮 Predict – How many seconds for 1 m?
+question: 🔮 Predict – What will weaker batteries change?
 materials:
   - item: 🟨 Tape for 2 lines
     alternative: washable chalk
+  - item: 🔋 Fresh and weaker batteries
 tools:
   - item: 🛒 Borrowed kit car
     alternative: sample run log
@@ -10,25 +11,25 @@ tools:
 steps:
   - 📏 On a dry, flat floor, mark two lines 1 m apart. Leave room past the finish.
   - 🧑 Nose at start. Time as an adult switches on and lets go without pushing.
-  - Time until the nose crosses the finish. Repeat twice.
-  - ✅ Record times. With the sample, subtract each start from its finish.
+  - Stop at the finish. Repeat. 🧑 Run 3 has weaker batteries.
+  - ✅ Record whole seconds only. With the sample, subtract each start from its finish.
 rows: [Run, Prediction (s), Time (s)]
-variants: ["1", "2", "3"]
-reason: Less time over 1 m means higher average speed.
-help: Use a preassembled car rated up to 3 V, away from mains. Leave the wires fitted. Switch off past the finish. Stop for damage, heat or veering.
+variants: [1 · fresh, 2 · fresh, 3 · weaker]
+reason: A weaker battery drives less current into the motor. It turns slower, so the car takes longer.
+help: Preassembled car up to 3 V, away from mains. Swap all batteries together. Leave the wires fitted. Stop for damage or heat.
 challenges:
-  - Point to when you start and stop timing.
-  - Show start and finish. Find the gap in s from fastest to slowest.
-  - Divide 1 m by the time in s. Compare speeds.
+  - Point to the battery and motor wires.
+  - How many seconds apart are the fresh runs? And the weak one?
+  - 🧑 Try two sets of old batteries. Guess which one wins.
 how: 🛠️ Mark a course
-why: 💡 Understand speed
+why: 💡 Understand the battery
 test: 🧪 Time three runs
-improve: 🚀 Compare your times
+improve: 🚀 Compare batteries
 gap: Sample run log
 construction:
   - [
       "Inspect the car",
-      "🧑 With an adult, choose a ready-made car rated up to 3 V. Keep it switched off. Check the wheels. Leave the wires alone. Stop if the car is damaged or gets hot.",
+      "🧑 With an adult, pick a ready-made car up to 3 V with fresh batteries. Keep it off. Check the wheels. Leave the wires alone. Stop if it is damaged or hot.",
     ]
   - [
       "Mark the start",

@@ -18,7 +18,27 @@ This adapts the [National Weather Service four-cup build](https://www.weather.go
 
 The [model](scripts/cup_anemometer.py) uses [centimetres](dimensions.yaml) and checks each rim on its matching arm, open bores in both arms and room for the four cups as the rotor turns. It measured 4.85 cm minimum separation between cup bounding rectangles, 0.80 cm of pin embedment and 0.10 cm head slack. The model fixes cup sizes and represents the tape as bands. Cup attachment, pencil bearing friction, turning in a light breeze, print readability and usability still need a family trial.
 
+## 🔬 Checked science
+
+- Wind blowing into the cups turns the rotor.[^1] A cup has a separate drag coefficient for its hollow side and its rounded side, which is why the openings are pushed harder than the bases.[^2] The sources give the cause as a formula, not a plain sentence, so the card's "openings push harder than bases" is a simplified model.
+- A faster wind spins the rotor faster.[^3] Only a calibrated standard instrument has a rotation rate in a fixed ratio to wind speed.[^4] A paper-cup cross from card compares places and never gives metres per second.
+- Counting the turns of one marked cup for one minute is a standard classroom way to compare wind.[^5]
+- When you hear thunder, go inside at once.[^6]
+
 ## 📝 Changelog
 
+- **v1.2** — Shorten the English text, clarify the wind reason and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cup anemometer* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: How we measure wind, Met Office. <https://www.metoffice.gov.uk/weather/guides/observations/how-we-measure-wind>. "The wind blowing into the cups causes the spindle to rotate." Fetched 2026-12-15.
+
+[^2]: The Cup Anemometer, a Fundamental Meteorological Instrument for the Wind Energy Industry. Research at the IDR/UPM Institute, Sensors (Basel) 2012;12:6198-6217, Universidad Politécnica de Madrid, hosted by PubMed Central. <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4279541/>. "c D 1 (concave side) and c D 2 (convex side) are the aerodynamic drag force coefficients of the cups" (symbols spaced as on the page). Fetched 2026-12-15.
+
+[^3]: Building Your Own Anemometer, National Weather Service. <https://www.weather.gov/media/ohx/PDF/Anemometer.pdf>. "Simply put, the faster an anemometer spins, the faster the wind is." Fetched 2026-12-15.
+
+[^4]: How we measure wind, Met Office. <https://www.metoffice.gov.uk/weather/guides/observations/how-we-measure-wind>. "the rate of rotation is proportional to the speed of the wind to a sufficiently close approximation" Fetched 2026-12-15.
+
+[^5]: Build an Anemometer, Atmospheric Radiation Measurement (ARM) user facility, US Department of Energy. <https://www.arm.gov/resources/outreach/lessonplans/build_an_anemometer_instructions.pdf>. "the other counts how many times the red colored cup goes by in one minute." Fetched 2026-12-15.
+
+[^6]: Overview: Lightning Safety, National Weather Service. <https://www.weather.gov/safety/lightning-safety-overview>. "If the sky looks threatening or if you hear thunder, get inside a safe place immediately." Fetched 2026-12-15.

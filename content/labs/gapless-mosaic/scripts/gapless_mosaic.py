@@ -1,14 +1,14 @@
-"""Build the postcard mosaic and verify the areas covered by its paper pieces.
+"""Build the postcard mosaic and verify the areas covered by circles, squares and triangles.
 
 Purpose: Give the illustrator a centimetre-scale representation of the six-cell mosaic.
-Scope: Read the cell and paper dimensions from the lab geometry input and model all three arrangements.
+Scope: Read the cell and paper dimensions from the lab geometry input and check circles, squares and triangles.
 Usage: Run make model gapless-mosaic or make lab gapless-mosaic at the repository root.
 Outputs: Add the postcard, paper triangles, table and lights to the shared Blender scene and report covered areas.
 Failure: Raise an error when the triangle mesh changes size, moves off its cell or fails to match the intended seam.
 Used by: The local Blender preparation and opening-image render for the gapless mosaic card.
 """
 
-from math import isclose
+from math import isclose, pi
 
 import bpy
 from studio import box, dimensions, light, material
@@ -27,7 +27,7 @@ def _tile(name, corners, z, thickness, paper):
 
 
 def assemble() -> None:
-    """Check all six pairs in each arrangement and retain the alternating mosaic."""
+    """Check the circle and square coverage, then build and retain the alternating triangle mosaic."""
     d = dimensions()
     side, columns, rows = d["cell"], d["columns"], d["rows"]
     width, depth = columns * side, rows * side
@@ -42,34 +42,31 @@ def assemble() -> None:
     ):
         raise ValueError("The postcard dimensions must match the six-cell grid")
 
-    for trial in (1, 2, 3):
-        covered = 0.0
-        for row in range(rows):
-            for column in range(columns):
-                x, y = column * side - width / 2, row * side - depth / 2
-                corners = [(x, y), (x + side, y), (x + side, y + side), (x, y + side)]
-                if trial == 3 and (column + row) % 2:
-                    corners = corners[1:] + corners[:1]
-                first = _tile("Gold triangle", corners[:3], card_height, thickness, gold)
-                second_corners = corners[:3] if trial == 1 else [corners[i] for i in (0, 2, 3)]
-                height = card_height + thickness if trial == 1 else card_height
-                second = _tile("Turquoise triangle", second_corners, height, thickness, teal)
+    cell_area, total = side * side, width * depth
+    circles = columns * rows * pi * (side / 2) ** 2
+    if not 0 < circles < total or not isclose(circles / total, pi / 4, abs_tol=1e-9):
+        raise ValueError("Circles in a square grid must cover pi/4 of the card and leave gaps")
+    print(f"Circles: {columns * rows} circles, {circles:.1f} of {total:g} cm² covered, {total - circles:.1f} cm² gaps")
+    print(f"Squares: {columns * rows} squares, {columns * rows * cell_area:g} of {total:g} cm² covered")
 
-                areas = [obj.data.polygons[1].area for obj in (first, second)]
-                footprints = [{tuple(v.co.xy) for v in obj.data.vertices[:3]} for obj in (first, second)]
-                if not all(isclose(area, side * side / 2, abs_tol=1e-5) for area in areas):
-                    raise ValueError("Each triangle must occupy half a grid square")
-                if not set.union(*footprints) <= set(corners):
-                    raise ValueError("A triangle leaves its grid square")
-                common_points = len(set.intersection(*footprints))
-                if common_points != (3 if trial == 1 else 2):
-                    raise ValueError("The overlapping pair or diagonal seam is misplaced")
-                covered += areas[0] if trial == 1 else sum(areas)
-                if trial != 3:
-                    for part in (first, second):
-                        bpy.data.objects.remove(part, do_unlink=True)
+    for row in range(rows):
+        for column in range(columns):
+            x, y = column * side - width / 2, row * side - depth / 2
+            corners = [(x, y), (x + side, y), (x + side, y + side), (x, y + side)]
+            if (column + row) % 2:
+                corners = corners[1:] + corners[:1]
+            first = _tile("Gold triangle", corners[:3], card_height, thickness, gold)
+            second = _tile("Turquoise triangle", [corners[i] for i in (0, 2, 3)], card_height, thickness, teal)
 
-        print(f"Arrangement {trial}: {columns * rows * 2} triangles, {covered:g} of {width * depth:g} cm² covered")
+            areas = [obj.data.polygons[1].area for obj in (first, second)]
+            footprints = [{tuple(v.co.xy) for v in obj.data.vertices[:3]} for obj in (first, second)]
+            if not all(isclose(area, side * side / 2, abs_tol=1e-5) for area in areas):
+                raise ValueError("Each triangle must occupy half a grid square")
+            if not set.union(*footprints) <= set(corners):
+                raise ValueError("A triangle leaves its grid square")
+            if len(set.intersection(*footprints)) != 2:
+                raise ValueError("The diagonal seam is misplaced")
+    print(f"Triangles: {columns * rows * 2} triangles, {total:g} of {total:g} cm² covered")
 
     matte = material("Light periwinkle worktop", (0.45, 0.52, 0.72), (9, 9, 9), 0.007)
     box("Table", (0, 0, -0.5), (140, 120, 1), matte, 0.08)

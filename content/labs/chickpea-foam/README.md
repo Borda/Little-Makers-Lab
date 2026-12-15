@@ -14,6 +14,20 @@ Canned chickpea liquid can form foam when whisked. Dissolved chickpea substances
 
 The [geometry](dimensions.yaml) and [Blender setup](scripts/chickpea_foam.py) show the cup, whisk and reference ruler. The 30 ml dose mesh measured 29.96 ml. The modelled foam layer sits 4.00 cm below the rim and the whisk head is 2.30 cm narrower than the cup opening. The foam depth in the drawing and render is illustrative.
 
+## 🔬 Checked science
+
+- Proteins in chickpea liquid can hold the air bubbles, and foaming ability tracks protein content.[^1] The review says "may" and notes that other substances in the liquid also play a part, so the card's "substances from the chickpeas" is the safe wording.
+- Chickpea liquid is used as a substitute for egg white in foams.[^2] The source shows the use; it does not compare how egg white and chickpea foam hold their bubbles, so "as in egg white" is a simplified comparison.
+- A foam loses liquid by drainage, which is why the foam thickness changes in the five minutes after whisking.[^3] The source measures the drainage rate; the card's five-minute drop is the family's own observation.
+- unable to verify: that an open tin edge is sharp and that chickpea liquid can cause reactions. No source for these safety lines was opened.
+
 ## 📝 Changelog
 
+- **v1.1** — Rewrite the measuring steps and reason, and add checked-science sources on aquafaba foam.
 - **v1.0** — Introduce *Chickpea foam* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Chickpea aquafaba: a systematic review of the different processes for obtaining and their nutritional and technological characteristics, Journal of Food Science and Technology 2024, hosted by the US National Library of Medicine (PMC). <https://pmc.ncbi.nlm.nih.gov/articles/PMC11219635/>. "Proteins may present hydrophilic amino acids interacting with water, whereas the hydrophobic amino acids stabilize interactions with the gaseous phase." Fetched 2026-12-15.
+
+[^2]: Chickpea aquafaba: a systematic review of the different processes for obtaining and their nutritional and technological characteristics, Journal of Food Science and Technology 2024, hosted by the US National Library of Medicine (PMC). <https://pmc.ncbi.nlm.nih.gov/articles/PMC11219635/>. "chickpea aquafaba as an enhancer or substitute to mostly egg whites". Fetched 2026-12-15.
+
+[^3]: Evaluation of Processing Conditions and Hydrocolloid Addition on Functional Properties of Aquafaba, Foods 2023, hosted by the US National Library of Medicine (PMC). <https://pmc.ncbi.nlm.nih.gov/articles/PMC9956225/>. "the rate of liquid drainage from the foam lamella". Fetched 2026-12-15.

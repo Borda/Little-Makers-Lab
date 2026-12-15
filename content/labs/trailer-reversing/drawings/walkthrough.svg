@@ -41,11 +41,14 @@
     <use xlink:href="#trailer" transform="translate(66 218) scale(.54)"/>
     <use xlink:href="#pin" transform="translate(66 218) scale(.65)"/>
     <path d="M69 188h52" stroke="#215f76" stroke-width="3"/>
+    <rect x="130" y="204" width="10" height="28" rx="1.5" fill="#f4e1a8" stroke="#805839" stroke-width="1.5"/>
+    <path d="M130 208h5m-5 5h3m-3 5h6m-6 5h3m-3 5h5" fill="none" stroke="#805839" stroke-width="1.5"/>
+    <circle cx="127" cy="218" r="3.5" fill="none" stroke="#215f76" stroke-width="2" stroke-dasharray="2 2"/>
     <text x="97" y="179" font-size="18" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" fill="#215f76">5 cm</text>
     <use xlink:href="#car" transform="translate(267 218) scale(.53)"/>
     <use xlink:href="#trailer" transform="translate(267 218) scale(.53) rotate(-9.59)"/>
     <use xlink:href="#pin" transform="translate(267 218) scale(.65)"/>
-    <path d="M308 210h16m-16 8h16m0-8v8" stroke="#215f76" stroke-width="2" fill="none"/>
+    <path d="M308 211.2h16m-16 6.8h16m-8-6.8v6.8" stroke="#215f76" stroke-width="2" fill="none"/>
     <text x="348" y="205" font-size="18" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" fill="#215f76">1 cm</text>
     <path d="M267 252h45" stroke="#215f76" stroke-width="3"/>
     <path d="M300 70h10l-5 8ZM120 183l10 5-10 5ZM311 247l10 5-10 5Z" fill="#215f76"/>

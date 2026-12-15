@@ -12,13 +12,28 @@ The open long side is the loading door. Use markers for a windscreen, headlights
 
 ## 🧰 Site and budget
 
-Test on a flat indoor floor away from feet. An adult cuts away one long wall of a small cardboard box, keeps the lower board edge on the floor and moves the upper edge slowly while the child measures. Keep loose caps and the eraser away from toddlers, as advised by [Health Canada’s toy safety guidance](https://www.canada.ca/en/health-canada/services/toy-safety/safety-tips.html). Estimate CZK 15–50 for cardboard, caps and tape using clean salvaged parts where available. Reuse or borrow a board, ruler, pencil, scissors and eraser. No purchases were made.
+Test on a flat indoor floor away from feet. An adult cuts away one long wall of a small cardboard box, keeps the lower board edge on the floor and moves the upper edge slowly while the child measures. Keep loose caps and the eraser away from toddlers, as advised by [Health Canada’s toy safety guidance](https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html). Estimate CZK 15–50 for cardboard, caps and tape using clean salvaged parts where available. Reuse or borrow a board, ruler, pencil, scissors and eraser. No purchases were made.
 
 ## 📐 Geometry
 
 `make model hillside-cart` measured the eraser’s contact at 1.38 cm above the board on the floor and 6.20 cm on the roof. The 3.8 × 2.2 cm eraser fits inside both centred 4.5 × 2.9 cm corner marks. All four wheels reached the 20 cm-wide board, and the 17 cm pencil touched both downhill wheel faces. The opening shows the roof placement on a 9° display ramp with a riser under its far edge. An adult lifts the board during the test. Board lift thresholds and print scale need physical trials.
 
+## 🔬 Checked science
+
+- A load placed high raises the centre of mass, and a high centre of mass can make the gravitational torque large enough to turn a vehicle over.[^1] The page's example is a truck; the trolley is the same idea at small scale.
+- A vehicle tips when its centre of gravity lies outside the area of support, and a low centre is harder to tip.[^2][^3]
+- Small parts such as loose caps are kept away from children under 3.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the cart build and tipping steps, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Trolley on a slope* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: University Physics Volume 1, 12.1 Conditions for Static Equilibrium, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium>. "If the CM is located high above the road’s surface, the gravitational torque may be large enough to turn the truck over" Fetched 2026-12-15.
+
+[^2]: University Physics Volume 1, 12.1 Conditions for Static Equilibrium, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium>. "But if the center of gravity lies outside the area of support, the truck turns over" Fetched 2026-12-15.
+
+[^3]: University Physics Volume 1, 12.1 Conditions for Static Equilibrium, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium>. "Passenger cars with a low-lying CM, close to the pavement, are more resistant to tipping over than are trucks" Fetched 2026-12-15.
+
+[^4]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "Don't give toys with small parts or accessories to children under 3 years old." Fetched 2026-12-15.

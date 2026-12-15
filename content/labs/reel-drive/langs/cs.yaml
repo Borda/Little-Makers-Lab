@@ -48,11 +48,11 @@ runsub: "Tipni si, o kolik otáček se pohne druhá cívka, když tou první oto
 trial_steps:
   - [
       🔄 Otoč velkou cívkou,
-      "Všimni si, kam míří obě čárky. Otoč velkou cívkou za horní okraj pomalu jednou vpravo. Sleduj, kolikrát oběhne čárka na malé cívce od své výchozí polohy. Zapiš výsledek a zkus to znovu.",
+      "Všimni si, kam míří obě čárky. Otoč velkou cívkou za horní okraj pomalu jednou po směru hodin. Sleduj, kolikrát oběhne čárka na malé cívce od své výchozí polohy. Zapiš výsledek a zkus to znovu.",
     ]
   - [
       🔄 Otoč malou cívkou,
-      "Teď otoč pomalu jednou vpravo malou cívkou. Sleduj čárku na velké. Zapiš výsledek a proveď ještě jedno měření. Máš stejné výsledky v obou sloupcích?",
+      "Teď otoč pomalu jednou po směru hodin malou cívkou. Sleduj čárku na velké. Zapiš výsledek a proveď ještě jedno měření. Máš stejné výsledky v obou sloupcích?",
     ]
 log: Kolikrát se otočila druhá cívka?
 measure: "Zapiš otáčky druhé cívky s přesností na půl otáčky. Který tip byl nejblíž?"

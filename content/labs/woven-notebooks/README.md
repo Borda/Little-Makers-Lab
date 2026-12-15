@@ -12,6 +12,19 @@ Do 4, 12 and 24 leaves from each notebook behave differently when pulled apart? 
 
 The model checks 14.8 × 21 cm leaves alternating across an 8 cm overlap. With 4, 12 and 24 sheets per notebook, the central paper stack measures 0.088, 0.264 and 0.528 cm respectively. Both covers are outside the count. The illustrated pose shows the middle trial. Force, child usability and print readability under family conditions still need physical trials.
 
+## 🔬 Checked science
+
+- Pulling the books apart squeezes the interleaved sheets together, so friction between them grows.[^1] The card keeps this model: angled sheets press the layers together.
+- The more sheets are interleaved, the more force it takes to pull the books apart, and it rises sharply.[^2] The source tests booklets with a controlled overlap and sheet count, as this card does.
+- More contact area is not the reason: a plain stack of paper has plenty of area and still falls apart, so the card says "more squeezed layers", not "more surfaces".[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the sheet-count steps and reason.
 - **v1.0** — Introduce *Interleaved notebooks* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Phone Book Friction, Science Buddies and Ben Finio in Scientific American. <https://www.scientificamerican.com/article/phone-book-friction/>. "the interleaved sheets in the middle get squeezed together as you try to pull the books apart." Fetched 2026-12-15.
+
+[^2]: Alarcón et al., "Self-amplification of solid friction in interleaved assemblies", Physical Review Letters 116 (2016), arXiv preprint page. <https://arxiv.org/abs/1508.03290>. "the force required increases sharply with the number of sheets" Fetched 2026-12-15.
+
+[^3]: Phone Book Friction, Science Buddies and Ben Finio in Scientific American. <https://www.scientificamerican.com/article/phone-book-friction/>. "This is also incorrect—a regular stack of paper will easily fall apart, even though there is lots of surface area in contact between the sheets." Fetched 2026-12-15.

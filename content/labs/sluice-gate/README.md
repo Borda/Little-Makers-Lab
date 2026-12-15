@@ -13,6 +13,19 @@ Follow a leaf downstream of the same small reservoir with the gate closed, lifte
 
 The model uses a molded plastic reservoir with a cutout in its short wall and a rounded plastic catch tray. The gate opens to 0, 5 and 10 mm, with geometric outlet areas of 0, 1.5 and 3.0 cm². The tray retains 1.41 cm of wall above the combined water if the tub drains completely. The leaf has 15.4 cm of clear travel before its front edge touches the rim. Seal quality, leaf travel and timed results need a household trial.
 
+## 🔬 Checked science
+
+- A sluice gate slides up and down and the water passes under its lower edge, so the opening height controls the flow.[^1] The source is about dams and spillways; the card uses a small tub and a hand-held plate, so no flow rate is claimed.
+- Pressure in water increases with depth, which is why the deeper water in the tub pushes out through the opening toward the shallower tray.[^2] The source gives the rule for pressure; the card states no speed.
+- A floating object such as an orange, ping-pong ball or pine cone moves with the stream, so its track shows the surface flow.[^3] The source adds that a surface float reads a faster speed than the water's average, so the card uses the leaf only to compare routes, not to give a flow speed.
+
 ## 📝 Changelog
 
+- **v1.1** — Add a marker to the items, an adult-called timer and checked-science sources.
 - **v1.0** — Introduce *Dam with a sluice gate* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Spillways, HEC-HMS Technical Reference Manual, US Army Corps of Engineers Hydrologic Engineering Center. <https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/reservoir-modeling/reservoir-modeling-concepts-and-equations/spillways>. "A sluice gate moves up and down in a vertical plane above the spillway in order to control flow." Fetched 2026-12-15.
+
+[^2]: 14.1 Fluids, Density, and Pressure, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure>. "since pressure increases linearly with depth" Fetched 2026-12-15.
+
+[^3]: 5.1 Stream Flow, Volunteer Stream Monitoring, US EPA (archive). <https://archive.epa.gov/water/archive/web/html/vms51.html>. "uses a float (an object such as an orange, ping-pong ball, pine cone, etc.) to measure stream velocity" Fetched 2026-12-15.

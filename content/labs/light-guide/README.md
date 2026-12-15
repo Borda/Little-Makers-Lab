@@ -12,6 +12,23 @@ Work at an indoor table, keep the route around it visible, and watch from the si
 
 The studio stages a clear 20 × 3 cm ruler, two rests, a paper hood and a removable card blocker. `make model light-guide` checked contact with both 1.5 cm rests and clearance for a 1 mm blocker in a 2 mm lens gap. Its lit exit face is illustrative. Actual brightness, print and family trials remain pending.
 
+## 🔬 Checked science
+
+- Clear plastic can keep light inside by total internal reflection, so light bounces along it to the far end.[^1] The source uses a purpose-made light pipe with a sheath; a plain ruler also leaks some light through its faces.
+- Light that hits the inside wall at a large or grazing angle is reflected completely, so it stays in the plastic.[^2] The card's "shallow angle" means shallow to the wall, the grazing angle of the source.
+- An optical fibre guides light the same way.[^3] A modern fibre adds a cladding layer; the card's one-sentence version leaves that out.
+- The marks on the ruler scatter the light and so glow: unable to verify. No page opened states this, so the card keeps the sentence and the family may add a source.
+- Aim only a low-power diffuse LED torch and stop at glare or heat.[^4] The source gives no limit for a low-power torch; the wording is a design choice.
+
 ## 📝 Changelog
 
+- **v1.1** — List cereal-box card and scissors, rewrite the light reason, and add checked-science sources.
 - **v1.0** — Introduce *Light inside a ruler* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: POPtics Light Pipes, University of Arizona Wyant College of Optical Sciences. <https://wp.optics.arizona.edu/oscoutreach/poptics-light-pipes/>. "The laser light stays within the light pipe due to Total Internal Reflection (TIR)." Fetched 2026-12-15.
+
+[^2]: 25.4 Total Internal Reflection, College Physics, OpenStax. <https://openstax.org/books/college-physics/pages/25-4-total-internal-reflection>. "Light entering a thin fiber may strike the inside surface at large or grazing angles" Fetched 2026-12-15.
+
+[^3]: POPtics Light Pipes, University of Arizona Wyant College of Optical Sciences. <https://wp.optics.arizona.edu/oscoutreach/poptics-light-pipes/>. "This is a demonstration of how optical fibers work!" Fetched 2026-12-15.
+
+[^4]: Light, lighting and screens, Federal Office of Public Health FOPH (Switzerland). <https://www.bag.admin.ch/en/light-lighting-and-screens>. "Since blue light poses a risk to the retina of the eye above a certain intensity and irradiation time" Fetched 2026-12-15.

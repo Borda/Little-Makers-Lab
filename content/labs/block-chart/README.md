@@ -14,8 +14,16 @@ The [model](scripts/block_chart.py) uses 3 cm cubes with 5.5 cm between column c
 
 ## 💡 Source
 
-The single-unit graph and comparison follow grade-two measurement and data standard 2.MD.10. This version uses cube towers and three cumulative checkpoints. [California Department of Education](https://www2.cde.ca.gov/cacs/id/web/327)
+The single-unit graph and comparison follow grade-two measurement and data standard 2.MD.10. This version uses cube towers and three cumulative checkpoints. [Common Core State Standards Initiative, 2.MD.D.10](https://www.thecorestandards.org/Math/Content/2/MD/D/10/)
+
+## 🔬 Checked science
+
+- A bar graph or picture graph with a single-unit scale, one cube per vote, is a standard way to show a set with up to four categories; this card uses three.[^1]
+- A taller tower means more votes and an empty place means zero votes: unable to verify with a source. This follows from putting one cube on each vote, so it is how the graph is built rather than a fact about nature, and the card keeps it.
 
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the steps, reason and challenges for clarity.
 - **v1.0** — Introduce *Graph built from blocks* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Grade 2 Measurement and Data, standard 2.MD.D.10, Common Core State Standards Initiative. <https://www.thecorestandards.org/Math/Content/2/MD/D/10/>. "Draw a picture graph and a bar graph (with single-unit scale) to represent a data set with up to four categories." Fetched 2026-12-15.

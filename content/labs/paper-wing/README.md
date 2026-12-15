@@ -11,6 +11,19 @@ Clip the middle of one short edge of a paper rectangle. An adult holds the clip 
 
 Blender measured a 16 × 6 cm paper wing clamped in the middle of the short edge with 1 cm of jaw overlap. The plate held each of the nominal 0°, +15° and −15° orientations without changing grip. The angle in the activity is set by eye. Tip motion, repeatability of the hand fan and child use await physical trials.
 
+## 🔬 Checked science
+
+- A wing deflects the air downward and the air pushes the wing up, which is Newton's third law at work.[^1]
+- A flat paper wing can turn the air too, because any solid surface can deflect a flow of air.[^2] NASA also says the upper and lower surfaces of a real airfoil both turn the flow; the card shows only the tilted lower surface.
+- Wind lifts a kite with the same kind of lift as a wing.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and specify adult tilting for the wing-angle test.
 - **v1.0** — Introduce *Wing in an air stream* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Newton's Third Law - Action and Reaction, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-third-law-action-reaction/>. "The wing exerts a force, or action, on the air and in re-action the wing is pushed upward by the air." Fetched 2026-12-15.
+
+[^2]: What is Lift?, NASA Glenn Research Center. <https://www.grc.nasa.gov/WWW/K-12/VirtualAero/BottleRocket/airplane/lift1.html>. "Because air is a gas and the molecules are free to move about, any solid surface can deflect a flow." Fetched 2026-12-15.
+
+[^3]: Kites, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/airplane/kite1.html>. "to generate the lift necessary to overcome the kite's weight." Fetched 2026-12-15.

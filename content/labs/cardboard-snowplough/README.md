@@ -22,8 +22,20 @@ The [Blender assembly](scripts/cardboard_snowplough.py) uses the [dimensions in 
 
 `make model cardboard-snowplough` checked those three poses, the blade clearance above the paper, the wheels' contact and clearance from the body, the snow spacing, and the endpoints on the test sheet. Both Czech standalone proofs include two A4 pages. The illustrated proof at `build/labs/cs/cardboard-snowplough.pdf` embeds the opening render. The vector proof at `build/labs/vector/cs/cardboard-snowplough.pdf` contains no bitmap images. Both were inspected for fitting, contrast and the assembly sequence. Joint grip, clearing counts, physical print and family trials remain open.
 
+## 🔬 Checked science
+
+- A slanted plough blade moves the snow along the blade, so it leaves at the rear end of the blade.[^1] This is how a real plough throws snow to one side.[^2] The balls on the card are a simple model. Real snow is packed and heavy, and a real blade also lifts it.
+- Small parts are a choking risk for children under 3, so the card keeps them away from toddlers.[^3]
+
 ## 📝 Changelog
 
+- **v2.0** — Rename to Snow plough, add checked-science sources, and replace the badge challenge with a ball-tracing one.
 - **v1.1** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cardboard snowplough* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Snow and Ice, City of Rockford, Illinois. <https://www.rockfordil.gov/365/Snow-Ice>. "As the plows move forward, snow moves along the blade from the left to the right." Fetched 2026-12-15.
+
+[^2]: Why was snow piled up in my driveway by the snow plow?, Village of Rye Brook, New York. <https://ryebrookny.gov/question/why-was-snow-piled-up-in-my-driveway-by-the-snow-plow/>. "plow blades are angled to the right and discharge as a result to the right." Fetched 2026-12-15.
+
+[^3]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "Don't give toys with small parts or accessories to children under 3 years old." (WebFetch only) Fetched 2026-12-15.

@@ -10,9 +10,10 @@ The [model](scripts/lava_flows.py) measures a 26 cm contact span on the 30 cm bo
 
 ## 🌍 Earth science
 
-Viscosity is resistance to flow. Lava flow speed also depends on the slope, terrain and conditions of the eruption. Cooling and solidification can change a flow as it travels. The food liquids show how different materials spread on the same ramp. They cannot establish real flow distances or risk. [USGS, Lava-Cooling Operations](https://pubs.usgs.gov/of/1997/0724/lavacool.html)
+Viscosity is resistance to flow. Lava flow speed also depends on the slope, terrain and conditions of the eruption. Cooling and solidification can change a flow as it travels. The food liquids show how different materials spread on the same ramp. They cannot establish real flow distances or risk. [USGS, Lava-Cooling Operations](https://pubs.usgs.gov/of/1997/0724/report.pdf)
 
 ## 📝 Changelog
 
+- **v1.2** — Point the USGS lava-cooling link to the report PDF.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Two lava flows* with Czech and English instructions, printable illustrations and a 3D assembly model.

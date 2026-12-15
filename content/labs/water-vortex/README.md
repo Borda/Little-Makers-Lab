@@ -13,6 +13,20 @@ Predict and sketch the water profile immediately after you lift a spoon, then af
 
 Model poses had mesh volumes of 459.90–459.92 ml for dips of 0, 0.450 and 1.150 cm. The closest water surface sits 3.21 cm below the rim. The 17.00 cm spoon fits in the tray with 0.57 cm clearance from the bowl. Confirm visibility, child-friendly stirring and useful observation times in a family trial.
 
+## 🔬 Checked science
+
+- Water that spins in a container stands higher at the wall than in the middle, in the shape of a parabola.[^1] The source describes a bucket turning steadily; the stirred bowl on the card spins down within seconds, so the dip is shallower and shorter-lived than that textbook shape.
+- A stirred vortex loses height as friction slows the water.[^2] The source studies a spoon-stirred glass, the closest match to the card; the card's bowl has a different size.
+- The vortex in a stirred glass disappears in about five seconds, which is why the card compares 0, 3 and 8 s.[^3] The time depends on the glass and the stirring, so the card tells the child to record when the dip vanishes instead of promising a time.
+- Water in a spinning bucket does the same (the new everyday example on the card, replacing stirred tea, which no source confirmed).[^1]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and explain why spinning water rises at the wall.
 - **v1.0** — Introduce *Water vortex* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Mechanics and Relativity, problem 7.4, TU Delft Open Textbooks. <https://books.open.tudelft.nl/home/catalog/download/198/366/594?inline=1#page=95>. "famously causes the parabolic shape of the surface of water in a rotating bucket" Fetched 2026-12-15.
+
+[^2]: Vórtices no estacionarios en un vaso de agua (Nonstationary vortices in a water glass), Revista Brasileira de Ensino de Física 35(3), Sociedade Brasileira de Física. <https://www.sbfisica.org.br/rbef/pdf/353304.pdf>. "la altura total del vórtice decrece en función del tiempo debido a la pérdida de energía debido a diversas fricciones" Fetched 2026-12-15.
+
+[^3]: Vórtices no estacionarios en un vaso de agua (Nonstationary vortices in a water glass), Revista Brasileira de Ensino de Física 35(3), Sociedade Brasileira de Física. <https://www.sbfisica.org.br/rbef/pdf/353304.pdf>. "porque el remolino desaparece en aproximadamente cinco segundos" Fetched 2026-12-15.

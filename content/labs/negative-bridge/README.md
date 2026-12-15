@@ -27,8 +27,21 @@ Estimated extra cost is CZK 0 with used paper, a household ruler and a child-app
 - [OpenStax Prealgebra, Introduction to Integers](https://openstax.org/books/prealgebra/pages/3-1-introduction-to-integers) uses both a thermometer and a number line with equal intervals. This activity moves a paper pointer through three drops from the same start.
 - [Health Canada, Arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html) recommends age-appropriate craft materials and close supervision.
 
+## 🔬 Checked science
+
+- Temperatures below zero are written as negative numbers, with a minus sign in front.[^1]
+- On a number line the steps on the negative side are as wide as on the positive side, so one gap is one degree whether or not the pointer crosses zero.[^2]
+- Water freezes at 0 °C on the Celsius scale, which is why below zero it is freezing.[^3] This holds for water at normal air pressure; the card's paper scale models only the order of the numbers.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources and specify cutting the scrap and the ruler and scissors supplies.
 - **v1.1** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Below zero* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 3.1 Introduction to Integers, Prealgebra, OpenStax (Rice University). <https://openstax.org/books/prealgebra/pages/3-1-introduction-to-integers>. "Temperatures below zero are described by negative numbers." Fetched 2026-12-15.
+
+[^2]: 3.1 Introduction to Integers, Prealgebra, OpenStax (Rice University). <https://openstax.org/books/prealgebra/pages/3-1-introduction-to-integers>. "We mark several units to the left of zero, keeping the intervals the same width as those on the positive side." Fetched 2026-12-15.
+
+[^3]: 13.1 Temperature, College Physics 2e, OpenStax (Rice University). <https://openstax.org/books/college-physics-2e/pages/13-1-temperature>. "The Celsius scale (which replaced the slightly different centigrade scale) has the freezing point of water at 0 ºC and the boiling point at 100 ºC." Fetched 2026-12-15.

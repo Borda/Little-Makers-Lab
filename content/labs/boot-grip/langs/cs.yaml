@@ -1,5 +1,5 @@
 title: Vzorek na podrážce
-question: 🔮 Odhadni – Která podrážka vydrží větší náklon?
+question: 🔮 Odhadni – Která podrážka se na žebrech udrží déle?
 materials:
   - item: 📦 Pevný karton
     detail: rampa 30 × 18 cm a 2 podložky 7 × 4 cm
@@ -8,31 +8,31 @@ materials:
   - item: 🟨 Páska
 tools:
   - item: 🧱 Lehká kostka
-  - item: 📏 Pravítko
+  - item: 📏 Pravítko a tužka
   - item: ✂️ Nůžky pro dospělého
   - item: 🧵 Utěrka
 steps:
   - 🧑 Dospělý nastříhá díly. Přilep žebra napříč rampou. Dole polož utěrku.
-  - Ke kostce přilep hladkou podložku. Na druhou dej 3 proužky, aby zapadly mezi žebra.
-  - 🧑 Startuj na stejné čáře. Pomalu zvedej rampu. Měř při skluzu, skonči ve 12 cm.
-  - ✅ Střídej podložky ve 3 kolech. Zapiš výšky. Bez skluzu piš „nad 12 cm“.
+  - Ke kostce přilep hladkou podložku, na druhou 3 proužky. Start označ tužkou.
+  - Kostku dej na start. 🧑 Dospělý zvedá rampu nejvýš na 12 cm. Drž pravítko a při skluzu řekni „stop“.
+  - ✅ Zapiš výšku. Střídej podložky ve 3 kolech. Bez skluzu piš „nad 12 cm“.
 rows: [Kolo, Hladká (cm), Vzorek (cm)]
 variants: ["1", "2", "3"]
-reason: Tření brání skluzu. Na tomhle povrchu se mohou proužky zachytit za žebra.
+reason: Proužky se zapřou o žebra, hladká podložka klouže. Tak drží i vzorek bot.
 help: Měřte na suché podlaze. Stříhejte vy. Při posunu rampy zastavte. Nestoupejte na ni.
 challenges:
   - Najdi žebra na rampě.
   - O kolik cm se výsledky liší?
-  - Zkus proužky po směru jízdy.
+  - Otoč proužky podél svahu. Co čekáš?
 how: 🛠️ Připrav podrážky
-why: 💡 Pochop skluz
-test: 🧪 Porovnej výšky
+why: 💡 Pochop vzorek
+test: 🧪 Porovnej podrážky
 improve: 🚀 Změň vzorek
 gap: Nejvyšší zdvih rampy
 construction:
   - [
       "Připrav díly",
-      "🧑 Dospělý vystřihne rampu 30 × 18 cm, dvě podložky 7 × 4 cm, žebrovaný povrch rampy a tři úzké proužky dlouhé 4 cm. Porovnej obě podložky.",
+      "🧑 Dospělý vystřihne rampu 30 × 18 cm, dvě podložky 7 × 4 cm, žebrovaný povrch a tři proužky 3 mm × 4 cm. Z povrchu strhne horní papír. Porovnej podložky.",
     ]
   - [
       "Otoč žebra napříč",

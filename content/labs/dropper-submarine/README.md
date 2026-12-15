@@ -13,6 +13,21 @@ Predict and record whether a dropper stays still, rises or sinks in the same cap
 
 The model measured the diver at 1.65 cm across by 4.80 cm long, with 0.27 cm radial clearance in the 2.20 cm bottle mouth. The opening model shows the waterline in a rounded PET bottle and a molded plastic spill tray. The three illustrative positions fit with the open tips 6, 12 and 17.9 cm above the tray. Physical tuning, useful squeeze effort, print and child trials require a family check.
 
+## 🔬 Checked science
+
+- Squeezing the bottle raises the pressure inside it, and that pressure shrinks the air in the dropper.[^1]
+- The space the air leaves is filled with water, so the dropper gets heavier and sinks.[^2]
+- When you let go, the pressure drops and the dropper floats again.[^3] The sources say the air expands and the diver rises; that the expanding air pushes water back out of the dropper is the card's own simple picture.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and clarify how the air bubble and water explain the dive.
 - **v1.0** — Introduce *Dropper submarine* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: The Cartesian Diver, Chemistry LibreTexts (author George Bodner). <https://chem.libretexts.org/Ancillary_Materials/Demos_Techniques_and_Experiments/Lecture_Demonstrations/Additional_Demos/The_Cartesian_Diver>. "This added pressure decreases the volume of the gas in the bottle, including the gas in the medicine dropper." Fetched 2026-12-15.
+
+[^2]: The Cartesian Diver, Chemistry LibreTexts (author George Bodner). <https://chem.libretexts.org/Ancillary_Materials/Demos_Techniques_and_Experiments/Lecture_Demonstrations/Additional_Demos/The_Cartesian_Diver>. "When the volume of the gas inside the medicine dropper decreases, the space left behind is filled with water". Fetched 2026-12-15.
+
+[^3]: The Cartesian Diver, Chemistry LibreTexts (author George Bodner). <https://chem.libretexts.org/Ancillary_Materials/Demos_Techniques_and_Experiments/Lecture_Demonstrations/Additional_Demos/The_Cartesian_Diver>. "When the pressure is eased, the dropper begins to float again." Fetched 2026-12-15.
+
+[^4]: Condiment Diver, Exploratorium. <https://www.exploratorium.edu/snacks/condiment-diver>. "When you release the sides of the bottle, the pressure decreases and the air inside the packet expands once again." Fetched 2026-12-15.

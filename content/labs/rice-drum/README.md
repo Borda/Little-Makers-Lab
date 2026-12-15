@@ -25,6 +25,27 @@ The film gathers are illustrative. Adhesion, tension, motion, print quality and 
 - [NHS baby and toddler safety](https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/) covers choking on small objects and suffocation hazards from plastic bags. Apply the same precautions to loose grains and thin film by keeping them out of reach of younger siblings.
 - [NIDCD hearing guidance](https://www.nidcd.nih.gov/health/protect-your-childs-hearing) recommends reducing noise and increasing distance. Keep the bowl on the table and stop if the taps become loud.
 
+## 🔬 Checked science
+
+- Tapping a stretched film makes it vibrate, and rice on it dances.[^1] The museum page taps the bowl and hums at the film. This card taps the film directly.
+- Membranes, strings and other vibrating objects produce sound.[^2]
+- The rim barely moves because a fixed edge is a node, a place that does not vibrate.[^3] The source shows this for a string fixed at both ends. A bowl rim under film is a simplified match.
+- A loud speaker makes sound by oscillating a cone.[^4] The old card line that crumbs jump on a speaker is replaced by this fact. unable to verify the crumbs example.
+- Small objects can choke young children and plastic bags are a suffocation risk, so rice and film stay out of their reach.[^5][^6] The sources speak of babies and toddlers. Cling film is not named.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and move tapping to the film, and reword the reason on vibration.
 - **v1.0** — Introduce *Drum with rice on top* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Carrousel Courier Jr., Seeing Sound & Vibrations (p. 4), Herschell Carrousel Factory Museum. <https://www.carrouselmuseum.org/uploads/6/0/3/8/6038428/carrousel_courier_jr._ii.pdf>. "Vibrations can cause sound, just like sound can cause vibrations as you have just proven with your sprinkles or rice." Fetched 2026-12-15.
+
+[^2]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "Sound can be produced by vibrating strings membranes, air columns, and many other vibrating objects." Fetched 2026-12-15.
+
+[^3]: University Physics Volume 1, section 16.6 Standing Waves and Resonance, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance>. "A node occurs at each end of the string." Fetched 2026-12-15.
+
+[^4]: University Physics Volume 1, section 17.1 Sound Waves, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves>. "A speaker produces a sound wave by oscillating a cone, causing vibrations of air molecules." Fetched 2026-12-15.
+
+[^5]: Baby and toddler safety, NHS. <https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/>. "Young children may also put small objects in their mouths that could cause choking." Fetched 2026-12-15.
+
+[^6]: Baby and toddler safety, NHS. <https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/>. "Keep plastic bags, including nappy bags, out of reach and sight of young children." Fetched 2026-12-15.

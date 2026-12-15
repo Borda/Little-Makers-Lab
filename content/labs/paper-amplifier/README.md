@@ -12,6 +12,19 @@ The paper cone acts as a horn. Its effect varies with direction and frequency. T
 
 `make model paper-amplifier` checked 3 cm and 9 cm opening diameters, an 18 cm axial length, tabletop contact and fit of the developed cone on A4. The tape crosses the overlap. The horn is a guide for approximate dimensions when rolling the sheet by hand. The listening distance is marked on the comparison rather than modelled on the tabletop. A model or render cannot establish a listening result. A family build and child trial remain pending.
 
+## 🔬 Checked science
+
+- A paper surface with the right shape funnels sound waves to a point.[^1] NASA describes a cone held to the ear for listening, and the card uses the same shape for speaking into the narrow end.
+- A cone-shaped horn directs more sound toward the listener and lets less scatter to the sides.[^2] The source calls this only half the story, because the cone also lets more of the voice out of the mouth, and the card's "guides it forwards" is the simpler half. Indiana University's A Moment of Science is a university-produced explainer, so the family may prefer a stricter source.
+- Louder sound does more damage to hearing, which is why the card keeps to whispers.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Clarify the cone sizes and whisper test, and add checked horn sources.
 - **v1.0** — Introduce *Paper amplifier* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Hear tiny sounds with a Super Sound Cone!, NASA Space Place. <https://spaceplace.nasa.gov/sound-cone/en/>. "If you give this paper surface the right shape, the sound waves will be funneled to a point." Fetched 2026-12-15.
+
+[^2]: Megaphones, A Moment of Science, Indiana University. <https://www.ipm.org/amomentofscience/megaphones>. "Using a megaphone is a lot like using a funnel-it directs more sound toward your target, and allows less to scatter to the sides." Fetched 2026-12-15.
+
+[^3]: Protect Your Child's Hearing, National Institute on Deafness and Other Communication Disorders (NIH). <https://www.nidcd.nih.gov/health/protect-your-childs-hearing>. "The louder the sound, the more damage it can cause, and the faster the damage can happen." Fetched 2026-12-15.

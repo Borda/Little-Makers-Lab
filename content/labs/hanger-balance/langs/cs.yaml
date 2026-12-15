@@ -1,5 +1,5 @@
 title: Váhy z ramínka
-question: 🔮 Odhadni – Vyváží gumu tři pastelky?
+question: 🔮 Odhadni – Kolik pastelek vyváží gumu?
 materials:
   - item: 🥛 2 stejné kelímky
     detail: Ø 7 cm, výška 7,5 cm
@@ -11,12 +11,12 @@ tools:
   - item: ✏️ Stejné pastelky (9 cm) a 🧽 guma
 steps:
   - 🧑 Zavěs ramínko na sušák. Zářezy mají být stejně daleko od háčku.
-  - 🟨 Přilep konce provázků naproti sobě pod okraje kelímků a středy do zářezů. Prázdné váhy vyrovnej úpravou úchytů.
+  - 🟨 Přilep konce provázků naproti sobě pod okraje kelímků a středy do zářezů. Visí jeden prázdný kelímek výš? Přilep na něj kousek pásky.
   - Dej gumu vlevo. Zapiš tip. Vpravo přidávej pastelky po jedné a nech váhy ustálit.
   - ✅ Zapiš počet při rovnováze nebo oba počty těsně u překlopení. Vyndej pastelky a opakuj.
 rows: [Pokus, Tip (ks), Výsledek (ks)]
 variants: ["1", "2", "3"]
-reason: Při stejně dlouhých ramenech klesne těžší strana. Kdy klesla guma?
+reason: Obě ramena jsou stejně dlouhá, takže těžší kelímek otáčí ramínkem silněji a klesne. Rovně visí, jen když oba nesou stejnou váhu. Tak fungovaly staré váhy.
 help: Zajistěte sušák. Hýbe se? Přerušte pokus. Provázky ukliďte.
 challenges:
   - Ukaž těžší stranu.
@@ -42,5 +42,5 @@ construction:
     ]
   - [
       "Vyrovnej prázdné váhy",
-      "Nech oba prázdné kelímky volně viset. Porovnej výšku okrajů. Pokud se liší, uprav úchyty. Ani při mírném naklonění nesmí dna zavadit o sušák.",
+      "Nech oba prázdné kelímky volně viset. Porovnej výšku okrajů. Na kelímek, který visí výš, přilep kousek pásky. Přidávej, až budou okraje stejně vysoko. Ani při mírném naklonění nesmí dna zavadit o sušák.",
     ]

@@ -12,6 +12,16 @@ Does a puff of air make the gap between two hanging sheets wider or narrower? Ob
 
 The model shows the held frame without hands, the hanging strips and the tape. A separate pose checks that both strips can move inward while they clear each other and the frame. `make model paper-curtains` verified the 5 × 8 cm notch, unchanged 16 cm sheet length, 5 cm resting gap and 2 cm gap in the inward pose. Rays through each pose cleared the entire opening and the hanging panels. Airflow direction and repeatability remain for physical and child trials.
 
+## 🔬 Checked science
+
+- Fast-moving air has lower pressure than slower air, so the still air outside pushes the curtains towards the gap.[^1] This is the simplified Bernoulli picture; real flow near paper strips also depends on how the jet pulls air along, which the card does not model.
+- A passing train makes an air stream strong enough to move a wheelchair or pushchair, which is why you stand behind the line.[^2] The report describes the train's slipstream as a force on objects near the platform edge; it does not describe the card's two-curtain jet, so the platform link is a safety lesson, not the same model.
+
 ## 📝 Changelog
 
+- **v1.1** — Reword the predict question, notch-cutting and steps, and add checked-science sources on train air.
 - **v1.0** — Introduce *Paper curtains* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: What is the relationship between pressure and speed in airflow? (Ask an Explainer), How Things Fly, Smithsonian National Air and Space Museum. <https://howthingsfly.si.edu/ask-an-explainer/what-relationship-between-pressure-and-speed-airflow>. "it has a lower pressure than slower-moving air." Fetched 2026-12-15.
+
+[^2]: Report 01/2017: Wheelchair contacting a train at Twyford station, Rail Accident Investigation Branch (GOV.UK). <https://www.gov.uk/government/news/report-012017-wheelchair-contacting-a-train-at-twyford-station>. "trains passing through platforms, particularly freight trains, can generate powerful slipstreams sufficient to move a wheelchair or pushchair against its brakes." Fetched 2026-12-15.

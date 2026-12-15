@@ -26,6 +26,17 @@ Running `make model loading-ramp` checked the [Blender meshes](scripts/loading_r
 
 Physical grip, board stiffness, tape adhesion, reading precision and child usability still need a family trial.
 
+## 🔬 Checked science
+
+- Pushing a load up a ramp takes less force than lifting it straight up, so a longer, gentler ramp needs a weaker pull.[^1] The source compares a ramp with lifting. The card’s step from “longer ramp” to “weaker pull” rests on the geometry of the ramp.
+- The saving of force is ideal only when friction is negligible, so friction can hide the difference between ramps.[^2] Real ramps have friction, which the card names.
+- A pram ramp has a gentle slope for this reason: unable to verify. No allowed source found in two attempts, so the family should decide whether to keep this example.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and reword the ramp steps and the mark sequence.
 - **v1.0** — Introduce *Loading ramp* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 9.5 Simple Machines, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines>. "Pushing a cart up a plane is easier than lifting the same cart straight up to the top using a ladder." Fetched 2026-12-15.
+
+[^2]: 9.5 Simple Machines, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines>. "However, the work done in both cases (assuming the work done by friction is negligible) is the same." Fetched 2026-12-15.

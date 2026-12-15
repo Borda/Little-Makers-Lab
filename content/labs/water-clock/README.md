@@ -13,7 +13,17 @@ Predict the gap between each pair of minute marks, then measure how much the wat
 
 The drilled mesh has a 2 mm open bore. The four model levels give illustrative gaps of 24, 20 and 17 mm. The ideal stream reach clears the inside of the bowl rim by at least 6.34 cm in these poses. A family prototype still needs to confirm visible marks and usable timing.
 
+## 🔬 Checked science
+
+- Pressure in water grows with depth, so a taller column of water pushes harder at the hole.[^1]
+- Water leaves a hole at the speed it would have after falling from the surface to the hole, so the outflow slows as the level drops.[^2] The source treats an ideal tank with negligible resistance; the card’s gaps of 24, 20 and 17 mm are illustrative only and a real hole, surface tension and hand timing change them.
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked sources for water pressure and outflow speed.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Water clock* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: 14.1 Fluids, Density, and Pressure, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure>. "the pressure of the atmosphere plus the pressure due to the weight of the fluid" Fetched 2026-12-15.
+
+[^2]: 12.3 The Most General Applications of Bernoulli’s Equation (Torricelli’s Theorem), College Physics, OpenStax via LibreTexts. <https://phys.libretexts.org/Bookshelves/College_Physics/College_Physics_1e_(OpenStax)/12:_Fluid_Dynamics_and_Its_Biological_and_Medical_Applications/12.03:_The_Most_General_Applications_of_Bernoullis_Equation>. "if resistance is negligible, the speed is just what it would be if the water fell" Fetched 2026-12-15.

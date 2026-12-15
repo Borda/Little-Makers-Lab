@@ -34,6 +34,23 @@ The model checks rigid fit. It assumes concentric holes, even caps and centred s
 - [MIT, How a Differential Works](https://web.mit.edu/2.972/OldFiles/www/reports/differential/differential.html) explains why the outer wheel travels farther. Because two identical caps grip the same shaft, at least one must slip during a turn. A reproducible turning radius is uncertain.
 - [American Academy of Pediatrics, Choking Prevention](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx) supports keeping detachable small parts out of reach of young children.
 
+## 🔬 Checked science
+
+- A wheel rolls forward far more easily than it slides sideways.[^1] The rolling coefficient of 0.01 is a typical value for objects that roll well, and the sliding value of 0.3 is for wood on wood. Cardboard and bottle caps on a floor give other numbers, so treat both as examples of the size of the gap.[^2]
+- In a turn the outer wheel travels further than the inner wheel, so the two must turn at different speeds.[^3]
+- The statement that the skewer makes both wheels turn together so they may slip a little in a turn: unable to verify. No allowed source read in this session says it for a toy axle. The wording is already hedged with "may".
+- The pull wagon example, where the front axle turns with the handle: unable to verify. It describes the picture, and no allowed source was found for the wagon design.
+- Small parts are a choking risk for children under 3, so the card keeps them away from toddlers.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources on rolling friction, turning wheels and small-part safety.
 - **v1.0** — Introduce *Steering with the front axle* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Coefficient of Rolling Friction, C. E. Mungan, United States Naval Academy. <https://www.usna.edu/Users/physics/mungan/_files/documents/Scholarship/CoeffRollingFriction.pdf>. "the coefficient for objects that roll well is typically on the order of 0.01 or less" Fetched 2026-12-15.
+
+[^2]: Static Friction, HyperPhysics (R. Nave), Georgia State University. <http://hyperphysics.phy-astr.gsu.edu/hbase/frict2.html>. "Typical results for the woods I have used are 0.4 for the static coefficient and 0.3 for the kinetic coefficient." Fetched 2026-12-15.
+
+[^3]: How a Differential Works, MIT course 2.972. <https://www.mit.edu/course/2/2.972/OldFiles/www/reports/differential/differential.html>. "the outside wheel has to turn faster than the inside one in order to cover the greater distance in the same amount of time." Fetched 2026-12-15.
+
+[^4]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "Don't give toys with small parts or accessories to children under 3 years old." (WebFetch only) Fetched 2026-12-15.

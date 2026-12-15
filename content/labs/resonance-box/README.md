@@ -12,7 +12,18 @@ Contact can make the lid vibrate with the ruler and radiate sound into the air. 
 
 `make model resonance-box` checked a 0.60 cm gap in the air position and contact at the centre or 2 cm from the lid edge. The 15 cm free length clears the lid with a prescribed 1 cm tip deflection in either direction. The opening displays the prepared pieces at rest. The model establishes no sound level or perceptibility. A family build and child trial remain pending.
 
+## 🔬 Checked science
+
+- A vibrating object held against a large surface sounds much louder than the same object held in air.[^1] The source uses a tuning fork on a lecture table.
+- The surface passes the vibration to the air much more efficiently than the vibrating object does.[^2] The source explains this as better coupling to the air, so the card's "the lid moves more air" is a simplified picture of that.
+- A hollow guitar body does the same: unable to verify. No allowed source read here states it, and the web search budget ran out, so the family may want to add one.
+
 ## 📝 Changelog
 
+- **v1.1** — Add goggles to the supplies, reword the prediction and steps, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Resonance box* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Sound Board - Tuning Fork And Lecture Table, Physics Lab Demo, Stony Brook University. <https://labdemos.physics.sunysb.edu/h.-sound/h4.-music/sound-board-tuning-fork-and-lecture-table>. "if the bottom of the tuning fork is held firmly in contact with the lecture table or other large surface, it will be much louder." Fetched 2026-12-15.
+
+[^2]: Sound Board - Tuning Fork And Lecture Table, Physics Lab Demo, Stony Brook University. <https://labdemos.physics.sunysb.edu/h.-sound/h4.-music/sound-board-tuning-fork-and-lecture-table>. "The vibrations are transferred much more efficiently from the tuning fork to the table (the sounding board) and then from the table to the air." Fetched 2026-12-15.

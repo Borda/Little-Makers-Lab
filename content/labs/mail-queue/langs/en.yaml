@@ -11,12 +11,12 @@ tools:
   - item: 📏 Ruler
 steps:
   - 🧑 Ask an adult to cut the letters. Mark them A to D. Put the mat on a table.
-  - Place the letters in the given order from left to right. Then deliver from the left.
-  - Pile the same letters on top of each other in the same order. Deliver from the top.
-  - ✅ Record both orders. Start the next trial with an empty line and pile.
+  - Place the letters in the given order from left to right. Always deliver the one on the far left. Put it below the mat in a new row.
+  - Pile the same letters on top of each other in the same order. Deliver from the top and put each letter below the mat in a second row.
+  - ✅ Record both orders from the delivered rows. Start the next trial with an empty line and pile.
 rows: [Arrival, From line, From pile]
 variants: [ABCD, BDAC, DCBA]
-reason: Take the oldest letter from the line. The newest letter sits on top of the pile.
+reason: Take the oldest letter from the line. The newest letter sits on top of the pile. Cars waiting at a toll booth form a line like this.
 help: Cut the letters. Point to where the child can take the next letter.
 challenges:
   - Point to where you will take the next letter.

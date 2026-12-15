@@ -20,6 +20,19 @@ Estimated extra cost is CZK 0 with paper offcuts and a household clip, ruler, pe
 - [City College of New York, Probability Theory I, Example 11C](https://math.sci.ccny.cuny.edu/document/2026-20900-04-chapter10.pdf#page=185) explains how unequal sectors change the likelihood of results.
 - [American Academy of Pediatrics, Choking prevention](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx) recommends keeping small household objects out of reach of infants and young children. Put the clip away after play.
 
+## 🔬 Checked science
+
+- Sectors of different size are not equally likely, because the chance depends on the physical size of each sector.[^1] The source says only that unequal sectors give unequal chances; the 3 : 1 ratio for the 270° and 90° sectors is the card's ideal-spinner arithmetic.
+- Over many spins the share of results approaches the expected probability, but a short run, such as 20 spins, can differ from it.[^2]
+- Young children can choke on small objects such as the clip, so put it away after play.[^3]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, including a choking warning for the clip.
 - **v1.0** — Introduce *Wheel of fortune* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Probability Theory I, Chapter 10, Example 11C, City College of New York. <https://math.sci.ccny.cuny.edu/document/2026-20900-04-chapter10.pdf>. "are not equally likely unless the sectors have equal area." Fetched 2026-12-15.
+
+[^2]: 3.1 Terminology, Introductory Statistics 2e, OpenStax (Rice University). <https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology>. "The long-term relative frequency of obtaining this result would approach the theoretical probability" Fetched 2026-12-15.
+
+[^3]: Choking Prevention for Babies & Children, American Academy of Pediatrics (HealthyChildren.org). <https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx>. "Young children can choke easily on food or small objects that they can reach." Fetched 2026-12-15.

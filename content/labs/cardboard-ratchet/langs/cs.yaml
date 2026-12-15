@@ -7,10 +7,10 @@ tools:
   - item: 📏 Pravítko, tužka a kružítko
   - item: ✂️ Nůžky
 steps:
-  - Narýsuj soustředné kruhy Ø 8 a 6 cm a 8 paprsků. Spoj body podle obrázku.
+  - Přelož papírový kruh Ø 8 cm třikrát napůl a obkresli ho na karton. Přidej kruh Ø 6 cm. Přehyby ti ukážou osm paprsků. Spoj body podle obrázku.
   - 🧑 Popros o vystřižení zubů a připevnění kola nýtkem k podložce.
   - Přilep pravý konec proužku 5 × 0,8 cm. Levý přilož k rovné hraně spodního zubu.
-  - ✅ Od stejného zubu otoč lehce v obou směrech. Projdou 2 zuby? Zkus i se zvednutým a vráceným proužkem.
+  - ✅ Od stejného zubu otoč lehce jako ručičky hodin (A), pak opačně (B). Projdou 2 zuby? Zkus i se zvednutým a vráceným proužkem.
 rows: [Proužek, Směr A, Směr B]
 variants: [U zubu, Zvednutý, Znovu u zubu]
 reason: Po šikmé straně proužek sklouzne. Na rovné hraně se zarazí.
@@ -27,7 +27,7 @@ gap: Průměr kola
 construction:
   - [
       "Narýsuj osm zubů",
-      "Narýsuj kruhy Ø 8 a 6 cm se stejným středem a osm paprsků po 45°. Na každém nech krátkou rovnou hranu. Její konec spoj šikmo se špičkou dalšího zubu.",
+      "Vystřihni papírový kruh Ø 8 cm. Přelož ho třikrát napůl a rozlož. Obkresli ho na karton a na okraji označ konce osmi přehybů. Kružítkem přidej kruh Ø 6 cm. Na každém přehybu veď rovnou čáru od malého kruhu k velkému. Z jejího vnějšího konce veď šikmou čáru k malému kruhu na dalším přehybu po směru hodin.",
     ]
   - [
       "Usaď kolo na nýtek",

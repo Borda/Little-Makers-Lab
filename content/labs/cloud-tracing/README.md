@@ -17,7 +17,25 @@ Wind carries clouds, and cloud droplets form and evaporate. A moving boundary ca
 
 The [Blender model](scripts/cloud_tracing.py) uses [centimetres](dimensions.yaml). The landscape film measures 29.7 × 21 cm against a 42 × 24 cm example pane. Each of four 5 cm strips spans 2.5 cm of film and 2.5 cm of glass. The roof mark, all three sample outlines and their time labels fit on the film clear of the tape. The roof is miniature scenery. The examples illustrate one possible path. Visibility, marker adhesion, timing and a child's ability to match the viewpoint remain untested.
 
+## 🔬 Checked science
+
+- Wind carries clouds along.[^1] The same page says a cloud can also stay in place while the wind passes through it, so the card's "wind carries the cloud" is the common case, not a rule.
+- A cloud grows where more water condenses than evaporates and thins where evaporation wins, so its outline changes.[^2][^3]
+- Never look directly at the Sun.[^4]
+- When you hear thunder, go to safe shelter.[^5]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources, clarify the cloud explanation and place the sheet at eye level.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Cloud tracker* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Clouds, NOAA JetStream. <https://www.noaa.gov/jetstream/clouds>. "Clouds can be carried along by winds of up to 150 mph (240 km/h) or can remain stationary while the wind passes through them." Fetched 2026-12-15.
+
+[^2]: How clouds form, NOAA JetStream. <https://www.noaa.gov/jetstream/clouds/how-clouds-form>. "When more water condenses on nuclei than evaporates from them, clouds form and grow. Conversely, if there is more evaporation than condensation, clouds dissipate." Fetched 2026-12-15.
+
+[^3]: How clouds form, NOAA JetStream. <https://www.noaa.gov/jetstream/clouds/how-clouds-form>. "This is why clouds appear and disappear as well as constantly change shape." Fetched 2026-12-15.
+
+[^4]: Sun Facts, NASA Science. <https://science.nasa.gov/sun/facts/>. "never look directly at the Sun without protecting your eyes." Fetched 2026-12-15.
+
+[^5]: Lightning tips, National Weather Service. <https://www.weather.gov/safety/lightning-tips>. "When you hear thunder, immediately move to safe shelter" (the sentence goes on to name a substantial building or an enclosed vehicle). Fetched 2026-12-15.

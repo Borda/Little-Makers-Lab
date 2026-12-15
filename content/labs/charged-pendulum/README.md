@@ -16,7 +16,20 @@ An adult secures the stack and keeps the ruler from slipping. Stop if the stack 
 
 `make model charged-pendulum` measured a 10.00 cm thread joining ruler and ball, 2.49 cm clearance above the table and nominal spine-to-ball gaps of 1.00 cm at approach and 0.00 cm at contact. The drawing shows the same three trials with the comb slightly simplified. This is a fit check. No charge simulation, motion trial, family trial or physical print has been completed.
 
+## 🔬 Checked science
+
+- Like charges repel and unlike charges attract.[^1]
+- Rubbing a plastic comb through hair charges it, so it can pick up light bits of paper.[^2]
+- A hanging ball is attracted to a charged rod before contact; after touching, a conducting ball is repelled, while an insulating ball clings to the rod.[^3] A paper tissue ball is closer to an insulator, so it may cling instead of jumping away; the card now says it often jumps away.
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked static-charge sources and explain the ball's jump after contact.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Charged paper pendulum* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: College Physics 2e, 18.1 Static Electricity and Charge, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge>. "Like charges repel, whereas unlike charges attract." Fetched 2026-12-15.
+
+[^2]: College Physics 2e, 18.2 Conductors and Insulators, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators>. "If you run a plastic comb through your hair, the charged comb can pick up neutral pieces of paper." Fetched 2026-12-15.
+
+[^3]: Attraction, Repulsion and Induction (Pith Balls), USC Dornsife Lecture Support Lab. <https://dornsife.usc.edu/lecture-support-lab/attraction-repulsion-and-induction/>. "After touching it, they repel the rod and each other if they are conductors or they cling to the rod if they are insulators." Fetched 2026-12-15.

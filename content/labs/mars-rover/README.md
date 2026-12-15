@@ -14,6 +14,22 @@ The [model](scripts/mars_rover.py) measures 11 marks spaced 5 cm apart on a 55 �
 
 Signals take time to travel between Earth and Mars. The time varies with distance. This model isolates one-way command travel time and makes it short enough to act out. Earth crews plan runs and send instructions for rovers to execute, which can include onboard driving decisions. The classroom game leaves out return telemetry and autonomy. See [NASA's account of how missions drive a Mars rover](https://www.nasa.gov/podcasts/on-a-mission/how-to-drive-a-mars-rover-s4e8/) and [NASA's explanation of Mars communications delay](https://www.nasa.gov/wp-content/uploads/2024/01/mars-communications-disruption-and-delay.pdf#page=1).
 
+## 🔬 Checked science
+
+- A radio signal between Earth and Mars takes several minutes one way, about 4 to 22 minutes.[^1]
+- The delay remains even though the signal travels at the speed of light, because Earth and Mars are far apart.[^2]
+- Real rovers are not driven live: the team sends a plan. The card's live STOP command is a game that only isolates the delay, and a real rover would run the plan it already holds.[^3]
+- A car keeps rolling after the driver starts to brake, so it stops past the spot where the pedal was pressed. The source is a page for truck drivers that defines braking distance for any vehicle.[^4]
+
 ## 📝 Changelog
 
+- **v1.1** — Add checked-science sources and explain why STOP must be sent early.
 - **v1.0** — Introduce *Mars rover* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: How to Drive a Mars Rover (On a Mission, season 4, episode 8), NASA. <https://www.nasa.gov/podcasts/on-a-mission/how-to-drive-a-mars-rover-s4e8/>. "It can take anywhere from 4 minutes to 22 minutes just for a one-way light time signal." Fetched 2026-12-15.
+
+[^2]: Mars Communications Disruption and Delay, NASA. <https://www.nasa.gov/wp-content/uploads/2024/01/mars-communications-disruption-and-delay.pdf>. "Communications signals travel at the speed of light in a vacuum". Fetched 2026-12-15.
+
+[^3]: How to Drive a Mars Rover (On a Mission, season 4, episode 8), NASA. <https://www.nasa.gov/podcasts/on-a-mission/how-to-drive-a-mars-rover-s4e8/>. "Because Earth is so far from Mars, we don’t actually drive the rovers in real time." Fetched 2026-12-15.
+
+[^4]: Stopping Distances, Truck Smart, Utah Department of Transportation. <https://trucksmart.udot.utah.gov/stopping-distances/>. "The distance a vehicle travels from the time a driver begins pressing on the brake pedal until the vehicle comes to a stop." Fetched 2026-12-15.

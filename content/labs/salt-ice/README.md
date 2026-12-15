@@ -16,7 +16,23 @@ Estimated extra cost is CZK 0–5 for an ice tray's worth of tap water and a few
 
 The [geometry check](scripts/salt_ice.py) measured two 3 cm cubes with 1.95 cm minimum clearance to the rims of matching dishes, spaced 3 cm apart. The salted cube supports 34 illustrated grains. The [dimensions](dimensions.yaml) describe the starting arrangement and the grain count is an illustration choice. Timing, pit visibility, printing and child-led use await physical trials.
 
+## 🔬 Checked science
+
+- Water with salt in it freezes at a lower temperature than fresh water.[^1] The source gives seawater, not a salted cube, so the card applies the same effect to the water film on the ice.
+- Road salting uses this effect to melt street ice.[^2] The effect has a limit: the maximum lowering is about −18 °C, and below that sodium chloride salt no longer works, so the card's room-temperature test is well inside the range.
+- Salt sprinkled on ice dissolves in the meltwater and works the same way, only more slowly.[^3] The publisher is a magazine hosting a Science Buddies activity, not one of the repository's listed source kinds; no better page was found.
+- Skin can freeze at 0 °C or below, and salted ice is colder than plain ice, which is why the card keeps hands off the cubes and brine.[^4]
+
 ## 📝 Changelog
 
+- **v1.2** — Add checked-science sources on salt lowering the freezing point and reword the reason.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Melting ice with salt* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Can the ocean freeze?, NOAA National Ocean Service. <https://oceanservice.noaa.gov/facts/oceanfreeze.html>. "Fresh water freezes at 32 degrees Fahrenheit but seawater freezes at about 28.4 degrees Fahrenheit, because of the salt in it." Fetched 2026-12-15.
+
+[^2]: Freezing Point Depression, Chemistry LibreTexts. <https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Solutions_and_Mixtures/Colligative_Properties/Freezing_Point_Depression>. "Road salting takes advantage of this effect to lower the freezing point of the ice it is placed on." Fetched 2026-12-15.
+
+[^3]: Salt on Ice, Scientific American. <https://www.scientificamerican.com/article/salt-on-ice/>. "When salt is sprinkled over the ice without adding water, the salt will dissolve in meltwater and have the same effect" Fetched 2026-12-15.
+
+[^4]: Frostbite, NHS. <https://www.nhs.uk/conditions/frostbite/>. "You can get frostbite if your skin is exposed to temperatures of 0C (32F) or below." Fetched 2026-12-15.

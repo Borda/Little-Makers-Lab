@@ -1,5 +1,5 @@
 title: Rubber band car
-subtitle: 🔮 Predict – How far will one wheel turn take the car (in cm)?
+subtitle: 🔮 Predict – How far will the car go on two wheel turns instead of one?
 young_task: Ages 4–6. Tape a starting line. Where will the car stop?
 materials:
   - item: 📦 Corrugated cardboard
@@ -110,11 +110,11 @@ trial_steps:
       "Set the car on its wheels facing right. Make a pencil mark at the top of the rear wheel. Roll slowly to the left until the mark returns to the top. Let go without pushing. Only try two turns if it rolls easily.",
     ]
 log: How far does it travel?
-measure: "Mark the nose position before release. When the car stops, measure how far the nose moved in cm. Try three runs with one turn on the same floor. Which came closest to your guess? If winding is easy, try three runs with two turns."
+measure: "Mark the nose position before release. When the car stops, measure how far the nose moved in cm. Try three runs with one turn on the same floor. If winding is easy, try three runs with two turns. Was your guess close?"
 columns: [Turns, Run 1, Run 2, Run 3]
 stop: "If the band pulls hard, the tape lifts or the body bends, stop winding. Hold the wheels and let them unwind slowly."
 science: 💡 Understand the rubber band drive
-explain: "What changed with two turns? Rolling backwards winds the band onto the rear axle. Stretching it stores energy. When you let go, the band shortens and spins the axle. The wheels push the floor back and the floor pushes the car forwards. If the wheels slip, the car travels less."
+explain: "What changed with two turns? Rolling backwards winds the band onto the rear axle. Stretching it stores energy. Two turns stretch it further, so it stores more energy. When you let go, the band shortens and spins the axle. The wheels push the floor back and the floor pushes the car forwards. If the wheels slip, the car travels less."
 fix: Troubleshooting
 checks:
   - [
@@ -135,7 +135,7 @@ improve: Change only the rubber band. Try one turn again on the same floor. What
 challenges:
   - "Mark your guess with a scrap of paper. Who gets closer to the stop?"
   - "How many cm separate the shortest and longest runs?"
-  - "Find the distance round the wheel (3.14 × 5 cm). Check it with one turn without slipping."
+  - "How many cm further did two turns take the car? Guess the distance for one and a half turns, then test it."
 legend: "A  body   /   B  eight discs for four wheels   /   Keep the green areas intact."
 everyday_title: Rubber band plane
 everyday: "The twisted band unwinds and spins the toy plane’s propeller. Where is the other end attached?"

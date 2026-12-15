@@ -10,4 +10,5 @@ The CAD assembly checks both bag footprints (16 × 18 cm and 12 × 16 cm), the i
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify how to reopen the bellows and reword the reason on how lungs fill.
 - **v1.0** — Introduce *Paper lungs with bellows* with Czech and English instructions, printable illustrations and a 3D assembly model.

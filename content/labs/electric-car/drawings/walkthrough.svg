@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="302" viewBox="0 0 400 302">
   <title>Line up the nose, start timing at release and stop when the nose crosses the finish</title>
   <path d="M19 79L383 79" fill="none" stroke="#697C89" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M80 40L80 84" fill="none" stroke="#FAC151" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -51,5 +51,27 @@
   <circle cx="0" cy="0" r="27" fill="#FFFFFF" stroke="#1C62A4" stroke-width="4"/>
   <rect x="-8" y="-36" width="16" height="10" rx="2" fill="#1C62A4" stroke="#1C62A4" stroke-width="3"/>
   <rect x="-8" y="-8" width="16" height="16" rx="0" fill="#BC3B25" stroke="#BC3B25" stroke-width="3"/>
+  </g>
+  <g transform="translate(0 -26)">
+  <g transform="translate(50 304) ">
+  <circle cx="0" cy="-11" r="10" fill="#153449" stroke="none" stroke-width="3"/>
+  <path d="M-22 21Q-20 1 0 1Q20 1 22 21Z" fill="#153449" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#153449" stroke-width="3">
+  <rect x="100" y="288" width="64" height="26" rx="3"/>
+  <rect x="236" y="288" width="64" height="26" rx="3"/>
+  </g>
+  <g fill="#153449">
+  <rect x="164" y="296" width="7" height="10"/>
+  <rect x="300" y="296" width="7" height="10"/>
+  </g>
+  <rect x="105" y="293" width="54" height="16" fill="#007A70"/>
+  <rect x="241" y="293" width="14" height="16" fill="#BC3B25"/>
+  <path d="M182 301L214.5 301" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224 301L213.00 294.95L213.00 307.05Z" fill="#066E69" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(350 301) ">
+  <circle cx="0" cy="0" r="16" fill="#E7AD53" stroke="#9E6128" stroke-width="2"/>
+  <text x="0" y="6" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold" fill="#18354B">3</text>
+  </g>
   </g>
 </svg>

@@ -10,17 +10,17 @@ tools:
     detail: od 200 ml
 steps:
   - 🧑 Dospělý omyje a najemno nastrouhá bramboru do misky.
-  - Vmíchej vodu. Přelij směs přes sítko do kelímku. Tipni si.
+  - Odměř 100 ml vody a vmíchej ji. Přelij směs přes sítko do kelímku. Tipni si.
   - ⏳ Spusť minutku. Z boku zkontroluj dno hned, za 5 a 15 min. Kelímkem nehýbej. Zapiš, zda vidíš světlou vrstvu.
   - ✅ Vidíš vrstvu? Pomalu slij vodu do misky a prohlédni dno. Jinak počkej ještě 15 min.
 rows: [Čekání, Tip ano/ne, Vidím ano/ne]
 variants: [0 min, 5 min, 15 min]
-reason: Sítko zachytí kousky brambory. Zrnka škrobu projdou s vodou a klesají ke dnu.
+reason: Sítko zachytí kousky brambory, ale zrnka škrobu projdou. Škrob je těžší než stejně velký kousek vody, proto klesá ke dnu.
 help: U stolu strouhejte vy. Pomozte lít. Rozlité utřete. Bez ochutnávání.
 challenges:
   - Ukaž, kde se vrstva začala tvořit.
   - Mezi kterými časy se vrstva ukázala?
-  - Co změní míchání? Tipni a zkus.
+  - Usuš škrob ze dna do rána. Jaký bude v prstech? Tipni a zkus.
 how: 🛠️ Připrav bramborovou vodu
 why: 💡 Pochop usazování
 test: 🧪 Pozoruj dno kelímku

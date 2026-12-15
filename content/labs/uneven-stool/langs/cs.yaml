@@ -11,17 +11,17 @@ tools:
   - item: ✂️ Nůžky s kulatou špičkou
 steps:
   - 🧑 Na stole vystřihni sedák a podlahu. Dva malé díly slep na hrbol. Zapiš tři tipy.
-  - 🟨 Čtyři nohy přilep 1 cm od hran. Na sedáku označ dva body podle obrázku. Na rovině na ně lehce střídavě zatlač.
+  - 🟨 Čtyři nohy přilep 1 cm od hran. Na sedáku označ tečku vlevo vpředu a vpravo vzadu. Na rovině na ně lehce střídavě zatlač.
   - Dej hrbol pod levou zadní nohu a opakuj tlak. U obou zkoušek zapiš, jestli se sedák kýval.
   - Vyměň přední dvojici za jednu nohu uprostřed. Zopakuj tlak na značky a zapiš výsledek.
 rows: [Podlaha a nohy, Můj tip, "Kýve se?"]
 variants: [1 · Rovina · 4, 2 · Hrbol · 4, 3 · Hrbol · 3]
-reason: Tři nohy se opřou i na hrbolu. Čtvrtá může zůstat ve vzduchu.
+reason: Tři nohy dosednou na podlahu vždycky, i s hrbolem pod jednou z nich. Se čtyřmi nohami jedna nedosáhne, a tak sedák přepadá z nohy na nohu. Proto stojí stativ na třech nohách.
 help: Pomozte nastříhat karton. Pokud se noha uvolní, pokus zastavte.
 challenges:
   - Ukaž nohu, která se zvedla.
-  - Najdi mezeru pod nohou.
-  - Vyplň mezeru kartonem. Zkus tlak.
+  - Zatlač na jednu a pak na druhou tečku. Zvedá se stejná noha?
+  - Podlož mezeru kartonem. Tipni si, jestli se sedák přestane kývat, a zkus to.
 how: 🛠️ Postav stoličku
 why: 💡 Pochop oporu
 test: 🧪 Vyzkoušej kývání
@@ -38,7 +38,7 @@ construction:
     ]
   - [
       "Vyznač místa pro prsty",
-      "Otoč stoličku na nohy. Od středu sedáku odměř 7 mm doleva a 7 mm dozadu. Udělej tečku. Druhou udělej 7 mm vpravo a 7 mm dopředu od středu. Zkontroluj všechny spoje.",
+      "Otoč stoličku na nohy. Od středu sedáku odměř 7 mm doleva a 7 mm dopředu. Udělej tečku. Druhou udělej 7 mm vpravo a 7 mm dozadu od středu. Zkontroluj všechny spoje.",
     ]
   - [
       "Přestav stoličku",

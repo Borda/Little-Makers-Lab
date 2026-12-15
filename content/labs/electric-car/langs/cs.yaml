@@ -1,34 +1,35 @@
 title: Elektrické auto
-question: 🔮 Odhadni – Za kolik sekund ujede autíčko 1 m?
+question: 🔮 Odhadni – Jak slabší baterie změní jízdu na 1 m?
 materials:
   - item: 🟨 Páska na dvě čáry
     alternative: omyvatelná křída
+  - item: 🔋 Nové a slabší baterie do auta
 tools:
   - item: 🛒 Půjčené autíčko ze sady
     alternative: ukázkový záznam
   - item: 📏 Metr, 🕒 stopky a ✏️ tužka
 steps:
   - 📏 Na suché rovné podlaze vyznač čáry 1 m od sebe. Za cílem nech volno.
-  - 🧑 Dej nos auta na start. Spusť stopky, jakmile ho dospělý zapne a pustí bez strčení.
-  - Zastav čas, když nos přejede cíl. Zkus stejnou jízdu ještě dvakrát.
-  - ✅ Zapiš časy. Bez sady odečti v ukázce startovní údaj od cílového.
+  - 🧑 Dej příď auta na start. Spusť stopky, jakmile ho dospělý zapne a pustí bez strčení.
+  - Zastav čas, když příď přejede cíl. Jízdu zopakuj. 🧑 Na třetí dá dospělý slabší baterie.
+  - ✅ Zapiš jen celé sekundy. Bez sady odečti v ukázce startovní údaj od cílového.
 rows: [Jízda, Tip (s), Čas (s)]
-variants: ["1", "2", "3"]
-reason: Na 1 m má kratší jízda vyšší průměrnou rychlost.
-help: Hotové auto do 3 V, bez zásuvky. Vodiče neměňte. Vypněte za cílem. Stop při vadě, zahřátí či vybočení.
+variants: [1 · nové, 2 · nové, 3 · slabší]
+reason: Slabší baterie žene do motorku menší proud. Motorek se točí pomaleji, a tak auto jede déle.
+help: Hotové auto do 3 V, bez zásuvky. Baterie měňte naráz. Vodiče neměňte. Stop při vadě či zahřátí.
 challenges:
-  - Ukaž, kdy spustíš a kdy zastavíš stopky.
-  - Předveď start a cíl. O kolik sekund se liší krajní časy?
-  - Vyděl 1 m časem v s. Porovnej všechny tři rychlosti.
+  - Ukaž baterii a vodiče, které vedou k motorku.
+  - O kolik sekund se liší obě jízdy s novými? A ta slabší?
+  - 🧑 Zkus dvě sady starých baterií. Tipni si, která vyhraje.
 how: 🛠️ Vyznač dráhu
-why: 💡 Pochop rychlost na metru
+why: 💡 Pochop sílu baterie
 test: 🧪 Změř tři jízdy
-improve: 🚀 Porovnej časy
+improve: 🚀 Porovnej baterie
 gap: Ukázkový záznam
 construction:
   - [
       "Prohlédni auto",
-      "🧑 S dospělým vyber hotové vypnuté auto do 3 V. Zkontrolujte kola. Vodiče nechte být. Při závadě nebo zahřátí auto nepoužívejte.",
+      "🧑 S dospělým vyber hotové vypnuté auto do 3 V s novými bateriemi. Zkontrolujte kola. Vodiče nechte být. Při závadě nebo zahřátí auto nepoužívejte.",
     ]
   - [
       "Vyznač start",
