@@ -10,6 +10,28 @@ The family selected topics, set the age bands, designed the shared teaching sequ
 - Review the result alongside relevant references. Check the wording, selection and order of examples, distinctive shapes, compositions, labels and graphics. Record the comparison and resolve close matches before publication. A redraw or translation alone does not establish independent creation.
 - Keep family-only references and private trial records out of the repository, public previews and downloads. Share findings without identifying children.
 
+## 🔬 Anchor every scientific claim
+
+Every scientific or factual claim a child reads needs a checked source. That covers the 💡 `reason`, a fact in `help`, a challenge that states a fact, and each reading `principle` and case. The sources keep an author or agent from writing a plausible cause from memory.
+
+- **Where.** In a lab, list the claims in the README section `## 🔬 Checked science`, one bullet per claim with a footnote marker. In a chapter, list them in `content/chapters/<slug>/references.md`, under one heading per lesson slug and one bullet per principle and case key. Printed pages stay unchanged.
+- **Footnote.** Each footnote names the source, its publisher, the URL, a quote of at most 25 words copied from the page and the ISO date fetched, in this order: `[^1]: Title, publisher. <https://example.org/page>. "Quote." Fetched 2026-12-15.`
+- **Fetch, read, match.** Open the page in the same session, find the sentence that supports the claim and copy it exactly. Never cite from memory, from a search snippet or from a URL you did not open. A source for one claim does not cover a different claim.
+- **If it fails.** When the page cannot be opened or does not support the claim, write `unable to verify` in the bullet, add no URL and change the card to what a source does support, or list the claim for the family. A simplified model line (a flat wedge for a cold front, ideal numbers) says in the bullet where it stops being true.
+- **Independent check.** A second agent reopens a sample of the footnotes and compares each quote with the page. A quote that is not on the page is an invented citation: replace the entry.
+
+### Allowed sources
+
+Use these kinds of source for science claims, in Czech or English:
+
+- Textbooks and course material from universities and open projects (OpenStax, LibreTexts, `.edu` pages).
+- National and international agencies and institutes (NASA, ESA, NOAA, National Weather Service, Met Office, ČHMÚ, USGS, NIST, WHO, NHS).
+- Museums and science centres (Exploratorium, Science Museum, Natural History Museum, Technické muzeum).
+- Standards and safety bodies (ISO, CPSC, national fire and rescue services).
+- A named encyclopaedia such as Britannica, only when no better source exists.
+
+Do not use blogs, video sites, forums, shops, generated summaries or an anonymous page. Wikipedia can lead to a source but is not one. Record a trade or craft source (for example a hose size) as a design choice, not as science.
+
 ## 📚 Publishing and reuse
 
 [Project credits](../README.md#-credits-and-licenses) cover the project’s own material to the extent the contributors can license it. A reference link does not grant permission to reuse a source. Identify exceptions alongside the affected material. Where rights remain unclear, seek permission, replace the element or hold it for review.

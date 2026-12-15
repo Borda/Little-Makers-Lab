@@ -42,7 +42,7 @@ Choose a few useful links. The map already lists every experiment. Reserve the o
 
 In [Vehicles and transport](../../content/chapters/vehicles/langs/en.yaml), the ordered `lessons` keys match editable, language-neutral artwork such as `drawings/energy.svg` in the chapter directory. Use a 1000 × 360 viewBox. Put Czech copy in `langs/cs.yaml` and English in `langs/en.yaml`. Keep lesson and case keys in the same order across translations.
 
-Each lesson has a `title`, a `principle` and three `cases`. Give each case a short heading and one or two sentences. Use a local lab slug as its key to make the entire example clickable. The teal arrow marks that link. Other examples stand on their own. Check each Czech pair and the last page at print size. Shorten text that overflows and preserve shared type sizes. Proof English pages when producing that edition.
+Each lesson has a `title`, a `principle` and three `cases`. State the cause in the principle and link each case back to it, as the [writing guide](../writing.md#-chapter-readings) shows. Give each case a short heading and one or two sentences. Use a local lab slug as its key to make the entire example clickable. The teal arrow marks that link. Other examples stand on their own. Check each Czech pair and the last page at print size. Shorten text that overflows and preserve shared type sizes. Proof English pages when producing that edition.
 
 ### Comparison card
 
@@ -62,7 +62,7 @@ Write in Czech first. Keep the same five phases in translation. Pair each symbol
 
 🔮 Predict → 🛠️ Build → 🧪 Test → 💡 Understand → 🚀 Improve
 
-The child leads the experiment. Give one observable action, then a way to check it. For an adult-only operation, tell the child what to mark, when to ask for help and what to check afterwards. Give younger children their own task, such as choosing a starting line or predicting a distance.
+The child leads the experiment. Give one observable action, then a way to check it. The [writing guide](../writing.md) sets the voice and shows how to explain causes. For an adult-only operation, tell the child what to mark, when to ask for help and what to check afterwards. Give younger children their own task, such as choosing a starting line or predicting a distance.
 
 > 📏 Polož knihy 15 cm od sebe. Co myslíš, kolik kostek most unese?
 >

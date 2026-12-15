@@ -8,7 +8,7 @@ Read `.private/MASTER.md` for context when available. Treat historical proposals
 - Write activities, worksheets and the book outline in Czech first. Treat `langs/cs.yaml` as the source and `langs/en.yaml` as the English translation. Keep activity identifiers stable across languages.
 - Keep `OUTLINE.md` as the English translation of `content/langs/outline.cs.md`. Preserve the numbered chapter symbols. Show actual distinct guide counts from each chapter manifest in both summary tables. Keep selection targets in the introductory prose.
 - List experiments in the same order in both outlines. Give each experiment one bullet with its **bold name** followed by one sentence describing what the child will try or observe.
-- Keep 20–30 distinct ideas per chapter. Select 20 guides per chapter, with 22 for Outdoor survival skills. Check neighbouring chapters before adding an idea. A change of size or material alone belongs in 🚀 Improve. Keep the outline totals, README and private appendix in sync. After the standalone proofs pass and the lab joins its chapter, place a plain ✓ before its bold name in both outlines, as in `- ✓ **Ruler seesaw** – …`. Keep pending ideas unmarked. This denotes implementation only.
+- Keep 20–30 distinct ideas per chapter. Select at least 20 guides per chapter, with at least 22 for Outdoor survival skills. Check neighbouring chapters before adding an idea. Growing the number of labs is welcome; avoid oversampling. Replace a lab only when another lab already shows the same phenomenon in the same way. Keep or add a close relative when it takes an opposite or creative approach to the phenomenon, or uses very different materials or tools, so a child who lacks one set of supplies can still try the idea. A change of size or a minor material swap alone belongs in 🚀 Improve. The aims behind every choice: teach children nature science, keep them busy and teach playfully, and collect inspiration. Keep the outline totals, README and private appendix in sync. After the standalone proofs pass and the lab joins its chapter, place a plain ✓ before its bold name in both outlines, as in `- ✓ **Ruler seesaw** – …`. Keep pending ideas unmarked. This denotes implementation only.
 - Keep coordination and working documents in `.private/`, and uploads and downloaded references in `.references/`. Keep both directories out of version control. Maintain ignore rules in `.gitignore` only.
 
 > Do not commit without an explicit user instruction.
@@ -56,6 +56,32 @@ Follow [Write a lab](docs/authoring.md) before drafting. Compare the matching pi
 
 - For parallel labs follow [parallel authoring](docs/authoring.md#parallel-authoring). Each worker edits only the assigned lab, runs only that lab’s builds and checks only owned paths. The parent owns shared files, the handoff, chapter and book assembly and repository-wide lint. Use a settled set of sources for each combined build.
 
+### Talk to the child and explain why
+
+Follow [the writing guide](docs/writing.md) for every lab text and chapter reading. It gives language-neutral rules, the evidence and a checklist. Worked examples sit in one file per language. Write the Czech source first and keep each translation at the same causes and register.
+
+- **Voice.**
+  - Speak to one child, in the informal form where the language has one, in the present tense with active verbs. Write one idea per sentence.
+  - Use the same word for the same part throughout a lab. Prefer concrete nouns the child can point to. Name an abstract word only after the child has seen what it names.
+  - Be warm and direct. Humour is welcome, baby talk is not. Never make the science false to save words.
+- **Explain a cause.** The 💡 `reason` and each reading `principle` state "X does Y, so Z." A name for the effect or a restatement of the result is not an explanation.
+  - Start from what the child saw in the test and close the loop on their prediction.
+  - End with one everyday place where the same cause acts.
+  - Keep decoration and side facts out of the explanation.
+  - Use at most one analogy, and say where it stops. If the model works differently from the real thing, say how.
+  - Let the test confront a common idea. Never call a child's idea wrong.
+- **Keep curiosity.** The 🔮 question starts from something familiar and asks about a result the child cannot know yet.
+  - Do not reveal the answer in the title, the opening picture or the question.
+  - Ask open questions, not yes or no. Treat a wrong guess as useful.
+  - Let the three 🚀 challenges reopen exploration: notice a change, compare a measurement, then change one thing and test a new guess.
+- **Steps.**
+  - Give one action per sentence and one operation per picture. End each step with something the child can see or check.
+  - Give waiting times with ⏳ and say when to stop.
+  - For ages 4–6, the pictures must carry every action while an adult reads the text aloud.
+- **Anchor the science.** Follow [anchor every scientific claim](docs/provenance.md#-anchor-every-scientific-claim). List each claim in a lab's README section `## 🔬 Checked science` or in the chapter's `references.md` with a footnote that names the source, a quote of at most 25 words and the date fetched. Fetch, read and match the page in the same session. Never cite from memory or from a search result. If you cannot verify a claim, write `unable to verify`, never invent a link, and change the card to what a source supports. Use only the allowed sources.
+- **Readings.** A reading goes from question to principle to three everyday cases. Link each case back to the principle in words. Make each case title match its text.
+- **Language notes.** Follow the file for your language in [writing examples](docs/writing-examples/): [Czech](docs/writing-examples/cs.md) covers perfective verbs and gender-neutral questions, and [English](docs/writing-examples/en.md) covers a faithful translation in British spelling. Add a file named by language code for a new edition.
+
 ### Design for a second demonstration
 
 - Apply [craftsmanship children can reproduce](docs/authoring.md#craftsmanship-children-can-reproduce) to working models. Choose a recognisable silhouette made with simple cuts, folds and joints. Show the finished build in the opening and the last assembly picture. Test recognition without the title, then match every part to a pictured action, supply and model check. Keep reusable mechanisms accessible.
@@ -92,7 +118,7 @@ Start at the smallest affected level. After a shared change, proof the matching 
 - Use GPT-6.2 Sol at medium effort for ordinary lab work. For demanding mechanisms, evidence checks or unresolved issues, increase effort or use GPT-6.3 Astra. Reserve GPT-6.1 Terra for very simple, bounded tasks such as checking an existing page for clipping. Use only these models for authoring. Reserve the low-effort exception above for blind diagnostics. Give each worker a concise brief and preserve the same quality checks.
 - Design for indoor or outdoor use. Name the test site, check local rules and weather, and specify when to stop. Require direct adult assistance for fire, strongly recommend adult help with water and require continuous close adult supervision at open water or pools. Repeat the relevant precautions in each standalone guide.
 - Consider [alternative builds and printable parts](docs/authoring.md#optional-builds-and-printable-parts) when a familiar toy or reused part makes the experiment easier to try or share. Check the fit and keep the basic route available without decoration.
-- Prefer reused supplies, including clean drink bottle parts and dry cardboard toilet roll cores for suitable craft structures. Plan CZK 50–200 in materials per experiment and up to CZK 500 per reusable tool. Keep specialist equipment optional or borrowed with a low-cost, accessible alternative. Keep budget exceptions rare and spread across chapters. Ask the family about uncertain supplies or tools before requiring them.
+- Prefer reused supplies, including clean drink bottle parts, dry cardboard toilet roll cores and clean empty egg cartons for suitable craft structures, and packaging that arrives in a parcel, such as a sturdy cardboard box or a piece of polystyrene filling. Keep polystyrene pieces large and whole. Never use loose beads, crumbs or flakes, which small children can swallow or breathe in, and tell the child to stay with an adult when cutting it. Plan CZK 50–200 in materials per experiment and up to CZK 500 per reusable tool. Keep specialist equipment optional or borrowed with a low-cost, accessible alternative. Keep budget exceptions rare and spread across chapters. Ask the family about uncertain supplies or tools before requiring them.
 - Keep each experiment in `content/labs/<slug>/`. Use the descriptive English directory name as the stable lab identifier in every language and chapter. Keep short codes and versions out of names, slugs and links. Follow the lab revision policy below.
 - Choose at least two descriptive English words separated by hyphens for each lab identifier, such as `paper-windsock`. Use at least two words in every localized lab title and outline entry. Check for collisions in the outlines, existing directories and outstanding assignments before reserving a name.
 - Refer to experiments by their localized titles in the book. Keep lab headings independent of chapter membership. Use readable names for files, illustrations and sample editions.

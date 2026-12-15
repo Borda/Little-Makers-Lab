@@ -22,7 +22,7 @@ Ask open questions in [Discussions](https://github.com/Borda/Little-Makers-Lab/d
 ## ✍️ Improve the source
 
 - **Translation.** Start with the Czech text in `langs/cs.yaml` and update `langs/en.yaml`. Keep the same keys, quantities, units, adult help and safety guidance. Point to the original wording if you only have a suggested edit.
-- **New activity.** Check [the outline](OUTLINE.md) and nearby chapters for overlap. Describe the question, what changes and what stays fixed. Follow [Write a lab](docs/authoring.md) before drafting the full guide.
+- **New activity.** Check [the outline](OUTLINE.md) and nearby chapters for overlap. More labs are welcome. A close relative is welcome when it takes an opposite or creative approach, or needs very different materials or tools, so a child without one set of supplies can still try the idea. Describe the question, what changes and what stays fixed. Follow [Write a lab](docs/authoring.md) before drafting the full guide and [the writing guide](docs/writing.md) for how to talk to the child and explain why.
 - **Code or documentation.** Describe the problem, keep the change focused and include a regression check for changed behaviour. Follow the [setup instructions](README.md#setup) and [project conventions](AGENTS.md).
 - **Pull request.** Link the report, explain the change and list what you checked. Run `make test` and `make lint`. For changed guides, include the [proof results](docs/authoring.md#-proof-and-hand-off) for both Czech editions. Keep generated files and personal trial records out of the change.
 
