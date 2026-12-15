@@ -1,0 +1,29 @@
+# Link checker settings shared by the pre-commit hook (adds --offline) and the CI job.
+# Check every Markdown and HTML file for broken local links and anchors and, in CI, for dead web links.
+no_progress = true
+cache = true
+max_retries = 2
+retry_wait_time = 5
+timeout = 60
+# Slow publishers time out when many requests hit one host at once.
+host_concurrency = 2
+# Several publishers (canada.ca, rei.com) close the HTTP/2 connection of lychee's default client name; curl's name passes.
+user_agent = "curl/8.7.1"
+# Some publishers answer a script with 403 or 429 while the page exists.
+# 405: a few servers refuse the HEAD request but serve the page.
+accept = ["200..=299", "403", "405", "429"]
+include_fragments = "anchor-only"
+# Generated and private folders are not part of the repository.
+exclude_path = ['(^|/)\.git/', '(^|/)\.venv/', '(^|/)build/', '(^|/)node_modules/', '(^|/)\.cache/', '(^|/)\.reports/', '(^|/)\.private/', '(^|/)\.references/', '(^|/)\.temp/', '(^|/)docs/theme/']
+# Pages that need a login or open a form are not link targets.
+exclude = [
+  '^https://github\.com/[^/]+/[^/]+/issues/new',
+  '^https?://(127\.0\.0\.1|localhost)(:|/|$)',
+  # A PDF page fragment is a viewer hint, not an HTML anchor, so the fragment check cannot find it.
+  '\.pdf#page=[0-9]+$',
+  # The Common Core site answers every script with 511 and the Florida extension site redirects in a loop; both pages were read by hand.
+  '^https://www\.thecorestandards\.org/',
+  '^https://ask\.ifas\.ufl\.edu/',
+  # Questacon resets every automated HTTP/2 connection, whatever the client name; its pages were read by hand.
+  '^https://www\.questacon\.edu\.au/',
+]

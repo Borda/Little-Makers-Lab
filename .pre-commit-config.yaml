@@ -5,6 +5,8 @@ ci:
   autofix_prs: true
   autoupdate_commit_msg: "[pre-commit.ci] pre-commit suggestions"
   autoupdate_schedule: quarterly
+  # pre-commit.ci has no lychee binary. The links CI job runs the full check.
+  skip: [lychee-system]
 
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
@@ -35,6 +37,9 @@ repos:
     rev: v2.4.3
     hooks:
       - id: codespell
+        # Valid words: boot tread, a trough of low pressure, the Ore Mountains.
+        # Footnote source lines quote publishers word for word, typos and site names included.
+        args: ["--ignore-words-list=ore,tread,trough", "--ignore-regex=^\\[\\^[0-9]+\\]:.*"]
         additional_dependencies: [tomli]
         exclude: /langs/(outline\.)?cs\.(yaml|md)$|/test\.csv$
 
@@ -60,9 +65,11 @@ repos:
     rev: 1.0.0
     hooks:
       - id: mdformat
-        args: ["--number", "--wrap=keep"]
-        # Preserve the line break between a GitHub alert marker and its message.
-        additional_dependencies: [mdformat-gfm, mdformat-ruff, mdformat_frontmatter]
+        args: ["--number", "--wrap=no"]
+        # mdformat-gfm-alerts keeps the line break between a GitHub alert marker and its message.
+        # mdformat-footnote keeps the `[^1]:` source lines of the checked-science sections.
+        additional_dependencies:
+          [mdformat-gfm, mdformat-gfm-alerts, mdformat-footnote, mdformat-ruff, mdformat_frontmatter]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.16.10
@@ -75,6 +82,17 @@ repos:
     rev: v2.30.1
     hooks:
       - id: pyproject-fmt
+
+  - repo: https://github.com/lycheeverse/lychee
+    rev: lychee-v0.24.2
+    hooks:
+      - id: lychee-system
+        name: lychee (local links)
+        # Offline: check only links to local files and anchors. The links CI job checks the web.
+        # Install lychee first: brew install lychee, or cargo install lychee.
+        args: ["--offline", "--no-progress", "--config", "lychee.toml", "."]
+        pass_filenames: false
+        files: \.(md|html)$|^lychee\.toml$
 
   - repo: https://github.com/abravalheri/validate-pyproject
     rev: "0.26"

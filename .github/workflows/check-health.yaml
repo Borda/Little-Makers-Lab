@@ -1,0 +1,79 @@
+name: Check health
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    # Weekly, because a page can disappear after the last change.
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHON_VERSION: "3.11"
+
+concurrency:
+  group: check-health-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: Lint
+    # The weekly run only looks for dead links, the sources did not change.
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      # The links job below checks every link; the local-only hook needs a lychee binary this job lacks.
+      SKIP: lychee-system
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        timeout-minutes: 5
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        timeout-minutes: 5
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - name: Install pre-commit
+        timeout-minutes: 5
+        run: |
+          make install INSTALL_PROFILE=lint
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - name: Cache pre-commit hook environments
+        timeout-minutes: 10
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
+        with:
+          path: ~/.cache/pre-commit
+          key: pre-commit-${{ runner.os }}-${{ env.PYTHON_VERSION }}-${{ hashFiles('.pre-commit-config.yaml') }}
+      - name: Run pre-commit on all tracked files
+        run: |
+          make lint
+          git diff --exit-code
+
+  links:
+    name: Check every link
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        with:
+          persist-credentials: false
+      - name: Restore the link cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
+        with:
+          path: .lycheecache
+          key: lychee-${{ github.run_id }}
+          restore-keys: lychee-
+      - name: Check local and web links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          # Config: lychee.toml. Local links, anchors and every web link in Markdown and HTML.
+          args: --config lychee.toml --no-progress --cache .
+          fail: true
+          jobSummary: true
+          token: ${{ secrets.GITHUB_TOKEN }}

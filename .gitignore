@@ -5,9 +5,11 @@
 
 # Local tools, scratch space and verification reports
 .idea/
+.plans/
 .temp/
 .reports/
 .cache/
+.lycheecache
 .venv/
 __pycache__/
 *.py[cod]

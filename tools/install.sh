@@ -52,6 +52,10 @@ if [ "$platform" = Darwin ]; then
     if { [ "$profile" = full ] || [ "$profile" = lint ]; } && ! command -v python3.11 >/dev/null; then
         run brew install python@3.11
     fi
+    # The pre-commit link hook runs this system binary.
+    if { [ "$profile" = full ] || [ "$profile" = lint ]; } && ! command -v lychee >/dev/null; then
+        run brew install lychee
+    fi
     if [ "$needs_tex" = yes ] && ! command -v xelatex >/dev/null && [ ! -x /Library/TeX/texbin/xelatex ]; then
         run brew install --cask basictex
     fi
