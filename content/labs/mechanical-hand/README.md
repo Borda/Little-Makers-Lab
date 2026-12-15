@@ -25,7 +25,7 @@ These are approach poses before squeezing. The thumb hinges opposite the fingers
 ## 📚 Sources and precautions
 
 - [InformedHealth, How do hands work?](https://www.ncbi.nlm.nih.gov/books/NBK279362/) describes opposing the thumb, muscle action and the paths of flexor and extensor tendons. A relaxed strip on the back assists reopening in this model. Human fingers use muscles and tendons for extension.
-- [Science Buddies, Make a Robot Hand Using Drinking Straws](https://www.sciencebuddies.org/science-fair-projects/project-ideas/Robotics_p001/robotics/drinking-straw-robot-hand) illustrates string-driven flexion. This design folds a single piece of card, uses separate short guides and routes each string through the palm to enable the thumb comparison.
+- [South Dakota State University Extension’s Robo Hand, p. 4](https://extension.sdstate.edu/sites/default/files/2021-09/S-0016-10.pdf) uses strings threaded through straw segments to move paper fingers. This design folds a single piece of card, uses separate short guides and routes each string through the palm to enable the thumb comparison.
 - [American Academy of Ophthalmology, Children’s Eye Injuries](https://www.aao.org/eye-health/symptoms/injuries-children) identifies risks from sharp tools and rubber bands. The adult alone pierces the card on a thick board and cuts relaxed bands. Keep faces away and stop for fraying, tearing or loose tape. Lower the palm and ease off tension slowly.
 - [Health Canada, Safety tips for specific toy types](https://www.canada.ca/en/health-canada/services/toy-safety/safety-advice-specific-toy-types.html) covers small parts and cords. Keep scraps, strings and the model away from toddlers. Use loose ends without loops around fingers.
 
@@ -39,6 +39,7 @@ These are approach poses before squeezing. The thumb hinges opposite the fingers
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Mechanical hand* and update the supporting notes.
 - **v1.1** — Change the materials to two straws and 100 cm cord, and add checked-science sources.
 - **v1.0** — Introduce *Mechanical hand* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

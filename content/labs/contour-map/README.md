@@ -1,6 +1,6 @@
 # 🗺️ Cardboard contour map
 
-Build a four-level hill, transfer each outline to a common map, then compare the three line pairs on opposite slopes. Use one sheet of corrugated cardboard so that the height difference is consistent. The [USGS map symbol guide](https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide) explains why closer contours indicate a steeper slope at the same elevation interval. The tabletop model represents continuous slopes with discrete steps.
+Build a four-level hill, transfer each outline to a common map, then compare the three line pairs on opposite slopes. Use one sheet of corrugated cardboard so that the height difference is consistent. The [Geosciences LibreTexts guide to contour lines](<https://geo.libretexts.org/Learning_Objects/Laboratory/Book%3A_Laboratory_Manual_For_Introductory_Geology_(Deline_Harris_and_Tefend)/03%3A_Topographic_Maps/3.4%3A_Contour_Lines>) explains why closer contours indicate a steeper slope at the same elevation interval. The tabletop model represents continuous slopes with discrete steps.
 
 Work on a flat indoor table. An adult cuts the cardboard, and the child takes over for stacking and tracing. Keep scissors at the work area. See the [Cal State LA preschool classroom manual](https://www.calstatela.edu/sites/default/files/classroom_manual.pdf#page=57) for craft-tool supervision guidance.
 
@@ -19,6 +19,7 @@ Estimated consumables cost is CZK 0–20 using packaging cardboard and graph pap
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Cardboard contour map* and update the supporting notes.
 - **v1.1** — Add checked-science sources and rewrite the hill-building steps around numbered layers.
 - **v1.0** — Introduce *Cardboard contour map* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

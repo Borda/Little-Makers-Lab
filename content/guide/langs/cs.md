@@ -43,7 +43,7 @@ Pomůcky si můžeš vyrobit doma a vyzkoušet je na zahradě, v lese nebo u ře
 - <img src="../actions/adult.svg" width="28" alt="🧑"> **U řeky, rybníka nebo bazénu** musí být dospělý pořád přímo u tebe a sledovat tě. Zůstaň na suchém, pevném místě dál od okraje. Do vody nic nepouštěj a pro nic do ní nechoď.
 - 🔥 **U ohně vždy s dospělým.** Jen dospělý smí oheň zapálit, hlídat a uhasit. Ty z bezpečného místa pozoruj a kresli. Když podmínky nevyhovují, vyber si pokus bez ohně.
 
-**Pro dospělé.** Před cestou ověřte pravidla místa, potřebná povolení, počasí a aktuální zákazy. Za větru, sucha nebo při pochybnostech o povolení oheň vynechte. Při změně podmínek pokus ukončete. Řiďte se doporučeními HZS ČR pro [oheň](https://hzscr.gov.cz/liberecky-kraj/jak-bezpecne-rozdelavat-ohen-v-prirode) a [pobyt u vody](https://hzscr.gov.cz/moravskoslezsky-kraj/bezpecne-u-vody) a [zásadami AOPK ČR pro pohyb v přírodě](https://zezivotahmyzu.nature.cz/web/chko-brdy/jak-se-chovat-v-prirode).
+**Pro dospělé.** Před cestou ověřte pravidla místa, potřebná povolení, počasí a aktuální zákazy. Za větru, sucha nebo při pochybnostech o povolení oheň vynechte. Při změně podmínek pokus ukončete. Řiďte se doporučeními HZS Jihomoravského kraje pro [rozdělávání ohně](https://www.krizport.cz/rady/chytre-blondynky-radi/predchazeni-pozarum) a [koupání v přírodě](https://www.krizport.cz/rady/chytre-blondynky-radi/preziti-v-prirode). Dodržujte také [zásady AOPK ČR pro pohyb v přírodě](https://zezivotahmyzu.nature.cz/web/chko-brdy/jak-se-chovat-v-prirode).
 
 ## 👶 Vyber si výzvu
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="cap">
+      <circle r="26" fill="#96B1BD"/>
+      <circle r="17" fill="#C9D9E2"/>
+      <path d="M0 -26v9M0 17v9M-26 0h9M17 0h9M-18 -18l6 6M12 12l6 6M18 -18l-6 6M-12 12l-6 6" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="150" cy="160" r="40" fill="#F0B769"/>
+    <circle cx="420" cy="160" r="80" fill="#F0B769"/>
+    <circle cx="770" cy="160" r="120" fill="#F0B769"/>
+    <path d="M128 136A30 30 0 0 1 150 128M380 114A60 60 0 0 1 420 100M712 92A90 90 0 0 1 770 70" stroke="#FFF0C8" stroke-width="6"/>
+    <use xlink:href="#cap" x="150" y="160"/>
+    <use xlink:href="#cap" x="420" y="160"/>
+    <use xlink:href="#cap" x="770" y="160"/>
+    <path d="M178 160h12M448 160h52M798 160h92" stroke="#1C62A4" stroke-dasharray="2 12"/>
+    <circle cx="150" cy="120" r="15" fill="#F2C29B"/>
+    <circle cx="420" cy="80" r="15" fill="#F2C29B"/>
+    <circle cx="770" cy="40" r="15" fill="#F2C29B"/>
+    <path d="M168 120H300M282 106l18 14 -18 14" stroke="#FFFFFF" stroke-width="16"/>
+    <path d="M168 120H300M282 106l18 14 -18 14" stroke="#066E69" stroke-width="9"/>
+    <path d="M438 80H500M482 66l18 14 -18 14" stroke="#FFFFFF" stroke-width="16"/>
+    <path d="M438 80H500M482 66l18 14 -18 14" stroke="#066E69" stroke-width="9"/>
+    <path d="M788 40H830M812 26l18 14 -18 14" stroke="#FFFFFF" stroke-width="16"/>
+    <path d="M788 40H830M812 26l18 14 -18 14" stroke="#066E69" stroke-width="9"/>
+    <path d="M110 305H190M110 293v24M190 293v24" stroke="#1C62A4"/>
+    <path d="M340 305H500M340 293v24M500 293v24" stroke="#1C62A4"/>
+    <path d="M650 305H890M650 293v24M890 293v24" stroke="#1C62A4"/>
+  </g>
+  <g fill="#153449" font-size="40">
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="150" y="350">4 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="420" y="350">8 cm</text>
+    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="770" y="350">12 cm</text>
+  </g>
+</svg>

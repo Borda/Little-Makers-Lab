@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <rect width="489" height="360" rx="28" fill="#E3F0FF"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#FFF1D8"/>
+  <g stroke="#153449" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Boat seen from the side, bow on the right, paddle wheel at the stern. -->
+    <g>
+      <path d="M110 200L186 206" stroke="#9A5A38" stroke-width="7"/>
+      <path d="M180 180H440L466 162L448 258H192Z" fill="#F7F2E6"/>
+      <path d="M186 214H452" stroke="#1C62A4" stroke-width="8"/>
+      <rect x="100" y="134" width="20" height="54" rx="3" fill="#FFC971"/>
+      <rect x="100" y="212" width="20" height="54" rx="3" fill="#FFC971"/>
+      <rect x="44" y="190" width="54" height="20" rx="3" fill="#FFC971"/>
+      <rect x="122" y="190" width="54" height="20" rx="3" fill="#FFC971"/>
+      <circle cx="110" cy="200" r="11" fill="#9A5A38"/>
+      <path d="M0 230H489V332Q489 360 461 360H28Q0 360 0 332Z" fill="#7FC4E6" fill-opacity="0.6" stroke="none"/>
+      <path d="M0 230Q30 220 60 230T120 230T180 230T240 230T300 230T360 230T420 230T489 230" stroke="#1C62A4" stroke-width="5"/>
+      <path d="M59 149A72 72 0 0 1 161 149M138 146L161 149L158 126" stroke="#153449" stroke-width="7"/>
+      <path d="M92 262H30M46 248L30 262L46 276M86 292H44M58 280L44 292L58 304" stroke="#1C62A4" stroke-width="9"/>
+      <path d="M124 300H200M184 286L200 300L184 314" stroke="#BC3B25" stroke-width="9"/>
+      <path d="M262 112H402M382 92L402 112L382 132" stroke="#066E69" stroke-width="13"/>
+    </g>
+    <!-- Scooter seen from the side, rider facing right. -->
+    <g>
+      <path d="M511 308H1000V332Q1000 360 972 360H539Q511 360 511 332Z" fill="#D9CDBB" stroke="none"/>
+      <path d="M511 308H1000" stroke="#80512F" stroke-width="5"/>
+      <path d="M885 272L866 100M842 100H896" stroke-width="9"/>
+      <rect x="700" y="262" width="205" height="12" rx="5" fill="#53CFC1"/>
+      <circle cx="720" cy="288" r="20" fill="#466479"/>
+      <circle cx="890" cy="288" r="20" fill="#466479"/>
+      <path d="M760 120L792 254" stroke="#3D6E9E" stroke-width="24"/>
+      <path d="M760 120L604 282" stroke="#3D6E9E" stroke-width="24"/>
+      <path d="M772 246H824Q834 246 834 256V262H772Z" fill="#F27C56"/>
+      <path d="M572 288H620Q632 288 632 300V308H572Z" fill="#F27C56"/>
+      <rect x="735" y="62" width="54" height="66" rx="14" fill="#FAC151"/>
+      <path d="M782 80L862 102" stroke="#FAC151" stroke-width="14"/>
+      <circle cx="764" cy="36" r="24" fill="#FFE3C4"/>
+      <path d="M620 336H540M556 322L540 336L556 350" stroke="#1C62A4" stroke-width="9"/>
+      <path d="M640 296H692M676 282L692 296L676 310" stroke="#BC3B25" stroke-width="9"/>
+      <path d="M830 46H960M940 26L960 46L940 66" stroke="#066E69" stroke-width="13"/>
+    </g>
+  </g>
+</svg>

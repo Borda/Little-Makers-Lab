@@ -21,7 +21,7 @@ The middle support measured 5 × 10 × 4 cm. Its top touches the underside of th
 
 ## 💡 Inspiration
 
-[Science Buddies’ paper bridge](https://www.sciencebuddies.org/teacher-resources/lesson-plans/paper-bridge-design) inspired the load test.
+[The Franklin Institute’s Building Bridges activity](https://fi.edu/en/science-and-education/science-recipes/building-bridges) also tests a paper bridge between two supports with weights such as coins.
 
 The extension borrows the idea of measuring how far a structure deflects under a load. The bridge's block serves as the measuring point. [Deformation under load](https://engineeringstatics.org/Chapter_08-internal-forces.html)
 
@@ -35,6 +35,7 @@ The extension borrows the idea of measuring how far a structure deflects under a
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *One-sheet bridge* and update the supporting notes.
 - **v1.1** — Add checked-science sources, reword the folded-edge steps and clarify the adult measuring.
 - **v1.0** — Introduce *A one-sheet bridge* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

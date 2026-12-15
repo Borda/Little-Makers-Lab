@@ -8,7 +8,7 @@ Tape a shallow 4 × 3 cm paper box to the trailer as a 1 cm high cargo bed. Use 
 
 Does a small offset of the trailer grow as the car backs straight? Test with the bed empty. Keep the towing car aligned, move the split pin the same 5 cm each time and use the same axle dot to judge movement. Compare aligned, 1 cm left and 1 cm right starts. Put the paper line so there is space on both sides. Look from above. Predict and record whether the offset grows, shrinks or stays the same. Stop if the parts touch, the wheels bind or the tape comes loose.
 
-The [University of Utah study on low-speed trailer operation](https://www.mdpi.com/2218-6581/11/6/133) describes how the relative angle can increase during backing. This toy fixes the hitch path and uses three starting positions with a small offset. [Science Buddies’ cap wheels](https://www.sciencebuddies.org/stem-activities/wind-powered-car) support the use of bottle caps on a skewer inside a straw. A shared axle may scrub during turns. Surface grip and looseness in the cardboard joint affect a real trial.
+[Garg’s study of truck and trailer motion](https://publikationen.bibliothek.kit.edu/1000180649/158745322) explains why a small change in hitch angle can grow during reversing. This toy fixes the hitch path and uses three starting positions with a small offset. [University of Wisconsin–Madison Extension](https://washington.extension.wisc.edu/washington-county-4-h-stem-at-home/) uses bottle caps as wheels and wooden skewers as axles. In this model the axle turns inside a straw. A shared axle may scrub during turns. Surface grip and looseness in the cardboard joint affect a real trial.
 
 ## 🧰 Site and budget
 
@@ -20,15 +20,16 @@ The model checks a 6 cm skewer through a 4 cm straw, a vertical pivot with a 0.0
 
 ## 🔬 Checked science
 
-- When a trailer is backed, the angle at the hitch can keep growing instead of settling, which is the jackknife state.[^1] The source is a low-speed kinematic study of a vehicle and trailer; the card shows the same growth only for a small offset on a toy, and slip and looseness in the cardboard joint change what a real trial shows.
+- When a trailer reverses, a small change from an unstable hitch angle can grow until the trailer jackknifes.[^1] The study models a truck and trailer. This toy shows the initial change in angle. Slip and play in the cardboard joint affect the trial.
 - Small parts such as caps, a pin and skewer pieces are a choking risk for young children, so they stay out of their reach.[^2] The source covers small objects in general; the sharp skewer end is a separate adult-cut safety rule of the card (unable to verify in a source here).
 
 ## 📝 Changelog
 
+- **v2.0** — Replace inaccessible sources for *Reversing with a trailer* and update the supporting notes.
 - **v2.0** — Add a measured distance-from-line column for the dot's swing.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Reversing with a trailer* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: The Effect of Sideslip on Jackknife Limits during Low Speed Trailer Operation, University of Utah (Robotics, MDPI). <https://www.mdpi.com/2218-6581/11/6/133>. "In this state, hitch angle magnitude will keep increasing if the system continues to back, regardless of steering angles." Fetched 2026-12-15.
+[^1]: Mohit Kumar Garg, Optimal Trajectory Planning and Control for Automated Truck and Trailer Systems, Karlsruhe Institute of Technology. <https://publikationen.bibliothek.kit.edu/1000180649/158745322>. "any small perturbation in the hitch angle will result in jackknifing" Fetched 2026-12-15.
 
 [^2]: Choking Prevention for Babies and Children, American Academy of Pediatrics (HealthyChildren.org). <https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx>. "Young children can choke easily on food or small objects that they can reach." Fetched 2026-12-15.

@@ -1,6 +1,6 @@
 # ⚖️ Coat hanger scales
 
-A scale built from a symmetrical coat hanger compares an eraser with matching short coloured pencils. The ruler seesaw changes the distance of a block from its pivot. Here the two suspension points stay fixed at equal distances and the child changes the number of pencils. Record either an exact balance or the adjacent counts that bracket the change of tilt. Repeat the same measurement three times to see how consistent it is. [Questacon's coat hanger scales](https://www.questacon.edu.au/learn-and-play/activities/coat-hanger-scales)
+A scale built from a symmetrical coat hanger compares an eraser with matching short coloured pencils. The ruler seesaw changes the distance of a block from its pivot. Here the two suspension points stay fixed at equal distances and the child changes the number of pencils. Record either an exact balance or the adjacent counts that bracket the change of tilt. Repeat the same measurement three times to see how consistent it is. Compare [the balancing seesaw in OpenStax, Figure 9.8](https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium).
 
 ## 🧰 Setup
 
@@ -14,14 +14,13 @@ The model measured 34 cm between notches and floor clearances of 12.97 cm at lev
 
 ## 🔬 Checked science
 
-- On an equal-arm balance the object goes in one pan and known weights in the other until the bar is level.[^1] The source describes an ancient Egyptian balance. It does not mention markets, so the card now says “old scales”.
-- With equal arms, the hanger is level only when the turning effects of both cups cancel, which means equal weights.[^2]
+- On a seesaw, the lighter child can balance the heavier one by sitting farther from the pivot.[^1] On our hanger the distances stay equal, so we add matching pencils to change the weight instead.
+- With equal arms, the hanger is level only when the turning effects of both cups cancel, which means equal weights.[^1]
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Coat hanger scales* and update the supporting notes.
 - **v1.1** — Reword the prediction question, add checked-science sources and a tape-levelling adjustment step.
 - **v1.0** — Introduce *Coat hanger scales* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Ancient Egyptian equal-arm balance, Science Museum Group Collection. <https://collection.sciencemuseumgroup.org.uk/objects/co57307/ancient-egyptian-equal-arm-balance>. "In use objects to be weighed are placed in one pan while weights of known mass are placed in the other pan" Fetched 2026-12-15.
-
-[^2]: 9.2 The Second Condition for Equilibrium, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium>. "Now, the second condition necessary to achieve equilibrium is that the net external torque on a system must be zero." Fetched 2026-12-15.
+[^1]: The Second Condition for Equilibrium, Figure 9.8, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium>. "The lighter child sits farther from the pivot to create a torque equal in magnitude to that of the heavier child." Fetched 2026-12-15.

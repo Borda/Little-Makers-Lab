@@ -13,8 +13,8 @@ The [scene](scripts/sand_separation.py) models a lined funnel with retained sand
 ## 📚 Sources
 
 - [Royal Society of Chemistry, Separating sand and salt by filtering and evaporation](https://edu.rsc.org/experiments/separating-sand-and-salt-by-filtering-and-evaporation/386.article) explains how filtration and evaporation separate the two materials. This card uses small samples, a coffee filter and unheated drying, with plain water and salt solution controls.
-- [American Chemical Society, Dissolving and Back Again](https://www.acs.org/education/resources/k-8/inquiryinaction/fifth-grade/chapter-1-investigating-matter-at-the-particle-level/lesson-1-3--dissolving-and-back-again.html) shows how dissolved salt remains after water evaporates overnight.
-- [American Chemical Society, Science Safety Tips](https://www.acs.org/education/celebrating-chemistry-editions/2023-ncw/science-safety-tips.html) supports adult supervision, goggles, avoiding tasting and prompt cleanup. See the [family water guidance](../../guide/langs/en.md).
+- [Indiana University’s Growing Crystals activity](https://igws.indiana.edu/outreach/lesson_plans/growing.html) describes how to grow salt crystals in a shallow dish. The drops in this activity may dry sooner. Check the next day and wait longer if needed.
+- [Carnegie Mellon University’s laboratory safety rules](https://www.cmu.edu/gelfand/k12-educational-resources/super-sleuths/laboratory-safety.html) require eye protection, prohibit eating and drinking and call for immediate spill cleanup. Do not taste the samples. Follow the [family water guidance](../../guide/langs/en.md) for adult supervision.
 
 ## 🔬 Checked science
 
@@ -25,7 +25,10 @@ The [scene](scripts/sand_separation.py) models a lined funnel with retained sand
 
 ## 📝 Changelog
 
+- **v1.1** — Cite Indiana University for salt crystallisation and Carnegie Mellon for laboratory safety.
+
 - **v1.1** — Add goggles to the steps, reword the prediction and reason, and add checked-science sources.
+
 - **v1.0** — Introduce *Separating sand and salt* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Separating sand and salt by filtering and evaporation, Royal Society of Chemistry (RSC Education). <https://edu.rsc.org/experiments/separating-sand-and-salt-by-filtering-and-evaporation/386.article>. "Task students to separate an insoluble material from a soluble one in this experiment using sand and salt" Fetched 2026-12-15.

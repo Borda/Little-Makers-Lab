@@ -20,7 +20,7 @@ Follow the [CPSC Art and Craft Safety Guide, section I](https://www.cpsc.gov/s3f
 
 ## 💡 Why shades vary
 
-The [Institute of Physics](https://spark.iop.org/mixing-light-mixing-paint) explains which parts of the light yellow and blue paints absorb and reflect. The [Colour Literacy Project](https://colourliteracy.org/comparative-mixing-explained) compares mixtures of different pigments. The drop sequence adapts this idea to a household comparison. Accept any observed shades, including two patches that look alike.
+The [Science Learning Hub](https://www.sciencelearn.org.nz/resources/47-colours-of-light) explains how paint absorbs some colours and reflects others. The [Colour Literacy Project](https://colourliteracy.org/comparative-mixing-explained) compares mixtures of different pigments. The drop sequence adapts this idea to a household comparison. Accept any observed shades, including two patches that look alike.
 
 ## 🔬 Checked science
 
@@ -32,8 +32,12 @@ The [Institute of Physics](https://spark.iop.org/mixing-light-mixing-paint) expl
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Paint colour chart* and update the supporting notes.
+
 - **v1.1** — Add a checked-science section with safety sources and clarify the 10-minute drying wait.
+
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
+
 - **v1.0** — Introduce *Paint colour chart* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Colours of light, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/47-colours-of-light>. "Objects appear different colours because they absorb some colours (wavelengths) and reflected or transmit other colours." Fetched 2026-12-15.

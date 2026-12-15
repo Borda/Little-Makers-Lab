@@ -22,7 +22,7 @@ The posed geometry establishes fit. A hands-on trial is needed to evaluate which
 
 ## 🔎 Sources
 
-- The Kansas Children’s Discovery Center illustrates the use of tape, cardboard, straws and string in a simple moving hand. This activity adapts the method to one finger and puts the comparison on the endpoint. [Robotic Hand: Discovery at Home](https://kansasdiscovery.org/robotic-hand-discovery-at-home/)
+- [The University of Illinois robotic gripper](https://wyse.grainger.illinois.edu/partnerships-resources/stem-activity-library/bioengineering/robot-gripper) uses cardstock, tape, straws and string. This activity uses one finger and compares the positions of its tip.
 - The British Society for Surgery of the Hand describes how finger tendons connect muscle to bone, pass through tunnels and bend the fingers. [Flexor tendons](https://www.bssh.ac.uk/patients/conditions/26/flexor_tendon_injury)
 
 ## 🔬 Checked science
@@ -33,6 +33,7 @@ The posed geometry establishes fit. A hands-on trial is needed to evaluate which
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Finger with a string tendon* and update the supporting notes.
 - **v1.1** — Add checked-science sources, name the joints in the steps and raise difficulty to medium.
 - **v1.0** — Introduce *Finger with a string tendon* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

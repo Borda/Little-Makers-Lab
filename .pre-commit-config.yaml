@@ -39,7 +39,10 @@ repos:
       - id: codespell
         # Valid words: boot tread, a trough of low pressure, the Ore Mountains.
         # Footnote source lines quote publishers word for word, typos and site names included.
-        args: ["--ignore-words-list=ore,tread,trough", "--ignore-regex=^\\[\\^[0-9]+\\]:.*"]
+        # The Czech fire service uses “rady” (advice) in its URL.
+        args:
+          - --ignore-words-list=ore,tread,trough
+          - '--ignore-regex=^\[\^[0-9]+\]:.*|https://www\.krizport\.cz/rady/chytre-blondynky-radi/'
         additional_dependencies: [tomli]
         exclude: /langs/(outline\.)?cs\.(yaml|md)$|/test\.csv$
 

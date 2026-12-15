@@ -17,10 +17,11 @@ Follow the first coloured trail from a melting cube. Compare cold tap, room-temp
 
 - Warmer liquid is less dense and rises, which drives heat transfer in oceans and homes.[^1] The cooler, denser meltwater sinks beneath the warmer water around it.
 - Water cooled at the surface of a pond is denser than the water below, so it sinks.[^2] This is the example the card now uses.
-- Colder is heavier only down to about 4 °C: water is densest near 4 °C, and water at 0 °C is slightly lighter than 4 °C water.[^3] Simplified: the card treats colder as always heavier, but between 0 and 4 °C that reverses, so trails in the cold-tap cup may be slow or weak. The quote was read through WebFetch only, because the page blocks scripted download.
+- Colder is heavier only down to about 4 °C: water is densest near 4 °C, and water at 0 °C is slightly lighter than 4 °C water.[^3] Simplified: the card treats colder as always heavier, but between 0 and 4 °C that reverses, so trails in the cold-tap cup may be slow or weak.
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Currents in coloured water* and update the supporting notes.
 - **v1.2** — Reword the cube and water steps and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Currents in coloured water* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -29,4 +30,4 @@ Follow the first coloured trail from a melting cube. Compare cold tap, room-temp
 
 [^2]: 13.2 Thermal Expansion of Solids and Liquids, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids>. "it is denser than the remaining water and thus will sink to the bottom" Fetched 2026-12-15.
 
-[^3]: Water Density, US Geological Survey. <https://www.usgs.gov/special-topics/water-science-school/science/water-density>. "Since water at about 39°F (4°C) is denser than water at 32°F (0°C)" Fetched 2026-12-15.
+[^3]: Thermal Expansion and Density, Module 2: Climatology of Water, Penn State. <https://courses.ems.psu.edu/earth111/book/export/html/6>. "As the temperature increases or decreases from 4˚ C, the density of water decreases." Fetched 2026-12-15.

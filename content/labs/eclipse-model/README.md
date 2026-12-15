@@ -4,8 +4,7 @@ Slide the clay Moon sideways while the torch and Earth stay fixed. Predict where
 
 ## 🔎 Sources and safety
 
-- NASA explains how the Moon blocks sunlight locally and why its shadow traces a path across Earth. This tabletop setup isolates side-to-side motion and holds Earth still. Sizes, distances and the torch beam are illustrative. [Why Do Eclipses Happen?](https://science.nasa.gov/eclipses/geometry/)
-- NASA JPL models what happens as Earth, Moon and Sun line up. This card uses a ball as a nearby screen and observes the moving shadow on it. [Model a Solar Eclipse](https://www.jpl.nasa.gov/edu/resources/lesson-plan/model-a-solar-eclipse/)
+- NASA explains how the Moon blocks sunlight locally and why its shadow traces a path across Earth. This tabletop setup isolates side-to-side motion and holds the ball representing Earth still so the child can follow the shadow across it. Sizes, distances and the torch beam are illustrative. [Why Do Eclipses Happen?](https://science.nasa.gov/eclipses/geometry/)
 - Work indoors at a clear, stable table in enough ambient light to see and move safely. An adult checks the torch’s battery cover, secures it on the books and aims the lowest setting across the table and away from faces. Switch off if anyone is dazzled or if the stand slips. The activity uses a torch throughout. Never look at the Sun. [NASA eclipse viewing safety](https://science.nasa.gov/eclipses/safety/)
 
 ## 🧰 Supplies and trial
@@ -27,6 +26,7 @@ The ray check establishes geometric alignment. Torch beam shape, clay stability,
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Eclipse model* and update the supporting notes.
 - **v1.1** — Add checked-science sources and a safety note, and reword the reason about the Moon's shadow.
 - **v1.0** — Introduce *Eclipse model* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

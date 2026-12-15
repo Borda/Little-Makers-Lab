@@ -4,72 +4,114 @@ invitation: Balíš dárek do papíru. Jak zjistíš, kolik ho stačí a kde ho 
 lessons:
   scale:
     title: Vejde se stůl pod okno?
-    principle: Na plánku pokoje znamená každý centimetr 50 cm ve skutečnosti. Když ve stejném měřítku zmenšíš i stůl, můžeš si vyzkoušet, kam se vejde.
+    principle: Na plánku pokoje znamená každý centimetr 50 cm ve skutečnosti. Každou délku vydělíš stejným číslem, a tak tvary i mezery zachovají své poměry. Co se vejde na plánek, vejde se na podlahu pokoje. Proto si lidé zkoušejí nábytek nejdřív na papíře. Výšku stolu pod parapetem ale porovnej zvlášť.
     cases:
       room-plan:
         - Papírový stůl
         - Skutečná deska měří 120 × 60 cm. Obě délky vydělíš padesáti. Na plánku bude mít deska 2,4 × 1,2 cm.
       string-compass:
         - Kulaté jezírko
-        - Na zahradě napneš provázek od středu jezírka až k okraji. Jak dlouhý provázek budeš potřebovat na plánku v poloviční velikosti?
+        - Jezírko obkreslíš provázkem napnutým od kolíku uprostřed. Na plánku, kde 1 cm znamená 50 cm, stačí provázek 6 cm. Jak dlouhý je provázek na zahradě?
       measuring-pi:
         - Kola vláčku
-        - Když kolo zmenšíš desetkrát, zmenší se desetkrát i jeho obvod. Kolikrát se kolem něj vejde průměr?
+        - Kolo hračky je zmenšené skutečné kolo. Když kolo zmenšíš desetkrát, zkrátí se desetkrát průměr i obvod. Kolikrát se kolem malého kola vejde jeho průměr?
     sketch: Nakresli na plánku místo pro židli.
   area:
     title: Stejný plot, jinak velká zahrada?
-    principle: Matěj posunul rohy plotu. Obvod zahrady je pořád 16 dílků. Změnil se počet čtverečků uvnitř? Právě ten ti prozradí obsah zahrady.
+    principle: Matěj posunul rohy plotu, ale plot má pořád 16 dílků. Obsah zahrady zjistíš, když spočítáš čtverečky uvnitř. V úzké zahradě vedou dlouhé strany plotu těsně vedle sebe a mezi nimi zbude jen pruh. Z plotu dlouhého 16 dílků obejme nejvíc čtverečků čtvercová zahrada 4 × 4.
     cases:
-      bed:
-        - Dlouhý záhon
-        - Do dvou řad po šesti se vejde 12 sazenic. Na každý čtvereček záhonu připadá jedna.
+      palm-area:
+        - Otisk dlaně
+        - Obrys ruky nemá rovné strany. Celá políčka uvnitř spočítáš snadno. Dvě půlky u kraje dají dohromady jedno celé. Kolik políček zakryje tvoje dlaň?
       constant-perimeter:
         - Výběh pro králíka
-        - Výběh o třech řadách po pěti má 15 čtverečků. Stejně dlouhý plot tu ohraničí o tři čtverečky víc.
+        - Výběh o třech řadách po pěti má 15 čtverečků. To jsou o tři čtverečky víc než ve výběhu ze dvou řad po šesti, i když mají oba stejně dlouhý plot.
       tangram-cat:
         - Kočka ze čtverce
         - Přeskládej všech sedm dílků na kočku bez mezer a překrytí. Změní se obsah? A co obvod?
     sketch: Nakresli čtverec s obvodem 16 dílků.
   patterns:
     title: Která dlaždice chybí?
-    principle: Na chodbě se střídá jedna oranžová dlaždice se dvěma tyrkysovými. Najdi nejkratší skupinku, která se opakuje. Podle ní doplníš i zakryté místo.
+    principle: Na chodbě se střídá jedna oranžová dlaždice se dvěma tyrkysovými. Dlaždič pokládá pořád dokola stejnou trojici. Když ji najdeš, víš, která dlaždice leží i pod rohožkou.
     cases:
       tile-pattern:
         - Na podlaze
-        - Rozděl řadu po třech. Která barva je v každé trojici první? Která barva patří na desáté místo?
+        - Rozděl řadu od začátku po třech. Která barva je v každé trojici první? Která barva patří na desáté místo?
       beads:
         - Korálky na niti
         - Navlékej vždy dvě kuličky a kostku. I se zavřenýma očima můžeš podle tvaru poznat, kde je chyba.
-      border:
-        - Lem ubrusu
-        - Na kraj ubrusu se vejde dvanáct obrázků. Kolikrát se tam vejde skupinka tří, aby žádný obrázek nechyběl?
+      week:
+        - Dny v týdnu
+        - Po neděli přijde zase pondělí. Týden je skupina sedmi dnů, která se pořád opakuje. Dnes je pondělí. Který den bude za deset dní?
     sketch: Nakresli vlastní vzor a zakryj jeden dílek.
   right-angles:
     title: Jak poznáš, že roh není nakřivo?
-    principle: Sázíš záhon do tvaru obdélníku. Jak uděláš přesný roh bez úhelníku? Napni provázek do trojúhelníku se stranami dlouhými 3, 4 a 5 stejných dílů. Dvě kratší strany svírají pravý úhel.
+    principle: Sázíš záhon do tvaru obdélníku. Jak uděláš přesný roh bez úhelníku? Napni provázek do trojúhelníku se stranami 3, 4 a 5 stejných dílů. Kdyby byl roh ostřejší, konce kratších stran by k sobě měly blíž než 5 dílů. Kdyby byl tupější, měly by to dál. Pět dílů proto sedí jen na pravý úhel.
     cases:
-      notebook:
-        - Roh sešitu
-        - Přilož roh sešitu k rohu stolu. Když obě hrany lícují a roh sešitu je pravoúhlý, je pravoúhlý i roh stolu.
+      paper-corner:
+        - Úhelník ze sešitu
+        - Přelož list ze sešitu napůl. Přehyb přelož ještě jednou tak, aby jeho dvě části ležely na sobě. Rovná čára je půl otočky a ty jsi ji rozpůlil. Vznikl pravý úhel, tedy čtvrt otočky.
       string-triangle:
         - Záhon u plotu
         - Podél plotu odměř čtyři díly, od rohu do zahrady tři. Kam posuneš poslední kolík, aby mezi konci bylo pět dílů?
-      tiles:
-        - Dlažba v kuchyni
-        - V jednom místě se potkají rohy čtyř čtvercových dlaždic. Čtyři pravé úhly dohromady dají celou otočku.
+      gapless-mosaic:
+        - Mozaika bez mezer
+        - Čtverce se dotýkají celými hranami. V jednom bodě se potkají rohy čtyř čtverců a čtyři pravé úhly dají celou otočku, a tak nezbude mezera. Co zůstane mezi mincemi?
     sketch: Nakresli do zahrady dva záhony s pravými úhly.
+  symmetry:
+    title: Kde má vločka zrcadlo?
+    principle: Přelož papír. 🧑 Popros dospělého, ať vystřihne zářez. Nůžky projdou oběma vrstvami najednou, a tak obě strany přehybu dostanou stejný tvar. Po rozložení je jedna strana zrcadlovým obrazem druhé. Přehyb je proto zrcadlová osa. Postav na něj zrcátko a uvidíš celý tvar.
+    cases:
+      snowflake-symmetry:
+        - Papírová vločka
+        - Šest dílů kruhu leží na sobě, a tak se jeden střih zopakuje šestkrát. Na kterých přehybech zrcátko doplní celou vločku?
+      blot:
+        - Kaňka z barvy
+        - Kápni barvu na papír a přelož ho. Barva se otiskne na obě strany přehybu. Po rozložení najdeš dvě stejné, zrcadlově otočené skvrny.
+      butterfly:
+        - Motýlí křídla
+        - Tělo mnoha zvířat se dělí na levou a pravou půlku, které jsou zhruba zrcadlové. Kudy by vedl přehyb, kdyby byl motýl z papíru?
+    sketch: Nakresli polovinu motýla a dokresli druhou podle přehybu.
+  shortcuts:
+    title: Kudy vede zkratka?
+    principle: Mravenec leze po krabici od jedné tečky k druhé přes hranu. Když obě stěny rozložíš vedle sebe, leží na rovném papíře. Teď mezi tečkami natáhneš přímou čáru. Přímka mezi dvěma body je nejkratší, a tak ukáže nejkratší cestu přes tuto hranu. Porovnej všechny tři možnosti. Proto je cesta šikmo přes trávník kratší.
+    cases:
+      box-ant:
+        - Mravenec na krabici
+        - Rozlož dvě stěny vedle sebe a spoj tečky pravítkem. Proč je přímá čára kratší než cesta přes roh?
+      nearest-well:
+        - Nejbližší studna
+        - Každý domek si vybere studnu, ke které vede nejkratší přímá čára. Kudy vede hranice mezi dvěma studnami?
+      path:
+        - Pěšina v parku
+        - Chodník obchází trávník a v rohu se lomí do pravého úhlu. Šikmá cesta přes trávu vede přímo z místa na místo. Proč je kratší?
+    sketch: Nakresli nejkratší cestu od dveří ke stolu.
   counting-dimensions:
     title: Kolik kostek se schová pod víkem?
-    principle: Na dně krabičky jsou tři řady po čtyřech kostkách. Jedna vrstva jich má dvanáct. Přidáš stejnou vrstvu. Plocha dna se nezměnila, ale kostek je dvakrát tolik. Kolik jich bude ve třech vrstvách?
+    principle: Na obrázku leží na dně krabice tři řady po čtyřech kostkách. Jedna vrstva má dvanáct kostek. Na první vrstvu polož další tři řady po čtyřech. Každá plná vrstva má dvanáct kostek. Dno se nezměnilo, ale kostek je dvakrát tolik. Stačí spočítat jednu vrstvu a vynásobit ji počtem vrstev. Kolik kostek bude ve třech vrstvách?
     cases:
-      palm-area:
-        - Dlaždice na podlaze
-        - Plochu pokryješ čtverci. Když je u kraje jen půl čtverce, zkus pro něj najít druhou polovinu.
-      clay-sections:
-        - Krájení okurky
-        - Řez válcem ukáže rovnou plochu. Kolmý řez je kruh, šikmý může být ovál.
       box-volume:
         - Krabice ve skladu
-        - Kostky vyplňují prostor. Počet v jedné vrstvě vynásob počtem stejně plných vrstev.
+        - Skladník nepočítá každou krabici zvlášť. Spočítá jednu vrstvu na paletě a vynásobí ji počtem pater.
+      ice:
+        - Kostky ledu
+        - Forma má tři řady po čtyřech důlcích. Kolik kostek dostaneš ze dvou plných forem?
+      bricks:
+        - Zeď z kostek
+        - Zeď stavíš po vrstvách. Proč má zeď s dvakrát delší vrstvou dvakrát víc kostek?
     sketch: Dokresli další vrstvu kostek.
-    check: Vrchní vrstvu zmenši o jednu celou řadu čtyř kostek. Nakresli nový tvar. Kolik kostek teď zbývá dohromady?
+    check: Krabice má dvě vrstvy po dvanácti kostkách jako na obrázku. Z vrchní vrstvy uber jednu řadu čtyř kostek. Nakresli nový tvar. Kolik kostek zbývá dohromady?
+  solids:
+    title: Jak se krabice vejde na papír?
+    principle: Krabice má délku, šířku i výšku, papír jen délku a šířku. Jediný pohled proto ukáže jen část tělesa. Síť ukáže všechny stěny vedle sebe, řez jen místo, kudy prošel nůž, a pohled jen stranu, kterou vidíš.
+    cases:
+      cube-nets:
+        - Síť krychle
+        - Krychle má šest stěn a všechny jsou čtverce. Čtyři v řadě obejdou boky. Kam přidáš zbylé dva, aby po složení zakryly dno a víko?
+      clay-sections:
+        - Řez válečkem
+        - Nit rozřízne plastelínový váleček. Zkus řez napříč a řez šikmo. Každý odkryje jiný tvar. Řez ukáže jen místo, kudy nit prošla.
+      side-view:
+        - Stavba z kostek
+        - Shora vidíš, kde sloupky stojí, ale ne jak jsou vysoké. Kolik pohledů potřebuješ, aby podle nich někdo postavil stejnou stavbu?
+    sketch: Nakresli hrnek shora, zepředu a z boku.

@@ -16,7 +16,7 @@ The [assembly](scripts/electric_quiz.py) models the [board dimensions](dimension
 
 ## 📚 Sources
 
-- [MIT Edgerton Center](https://edgerton-dev.mit.edu/k-12-education/classroom-visits/topics/electrical-engineering/quizboards) uses quizboards to explore open and closed circuits. This design gives three child-chosen pairs, a paper option and a classroom bulb kit with fitted leads.
+- [Education Above All](https://resources.educationaboveall.org/sites/default/files/resources/attachments/2023-11/Level%203_Building%20An%20Electrifying%20Quiz%20Board.docx.pdf) has learners match questions to answers and check whether a bulb lights when the circuit closes. This design gives three child-chosen pairs, a paper option and a classroom bulb kit with fitted leads.
 - [OpenStax on electric hazards](https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body) describes short circuits, heat from worn insulation and how wet skin lowers resistance. Dry surfaces, classroom-rated equipment and disconnected power during adjustments are design choices of this lab. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) supplies representative AA dimensions.
 
 ## 🔬 Checked science
@@ -28,6 +28,7 @@ The [assembly](scripts/electric_quiz.py) models the [board dimensions](dimension
 
 ## 📝 Changelog
 
+- **v1.1** — Cite Education Above All for the matching quiz circuit.
 - **v1.1** — Add an awl or skewer for piercing the card, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for rounded electrical contacts, insulated leads and single-axis mesh measurements.
 - **v1.0** — Introduce *Electric quiz* with Czech and English instructions, printable illustrations and a 3D assembly model.

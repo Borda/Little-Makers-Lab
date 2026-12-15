@@ -1,6 +1,6 @@
 title: Materials
 question: How does a shoe strap hold without a buckle or glue?
-invitation: A towel should soak up water and a raincoat should keep it out. How can you choose between materials?
+invitation: A towel should soak up water and a raincoat keep it out. How do you choose a material?
 lessons:
   fibres:
     title: What catches on a shoe strap?
@@ -8,41 +8,41 @@ lessons:
     cases:
       hook-and-loop:
         - A clogged strap
-        - Bits of carpet fluff catch on the hooks. Fewer hooks can grab the loops, so the strap comes undone more easily.
-      yarn:
-        - A knitted jumper
-        - Each loop of wool passes through another loop. If a strand breaks, more loops can come undone one by one.
+        - If carpet fluff covers the hooks, they cannot catch the loops, so the strap opens more easily.
+      zip:
+        - A coat zip
+        - Pull the slider of a coat zip up and look at the teeth. How does a zip differ from strap hooks?
       cardboard-loom:
         - Woven tea towel
-        - One thread passes over and under the others. The next row goes the opposite way and the threads hold each other in place.
+        - One thread goes over and under the others. The next row goes the opposite way, so the threads hold each other.
     sketch: Draw the strap under a magnifying glass.
   elasticity:
-    title: Will the band shrink back?
-    principle: Stretch a rubber band and feel it pull back. Bring your hands together and the band shortens. An elastic material returns to its old shape when you let it relax.
+    title: How far does a stretched band spring back?
+    principle: Stretch a rubber band gently and let it go slowly. Hold both ends. Why does it spring back? Rubber is made of long, tangled chains. Pulling straightens them. Let go and they tangle again, so the band shortens. A sharp fold in paper stays. Where is the line between a springy bend and a lasting one?
     cases:
       elastic-strips:
         - Top of a sock
         - Elastic threads stretch over your heel. They tighten round your ankle again to stop the sock slipping down.
       cushion:
         - Seat cushion
-        - When you sit down, you squash the springy walls of bubbles in the foam. Stand up and the cushion rises again.
+        - Sit down and the foam squashes. Stand up and the springy foam returns to its shape, so the cushion rises again.
       paper-fatigue:
         - A fold in a map
-        - Paper stays creased after a sharp fold. Fold a map the same way again and again and the fibres at the crease start to break.
+        - Paper is not springy like rubber. A sharp fold stays. Fold a map the same way again and again and the crease weakens until it tears.
     sketch: Draw the sock top over a heel and an ankle.
   absorption:
     title: Where did the drop go?
-    principle: Two drops of water land on your drawing. On bare paper, water soaks in between the fibres and the wet patch grows. The wax from your crayon repels water, so the drop keeps its shape.
+    principle: Two drops of water land on your drawing. On bare paper the wet patch grows. Narrow gaps between the fibres draw water in, as when a paper towel wicks up water. Wax covers the gaps and water does not cling to it, so it stays a drop. A drop shows what suits a towel and what suits a raincoat.
     cases:
       towel-absorption:
         - A wet spoon
         - You dry a spoon on a cotton tea towel. Water spreads between the threads and the wet patch grows.
-      raincoat:
+      material-detective:
         - Rain on your hood
-        - A waterproof layer keeps rain out of your coat. Tilt your head forward and drops roll off your hood.
+        - A raincoat fabric has a coating that repels water, so water does not cling. Bow your head and drops roll off the hood.
       waxed-paper:
         - A gap in the wax
-        - What if you leave a narrow gap between crayon strokes? Water can reach the paper fibres through the gap.
+        - What if a narrow gap is left between strokes? Water reaches the fibres through it.
     sketch: Draw where the water goes through a gap in the wax.
   sliding-layers:
     title: Why can a deck of cards bend?
@@ -50,26 +50,54 @@ lessons:
     cases:
       starch-suspension:
         - Thick paste
-        - Tiny grains can move past one another too. Press a thick starch mixture quickly and the grains get in each other’s way.
+        - Starch grains in water slide past each other like cards. Press fast and water cannot flow between them in time. They jam and the paste stiffens for a moment.
       paper-curl:
         - Damp poster
-        - If one face of a sheet grows longer than the other, the paper bends. The longer side is on the outside of the curve.
+        - If one face of a sheet grows longer than the other, the paper bends. The longer side is outside the curve.
       woven-notebooks:
         - Two notebooks
-        - Each extra pair of interleaved pages adds another place where friction resists sliding.
+        - Interleaved pages resist sliding because they rub against each other in many places.
     sketch: Draw the ends of five cards after you bend the deck.
+  knots:
+    title: Why do a knot and a cord hold?
+    principle: Wrap a cord round a pole and pull. At every bend the cord presses on the pole and friction resists sliding. More turns brake in more places, so the cord holds a heavier bucket. A knot is held by friction too.
+    cases:
+      knot-strength:
+        - A shoelace bow
+        - In a knot, the loop grips the whole end of the lace. In a bow, only a fold goes through. Pull the free end and the fold slides out, so the bow comes undone.
+      yarn-rope:
+        - A twisted cord
+        - A cord is made of fibres twisted together. Friction between the fibres holds them together. Untwist the end. How easily do the fibres slide apart?
+      mooring:
+        - A boat at the jetty
+        - A rope wrapped several times round a post holds a boat even when you hold the end lightly. Each turn adds more friction.
+    sketch: Draw how the lace runs through the knot on your shoe.
+  notch:
+    title: Why does a packet tear at the notch?
+    principle: Pull on a strip of foil. Without a notch, the whole width of the strip carries the pull. A notch blocks its path, so the pull has to squeeze round the tip. There it gathers in a tiny spot, so the foil gives way right at the tip.
+    cases:
+      foil-tear:
+        - A sweet packet
+        - A packet has a small notch on its edge. The pull gathers at its tip, so you tear it easily without scissors.
+      paper-composite:
+        - Reinforced tape
+        - A tear in tape runs on until it reaches a strong fibre. The fibre takes the pull from the tip of the tear, so the tear stops or turns.
+      hardness-test:
+        - A scratch on glass
+        - A glazier scratches glass with a harder wheel. When it bends, the pull gathers at the scratch's bottom and the glass snaps there.
+    sketch: Draw a strip with two notches and mark where the tear will start.
   reinforcement:
     title: Why are there waves inside a box wall?
-    principle: Look at the edge of a box. A wavy sheet joins the flat layers and keeps them apart. When you bend the board the outer layer stretches and the inner layer compresses. The direction of the waves matters too.
+    principle: Look at a box's edge. A wavy sheet sits in the middle. It holds the flat layers apart and joins them firmly, so they cannot slide like cards. Bend the board and the outer layer stretches while the inner one squashes. The farther apart the layers, the more each one stretches or squashes for the same bend, so the board resists bending.
     cases:
       glued-joints:
         - Envelope flap
         - A wide flap spreads the pull over a larger glued area. The joint may carry more weight.
       layered-cardboard:
         - Box bottom
-        - Crossing the waves in two layers can help the board resist bending in a second direction.
-      paper-composite:
-        - Reinforced tape
-        - Strong fibres inside tape carry tension across a tear. Threads can reinforce paper in the same way.
+        - Lay a second layer in the box bottom with crossed waves and it sags less. Each layer resists bending in a different direction.
+      door:
+        - A light door
+        - Many doors are almost hollow inside. A paper honeycomb holds two thin boards apart, so the door does not bend.
     sketch: Draw the waves between the two sheets.
-    check: The cardboard bends like a rainbow. Draw the two smooth sheets with waves between them. Which sheet stretches as you bend it?
+    check: Bent cardboard looks like a rainbow. Draw two smooth sheets with taller waves between. Will this board bend more easily or less?

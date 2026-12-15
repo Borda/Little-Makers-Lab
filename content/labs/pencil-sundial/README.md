@@ -19,7 +19,7 @@ These positions illustrate how to measure. The scene uses a single directional l
 
 ## 💡 Science and precautions
 
-[UCAR’s Sunshine and Shadows](https://scied.ucar.edu/activity/sunshine-shadows) has children trace a shadow at different times of day and links its movement to Earth’s rotation. This version marks only the shadow tip, uses a short pencil indoors and adds two intermediate readings. [NASA’s sundial explanation](https://spdf.gsfc.nasa.gov/pub/documents/archived_websites/pwg.gsfc.nasa.gov/stargaze/Sundial.htm) describes seasonal changes with a vertical pointer. UCAR’s activity also warns against looking directly at the Sun.
+[UCAR’s Sunshine and Shadows](https://scied.ucar.edu/activity/sunshine-shadows) has children trace a shadow at different times of day and links its movement to Earth’s rotation. This version marks only the shadow tip, uses a short pencil indoors and adds two intermediate readings. John Durham Peters’s [Calendar, Clock, Tower](https://web.mit.edu/comm-forum/legacy/mit6/subs/abstracts.html) explains why a sundial’s shadow in the northern hemisphere moves like a clock hand. UCAR’s activity also warns against looking directly at the Sun.
 
 ## 🔬 Checked science
 
@@ -30,14 +30,18 @@ These positions illustrate how to measure. The scene uses a single directional l
 
 ## 📝 Changelog
 
+- **v1.1** — Link to the MIT paper on sundial shadow direction.
+
 - **v1.1** — Replace the NASA reference with UCAR, clarify the shift measurement, and rewrite the Earth rotation reason.
+
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
+
 - **v1.0** — Introduce *Pencil sundial* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Sunshine and Shadows, UCAR Center for Science Education. <https://scied.ucar.edu/activity/sunshine-shadows>. "Students learn how their shadow changes during the day as the Sun appears to move across the sky." Fetched 2026-12-15.
 
 [^2]: Sunshine and Shadows, UCAR Center for Science Education. <https://scied.ucar.edu/activity/sunshine-shadows>. "Earth is moving. It’s spinning on its axis." Fetched 2026-12-15.
 
-[^3]: The Sundial, NASA Goddard Space Physics Data Facility (archived). <https://spdf.gsfc.nasa.gov/pub/documents/archived_websites/pwg.gsfc.nasa.gov/stargaze/Sundial.htm>. "the shadow rotates around the stick in a clockwise direction, and its position can be used to mark time…" Fetched 2026-12-15.
+[^3]: John Durham Peters, Calendar, Clock, Tower, p. 7, linked from the MIT Communications Forum’s MiT6 abstracts. <https://web.mit.edu/comm-forum/legacy/mit6/subs/abstracts.html>. "in the northern hemisphere, the shadow on a sundial moves from west to north to east" Fetched 2026-12-15.
 
 [^4]: Sunshine and Shadows, UCAR Center for Science Education. <https://scied.ucar.edu/activity/sunshine-shadows>. "Instruct students to never look directly at the Sun. The light can cause eye damage." Fetched 2026-12-15.

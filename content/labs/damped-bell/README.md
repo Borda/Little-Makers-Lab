@@ -27,7 +27,7 @@ The pencil length, grip shape and fingertip size illustrate one possible setup. 
 
 ## 🔬 Checked science
 
-- Tapping a metal object makes it vibrate, and the vibration is the sound.[^1]
+- A ringing bell vibrates and makes the air vibrate.[^1] This model uses a metal lid in place of the bell.
 - A damping force removes energy from a vibrating object, so the vibration fades.[^2] The source treats a mass on a spring, so a ringing lid is a simplified picture.
 - Touching a ringing cymbal with the fingers damps it, and the sound fades very quickly.[^3] The same page is a school textbook publisher, not a listed source kind. Handbell ringers also damp a ringing bell by touch.[^4] That club is not a listed source kind either.
 - Toys with long cords are dangerous for very young children, so the adult holds the cord and puts it away afterwards.[^5]
@@ -35,10 +35,11 @@ The pencil length, grip shape and fingertip size illustrate one possible setup. 
 
 ## 📝 Changelog
 
+- **v1.1** — Document how a vibrating bell moves air using the Cal Poly Pomona lesson.
 - **v1.1** — Add checked-science sources and specify that the string fits through the handle.
 - **v1.0** — Introduce *Bell with a damper* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "Pulling a stretched string or striking a metal object makes them vibrate, which produces sound." Fetched 2026-12-15.
+[^1]: Sound, Lesson 5a: Where Does Sound Go? (p. 11), Cal Poly Pomona and BSCS. <https://www.cpp.edu/respect/resources/documents_1st/sound/gr1.sound_lesson5a.pdf>. "The bell vibrates and then makes the air over there vibrate too." Fetched 2026-12-15.
 
 [^2]: University Physics Volume 1, section 15.5 Damped Oscillations, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations>. "the non-conservative damping force removes energy from the system, usually in the form of thermal energy". Fetched 2026-12-15.
 

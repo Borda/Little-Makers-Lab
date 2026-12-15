@@ -6,7 +6,7 @@ Tip one domino and see whether the last one sets a light toy car rolling. Compar
 
 Use a smooth, level indoor floor away from foot traffic. Use a lightweight car with freely turning wheels and six matching dominoes, about 5 cm tall, or matching flat wooden blocks. Collect every piece after the trial. Keep pieces away from children under three. Reused toys and tools cost nothing if available. Allow up to CZK 10 for tape and a pencil already in use, or borrow the toys if needed. These are supply estimates.
 
-The [Exploratorium’s Domino Effect](https://www.exploratorium.edu/sites/default/files/dominoeffect.pdf) shows how a tap propagates as a sequence of falls. Its [Chain Reaction guide](https://www.exploratorium.edu/sites/default/files/tinkering/files/Instructions/chainreaction_guide_final_-_screen.pdf) uses falling dominoes to pass a trigger between stages. In this activity the car is the visible output. The [CPSC’s toy guidance](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Toys) supports keeping possible choking hazards away from children under three.
+[Vanderbilt University’s demonstration](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo117.htm) shows how knocking over the first domino triggers a chain of falls. [J. M. J. van Leeuwen’s study](https://arxiv.org/pdf/physics/0401018) analyses the forces between falling dominoes. Here the child checks whether the final domino sets the car rolling. The [CPSC’s toy guidance](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Toys) supports keeping possible choking hazards away from children under three.
 
 ## 📐 Model
 
@@ -24,6 +24,7 @@ The [geometry](dimensions.yaml) uses tiles 5 cm tall, 2.5 cm wide and 0.8 cm thi
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Chain reaction machine* and update the supporting notes.
 - **v1.1** — Add checked-science sources behind the domino spacing and chain claims.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Chain reaction machine* with Czech and English instructions, printable illustrations and a 3D assembly model.

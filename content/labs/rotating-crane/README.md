@@ -20,7 +20,7 @@ Reuse packaging for the tower, arm, folded cab and landing box. Borrow scissors 
 
 ## 💡 Background
 
-The load radius is the horizontal distance from the pivot to the hoist line. A fixed-length arm keeps that radius while it turns. The end moves around a circle, which is why the middle landing position can line up with the cord. Lowering the cube changes its height. The adult-held tower has no variable-reach boom or load rating. [OSHA load radius definition](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.180)
+The load radius is the horizontal distance from the pivot to the hoist line. A fixed-length arm keeps that radius while it turns. The end moves around a circle, which is why the middle landing position can line up with the cord. Lowering the cube changes its height. The adult-held tower has no variable-reach boom or load rating. [Load radius definition in 29 CFR § 1910.180, via Cornell Law School](https://www.law.cornell.edu/cfr/text/29/1910.180)
 
 ## 🔬 Checked science
 
@@ -29,6 +29,7 @@ The load radius is the horizontal distance from the pivot to the hoist line. A f
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Rotating crane* and update the supporting notes.
 - **v1.2** — Add checked-science sources, move the hit marks to 8 and 12 cm from the wall and clarify setup.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rotating crane* with Czech and English instructions, printable illustrations and a 3D assembly model.

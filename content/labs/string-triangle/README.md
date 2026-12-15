@@ -31,6 +31,7 @@ The static model idealises each bend and represents the knot by a wider junction
 
 ## 📝 Changelog
 
+- **v1.2** — Shorten the Czech challenge about 1 cm sections to keep the card on one page.
 - **v1.1** — Add checked-science sources and reword the string-marking steps and right-angle reason.
 - **v1.0** — Introduce *Right angle from a string* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

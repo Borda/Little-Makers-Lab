@@ -14,7 +14,7 @@ The [assembly](scripts/conductivity_tester.py) uses the [dimensions](dimensions.
 
 ## 📚 Sources
 
-- [New Zealand Curriculum conductivity activity](https://newzealandcurriculum.tahurangi.education.govt.nz/teaching-activity-conducting-electricity/5637152076.p) uses a lamp, battery holder and interruption for testing sample materials. The spoons and open reference here make the three comparisons at one pair of contacts.
+- [OpenStax on conductors and insulators](https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators) explains why charge moves more easily through metal than through plastic. The two spoons and the open gap test that distinction at the same pair of contacts.
 - [OpenStax on electric hazards](https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body) describes short circuits, heat from worn insulation and how wet skin lowers resistance. Dry surfaces, classroom-rated equipment and disconnected power during adjustments are design choices of this lab. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) supplies representative AA dimensions.
 
 ## 🔬 Checked science
@@ -27,8 +27,12 @@ The [assembly](scripts/conductivity_tester.py) uses the [dimensions](dimensions.
 
 ## 📝 Changelog
 
+- **v1.1** — Use OpenStax to explain the difference between conductors and insulators.
+
 - **v1.1** — Make adult steps clearer, reword the science reason and add checked-science sources.
+
 - **v1.0** — Reuse shared 3D helpers for rounded electrical contacts, insulated leads and single-axis mesh measurements.
+
 - **v1.0** — Introduce *Conductivity tester* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: College Physics 2e, 18.2 Conductors and Insulators, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators>. "Some substances, such as metals and salty water, allow charges to move through them with relative ease." Fetched 2026-12-15.

@@ -1,11 +1,11 @@
 title: Stavby
-question: Jak může jeden list papíru unést víc kostek?
+question: Proč jedna stavba vydrží a jiná spadne?
 preview: Na obrázku také vidíš papírové sloupy a oblouk z kostek.
-invitation: Z papíru složíš most i střechu. Jak může jediný ohyb změnit, co papír unese?
+invitation: Most, dům i stan nesou tíhu. Z papíru, kostek a provázků postavíš jejich malé modely. Kudy putuje tíha, než dojde až do země?
 lessons:
   loads:
     title: Kde se most nejvíc prohne?
-    principle: Matěj položil přes dvě knihy list papíru. Kostka tlačí na most dolů, knihy ho u obou konců podpírají. Co se změní, když kostku posuneš ke kraji?
+    principle: Matěj položil přes dvě knihy list papíru a doprostřed kostku. Kostka tlačí dolů a knihy drží oba konce. Uprostřed je kostka od obou knih nejdál, a tak ji tam papír nese sám a prohne se nejvíc.
     cases:
       paper-bridge:
         - Papírový most
@@ -13,9 +13,9 @@ lessons:
       sand-tunnel:
         - Tunel v písku
         - Písek tlačí na strop tunelu. Klenutá trubka přenese část tlaku do stran a udrží průjezd volný.
-      bookshelf:
-        - Police na knihy
-        - Když na polici přibývají knihy, dřevo se mezi podpěrami pomalu prohýbá. Uprostřed to uvidíš nejlíp.
+      cantilever-balcony:
+        - Balkon
+        - Balkon drží jen u zdi domu. Čím dál od zdi stojíš, tím víc desku u zdi ohýbáš. Kam se hodí těžký květináč?
     sketch: Nakresli most s kostkou blízko knihy.
   stiffness:
     title: Co dokáže jediný ohyb?
@@ -24,43 +24,71 @@ lessons:
       triangle-brace:
         - Branka na zahradě
         - Šikmá příčka rozdělí rám na dva trojúhelníky. Aby se branka zkřivila, musela by se změnit délka některé strany.
-      spaghetti-tower:
-        - Věž ze špaget
-        - Tři nožky se opírají o stůl. Když je roztáhneš, víc se nakloní a vršek věže klesne.
+      ruler:
+        - Pravítko na hranu
+        - Polož pravítko naplocho přes dvě knihy a zatlač. Pak ho postav na hranu. Teď se skoro neprohne, protože horní a dolní kraj jsou daleko od sebe.
       box:
         - Krabice od bot
         - Víko obepne horní rohy krabice. Drží je od sebe ve stejné vzdálenosti, takže se stěny tolik nekývají.
     sketch: Nakresli z boku průhyb obou mostů.
   shape:
     title: K čemu jsou okraje tácu?
-    principle: Neseš koláče na tenkém tácu. Zvednuté boky tác zpevní a zachytí i koláč, který sklouzne. Jeden tvar tak zvládne dvě práce.
+    principle: Neseš koláče na tenkém tácu. Zvednuté boky stojí na výšku, takže se tác pod koláči tolik neprohne. Zároveň tvoří zídku, o kterou se zastaví koláč, který sklouzne. Okraj tak tác zpevní a určí, kam co sklouzne nebo steče.
     cases:
       roof-tiles:
         - Střešní tašky
         - Horní taška překrývá okraj té pod ní. Déšť díky tomu přeskočí spáru a steče po střeše dolů.
       gutter:
         - Okapový žlab
-        - Zahnuté okraje žlab zpevňují a drží vodu uvnitř. Stačí mírný sklon a voda teče ke svodu.
+        - Zahnuté okraje drží vodu uvnitř. Stačí mírný sklon a voda teče ke svodu.
       egg-carton:
         - Plato na vejce
         - Důlky drží vajíčka od sebe. Hřebínky mezi nimi zpevní tenké plato, aby se při přenášení méně ohýbalo.
     sketch: Nakresli, kudy po taškách steče kapka.
   supports:
     title: Kdo nese lávku přes potok?
-    principle: Uprostřed lávky máš pod nohama jen prkna a pod nimi vodu. Prkna tlačí na dlouhé nosníky. Ty se na koncích opírají o oba břehy.
+    principle: Uprostřed lávky máš pod nohama jen prkna a pod nimi vodu. Tvoje tíha tlačí na prkna, prkna na dlouhé nosníky a nosníky na oba břehy. Každý díl tak předá tíhu dalšímu, až skončí v zemi.
     cases:
-      plumb-line:
-        - Olovnice
-        - Závaží napne nit svisle dolů. Podle mezery mezi ní a sloupem zedník pozná, jestli se sloup naklání.
-      foundation:
+      cardboard-dome:
+        - Kopule kostela
+        - Pod kopulí kostela často nestojí žádné sloupy. Její tlusté zaoblené stěny jsou jen stlačované a předávají tíhu dolů do zdí a do země.
+      sand-foundation:
         - Základy domu
         - Široký základ rozloží tíhu zdi na větší plochu. Zemina pod ním se pak méně stlačí.
       paper-columns:
         - Sloup pod střechou
         - Střecha tlačí na sloup shora. Když je sloup dlouhý a štíhlý, může pod tíhou střechy vybočit do strany.
     sketch: Šipkami ukaž cestu síly od bot až do země.
+  tension:
+    title: Jak lanka pomáhají stanu?
+    principle: Provázek natáhnout skoro nejde, a tak napnutý táhne za oba své konce. Tlačit ale neumí, stlačený provázek zplihne. Proto má stan lanka na všech stranách. Každé táhne ke svému kolíku, a dokud táhnou všechna, stan stojí rovně. Tyč podpírá střechu, lanka brání jejímu naklonění.
+    cases:
+      guyed-mast:
+        - Stožár s lanky
+        - Každé lanko táhne vršek stožáru ke své kotvě. Když jedno povolíš, zbylá dvě přetáhnou stožár k sobě.
+      suspension-bridge:
+        - Visutý most
+        - Lávka visí na lanech a táhne je dolů. Čím víc je lano napnuté, tím méně se prověsí a lávka klesne míň.
+      tent-roof:
+        - Střecha stanu
+        - Látka zůstane napnutá jen tam, kde ji rohy táhnou. Snížíš jeden roh a látka k němu sklouzne do svahu. Kam se pak skutálí kapka deště?
+    sketch: Nakresli stan, kterému povolilo jedno lanko.
+  stability:
+    title: Kolik nohou má mít stolička?
+    principle: Postav stoličku na podlahu s hrbolem. Tři nohy se podlahy dotknou vždycky, s hrbolem i bez něj. Čtvrtá noha ale na nerovné podlaze nemusí dosáhnout a může viset ve vzduchu. Stolička se pak může překlápět z jedné nohy na druhou.
+    cases:
+      uneven-stool:
+        - Stolička na hrbolu
+        - Se třemi nohami se stolička jen nakloní a dosednou všechny tři. Když je hrbol jen pod jednou ze čtyř noh, může jiná viset ve vzduchu, a tak se sedák kývá.
+      tripod:
+        - Stativ
+        - Stativ fotoaparátu postavíš na kameny i do svahu. Všechny tři nohy dosednou, a tak se fotoaparát netřese.
+      table:
+        - Stůl v kavárně
+        - Čtyřnohý stůl se na dlažbě často kývá. Když podložíš nohu, která visí ve vzduchu, dosednou všechny čtyři. Kterou nohu podložíš doma?
+    sketch: Nakresli, kam podložíš kartičku, aby se čtyřnohá stolička nekývala.
   sharing-loads:
-    title: Kudy putuje tíha věže?
+    title: Kudy putuje tíha kamenné brány?
     principle: Na procházce projdeš pod kamennou branou. Nad hlavou máš těžké kameny. Každý se opírá o sousední a ty tlačí dál až do pilířů. Co by se stalo, kdyby se pilíře rozjely od sebe?
     cases:
       block-arch:
@@ -68,9 +96,9 @@ lessons:
         - Kameny v oblouku tlačí na pilíře dolů i do stran. Proto mívá brána silné opěry.
       staggered-wall:
         - Cihly ve zdi
-        - Cihla přes spáru leží na dvou cihlách pod ní. Pomáhá spojit obě části zdi.
-      sand-foundation:
-        - Stopy v písku
-        - Široká podrážka rozloží tvoji tíhu na větší plochu než úzký podpatek.
+        - Cihla přes spáru leží na dvou cihlách pod ní. Taková zeď je mnohem pevnější než cihly naskládané do sloupků.
+      retaining-wall:
+        - Opěrná zeď
+        - Hlína za zdí tlačí do strany, jako kameny oblouku tlačí na pilíře. Zeď se proto musí do strany zapřít.
     sketch: Vyznač dvě cesty od horního kamene až k zemi.
     check: Kterým směrem se budou pilíře rozjíždět? Nakresli k nim z obou stran opěry tak, aby oblouk vydržel.

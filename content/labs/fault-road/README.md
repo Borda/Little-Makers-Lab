@@ -1,6 +1,6 @@
 # 🛣️ Road across a fault
 
-Draw a straight road over two matching cartons and compare the offset after three flat slides along their shared edge. The two halves of the road stay fixed to the cartons. This models the lateral shift that can offset a road across a strike-slip fault, as illustrated in the [USGS Strike-Slip Fault animation](https://www.usgs.gov/media/videos/strike-slip-fault). The measured centimetres belong to the tabletop model.
+Draw a straight road over two matching cartons and compare the offset after three flat slides along their shared edge. The two halves of the road stay fixed to the cartons. This models the lateral shift that can offset a road across a strike-slip fault. The [National Park Service’s Death Valley examples](https://www.nps.gov/deva/learn/nature/faults.htm) show the same sideways shift in stream channels. The measured centimetres belong to the tabletop model.
 
 Work on a level indoor table. Use empty cartons that can rest on their flat faces. Stop and realign the sides if a carton tips or turns.
 
@@ -20,6 +20,7 @@ Estimated consumables cost is CZK 0–10 with reused packaging. Reuse an existin
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Road across a fault* and update the supporting notes.
 - **v1.1** — Add checked-science sources, raise the minimum age to 6 and clarify the sliding tick positions.
 - **v1.0** — Introduce *Road across a fault* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

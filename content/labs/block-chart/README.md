@@ -14,7 +14,7 @@ The [model](scripts/block_chart.py) uses 3 cm cubes with 5.5 cm between column c
 
 ## 💡 Source
 
-The single-unit graph and comparison follow grade-two measurement and data standard 2.MD.10. This version uses cube towers and three cumulative checkpoints. [Common Core State Standards Initiative, 2.MD.D.10](https://www.thecorestandards.org/Math/Content/2/MD/D/10/)
+The graph and comparison follow standard 2.MD.D.10 in the [Maryland grade-two mathematics crosswalk](https://msde.maryland.gov/media/17808). This version uses cube towers and three cumulative checkpoints.
 
 ## 🔬 Checked science
 
@@ -23,7 +23,10 @@ The single-unit graph and comparison follow grade-two measurement and data stand
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Graph built from blocks* and update the supporting notes.
+
 - **v1.1** — Add checked-science sources and reword the steps, reason and challenges for clarity.
+
 - **v1.0** — Introduce *Graph built from blocks* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Grade 2 Measurement and Data, standard 2.MD.D.10, Common Core State Standards Initiative. <https://www.thecorestandards.org/Math/Content/2/MD/D/10/>. "Draw a picture graph and a bar graph (with single-unit scale) to represent a data set with up to four categories." Fetched 2026-12-15.
+[^1]: Grade 2 Mathematics Standards Crosswalk, standard 2.MD.D.10, Maryland State Department of Education. <https://msde.maryland.gov/media/17808>. "Draw a picture graph and a bar graph (with single-unit scale) to represent a data set with up to four categories." Fetched 2026-12-15.

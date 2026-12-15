@@ -20,9 +20,10 @@ The opening shows the five strands before pressing. The side view shows a buried
 ## 🧑 Preparation and evidence
 
 - Use two clean, matching food tubs with a flat base, a measuring cup, a ruler and a teaspoon. Estimated consumables cost CZK 0–50 using leftover play sand, yarn scraps and tap water. Borrow or reuse the tools. No purchase prices or family expenses were measured.
-- An adult should help pour water throughout. Stop and dry spills immediately. Use clean, damp play sand and stop if it gives off dust. Wash hands together after handling the sand. Collect sand and yarn separately from the water and keep solids out of drains. See the [family water guidance](../../guide/langs/en.md) and [Arizona Department of Health Services guidance on dust, clean sand and handwashing](https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/adhs-dust-2025.pdf).
+- An adult should help pour water throughout. Stop and dry spills immediately. Use clean, damp play sand and stop if it gives off dust. Wash hands together after handling the sand. Collect sand and yarn separately from the water and keep solids out of drains. See the [family water guidance](../../guide/langs/en.md) and [York Region Public Health’s advice on play sand and handwashing](https://www.york.ca/resource/outdoor-sandbox-safety-fact-sheet).
 - [University of Delaware Cooperative Extension](https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/preventing-erosion/) distinguishes roots binding soil from leaves shielding it. The yarn test models only the buried network. The tray dimensions, yarn pattern and pour schedule are design choices for this activity.
 
 ## 📝 Changelog
 
+- **v1.0** — Replace inaccessible sources for *Model root network* and update the supporting notes.
 - **v1.0** — Introduce *Model root network* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -2,7 +2,7 @@
 
 Compare releasing a dry steel clip just above water with laying its matching partner flat on a one-ply tissue. Record positions after each placement, wait at most 60 seconds for the paper and repeat with clean water and dry clips. The foil boat changes buoyancy by displacing water around a much larger shape. This experiment examines surface tension around a dense object at the surface.
 
-The [Institute of Physics](https://spark.iop.org/paperclip-afloat) uses tissue as a temporary carrier for a clip and demonstrates reduced surface tension with washing-up liquid. This card adds a direct-placement control and a time limit so paper that stays afloat can be recorded separately. Side lighting can help show the curved water surface near the clip.
+The [University of Iowa floating metals demonstration](https://instructional-resources.physics.uiowa.edu/2a1020-surface-tension-floating-metals) uses liquid soap to reduce surface tension. This card compares placing a clip directly on the water with using tissue as a temporary carrier. A time limit lets the child record paper that stays afloat separately. Side lighting can help show the curved water surface near the clip.
 
 ## 🛟 Setup and cost
 
@@ -22,6 +22,7 @@ The fitted model measured 8 cm bowl diameters, 1.6 cm of water, 0.65 cm of headr
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Paper clip on water* and update the supporting notes.
 - **v1.1** — Replace the placement record with a draw-and-compare step and add checked-science sources.
 - **v1.0** — Introduce *Paper clip on water* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

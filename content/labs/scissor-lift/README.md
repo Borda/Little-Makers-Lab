@@ -20,7 +20,7 @@ Reuse stiff packaging card and paper straws. Allow an estimated CZK 5–20 for a
 
 ## 💡 Background
 
-The cross pin joins the two strips halfway up. The horizontal distance and the height are two perpendicular sides of a triangle whose diagonal stays the same length. When the bottom rails come closer, the strips stand steeper and the top rails push the platform up. The open-top mechanism here uses one crossed pair and a lightweight deck so a child can see both motions. [Science Buddies scissor linkage activity](https://www.sciencebuddies.org/stem-activities/build-a-cardboard-scissor-lift?from=Blog) · [IIT Delhi scissor-lift geometry](https://web.iitd.ac.in/~sbhasin/docs/AmarenThesis.pdf#page=61)
+The cross pin joins the two strips halfway up. The horizontal distance and the height are two perpendicular sides of a triangle whose diagonal stays the same length. When the bottom rails come closer, the strips stand steeper and the top rails push the platform up. The open-top mechanism here uses one crossed pair and a lightweight deck so a child can see both motions. [Oregon Military Department description of scissor lifts, attachment 1](https://www.oregon.gov/omd/employeeresources/SiteAssets/Pages/Safety2/99.200.11%20Aerial%20Lift%20Policy%20Rev%2010.2.2025%20signed.pdf) · [OpenStax on the Pythagorean theorem](https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem) · [Height calculation for this lift](scripts/scissor_lift.py)
 
 ## 🔬 Checked science
 
@@ -30,10 +30,11 @@ The cross pin joins the two strips halfway up. The horizontal distance and the h
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Cardboard scissor lift* and update the supporting notes.
 - **v1.2** — Add checked-science sources and reword the height-reading steps.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cardboard scissor lift* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: eTool Scaffolding: Scissor Lifts, Occupational Safety and Health Administration. <https://www.osha.gov/etools/scaffolding/scissor-lifts>. "the lifting mechanism moves the work platform straight up and down using crossed beams functioning in a scissor-like fashion" Fetched 2026-12-15.
+[^1]: Aerial Lift Policy, attachment 1, p. 8, Oregon Military Department. <https://www.oregon.gov/omd/employeeresources/SiteAssets/Pages/Safety2/99.200.11%20Aerial%20Lift%20Policy%20Rev%2010.2.2025%20signed.pdf>. "the lifting mechanism moves the work platform straight up and down using crossed beams functioning in a scissor-like fashion." Fetched 2026-12-15.
 
 [^2]: 9.3 Simple Machines, Physics, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "The screw shown here is used to lift very heavy objects, like the corner of a car or a house a short distance." Fetched 2026-12-15.

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="push" d="M40 266H117V244L171 282L117 320V298H40Z"/>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#DBF1FA"/>
+  <circle cx="500" cy="62" r="38" fill="#FAC151"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 120H880V200H120Z" fill="#8FD0EA"/>
+    <path d="M0 250V332Q0 360 28 360H972Q1000 360 1000 332V250Z" fill="#E9A073"/>
+    <path d="M0 200H300V250H0ZM700 200H1000V250H700Z" fill="#7B8DA2"/>
+    <path d="M300 200H380V250H300ZM620 200H700V250H620Z" fill="#BFCEDA"/>
+    <path d="M380 200H460V250H380ZM540 200H620V250H540Z" fill="#F4BE8D"/>
+    <path d="M460 200H540V250H460Z" fill="#FFDA65"/>
+    <path d="M430 200Q500 140 570 200Z" fill="#FFDA65" stroke="#543933" stroke-width="5"/>
+    <path d="M300 200V250M380 200V250M460 200V250M540 200V250M620 200V250M700 200V250" fill="none" stroke="#543933" stroke-width="3"/>
+    <path d="M0 108Q80 94 140 116L200 200H0Z" fill="#A75C49" stroke="#543933" stroke-width="4"/>
+    <path d="M1000 108Q920 94 860 116L800 200H1000Z" fill="#A75C49" stroke="#543933" stroke-width="4"/>
+    <path d="M3 106Q80 92 140 114M997 106Q920 92 860 114" fill="none" stroke="#6BA98B" stroke-width="10"/>
+    <path d="M3 250H997M3 200H997" fill="none" stroke="#543933" stroke-width="5"/>
+    <path d="M470 360Q484 300 488 250H512Q516 300 530 360Z" fill="#D9573B" stroke="#543933" stroke-width="4"/>
+    <path d="M485 250Q490 215 500 180Q510 215 515 250Z" fill="#D9573B"/>
+    <path d="M440 330Q330 330 260 290l20 -4m-20 4 12 17" fill="none" stroke="#066E69" stroke-width="8"/>
+    <path d="M560 330Q670 330 740 290l-20 -4m20 4 -12 17" fill="none" stroke="#066E69" stroke-width="8"/>
+    <g fill="#066E69" stroke="#FFFFFF" stroke-width="7">
+      <use xlink:href="#push" transform="translate(392 -66) scale(-0.8 0.8)"/>
+      <use xlink:href="#push" transform="translate(608 -66) scale(0.8)"/>
+    </g>
+  </g>
+</svg>

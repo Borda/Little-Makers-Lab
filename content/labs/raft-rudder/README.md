@@ -7,7 +7,7 @@ Which way does the bow point when you change the angle of a rudder? This cabin b
 1. Reuse 3 cm thick rigid, non-absorbent closed-cell packaging foam. A 17 × 10 cm blank fits the 14 × 8 cm hull, 4 × 3 cm cabin and two 7 × 2 cm display rails. Give the child a ruler and marker to lay out the parts and design the cabin windows, roof pattern and boat name.
 2. Have an adult make two matching 3 × 3 cm corner cuts at the bow and prepare a snug vertical hole through the centreline 1 cm ahead of the stern. Have them cut a 3 × 2 cm blade from a clean, flexible lid and round its corners. Use a straight 3 mm bamboo skewer cut to 6 cm with both ends smoothed. Dry the parts before taping.
 3. Tape the cabin in the middle. Insert the skewer until 1 cm remains above the deck. Tape the blade's front edge to the exposed shaft beneath the hull, leaving about 3 mm below the hull so it can turn. Fold a short strip of tape around the top as a pointer parallel to the blade. Mark the centre of the stern with a dot. Test that the pointer and blade turn as one and hold each selected angle. If the hole loosens, add one thin wrap of tape to the shaft and check that it still turns.
-4. Use a flat-bottomed plastic basin roughly 60 × 30 cm on the floor, or a bathtub with nobody inside. With an adult beside you, add 4 cm of water. Confirm that the boat sits level, the blade stays submerged and the underside clears the bottom. Stop to dry up spills and drain the container immediately after use. [American Academy of Pediatrics water supervision guidance](https://publications.aap.org/pediatrics/article/158/1/e2026077410/207630/Prevention-of-Drowning-Policy-Statement).
+4. Use a flat-bottomed plastic basin roughly 60 × 30 cm on the floor, or a bathtub with nobody inside. With an adult beside you, add 4 cm of water. Confirm that the boat sits level, the blade stays submerged and the underside clears the bottom. Stop to dry up spills and drain the container immediately after use.[^3]
 5. Pick a start line near one end and face the far end. Predict the first heading of the bow for the straight setting and for matching angles left and right. Wait for still water each time. Start from the line with the bow facing straight ahead and push at the stern dot with the same gentle fingertip stroke. Record where the bow points before the boat reaches a wall. Repeat trials spoiled by waves, a loose blade or a crooked push. Invite a friend to predict a setting, launch again and use the observed turn to explain the sideways force.
 6. Dry the boat and its rudder. Set the hull on the two rails, lengthwise and evenly spaced under its middle. Keep the hanging blade clear of the shelf. Return the boat to the same basin for another demonstration.
 
@@ -23,13 +23,16 @@ The draft and balance in the opening view are modeled. Flotation, stability, tap
 
 - The water flowing past the hull is what turns the boat once the rudder is angled.[^1] The card's picture of water hitting the blade and pushing the stern aside is a simplified model. The source says the rudder sets the hull at an angle to the flow.
 - A rudder deflected to one side produces a sideways force at the tail that turns the vehicle about its centre.[^2] The source is for an aircraft, and the boat rudder works in the same way in water.
-- The water safety advice (a shallow basin, an adult close by, the child out of the water): unable to verify. It is a design choice of the card, and no source was searched in this session.
+- Keep the basin under adult supervision even with a little water in it and empty it immediately after use.[^3] The 4 cm depth and keeping the child out of the water are design choices.
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Boat with a rudder* and update the supporting notes.
 - **v1.2** — Rewrite the rudder reason and steps, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Boat with a rudder* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^3]: Water Safety Tips, U.S. Consumer Product Safety Commission, publication 210, p. 2. <https://www.cpsc.gov/s3fs-public/210.pdf#page=2>. "Never leave a container such as a bucket with even a small amount of liquid unattended. When finished using a container, empty it immediately." Fetched 2026-12-15.
 
 [^1]: Ship Maneuverability, Chapter 9, United States Naval Academy. <https://www.usna.edu/NAOE/_files/documents/Courses/EN400/02.09%20Chapter%209.pdf>. "It is a common misconception that the rudder turns a ship. In fact, the rudder is analogous to the flaps on an aircraft wing." Fetched 2026-12-15.
 

@@ -54,12 +54,13 @@ The checks establish static fit only. Voltage, current, LED brightness and how l
 
 ## 📝 Changelog
 
+- **v1.0** — Replace inaccessible sources for *Lemon battery* and update the supporting notes.
 - **v1.0** — Introduce *Lemon battery* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Orange/Lemon Battery, UC Davis Chemistry demonstrations, LibreTexts. <https://chem.libretexts.org/Courses/University_of_California_Davis/UCDemos/Orange_Lemon_Battery>. "Zn atoms dissolves in the acidic citrus juice leaving 2 negatively charged electrons" Fetched 2026-12-15.
 
 [^2]: 3.2: Series Batteries, Electric Circuits VI Experiments, Workforce LibreTexts. <https://workforce.libretexts.org/Bookshelves/Electronics_Technology/Electric_Circuits_VI_-_Experiments_(Kuphaldt)/03%3A_DC_Circuits/3.02%3A_Series_Batteries>. "their respective voltages add" Fetched 2026-12-15.
 
-[^3]: Saltwater Pentacell, Exploratorium. <https://www.exploratorium.edu/snacks/saltwater-pentacell>. "allows current to flow only in one direction" Fetched 2026-12-15.
+[^3]: One Day Computer Interface Workshop, LEDs, MIT. <https://web.mit.edu/rec/www/workshop/LED.html>. "Since they are diodes, they pass current only in one direction, from anode to cathode." Fetched 2026-12-15.
 
 [^4]: Electromotive Force: Terminal Voltage, College Physics 2e, OpenStax (Rice University). <https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage>. "Series connections of voltage sources are common—for example, in flashlights, toys, and other appliances." Fetched 2026-12-15.

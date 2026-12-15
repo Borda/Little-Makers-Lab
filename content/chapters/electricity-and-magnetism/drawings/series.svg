@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="cell">
+      <rect x="0" y="0" width="180" height="56" rx="8" fill="#22B6A1"/>
+      <path d="M8 0H56V56H8Q0 56 0 48V8Q0 0 8 0Z" fill="#F98554"/>
+      <path d="M14 28H42M28 14V42M148 28H170" stroke-width="7"/>
+    </g>
+    <g id="socket">
+      <rect x="-24" y="-14" width="48" height="28" rx="6" fill="#AEBECC"/>
+    </g>
+    <g id="glass">
+      <circle cx="0" cy="-46" r="32"/>
+      <path d="M-10 -14V-36L0 -46L10 -36V-14" fill="none" stroke-width="4"/>
+    </g>
+    <g id="rays">
+      <path d="M0 -94V-112M-44 -78L-58 -92M44 -78L58 -92M-58 -42H-78M58 -42H78" stroke="#DB822A" stroke-width="7"/>
+    </g>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#E3F0FF"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#FFF1D8"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g>
+      <path d="M150 300H70V140H420V300H330" stroke="#BC3B25" stroke-width="10"/>
+      <use xlink:href="#cell" transform="translate(150 272)"/>
+      <use xlink:href="#socket" transform="translate(160 140)"/>
+      <use xlink:href="#glass" transform="translate(160 140)" fill="#F2F9FF"/>
+      <use xlink:href="#socket" transform="translate(320 140)"/>
+      <use xlink:href="#glass" transform="translate(320 92)" fill="#F2F9FF" stroke-dasharray="10 10"/>
+      <path d="M380 110V40M380 40L362 58M380 40L398 58" stroke="#066E69" stroke-width="8"/>
+    </g>
+    <g transform="translate(511 0)">
+      <path d="M150 308H60V110H330M390 110H430V308H330" stroke="#BC3B25" stroke-width="10"/>
+      <path d="M60 230H430" stroke="#BC3B25" stroke-width="10"/>
+      <path d="M330 110L382 74" stroke-width="10"/>
+      <circle cx="330" cy="110" r="10" fill="#F9D26D"/>
+      <circle cx="390" cy="110" r="10" fill="#F9D26D"/>
+      <use xlink:href="#cell" transform="translate(150 280)"/>
+      <use xlink:href="#socket" transform="translate(190 110)"/>
+      <use xlink:href="#glass" transform="translate(190 110)" fill="#F2F9FF"/>
+      <use xlink:href="#rays" transform="translate(245 230)"/>
+      <use xlink:href="#socket" transform="translate(245 230)"/>
+      <use xlink:href="#glass" transform="translate(245 230)" fill="#FFE48C"/>
+    </g>
+  </g>
+</svg>

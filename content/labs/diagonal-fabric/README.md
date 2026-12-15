@@ -1,6 +1,6 @@
 # 🧵 Fabric on the bias
 
-Use a square of woven cloth with threads along its edges. Compare gentle pulls in its two grain directions and along one diagonal. Trace the square on paper, tape its start, pull gently and trace the stretched outline to compare shapes. Release the cloth between trials. Hand tension is approximate, so these are classroom observations rather than measurements of stiffness. For the bias direction and its effect on stretch, see [Oklahoma Cooperative Extension's guide to textile science](https://4h.okstate.edu/projects/design-and-construction/site-files/files/curriculum-and-patterns/textiles/204b-textiles-science-and-care-all-beginning-levels.pdf#page=14).
+Use a square of woven cloth with threads along its edges. Compare gentle pulls in its two grain directions and along one diagonal. Trace the square on paper, tape its start, pull gently and trace the stretched outline to compare shapes. Release the cloth between trials. Hand tension is approximate, so these are classroom observations rather than measurements of stiffness. For the bias direction and its effect on stretch, see [Understanding Fabric Grain, University of Kentucky Cooperative Extension](https://fcs.mgcafe.uky.edu/sites/fcs.mgcafe.uky.edu/files/ct-mmb-210.pdf).
 
 ## 🏠 Supplies and safety
 
@@ -12,10 +12,13 @@ The model checks three 6 cm reference distances within the 10 cm sample. The ill
 
 ## 🔬 Checked science
 
-- Woven cloth stretches more along its diagonal (the bias) than along its threads, so a square pulled corner to corner becomes a rhombus: unable to verify. The Oklahoma Cooperative Extension textile guide named above returned HTTP 403 to every request and no second source could be opened in this session.
-- A scarf stretches along its diagonal for the same reason: unable to verify for the same reason.
+- Woven cloth stretches most on the true bias, at 45° to the threads.[^1] Our idealised model gives a rhombus when the angles between the threads change but their lengths stay fixed.
+- For a woven scarf, we predict the same extra stretch on the diagonal.[^1]
 
 ## 📝 Changelog
 
+- **v2.0** — Replace inaccessible sources for *Fabric on the bias* and update the supporting notes.
 - **v2.0** — Replace dot measurements with a traced outline and update the tea towel materials.
 - **v1.0** — Introduce *Fabric on the bias* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Understanding Fabric Grain, p. 1, University of Kentucky Cooperative Extension. <https://fcs.mgcafe.uky.edu/sites/fcs.mgcafe.uky.edu/files/ct-mmb-210.pdf>. "This is where a woven fabric will have the greatest give." Fetched 2026-12-15.

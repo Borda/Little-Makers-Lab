@@ -8,8 +8,9 @@ Use one A4 scrap and a piece of card. Estimated consumables cost under CZK 10 us
 
 ## 📐 Checks
 
-The model checks eight 2 cm panels, including the two feet, three crests 1.732 cm above the flat strip, and release gaps of 0, 3 and 6 cm above the card. The card spreads the contact over the folds. A static model gives no compression result. The household test records loaded compression, which includes deformation under the block's weight. Impact force and rebound are separate measurements. For the packaging analogy, see [impact testing of corrugated board](https://www.sciencedirect.com/science/article/pii/S2590123023001998). Physical, child and print trials are pending.
+The model checks eight 2 cm panels, including the two feet, three crests 1.732 cm above the flat strip, and release gaps of 0, 3 and 6 cm above the card. The card spreads the contact over the folds. A static model gives no compression result. The household test records loaded compression, which includes deformation under the block's weight. Impact force and rebound are separate measurements. For the packaging analogy, see the [EPA report on packaging alternatives](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30003N9A.TXT). The section “Layered Corrugated Pads” reports that the Forest Products Laboratory tested layered corrugated pads for cushioning. Physical, child and print trials are pending.
 
 ## 📝 Changelog
 
+- **v1.0** — Replace inaccessible sources for *Paper shock absorber* and update the supporting notes.
 - **v1.0** — Introduce *Paper shock absorber* with Czech and English instructions, printable illustrations and a 3D assembly model.

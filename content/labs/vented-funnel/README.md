@@ -20,7 +20,7 @@ Only geometry is verified. Airtightness after refitting, the effect of water esc
 ## 📚 Sources and supplies
 
 - The [Federal Aviation Administration’s air experiment](https://www.faa.gov/media/28556#page=20) describes a clay seal around a funnel and demonstrates displacement when the vent opens. The straw provides a repeatable opening through the clay. The three pours, volumes and timing are our design choices.
-- The [American Chemical Society’s elementary science safety guide](https://www.acs.org/content/dam/acsorg/about/governance/committees/chemicalsafety/safetypractices/safety-in-the-elementary-school-science-classroom.pdf) covers immediate spill cleanup and keeping materials away from mouths on pages 14–15. Follow the [family water guidance](../../guide/langs/en.md) with an adult at the sink.
+- [Louisiana State University’s teaching lab safety rules](https://apa.lsu.edu/ehs/safety/research/general_teaching_labs_safety_rules.php) call for reporting spills immediately and prohibit mouth pipetting. In this activity the straw is an air vent. Keep it away from mouths and wipe up spilled water at once. Follow the [family water guidance](../../guide/langs/en.md) with an adult at the sink.
 - Estimated extra cost is CZK 0 with leftover clay, a spare straw and a reused bottle. Borrow the funnel, measuring cup, ruler and scissors if needed. No purchase or retail price is assumed.
 
 ## 🔬 Checked science
@@ -31,6 +31,7 @@ Only geometry is verified. Airtightness after refitting, the effect of water esc
 
 ## 📝 Changelog
 
+- **v1.1** — Cite LSU’s rules on spills and pipetting.
 - **v1.1** — Replace the timer with an adult counting to 10 and add checked-science sources.
 - **v1.0** — Introduce *Funnel with an air vent* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

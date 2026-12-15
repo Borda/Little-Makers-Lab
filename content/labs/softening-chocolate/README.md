@@ -27,7 +27,7 @@ The static model establishes fit only. Buoyancy, heat transfer, the smear test, 
 
 ## 💡 Why the texture changes
 
-[Purdue Extension’s guide to tempering](https://extension.purdue.edu/extmedia/FS/FS-153-W.pdf) describes the different melting temperatures of cocoa butter crystals. The [Open University explanation of chocolate fats](https://www.open.edu/openlearn/mod/oucontent/view.php?id=98501&section=_unit2.3.3) connects melting near body temperature with the texture of chocolate. The fixed wait and single spoon stroke are design choices for observing softening at home.
+[Purdue Extension’s guide to tempering](https://extension.purdue.edu/extmedia/FS/FS-153-W.pdf) describes the different melting temperatures of cocoa butter crystals. Table 1 relates the crystal forms to texture, and the introduction explains why tempered chocolate melts near mouth temperature. The fixed wait and single spoon stroke are design choices for observing softening at home.
 
 ## 🔬 Checked science
 
@@ -38,12 +38,13 @@ The static model establishes fit only. Buoyancy, heat transfer, the smear test, 
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Softening chocolate* and update the supporting notes.
 - **v1.1** — Add checked-science sources for melting, cocoa butter, conduction and scald safety.
 - **v1.0** — Introduce *Softening chocolate* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Cocoa Processing: Tempering (FS-153-W), Purdue Extension. <https://extension.purdue.edu/extmedia/FS/FS-153-W.pdf>. "It yields a glossy product with a melting temperature close to the temperature of the mouth". Fetched 2026-12-15.
 
-[^2]: OpenLearn chocolate unit, section 2.3.3, The Open University. <https://www.open.edu/openlearn/mod/oucontent/view.php?id=98501&section=_unit2.3.3>. "Thus it melts in your mouth (36.9 °C) but not in your hand, which is usually cooler." Fetched 2026-12-15 (WebFetch only).
+[^2]: Cocoa Processing: Tempering (FS-153-W), Purdue Extension, Table 1. <https://extension.purdue.edu/extmedia/FS/FS-153-W.pdf>. "Melt easily, soft, crumbly." Fetched 2026-12-15.
 
 [^3]: Cocoa Processing: Tempering (FS-153-W), Purdue Extension. <https://extension.purdue.edu/extmedia/FS/FS-153-W.pdf>. "Cocoa butter is the fat component of chocolate that forms crystals with different structures". Fetched 2026-12-15.
 

@@ -1,6 +1,6 @@
 # 💃 Cam-driven dancer
 
-A plate cam turns against a small flat square and makes the dancer rise and fall. A centred circle, an offset circle and a centred oval each turn on the same axle. Change the rotating profile while keeping the follower, hand-turn direction and number of turns fixed. Count complete rises in one slow turn. The piston and crank has a pinned joint and compares stroke lengths. This lab uses a cam edge and a resting follower to compare rises per turn. [Exploratorium Tinkering Studio cardboard automata](https://www.exploratorium.edu/sites/default/files/tinkering/files/Instructions/cardboard_automata_guide_final_screen.pdf)
+A plate cam turns against a small flat square and makes the dancer rise and fall. A centred circle, an offset circle and a centred oval each turn on the same axle. Change the rotating profile while keeping the follower, hand-turn direction and number of turns fixed. Count complete rises in one slow turn. The piston and crank has a pinned joint and compares stroke lengths. This lab uses a cam edge and a resting follower to compare rises per turn. [Carnegie Mellon’s chapter on cams](https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt6.html) explains how the rotating cam moves the follower.
 
 ## 🧰 Setup
 
@@ -20,7 +20,10 @@ The model swept each cam through one revolution in 5° steps. The centred circle
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Cam-driven dancer* and update the supporting notes.
+
 - **v1.1** — Clarify the cam reason, reword steps and challenge, and add checked-science sources.
+
 - **v1.0** — Introduce *Cam-driven dancer* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Chapter 6 Cam Mechanisms, Mechanisms course notes, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt6.html>. "By rotating the cams in the figure below, the bars will have either translational or oscillatory motion." Fetched 2026-12-15.

@@ -16,6 +16,7 @@ Every scientific or factual claim a child reads needs a checked source. That cov
 
 - **Where.** In a lab, list the claims in the README section `## 🔬 Checked science`, one bullet per claim with a footnote marker. In a chapter, list them in `content/chapters/<slug>/references.md`, under one heading per lesson slug and one bullet per principle and case key. Printed pages stay unchanged.
 - **Footnote.** Each footnote names the source, its publisher, the URL, a quote of at most 25 words copied from the page and the ISO date fetched, in this order: `[^1]: Title, publisher. <https://example.org/page>. "Quote." Fetched 2026-12-15.`
+- **PDF links.** Prefer a stable publisher page or DOI that provides the cited edition or its full text. Give the chapter, section or printed page so readers can find the passage. Open the document itself to verify the quotation. Keep the direct PDF link when no precise landing page exists.
 - **Fetch, read, match.** Open the page in the same session, find the sentence that supports the claim and copy it exactly. Never cite from memory, from a search snippet or from a URL you did not open. A source for one claim does not cover a different claim.
 - **If it fails.** When the page cannot be opened or does not support the claim, write `unable to verify` in the bullet, add no URL and change the card to what a source does support, or list the claim for the family. A simplified model line (a flat wedge for a cold front, ideal numbers) says in the bullet where it stops being true.
 - **Independent check.** A second agent reopens a sample of the footnotes and compares each quote with the page. A quote that is not on the page is an invented citation: replace the entry.
@@ -36,4 +37,4 @@ Do not use blogs, video sites, forums, shops, generated summaries or an anonymou
 
 [Project credits](../README.md#-credits-and-licenses) cover the project’s own material to the extent the contributors can license it. A reference link does not grant permission to reuse a source. Identify exceptions alongside the affected material. Where rights remain unclear, seek permission, replace the element or hold it for review.
 
-For background, see the [Czech Copyright Act, especially sections 2 and 5](https://www.e-sbirka.cz/sb/2000/121) and the [scope of CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.en). Ask a qualified adviser to assess disputed or high-risk uses.
+For background, see the [Czech Copyright Act, especially sections 2 and 5](https://e-sbirka.gov.cz/sb/2000/121) and the [scope of CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.en). Ask a qualified adviser to assess disputed or high-risk uses.

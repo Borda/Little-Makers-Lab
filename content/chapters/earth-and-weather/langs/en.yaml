@@ -1,62 +1,75 @@
 title: Earth and geology
 question: Why does a puddle form in this exact spot after rain?
-invitation: Rain has cut grooves in the path. Where did the soil go and where might you find it?
+invitation: Rain has cut grooves in the path. Where did the soil go and where can you find it? And what bends rocks where rain never reaches?
 lessons:
   runoff:
     title: Where will a raindrop go?
-    principle: A tiny river crosses the playground after a shower. Gravity pulls water downhill. It collects in a dip until it soaks in, evaporates or spills over the edge.
+    principle: A tiny river crosses the playground after a shower. Gravity pulls water downhill. It collects in a dip until it soaks in or spills over the edge.
     cases:
       pavement:
         - Sloping pavement
         - The pavement slopes gently towards the lawn. Rainwater runs onto the grass where it can soak into the soil.
       river-model:
-        - A tyre track
-        - A shallow groove guides water downhill along one path. The stream carries soil away and deepens the groove.
+        - Bend in a stream
+        - At a bend the current presses on the outer bank and carries soil away. By the inner bank it slows and drops sand. Where is the shallow part?
       drain:
         - Grating by the kerb
-        - Water runs down to a low grating. When leaves block the holes, a puddle forms just in front of it.
+        - Water runs down to a low grating. If leaves blocked the holes, where do you think a puddle would form?
   layers:
     title: What is hiding under the grass?
-    principle: You walk across the same green lawn every day. What lies under the roots? A narrow drill can take out a cylinder of soil or rock. The sample shows the order and thickness of the layers at that spot.
+    principle: You walk across the same green lawn every day. What lies under the roots? A narrow drill pulls out a cylinder of soil. It shows how the layers follow each other at that spot. Each new layer settles on top, so the lower layers are usually older.
     cases:
       geological-core:
         - Soil from a flower bed
         - You see only the top of the soil in a flower bed. A core may reveal lighter clay under the dark soil.
-      cake:
-        - Layer cake
-        - Chocolate icing can hide cream and sponge. A narrow slice cut all the way down shows the order of the layers.
-      puddle-sediment:
-        - Sediment in a puddle
-        - After rain, sand settles at the bottom of a puddle. After the next shower, a new layer of fine mud can cover it.
+      fossil-record:
+        - Shells in two quarries
+        - Two distant quarries hold the same fossil shell. That species lived only briefly, so both layers probably formed at about the same time.
+      spinning-eggs:
+        - An egg left whole
+        - No drill reaches the Earth's core. Earthquake waves show that its outer part is liquid and its inner part solid. How can you tell a raw egg without cracking it?
   folds:
     title: Who bent the stripes in the cliff?
-    principle: From the train you spot wavy stripes in a cliff. Deep underground, rocks pushed against each other from both sides for a very long time. In places the layers bent. We call each bend a fold.
+    principle: From the train you spot wavy stripes in a cliff. The huge plates of the Earth's surface slowly shift and push on rocks from the sides. Deep underground it is hot and the rock is squeezed hard, so the layers bend instead of cracking. We call each bend a fold.
     cases:
       rug:
         - A small rug
         - Push the two ends of a rug towards each other. Where can all the fabric go? It rises into a hump in the middle.
-      sleeve:
-        - Jumper sleeve
-        - Push your sleeve up to your elbow. Lots of little folds now crowd together on a shorter stretch of your arm.
+      fault-road:
+        - Broken road
+        - Near the surface, rock is brittle. When plates jerk, the rock cracks and the ground shakes. A road across the fault tears apart.
       rock-folds:
         - A striped cliff
         - Trace the palest layer with your finger. The same layers follow it on either side, even round the bends.
+  plates:
+    title: Why does the ground move under your feet?
+    principle: The Earth's surface is not one piece. It is made of huge plates that slowly shift. Where plates move apart, new rock fills the gap. When plates stick and then jerk, the ground shakes.
+    cases:
+      seafloor-spreading:
+        - A seam in the ocean
+        - In the middle of the ocean, plates move apart. Hot rock rises from deep below and hardens in the gap into new seafloor.
+      drifting-continents:
+        - A jigsaw on the globe
+        - The plates carried Africa and South America apart. Find their coasts on a globe. Do they fit together?
+      homemade-seismograph:
+        - Wiggles on paper
+        - When plates jerk, the ground shakes. The heavy tip of a seismograph stays almost still, so the paper under it records wiggles.
   soil-and-rain:
     title: Why does a puddle turn brown?
-    principle: Rain beats on bare soil. Drops loosen tiny grains. Some water soaks in and the rest flows downhill carrying grains. When the flow stops, the grains start sinking.
+    principle: Rain beats on bare soil. Drops loosen tiny grains. Some water soaks in and the rest flows downhill carrying grains. In a still puddle the grains sink. The finest sink very slowly, so the puddle stays brown the longest.
     cases:
       soil-erosion:
         - Mulched bed
-        - Leaves catch drops and soften their impact. Water may carry away fewer grains from the soil below.
+        - Drops land on a layer of leaves, not on bare soil, so fewer grains are knocked loose. Leaves and roots slow the water running over the ground. Which bed will lose more soil?
       soil-permeability:
         - Wet path
-        - Sand grains often leave wider gaps than clay particles. Water can pass through those gaps faster.
+        - On a sandy path rain soon soaks away, but a puddle stays on clay. Clay pores are poorly connected, so water gets through poorly.
       sediment-jar:
         - Muddy puddle
-        - In still water, large sand grains usually settle before fine clay particles.
+        - In still water, heavy sand sinks first. Water brakes fine clay, so it drifts down very slowly.
   divide:
     title: Which way will the drop roll?
-    principle: Two drops fall side by side on a ridge. They may end up in different rivers. A drainage divide separates land that drains towards one stream from land that drains towards another.
+    principle: Two drops fall side by side on a ridge. Each runs down the slope it landed on, so they may end up in different rivers. A drainage divide separates land that drains towards one stream from land that drains towards another.
     cases:
       watershed-ridge:
         - Roof ridge
@@ -66,17 +79,30 @@ lessons:
         - You can see two valleys from the dip between two peaks. A raindrop can run into either valley, depending on where it lands.
       contour-map:
         - Lines on a map
-        - A contour line joins places at the same height. Closely spaced lines tell you the slope is steep.
+        - A contour line joins places at the same height. Water runs downhill, so across the lines. Where they crowd together the slope is steeper and it flows faster.
   travellers:
     title: Where did the corners go?
-    principle: A stone below a cliff has sharp edges. In a stream you find smooth pebbles too. As the current rolls them along the bed, tiny pieces chip away when the stones collide.
+    principle: A stone below a cliff has sharp edges. In a stream you find smooth pebbles too. The current rolls stones along the bed, and each collision chips off the corners that stick out first. So the stone gets smaller and rounder on its way.
     cases:
       pebble-rounding:
         - Rolling stones
         - Corners stick out, so they often hit first. Which piece of chalk do you think would round off fastest?
-      rock-sorting:
-        - Paving stones
-        - Some paving stones look like a mix of coloured grains. Others look uniform. See how many groups you can spot.
-      grain-sieve:
-        - Sand sieve
-        - At the playground, fine sand slips through the holes. Larger stones stay on top even when they match the colour of the sand.
+      river-bed:
+        - Pebbles by a river
+        - Upstream the stones are bigger and more angular, downstream smaller and rounder. Which travelled further?
+      glass:
+        - Sea glass
+        - Waves roll a piece of broken glass in the sand. The knocks can wear its sharp edges down, as they do on stones, so a smooth pebble of glass is left.
+  wind:
+    title: Where does the wind take ash and sand?
+    principle: On a beach the wind blows sand into your shoes. It holds the smallest grains in the air and carries them far, while sand only hops along the ground. Where the wind weakens, grains drop and pile up.
+    cases:
+      volcanic-ash:
+        - Ash after an eruption
+        - Ash falls from high up for a long time. Meanwhile the wind carries it, so it covers villages in a band downwind. Which side of the volcano?
+      sand-dunes:
+        - Dune behind a tuft of grass
+        - A tuft of grass holds sand in place, so sand piles up behind it and a small dune grows.
+      snow:
+        - Drift behind a fence
+        - Wind carries snow towards a fence. Watch where the snow lands and where a drift grows.

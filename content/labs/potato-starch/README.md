@@ -6,7 +6,7 @@ Watch one freshly strained sample at 0, 5 and 15 minutes. Predict whether a pale
 
 - The John Innes Centre grates potato, rinses it with water, strains through a sieve, lets the starch settle and pours off the water. This card adapts the extraction to one 100 ml cold rinse and three observations of the same cup. [John Innes Centre, Bio-plastics](https://jic.ac.uk/app/uploads/2020/03/Bioplastics-potato-final.pdf#page=1).
 - The University of York explains the cloudiness as particles suspended in water. The pale sediment is starch-rich and can contain other potato solids. The extraction and settling rate depend on the potato, grating and sieve. A visible layer after 15 minutes is a question for the trial. If the water stays cloudy, observe again after another 15 minutes. [University of York, Potatoes to Plastics](https://www.york.ac.uk/ciec/resources/primary/potatoes-to-plastics/).
-- The adult grates and helps transfer the water at a stable kitchen table. Use clear, unbreakable drinkware. Stop to wipe spills and keep all samples out of food preparation. [New York State Department of Health, Cleanliness and Safety Rules](https://www.health.ny.gov/prevention/nutrition/resources/cleansafety.htm).
+- The adult grates and helps transfer the water at a stable kitchen table. Use clear, unbreakable drinkware. Stop to wipe spills immediately and dry the floor.[^5] Keep all samples out of food preparation.
 - Estimated household consumables are CZK 5–15 for one potato and tap water. Reuse a bowl, spoon, fine sieve, grater, measuring jug, clear plastic cup and clock. No purchases recorded.
 
 ## 📐 Geometry
@@ -23,8 +23,11 @@ Watch one freshly strained sample at 0, 5 and 15 minutes. Predict whether a pale
 
 ## 📝 Changelog
 
+- **v2.0** — Replace inaccessible sources for *Starch from a potato* and update the supporting notes.
 - **v2.0** — Add checked-science sources, change the sieve and timing steps, and replace the stirring idea with a drying challenge.
 - **v1.0** — Introduce *Starch from a potato* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^5]: Slips and trips, Health and Safety Executive. <https://www.hse.gov.uk/cleaning/topics/slips.htm>. "Ensure spillages are cleaned up immediately and the floor is left dry." Fetched 2026-12-15.
 
 [^1]: Bio-plastics, John Innes Centre. <https://jic.ac.uk/app/uploads/2020/03/Bioplastics-potato-final.pdf>. "Leave the cup to stand for 10 minutes, the starch should sink to the bottom" Fetched 2026-12-15.
 

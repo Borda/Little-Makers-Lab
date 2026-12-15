@@ -15,7 +15,7 @@ The [model](scripts/salt_crystals.py) measured three 4 cm circles on a 16 cm fla
 ## 📚 Sources
 
 - Room-temperature evaporation leaves the dissolved salt as crystals. Cubic faces can be visible under magnification. This card adapts the dish observation to equal small samples with a plain-water control and no heater. [Royal Society of Chemistry, Investigating evaporation](https://edu.rsc.org/download?ac=514059#page=2)
-- The American Chemical Society uses shallow containers and observes the residue the next day. Check for dryness and allow longer when necessary. [American Chemical Society, Dissolving and Back Again](https://www.acs.org/education/resources/k-8/inquiryinaction/fifth-grade/chapter-1-investigating-matter-at-the-particle-level/lesson-1-3--dissolving-and-back-again.html)
+- [Indiana University’s Growing Crystals activity](https://igws.indiana.edu/outreach/lesson_plans/growing.html) leaves a salt solution undisturbed in a shallow dish for several days. Here the samples are smaller. Check that all three are dry before comparing them.
 
 ## 🔬 Checked science
 
@@ -26,6 +26,7 @@ The [model](scripts/salt_crystals.py) measured three 4 cm circles on a 16 cm fla
 
 ## 📝 Changelog
 
+- **v1.2** — Cite Indiana University for growing crystals in a shallow dish.
 - **v1.2** — Rename the table rows, shorten the steps and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Crystals on a saucer* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -11,7 +11,7 @@ Use a rimmed tray on a stable indoor table. Prepare two smooth, unbroken 12 × 8
 3. Place ten drops at the centreline, 3 cm downhill from the top of the roof. After ten seconds lift the foil without spilling onto the paper. Record wet or dry. Wipe both faces of the foil and the tray and replace the paper for every test.
 4. Count dry squares for each arrangement. If the drops miss the joint, the tiles slip or water enters from the sides, reset and repeat with fresh paper. Identical results are possible. For the optional 3 cm overlap, centre the new joint and repeat with additional water and paper.
 
-The [Building America Solution Center](https://basc.pnnl.gov/resource-guides/metal-roofs) explains how overlapping an upper panel over the lower panel directs water out. The foil, paper indicator, dimensions, drop count and timing are our own tabletop design. Creases, surface wetting and drop size may affect the result.
+The March 2025 draft of the [2024 Residential Code of New York State](https://dos.ny.gov/system/files/documents/2025/03/2024-rcnys-compressed.pdf) calls this overlap “shingle fashion”. The uphill tile covers the upper edge of the downhill tile so that water runs across the joint. The foil, paper indicator, dimensions, drop count and timing are our own tabletop design. Creases, surface wetting and drop size may affect the result.
 
 ## 📐 Geometry
 
@@ -25,14 +25,15 @@ Allow 25 minutes, about CZK 5–15 for foil, paper and water, and no new tools i
 
 ## 🔬 Checked science
 
-- Roofing is laid so that the top layer laps over the bottom layer, which stops water from draining behind the lower layer. The source describes metal roofing, and the card uses foil tiles as a tabletop model of the same overlap.[^1]
+- Laying the uphill tile over the downhill tile helps water drain off the roof and keeps it from entering the joint. The foil tiles model the direction of the overlap.[^1]
 - Spilled water must be cleaned up at once and the floor left dry, because wet floors cause slips.[^2]
 
 ## 📝 Changelog
 
+- **v1.1** — Document overlapping roof layers using the New York residential code draft.
 - **v1.1** — Add a dry napkin for drops, reword the wet-paper steps and extend the overlap reason.
 - **v1.0** — Introduce *Tiled roof* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Metal Roofs, Building America Solution Center (U.S. Department of Energy, PNNL). <https://basc.pnnl.gov/resource-guides/metal-roofs>. "where the top layer of the panel or flashing laps over the bottom layer to prevent water from draining behind the bottom layer." Fetched 2026-12-15.
+[^1]: 2024 Residential Code of New York State, March 2025 draft, Chapter 2, Shingle Fashion, International Code Council and New York State Department of State. <https://dos.ny.gov/system/files/documents/2025/03/2024-rcnys-compressed.pdf>. "upper layers of material are placed overlapping lower layers of material to provide drainage and protect against water intrusion" Fetched 2026-12-15.
 
 [^2]: Slips and trips, Health and Safety Executive. <https://www.hse.gov.uk/cleaning/topics/slips.htm>. "Ensure spillages are cleaned up immediately and the floor is left dry." Fetched 2026-12-15.

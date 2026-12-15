@@ -8,7 +8,7 @@ The model shows the suspended spiral over the bowl. The ruler rests 4.50 cm onto
 
 ## 📚 Sources and supplies
 
-- The Institute of Physics uses a spiral above a radiator to show air convection. This version uses a bowl of lukewarm water as a tabletop radiator model. The setup requires no working heater. [IOPSpark convection snake](https://spark.iop.org/convection-snake)
+- The Institute of Physics uses a spiral above a radiator to show air convection. This version uses a bowl of lukewarm water as a tabletop radiator model. The setup requires no working heater. [OpenStax on convection](https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer) explains why warm air rises.
 - The adult prepares and replaces the water on a stable indoor table. Keep the table away from fans and open windows. Stop and dry spills. The warm trial uses 38 °C, the upper end of the HSE range for children's bath water. [HSE scald prevention](https://www.hse.ie/babies-children/child-safety/preventing-burns/liquids/)
 - Estimated consumables cost CZK 3–10 for paper, thread and tape. Reuse matching plastic bowls and books and borrow a digital kitchen thermometer. No purchases recorded.
 
@@ -21,6 +21,7 @@ The model shows the suspended spiral over the bowl. The ruler rests 4.50 cm onto
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Paper spiral above a radiator* and update the supporting notes.
 - **v1.2** — Add checked-science sources, flag unverifiable radiator claims, and reword the spiral cutting steps.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Paper spiral above a radiator* with Czech and English instructions, printable illustrations and a 3D assembly model.

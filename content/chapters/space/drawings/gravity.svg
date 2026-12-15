@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="head" d="M0 0L-22 -12L-22 12Z"/>
+  </defs>
+  <rect x="4" y="4" width="626" height="352" rx="29" fill="#173653"/>
+  <rect x="666" y="4" width="330" height="352" rx="29" fill="#173653"/>
+  <g fill="#9EC6EA">
+    <circle cx="62" cy="58" r="4"/><circle cx="118" cy="300" r="3"/><circle cx="470" cy="128" r="3"/>
+    <circle cx="560" cy="248" r="4"/><circle cx="508" cy="318" r="3"/><circle cx="440" cy="232" r="4"/>
+    <circle cx="70" cy="190" r="3"/><circle cx="590" cy="112" r="3"/>
+    <circle cx="700" cy="40" r="3"/><circle cx="968" cy="318" r="4"/><circle cx="975" cy="52" r="3"/>
+  </g>
+  <!-- Left: the Moon's path round Earth. -->
+  <circle cx="250" cy="190" r="135" fill="none" stroke="#4F7395" stroke-width="3" stroke-dasharray="6 10"/>
+  <path d="M250 55H600" fill="none" stroke="#A7CEE6" stroke-width="3" stroke-dasharray="8 8"/>
+  <use xlink:href="#head" x="610" y="55" fill="#A7CEE6"/>
+  <path d="M250 55A135 135 0 0 1 376.9 143.8" fill="none" stroke="#EAF7FF" stroke-width="6" stroke-linecap="round"/>
+  <use xlink:href="#head" transform="translate(381 155) rotate(70)" fill="#EAF7FF"/>
+  <circle cx="250" cy="190" r="58" fill="#3E8ED0" stroke="#8BC4EA" stroke-width="4"/>
+  <path d="M214 160Q236 146 256 162Q246 184 222 186Q206 176 214 160Z" fill="#5DBB7A"/>
+  <path d="M262 200Q290 194 296 214Q282 236 262 230Q252 214 262 200Z" fill="#5DBB7A"/>
+  <path d="M250 84V112" fill="none" stroke="#98F1E5" stroke-width="7" stroke-linecap="round"/>
+  <use xlink:href="#head" transform="translate(250 128) rotate(90)" fill="#98F1E5"/>
+  <path d="M280 55H352" fill="none" stroke="#FFE48B" stroke-width="7" stroke-linecap="round"/>
+  <use xlink:href="#head" x="372" y="55" fill="#FFE48B"/>
+  <circle cx="250" cy="55" r="22" fill="#D9DDE3" stroke="#F4F6F8" stroke-width="3"/>
+  <circle cx="243" cy="49" r="5" fill="#B5BCC6"/>
+  <circle cx="258" cy="62" r="4" fill="#B5BCC6"/>
+  <!-- Right: top view of the gravity well, the marble circles inwards. -->
+  <circle cx="831" cy="180" r="140" fill="#244763" stroke="#8BABCA" stroke-width="4"/>
+  <circle cx="831" cy="180" r="105" fill="#20405C"/>
+  <circle cx="831" cy="180" r="70" fill="#1B3850"/>
+  <circle cx="831" cy="180" r="42" fill="#16304A"/>
+  <path d="M831 60L852 63L871 69L889 79L905 92L919 107L929 123L936 142L940 161L941 180L938 199L932 217L923 233L912 248L898 260L882 269L866 276L848 279L831 279L814 277L798 271L783 263L770 253L759 240L751 226L745 211L742 196L742 180L744 165L749 150L757 137L766 126L777 116L790 109L803 104L817 101L831 101L844 103L857 108L869 115L879 123L887 133L893 144L898 156L900 168L900 180L897 192L893 203L887 213L880 221L871 228L862 233L852 237L841 239L831 238L821 236L812 233L804 228L796 221L791 214L786 206L784 197L783 189L783 178" fill="none" stroke="#EAF7FF" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 7"/>
+  <use xlink:href="#head" transform="translate(783 166) rotate(-90) scale(0.8)" fill="#EAF7FF"/>
+  <circle cx="831" cy="180" r="26" fill="#FF982D"/>
+  <circle cx="825" cy="174" r="18" fill="#FFC23F"/>
+  <path d="M858 60H914" fill="none" stroke="#FFE48B" stroke-width="7" stroke-linecap="round"/>
+  <use xlink:href="#head" x="932" y="60" fill="#FFE48B"/>
+  <circle cx="831" cy="60" r="11" fill="#9ED7ED" stroke="#EAF7FF" stroke-width="3"/>
+</svg>

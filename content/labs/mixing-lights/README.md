@@ -4,7 +4,7 @@ Compare red alone, green alone and both lights at the same spot on a matte white
 
 ## 🔎 Evidence and setup
 
-A matte white surface scatters light from both beams towards the observer. Red and green can appear yellow together. The hue depends on the filters and relative brightness. If a lamp overwhelms the other, start closer to the wall with similar low-power lights. Use clean film that transmits a clear colour. [Exploratorium on additive colour](https://www.exploratorium.edu/exhibits/disagreeing-about-color), [Science World on torch filters](https://www.scienceworld.ca/resource/coloured-shadows/)
+A matte white surface scatters light from both beams towards the observer. Red and green can appear yellow together. The hue depends on the filters and relative brightness. If a lamp overwhelms the other, start closer to the wall with similar low-power lights. Use clean film that transmits a clear colour. [Science Learning Hub on mixing light](https://www.sciencelearn.org.nz/resources/47-colours-of-light), [Science World on torch filters](https://www.scienceworld.ca/resource/coloured-shadows/)
 
 Use an indoor table or counter next to a white wall. A matte white card on a stable support makes a portable screen. Dim the room enough to see the spots while keeping the route around the table visible. Aim at the wall and stop if a lamp warms, a film loosens or glare causes discomfort. Use two ordinary cool, diffuse LED torches, or borrow household phone lights. [Swiss Federal Office of Public Health on LED flashlights](https://www.bag.admin.ch/dam/en/sd-web/-wfBOcyhweZh/faktenblatt-led-taschenlampen.pdf) Estimated cost is CZK 0–40 for film scraps and tape. Existing or borrowed lights and a white wall keep equipment cost at CZK 0.
 
@@ -20,10 +20,11 @@ The studio stages two lenses 20 cm from the wall and compares two single spots a
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Mixing coloured light* and update the supporting notes.
 - **v1.1** — Add checked-science sources on additive colour mixing and blue light.
 - **v1.0** — Introduce *Mixing coloured light* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Disagreeing About Color, Exploratorium. <https://www.exploratorium.edu/exhibits/disagreeing-about-color>. "Red and green light mixed together appear yellow to our eyes." Fetched 2026-12-15.
+[^1]: Colours of light, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/47-colours-of-light>. "For example, red and green lights are used to make our brain perceive the image as yellow." Fetched 2026-12-15.
 
 [^2]: Additive Color Mixing, HyperPhysics, Georgia State University. <http://hyperphysics.phy-astr.gsu.edu/hbase/vision/addcol.html>. "Additive color mixing is the kind of mixing you get if you overlap spotlights in a dark room" Fetched 2026-12-15.
 

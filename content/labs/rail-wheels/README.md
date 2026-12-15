@@ -4,7 +4,7 @@
 
 Will the seam between two tapered paper cups steer towards the middle when released to either side? Use the same cups, rails, board tilt and release line throughout. Compare the direction of seam travel from the centre and from 1 cm to either side, with the same gentle release and the ruler spacing unchanged. Observe the seam before it reaches the towel. If the cups fall off before a movement can be judged, record that and reset the track.
 
-[Questacon’s paper-cup rollers](https://www.questacon.edu.au/learn-and-play/activities/train-wheels) show how the point of contact determines effective wheel size. [Swarthmore’s train-wheel demonstration](https://demos.swarthmore.edu/physics/2022/12/stable-rollers-train-wheel-stability/) compares the stability of two taper orientations. This variant keeps the rims joined and varies the side of the starting offset. The start and finish alone can hide a correction followed by overshoot, so watch the moving seam.
+[Swarthmore’s train-wheel demonstration](https://demos.swarthmore.edu/physics/2022/12/stable-rollers-train-wheel-stability/) compares the stability of two taper orientations and explains how the point of contact determines effective wheel size. This variant keeps the rims joined and varies the side of the starting offset. The start and finish alone can hide a correction followed by overshoot, so watch the moving seam.
 
 ## 🧰 Site and budget
 
@@ -21,6 +21,7 @@ The model shows the centred start. `make model rail-wheels` measured an 8 cm gau
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Wheels on rails* and update the supporting notes.
 - **v1.2** — Add checked-science sources, a board size and a clearer steering reason.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Wheels on rails* with Czech and English instructions, printable illustrations and a 3D assembly model.

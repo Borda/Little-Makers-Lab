@@ -23,9 +23,9 @@ These fit checks project mesh vertices from an ideal point just in front of the 
 
 ## 💡 Sources and precautions
 
-[Science Buddies’ shadow play](https://www.sciencebuddies.org/teacher-resources/lesson-plans/shadow-play) explains how an opaque object interrupts light on its way to a translucent screen. This activity replaces the cut-out puppets with a seated toy. The angle changes which parts block the same paths through the beam.
+[The University of Waikato’s Science Learning Hub](https://www.sciencelearn.org.nz/resources/2771-light-and-shadows) explains how an opaque object blocks light and forms a shadow. This activity uses a seated toy and a translucent screen. The angle changes which parts block the same paths through the beam.
 
-Follow the [Smithsonian Hirshhorn Museum’s torch safety advice](https://hirshhorn.si.edu/explore/mini-art-lesson-illumination-station/). Never look into the light or aim it at eyes. An adult checks that the battery cover is secure and switches off the torch if the screen falls or anyone is dazzled.
+Never look into the light or aim it at eyes. An adult checks that the battery cover is secure and switches off the torch if the screen falls or anyone is dazzled.
 
 ## 🔬 Checked science
 
@@ -33,11 +33,14 @@ Follow the [Smithsonian Hirshhorn Museum’s torch safety advice](https://hirshh
 - Light travels in straight lines, so the shadow follows the outline the bear presents to the torch.[^2]
 - The shape of the object decides the shape of its shadow, so turning the bear changes the ears you see.[^3]
 - A point-like light gives a sharp shadow.[^4] Simplified: the torch is a wide beam, not a point, so real shadow edges are softer than the card model.
-- Never aim the torch at anyone’s eyes: unable to verify with a source opened in this session.
+- Never aim the LED torch at anyone’s eyes.[^5]
 
 ## 📝 Changelog
 
+- **v1.1** — Refresh the sources and supporting notes for *Shadow theatre*.
+
 - **v1.1** — Add checked-science sources behind each shadow claim.
+
 - **v1.0** — Introduce *Shadow theatre* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Light and shadows, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/2771-light-and-shadows>. "If the object they hit is opaque, the light cannot pass through, and a shadow forms." Fetched 2026-12-15.
@@ -46,4 +49,6 @@ Follow the [Smithsonian Hirshhorn Museum’s torch safety advice](https://hirshh
 
 [^3]: Light and shadows, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/2771-light-and-shadows>. "The shape of the object determines the shape of the shadow." Fetched 2026-12-15.
 
-[^4]: Law of Geometric Propagation, Geometric Optics lecture notes, University of Texas at Austin. <https://farside.ph.utexas.edu/teaching/316/lectures/node126.html>. "an opaque object illuminated by a point source of light casts a sharp shadow whose dimensions can be calculated using geometry." Fetched 2026-12-15.
+[^4]: Shadows, Physics Undergraduate Labs, University of Colorado Boulder. <https://physicslabs.colorado.edu/demos/optics/geometrical-optics/straight-line-propagation/shadows/>. "A point source (Mini Maglite) casts sharp shadows" Fetched 2026-12-15.
+
+[^5]: Light, lighting and screens, Swiss Federal Office of Public Health. <https://www.bag.admin.ch/en/light-lighting-and-screens>. "Never aim the beam of an LED flashlight at the eyes of another person or animal." Fetched 2026-12-15.

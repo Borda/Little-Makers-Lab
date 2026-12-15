@@ -22,7 +22,7 @@ Reusing paper and borrowing a pencil, ruler and children's scissors gives an est
 
 ## 📚 Sources
 
-- [Open University, Teaching mathematics, week 7](https://www.open.edu/openlearn/mod/oucontent/view.php?id=83403&section=3.2) demonstrates the 180° angle sum by tearing off triangle corners. The three trial shapes and ruler check are the lab's choices. The physical result illustrates the theorem.
+- [Australian Mathematical Sciences Institute](https://amsi.org.au/ESA_middle_years/Year7/Year7_2cS/Year7_2cS_R2_pg1.html) demonstrates the 180° angle sum by tearing off triangle corners. The three trial shapes and ruler check are the lab's choices. The physical result illustrates the theorem.
 - [NHS Gloucestershire Health and Care, Children's Occupational Therapy](https://www.ghc.nhs.uk/our-teams-and-services/children-and-young-people/physical-health/childrens-occupational-therapy/) recommends suitable children's scissors, supervision and a stable sitting position.
 
 ## 🔬 Checked science
@@ -35,6 +35,7 @@ Reusing paper and borrowing a pencil, ruler and children's scissors gives an est
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Angles from a paper triangle* and update the supporting notes.
 - **v1.1** — Add checked-science sources, add a colour-the-corners step and rewrite the angle-sum explanation.
 - **v1.0** — Introduce *Angles from a paper triangle* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -13,22 +13,31 @@ The [scene](scripts/cabbage_indicator.py) lines up three 4 cm inside diameter cu
 ## 🔬 Checked science
 
 - Red cabbage contains a pigment, an anthocyanin, whose colour changes with acidity.[^1]
-- Acid gives pink or dark red, the middle gives violet and a base gives blue, then blue-green and green-yellow.[^2] The handout's colours are approximate pH bands for its own juice; the card's "redder in lemon, bluer in baking soda" follows that order, and real hues depend on the cabbage and the amounts.
+- Lemon juice can turn the extract pink or red.[^2] Baking soda solution can turn it blue or green.[^5] The card compares each sample with the water control because the exact hues can vary.
 - unable to verify: "That is why red cabbage is cooked with vinegar." No source for the cooking practice was opened.
-- unable to verify: goggles, adult help and no tasting. The American Chemical Society safety page cited below blocks automated reading, so it was not opened.
+- Wear goggles during the experiment.[^3] Do not taste any samples.[^4] The family water guidance calls for adult help with the liquids.
 
 ## 📚 Sources
 
-- [American Chemical Society, Red Cabbage Indicator](https://www.acs.org/education/activities/red-cabbage-indicator.html) shows cold extraction in a closed bag and describes the pigment's response to acids and bases. This card uses small samples of three kitchen ingredients.
-- [American Chemical Society, Chemistry Color Changers](https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/chemistry-color-changers.html) demonstrates applying cabbage pigment and a test liquid to paper. This card uses separate stained coffee filter strips and baking soda solution.
-- [American Chemical Society, Science Safety Tips](https://www.acs.org/education/celebrating-chemistry-editions/2023-ncw/science-safety-tips.html) supports adult supervision, goggles and avoiding tasting. See the [family water guidance](../../guide/langs/en.md).
+- [Australian National University’s cabbage indicator experiment](https://science.anu.edu.au/engagement/science-lab-experiments-home-school/diy-red-cabbage-ph-test) describes blending cabbage with water and explains how the extract changes colour in acid. This card uses a sealed bag for extraction and compares the same three liquids in the extract and on stained coffee filter strips.
+- [Carnegie Mellon University’s laboratory safety rules](https://www.cmu.edu/gelfand/k12-educational-resources/super-sleuths/laboratory-safety.html) require eye protection, prohibit eating and drinking and call for immediate spill cleanup. Do not taste the samples. Follow the [family water guidance](../../guide/langs/en.md) for adult supervision.
 
 ## 📝 Changelog
 
+- **v1.2** — Update the sources for cabbage indicators and laboratory safety.
+
 - **v1.2** — Rework the procedure with timed soaking and goggles, correct the minutes, and add checked-science sources.
+
 - **v1.1** — Shorten the English text to fit the printable layout.
+
 - **v1.0** — Introduce *Cabbage pH indicator* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Red Cabbage Lab: Acids and Bases, Stanford University outreach handout. <http://www.stanford.edu/~ajspakow/downloads/outreach/ph-student-9-30-09.pdf>. "see a color change produced by a pigment called flavin (an anthocyanin) in red cabbage". Fetched 2026-12-15.
+[^1]: DIY Red Cabbage pH Test, Australian National University. <https://science.anu.edu.au/engagement/science-lab-experiments-home-school/diy-red-cabbage-ph-test>. "Red cabbage contains a natural pigment called anthocyanin. This pigment changes colour when it comes into contact with substances that have different pH levels." Fetched 2026-12-15.
 
-[^2]: Red Cabbage Lab: Acids and Bases (colour row of the pH table, acid pH 1 to 4 first, pH 8 to 12 last), Stanford University outreach handout. <http://www.stanford.edu/~ajspakow/downloads/outreach/ph-student-9-30-09.pdf>. "Pink Dark Red Violet Blue Blue- Green Green- Yellow". Fetched 2026-12-15.
+[^2]: DIY Red Cabbage pH Test, Australian National University. <https://science.anu.edu.au/engagement/science-lab-experiments-home-school/diy-red-cabbage-ph-test>. "Acidic solutions, such as lemon juice, cause the indicator to turn pink or red." Fetched 2026-12-15.
+
+[^5]: DIY Red Cabbage pH Test, Australian National University. <https://science.anu.edu.au/engagement/science-lab-experiments-home-school/diy-red-cabbage-ph-test>. "Basic solutions, such as bi-carb soda, cause the indicator to turn blue or green." Fetched 2026-12-15.
+
+[^3]: Laboratory Safety for Students, rule 1, Carnegie Mellon University. <https://www.cmu.edu/gelfand/k12-educational-resources/super-sleuths/laboratory-safety.html>. "You must wear safety glasses or goggles at all times" Fetched 2026-12-15.
+
+[^4]: Laboratory Safety for Students, rule 3, Carnegie Mellon University. <https://www.cmu.edu/gelfand/k12-educational-resources/super-sleuths/laboratory-safety.html>. "No eating or drinking is ever permitted during an experiment." Fetched 2026-12-15.

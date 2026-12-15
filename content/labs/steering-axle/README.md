@@ -30,7 +30,7 @@ The model checks rigid fit. It assumes concentric holes, even caps and centred s
 
 ## 📚 Sources and adaptations
 
-- [Science Buddies, Build a Wind-Powered Car](https://www.sciencebuddies.org/stem-activities/wind-powered-car) uses caps and skewers in straw bearings. This version replaces the sail with a hand push, adds two steering lines and reserves cutting hard parts and piercing for the adult.
+- [Sesame Workshop’s elastic band car](https://sesameworkshop.org/resources/make-an-elastic-band-energy-car/) uses bottle caps as wheels and wooden skewers that turn inside straws. This version uses a hand push, adds two steering lines and reserves cutting hard parts and piercing for the adult.
 - [MIT, How a Differential Works](https://web.mit.edu/2.972/OldFiles/www/reports/differential/differential.html) explains why the outer wheel travels farther. Because two identical caps grip the same shaft, at least one must slip during a turn. A reproducible turning radius is uncertain.
 - [American Academy of Pediatrics, Choking Prevention](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx) supports keeping detachable small parts out of reach of young children.
 
@@ -44,6 +44,7 @@ The model checks rigid fit. It assumes concentric holes, even caps and centred s
 
 ## 📝 Changelog
 
+- **v1.1** — Cite Sesame Workshop for the wheel and axle construction.
 - **v1.1** — Add checked-science sources on rolling friction, turning wheels and small-part safety.
 - **v1.0** — Introduce *Steering with the front axle* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

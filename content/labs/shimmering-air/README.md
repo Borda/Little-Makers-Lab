@@ -2,7 +2,7 @@
 
 ## 🧪 Family trial
 
-Look from one shaded spot across warm paving at a fixed, contrasting edge near the ground, such as the lower edge of a closed gate. Use the same edge and viewing spot each time. Crouch and stand in turn, watching for 10 seconds at each height. Record three pairs of yes/no observations for an edge that appears to move. A bright, sunny spell and a long, clear view along the surface improve the chance of shimmer. A still edge is a valid observation and the comparison can be repeated after the pavement warms on another suitable day. Dark surfaces compares heating, and Coin refraction shows bending at the air–water boundary. This experiment looks for moving optical distortion where warm and cool air mix. [Harvard's hot road demonstration](https://sciencedemonstrations.fas.harvard.edu/presentations/hot-road-mirage) explains refraction along warm pavement. [The University of California's visibility study](https://misclab.umeoce.maine.edu/education/VisibilityLab/reports/SIO_58-35.pdf#page=3) explains the variation in rising warm air that makes an edge appear to shimmer.
+Look from one shaded spot across warm paving at a fixed, contrasting edge near the ground, such as the lower edge of a closed gate. Use the same edge and viewing spot each time. Crouch and stand in turn, watching for 10 seconds at each height. Record three pairs of yes/no observations for an edge that appears to move. A bright, sunny spell and a long, clear view along the surface improve the chance of shimmer. A still edge is a valid observation and the comparison can be repeated after the pavement warms on another suitable day. Dark surfaces compares heating, and Coin refraction shows bending at the air–water boundary. This experiment looks for moving optical distortion where warm and cool air mix. [Andrew Young at San Diego State University](https://aty.sdsu.edu/mirages/mirintro.html) explains how light bends in air above hot ground. [The University of California's visibility study](https://misclab.umeoce.maine.edu/education/VisibilityLab/reports/SIO_58-35.pdf#page=3) explains the variation in rising warm air that makes an edge appear to shimmer.
 
 ## 🏠 Supplies and site
 
@@ -20,6 +20,7 @@ The [scene](scripts/shimmering_air.py) checks two illustrative eye heights of 35
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Heat shimmer* and update the supporting notes.
 - **v1.2** — Add checked-science sources behind the heat shimmer explanation and the heat safety advice.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Heat shimmer* with Czech and English instructions, printable illustrations and a 3D assembly model.

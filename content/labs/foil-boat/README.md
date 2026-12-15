@@ -1,6 +1,6 @@
 # ⛵ Aluminium foil boat
 
-How does the width of a square hull affect the number of blocks it can carry before water comes over the rim? [NOAA’s boat activity](https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/build-a-boat) explains the upward force from displaced water. [Science Buddies](https://www.sciencebuddies.org/stem-activities/aluminum-foil-boats-float) compares foil boats with coins. Here the child keeps the side height constant, stacks wooden cubes and stops at the first water inside. The [raft rudder](../raft-rudder/README.md) explores steering instead.
+How does the width of a square hull affect the number of blocks it can carry before water comes over the rim? [NOAA’s boat activity](https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/build-a-boat) explains the upward force from displaced water and tests foil boats with small weights such as pennies. Here the child keeps the side height constant, stacks wooden cubes and stops at the first water inside. The [raft rudder](../raft-rudder/README.md) explores steering instead.
 
 ## 🧪 Family trial
 
@@ -25,6 +25,7 @@ The model treats the foil as a thin surface and shows the outside of each corner
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Aluminium foil boat* and update the supporting notes.
 - **v1.1** — Add checked-science sources behind each buoyancy claim.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Aluminium foil boat* with Czech and English instructions, printable illustrations and a 3D assembly model.

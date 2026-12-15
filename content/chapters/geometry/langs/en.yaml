@@ -4,72 +4,114 @@ invitation: You are wrapping a gift. How can you find how much paper to use and 
 lessons:
   scale:
     title: Will the desk fit under the window?
-    principle: Each centimetre on your room plan stands for 50 cm in real life. Shrink the desk to the same scale and you can try out places for it.
+    principle: Each centimetre on your room plan stands for 50 cm in real life. You divide every length by the same number, so shapes and gaps keep their proportions. What fits on the plan fits on the floor of the room. That is why people try out furniture on paper first. Compare the height of the desk with the windowsill separately.
     cases:
       room-plan:
         - Paper desk
         - The real top measures 120 × 60 cm. Divide both lengths by fifty. The top on the plan measures 2.4 × 1.2 cm.
       string-compass:
         - A round pond
-        - Stretch a string from the centre of a pond to its edge. How long should the string be for a drawing at half size?
+        - You trace a pond with a string stretched from a peg in the middle. On a plan where 1 cm stands for 50 cm, a 6 cm string is enough. How long is the string in the garden?
       measuring-pi:
         - Toy train wheels
-        - A wheel a tenth as wide has a tenth of the distance around its rim. How many diameters fit around it?
+        - A toy wheel is a real wheel made smaller. Make a wheel ten times smaller and both its diameter and its rim get ten times shorter. How many of its diameters fit around the small wheel?
     sketch: Draw space for a chair on the plan.
   area:
     title: Same fence, bigger garden?
-    principle: Matt moved the corners of a fence. The garden still has a perimeter of 16 units. Has the number of squares inside changed? That count gives you the area.
+    principle: Matt moved the fence corners, but the fence is still 16 units long. Count the squares inside to find the garden's area. In a narrow garden the long sides run close together, leaving only a strip. With a fence of 16 units, a 4 × 4 square garden holds the most squares.
     cases:
-      bed:
-        - Long garden bed
-        - Two rows of six make room for twelve seedlings. Each seedling gets one square of the garden bed.
+      palm-area:
+        - Handprint
+        - The outline of a hand has no straight sides. The whole squares inside are easy to count. Two halves at the edge make one whole square. How many squares does your palm cover?
       constant-perimeter:
         - Rabbit run
-        - Three rows of five give the run 15 squares. The same length of fence surrounds three extra squares here.
+        - A run of three rows of five has 15 squares. That is three squares more than a run of two rows of six, even though both fences are the same length.
       tangram-cat:
         - A cat from a square
         - Use all seven pieces to make a cat without gaps or overlaps. Does the area change? What about the perimeter?
     sketch: Draw a square with a perimeter of 16 units.
   patterns:
     title: Which tile is missing?
-    principle: In the hallway, two teal tiles follow each orange one. Find the shortest group that repeats. You can use it to work out what is hidden under the mat.
+    principle: In the hallway, two teal tiles follow each orange one. The tiler lays the same group of three over and over. Once you find it, you know which tile lies under the mat too.
     cases:
       tile-pattern:
         - On the floor
-        - Split the row into groups of three. Which colour starts each group? Which colour goes in tenth place?
+        - Split the row into groups of three, starting from the beginning. Which colour starts each group? Which colour goes in tenth place?
       beads:
         - Beads on a string
         - Thread two balls and a cube, then repeat. You can spot a mistake by feeling the shapes with your eyes closed.
-      border:
-        - Tablecloth border
-        - There is room for twelve pictures along the edge. How many whole groups of three will fit?
+      week:
+        - Days of the week
+        - After Sunday comes Monday again. A week is a group of seven days that repeats over and over. Today is Monday. Which day will it be in ten days?
     sketch: Draw your own pattern and hide one piece.
   right-angles:
     title: How can you check a corner?
-    principle: You want a rectangular garden bed. How do you make a square corner without a set square? Pull a loop of string into a triangle with sides of 3, 4 and 5 equal units. The two shorter sides meet at a right angle.
+    principle: You want a rectangular garden bed. How do you make a square corner without a set square? Pull a loop of string into a triangle with sides of 3, 4 and 5 equal units. If the corner were sharper, the ends of the shorter sides would be closer than 5 units. If it were wider, they would be further apart. So 5 units fit only a right angle.
     cases:
-      notebook:
-        - Notebook corner
-        - Line up a square corner of your notebook with a table corner. If both edges match, the table has a right angle there too.
+      paper-corner:
+        - Notebook set square
+        - Fold a page in half. Fold the crease again so its two parts lie on top of each other. A straight line is half a turn, and you halved it. That is a right angle, a quarter turn.
       string-triangle:
         - By the fence
         - Measure four units along the fence and three out into the garden from the corner. Where should the last peg go to put the ends five units apart?
-      tiles:
-        - Kitchen tiles
-        - The corners of four square tiles meet at one point. Four right angles add up to one full turn.
+      gapless-mosaic:
+        - Gapless mosaic
+        - Squares touch along whole edges. Four corners meet at one point, and four right angles make a full turn, so no gap is left. What stays between coins?
     sketch: Draw two garden beds with right angles.
+  symmetry:
+    title: Where is the mirror in a snowflake?
+    principle: Fold a sheet of paper. 🧑 Ask an adult to cut a notch. The scissors go through both layers at once, so both sides of the fold get the same shape. When you unfold it, one side is a mirror image of the other. So the fold is a mirror line. Stand a small mirror on it and you see the whole shape.
+    cases:
+      snowflake-symmetry:
+        - Paper snowflake
+        - Six parts of the circle lie on top of each other, so one cut repeats six times. On which folds does a mirror complete the whole flake?
+      blot:
+        - Paint blot
+        - Drop some paint on paper and fold it. The paint prints on both sides of the fold. When you unfold it, you find two matching blots, each the mirror image of the other.
+      butterfly:
+        - Butterfly wings
+        - The body of many animals splits into a left and a right half that are roughly mirror images. Where would the fold go if the butterfly were made of paper?
+    sketch: Draw half a butterfly and complete the other half along the fold.
+  shortcuts:
+    title: Which way is the shortcut?
+    principle: An ant crawls over a box from one dot to another, across an edge. Unfold both faces and they lie flat on paper. Now draw a straight line between the dots. It is the shortest way between two points, so it shows the shortest path over this edge. Compare all three options. So a lawn's diagonal beats the pavement round it.
+    cases:
+      box-ant:
+        - Ant on a box
+        - Unfold two faces side by side and join the dots with a ruler. Why is the straight line shorter than the path over the corner?
+      nearest-well:
+        - The nearest well
+        - Each house picks the well with the shortest straight line to it. Where does the border between two wells run?
+      path:
+        - A path in the park
+        - The pavement goes round the lawn and turns a right angle at the corner. The diagonal across the grass goes straight from place to place. Why is it shorter?
+    sketch: Draw the shortest path from the door to the table.
   counting-dimensions:
     title: How many cubes fit under the lid?
-    principle: A box holds three rows of four cubes. One layer has twelve cubes. Add another layer. The base is the same size, but there are twice as many cubes. How many in three layers?
+    principle: In the picture, three rows of four cubes lie on the bottom of a box. That layer has twelve cubes. Put three more rows of four on top and each full layer has twelve. The base has not changed, but there are twice as many cubes. Count one layer and multiply by the number of layers. How many in three layers?
     cases:
-      palm-area:
-        - Floor tiles
-        - Cover an area in squares. If you have half a square at an edge, look for another half to pair with it.
-      clay-sections:
-        - Cucumber slices
-        - A cut through a cylinder gives a flat face. A square cut across makes a circle. A slanted cut can make an oval.
       box-volume:
         - Storage box
-        - Cubes fill space. Multiply the number in one layer by the number of equally full layers.
+        - A warehouse worker does not count every box. They count one layer on the pallet and multiply it by the number of layers.
+      ice:
+        - Ice cubes
+        - A tray has three rows of four hollows. How many cubes do you get from two full trays?
+      bricks:
+        - A wall of blocks
+        - You build a wall layer by layer. Why does a wall with layers twice as long have twice as many blocks?
     sketch: Draw another layer of cubes.
-    check: Take a row of four cubes off the top layer. Draw the new shape. How many cubes remain in total?
+    check: A box has two layers of twelve cubes, as in the picture. Take a row of four cubes off the top layer. Draw the new shape. How many cubes remain in total?
+  solids:
+    title: How does a box fit on paper?
+    principle: A box has length, width and height, but paper has only length and width. So a single view shows just part of a solid. A net shows all the faces side by side, a cut shows only where the knife went, and a view shows only the side you see.
+    cases:
+      cube-nets:
+        - Cube net
+        - A cube has six faces and every face is a square. Four in a row go round the sides. Where do you add the other two so they cover the bottom and the lid when you fold it?
+      clay-sections:
+        - Cutting a clay roll
+        - A thread cuts a roll of modelling clay. Try a cut straight across and a cut at a slant. Each shows a different shape. The cut shows only where the thread went.
+      side-view:
+        - A block building
+        - From above you see where the towers stand, but not how tall they are. How many views do you need so someone else can build the same thing from them?
+    sketch: Draw a mug from above, from the front and from the side.

@@ -16,7 +16,7 @@ The [model](scripts/sediment_jar.py) checked the cap disc on the rim, the skirt 
 
 ## 💡 Sources
 
-- USDA Natural Resources Conservation Service shows how sand, silt and clay settle at different rates. This card uses a short qualitative observation rather than measuring soil texture percentages. [Basic soil properties, sediment diagram on page 20](https://www.nrcs.usda.gov/sites/default/files/2023-03/Soils2023_Day1_BasicSoilProperties.pdf#page=20)
+- [Colorado State University Extension’s soil texture test](https://extension.colostate.edu/resource/estimating-soil-texture-sandy-loamy-or-clayey/) marks the sand, silt and clay layers at different times as the particles settle. This card uses a short qualitative observation rather than measuring soil texture percentages.
 - Use the water and soil handling guidance for the table activity. [Early Learning Victoria water safety policy](https://www.earlylearning.vic.gov.au/water-safety-policy), [CDC soilSHOP guide](https://stacks.cdc.gov/view/cdc/111387/cdc_111387_DS1.pdf#page=15)
 
 ## 🔬 Checked science
@@ -26,10 +26,11 @@ The [model](scripts/sediment_jar.py) checked the cap disc on the rim, the skirt 
 
 ## 📝 Changelog
 
+- **v2.0** — Replace inaccessible sources for *Sediment settling in a jar* and update the supporting notes.
 - **v2.0** — Add a drain-and-sieve step to check what settles from the soil.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Sediment settling in a jar* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Fluvial sediments: a summary of source, transportation, deposition, and measurement of sediment discharge, U.S. Geological Survey. <https://pubs.usgs.gov/publication/b1181A>. "In general, large particles are deposited more readily than small particles." Fetched 2026-12-15.
 
-[^2]: Turbidity and Water, USGS Water Science School. <https://www.usgs.gov/special-topics/water-science-school/science/turbidity-and-water>. "Materials that cause water to be turbid include clay, silt, very tiny inorganic and organic matter." Fetched 2026-12-15.
+[^2]: Turbidity, Little River Canyon National Preserve, National Park Service. <https://www.nps.gov/liri/learn/management/turbidity.htm>. "During a rainstorm, particles from the surrounding land are washed into the river making the water a muddy brown color" Fetched 2026-12-15.

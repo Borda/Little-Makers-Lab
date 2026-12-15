@@ -78,7 +78,14 @@ else
             command -v sudo >/dev/null || fail "Installing system packages requires sudo."
             set -- sudo apt-get
         fi
-        run "$@" update
+        # Hosted runners include unrelated feeds that can fail before Ubuntu packages are installed.
+        ubuntu_sources=/etc/apt/sources.list.d/ubuntu.sources
+        if [ "${RUNNER_ENVIRONMENT:-}" = github-hosted ] && [ -r "$ubuntu_sources" ]; then
+            set -- "$@" -o "Dir::Etc::sourcelist=$ubuntu_sources" -o Dir::Etc::sourceparts=-
+            run "$@" --no-list-cleanup update
+        else
+            run "$@" update
+        fi
         if [ "$profile" = editor ]; then
             run "$@" install -y --no-install-recommends inkscape
             exit 0

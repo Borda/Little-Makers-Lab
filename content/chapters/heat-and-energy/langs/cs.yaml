@@ -1,20 +1,20 @@
 title: Teplo a energie
 question: Proč tě šála hřeje, i když sama žádné teplo nevyrábí?
-invitation: Dlaně se třením zahřejí, sáňky na sněhu zpomalí. Kam se poděla energie pohybu?
+invitation: Dlaně se třením zahřejí, sáňky na sněhu zpomalí a kostka ledu leží na kovovém i dřevěném tácu. Kam se poděla energie a kudy putuje teplo?
 lessons:
   insulation:
     title: Co se schová mezi vlákny šály?
-    principle: Venku mrzne. Omotáš si kolem krku vlněnou šálu. Mezi vlákny zůstávají kapsičky vzduchu, který špatně vede teplo. Tvoje tělo tak ztrácí teplo pomaleji.
+    principle: Venku mrzne. Omotáš si kolem krku vlněnou šálu. Mezi vlákny zůstávají kapsičky vzduchu. Vzduch špatně vede teplo a v kapsičkách nemůže proudit pryč. Tvoje tělo tak ztrácí teplo pomaleji.
     cases:
       duvet:
         - Peřina
         - Peří drží mezi pírky spoustu vzduchu. Když peřinu natřepeš, načechrá se a lépe tě chrání před chladem.
       window:
-        - Dvojité okno
-        - Mezi dvěma skly je uzavřená vrstva plynu. Teplo přes ni prochází pomaleji než přes samotné sklo.
+        - Okno se dvěma skly
+        - Mezi dvěma skly je zavřená tenká vrstva vzduchu. Vzduch špatně vede teplo, a tak z pokoje uniká ven pomaleji.
       homemade-thermos:
-        - Obal na láhev
-        - Vrstva pěny kolem láhve zadržuje vzduch. Teplo se dovnitř dostává pomaleji, a tak voda vydrží déle studená.
+        - Šála na lahvi
+        - Šála kolem lahve zadržuje vzduch. Teplo z pokoje proniká k ledové vodě pomaleji, a tak led vydrží déle.
     sketch: Nakresli, kde se v šále drží vzduch.
   melting:
     title: Kde roztaje kostka ledu dřív?
@@ -23,38 +23,66 @@ lessons:
       softening-chocolate:
         - Čokoláda v misce
         - Ve vlažné lázni projde teplo z vody kovovým dnem až do čokolády. Tenká hoblinka může změknout.
-      mixing-water:
-        - Voda na koupání
-        - Když smícháš vlažnou a studenou vodu, teplo přechází z teplejší vody do chladnější. Jak teplá bude směs?
+      spoon:
+        - Lžička v čaji
+        - Kov vede teplo z horkého čaje rychleji než dřevo. Kovová lžička proto brzy hřeje i v prstech. Jak se ohřeje dřevěná vařečka?
       melting-ice:
         - Led na kovu
         - Kov přivádí k ledu teplo rychleji než stejně teplé dřevo. Pod kostkou na kovu tak dřív objevíš loužičku.
     sketch: Nakresli obě loužičky po pěti minutách.
+  convection:
+    title: Proč stoupá teplý vzduch nad radiátorem?
+    principle: V zimě podržíš nad topením pírko a ono se samo zatřepetá. Radiátor ohřeje vzduch kolem sebe. Teplý vzduch je lehčí než stejně velký kus studeného, a proto stoupá. Dole na jeho místo proudí chladnější vzduch, a tak vzduch v pokoji krouží dokola. Stejně proudí i voda.
+    cases:
+      radiator-spiral:
+        - Spirála nad miskou
+        - Vlažná voda ohřeje vzduch nad miskou. Teplý vzduch stoupá a opře se do závitů, a tak se spirála točí.
+      water-convection:
+        - Kostka v kelímku
+        - Voda z tající kostky je studenější, a proto těžší než vlažná voda okolo. Modrý proužek klesá ke dnu.
+      shimmering-air:
+        - Teplá dlažba
+        - Nad dlažbou ohřátou sluncem stoupá teplý vzduch a mísí se s chladnějším. Světlo se v něm ohýbá, a tak se obrys za dlažbou vlní.
+    sketch: Dokresli šipkami, kudy proudí vzduch v pokoji s topením.
+  hidden-heat:
+    title: Kam se schová teplo, když led taje?
+    principle: Med z lednice teče líně. Teplo rozhýbe drobné částečky medu, a tak snáz kloužou jedna po druhé. V ledu teplo nejdřív uvolňuje částečky z pevné kostky, proto teplota stojí, dokud led taje. Když kapalina tuhne, částečky se zase přichytí k sobě a schované teplo vydají.
+    cases:
+      ice-thermometer:
+        - Ledová tříšť
+        - Dokud ve vodě plave led, teplo z pokoje ho roztápí. Teploměr proto ukazuje skoro 0 °C. Kdy začne stoupat?
+      honey-race:
+        - Med z lednice
+        - Teplo rozhýbe částečky medu, takže snáz kloužou jedna po druhé. Vlažný med proto steče dál než studený.
+      click-hand-warmer:
+        - Hřejivý polštářek
+        - Po kliknutí plíškem se kapalina v polštářku mění na krystalky. Částečky se k sobě přichytí a vydají teplo, a tak polštářek hřeje.
+    sketch: Nakresli teploměr ve sklenici, ve které právě roztál poslední kousek ledu.
   height-and-energy:
     title: Jak vysoko vyjede míček?
-    principle: Na hřišti se spustíš z vršku skluzavky a nabereš rychlost. Čím výš stejnou věc zvedneš, tím víc energie má díky své poloze. Při cestě dolů se část mění na energii pohybu. Ta pak může míček vynést do protisvahu.
+    principle: Na hřišti se spustíš z vršku skluzavky a nabereš rychlost. Čím výš stejnou věc zvedneš, tím víc energie má díky své poloze. Při cestě dolů se mění na energii pohybu. Ta může míček vynést do protisvahu. Tření a vzduch ho ale brzdí a část energie mění na teplo. Proto míček nikdy nevyjede tak vysoko jako na startu.
     cases:
       playground-slide:
         - Skluzavka na hřišti
-        - Vybav si jízdu po skluzavce. Kde ses pohyboval nejrychleji? Vzpomeň si, kde tě skluzavka začala brzdit.
-      bouncing-ball:
-        - Míček na podlaze
-        - Pusť stejný pružný míček ze dvou výšek. Po pádu z větší výšky se od stejné podlahy odrazí výš.
+        - Vybav si jízdu po skluzavce. Kde jedeš nejrychleji? Vzpomeň si, kde tě skluzavka začala brzdit.
+      swing:
+        - Houpačka
+        - Nahoře na houpačce na chvilku stojíš, dole letíš nejrychleji. Proč se bez postrkování houpeš čím dál níž?
       uphill-track:
         - Míček v žlábku
         - Pusť stejný míček bez postrčení jednou níž a jednou výš. Porovnej, kam až vyjede na protější straně žlábku.
     sketch: Odhadni a vyznač, kam vyjede míček z obou startů.
   energy-transfer:
     title: Kam se ztratí každý další odraz?
-    principle: Míček po dopadu na zem na okamžik změní tvar. Při narovnání se vymrští nahoru. Část energie ale zahřeje míček a podlahu, část odnese zvuk. Do jaké výšky asi vyskočí potřetí?
+    principle: Míček po dopadu na zem na okamžik změní tvar. Při narovnání se vymrští nahoru. Část energie ale zahřeje míček a podlahu, část odnese zvuk. Energie nezmizí, jen přejde jinam. Do jaké výšky asi vyskočí potřetí?
     cases:
       rebound-energy:
-        - Hřiště
+        - Žíněnka v tělocvičně
         - Měkká podložka se při dopadu prohne. Míček se od ní často odrazí níž než od pevné podlahy.
       friction-heat:
         - Ruce v zimě
-        - Když třeš dlaně o sebe, vykonáváš práci. Dlaně se při tom zahřejí.
-      honey-race:
-        - Med na palačince
-        - Teplo může změnit i to, jak snadno něco teče. Na teplé palačince se med snáze rozlije.
+        - Nerovnosti kůže se o sebe zachytávají a kmitají. Energie pohybu se tak mění na teplo tam, kde se dlaně třou.
+      ball-transfer:
+        - Kulečník
+        - Bílá koule bez rotace narazí přímo do středu stejně těžké stojící koule. Sama skoro zastaví a druhá se rozjede. Energie pohybu přešla na druhou kouli.
     sketch: Odhadni a dokresli ještě dva odrazy.

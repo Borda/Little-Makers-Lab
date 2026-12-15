@@ -10,7 +10,7 @@ The consumed foil, tape and rice are estimated at CZK 5–20 with a reused tube.
 
 ## 🔎 Sources and safety
 
-The foil spiral, taped foil caps and grain impacts come from the [Questacon rainstick activity](https://www.questacon.edu.au/learn-and-play/activities/musical-rain-stick). The timing comparison uses one sealed tube at three tilts. An adult helps seal both ends, checks for leaks and keeps loose rice away from children under three. Stop and clean up if grains escape. [CPSC small-parts guidance](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs).
+The foil spiral, taped foil caps and grain impacts come from Questacon’s rainstick activity. [Purdue Extension’s rain stick instructions](https://extension.purdue.edu/news/2022/04/celebrate-earth-day-at-home-with-these-kid-friendly-activities.html) also use a coiled foil insert and rice. The timing comparison uses one sealed tube at three tilts. An adult helps seal both ends, checks for leaks and keeps loose rice away from children under three. Stop and clean up if grains escape. [CPSC small-parts guidance](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs).
 
 ## 📐 Model
 
@@ -24,6 +24,7 @@ The [geometry file](dimensions.yaml) specifies a 25 cm tube, a five-turn foil sp
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Rice rainstick* and update the supporting notes.
 - **v1.2** — Add checked-science sources and reword the reason for the rain stick rustle.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rice rainstick* with Czech and English instructions, printable illustrations and a 3D assembly model.

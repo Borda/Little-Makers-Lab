@@ -14,8 +14,7 @@ The [geometry check](scripts/droplet_lens.py) measured a 0.70 cm air gap from pa
 
 ## 📚 Sources
 
-- The Institute of Physics supplies the spoon-and-plastic setup and top-down view. The Exploratorium gives the different-sized droplet comparison. This card adds a shared raised platform, a dry baseline and a matching mark beside the drop. [IOPSpark Mini Magnifier](https://spark.iop.org/mini-magnifier), [Exploratorium Exploratopia](https://annex.exploratorium.edu/exploratopia/activity_curves.html).
-- Science Buddies explains how the convex water surface redirects light and why drop geometry affects the view. [Science Buddies water-drop lens](https://www.sciencebuddies.org/stem-activities/water-drop-lens).
+- [Exploratopia at the Exploratorium](https://annex.exploratorium.edu/exploratopia/activity_curves.html) compares different-sized drops on plastic wrap and explains how the curved surface bends light.[^1][^2] This card uses a spoon, a shared raised platform, a dry baseline and a matching mark beside the drop.
 - Fire service guidance supports keeping lenses out of direct sun. [Hereford and Worcester Fire and Rescue Service](https://www.hwfire.org.uk/advice/safety-in-the-home/window-and-mirror-fire-safety/).
 
 ## 🔬 Checked science
@@ -27,6 +26,7 @@ The [geometry check](scripts/droplet_lens.py) measured a 0.70 cm air gap from pa
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Water Drop Magnifier* and update the supporting notes.
 - **v1.1** — Add checked-science sources for water-drop lenses and the direct-sun fire warning.
 - **v1.0** — Introduce *Water Drop Magnifier* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

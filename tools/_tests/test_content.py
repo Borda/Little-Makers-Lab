@@ -9,6 +9,7 @@ from xml.etree import ElementTree
 
 import pymupdf
 import pytest
+import website
 from typeset import age_range
 
 import build
@@ -86,6 +87,15 @@ def test_young_cards_have_renderable_vector_walkthrough(source: Path) -> None:
 def chapters() -> dict[Path, dict]:
     """Read each manifest once for checks involving multiple chapters."""
     return {path: build.read(path) for path in CHAPTERS}
+
+
+@pytest.mark.parametrize("language", website.site_languages())
+def test_site_collections_only_pick_published_labs(language: str, chapters: dict[Path, dict]) -> None:
+    """Keep retired and draft labs out of the website's chapter-based catalogue."""
+    topics = build.read(build.ROOT / "docs/langs" / f"{language}.yaml")
+    published = {ref for chapter in chapters.values() for ref in chapter["labs"]}
+    missing = {(slug, ref) for slug, topic in topics.items() for ref in topic.get("picks", []) if ref not in published}
+    assert not missing
 
 
 def test_list_json_preserves_publication_order(

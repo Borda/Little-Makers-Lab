@@ -36,11 +36,12 @@ All four settings passed the static mesh checks. Both opening views show the 10 
 
 ## 📝 Changelog
 
+- **v1.1** — Cite the Yale explanation of pitch and frequency.
 - **v1.1** — Clarify the 2 mm press as two marks and rewrite the pitch reason.
 - **v1.0** — Introduce *Ruler on the table edge* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Sound All Around, Teacher's Guide (p. 27), National Science Teaching Association (a teachers' association, not a listed source kind). <https://static.nsta.org/pdfs/EbookTeachersGuideSample-SoundAllAround.pdf>. "will increase in speed of vibration and rise in pitch according to the length of the ruler overhanging the table". Fetched 2026-12-15.
 
-[^2]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "In general, high pitch sounds have higher frequency and low pitch sounds have lower frequency". Fetched 2026-12-15.
+[^2]: Physics of Sound: How We Hear Sounds, Yale-New Haven Teachers Institute. <https://teachersinstitute.yale.edu/curriculum/units/2003/4/03.04.03/8>. "A high pitch sound will have a high frequency" Fetched 2026-12-15.
 
 [^3]: Sound All Around, Teacher's Guide (p. 27), National Science Teaching Association. <https://static.nsta.org/pdfs/EbookTeachersGuideSample-SoundAllAround.pdf>. "Students must wear eye protection (safety glasses or goggles) when participating in this activity." Fetched 2026-12-15.

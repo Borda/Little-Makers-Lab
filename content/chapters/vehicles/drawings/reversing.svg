@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <!-- Top view: trailer, drawbar and the joint at the car's rear. -->
+    <g id="trailer">
+      <path d="M200 200H280" stroke-width="8"/>
+      <rect x="127" y="143" width="36" height="15" rx="5" fill="#466479"/>
+      <rect x="127" y="242" width="36" height="15" rx="5" fill="#466479"/>
+      <rect x="90" y="158" width="110" height="84" rx="10" fill="#53CFC1"/>
+      <circle cx="145" cy="200" r="8" fill="#F27C56"/>
+    </g>
+    <g id="car">
+      <rect x="302" y="143" width="36" height="15" rx="5" fill="#466479"/>
+      <rect x="302" y="242" width="36" height="15" rx="5" fill="#466479"/>
+      <rect x="392" y="143" width="36" height="15" rx="5" fill="#466479"/>
+      <rect x="392" y="242" width="36" height="15" rx="5" fill="#466479"/>
+      <rect x="286" y="156" width="152" height="88" rx="16" fill="#FAC151"/>
+      <rect x="376" y="170" width="30" height="60" rx="6" fill="#B5CDDD"/>
+    </g>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#E0F5EF"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#FFF1D8"/>
+  <g stroke="#153449" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g>
+      <path d="M24 200H466" stroke="#9A5A38" stroke-width="5" stroke-dasharray="14 14"/>
+      <use xlink:href="#trailer" transform="rotate(14 280 200)" opacity="0.3"/>
+      <use xlink:href="#trailer"/>
+      <use xlink:href="#car"/>
+      <circle cx="280" cy="200" r="9" fill="#FFFFFF"/>
+      <path d="M214 180H262M250 170L262 180L250 190" stroke="#BC3B25" stroke-width="6"/>
+      <path d="M78 146Q56 172 74 198M74 180L74 198L57 192" stroke="#BC3B25" stroke-width="7"/>
+      <path d="M310 100H420M400 82L420 100L400 118" stroke="#066E69" stroke-width="12"/>
+    </g>
+    <g transform="translate(511 0)">
+      <path d="M24 200H466" stroke="#9A5A38" stroke-width="5" stroke-dasharray="14 14"/>
+      <use xlink:href="#trailer" transform="rotate(8 280 200)" opacity="0.3"/>
+      <g transform="rotate(26 280 200)">
+        <use xlink:href="#trailer"/>
+        <path d="M266 180H218M230 170L218 180L230 190" stroke="#BC3B25" stroke-width="6"/>
+      </g>
+      <use xlink:href="#car"/>
+      <circle cx="280" cy="200" r="9" fill="#FFFFFF"/>
+      <path d="M70 168Q66 132 92 104M74 108L92 104L90 122" stroke="#BC3B25" stroke-width="7"/>
+      <path d="M420 100H310M330 82L310 100L330 118" stroke="#066E69" stroke-width="12"/>
+    </g>
+  </g>
+</svg>

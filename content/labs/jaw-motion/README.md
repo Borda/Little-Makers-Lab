@@ -21,7 +21,7 @@ The resting, slightly open and forward schematic outlines all fit the sheet. The
 ## 📚 Sources
 
 - [National Institute of Dental and Craniofacial Research, Temporomandibular Disorders](https://www.nidcr.nih.gov/health-info/tmd) places a jaw joint just in front of each ear and describes locating it by touch during opening. This observation uses gentle contact at one point and switches to the diagram if the movements feel uncomfortable.
-- [Chen et al., three-dimensional mandibular movement during opening and protrusion](https://pubmed.ncbi.nlm.nih.gov/32783637/) measured jaw kinematics in healthy young adults with 3D fluoroscopy. Opening combined rotation and translation, while translation dominated forward protrusion. The illustration uses two simplified end poses and does not infer a kid’s range of motion or the exact sequence of motion from those adult measurements.
+- [Chen et al., three-dimensional mandibular movement during opening and protrusion](https://scholars.lib.ntu.edu.tw/entities/publication/4c78732c-0325-4ad4-a780-7847b82fa431) measured jaw kinematics in healthy young adults with 3D fluoroscopy. Opening combined rotation and translation, while translation dominated forward protrusion. The illustration uses two simplified end poses and does not infer a kid’s range of motion or the exact sequence of motion from those adult measurements.
 
 ## 🔬 Checked science
 
@@ -31,12 +31,16 @@ The resting, slightly open and forward schematic outlines all fit the sheet. The
 
 ## 📝 Changelog
 
+- **v1.1** — Link to the university abstract for jaw motion measurements.
+
 - **v1.1** — Add checked-science sources and say the jaw mostly turns and slides a little as it opens.
+
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
+
 - **v1.0** — Introduce *Jaw in motion* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Temporomandibular Disorders, National Institute of Dental and Craniofacial Research. <https://www.nidcr.nih.gov/health-info/tmd>. "You can feel them by placing your fingers in front of your ears and opening your mouth." Fetched 2026-12-15.
 
-[^2]: In vivo three-dimensional mandibular kinematics and functional point trajectories during temporomandibular activities using 3d fluoroscopy, Dentomaxillofacial Radiology, abstract served by Europe PMC. <https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32783637%20AND%20SRC:MED&resultType=core&format=json>. "The mandibular rotation was found to account for 91% of the maximal mouth-opening-capacity" Fetched 2026-12-15.
+[^2]: In vivo three-dimensional mandibular kinematics and functional point trajectories during temporomandibular activities using 3d fluoroscopy, Dentomaxillofacial Radiology, abstract via National Taiwan University. <https://scholars.lib.ntu.edu.tw/entities/publication/4c78732c-0325-4ad4-a780-7847b82fa431>. "The mandibular rotation was found to account for 91% of the maximal mouth-opening-capacity" Fetched 2026-12-15.
 
-[^3]: In vivo three-dimensional mandibular kinematics and functional point trajectories during temporomandibular activities using 3d fluoroscopy, Dentomaxillofacial Radiology, abstract served by Europe PMC. <https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32783637%20AND%20SRC:MED&resultType=core&format=json>. "while the condylar translation contributed to 99% of the anterior protrusion distance" Fetched 2026-12-15.
+[^3]: In vivo three-dimensional mandibular kinematics and functional point trajectories during temporomandibular activities using 3d fluoroscopy, Dentomaxillofacial Radiology, abstract via National Taiwan University. <https://scholars.lib.ntu.edu.tw/entities/publication/4c78732c-0325-4ad4-a780-7847b82fa431>. "while the condylar translation contributed to 99% of the anterior protrusion distance" Fetched 2026-12-15.

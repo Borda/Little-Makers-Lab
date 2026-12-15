@@ -21,6 +21,7 @@ The [model](scripts/honey_race.py) checks the illustrated [22 × 16 cm plate](di
 
 ## 📝 Changelog
 
+- **v2.1** — Shorten the Czech room-temperature race challenge to keep the guide on two pages.
 - **v2.0** — Replace the lower-support challenge with a ketchup-against-honey race at room temperature.
 - **v1.0** — Introduce *Honey race* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

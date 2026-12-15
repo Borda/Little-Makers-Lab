@@ -8,7 +8,7 @@ Use clean scrap paper and borrow the reusable tools for an estimated CZK 0 in pu
 
 ## 💡 Feeding model
 
-The peg closes around an item, while the spoon supports it from below. A bird’s beak shape can make some ways of gathering food easier. The Cornell Lab’s home activity inspired the choice of tools. This version uses folded paper as standard prey on a fixed surface and compares timed catches. The result depends on the tools, prey, surface and person. Three pairs show whether the result repeats under those conditions. Starting with the spoon in the second pair varies practice effects across pairs. The tools stand for two ways of picking up food and are only rough analogues of bird beaks. If the starting supply runs out, the score has reached a ceiling. [Cornell Lab of Ornithology home activity](https://www.birds.cornell.edu/k12/wp-content/uploads/2018/09/Feathered-Friends-Home-Connections-January.pdf#page=1), [Cornell Lab beak and diet overview](https://www.birds.cornell.edu/k12/beaks/).
+The peg closes around an item, while the spoon supports it from below. A bird’s beak shape can make some ways of gathering food easier. The Cornell Lab’s home activity inspired the choice of tools. This version uses folded paper as standard prey on a fixed surface and compares timed catches. The result depends on the tools, prey, surface and person. Three pairs show whether the result repeats under those conditions. Starting with the spoon in the second pair varies practice effects across pairs. The tools stand for two ways of picking up food and are only rough analogues of bird beaks. If the starting supply runs out, the score has reached a ceiling. See also the [University of Arizona’s beak activity, p. 16](https://biodiversityproject.arizona.edu/sites/default/files/2024-06/6th%20Grade%20Data%20Literacy%20Outreach.pdf), which uses a clothes peg and spoon among other tools to compare how beak shape affects food collection.
 
 ## 📐 Geometry
 
@@ -20,7 +20,12 @@ The [Blender model](scripts/bird_beaks.py) checked 30 non-overlapping 5 × 1 cm 
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Model bird beaks* and update the supporting notes.
+
 - **v1.2** — Rewrite the steps, reason and help text, and add checked-science sources.
+
 - **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers and mesh construction.
+
 - **v1.1** — Shorten the English text to fit the printable layout.
+
 - **v1.0** — Introduce *Model bird beaks* with Czech and English instructions, printable illustrations and a 3D assembly model.

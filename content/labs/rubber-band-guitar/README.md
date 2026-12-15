@@ -24,7 +24,7 @@ All three bands passed the mesh fit and separation checks with `make model rubbe
 
 ## 📚 Sources
 
-- The cardboard guitar is adapted from [Questacon's Box Guitar](https://www.questacon.edu.au/learn-and-play/activities/box-guitar) and [Science Buddies' Rubber Band Guitar](https://www.sciencebuddies.org/stem-activities/rubber-band-guitar). The lidless tray lets all three loops cross the same opening without cutting an aperture or adding separate bridges.
+- The cardboard guitar is adapted from Questacon’s Box Guitar and Science Buddies’ Rubber Band Guitar. [Wesleyan University’s Making Guitars, activity 3](https://scienceoutreach.site.wesleyan.edu/files/2012/03/Guitar-Lesson-Plan.pdf) also stretches rubber bands across a box opening. The lidless tray lets all three loops cross the same opening without cutting an aperture or adding separate bridges.
 - [OpenStax on standing waves](https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance) relates frequency on an ideal string to the vibrating length, tension and linear density. The model establishes static fit. Pitch order, audibility and handling remain for the family trial.
 - The [American Academy of Ophthalmology's children's eye injury guidance](https://www.aao.org/eye-health/symptoms/injuries-children) identifies rubber bands as an eye hazard. The card adds adult fitting, slight stretch, eye protection and clear stop conditions.
 
@@ -37,14 +37,15 @@ All three bands passed the mesh fit and separation checks with `make model rubbe
 
 ## 📝 Changelog
 
+- **v1.2** — Update the sources for string vibration and pitch.
 - **v1.2** — Add checked-science sources behind each claim.
 - **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rubber band guitar* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10, activity 10.1), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "Once the vibration stops, so does the sound." Fetched 2026-12-15.
+[^1]: Sound, Lesson 1b: Soundmakers, Cal Poly Pomona and BSCS. <https://www.cpp.edu/respect/resources/documents_1st/sound/gr1.sound_lesson1b.pdf>. "An object or some other kind of material must vibrate to make a sound we can detect with our senses." Fetched 2026-12-15.
 
-[^2]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "In general, high pitch sounds have higher frequency and low pitch sounds have lower frequency". Fetched 2026-12-15.
+[^2]: Physics of Sound: How We Hear Sounds, Yale-New Haven Teachers Institute. <https://teachersinstitute.yale.edu/curriculum/units/2003/4/03.04.03/8>. "a low pitch sound will have a low frequency" Fetched 2026-12-15.
 
 [^3]: University Physics Volume 1, section 16.6 Standing Waves and Resonance, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance>. "the speed of the waves on the string is proportional to the square root of the tension divided by the linear mass density". Fetched 2026-12-15.
 

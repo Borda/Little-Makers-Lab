@@ -1,24 +1,38 @@
 title: Čísla a pravděpodobnost
 question: Dá se předem poznat, která barva má větší šanci?
-invitation: Na zastávce čeká dav. Co dokážeš odhadnout pohledem a co bude lepší spočítat?
+invitation: Na zastávce čeká dav. Kolik lidí tam je, odhadneš pohledem. Kdo si ale sedne k oknu? Dá se spočítat i náhoda?
 lessons:
   chance:
     title: Kterou barvu asi vytáhneš?
-    principle: V sáčku jsou tři žluté míčky a jeden modrý. Po zamíchání má při losování naslepo každý stejnou šanci. Pro žlutou máš ale tři možnosti a pro modrou jedinou.
+    principle: V sáčku jsou tři žluté míčky a jeden modrý. Po zamíchání má při losování naslepo každý stejnou šanci. Pro žlutou máš ale tři možnosti a pro modrou jedinou. Proto vytáhneš žlutou asi třikrát častěji než modrou.
     cases:
       names:
         - Kdo začne hru?
-        - Každý má jeden lístek se jménem. Lístky jsou stejně velké. Zamíchej je a losuj naslepo. Každý má stejnou šanci.
-      die:
-        - Hod kostkou
-        - Na běžné hrací kostce jsou tři sudá čísla. Sudé číslo má tedy třikrát větší šanci padnout než samotná šestka.
+        - Každý má jeden lístek se jménem. Lístky jsou stejně velké, takže žádný nenahmatáš dřív. Zamíchej je a losuj naslepo. Každý má stejnou šanci.
+      fortune-wheel:
+        - Kolo štěstí
+        - Široké pole zabírá tři čtvrtiny kola a úzké jen čtvrtinu. K širokému míří víc směrů, a proto se tam sponka zastaví asi třikrát častěji.
       colour-draw:
-        - Míček zpátky v sáčku
-        - Když míček vrátíš a všechny promícháš, je v sáčku zase stejný výběr. Šance každé barvy se nezmění.
+        - Kartička zpátky v sáčku
+        - Když kartičku vrátíš a promícháš, je v sáčku zase stejný výběr. Sáček si minulé tahy nepamatuje, a proto se šance barev nezmění.
     sketch: Nakresli sáček, kde mají barvy stejnou šanci.
+  paths:
+    title: Který součet má největší šanci?
+    principle: Hoď červenou a modrou kostkou. Dvanáctku složíš jen jako 6 + 6. Sedmičku složíš šesti dvojicemi, 1 + 6, 2 + 5, 3 + 4, 4 + 3, 5 + 2 a 6 + 1. Každá dvojice má stejnou šanci. K sedmičce ale vede šest cest, a proto má největší šanci.
+    cases:
+      dice-sums:
+        - Dvě kostky
+        - Spočítej, kolika dvojicemi složíš 2, 7 a 12. Nejvíc cest vede k sedmičce. V krátké sérii ale může vyhrát i jiný součet. Který vyhrál tobě?
+      galton-board:
+        - Kulička mezi víčky
+        - U každého víčka kulička uhne vlevo, nebo vpravo. Do krajního cíle vede jediná cesta, do prostředního šest. Kam bude kulička dojíždět nejčastěji?
+      coins:
+        - Dvě mince
+        - Hoď dvěma mincemi. Dva líce padnou jen jedním způsobem. Líc a rub dvěma, protože líc může ležet na první i na druhé minci. Co padne častěji?
+    sketch: Nakresli všechny dvojice, které dají osmičku.
   combinations:
     title: Kolikrát se můžeš převléct?
-    principle: Vybíráš si oblečení. Máš dvě trička a dvoje kalhoty. Ke každému tričku se hodí jedny i druhé kalhoty. Dvakrát dvě jsou čtyři různé kombinace.
+    principle: Máš dvě trička a dvoje kalhoty. Ke každému tričku si můžeš vzít jedny i druhé kalhoty. Každé tričko tak dá dva oblečky, a proto dvě trička dají dvakrát dva, tedy čtyři různé oblečky.
     cases:
       ice-cream:
         - U zmrzliny
@@ -28,25 +42,39 @@ lessons:
         - Nahoru vybereš jednu ze tří barev. Dolů patří jiná, takže zbývají dvě možnosti. Vznikne šest vlajek.
       paper-wardrobe:
         - Šatník pro panáčka
-        - Přidáš třetí tričko. Hodí se k oběma kalhotám, takže panáček má hned o dvě převlečení víc.
+        - Panáček má tři trička a dvoje kalhoty. Přidáš čtvrté tričko. Hodí se k obojím kalhotám, takže přibudou rovnou dva oblečky.
     sketch: Nakresli všechny dvojice s modrými kalhotami.
+  place-value:
+    title: Proč po devítce přijde desítka?
+    principle: Na počítadle má každá šňůrka deset korálků a ty nad čarou ukazují číslo. K devíti jednotkám přidej ještě jednu. Deset jednotek platí stejně jako jedna desítka, a proto je vrátíš dolů a zvedneš jeden korálek vlevo. Každé místo platí desetkrát víc než místo vpravo, takže ti stačí číslice 0 až 9.
+    cases:
+      bead-abacus:
+        - Kuličkové počítadlo
+        - Na šňůrce jednotek je nahoře devět korálků. Přidáš desátý, a tak je všechny vyměníš za jeden korálek vlevo. Co se stane při 99 + 1?
+      binary-card:
+        - Dvojková karta
+        - Pole mají hodnoty 8, 4, 2 a 1, každé dvakrát víc než soused vpravo. Odkryté pole přičte svou hodnotu, zakryté nulu. Která pole odkryješ pro deset?
+      money:
+        - Desetikoruny a stokoruna
+        - Deset desetikorun má stejnou hodnotu jako jedna stokoruna, stejně jako deset jednotek a jedna desítka. Kolik desetikorun potřebuješ na tři stokoruny?
+    sketch: Nakresli počítadlo s číslem 109.
   estimation:
     title: Kolik jahod je na stole?
-    principle: Na prvním talíři napočítáš pět jahod. Na dalších dvou je jich asi stejně. Třikrát pět je patnáct. To je tvůj odhad. Teď spočítej všechny jahody. Jak blízko byl tvůj tip?
+    principle: Na prvním talíři napočítáš pět jahod. Další dva talíře vypadají stejně plné, takže na každém bude asi taky pět. Proto stačí spočítat jeden talíř a vynásobit. Třikrát pět je patnáct. To je tvůj odhad. Teď spočítej všechny jahody. Jak blízko byl tvůj tip?
     cases:
       block-chart:
-        - Ovoce ke svačině
-        - Za každý hlas pro jablko přidej do věže jednu kostku. Kolik hlasů by podle výšky mohly mít hrušky?
-      pendulum-clock:
-        - Čekání na houpačku
-        - Jedno zhoupnutí tam a zpět trvá dvě sekundy. Jak dlouho asi počkáš, když má kamarád ještě deset zhoupnutí?
+        - Hlasování o svačině
+        - Po třech hlasech má jablko dvě kostky. Kolik jich bude mít asi po devíti hlasech? Dostav věže a porovnej. Tři hlasy jsou ale málo, takže se odhad může splést.
+      windows:
+        - Okna v domě
+        - V jednom patře napočítáš osm oken. Ostatní čtyři patra vypadají stejně, takže oken bude asi pětkrát osm. Kolik jich je doopravdy?
       estimating-quantities:
         - Po desítkách
         - Odhadni počet víček v kelímku. Pak je vyskládej po deseti a přičti zbytek. O kolik se tvůj tip lišil?
     sketch: Dokresli čtvrtý talíř tak, aby jahod bylo dvacet.
   mean-and-median:
     title: Co změní jeden výjimečný výsledek?
-    principle: Na výletě nasbíráte do pěti košíků 1 až 5 šišek. Zlatý sloupec ukazuje prostřední počet neboli medián. Modrá čára je průměr, tedy počet šišek na košík po rovném rozdělení.
+    principle: Pět košíků má 1, 2, 3, 4 a 5 šišek. Prostřední košík má 3, to je medián, zlatý sloupec. Rozdělíš-li šišky rovným dílem, má každý taky 3. To je průměr, modrá čára. Přidej pět šišek do nejplnějšího košíku. Prostřední má pořád 3. Průměr ale stoupne o jednu, protože se pět šišek rozdělí mezi pět košíků.
     cases:
       middle-value:
         - Pět skoků
@@ -57,19 +85,19 @@ lessons:
       sharing:
         - Dílek pro každého
         - Máte pět misek s různým počtem kousků jablka. Když kousky rozdělíte rovnoměrně, na jednu misku vyjde průměr původních počtů.
-    sketch: Nakresli, co se změní, když k jedné šišce přidáš pět.
+    sketch: Přidej pět šišek do nejprázdnějšího košíku. Nakresli, kde bude zlatý sloupec a kde modrá čára.
   equal-parts:
     title: Je půlka vždycky stejně velká?
-    principle: Rozdělíš pizzu na osm stejných dílků. Čtyři z nich zaberou polovinu. Když máš malou a velkou pizzu, polovina té velké je větší. Nejdřív si vždycky ujasni, co je celek.
+    principle: Rozdělíš pizzu na osm stejných dílků. Čtyři z nich zaberou polovinu. Polovina je ale vždycky půlka nějakého celku. Velká pizza má víc těsta než malá, a proto je i její polovina větší. Nejdřív si proto ujasni, co je celek.
     cases:
-      coin-toss:
-        - Mince v dlani
-        - Polovina z dvaceti hodů je deset. I když má mince dvě stejně pravděpodobné strany, líc nemusí padnout přesně desetkrát.
-      dice-sums:
-        - Desková hra
-        - Ze všech hodů si označ ty se součtem sedm. Jakou část všech tvých hodů zabírají?
+      equal-strength-juice:
+        - Šťáva ze sirupu
+        - Lžíce sirupu na čtyři lžíce vody chutná stejně jako dvě na osm. V obou je sirup pětina celé směsi. Kolik vody patří ke třem lžícím?
+      envelope-unknown:
+        - Tři obálky
+        - V každé ze tří obálek je stejně kartiček a dvě kartičky leží volně. Celkem je jich 14. Volné do obálek nepatří, takže celek k dělení je jen 12. Kolik je v jedné obálce?
       paper-pizza:
         - Pizza na talíři
-        - Dvě čtvrtiny a čtyři osminy téže pizzy pokryjí stejnou část talíře. Počet kousků se liší.
+        - Dvě čtvrtiny a čtyři osminy téže pizzy pokryjí stejnou část talíře. Osmin je víc, ale každá je poloviční. Kolik osmin potřebuješ na tři čtvrtiny?
     sketch: Vybarvi polovinu každé pizzy.
     check: Ema dostala dvě osminy malé pizzy a Kuba čtvrtinu velké. Nakresli oba díly. Dostali stejně velkou svačinu?

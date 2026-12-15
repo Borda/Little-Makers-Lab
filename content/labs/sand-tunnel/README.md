@@ -21,25 +21,27 @@ The illustrative trapezoidal bank is 5 cm tall with a 5.7 cm crest. Subtracting 
 ## 💡 Sources
 
 - [Pakpour and colleagues, How to construct the perfect sandcastle](https://www.nature.com/articles/srep00549) explains how tiny water bridges between grains give moist sand stiffness. The tunnel test adapts this idea to a removable support. It does not measure moisture or predict a collapse.
-- [Arizona Department of Health Services guidance on dust](https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/adhs-dust-2025.pdf) informs the choice of clean sand and the stop rule. [New York State Department of Health](https://www.health.ny.gov/prevention/nutrition/resources/cleansafety.htm) recommends handwashing after sand play.
+- [York Region Public Health](https://www.york.ca/resource/outdoor-sandbox-safety-fact-sheet) advises checking sand for contamination before each use and covering outdoor sandboxes between uses. Toronto Public Health includes purchased sand in its guidance on sensory play.[^5]
 
 ## 🔬 Checked science
 
 - Tiny bridges of liquid between the grains give damp sand its strength, and soaking the sand in water destroys them.[^1]
 - Sand is strongest with only a little water, about 1 % of the volume in the paper's test. The tunnel card says only "slightly damp" and does not measure moisture.[^2]
-- A sandbox with clean sand that can be covered is advised for children's play.[^3]
-- Children should wash their hands after playing in sand and before eating.[^4]
-- Official New York State Department of Health advice on handwashing after sand play (cited in Sources above): unable to verify, the page refused automated access.
+- Cover an outdoor sandbox when it is not in use to keep the sand clean.[^3]
+- Children should wash their hands after playing in sand and before eating.[^4][^5]
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Tunnel under sand* and update the supporting notes.
 - **v1.1** — Add checked-science sources on damp sand and clarify the tube placement.
 - **v1.0** — Introduce *Tunnel under sand* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^5]: Infection Prevention & Control Measures for Child Care Centres, City of Toronto. <https://www.toronto.ca/community-people/community-partners/early-learning-child-care-partners/infection-prevention-control-for-child-care-centre-operators/infection-prevention-control-measures-for-child-care-centres/>. "Staff and children must wash their hands before and after participating in sensory play or arts and crafts activities." Fetched 2026-12-15.
 
 [^1]: How to construct the perfect sandcastle, Scientific Reports (Nature Portfolio). <https://www.nature.com/articles/srep00549>. "For normal sand however, this will destroy the liquid bridges between grains and thus the strength of the material." Fetched 2026-12-15.
 
 [^2]: How to construct the perfect sandcastle, Scientific Reports (Nature Portfolio). <https://www.nature.com/articles/srep00549>. "we find that the optimum strength is achieved at a very low liquid volume fraction of about 1%." Fetched 2026-12-15.
 
-[^3]: Dust fact sheet, Arizona Department of Health Services. <https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/adhs-dust-2025.pdf>. "Consider using a sandbox with clean sand that can be covered when not in use." Fetched 2026-12-15.
+[^3]: Outdoor Sandbox Safety, York Region Public Health. <https://www.york.ca/resource/outdoor-sandbox-safety-fact-sheet>. "Cover the sandbox with a tight fitting, non-absorbent cover or lid when not in use." Fetched 2026-12-15.
 
-[^4]: Dust fact sheet, Arizona Department of Health Services. <https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/adhs-dust-2025.pdf>. "Make sure kids wash their hands when they come inside and before eating." Fetched 2026-12-15.
+[^4]: About Hand Hygiene as a Family Activity, Centers for Disease Control and Prevention. <https://www.cdc.gov/clean-hands/prevention/index.html>. "It is especially important to remind children to wash their hands after using the bathroom, before eating, after touching pets, after playing outside" Fetched 2026-12-15.

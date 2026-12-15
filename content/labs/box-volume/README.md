@@ -1,6 +1,6 @@
 # 📦 Volume in cubes
 
-Measure the space filled by a stack. Count the cubes in the base layer and use it to predict the total for one, two or three equal layers. The size of one cube and the arrangement of each layer stay fixed. Volume in cubic centimetres counts how many 1 cm cubes could fill a shape. This lab uses larger, easier-to-handle pieces and connects back to the centimetre cube in the older challenge. [New Zealand Ministry of Education, Areas and volumes](https://newzealandcurriculum.tahurangi.education.govt.nz/areas-and-volumes/5637166572.p)
+Measure the space filled by a stack. Count the cubes in the base layer and use it to predict the total for one, two or three equal layers. The size of one cube and the arrangement of each layer stay fixed. Volume in cubic centimetres counts how many 1 cm cubes could fill a shape. This lab uses larger, easier-to-handle pieces and connects back to the centimetre cube in the older challenge. [Illustrative Mathematics, Use Layers to Determine Volume](https://im.kendallhunt.com/k5/teachers/grade-5/unit-1/lesson-4/preparation.html)
 
 ## 🧪 Family trial
 
@@ -28,7 +28,10 @@ The opening displays the assembly beside its carton so the row and layer divisio
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Volume in cubes* and update the supporting notes.
+
 - **v1.1** — Correct the layer reason, use an inside size and tea box alternative, and add checked-science sources.
+
 - **v1.0** — Introduce *Volume in cubes* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 9.14: Volume of Rectangular Prisms, K12 LibreTexts. <https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/09%3A_Solid_Figures/9.14%3A_Volume_of_Rectangular_Prisms>. "One way to find the volume of a prism is to consider how many unit cubes it can contain." Fetched 2026-12-15.

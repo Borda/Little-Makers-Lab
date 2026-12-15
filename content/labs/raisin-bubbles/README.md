@@ -22,9 +22,9 @@ The [Blender scene](scripts/raisin_bubbles.py) uses the [dimensions in centimetr
 
 ## 📚 Sources
 
-- [Science-U at Penn State](https://science-u.org/experiments/dancing-raisins.html) describes carbon dioxide bubbles attaching to the creases in raisin skins. [Science in School](https://scienceinschool.org/article/2021/states-matter-phase-transitions/) explains how gas pockets help bubbles grow in sparkling water.
+- [Carleton College’s Dancing Raisins activity](https://serc.carleton.edu/sp/mnstep/activities/35492.html) describes carbon dioxide bubbles attaching to the rough surface of a raisin. [Science in School](https://scienceinschool.org/article/2021/states-matter-phase-transitions/) explains how gas pockets help bubbles grow in sparkling water.
 - [Project Exploration](https://projectexploration.org/stembooks/dancing-raisins/) uses plain water as a control. This adaptation compares the first visible site in three timed pairs.
-- [CDC choking guidance](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html) identifies raisins as a hazard for young children. Follow [American Chemical Society guidance](https://www.acs.org/education/celebrating-chemistry-editions/2023-ncw/science-safety-tips.html) on avoiding food and drink during experiments and the [family water precautions](../../guide/langs/en.md).
+- [CDC choking guidance](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html) identifies raisins as a hazard for young children. Follow [Carnegie Mellon University’s laboratory safety rules](https://www.cmu.edu/gelfand/k12-educational-resources/super-sleuths/laboratory-safety.html) on avoiding food and drink during experiments and the [family water precautions](../../guide/langs/en.md).
 
 ## 🔬 Checked science
 
@@ -36,7 +36,10 @@ The [Blender scene](scripts/raisin_bubbles.py) uses the [dimensions in centimetr
 
 ## 📝 Changelog
 
+- **v1.1** — Refresh the sources and supporting notes for *Bubbles on a raisin*.
+
 - **v1.1** — Add checked-science sources and tighten the setup and magnifier wording.
+
 - **v1.0** — Introduce *Bubbles on a raisin* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: States of matter & phase transitions, Science in School (CERN teaching module). <https://scienceinschool.org/article/2021/states-matter-phase-transitions/>. "Hence, tiny bubbles of carbon dioxide gas form at the surface of the raisins." Fetched 2026-12-15.

@@ -4,7 +4,7 @@ Does a tissue stay dry when it goes completely under water in an inverted cup? T
 
 ## 🔎 Evidence and safe setup
 
-- [NASA's dunked napkin activity](https://www.nasa.gov/stem-content/dunked-napkin/) uses an inverted plastic cup and a crumpled napkin. The [Buffalo Museum of Science](https://www.sciencebuff.org/scienceactivity/the-power-of-air/) compares a straight dip with a tilted dip. The [Jefferson Lab demonstration](https://stem-tools.jlab.org/frost/wet_or_dry) shows why the air pocket can shrink slightly without allowing water to reach the tissue. The three-run sequence here adds a repeat straight dip and a common waiting time.
+- [NASA's dunked napkin activity](https://www.nasa.gov/stem-content/dunked-napkin/) uses an inverted plastic cup and a crumpled napkin. The [Buffalo Museum of Science](https://www.sciencebuff.org/scienceactivity/the-power-of-air/) compares a straight dip with a tilted dip. The [University of Delaware demonstration](https://www.eecis.udel.edu/~vijay/BLAST/air_pressure/dry_paper.html) shows why the air pocket can shrink slightly without allowing water to reach the tissue. The three-run sequence here adds a repeat straight dip and a common waiting time.
 
 - Run at a stable indoor table with a small plastic tub and direct adult help. Stop and dry spills. The [American Academy of Pediatrics household water recommendations](https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx) explain why children need close supervision around containers of water. The tabletop setup avoids open water and breakable glass.
 
@@ -22,6 +22,7 @@ The mesh places the same cup and tissue at the same opening-centre height in eac
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Dry tissue under water* and update the supporting notes.
 - **v1.1** — Add checked-science sources and rewrite the tilt test and reason text.
 - **v1.0** — Introduce *Dry tissue under water* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

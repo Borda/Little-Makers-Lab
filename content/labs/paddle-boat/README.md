@@ -42,18 +42,20 @@ The checks establish static fit. Trim from the overhanging stern, the grip of th
 
 ## 🔬 Checked science
 
-- When something pushes water backwards, the water pushes it forwards, so a paddle blade pushing water one way pushes the boat the other way.[^1][^2] NASA Goddard gives ships and propellers as the example and NASA Glenn states the law; a paddle in a basin is the same pair of forces. The card claims the cause, not which winding direction wins.
+- When something pushes water backwards, the water pushes it forwards, so a paddle blade pushing water one way pushes the boat the other way.[^1][^2] The seamanship guide describes boat propellers and NASA Glenn states the law. A paddle in a basin uses the same pair of forces. The card claims the cause, not which winding direction wins.
 - A twisted rubber band stores energy and gives it back when it untwists, which turns the wheel back.[^3] The source names twisting as a way to store elastic energy; how many turns this band holds is for the physical trial.
 - Young children must never be left alone near water, even for a moment, and an adult with swimming skills stays within arm's length.[^4] This is why the card asks for an adult at the water and allows only a bathtub or basin.
 - Small objects are a choking risk for young children, so the rubber band, tape and cut-off skewer points stay out of their reach.[^5] The source covers small objects in general; the sharp skewer points are a separate adult-cut safety rule of the card (unable to verify in a source here).
 
 ## 📝 Changelog
 
+- **v1.0** — Cite the California seamanship manual for thrust in water.
+
 - **v1.0** — Introduce *Paddle boat* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Newton's Laws of Motion, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "Whenever one object exerts a force on a second object, the second object exerts an equal and opposite force on the first." Fetched 2026-12-15.
 
-[^2]: Lesson 28a, Newton's 3rd Law, NASA Goddard Space Flight Center. <https://pwg.gsfc.nasa.gov/stargaze/Lnewton3.htm>. "Even the propeller of an airplane or ship pushes the vehicle forward, because at the same time it pushes air or water backwards." Fetched 2026-12-15.
+[^2]: Understanding Propellers and Rudders, The Art of Seamanship, chapter 9, California State Parks. <https://www.parks.ca.gov/pages/28702/files/Section%203%20-%20The%20Art%20of%20Seamanship%20-%20Chapter%209.pdf>. "creates an opposite forward thrust at the propellers" Fetched 2026-12-15.
 
 [^3]: 6.3 Potential Energy, Engineering LibreTexts (Berea College). <https://eng.libretexts.org/Courses/Berea_College/Energy_and_Environment/06:_Energy/6.03:_Potential_Energy>. "This is the energy stored in something that is stretched, compressed, or twisted." Fetched 2026-12-15.
 

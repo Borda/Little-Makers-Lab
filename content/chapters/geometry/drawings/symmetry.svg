@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="arm" d="M-9 0V-60L-38 -88L-28 -98L-9 -79V-105L-30 -126L-21 -135L0 -114L21 -135L30 -126L9 -105V-79L28 -98L38 -88L9 -60V0Z"/>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#E3F0FF"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#E0F5EF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 90H170V110L140 130L170 150V290H60V220L110 190L60 160Z" fill="#D1D8ED"/>
+    <path d="M50 80H160V100L130 120L160 140V280H50V210L100 180L50 150Z" fill="#FFFFFF"/>
+    <path d="M190 180H226" fill="none"/>
+    <path d="M214 166L232 180L214 194" fill="none"/>
+    <path d="M250 80H470V100L440 120L470 140V280H250V140L280 120L250 100Z" fill="#FFFFFF"/>
+    <path d="M360 150L410 180L360 210L310 180Z" fill="#E3F0FF"/>
+    <g fill="#BFE6FF" transform="translate(755 180)">
+      <use xlink:href="#arm"/>
+      <use xlink:href="#arm" transform="rotate(60)"/>
+      <use xlink:href="#arm" transform="rotate(120)"/>
+      <use xlink:href="#arm" transform="rotate(180)"/>
+      <use xlink:href="#arm" transform="rotate(240)"/>
+      <use xlink:href="#arm" transform="rotate(300)"/>
+      <circle r="24"/>
+    </g>
+  </g>
+  <g stroke="#1C62A4" stroke-width="5" stroke-dasharray="14 10" stroke-linecap="round" fill="none">
+    <path d="M50 66V294"/>
+    <path d="M360 56V304"/>
+    <path d="M755 22V338"/>
+  </g>
+  <rect x="742" y="22" width="26" height="40" rx="4" fill="#AACFDF" stroke="#153449" stroke-width="4"/>
+  <path d="M749 32L760 44" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <text x="900" y="330" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="40" font-weight="bold">6×</text>
+</svg>

@@ -10,7 +10,7 @@ After two minutes, look once around the six gaps, including the last one back to
 
 The suggested 20 minutes for ages 7–12 and the two-minute observation point need a family trial. Check whether each colour is easy to see, whether the pour moves the sweets and whether the bands reach their neighbours in time. Keep all test materials out of mouths and stop to wipe spills. Follow the [family water guidance](../../guide/langs/en.md).
 
-Allow roughly CZK 60 for three small packets if needed, based on the [Tesco Czech listing for 38 g sweets](https://nakup.itesco.cz/shop/cs-CZ/browse/trvanlive/sladkosti-a-cukrovinky/bonbony-a-lizatka/bonbony) at CZK 19.90 each. Colour counts vary. Check for nine of each colour before starting. Use household tools. No purchase or physical trial has been recorded.
+Allow roughly CZK 60 for three small packets as a planning estimate. Check the local price and pack size before buying. [Globus lists a 38 g pack of Lentilky](https://www.globus.cz/globus/hypermarket/cela-nabidka/p/orion-lentilky-38-g-00410368004). Colour counts vary. Check for nine of each colour before starting. Use household tools. No purchase or physical trial has been recorded.
 
 ## 📐 Model
 
@@ -30,7 +30,10 @@ All three trials share the same six positions. Only their colours change. The [B
 
 ## 📝 Changelog
 
+- **v1.1** — Cite a 38 g pack of Lentilky and distinguish the budget estimate from the retail price.
+
 - **v1.1** — Add a checked-science section and reword the setup and reason to describe slow mixing.
+
 - **v1.0** — Introduce *Sweet colour wheel* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Dissolve coloured sweets to create a rainbow, Royal Society of Chemistry (Education in Chemistry). <https://edu.rsc.org/download?ac=537210>. "spread along the base of the plate leading to clearly defined bands of colour that tend not to blend with one another" Fetched 2026-12-15.

@@ -1,6 +1,6 @@
 # 🧊 Melting ice with salt
 
-Where do pits or grooves appear first? The child looks down at equal ice cubes in matching dishes. A little ordinary table salt goes onto one cube. The [Lunar and Planetary Institute's paired ice activity](https://www.lpi.usra.edu/education/explore/ice/activities/investigations/melting_point/) explains why salt lowers water's freezing point. The [salt-on-ice observation](https://www.scientificamerican.com/article/salt-on-ice/) describes the shapes that local melting can produce.
+Where do pits or grooves appear first? The child looks down at equal ice cubes in matching dishes. A little ordinary table salt goes onto one cube. [NOAA’s comparison of seawater and fresh water](https://oceanservice.noaa.gov/facts/oceanfreeze.html) shows how dissolved salt lowers the freezing point. The [salt-on-ice observation](https://www.scientificamerican.com/article/salt-on-ice/) describes the shapes that local melting can produce.
 
 ## 🧪 Family trial
 
@@ -25,11 +25,12 @@ The [geometry check](scripts/salt_ice.py) measured two 3 cm cubes with 1.95 cm m
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Melting ice with salt* and update the supporting notes.
 - **v1.2** — Add checked-science sources on salt lowering the freezing point and reword the reason.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Melting ice with salt* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Can the ocean freeze?, NOAA National Ocean Service. <https://oceanservice.noaa.gov/facts/oceanfreeze.html>. "Fresh water freezes at 32 degrees Fahrenheit but seawater freezes at about 28.4 degrees Fahrenheit, because of the salt in it." Fetched 2026-12-15.
+[^1]: Can the ocean freeze?, NOAA National Ocean Service. <https://oceanservice.noaa.gov/facts/oceanfreeze.html>. "Ocean water freezes at a lower temperature than freshwater." Fetched 2026-12-15.
 
 [^2]: Freezing Point Depression, Chemistry LibreTexts. <https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Solutions_and_Mixtures/Colligative_Properties/Freezing_Point_Depression>. "Road salting takes advantage of this effect to lower the freezing point of the ice it is placed on." Fetched 2026-12-15.
 

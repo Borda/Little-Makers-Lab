@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="cloud" d="M0 57Q4 28 43 33C54 -15 120 -12 130 30Q164 22 179 57Z" fill="#FFFFFF" stroke="none"/>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <use xlink:href="#cloud" x="60" y="270"/>
+  <use xlink:href="#cloud" x="790" y="30"/>
+  <g fill="none" stroke="#1C62A4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 70H260Q500 60 660 130Q730 165 800 215"/>
+    <path d="M771 212L800 215L788 189"/>
+    <path d="M40 240H260Q520 245 700 270Q760 280 820 310"/>
+    <path d="M791 311L820 310L804 286"/>
+  </g>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 168Q480 140 700 225Q480 172 300 180Z" fill="#FFFBEF"/>
+    <circle cx="306" cy="174" r="13" fill="#8BAFBF"/>
+  </g>
+  <path d="M500 166V92l-18 21m18 -21 18 21" fill="none" stroke="#066E69" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

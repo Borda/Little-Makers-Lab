@@ -8,25 +8,28 @@ A 24 × 9 cm carton blank with 2 cm side folds forms a 5 cm channel. The static 
 
 ## 🧰 Materials and test site
 
-Use an empty capped drinks bottle and clean milk carton, a small rigid box and tape. Set the two 4.2 cm deep bowls in a shallow tray on a stable table. Estimated material cost with reused packaging is CZK 0–40. An adult helps cut and assists with the shallow water. Empty both bowls immediately after use. [American Academy of Pediatrics, Prevention of Drowning](https://publications.aap.org/pediatrics/article/158/1/e2026077410/207630/Prevention-of-Drowning-Policy-Statement)
+Use an empty capped drinks bottle and clean milk carton, a small rigid box and tape. Set the two 4.2 cm deep bowls in a shallow tray on a stable table. Estimated material cost with reused packaging is CZK 0–40. An adult helps cut and assists with the shallow water. Empty both bowls immediately after use.[^7]
 
 ## 🔬 Checked science
 
 - Water pushes up on a floating object with a force equal to the weight of the water it displaces, and an object less dense than water floats.[^1][^2]
 - Water flows from a higher place to a lower place because of gravity, so the spoon water runs to the lower end of the channel.[^3]
 - In a tank a float rises with the water and shuts the inlet valve at the set level, and a toilet tank has a float that sets its water level.[^4][^5]
-- Babies can drown in very shallow water, so an adult stays with the child and the bowls are emptied at once.[^6]
+- Babies can drown in very shallow water, so an adult stays with the child and the bowls are emptied at once.[^6][^7]
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Float controller* and update the supporting notes.
 - **v1.1** — Lower difficulty to advanced, reword the prediction and steps, and expand the cause explanation.
 - **v1.0** — Introduce *Float controller* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^7]: Water Safety Tips, U.S. Consumer Product Safety Commission, publication 210, p. 2. <https://www.cpsc.gov/s3fs-public/210.pdf#page=2>. "Never leave a container such as a bucket with even a small amount of liquid unattended. When finished using a container, empty it immediately." Fetched 2026-12-15.
 
 [^1]: University Physics Volume 1, 14.4 Archimedes' Principle and Buoyancy, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy>. "The buoyant force on an object equals the weight of the fluid it displaces." Fetched 2026-12-15.
 
 [^2]: University Physics Volume 1, 14.4 Archimedes' Principle and Buoyancy, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy>. "If an object's average density is less than that of the surrounding fluid, it will float." Fetched 2026-12-15.
 
-[^3]: Rivers, Streams, and Creeks, USGS Water Science School. <https://www.usgs.gov/water-science-school/science/rivers-streams-and-creeks>. "A river forms from water moving from a higher elevation to a lower elevation, all due to gravity." Fetched 2026-12-15.
+[^3]: From My Backyard to Your Bay, section What is Runoff?, University of Maryland Extension. <https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/Backyardtobay.pdf>. "Runoff is water flowing downhill as it is pulled by gravity" Fetched 2026-12-15.
 
 [^4]: 3.9: Valves - Types, Kinds, and Selection, Engineering LibreTexts. <https://eng.libretexts.org/Bookshelves/Industrial_and_Systems_Engineering/Chemical_Process_Dynamics_and_Controls_(Woolf)/03:_Sensors_and_Actuators/3.09:_Valves_-_Types_Kinds_and_Selection>. "When the level in the tank rises, the float rises and forces the valve to be shut at the maximum level of the tank allowed." Fetched 2026-12-15.
 

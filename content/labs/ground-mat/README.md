@@ -12,9 +12,11 @@ Blender measured three identical 8 cm bases under lids and checked that both cub
 
 ## 💡 Sources
 
-- [REI sleeping pad guide](https://www.rei.com/learn/expert-advice/sleeping-pads.html) explains that sleeping pads slow heat loss to the ground. The model puts ice above the mat and the warmer object below it. The bowl and lid are identical in all three test positions.
+The [National Park Service camping guide](https://www.nps.gov/subjects/camping/what-to-bring.htm) recommends a ground pad to keep moisture from collecting underneath a sleeper and carrying away heat. The model puts ice above the mat and the warmer object below it. The bowl and lid are identical in all three test positions.
+
 - The [family water guidance](../../guide/langs/en.md) applies when handling ice and meltwater.
 
 ## 📝 Changelog
 
+- **v1.0** — Replace inaccessible sources for *A mat under ice* and update the supporting notes.
 - **v1.0** — Introduce *A mat under ice* with Czech and English instructions, printable illustrations and a 3D assembly model.

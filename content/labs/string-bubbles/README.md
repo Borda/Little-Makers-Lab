@@ -4,7 +4,7 @@ Try three walking paces for the same four-second interval. Re-dip the same frame
 
 ## 📐 Design and checks
 
-The [Exploratorium bubble tray activity](https://www.exploratorium.edu/snacks/bubble-tray) uses a loop of string threaded through two drinking straws. The [American Chemical Society bubble guide](https://www.acs.org/education/whatischemistry/adventures-in-chemistry/secret-science-stuff/bubbles.html) describes pulling a large soap film through air. [Poison Control's bubble solution guidance](https://www.poison.org/articles/bubble-solution) informs the hand dish soap substitution and adult precautions. Test on a clear, level patch of grass where bubbles are allowed. Wipe spills before walking nearby, and bring all supplies and leftover solution home.
+The [Exploratorium bubble tray activity](https://instructional-resources.physics.uiowa.edu/sites/instructional-resources.physics.uiowa.edu/files/field/demos/documents/Bubble-Tray_Creating-Giant-Bubbles.pdf) shows how to swing a hoop carrying a soap film through the air to make a large bubble. This activity uses the museum’s alternative loop of string threaded through two drinking straws and compares walking speeds. [Poison Control's bubble solution guidance](https://www.poison.org/articles/bubble-solution) informs the hand dish soap substitution and adult precautions. Test on a clear, level patch of grass where bubbles are allowed. Wipe spills before walking nearby, and bring all supplies and leftover solution home.
 
 Use a wide household tray, cotton string and two straight drinking straws. The estimated amount of consumed or incorporated household materials costs CZK 5–30. Tray, ruler and scissors are reusable. Matching solution and framing matters more than exact absolute length estimates.
 
@@ -19,12 +19,13 @@ The assembled loop spans 20 × 16 cm with a measured 72 cm cord path inside a 25
 
 ## 📝 Changelog
 
+- **v1.1** — Refresh the sources and supporting notes for *Bubbles on a string*.
 - **v1.1** — Make the adult help and pace steps clearer, and rewrite the bubble reason.
 - **v1.0** — Introduce *Bubbles on a string* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Bubble Tray, Exploratorium. <https://www.exploratorium.edu/snacks/bubble-tray>. "Soap reduces surface tension and allows a film to form." Fetched 2026-12-15.
+[^1]: Bubble Tray, Exploratorium, hosted by the University of Iowa. <https://instructional-resources.physics.uiowa.edu/sites/instructional-resources.physics.uiowa.edu/files/field/demos/documents/Bubble-Tray_Creating-Giant-Bubbles.pdf>. "Soap reduces surface tension and allows a film to form." Fetched 2026-12-15.
 
-[^2]: Bubble Tray, Exploratorium. <https://www.exploratorium.edu/snacks/bubble-tray>. "Because of surface tension, a soap film always pulls in as tightly as it can, just like a stretched balloon." Fetched 2026-12-15.
+[^2]: Bubble Tray, Exploratorium, hosted by the University of Iowa. <https://instructional-resources.physics.uiowa.edu/sites/instructional-resources.physics.uiowa.edu/files/field/demos/documents/Bubble-Tray_Creating-Giant-Bubbles.pdf>. "a soap film always pulls in as tightly as it can" Fetched 2026-12-15.
 
 [^3]: Bubble Solution, Poison Control (National Capital Poison Center). <https://www.poison.org/articles/bubble-solution>. "Since the dish soap is diluted in water, it is unlikely to cause toxicity if swallowed or splashed in the eye." Fetched 2026-12-15.
 

@@ -1,11 +1,11 @@
 title: Structures
-question: How can one sheet of paper hold more blocks?
+question: Why does one structure stand while another falls?
 preview: The picture also shows paper columns and a block arch.
-invitation: You can fold paper into a bridge or a roof. How can one fold change what it holds?
+invitation: Bridges, houses and tents carry weight. You will build small models of them from paper, blocks and string. Which way does the weight travel on its way to the ground?
 lessons:
   loads:
     title: Where will the bridge bend most?
-    principle: Max lays a sheet of paper across two books. A block pushes down and the books support each end. What changes if you move the block towards one end?
+    principle: Max lays a sheet of paper across two books and puts a block in the middle. The block pushes down and the books hold both ends. In the middle the block is farthest from both books, so the paper carries it alone there and bends most.
     cases:
       paper-bridge:
         - Paper bridge
@@ -13,9 +13,9 @@ lessons:
       sand-tunnel:
         - Tunnel in the sand
         - Sand presses on the roof. An arched tube carries some of the load out to the sides and keeps the tunnel open.
-      bookshelf:
-        - Bookshelf
-        - As you add more books, the wood slowly bends between the supports. Look at the middle to spot the dip.
+      cantilever-balcony:
+        - Balcony
+        - A balcony is held only at the wall of the house. The farther from the wall you stand, the more you bend the slab at the wall. Where should a heavy flowerpot go?
     sketch: Draw the bridge with a block near a book.
   stiffness:
     title: What can one fold do?
@@ -24,43 +24,71 @@ lessons:
       triangle-brace:
         - Garden gate
         - A diagonal bar splits the frame into two triangles. For the gate to sag, one side would have to change length.
-      spaghetti-tower:
-        - Spaghetti tower
-        - Three legs rest on the table. As you spread them out, they lean further and the top of the tower drops.
+      ruler:
+        - Ruler on its edge
+        - Lay a ruler flat across two books and press. Then stand it on its edge. Now it hardly bends, because its top and bottom edges are far apart.
       box:
         - Shoebox
         - The lid fits round the top corners of the box. It keeps them the same distance apart, so the sides wobble less.
     sketch: Draw both bridges from the side as they bend.
   shape:
     title: Why does a tray have raised edges?
-    principle: You’re carrying pastries on a thin tray. Raised sides stiffen the tray and catch any pastry that slides. One shape does two jobs.
+    principle: You’re carrying pastries on a thin tray. The raised sides stand on edge, so the tray sags less under the pastries. They also form a low wall that stops a pastry that slides. So the edge stiffens the tray and decides where things slide or flow.
     cases:
       roof-tiles:
         - Roof tiles
         - Each tile covers the top of the one below. Rain flows over the gap and down the roof.
       gutter:
         - Rain gutter
-        - The curved sides stiffen the gutter and keep water in. A gentle slope sends it towards the drainpipe.
+        - The curved sides keep water in. A gentle slope sends it towards the drainpipe.
       egg-carton:
         - Egg tray
         - Pockets keep eggs apart. The ridges between them stiffen the thin tray so it bends less as you carry it.
     sketch: Draw a drop’s path down the roof tiles.
   supports:
     title: What holds up a footbridge?
-    principle: Halfway across the bridge, there are just planks under your feet and water below. The planks press on long beams that rest on the two banks.
+    principle: Halfway across the bridge, there are just planks under your feet and water below. Your weight presses on the planks, the planks on long beams and the beams on both banks. Each part passes the weight to the next until it reaches the ground.
     cases:
-      plumb-line:
-        - Plumb line
-        - A weight pulls a string straight down. A change in the gap between string and post reveals a leaning post.
-      foundation:
+      cardboard-dome:
+        - Church dome
+        - Often no columns stand under a church dome. Its thick curved walls are only squeezed and pass the weight down into the walls and the ground.
+      sand-foundation:
         - House foundations
         - A wide base spreads the weight of a wall over a larger area. The soil underneath gets squeezed less.
       paper-columns:
         - A roof support
         - The roof pushes down on the column. A tall, slender column can buckle sideways under the weight.
     sketch: Draw arrows from your shoes to the ground.
+  tension:
+    title: How do guy lines help a tent?
+    principle: You can hardly stretch a string, so when it is taut it pulls on both its ends. It cannot push, though, because a squeezed string goes limp. That is why a tent has lines on every side. Each one pulls towards its peg, and while they all pull, the tent stands straight. The pole holds up the roof, and the lines stop it leaning over.
+    cases:
+      guyed-mast:
+        - Mast with guy lines
+        - Each line pulls the top of the mast towards its anchor. Loosen one, and the other two pull the mast over towards them.
+      suspension-bridge:
+        - Suspension bridge
+        - The deck hangs from the cables and pulls them down. The tighter a cable is, the less it sags and the less the deck drops.
+      tent-roof:
+        - Tent roof
+        - The fabric stays taut only where its corners pull it. Lower one corner and the fabric slides down into a slope towards it. Where will a raindrop roll then?
+    sketch: Draw the tent after one line comes loose.
+  stability:
+    title: How many legs should a stool have?
+    principle: Stand a stool on a floor with a bump. Three legs always touch the floor, bump or no bump. On an uneven floor, though, a fourth leg may not reach and may hang in the air. Then the stool can rock from one leg to another.
+    cases:
+      uneven-stool:
+        - Stool on a bump
+        - With three legs, the stool just tilts a little on the bump and all three touch down. With four, if the bump is under just one leg, one of the others can stay in the air, so the seat rocks.
+      tripod:
+        - Tripod
+        - You can stand a camera tripod on rocks or on a slope. All three legs touch down, so the camera stays still.
+      table:
+        - Café table
+        - A four-legged table often wobbles on paving. Prop up the leg that hangs in the air and all four touch down. Which leg would you prop up at home?
+    sketch: Draw where you would put a card so a four-legged stool stops rocking.
   sharing-loads:
-    title: Where does the weight of a tower go?
+    title: Where does the weight of a stone gate go?
     principle: You walk under a stone gate. Heavy stones hang overhead. Each bears against the next, passing a push all the way to the pillars. What if the pillars slid apart?
     cases:
       block-arch:
@@ -68,9 +96,9 @@ lessons:
         - Arch stones push down and out on the pillars. That is why a gate often has thick supports.
       staggered-wall:
         - Brick wall
-        - A brick across a joint rests on two bricks below. It helps tie the two parts of the wall together.
-      sand-foundation:
-        - Footprints
-        - A wide sole spreads your weight over a larger area than a narrow heel.
+        - A brick across a joint rests on two bricks below. A wall laid like this is much stronger than bricks stacked in columns.
+      retaining-wall:
+        - Retaining wall
+        - Soil behind the wall pushes sideways, as arch stones push on the pillars. So the wall has to brace itself against the sideways push.
     sketch: Trace two paths from the top stone to the ground.
     check: Which way might the pillars slide? Draw supports on both sides to hold the arch up.

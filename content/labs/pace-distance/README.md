@@ -12,16 +12,19 @@ The [model](scripts/pace_distance.py) includes two lanes scaled 1:20. Start and 
 
 ## 📚 Sources
 
-- The calibration walk adapts [Scouts' pacing exercise](https://www.scouts.org.uk/activities/learn-how-to-pace/) to a short level segment and counts each footfall.
+- [NC State Extension’s pacing exercise](https://content.ces.ncsu.edu/using-a-compass-and-pacing) counts a pair of steps as one pace. The family trial uses a shorter, level course and counts each footfall.
 - Site checks follow the [project's outdoor instructions](../../guide/langs/en.md#-taking-the-workshop-outside).
 
 ## 🔬 Checked science
 
-- Step length equals a known distance divided by the number of steps, and distance equals steps times step length: unable to verify (no source found).
+- Step length equals a known distance divided by the number of steps, and distance equals steps times step length.[^1] The calculation uses the same unit for calibration and measurement.
 - Hikers judge distance by counting steps without a tape: unable to verify (no source found).
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Distance by footsteps* and update the supporting notes.
 - **v1.2** — Switch the pace estimates to centimetres and add checked-science notes.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Distance by footsteps* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Using a Compass and Pacing, NC State Extension. <https://content.ces.ncsu.edu/using-a-compass-and-pacing>. "Record the number of paces, and then multiply by the length of your pace." Fetched 2026-12-15.

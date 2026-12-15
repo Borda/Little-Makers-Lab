@@ -11,7 +11,7 @@ Use a sturdy table with clear space below the edge. An adult holds a dry choppin
 3. Record the time. Reattach the same string with fresh tape at 20 cm and then 10 cm. Move the ball 2 cm and 1 cm left respectively. Keep the ball, angle, timer and counting rule unchanged. Compare the times with the guesses. For the extension, predict half the measured time and check it over five returns at the same length.
 4. Stop if anything slips, touches a surface or starts circling. Check the knot, tape, board and clear space before repeating a run. If the motion fades before ten returns, leave the time blank. Do not push the ball to keep it moving.
 
-[OpenStax, The Simple Pendulum](https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum) explains the restoring component of gravity and the dependence of the period on length. The offsets here are one tenth of the length to keep the starting angle near 5.7°. Timing ten returns follows the [Narika classroom activity](https://global.narika.jp/wp-content/uploads/23_Isochronism-of-Simple-Pendulum.pdf#page=7). This version substitutes soft clay and a taped pivot for laboratory equipment.
+[OpenStax, The Simple Pendulum](https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum) explains the restoring component of gravity and the dependence of the period on length. The offsets here are one tenth of the length to keep the starting angle near 5.7°. Timing ten returns follows the [US Naval Academy pendulum experiment, §3.1](https://www.usna.edu/Users/physics/jamer/_files/Simple_Harmonic_Motion_and_Pendulum.pdf). This version substitutes soft clay and a taped pivot for laboratory equipment.
 
 **Budget estimate.** Allow CZK 0–30 for the string, tape and clay used. Reuse a table, board, ruler and pencil. Borrow a stopwatch or read elapsed seconds on an ordinary clock, allowing for coarser timing. No purchases or price survey recorded.
 
@@ -38,6 +38,7 @@ The static checks assume a fixed pivot and a centred knot. Tape grip, clay reten
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Timing a pendulum* and update the supporting notes.
 - **v1.1** — Add checked-science sources with computed swing times for each string length.
 - **v1.0** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.
 - **v1.0** — Introduce *Timing a pendulum* with Czech and English instructions, printable illustrations and a 3D assembly model.

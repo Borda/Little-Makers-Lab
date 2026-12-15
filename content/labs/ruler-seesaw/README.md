@@ -27,7 +27,7 @@ The Blender checks in `make model ruler-seesaw` verified contact between pencil,
 
 ## 💡 Why the distances differ
 
-The [University of Michigan equilibrium exercise](https://structures1.tcaup.umich.edu/recitation/2024/Rec24_Equilibrium_VB.pdf#page=12) balances stacks of weights and measures from the pivot to the centre of each stack. This card uses light cubes and a pencil. With the ruler's centre of mass above the pivot, equal opposing turning effects require twice the distance for half the weight.
+The [OpenStax seesaw example, Figure 9.8](https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium) shows why the lighter child sits farther from the pivot to balance the heavier child. This card uses light cubes and a pencil. With the ruler's centre of mass above the pivot, equal opposing turning effects require twice the distance for half the weight.
 
 The table gives ideal model positions. A pencil has a flat contact surface, so several nearby positions may work. Differences in block mass and placement can also affect the readings. The static scene checks fit only. Motion, physical results, print handling and independent use by a child remain unverified.
 
@@ -40,6 +40,7 @@ The table gives ideal model positions. A pencil has a flat contact surface, so s
 
 ## 📝 Changelog
 
+- **v1.1** — Cite OpenStax on torque and balance.
 - **v1.1** — Add a tape line marking the pivot, a third tape strip and checked-science sources.
 - **v1.0** — Introduce *Ruler seesaw* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

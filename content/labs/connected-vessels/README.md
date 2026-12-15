@@ -27,7 +27,7 @@ Only geometry has been checked. Kinking, tape adhesion, visibility, settling, th
 ## 📚 Sources and supplies
 
 - [Stony Brook University’s equilibrium tubes](https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level) illustrate how depth determines water pressure. We vary one rim of a single tube with both surfaces open to air.
-- The [American Chemical Society’s elementary science safety guide](https://www.acs.org/content/dam/acsorg/about/governance/committees/chemicalsafety/safetypractices/safety-in-the-elementary-school-science-classroom.pdf) advises keeping materials away from the mouth and reporting spills. Follow the [family water guidance](../../guide/langs/en.md) and have an adult fill the tube from above. Never use mouth suction.
+- [Louisiana State University’s teaching lab safety rules](https://apa.lsu.edu/ehs/safety/research/general_teaching_labs_safety_rules.php) call for reporting spills immediately and prohibit mouth suction when pipetting. Follow the [family water guidance](../../guide/langs/en.md) and have an adult fill the tube from above with a dropper. Never use mouth suction.
 - [Drátek lists clear 8 × 10 mm tubing](https://dratek.cz/arduino-platforma/232112-pvc-hadicka-8-x-10-mm-1-metr.html) at CZK 35 per metre. Allow about CZK 40 with tape if buying a metre and reusing a box, tray, ruler and dropper. Ask for a 54 cm offcut or have an adult prepare it beforehand. This estimate excludes delivery. No purchase or physical test is recorded.
 
 ## 🔬 Checked science
@@ -39,6 +39,7 @@ Only geometry has been checked. Kinking, tape adhesion, visibility, settling, th
 
 ## 📝 Changelog
 
+- **v1.1** — Cite LSU’s rules on spills and pipetting.
 - **v1.1** — Add checked-science sources, reword the question and steps, and flag the unverified watering-can example.
 - **v1.0** — Introduce *Connected vessels* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -4,72 +4,100 @@ invitation: You see yourself and the toys behind a shop window. Which paths did 
 lessons:
   shadows:
     title: When do the rabbit’s ears grow?
-    principle: Move the puppet towards the torch and its shadow grows on the wall. Light spreads out from the torch. Up close, the rabbit blocks more of the beam.
+    principle: Move the puppet towards the torch and its shadow grows. Light leaves the torch in straight lines and spreads out. So up close, the rabbit blocks more rays.
     cases:
       shadow-theatre:
         - Shadow theatre
-        - Turn a teddy bear sideways. When the shadows of its ears overlap, the audience sees just one ear.
-      translucent-window:
-        - A window curtain
-        - Light passes through thin fabric but scatters in many directions. A branch close behind the fabric is easier to see than a distant tree.
+        - Turn a teddy sideways. When its ear shadows overlap, you see one ear.
+      growing-shadow:
+        - Shadow at a projector
+        - Pass close by a projector and your shadow covers most of the screen. At the screen it is barely bigger than you.
       pinhole-camera:
         - Gap in the curtains
         - Light through a gap paints a stripe on the opposite wall. What if the light passes through just a tiny hole?
     sketch: Draw the shadow with the puppet near the wall.
+  scattering:
+    title: Why can you see a torch beam in fog?
+    principle: On a clear night you hardly see a torch beam from the side. The light goes straight on, not towards your eyes. In fog, tiny water droplets scatter it every way. Some reaches you, so you see the whole beam.
+    cases:
+      milky-beam:
+        - Milk drops in water
+        - In clear water the beam looks faint from the side. Bits of milk scatter light sideways like droplets in fog. How does the path change when you add more drops?
+      translucent-window:
+        - Frosted bathroom glass
+        - Each spot of frosted glass gets light from a patch of the thing behind it. The further away it is, the bigger the patch. So only a hand on the glass shows.
+      sky:
+        - Blue sky
+        - Air scatters blue sunlight more than red. So blue light reaches you from all over the sky. At sunset the blue is scattered away on the long trip and a red sun is left.
+    sketch: Draw how light gets from a droplet to your eye.
   reflection:
     title: How can light turn a corner?
-    principle: You cannot see over the fence. In a periscope the top mirror reflects light down. The next mirror sends it into your eyes, so you can see beyond the fence.
+    principle: You cannot see over a fence. A periscope's top mirror reflects light down and the lower one sends it to your eyes. So you see past the fence.
     cases:
-      haircut:
-        - At the hairdresser’s
-        - Light from your hair bounces off a mirror behind you and one in front. You can see the back of your head.
-      puddle:
-        - Puddle after rain
-        - You see windows in still water. Ripples reflect light in changing directions and the image wobbles.
       mirror-butterfly:
         - Mirror butterfly
-        - A drawing of one wing gains a second wing in the mirror. Each spot looks as far behind the glass as in front.
+        - A drawing of one wing gains a second wing in the mirror. Each spot looks as far behind the mirror as it is in front.
+      spoon-mirror:
+        - Shiny spoon
+        - The hollow side of a spoon reflects rays together until they cross. What happens to your reflection? Compare both sides.
+      ghost-box:
+        - Shop window
+        - Glass passes some light and reflects some, so you see toys and yourself. Shop lights off, and your reflection stands out.
     sketch: Draw arrows to show how light reaches the eye.
-  pigments:
-    title: Where did the green come from?
-    principle: Stir a drop of blue paint into yellow. Each paint absorbs a different part of the light. If the mixture reflects mostly green light back, you see green.
-    cases:
-      colour-mixing:
-        - Painting grass
-        - Grass can look different in sunshine and shade. Mix several greens and decide which to paint where.
-      paintbrush:
-        - Paint left on a brush
-        - A little blue paint is still on the brush. Dip it in pure yellow and the next stroke might come out green.
-      swatches:
-        - Choosing wall paint
-        - Take a paint chart to a window, then under a lamp. The same patches can look different in different light.
-    sketch: Draw three leaves in different shades of green.
   magnification:
-    title: How can a drop make a letter bigger?
-    principle: Hold clear film with a drop of water over some small print. The drop is thicker in the middle and bends light. When the print is close enough, the drop works like a magnifier and the letters look bigger.
+    title: What does a drop do to a letter?
+    principle: Hold clear film with a drop of water over small print. The drop is thicker in the middle and bends light. Close enough, it works as a magnifier and the letters look bigger.
     cases:
       droplet-lens:
         - Letter under a drop
         - Look at the same letter under the drop and beside it. Where does it look bigger?
       reading-magnifier:
         - Small print on a packet
-        - Hold a magnifier close to the packet. Lift it a little and see when the smallest letters are easiest to read.
+        - Like the drop, a magnifier is thick in the middle. It bends rays from a letter's edges so they spread wider. The letter looks bigger.
       bug-viewer:
         - Insect in a bug viewer
-        - Through the lens in the lid you can see tiny joints in a beetle’s leg. What can you see through the side without a lens?
+        - The lens in the lid bends the rays from a beetle’s leg, like the drop. You see a bigger leg and tiny joints. What shows through the side without the lens?
     sketch: Draw the same letter under the drop and beside it.
   light-paths:
-    title: How does a coin come back into view?
+    title: How can you see a hidden coin again?
     principle: A bowl hides a coin behind its rim. Add water and the light from the coin changes direction as it passes from water into air. Some rays can now reach your eye over the rim.
     cases:
-      colour-filters:
-        - Tinted glasses
-        - A filter lets some colours through more easily than others. A red line can almost blend into white paper.
       coin-refraction:
         - Pool floor
-        - Light from the tiles bends at the surface. Looking down, you see the floor as closer than it really is.
-      spoon-mirror:
-        - Shiny spoon
-        - Curved metal reflects light. Change your distance and watch your reflection inside the spoon.
+        - Light from the tiles bends at the surface. From above, the floor looks closer.
+      straw:
+        - Straw in a glass
+        - A straw in tea looks broken at the surface. Light from its lower part bends there, so you see it in the wrong place.
+      light-guide:
+        - Glowing ruler
+        - Light inside the ruler hits the smooth wall so slantwise it cannot get out. It reflects back and runs to the end, as in optical fibres.
     sketch: Mark where the ray bends.
     check: Draw the eye lower down. Will it see the coin over the rim of the empty bowl? Try a straight line from eye to coin.
+  pigments:
+    title: Where did the green come from?
+    principle: Stir a drop of blue paint into yellow. Yellow absorbs mostly blue light, and cyan-like blue absorbs mostly red. Both let some green light bounce back. In the mix, green can be what is left most, so it bounces off the paper into your eyes.
+    cases:
+      colour-mixing:
+        - Painting grass
+        - Grass can look different in sunshine and shade. Mix several greens and decide which to paint where.
+      colour-filters:
+        - Tinted glasses
+        - Red lenses let mostly red light through and absorb the other colours. How does white paper look then? And coloured lines?
+      felt-pens:
+        - Overlapping felt pens
+        - Draw over a blue line with a yellow felt pen. Each layer absorbs some light and mostly green is left. So colours on paper get darker with every layer.
+    sketch: Draw three leaves in different shades of green.
+  light-mixing:
+    title: What happens when coloured lights meet?
+    principle: Shine coloured torches at the same spot on a white wall. The wall sends light from every torch to your eyes, so the lights add and the spot brightens. In the right balance, red, green and blue light can look white together. Paints absorb light, so their mix gets darker.
+    cases:
+      mixing-lights:
+        - Stage lights
+        - Where two coloured spotlights overlap on a stage, light from both falls on the singer. What colour is the overlap? Compare it with paints mixed on a palette.
+      screen:
+        - Screen under a magnifier
+        - Look at a white part of a screen through a magnifier. You see tiny red, green and blue dots. From afar their light adds up in your eye as white.
+      disc-spectrum:
+        - Rainbow on a CD
+        - Lamplight mixes many colours. A CD's grooves send each one a different way, so the mix spreads into a rainbow. Which colours do you find?
+    sketch: Draw two coloured patches of light and where they overlap.

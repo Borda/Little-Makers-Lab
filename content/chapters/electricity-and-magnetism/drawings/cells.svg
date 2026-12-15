@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="lemon">
+      <rect x="-42" y="-100" width="12" height="90" rx="3" fill="#AEBECC"/>
+      <rect x="30" y="-100" width="12" height="90" rx="3" fill="#E49350"/>
+      <path d="M-84 0Q-76 -56 0 -54Q76 -56 84 0Q76 56 0 54Q-76 56 -84 0Z" fill="#F9D26D"/>
+      <path d="M-84 0L-100 -6L-98 8Z" fill="#F9D26D"/>
+      <path d="M84 0L100 -6L98 8Z" fill="#F9D26D"/>
+      <path d="M-46 -28Q-16 -42 20 -36" stroke="#FFFAEF" stroke-width="7"/>
+    </g>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#FFF1D8"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g>
+      <use xlink:href="#lemon" transform="translate(100 250)"/>
+      <use xlink:href="#lemon" transform="translate(320 250)"/>
+      <path d="M136 152Q210 100 284 152" stroke="#066E69" stroke-width="8"/>
+      <path d="M64 152V30H466V140H432V126" stroke="#066E69" stroke-width="8"/>
+      <path d="M356 152V140H408V126" stroke="#066E69" stroke-width="8"/>
+      <path d="M408 100V126M432 100V126" stroke-width="5"/>
+      <path d="M398 100V78A22 22 0 0 1 442 78V100Z" fill="#EA584B"/>
+      <path d="M392 100H448" stroke-width="7"/>
+    </g>
+    <g transform="translate(511 0)">
+      <circle cx="84" cy="72" r="40" fill="#FFE48C"/>
+      <path d="M84 12V-2M84 132V146M24 72H10M144 72H158M42 30L32 20M126 30L136 20M42 114L32 124" stroke="#DB822A" stroke-width="7"/>
+      <path d="M136 112L176 152M110 128L138 172M150 92L204 130" stroke="#DB822A" stroke-width="5" stroke-dasharray="10 10"/>
+      <path d="M312 180H455V315H410" stroke="#BC3B25" stroke-width="8"/>
+      <path d="M200 250V315H350" stroke-width="8"/>
+      <path d="M70 250L130 150H330L270 250Z" fill="#287DCF"/>
+      <path d="M150 150L90 250M200 150L140 250M250 150L190 250M290 150L230 250M100 200H300" stroke="#A3C9F2" stroke-width="4"/>
+      <rect x="350" y="280" width="60" height="56" rx="10" fill="#AEBECC"/>
+      <path d="M380 280V214" stroke-width="7"/>
+      <ellipse cx="380" cy="214" rx="56" ry="14" fill="#22B6A1" transform="rotate(25 380 214)"/>
+      <circle cx="380" cy="214" r="9" fill="#153449"/>
+      <path d="M318 168A70 70 0 0 1 400 146" stroke="#066E69" stroke-width="7"/>
+      <path d="M400 146l-20 -10M400 146l-16 16" stroke="#066E69" stroke-width="7"/>
+    </g>
+  </g>
+</svg>

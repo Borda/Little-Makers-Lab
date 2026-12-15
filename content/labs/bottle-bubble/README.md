@@ -8,9 +8,9 @@ Compare a fresh soap film on three matching room-temperature bottles. Keep one u
 
 ## 📚 Sources and supplies
 
-- The American Chemical Society activity warms the bottle gently with hands and uses a cooling bath. This version adds an untouched control and uses ready-made bubble solution, a shallow bath and matching bottles. [Bubble-o-meter](https://www.acs.org/content/dam/acsorg/education/outreach/celebrating-chemistry/2003-ncw-celebrating-chemistry-english.pdf#page=3)
-- The film moves as the air volume changes. A squeeze can move it too. Use firm bottles and rest your palms gently against the bottle. [UCAR bottle demonstration](https://scied.ucar.edu/activity/modeling-the-behavior-of-air-with-bottles)
-- Set up on an indoor tray with an adult present. Wear splash goggles and keep solution out of eyes and mouths. Stop and clean spills. Wash hands afterwards. [Bubble-o-meter safety guidance](https://www.acs.org/content/dam/acsorg/education/outreach/celebrating-chemistry/2003-ncw-celebrating-chemistry-english.pdf#page=3) and [Poison Control's bubble solution guidance](https://www.poison.org/articles/bubble-solution).
+- The [UCAR bottle demonstration](https://scied.ucar.edu/activity/modeling-the-behavior-of-air-with-bottles) moves a bottle with a soap film between cold and warm water. This version uses gentle hand warmth, a shallow cold bath and an untouched control on three matching bottles with ready-made bubble solution.
+- The film moves as the air volume changes. A squeeze can move it too. Use firm bottles and rest your palms gently against the bottle.
+- Set up on an indoor tray with an adult present. Wear splash goggles and keep solution out of eyes and mouths. Stop and clean spills. Wash hands afterwards. [Carnegie Mellon University’s laboratory safety rules](https://www.cmu.edu/gelfand/k12-educational-resources/super-sleuths/laboratory-safety.html) and [Poison Control's bubble solution guidance](https://www.poison.org/articles/bubble-solution).
 - Estimated consumables cost CZK 10–30 for the portion of solution and water. Reuse three bottles, a bowl, a saucer and tray. Use a kitchen timer and borrow splash goggles. No purchases recorded.
 
 ## 🔬 Checked science
@@ -22,6 +22,7 @@ Compare a fresh soap film on three matching room-temperature bottles. Keep one u
 
 ## 📝 Changelog
 
+- **v1.2** — Cite UCAR for the bottle demonstration and update the safety references.
 - **v1.2** — Add checked-science sources on warm and cold air in bubbles and bubble-solution safety.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Bubble on a bottle* with Czech and English instructions, printable illustrations and a 3D assembly model.

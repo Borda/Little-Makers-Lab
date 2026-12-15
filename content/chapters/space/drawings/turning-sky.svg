@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="head" d="M0 0L-18 -10L-18 10Z" fill="#A7CEE6"/>
+    <path id="star" d="M0 -14Q2 -2 14 0Q2 2 0 14Q-2 2 -14 0Q-2 -2 0 -14Z" fill="#FFF0A3"/>
+    <g id="dot">
+      <circle r="8" fill="#FFE48B"/>
+      <circle r="3" fill="#FFF8D6"/>
+    </g>
+  </defs>
+  <rect x="4" y="4" width="992" height="352" rx="29" fill="#173653"/>
+  <g fill="#9EC6EA">
+    <circle cx="70" cy="60" r="4"/><circle cx="160" cy="210" r="3"/><circle cx="230" cy="40" r="3"/>
+    <circle cx="790" cy="50" r="4"/><circle cx="880" cy="190" r="3"/><circle cx="940" cy="80" r="3"/>
+    <circle cx="110" cy="130" r="3"/><circle cx="850" cy="260" r="4"/>
+  </g>
+  <!-- Every star circles the pole star. The outer circles stop at the panel top and dip below the horizon. -->
+  <g fill="none" stroke="#A7CEE6" stroke-width="3" stroke-dasharray="8 8">
+    <circle cx="500" cy="140" r="60"/>
+    <circle cx="500" cy="140" r="110"/>
+    <path d="M395.9 12A165 165 0 1 0 604.1 12"/>
+    <path d="M333.5 12A210 210 0 1 0 666.5 12"/>
+  </g>
+  <use xlink:href="#head" transform="translate(560 130) rotate(-90)"/>
+  <use xlink:href="#head" transform="translate(610 130) rotate(-90)"/>
+  <use xlink:href="#head" transform="translate(665 130) rotate(-90)"/>
+  <use xlink:href="#head" transform="translate(710 130) rotate(-90)"/>
+  <use xlink:href="#star" transform="translate(500 140) scale(1.5)"/>
+  <path d="M372 186L392 202L414 186L394 168Z" fill="none" stroke="#FFE48B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M394 168L410 140L420 112L428 84" fill="none" stroke="#FFE48B" stroke-width="3" stroke-linejoin="round"/>
+  <use xlink:href="#dot" x="372" y="186"/>
+  <use xlink:href="#dot" x="392" y="202"/>
+  <use xlink:href="#dot" x="414" y="186"/>
+  <use xlink:href="#dot" x="394" y="168"/>
+  <use xlink:href="#dot" x="410" y="140"/>
+  <use xlink:href="#dot" x="420" y="112"/>
+  <use xlink:href="#dot" x="428" y="84"/>
+  <use xlink:href="#dot" x="303" y="68"/>
+  <use xlink:href="#dot" x="335" y="140"/>
+  <path d="M4 300H996V327Q996 356 967 356H33Q4 356 4 327Z" fill="#1F4A3A"/>
+  <path d="M4 300H996" fill="none" stroke="#5DBB7A" stroke-width="4"/>
+  <circle cx="500" cy="262" r="12" fill="#EAF7FF"/>
+  <path d="M484 300V288Q484 276 500 276Q516 276 516 288V300Z" fill="#EAF7FF"/>
+</svg>

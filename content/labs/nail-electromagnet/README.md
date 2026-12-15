@@ -45,7 +45,7 @@ The model does not simulate current, heating or magnetism. Whether 10 turns on o
 
 ## 📚 Sources
 
-- University of Maryland, Department of Physics Education and Outreach (Hammer 2020). *Let's Build an Electromagnet!* Physics at Home activity. It compares 5, 10, 15 and 20 coils by counting the paper clips attracted. It warns: "Do not leave wire connected to battery for more than a 10 seconds, it will get hot!" [PDF](https://www.umdphysics.umd.edu/images/2020_Outreach_COVID-19/Build_an_electromagnet.pdf). Its explanation that more coils mean more current was not adopted. Here the wire length is fixed, so the current stays about the same and each turn adds its own field.
+- [TeachEngineering](https://www.teachengineering.org/activities/cub-3079-electromagnets-electricity-magnetic-field-activity) tests a wire-wrapped nail with paper clips or staples and advises switching off the electromagnet between tests to prevent overheating. Here the wire length is fixed, so the current stays about the same and each turn adds its own field.
 - American Nuclear Society, Oak Ridge/Knoxville Local Section, Science Club (2007). *Electromagnetism.* The kit uses a 4-inch iron nail, insulated copper wire and one AA battery, with about ten wraps to pick up paper clips. [PDF](https://rsicc.ornl.gov/scienceclub/2007/Electromagnetism.pdf). This lab replaces its taped, continuous connection with a short connection held by an adult.
 
 ## 🧪 Trial notes
@@ -68,6 +68,7 @@ No physical trial yet. To be checked:
 
 ## 📝 Changelog
 
+- **v1.0** — Cite TeachEngineering for testing the electromagnet and avoiding overheating.
 - **v1.0** — Introduce *Nail electromagnet* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Ferromagnets and Electromagnets, College Physics 2e, OpenStax (Rice University). <https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets>. "Electromagnetism is the use of electric current to make magnets." Fetched 2026-12-15.

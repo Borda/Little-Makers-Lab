@@ -10,7 +10,7 @@ Allow about 20 minutes for ages 6–12. Estimate CZK 10–30 for part of a head 
 
 ## 🌱 Evidence
 
-[Research on optimal background matching](https://pmc.ncbi.nlm.nih.gov/articles/PMC5524497/) documents how colour and texture matching can affect detection by predators. This game adapts that principle to a human locating coloured paper forms. Human searches depend on individual vision, and the two pieces can differ in lightness as well as hue. Rounded scissors and adult supervision follow [Gateshead Health's scissor skills guidance](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/).
+[Research on optimal background matching](https://research-information.bris.ac.uk/ws/portalfiles/portal/122226800/20170709.full.pdf) documents how colour and texture matching can affect detection by predators. This game adapts that principle to a human locating coloured paper forms. Human searches depend on individual vision, and the two pieces can differ in lightness as well as hue. Rounded scissors and adult supervision follow [Gateshead Health's scissor skills guidance](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/).
 
 ## 📐 Geometry
 
@@ -23,9 +23,12 @@ The [model](scripts/animal_camouflage.py) uses 8.4 × 4.8 cm illustrative leaves
 
 ## 📝 Changelog
 
+- **v1.1** — Cite the Bristol full text for background matching.
+
 - **v1.1** — Rewrite the caterpillar test steps and reason to explain how background matching hides shapes.
+
 - **v1.0** — Introduce *Camouflage in nature* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Optimal background matching camouflage, The Royal Society (Proceedings B), full text via Europe PMC. <https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5524497/fullTextXML>. "Background matching is the most familiar and widespread camouflage strategy: avoiding detection by having a similar colour and pattern to the background." Fetched 2026-12-15.
+[^1]: Optimal background matching camouflage, The Royal Society (Proceedings B), full text via the University of Bristol, article p. 1. <https://research-information.bris.ac.uk/ws/portalfiles/portal/122226800/20170709.full.pdf>. "Background matching is the most familiar and widespread camouflage strategy: avoiding detection by having a similar colour and pattern to the background." Fetched 2026-12-15.
 
-[^2]: Optimal background matching camouflage, The Royal Society (Proceedings B), full text via Europe PMC. <https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5524497/fullTextXML>. "the animal looks like and, if successful, is indistinguishable from a sample of the background" Fetched 2026-12-15.
+[^2]: Optimal background matching camouflage, The Royal Society (Proceedings B), full text via the University of Bristol, article p. 1. <https://research-information.bris.ac.uk/ws/portalfiles/portal/122226800/20170709.full.pdf>. "the animal looks like and, if successful, is indistinguishable from a sample of the background" Fetched 2026-12-15.

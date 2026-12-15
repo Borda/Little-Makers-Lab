@@ -1,24 +1,38 @@
 title: Numbers and probability
 question: Can you tell which colour has a better chance?
-invitation: A crowd waits at a bus stop. What can you estimate at a glance and what should you count?
+invitation: A crowd waits at a bus stop. You can estimate at a glance how many people are there. But who gets a window seat? Can you work out chance too?
 lessons:
   chance:
     title: Which colour will you pick?
-    principle: A bag holds three yellow balls and one blue. Mix them up and pick without looking. Each ball has the same chance, but three give you yellow and one gives you blue.
+    principle: A bag holds three yellow balls and one blue. Mix them up and pick without looking. Each ball has the same chance, but three give you yellow and one gives you blue. So you draw yellow about three times as often as blue.
     cases:
       names:
         - Who goes first?
-        - Each name goes on one slip of the same size. Mix the slips and pick without looking to give everyone a fair chance.
-      die:
-        - Rolling a die
-        - A fair die has three even numbers. You are three times as likely to roll an even number as to roll a six.
+        - Each name goes on one slip. The slips are the same size, so no slip is easier to find by touch. Mix them and pick without looking. Everyone has the same chance.
+      fortune-wheel:
+        - Wheel of fortune
+        - The wide sector is three quarters of the wheel. More directions point to it than to the narrow quarter, so the clip stops there about three times as often.
       colour-draw:
-        - Back in the bag
-        - Put the ball back and mix them up. The choice is the same again, so the chance of each colour stays the same.
+        - Card back in the bag
+        - Put the card back and mix again. The bag holds the same choice and does not remember earlier draws, so the chances stay the same.
     sketch: Draw a bag with equal chances for both colours.
+  paths:
+    title: Which sum has the best chance?
+    principle: Roll a red die and a blue die. You can make twelve only as 6 + 6. You can make seven with six pairs, 1 + 6, 2 + 5, 3 + 4, 4 + 3, 5 + 2 and 6 + 1. Every pair has the same chance. But six paths lead to seven, so seven has the best chance.
+    cases:
+      dice-sums:
+        - Two dice
+        - Count how many pairs make 2, 7 and 12. The most paths lead to seven. In a short set of rolls, another total can still win. Which one won for you?
+      galton-board:
+        - Marble between the caps
+        - At each cap the marble goes left or right. One path leads to an edge bin and six lead to the middle one. Where will the marble finish most often?
+      coins:
+        - Two coins
+        - Toss two coins. Two heads can land in only one way. Heads and tails can land in two ways, because the head can be on either coin. Which comes up more often?
+    sketch: Draw every pair that makes eight.
   combinations:
     title: How many outfits can you make?
-    principle: You have two shirts and two pairs of trousers. Each shirt goes with either pair of trousers. Two times two gives you four different outfits.
+    principle: You have two shirts and two pairs of trousers. Each shirt goes with either pair. So each shirt makes two outfits, and two shirts make two times two, which is four different outfits.
     cases:
       ice-cream:
         - At the ice cream shop
@@ -28,25 +42,39 @@ lessons:
         - Pick one of three colours for the top. The bottom must be different, leaving two choices. That makes six flags.
       paper-wardrobe:
         - A doll’s wardrobe
-        - Add a third shirt. It goes with either pair of trousers, giving the doll two more outfits straight away.
+        - The doll has three shirts and two pairs of trousers. Add a fourth shirt. It goes with both pairs, so you get two more outfits at once.
     sketch: Draw every outfit with the blue trousers.
+  place-value:
+    title: Why does ten come after nine?
+    principle: Each cord on the abacus holds ten beads, and the beads above the line show the number. Add one more to nine units. Ten units are worth the same as one ten, so you push them back down and raise one bead on the left. Each place is worth ten times the place to its right, so the digits 0 to 9 are enough.
+    cases:
+      bead-abacus:
+        - Bead abacus
+        - Nine beads are up on the units cord. Add a tenth, and you swap them all for one bead on the left. What happens with 99 + 1?
+      binary-card:
+        - Binary card
+        - The spaces are worth 8, 4, 2 and 1, each twice its right-hand neighbour. An uncovered space adds its value, a covered one adds zero. Which do you uncover for ten?
+      money:
+        - Coins and a note
+        - Ten 10-crown coins are worth the same as one 100-crown note, just like ten units and one ten. How many 10-crown coins do you need for three notes?
+    sketch: Draw the abacus showing 109.
   estimation:
     title: How many strawberries are there?
-    principle: You count five strawberries on the first plate. The other two plates each look about as full. Three times five is fifteen. That’s your estimate. Now count them all. How close were you?
+    principle: You count five strawberries on the first plate. The other two plates look just as full, so each probably holds about five too. That is why you can count one plate and multiply. Three times five is fifteen. That’s your estimate. Now count them all. How close were you?
     cases:
       block-chart:
-        - Choosing a snack
-        - Add one block to a tower for each vote for apples. Can you estimate the vote for pears from the height of their tower?
-      pendulum-clock:
-        - Waiting for a swing
-        - One swing out and back takes two seconds. How long might you wait if a friend has ten more swings?
+        - Voting for a snack
+        - After three votes, apples have two blocks. How many might they have after nine votes? Finish the towers and compare. Three votes are only a few, so your estimate can miss.
+      windows:
+        - Windows in a building
+        - You count eight windows on one floor. The other four floors look the same, so there are probably about five times eight. How many are there really?
       estimating-quantities:
         - Groups of ten
         - Estimate how many caps are in the cup. Then group them in tens and add the leftovers. How far off were you?
     sketch: Draw a fourth plate to make twenty strawberries in all.
   mean-and-median:
     title: What can one unusual result change?
-    principle: On a walk you collect 1 to 5 pine cones in each of five baskets. The gold bar shows the middle number, the median. The blue line is the mean, the number per basket after sharing equally.
+    principle: Five baskets hold 1, 2, 3, 4 and 5 pine cones. The middle basket holds 3, the median, the gold bar. Share the cones equally and each gets 3. That is the mean, the blue line. Add five cones to the fullest basket. The middle one still holds 3. But the mean goes up by one, because the five cones are shared among five baskets.
     cases:
       middle-value:
         - Five jumps
@@ -57,19 +85,19 @@ lessons:
       sharing:
         - A piece for everyone
         - Five bowls hold different numbers of apple pieces. Share them out equally and each bowl gets the mean of the original counts.
-    sketch: Draw what changes if the first basket gets five more.
+    sketch: Add five cones to the emptiest basket instead. Draw where the gold bar and the blue line end up.
   equal-parts:
     title: Is a half always the same size?
-    principle: Cut a pizza into eight equal slices. Four cover half. If you have a small pizza and a large one, half of the large one is bigger. Always ask what the whole is.
+    principle: Cut a pizza into eight equal slices. Four of them cover half. But a half is always half of some whole. A large pizza has more dough than a small one, so its half is bigger too. So first ask what the whole is.
     cases:
-      coin-toss:
-        - Coin in your hand
-        - Half of twenty tosses is ten. Even if both sides have equal chances, you may not get exactly ten heads.
-      dice-sums:
-        - Board game
-        - Mark the rolls that total seven. What fraction of all your rolls do they represent?
+      equal-strength-juice:
+        - Juice from syrup
+        - One spoon of syrup to four of water tastes the same as two to eight. In both, the syrup is one fifth of the whole mix. How much water goes with three spoons?
+      envelope-unknown:
+        - Three envelopes
+        - Three envelopes hold equal numbers of cards, and two cards lie loose. There are 14 in all, so 12 are in the envelopes. How many are in one envelope?
       paper-pizza:
         - Pizza on a plate
-        - Two quarters and four eighths of the same pizza cover the same area. The numbers of slices differ.
+        - Two quarters and four eighths of the same pizza cover the same part of the plate. There are more eighths, but each is half the size. How many eighths make three quarters?
     sketch: Colour half of each pizza.
     check: Emma gets two eighths of a small pizza and Ben a quarter of a large one. Draw the slices. Do they get the same amount?

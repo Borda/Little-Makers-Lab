@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   lint:
-    name: Lint
+    name: pre-commit
     # The weekly run only looks for dead links, the sources did not change.
     if: github.event_name != 'schedule'
     runs-on: ubuntu-24.04
@@ -63,17 +63,21 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
         with:
           persist-credentials: false
-      - name: Restore the link cache
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
-        with:
-          path: .lycheecache
-          key: lychee-${{ github.run_id }}
-          restore-keys: lychee-
       - name: Check local and web links
-        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
-        with:
-          # Config: lychee.toml. Local links, anchors and every web link in Markdown and HTML.
-          args: --config lychee.toml --no-progress --cache .
+        id: first_check
+        continue-on-error: true
+        uses: &lychee lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with: &lychee_options
+          args: --config lychee.toml --no-progress --cache --hidden . content/project.yaml mkdocs.yml .github/ISSUE_TEMPLATE/config.yml
+          # Keep the generated report outside the retry's inputs.
+          output: .reports/lychee.md
           fail: true
           jobSummary: true
           token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Wait two minutes before retrying
+        if: steps.first_check.outcome == 'failure'
+        run: sleep 120
+      - name: Retry link check with cached successes
+        if: steps.first_check.outcome == 'failure'
+        uses: *lychee
+        with: *lychee_options

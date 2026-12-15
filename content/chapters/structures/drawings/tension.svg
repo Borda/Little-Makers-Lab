@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <g id="tension-sky" stroke="none">
+      <path d="M96 92Q102 70 128 74C136 40 186 44 192 72Q216 72 220 92Z" fill="#FFFFFF"/>
+      <path d="M752 70Q760 50 784 54C790 22 840 26 846 52Q872 52 876 70Z" fill="#FFFFFF"/>
+    </g>
+    <g id="tension-ground">
+      <path d="M21 292H979V318Q979 338 959 338H41Q21 338 21 318Z" fill="#6ABB83" stroke="none"/>
+      <path d="M21 292H979" fill="none" stroke="#338460"/>
+      <path d="M60 314H110M260 322H300M690 318H740M880 324H930" fill="none" stroke="#A8D98A" stroke-width="6"/>
+    </g>
+    <g id="tension-tent">
+      <path d="M500 96L372 292H628Z" fill="#F2A65A"/>
+      <path d="M500 150L462 292H538Z" fill="#D9783F"/>
+      <path d="M500 150V292" fill="none" stroke-width="4"/>
+      <path d="M500 96V70" fill="none" stroke="#AB7346" stroke-width="10"/>
+    </g>
+    <g id="tension-lines" fill="none" stroke-width="4">
+      <path d="M500 74L150 290"/>
+      <path d="M500 74L850 290"/>
+      <path d="M404 240L248 292"/>
+      <path d="M596 240L752 292"/>
+    </g>
+    <g id="tension-pegs" fill="#AB7346" stroke-width="4">
+      <path d="M138 280H162L150 312Z"/>
+      <path d="M838 280H862L850 312Z"/>
+      <path d="M236 282H260L248 312Z"/>
+      <path d="M740 282H764L752 312Z"/>
+    </g>
+    <g id="tension-pull" fill="#1C62A4" stroke="#FFFFFF" stroke-width="4">
+      <path d="M-45 -10H15V-27L45 0L15 27V10H-45Z" transform="translate(285 170) rotate(148)"/>
+      <path d="M-45 -10H15V-27L45 0L15 27V10H-45Z" transform="translate(715 170) rotate(32)"/>
+      <path d="M-36 -8H10V-22L36 0L10 22V8H-36Z" transform="translate(316 246) rotate(162)"/>
+      <path d="M-36 -8H10V-22L36 0L10 22V8H-36Z" transform="translate(684 246) rotate(18)"/>
+    </g>
+  </g>
+</svg>

@@ -35,7 +35,7 @@ The [flat pattern](drawings/craft.svg) supplies the packed Blender texture. The 
 
 ## 💡 Inspiration
 
-[Science Buddies’ rubber band car](https://www.sciencebuddies.org/stem-activities/rubber-band-car) inspired the split straw and drive cutout. The dimensions, illustrations and instructions were developed for this pilot.
+Science Buddies’ *Build a Rubber Band-Powered Car* inspired the split straw and drive cutout. [Sesame Workshop’s elastic band car](https://sesameworkshop.org/resources/make-an-elastic-band-energy-car/) also uses skewer axles in straws and wraps the band around the rear axle. The dimensions, illustrations and instructions were developed for this pilot.
 
 ## 🔬 Checked science
 
@@ -47,11 +47,12 @@ The [flat pattern](drawings/craft.svg) supplies the packed Blender texture. The 
 
 ## 📝 Changelog
 
+- **v2.0** — Cite Carnegie Mellon and Sesame Workshop on elastic energy and car construction.
 - **v2.0** — Add a one and a half turn challenge and reword the two-turn prediction and steps.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rubber band car* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Bottle Racer, Exploratorium. <https://www.exploratorium.edu/snacks/bottle-racer>. "The mechanical work done in winding up the rubber band is stored in the rubber band as spring potential energy." Fetched 2026-12-15.
+[^1]: Rubber Band Dragster, Carnegie Mellon University student design. <https://www.cs.cmu.edu/~rapidproto/students.06/aseibert/project1/concept2_aseibert.html>. "it will spin the rear axle and move the car." Fetched 2026-12-15.
 
 [^2]: Propeller-driven Vehicles, Southern Methodist University. <https://s2.smu.edu/propulsion/Pages/proplab.htm>. "The more times you wind the propeller, the more energy you store and therefore, the further the car should go." Fetched 2026-12-15.
 

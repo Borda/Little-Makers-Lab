@@ -9,7 +9,7 @@ Which surface shows a puddle beside the ice first? The child predicts, watches e
 3. Watch for a visible pool extending beyond each cube. Record each first sighting in seconds from the same start. Equal readings are possible. A dash means no visible pool by 120 seconds. Compare the remaining ice too.
 4. An adult clears the ice, dries the surfaces and lets them return to room temperature before the next pair. Reset the timer each time. Run three pairs in all. For the optional position test, swap the surfaces and use two more matching cubes.
 
-The [University of Iowa activity](https://pressbooks.uiowa.edu/8thgradescience/chapter/chapter-1/) compares melting on different materials. The [University of Oregon demonstration](https://pages.uoregon.edu/physdemo/Additional_Resources/Lund_Writeups/ConductionPlates.html) explains why room-temperature metal can deliver heat to ice more rapidly than an insulator. The arrows in the drawing show this difference qualitatively.
+[Yale’s Melting Blocks demonstration](https://yppsweb2.its.yale.edu/physics/demos/demomain.asp?id=4B40.10&record=Back&task=viewdemo) compares ice on aluminium and plastic at the same starting temperature. This card compares metal and wood. The [University of Oregon demonstration](https://pages.uoregon.edu/physdemo/Additional_Resources/Lund_Writeups/ConductionPlates.html) explains why room-temperature metal can deliver heat to ice more rapidly than an insulator. The arrows in the drawing show this difference qualitatively.
 
 The 120-second window is a design choice for observing the first puddle. [Wood can absorb water](https://extension.oregonstate.edu/catalog/pub/em8600). Surface finish, contact area, thickness and heat capacity can all affect this comparison. The observations describe these two objects and cannot give a numerical thermal conductivity.
 
@@ -35,6 +35,7 @@ The static scene checks placement only. Heat flow, puddle visibility, timing, ph
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Ice on metal and wood* and update the supporting notes.
 - **v1.1** — Add checked-science sources and a choking precaution, and clarify the timing and reason wording.
 - **v1.0** — Introduce *Ice on metal and wood* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

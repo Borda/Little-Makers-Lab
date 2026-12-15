@@ -20,9 +20,9 @@ The static geometry establishes fit only. Heat transfer, melting time, print qua
 
 ## 💡 Sources
 
-- [Science Buddies’ thermal insulation activity](https://www.sciencebuddies.org/stem-activities/stay-warm-with-thermal-insulation) compares wrapped and bare containers. Here cold water gains heat indoors, reversing the direction of heat transfer.
-- [Science North’s insulation lesson](https://www.sciencenorth.ca/sites/default/files/2020/June%204%20Grade%205%20Insulation%20and%20Conservation%20Offline%20ENG.pdf) explains how trapped air slows heat transfer. The red arrows show the direction of heat flow, with a thinner arrow through the scarf. Their widths are qualitative.
-- [The Scouts’ ice cube experiment](https://www.scouts.org.uk/activities/try-the-ice-cube-experiment/) inspired the visual alternative. Both cubes here start in chilled water.
+- Science Buddies’ thermal insulation activity inspired the comparison of wrapped and bare containers. Here cold water gains heat indoors, following the [direction of heat transfer described by OpenStax](https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry).
+- [OpenStax on conduction](https://openstax.org/books/college-physics-2e/pages/14-5-conduction) explains how air trapped in wool slows heat transfer. The red arrows show the direction of heat flow, with a thinner arrow through the scarf. Their widths are qualitative.
+- The Scouts’ ice cube experiment inspired the visual alternative. Both cubes here start in chilled water. [OpenStax on phase transitions](https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions) explains why melting ice absorbs heat.
 
 ## 🔬 Checked science
 
@@ -32,6 +32,7 @@ The static geometry establishes fit only. Heat transfer, melting time, print qua
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Homemade insulated flask* and update the supporting notes.
 - **v1.1** — Add checked-science sources behind the heat, scarf and melting claims.
 - **v1.0** — Introduce *A homemade flask* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

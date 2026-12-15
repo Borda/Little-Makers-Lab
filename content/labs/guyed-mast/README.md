@@ -22,22 +22,22 @@ The geometry leaves the mast able to begin tilting. The amount of tilt, feel of 
 
 ## 📚 Sources
 
-- [European Steel Design Education Programme, Guyed Masts](https://fgg-web.fgg.uni-lj.si/~/pmoze/esdep/master/wg15c/l0400.htm) describes masts stabilised by tensioned ropes. The miniature has a clay pivot and low-tension fabric links to show the direction of their combined pull.
+- [OpenStax College Physics 2e, §4.5](https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces) explains the direction of the pull along a taut cable. The miniature has a clay pivot and low-tension fabric links to show the direction of their combined pull.
 - [Gateshead Health, Scissor Skills](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/) recommends rounded scissor tips. An adult handles anchor release so a line can go slack gradually.
 
 ## 🔬 Checked science
 
-- Guy ropes act on a mast as horizontal supports, so loosening one leaves the others pulling the top toward their anchors.[^1] The source treats tall steel masts; the card is a low-tension model that shows only the direction of the pull.
-- The ground anchors of guy ropes are designed to carry the sloping tension force.[^2]
-- Tall masts for radio and TV antennae are built as guyed steel masts.[^3] The earlier card example of a tent has no allowed source, so it was replaced.
+- Each taut line pulls the top of the straw towards its anchor.[^1] When one line goes slack, the horizontal pulls of the other two no longer balance. The geometry check above gives their combined direction for this model.
+- Guy wires can support tall communication towers.[^2] The model uses three lines at one height to make their combined pull visible.
 
 ## 📝 Changelog
 
+- **v1.1** — Update the references for cable tension and guyed towers.
+
 - **v1.1** — Add checked-science sources and reword the reason about loosening one guy rope.
+
 - **v1.0** — Introduce *Guyed straw mast* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Lecture 15C.4: Guyed Masts, European Steel Design Education Programme (ESDEP). <https://fgg-web.fgg.uni-lj.si/~/pmoze/esdep/master/wg15c/l0400.htm>. "The guy ropes create elastic bearings with horizontal action on the mast." Fetched 2026-12-15.
+[^1]: Normal, Tension, and Other Examples of Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces>. "Any flexible connector, such as a string, rope, chain, wire, or cable, can exert pulls only parallel to its length" Fetched 2026-12-15.
 
-[^2]: Lecture 15C.4: Guyed Masts, European Steel Design Education Programme (ESDEP). <https://fgg-web.fgg.uni-lj.si/~/pmoze/esdep/master/wg15c/l0400.htm>. "the foundations in which guy ropes are anchored are calculated to support the sloping tension force." Fetched 2026-12-15.
-
-[^3]: Lecture 15C.4: Guyed Masts, European Steel Design Education Programme (ESDEP). <https://fgg-web.fgg.uni-lj.si/~/pmoze/esdep/master/wg15c/l0400.htm>. "Steel guyed masts may be designed specifically to meet the above needs" Fetched 2026-12-15.
+[^2]: Telecommunications Facilities, Connecticut Siting Council. <https://portal.ct.gov/-/media/CSC/CSCtower307pdf.pdf>. "GUYED lattice towers are supported by guy wires" Fetched 2026-12-15.

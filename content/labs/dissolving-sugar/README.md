@@ -17,8 +17,8 @@ The [scene](scripts/dissolving_sugar.py) shows the dry portions before timing. T
 ## 📚 Sources
 
 - [The Franklin Institute](https://fi.edu/en/science-and-education/science-recipes/surface-area) suggests testing an intact sugar cube against a crushed one. This version uses only sugar and water, three paired observations and a fixed stirring pace.
-- [Journal of Chemical Education](https://doi.org/10.1021/acs.jchemed.4c00089) relates the surface exposed to water to the rate of dissolving. Here an adult presses a wrapped cube with a spoon and the child uses room-temperature water.
-- [American Chemical Society safety tips](https://www.acs.org/education/celebrating-chemistry-editions/2023-ncw/science-safety-tips.html) inform the adult role, no tasting and cleanup. Follow the [family water guidance](../../guide/langs/en.md) for supervision and spills.
+- Brevard College explains how exposing more sugar to water speeds up dissolving.[^1] Here an adult presses a wrapped cube with a spoon and the child uses room-temperature water.
+- [Carnegie Mellon University’s laboratory safety rules](https://www.cmu.edu/gelfand/k12-educational-resources/super-sleuths/laboratory-safety.html) prohibit eating and drinking and call for immediate spill cleanup. Do not taste the samples. Follow the [family water guidance](../../guide/langs/en.md) for adult supervision.
 
 ## 🔬 Checked science
 
@@ -29,7 +29,10 @@ The [scene](scripts/dissolving_sugar.py) shows the dry portions before timing. T
 
 ## 📝 Changelog
 
+- **v1.1** — Refresh the sources and supporting notes for *Dissolving sugar*.
+
 - **v1.1** — Add checked-science sources and explain why granulated sugar dissolves faster than a cube.
+
 - **v1.0** — Introduce *Dissolving sugar* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 3.2: Solubility, Chemistry LibreTexts (Brevard College). <https://chem.libretexts.org/Courses/Brevard_College/CHE_104%3A_Principles_of_Chemistry_II/03%3A_Solutions_and_Colloids/3.02%3A_Solubility>. "The packet of granulated sugar exposes far more surface area to the solvent and dissolves more quickly than the sugar cube." Fetched 2026-12-15.

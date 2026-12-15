@@ -27,7 +27,7 @@ All four mesh placements passed. The beam angle is a design choice. Real optics,
 
 [UC Santa Barbara’s astronomy notes](https://web.physics.ucsb.edu/~astro/f2019/f2019_lecture9.pdf) explain how light from a given star spreads over a larger area with distance. [NASA’s Hubble glossary](https://science.nasa.gov/mission/hubble/multimedia/hubble-glossary/) distinguishes apparent brightness from brightness at a standard distance. The comparison here keeps one source and changes its distance. A torch directs light into a beam, and we see reflected light from paper. These observations cannot establish an inverse-square relationship or tell us how far away two different stars are.
 
-The [Smithsonian Science Education Center’s flashlight exploration](https://ssec.si.edu/sites/default/files/images/How%20to%20Win%20Flashlight%20Tag-.pdf) suggests viewing a spot on a surface from 15 cm. This version adds two shorter distances and a width comparison. Follow the [Hirshhorn Museum’s safety guidance](https://hirshhorn.si.edu/explore/mini-art-lesson-illumination-station/). Keep the torch pointed at the paper, never into eyes. An adult checks the battery cover and switches off at any discomfort.
+The [Smithsonian Science Education Center’s flashlight exploration](https://ssec.si.edu/sites/default/files/images/How%20to%20Win%20Flashlight%20Tag-.pdf) suggests viewing a spot on a surface from 15 cm. This version adds two shorter distances and a width comparison. Keep the torch pointed at the paper, never into eyes. An adult checks the battery cover and switches off at any discomfort.
 
 ## 🔬 Checked science
 
@@ -38,6 +38,7 @@ The [Smithsonian Science Education Center’s flashlight exploration](https://ss
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Star brightness* and update the supporting notes.
 - **v1.1** — Add checked-science sources on light spread and reword the brightness reason.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Star brightness* with Czech and English instructions, printable illustrations and a 3D assembly model.

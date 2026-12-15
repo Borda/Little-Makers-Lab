@@ -133,6 +133,7 @@ class _GitHub:
             "id": asset_id,
             "name": name,
             "state": "uploaded",
+            "download_count": 0,
             "size": len(contents),
             "digest": f"sha256:{digest}",
         }
@@ -273,11 +274,14 @@ def test_new_push_recovers_after_interruption_and_cleans_abandoned_uploads(
 ) -> None:
     """Reconcile renamed backups and discard staged files from an interrupted previous run."""
     _second_run(github, tmp_path, monkeypatch)
+    github.by_name(CS)[ILLUSTRATED]["download_count"] = 11
     github.interrupt_rename_to = VECTOR
 
     with pytest.raises(KeyboardInterrupt):
         publish_books.main()
 
+    # This file never became part of a completed release.
+    github.by_name(CS)[ILLUSTRATED]["download_count"] = 5
     assert VECTOR not in github.by_name(CS)
     assert sum(".previous-" in name for name in github.by_name(CS)) == 2
     latest = "c" * 40
@@ -287,6 +291,7 @@ def test_new_push_recovers_after_interruption_and_cleans_abandoned_uploads(
     publish_books.main()
 
     assert github.tags == {CS: FIRST, EN: FIRST}
+    assert "Previous PDF downloads (illustrated 11, vector 0)" in github.release(CS)["body"]
     assert latest in github.release(CS)["body"] and latest in github.release(EN)["body"]
     assert set(github.by_name(CS)) == {ILLUSTRATED, VECTOR}
     assert set(github.by_name(EN)) == {"little-makers-lab-en.pdf", "little-makers-lab-en-vector.pdf"}
@@ -355,4 +360,50 @@ def test_incomplete_local_batch_never_calls_github(
     with pytest.raises(SystemExit, match="1"):
         publish_books.main()
 
+    assert github.writes == []
+
+
+def test_downloads_survive_rollovers_and_lost_response(
+    github: _GitHub, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Count each retired asset once, even when the publication response is lost."""
+    _second_run(github, tmp_path, monkeypatch)
+    # Start with a release created before counters were recorded.
+    github.release(CS)["body"] = github.release(CS)["body"].split("\n\nPrevious PDF downloads")[0]
+    github.by_name(CS)[ILLUSTRATED]["download_count"] = 17
+    github.by_name(CS)[VECTOR]["download_count"] = 3
+    github.by_name(EN)["little-makers-lab-en.pdf"]["download_count"] = 29
+    github.fail_after_release_patch = True
+    with pytest.raises(SystemExit, match="1"):
+        publish_books.main()
+    github.by_name(CS)[VECTOR]["download_count"] = 4
+    publish_books.main()
+    assert "Previous PDF downloads (illustrated 17, vector 3)" in github.release(CS)["body"]
+    assert "Previous PDF downloads (illustrated 29, vector 0)" in github.release(EN)["body"]
+    github.release(CS)["body"] = (
+        github.release(CS)["body"].replace("\n", "\r\n").replace("Previous PDF downloads", "  Previous PDF downloads")
+    )
+    github.head = "c" * 40
+    monkeypatch.setenv("GITHUB_SHA", github.head)
+    _write_books(tmp_path, github.head)
+    publish_books.main()
+    assert "Previous PDF downloads (illustrated 17, vector 7)" in github.release(CS)["body"]
+    assert "Previous PDF downloads (illustrated 29, vector 0)" in github.release(EN)["body"]
+
+
+@pytest.mark.parametrize(
+    "history",
+    [
+        pytest.param("Previous PDF downloads (illustrated -2, vector 0)", id="negative"),
+        pytest.param("Previous PDF downloads (illustrated 1, vector 0)\n" * 2, id="duplicate"),
+    ],
+)
+def test_invalid_download_history_stops_before_writing(
+    github: _GitHub, tmp_path: Path, monkeypatch: pytest.MonkeyPatch, history: str
+) -> None:
+    """Never silently reset a damaged published counter."""
+    _second_run(github, tmp_path, monkeypatch)
+    github.release(EN)["body"] = github.release(EN)["body"].split("\n\nPrevious PDF downloads")[0] + "\n\n" + history
+    with pytest.raises(SystemExit, match="1"):
+        publish_books.main()
     assert github.writes == []

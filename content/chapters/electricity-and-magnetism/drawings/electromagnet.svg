@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <g id="cell">
+      <rect x="0" y="0" width="180" height="56" rx="8" fill="#22B6A1"/>
+      <path d="M8 0H56V56H8Q0 56 0 48V8Q0 0 8 0Z" fill="#F98554"/>
+      <path d="M14 28H42M28 14V42M148 28H170" stroke-width="7"/>
+    </g>
+    <g id="paper-clip">
+      <g stroke-width="11">
+        <path id="wire" d="M50 24H114A24 24 0 0 0 114 -24H23A18 18 0 0 0 23 12H113A12 12 0 0 0 113 -12H37"/>
+      </g>
+      <use xlink:href="#wire" stroke="#D8E6EA" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="489" height="360" rx="28" fill="#E3F0FF"/>
+  <rect x="511" width="489" height="360" rx="28" fill="#FFF1D8"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g>
+      <path d="M150 300H80V185H410V300H330" stroke="#BC3B25" stroke-width="10"/>
+      <use xlink:href="#cell" transform="translate(150 272)"/>
+      <circle cx="245" cy="185" r="70" fill="#FFFAEF"/>
+      <path d="M245 125V245" stroke="#AEBECC" stroke-width="5" stroke-dasharray="10 12"/>
+      <g transform="translate(245 185) rotate(-60)">
+        <path d="M0 -56L11 0H-11Z" fill="#EA584B"/>
+        <path d="M0 56L11 0H-11Z" fill="#287DCF"/>
+        <circle r="6" fill="#153449"/>
+      </g>
+      <path d="M245 95A90 90 0 0 0 167 140" stroke="#066E69" stroke-width="8"/>
+      <path d="M167 140l21 -12M167 140l0 -24" stroke="#066E69" stroke-width="8"/>
+    </g>
+    <g transform="translate(511 0)">
+      <path d="M200 76H245V140H270" stroke="#BC3B25" stroke-width="8"/>
+      <path d="M200 196H470V158H450" stroke="#BC3B25" stroke-width="8"/>
+      <use xlink:href="#cell" transform="translate(270 130)"/>
+      <rect x="148" y="34" width="64" height="16" rx="5" fill="#AEBECC"/>
+      <path d="M170 50H190V212L180 234L170 212Z" fill="#AEBECC"/>
+      <path d="M160 70L200 78M160 84L200 92M160 98L200 106M160 112L200 120M160 126L200 134M160 140L200 148M160 154L200 162M160 168L200 176M160 182L200 190" stroke="#E49350" stroke-width="10"/>
+      <use xlink:href="#paper-clip" transform="translate(180 236) rotate(90) scale(.48)"/>
+      <use xlink:href="#paper-clip" transform="translate(186 290) rotate(80) scale(.48)"/>
+      <path d="M112 238L82 250M106 274L74 290M250 238L282 250M256 274L290 290" stroke="#6CA9A3" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

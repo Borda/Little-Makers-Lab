@@ -8,12 +8,13 @@ The model shows two identical 100 mL portions with 4.56 cm fill depth and the pr
 
 ## 📚 Sources and supplies
 
-- Real solar collectors absorb solar radiation and transfer energy into water or another fluid. The wrapped bottle is a simple demonstration with no lenses, mirrors, circulation or storage circuit. [US Department of Energy solar water heating](https://bsesc.energy.gov/energy-basics/water-heaters-solar)
+- Real solar collectors absorb solar radiation and transfer energy into water or another fluid. The wrapped bottle is a simple demonstration with no lenses, mirrors, circulation or storage circuit. [Cornell Cooperative Extension on solar thermal systems](https://monroe.cce.cornell.edu/environment/energy/solar-thermal-systems)
 - Observe from away from the beam. The adult helps with the probe and stabilises both the screen and the bottles. Stop and dry spills. If clouds hide the sun or the shadow reaches the sunny bottle or leaves the shaded bottle, wait for a stable patch of sun and start again. [Workshop water guidance](../../guide/langs/en.md#-taking-the-workshop-outside), [EPA sun safety](https://www.epa.gov/sunsafety/sun-safety-tips)
 - Estimated consumables cost CZK 5–15 for paper and tape. Reuse 300 mL bottles with wide openings and firm caps, cardboard and a book. Borrow a quick digital kitchen thermometer if needed. No purchases recorded.
 
 ## 📝 Changelog
 
+- **v1.1** — Link the solar collector explanation to Cornell Cooperative Extension.
 - **v1.1** — Reuse shared 3D helpers for smooth cylinder construction.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Solar water heater* with Czech and English instructions, printable illustrations and a 3D assembly model.

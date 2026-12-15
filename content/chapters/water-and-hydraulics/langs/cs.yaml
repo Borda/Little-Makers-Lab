@@ -4,7 +4,7 @@ invitation: Kapka putuje z mraku do řeky a pak do kohoutku. Co ji cestou může
 lessons:
   pressure:
     title: Proč jsou hladiny stejně vysoko?
-    principle: U dna sudu je připojená průhledná hadička. Kde je hladina výš, tam voda dole víc tlačí. Voda teče tam, kde je hladina níž, dokud se hladiny nevyrovnají.
+    principle: Do sudu nevidíš, ale dole je k němu připojená průhledná hadička. Vyšší sloupec vody tlačí dole víc, a tak voda teče do hadičky, dokud se hladiny nevyrovnají. Hladina v hadičce proto ukáže, kolik vody v sudu zbývá.
     cases:
       watering-can:
         - Kropicí konev
@@ -12,7 +12,7 @@ lessons:
       connected-vessels:
         - Dva sudy na zahradě
         - Když jsou sudy dole spojené trubkou, stačí odebírat vodu z jednoho. Hladina klesá v obou.
-      water-lock:
+      lock:
         - Plavební komora
         - Voda proudí do komory z vyššího úseku řeky. Když se hladiny vyrovnají, mohou se otevřít horní vrata.
     sketch: Nakresli hladiny po zalití záhonu.
@@ -23,9 +23,9 @@ lessons:
       foil-boat:
         - Lodička z alobalu
         - Vysoké boky udrží vodu venku. Lodička tak může vytlačit hodně vody, i když je z tenké fólie.
-      floating-gauge:
-        - Plovák v sudu
-        - Víčko plave na dešťové vodě. Když zaprší, hladina ho vynese výš. Jak bys poznal, kolik vody přibylo?
+      overflow-cup:
+        - Hladina ve vaně
+        - Vlezeš do vany a hladina stoupne. Tělo vytlačí vodu stranou a ta tě nadnáší, proto se ve vodě cítíš lehčí.
       ice:
         - Led v limonádě
         - Kostka ledu je lehčí než stejný objem limonády. Stačí tedy, aby se ponořila jen část kostky.
@@ -46,30 +46,56 @@ lessons:
     sketch: Nakresli hladinu v kbelíku při prvním kroku.
   adhesion:
     title: Proč se voda drží na niti?
-    principle: Po dešti visí pod šňůrou na prádlo kapky. Voda se přichytí k povrchu šňůry a její částečky drží i pohromadě. Na šikmé mokré niti se tak voda může držet a přitom stékat dolů.
+    principle: Po dešti visí pod šňůrou na prádlo kapky. Voda se přichytí ke šňůře a její částečky se drží i navzájem, a tak kapka nespadne. Ve vláknech papíru táhne přichycená voda další vodu úzkými mezerami i nahoru do kopce.
     cases:
       wet-string:
         - Voda na niti
-        - Sleduj vodu při nalévání na šikmou mokrou nit. Kde se od nitě odtrhnou kapky?
-      window:
-        - Déšť na okně
-        - Kapky se drží skla. Za větší kapkou, která se rozjede dolů, zůstane mokrá stopa.
-      spoon:
-        - Lžička u dřezu
-        - Když zvedneš opláchnutou lžičku, pár kapek se drží i na její spodní straně.
+        - Voda se drží niti i vody na ní, a tak sjede po šikmé niti. Kde se od nitě odtrhnou kapky?
+      water-climb:
+        - Kostka cukru v čaji
+        - Ponoř roh kostky do čaje. Voda se drží zrnek a úzkými mezerami táhne čaj až nahoru.
+      floating-clip:
+        - Sponka na hladině
+        - Částečky vody se na hladině drží pohromadě jako tenká blána. Sponka položená naplocho ji jen prohne.
     sketch: Nakresli, kudy asi poteče voda po odebrání nitě.
+  uphill:
+    title: Jak se voda dostane do kopce?
+    principle: Řeka teče vždy z kopce, protože vodu táhne Země dolů. Vodu může něco vytáhnout, vytlačit nebo vynést nahoru. Táhnout ji umějí tenká vlákna a trubičky, ke kterým se přichytí, nebo voda, která jinde padá dolů. Vytlačit ji umí tlak, třeba píst stříkačky. Nést ji umí stroj, kterým točíš.
+    cases:
+      archimedes-screw:
+        - Šnek v čistírně
+        - Šnek v čistírně je velký šroub. Voda v každém závitu steče do nejnižšího místa. Když se šnek točí, závity se posouvají nahoru a kapsy vody jedou s nimi.
+      siphon-flow:
+        - Splachovací záchod
+        - Voda stéká odpadní trubkou a rozjede sifon. Voda padá k výtoku a táhne za sebou další vodu z mísy, dokud se do trubky nedostane vzduch.
+      trees:
+        - Voda ve stromu
+        - Voda stoupá z kořenů tenkými trubičkami až do listů. Listy ji odpařují a táhnou tak za sebou další vodu.
+  hydraulics:
+    title: Proč se píst pohne, když zmáčkneš ten druhý?
+    principle: Zmáčkneš stříkačku plnou vody a na druhém konci hadičky vyjede píst. Vodu skoro nejde stlačit, a tak vytlačená voda musí jinam. Teče hadičkou a vysune druhý píst. Vzduch se stlačit dá. Bublina by se nejdřív zmáčkla, a proto se stříkačky plní bez bublin.
+    cases:
+      hydraulic-lift:
+        - Zvedák v dílně
+        - Zvedák tlačí olej do válce. Olej se nestlačí, a tak píst zvedne auto.
+      hydraulic-hand:
+        - Bagr
+        - Čerpadlo tlačí olej do válce. Olej se nestlačí, a tak vysune píst a ten zvedne rameno bagru.
+      dropper-submarine:
+        - Ponorka v láhvi
+        - Stiskneš láhev. Voda se nestlačí, ale bublina v kapátku ano. Do kapátka vteče voda, kapátko ztěžkne a klesne.
   water-pressure:
     title: Proč poslední kapky tak dlouho trvají?
-    principle: V nádrži u zahradní sprchy ubývá vody. Nad výtokem je stále nižší sloupec vody, a tak je u něj menší tlak. Co se stane s proudem vody, když nádrž znovu naplníš?
+    principle: V nádrži u zahradní sprchy ubývá vody. Nad výtokem je stále nižší sloupec vody. Ten u otvoru tlačí slaběji, a tak voda vytéká pomaleji. Co se stane s proudem, když nádrž znovu naplníš?
     cases:
       water-clock:
         - Sud u okapu
         - Z plného sudu teče voda spodním kohoutkem rychleji než z téměř prázdného.
-      water-vortex:
-        - Míchání čaje
-        - Při míchání stoupne hladina u stěn. U dna je pak u okraje větší tlak než uprostřed.
-      hydraulic-lift:
-        - Křeslo u kadeřníka
-        - Šlápnutí na pedál může zvýšit tlak v kapalině. Kapalina zatlačí na píst a sedátko vyjede výš.
+      bottle-jets:
+        - Láhev se třemi dírkami
+        - Z dolní dírky stříká voda nejrychleji. Nad ní je nejvyšší sloupec vody, a tak tam tlačí nejvíc.
+      pool:
+        - Potápění v bazénu
+        - Čím hlouběji se ponoříš, tím víc ti voda tlačí na uši. Nad tebou je víc vody.
     sketch: Kam až dostříkne voda z obou nádrží? Dokresli proudy.
     check: Oba kohoutky otevřeš stejně. Dokresli proudy a označ, který dopadne dál. Co rozhoduje?

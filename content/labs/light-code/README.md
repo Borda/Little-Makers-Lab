@@ -6,7 +6,7 @@ The international code assigns E one dot, T one dash, and A a dot followed by a 
 
 ## 🧑 Safety and supplies
 
-Aim an ordinary low-powered flashlight down at dull white paper. Skip lasers and flashing modes. Keep the room lit and use the cards whenever someone is sensitive to flashing or the light feels uncomfortable. The yellow card, paper and letter slips cost an estimated CZK 0–10 from scraps. The clock and flashlight can be borrowed. [Epilepsy Foundation guidance on light sensitivity](https://www.epilepsy.com/what-is-epilepsy/seizure-triggers/photosensitivity).
+Aim an ordinary low-powered flashlight down at dull white paper. Skip lasers and flashing modes. Keep the room lit and use the cards whenever someone is sensitive to flashing or the light feels uncomfortable. The yellow card, paper and letter slips cost an estimated CZK 0–10 from scraps. The clock and flashlight can be borrowed. [NHS advice on seizure triggers, including flashing lights](https://www.nhs.uk/conditions/epilepsy/).
 
 ## 📐 Geometry
 
@@ -21,6 +21,7 @@ The model checks the lens fit in one example flashlight, the contact of its barr
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Light alphabet* and update the supporting notes.
 - **v1.2** — Add checked-science sources, dim-torch wording and clearer Morse timing for the child.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Light alphabet* with Czech and English instructions, printable illustrations and a 3D assembly model.

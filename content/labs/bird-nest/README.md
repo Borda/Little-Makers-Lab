@@ -10,7 +10,7 @@ Work at a table. Place the board over a tray to catch the egg, and have an adult
 
 The 1, 2 and 3 cm rims share a measured 6 × 6 cm base. A 9 × 9 cm backing leaves 1.50 cm around the base. The modelled egg gives at least 0.71 cm of side clearance. The 26 cm strips allow about 1.80 cm of overlap around the 6 cm square after allowing for paper thickness. The static model checks dimensions and illustrates the weave. The tilt result depends on egg size, friction, paper stiffness and build quality. Estimated consumables cost is CZK 10–60. Use existing scissors, a ruler and a tray. Physical, print and family trials are pending.
 
-[Cornell Lab of Ornithology describes cup nests and other nest forms](https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/). Keep the paper model indoors and leave real nests undisturbed. [NestWatch guidance on avoiding disturbance](https://nestwatch.org/learn/how-to-nestwatch/faqs/can-i-move-a-birds-nest/)
+[The Smithsonian’s National Zoo](https://nationalzoo.si.edu/animals/american-robin) describes the cup-shaped nest of the American robin. Keep the paper model indoors and leave real nests undisturbed. [NestWatch guidance on avoiding disturbance](https://nestwatch.org/learn/how-to-nestwatch/faqs/can-i-move-a-birds-nest/)
 
 ## 🔬 Checked science
 
@@ -20,7 +20,10 @@ The 1, 2 and 3 cm rims share a measured 6 × 6 cm base. A 9 × 9 cm backing leav
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Paper bird’s nest* and update the supporting notes.
+
 - **v1.1** — Add checked-science sources and reword the reason on weight and rim.
+
 - **v1.0** — Introduce *Bird’s nest* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 12.1 Conditions for Static Equilibrium, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium>. "This gravitational torque may rotate the object if there is no support present to balance it." Fetched 2026-12-15.

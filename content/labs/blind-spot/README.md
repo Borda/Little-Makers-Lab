@@ -4,7 +4,7 @@ Change which eyes view the same card. Fix on the cross, use the same starting di
 
 ## 🔎 Sources and trial limits
 
-[Exploratorium’s Blind Spot activity](https://www.exploratorium.edu/snacks/blind-spot) demonstrates disappearance beside a fixation mark and explains that the optic nerve exits through an area of the retina without light receptors. This card uses a cross on the left and a dot on the right, with both-eye and left-eye comparison runs. Use it as a tabletop perception game. Stop if looking feels uncomfortable.
+[OpenStax’s account of vision](https://openstax.org/books/psychology-2e/pages/5-3-vision) explains why an object vanishes when its image falls on the blind spot. This card uses a cross on the left and a dot on the right, with both-eye and left-eye comparison runs. Use it as a tabletop perception game. Stop if looking feels uncomfortable.
 
 Reused paper costs about CZK 0–5, and a household marker and ruler are reusable. These are estimates. The Blender check measured a 21 × 14.85 cm card with level marks 7 cm apart and within the paper edges. A physical and family observation trial is pending.
 
@@ -16,11 +16,14 @@ Reused paper costs about CZK 0–5, and a household marker and ruler are reusabl
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Blind spot* and update the supporting notes.
+
 - **v1.1** — Add checked-science sources, and reword the retry steps and the reason for the blind spot.
+
 - **v1.0** — Introduce *Blind spot* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Blind Spot, Science Snacks, Exploratorium. <https://www.exploratorium.edu/snacks/blind-spot>. "In this spot, your eye’s retina has no light receptors." Fetched 2026-12-15.
+[^1]: Sensory Perception, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception>. "there are no photoreceptors at the very back of the eye, where the optic nerve begins." Fetched 2026-12-15.
 
-[^2]: Blind Spot, Science Snacks, Exploratorium. <https://www.exploratorium.edu/snacks/blind-spot>. "Your brain automatically “fills in” the blind spot with a simple extrapolation of the image surrounding the blind spot." Fetched 2026-12-15.
+[^2]: Vision, Psychology 2e, OpenStax. <https://openstax.org/books/psychology-2e/pages/5-3-vision>. "our visual system fills in the blind spot" Fetched 2026-12-15.
 
-[^3]: Psychology 2e, section 5.3 Vision, OpenStax. <https://openstax.org/books/psychology-2e/pages/5-3-vision>. "First, each eye gets a slightly different view of the visual field; therefore, the blind spots do not overlap." Fetched 2026-12-15.
+[^3]: Psychology 2e, section 5.3 Vision, OpenStax. <https://openstax.org/books/psychology-2e/pages/5-3-vision>. "the blind spots do not overlap." Fetched 2026-12-15.

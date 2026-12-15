@@ -11,7 +11,7 @@ Can you touch two paper straw ends together on the first move? The [National Eye
 
 [Webvision at the University of Pittsburgh](https://www.webvision.pitt.edu/book/part-viii-psychophysics-of-vision/perception-of-depth/) explains how slightly different views help us judge depth and how shadows still provide clues with one eye. Practice and hand coordination can also affect the scores. A tie is possible. These six attempts cannot assess eyesight. A child who prefers to watch can call out touches for another player.
 
-[Nationwide Children’s Hospital](https://www.nationwidechildrens.org/conditions/health-library/preventing-eye-injuries-in-children) discusses eye injury prevention and adult supervision. Keep sharp or rigid implements out of the game. Use a crayon for marking and scoring.
+[Prevent Blindness](https://preventblindness.org/protecting-young-children-from-eye-injuries-at-home-and-at-play) recommends avoiding toys with sharp or rigid points. Keep sharp or rigid implements out of the game. Use a crayon for marking and scoring.
 
 Allow an estimated 15 minutes. Estimated additional cost is CZK 0 with two unused paper straws, scrap paper, a crayon and a shared ruler already at home. No purchases recorded.
 
@@ -29,6 +29,7 @@ The static poses leave out the hands. Motion, printed legibility, handling and t
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Depth perception* and update the supporting notes.
 - **v1.1** — Add checked-science sources behind each depth claim.
 - **v1.0** — Introduce *Depth perception* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

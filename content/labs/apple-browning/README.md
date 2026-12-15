@@ -17,7 +17,7 @@ The [model](scripts/apple_browning.py) shows the instant before spreading the ju
 
 ## 💡 Sources
 
-- The American Chemical Society explains the role of oxygen and acidity in [A is for Apple](https://www.acs.org/education/whatischemistry/adventures-in-chemistry/science-abc/apples-with-appeal.html). Its [Slowing Apple Browning](https://www.acs.org/education/celebrating-chemistry-editions/2021-ncw/slowing-apple-browning.html) compares treatments against an untreated slice. This card uses a single divided slice and an adult-only cut. Three drops and the observation schedule are design choices. Comparing lemon juice with a dry surface cannot isolate the effect of acidity alone.
+- The Institute of Food Science and Technology explains [how oxygen and acidity affect browning](https://www.ifst.org/lovefoodlovescience/resources/fruit-and-vegetables-enzymic-browning). Its experiment compares untreated fruit with pieces placed in water, sugar solution or lemon juice. This card uses a single divided slice and an adult-only cut. Three drops and the observation schedule are design choices. Comparing lemon juice with a dry surface cannot isolate the effect of acidity alone.
 - The FDA covers [washing hands and rinsing fruit](https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables) and [clean kitchen equipment](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
 
 ## 🔬 Checked science
@@ -30,6 +30,7 @@ The [model](scripts/apple_browning.py) shows the instant before spreading the ju
 
 ## 📝 Changelog
 
+- **v1.1** — Cite IFST for the comparison of treated and untreated fruit.
 - **v1.1** — Clarify the browning cause, add checked-science sources and reword the colour-check step.
 - **v1.0** — Introduce *Apple browning* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

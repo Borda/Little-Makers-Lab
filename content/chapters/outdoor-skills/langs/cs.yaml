@@ -1,10 +1,10 @@
 title: Výpravy a přežití v přírodě
 question: Jak najdeš cestu a udržíš věci v suchu?
-invitation: Déšť smyl křídu z cesty. S dospělým se zastav u plánku. Podle čeho poznáte, kde právě jste?
+invitation: Na výletě začalo pršet a další značka zmizela za zatáčkou. Kudy dál a jak udržíš mapu i svačinu v suchu?
 lessons:
   bearings:
     title: Jak natočíš mapu podle krajiny?
-    principle: U rozcestí vidíš věž vlevo a rybník vpravo. Natoč plánek tak, aby značky ležely stejně jako věž a rybník před tebou. Kudy teď vede pěšina mezi nimi?
+    principle: U rozcestí vidíš věž vlevo a rybník vpravo. Natoč plánek tak, aby značky ležely stejně jako věž a rybník před tebou. Teď míří každý směr na papíře stejně jako v krajině, a tak ti pěšina na plánku ukáže skutečnou cestu. Kudy vede?
     cases:
       landmark-map:
         - Plánek v zoo
@@ -17,59 +17,98 @@ lessons:
         - Cestou vlakem se dva kopce na chvíli schovají za sebe. Z jiného místa mezi nimi zase vidíš kus oblohy.
   detour:
     title: Je to opravdu jen kousek?
-    principle: Rozhledna je na dohled. Mezi vámi a věží ale leží hluboké údolí. Prstem sleduj značenou cestu až k mostu a zase zpátky. O kolik je delší než přímá čára?
+    principle: Rozhledna je na dohled. Mezi vámi a věží ale leží hluboké údolí. Prstem sleduj značenou cestu až k mostu a zase zpátky. Každá zatáčka stočí cestu stranou od přímé čáry, a proto přidá metry navíc. O kolik je delší než přímá čára?
     cases:
       trail-bends:
         - Zákruty u řeky
         - Pravítko mezi začátkem a cílem mine všechny zatáčky. Měkkou nit položíš na mapu i podél klikaté cesty.
       pace-distance:
         - Cesta ke škole
-        - Stejný chodník přejde každý jiným počtem kroků. Čí krok bys použil, kdybys počítal vlastní kroky?
+        - Stejný chodník přejde každý jiným počtem kroků. Čí délku kroku použiješ, když počítáš svoje kroky?
       trail-schedule:
         - Zpáteční autobus
-        - Čas běží i při svačině. Naplánuj s dospělým zastávky, rezervu a kratší návrat, kdyby se počasí zhoršilo.
+        - Delší cesta trvá déle a čas běží i při svačině. Naplánuj s dospělým zastávky, rezervu a kratší návrat, kdyby se počasí zhoršilo.
   backpack:
     title: Proč batoh táhne dozadu?
-    principle: Drž knížku u břicha a pak ji na chvíli posuň dál od těla. Knížka pořád váží stejně. Čím dál je ale od lokte, tím víc se snaží otočit tvé předloktí dolů.
+    principle: Batoh visí za tvými zády, a tak tě táhne dozadu. Dej těžkou láhev nejdřív k zádům a pak do vnější kapsy. Láhev váží pořád stejně. Čím dál od zad ale je, tím silněji tě otáčí dozadu, a ty se musíš víc předklonit. Proto se těžké věci balí co nejblíž k zádům.
     cases:
-      pack-balance:
+      bottle:
         - Láhev v batohu
-        - Na modelu přesuň stejnou láhev od zad k vnější kapse. Ve které poloze batoh víc naklání postavičku?
-      camp-packing:
-        - Krabička svačiny
-        - Dvě stejně velké věci se vedle sebe někdy nevejdou. Co když jednu otočíš a vznikne místo i na jablko?
+        - Na výletě přesuň stejnou láhev od zad do vnější kapsy. Kdy se musíš předklonit víc?
+      piggyback:
+        - Kamarád na zádech
+        - Když neseš kamaráda na zádech, drží se tě těsně. Co ucítíš, když se najednou zakloní?
       door:
         - Klika u dveří
         - Dveře se snadno otvírají za kliku daleko od pantů. Dlouhá páka ti tentokrát pomáhá.
+  grip:
+    title: Proč mají boty vzorek?
+    principle: Na svahu obvykle ujede hladká podrážka dřív než bota s hlubokým vzorkem. Zem má zblízka drobné hrbolky. Výstupky vzorku zapadnou mezi ně a zapřou se o ně, a tak bota hůř klouže. I bota se vzorkem ale může uklouznout. Hladká podrážka se nemá o co zapřít, a proto klouže. O co se zapře tvoje podrážka?
+    cases:
+      boot-grip:
+        - Podrážka na rampě
+        - Jedna podložka má proužky, druhá je hladká. Proužky mohou zapadnout mezi žebra rampy. Která podložka sjede dřív, když rampu zvedáš?
+      studs:
+        - Kopačky
+        - Kolíky kopaček se zaboří do trávy a zapřou se v ní. Co udělají na hladké podlaze v tělocvičně?
+      mud:
+        - Bláto ve vzorku
+        - Když bláto zaplní mezery ve vzorku, je podrážka zase skoro hladká. Co se stane na dalším svahu?
   shelter:
     title: Kde se na plachtě udělá louže?
-    principle: Na výstavě stanů zapršelo. Po jedné střeše kapky hned sklouznou, druhá se pod vodou prohne jako miska. Sleduj okraj plachty. Má voda kudy odtéct dolů?
+    principle: Na výstavě stanů zapršelo. Po jedné střeše kapky hned sklouznou, druhá se pod vodou prohne jako miska. Voda teče vždycky dolů. Ze šikmé plachty steče, v prohlubni se zastaví a hromadí. Má voda na tvé plachtě kudy odtéct?
     cases:
       tarp-slope:
         - Stříška kočárku
         - Kapky putují po oblouku k okraji. Kde by se na stříšce musel udělat důlek, aby na ní voda zůstala?
       tent-bracing:
-        - Šňůra do strany
-        - Šňůrka umí táhnout, ale neumí tlačit. Která šňůrka se napne, když se tyčka modelu nakloní doprava?
+        - Lanko do strany
+        - Lanko umí táhnout, ale neumí tlačit. Když vítr tlačí střechu doprava, které lanko ji udrží – to vlevo, nebo vpravo?
       rain-catcher:
         - Nádoba u okapu
         - Dvě stejné nádoby stojí v dešti. Jedna ještě chytá vodu ze střechy. Která se naplní dřív?
   layers:
     title: Proč si sednout na podložku?
-    principle: Na výletě si sedneš na lavičku. Dřevo je studené a z tvého těla do něj přechází teplo. Pěnová podložka má spoustu malých bublinek vzduchu. Přes ni teplo uniká pomaleji.
+    principle: Sedneš si na kamennou zídku a za chvíli tě studí. Kámen odvádí teplo z tvého těla rychle pryč. Pěnová podložka je plná malých bublinek vzduchu. Vzduch vede teplo špatně, a tak přes ně teplo uniká jen pomalu. Mokré oblečení hřeje méně, protože voda vede teplo mnohem líp než vzduch.
     cases:
-      ground-mat:
+      wet-sock-warmth:
+        - Mokrá ponožka
+        - V mokré ponožce je mezi vlákny voda místo vzduchu. Ve které ponožce vychladne lahev s teplou vodou dřív?
+      tent-floor:
         - Zem pod stanem
-        - Podložka mezi spacákem a studenou zemí zpomalí přenos tepla. Co se stane, když se hodně zmáčkne?
+        - Podložka mezi spacákem a studenou zemí zpomalí únik tepla. Co se stane, když se hodně zmáčkne?
+      two-shirts:
+        - Dvě trička
+        - Obleč si dvě tenká trička přes sebe. Kde se mezi nimi drží vzduch, který tě hřeje?
+  water:
+    title: Jak udržíš věci v suchu?
+    principle: Voda teče dolů a proleze každou škvírou. Zábrana zastaví jen to, co se do jejích mezer nevejde. Když okraj sáčku několikrát sroluješ, každý přehyb stočí cestu vody, a tak se kapky k otvoru nedostanou. Filtr z látky zachytí hlínu, ale neviditelné zárodky zůstanou ve vodě. Co propustí tvoje zábrana?
+    cases:
       dry-pack:
         - Suché ponožky
-        - Látka batohu může odpuzovat kapky, a přesto zůstane cesta dovnitř kolem zipu. Prohlédni si uzávěr sáčku.
+        - Náhradní ponožky dáš do sáčku a okraj několikrát sroluješ. Kudy by se voda dostala dovnitř?
       map-case:
         - Plánek v obalu
-        - Průhledný obal oddělí mapu od kapek. Proč ale přes mokrý zmačkaný obal vidíš pěšinu mnohem hůř?
+        - Obal nepustí kapky k mapě, světlo ale projde. Kapka vody na obalu světlo ohýbá. Přes který obal vidíš pěšinu líp, mokrý zmačkaný, nebo hladký?
+      muddy-water:
+        - Voda z potoka
+        - Filtr zachytí hlínu a voda se vyčeří. Zárodky ale ve vodě zůstanou a zabije je až převaření. Proto vodu z potoka nepij, ani když je čirá.
+  fire:
+    title: Proč plamen ve větru zhasne?
+    principle: Silný proud vzduchu odfoukne plamen z knotu, a tak může plamen zhasnout. Kameny proud zastaví a vzduch přeletí nad nimi. Za nimi je závětří, a tak tam plamen hoří klidně. Oheň zapaluje a hasí vždycky dospělý. Kde je u ohniště závětří?
+    cases:
+      campfire-windbreak:
+        - Kruh z kamenů
+        - Dospělý zapálí svíčku v plechové misce. Co udělá plamen ve studeném proudu z fénu, když kolem stojí kruh z kamenů, a co bez něj?
+      match:
+        - Zápalka v dlani
+        - Dospělý kryje hořící zápalku dlaní. Dlaň zastaví proud vzduchu jako kruh z kamenů. Na kterou stranu ji musí dát?
+      cake-candles:
+        - Svíčky na dortu
+        - 🧑 Dospělý foukne na svíčky a pošle na ně rychlý proud vzduchu. Ten plamen odfoukne z knotu. Sleduj, které svíčky zhasnou nejdřív.
   messages:
     title: Jak poznáš konec zprávy?
-    principle: Doma si s kamarádkou zahraj na dvě tábořiště. Zvedneš modrý praporek dvakrát za sebou. Jak pozná, že jsou to dvě zprávy, a ne jedna dlouhá? Domluvte si přestávku.
+    principle: Doma si s kamarádkou zahraj na dvě tábořiště. Signál je domluvená změna, kterou druhý uvidí nebo uslyší, třeba poloha praporku nebo délka světla. Předem si domluvte, jak dlouhá mezera ukončí zprávu. Zvedneš modrý praporek dvakrát za sebou. Jak pozná, že jsou to dvě zprávy, a ne jedna dlouhá?
     cases:
       signal-flags:
         - Praporky na lodi
@@ -77,6 +116,6 @@ lessons:
       light-code:
         - Světlo pod stolem
         - Na stěnu pošli krátký a dlouhý světelný znak. Teď pořadí obrať. Umí je kamarád rozeznat?
-      trail-markers:
-        - Cesta za roh
-        - Značku na druhé straně stromu z cesty neuvidíš. Na plánku zkus najít místo, odkud je vidět další značka.
+      whistle-signal:
+        - Píšťalka za rohem
+        - Za rohem kamarád praporek ani světlo nevidí. Zvuk se za roh dostane, protože se kolem rohu ohýbá. Co uslyší líp, tvoje volání, nebo hvízdnutí?

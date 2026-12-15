@@ -5,7 +5,7 @@ Predict the apparent jump of an eraser when you switch between your left and rig
 ## 🔬 Sources and design
 
 - This adapts the ESA finger demonstration to a fixed ruler and three measured distances. Moving from one eye to the other changes the viewpoint while the pencil stays fixed. Astronomers use changes of Earth's position to measure nearby stars against farther ones. [ESA explanation of parallax](https://www.esa.int/es/articles/about-us/directorates/science/gaia/parallax)
-- Work away from bright windows. Use a blunt pencil or capped marker and keep measuring tools away from faces. Keep the ruler upright by taping it to a stable book stack. Stop if closing one eye feels uncomfortable. [Nationwide Children's Hospital eye injury prevention](https://www.nationwidechildrens.org/conditions/health-library/preventing-eye-injuries-in-children)
+- Work away from bright windows. Use a blunt pencil or capped marker and keep measuring tools away from faces. Keep the ruler upright by taping it to a stable book stack. Stop if closing one eye feels uncomfortable. [Prevent Blindness guidance on eye injuries](https://preventblindness.org/protecting-young-children-from-eye-injuries-at-home-and-at-play)
 - Estimated additional cost CZK 5–15 for tape and clay. Borrow the pencil, rulers and books. No purchases recorded.
 
 ## 📐 Geometry
@@ -20,6 +20,7 @@ The Blender check measured 0.70 cm pencil insertion and an aligned eraser top an
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Parallax with a pencil* and update the supporting notes.
 - **v1.1** — Add checked-science sources and shorten the materials, steps and reason for parallax.
 - **v1.0** — Introduce *Parallax with a pencil* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

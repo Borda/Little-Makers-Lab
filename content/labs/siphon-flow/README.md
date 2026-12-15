@@ -2,7 +2,7 @@
 
 Prime a clear hose under water, put its outlet over the lower vessel and watch where the water stops. Compare inlet heights of 1 and 2 cm with the starting depth and outlet held fixed. This differs from connected vessels and the overflow cup because an initially full hose carries water over a higher rim and air can break the water column at the inlet.
 
-The [University of Kentucky teaching notes](https://www.pa.uky.edu/sciworks/reveal.htm) describe complete filling, sealing one end and the role of the level difference. [MIT’s Weather in a Tank](https://weathertank.mit.edu/links/projects/thermohaline-circulation-introduction/thermohaline-circulation-how-to) demonstrates charging a siphon by submersion. With a free outlet below the source surface, water can continue moving while the tube is full and its inlet is submerged. The residual depth will be near the inlet height and can differ with the angle of the open end and when air enters.
+The [University of Kentucky teaching notes](https://www.pa.uky.edu/sciworks/reveal.htm) describe submerging a hose to fill it, temporarily sealing one end and checking the difference in water levels. With a free outlet below the source surface, water can continue moving while the tube is full and its inlet is submerged. The residual depth will be near the inlet height and can differ with the angle of the open end and when air enters.
 
 ## 🛟 Setup and cost
 
@@ -21,6 +21,7 @@ The model uses matching molded plastic tubs with a nominal capacity of 1.056 L b
 
 ## 📝 Changelog
 
+- **v1.1** — Cite the University of Kentucky on filling a siphon by submersion.
 - **v1.1** — Add checked-science sources, new walkthrough and build-4 drawings, and reword steps and the reason.
 - **v1.0** — Introduce *Siphon over the rim* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

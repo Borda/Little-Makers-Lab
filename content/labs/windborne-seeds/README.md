@@ -15,7 +15,7 @@ Use a clear table indoors away from draughts. Provide an 8 × 12 cm rectangle of
 
 ## 🌱 What the test can show
 
-[Richard Corlett's account of seed dispersal](https://repository.si.edu/server/api/core/bitstreams/1495760c-d37f-4f04-b7f7-4084ec358649/content#page=23) explains why wind speed, release height and wing area relative to mass matter. [Caltech's maple study](https://www.caltech.edu/about/news/maple-seeds-and-animals-exploit-same-trick-fly-1540) gives an example of a wing slowing descent and giving the wind more time to carry a fruit away.
+[Caltech's maple study](https://www.caltech.edu/about/news/maple-seeds-and-animals-exploit-same-trick-fly-1540) shows how a vortex over a spinning wing generates lift, slowing the fruit's descent and giving the wind more time to carry it away. We do not measure rotation in the paper-strip test. We compare how far the fan carries each shape from the same release height.
 
 The same strip keeps the amount of paper constant. Folding reduces the area facing the fan and also changes stiffness and the distribution of mass. Hand strokes vary. Three flights can suggest a pattern but cannot isolate the effect of area or establish a universal ranking. For another comparison, use a fresh strip of the same paper and repeat the sequence without the fan.
 
@@ -33,6 +33,7 @@ Only geometry is verified. Airflow, landing distances, print readability and use
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Windborne seeds* and update the supporting notes.
 - **v1.1** — Note the adult cutting, clarify where the paper landed and rewrite the reason.
 - **v1.0** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.
 - **v1.0** — Introduce *Windborne seeds* with Czech and English instructions, printable illustrations and a 3D assembly model.

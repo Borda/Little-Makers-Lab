@@ -1,21 +1,63 @@
 title: Simple machines
 question: How can you lift a heavier friend on a seesaw?
-invitation: You turn a door handle and ride a seesaw. Where else does the same trick help you?
+invitation: You turn a door handle, ride a seesaw and raise a flag up a pole. When does a machine save you force, and when does it only change the motion?
 lessons:
   leverage:
-    title: Can one weight balance two?
-    principle: Three equal weights sit on a seesaw. One balances the other two if it sits twice as far from the pivot. A longer lever means you need less force.
+    title: How can one block balance two?
+    principle: A block far from the pivot turns the seesaw harder than the same block close to it. So one block balances two when it sits twice as far away. The farther from the pivot you push, the less force you need.
     cases:
       door:
         - Classroom door
         - The handle is far from the hinges. A push here turns the door more easily than a push near the hinges.
-      nutcracker:
-        - Nutcracker
-        - The nut sits near the hinge. Squeeze the ends of the long handles and the jaws press hard on the shell.
+      hanger-balance:
+        - Coat hanger scales
+        - Both cups hang the same distance from the hook. So the heavier cup turns the hanger harder and dips. How many coloured pencils balance the eraser?
       ruler-seesaw:
         - Ruler seesaw
-        - Move one of two equal coins closer to the pivot. The other coin has a longer lever now and tips its end down.
+        - Two blocks sit 3 cm left of the pencil. Where on the right will one block keep the ruler level? And where, if you move the two blocks to 4 cm?
     sketch: Draw where the lighter rider should sit.
+  wheel-axle:
+    title: How can you turn a tight bottle cap?
+    principle: A disc fitted over a cap turns about the same centre. A finger on the rim of a big disc pushes far from the centre, so it turns the cap harder. You pay with a longer path, because the rim goes round a bigger circle.
+    cases:
+      cap-opener-disc:
+        - Bottle cap opener
+        - Fit a 4, 8 and 12 cm disc over the cap. On which rim do the fewest fingers turn it?
+      well-winch:
+        - Well winch
+        - Your hand on the crank goes round a big circle, the pencil with the string only a small one. So the cup comes up easily, but you turn for longer.
+      steering:
+        - Steering wheel
+        - Hands hold the wheel far from the shaft in the middle. So even a small push turns the car's wheels.
+    sketch: Draw a disc that lets a single finger turn the cap.
+  ramps:
+    title: Why does a hill path zigzag?
+    principle: You are pulling a cart uphill. A longer path to the same height has a gentler slope. With each step you lift the cart only a little, so less force is enough. You pay with a longer walk.
+    cases:
+      loading-ramp:
+        - Moving house
+        - Both ramps take a box to the same height. Which ramp makes the rubber band stretch more as you pull?
+      path:
+        - Mountain path
+        - A trail winds from side to side across a steep hillside. With each step you climb a smaller distance upwards.
+      cardboard-wedge:
+        - A doorstop
+        - A wedge is a tiny ramp. The farther you push it under a door, the thicker the part beneath it. When the door moves, it presses the wedge into the floor. So the wedge holds.
+    sketch: Draw a gentler path to the same cabin.
+  screw:
+    title: Why does a nut travel when you only turn it?
+    principle: A thread is a sloping ramp wound round a bolt. Each full turn moves the nut one thread along it. Your hand goes round a long circle while the nut moves only a little, so a screw presses with great force.
+    cases:
+      moving-nut:
+        - Travelling nut
+        - Each turn moves the nut one thread along. How many threads will it travel in 10 turns, and how many millimetres is that?
+      cap:
+        - Bottle cap
+        - The neck of the bottle has a thread. As you turn the cap, it travels down the thread and seats firmly.
+      vice:
+        - Vice
+        - The vice handle turns a long screw. Each turn moves the jaw only a little, so it grips the plank firmly.
+    sketch: Draw where the nut will be after three turns.
   pulleys:
     title: Why pull down to lift a bucket?
     principle: Emma pulls down on a rope and the bucket goes up. The rope bends round a wheel called a pulley. A fixed pulley changes the direction of your pull but not its size.
@@ -23,13 +65,27 @@ lessons:
       flag:
         - Flagpole
         - The rope goes over a pulley at the top. You can raise the flag all the way up while standing on the ground.
-      blinds:
-        - Window blinds
-        - The cord runs over a wheel at the top of the window. Pull down to lift the bottom rail and the slats.
-      laundry-pulley:
-        - Washing line
-        - Two pulleys guide the line in a loop. Pull the line and even the sock furthest away comes round to you.
+      movable-pulley:
+        - Block and tackle
+        - The box and its spool hang on two strands of string. Each strand carries half the weight. How much string will you pull to raise the box 5 cm?
+      corner-cable:
+        - Cable round a corner
+        - A fixed straw guides the cord round the corner like a pulley. You pull sideways and the gate rises. Does it move as far as your hand?
     sketch: Draw arrows to show how each rope end moves.
+  friction:
+    title: When does friction help or hinder?
+    principle: Surfaces that press together and slide rub against each other, and this slows them. The harder they press, the more they hold. Marbles roll instead of sliding, so they rub very little.
+    cases:
+      turning-tray:
+        - Marble turntable
+        - Without marbles the tray slides and rubs on the table. On marbles it rolls. When does a gentler nudge set it spinning?
+      spoon-friction:
+        - String and spoon
+        - Each wrap adds another place where the taut string presses against the handle. With how many wraps can you hold the cup with the gentlest pull?
+      climbing-figure:
+        - Climbing figure
+        - A tight cord presses against its slanted straw, so it grips. The other straw slides along its slack cord. Which straw grips as you pull?
+    sketch: Draw how a heavy crate could be moved more easily.
   crank:
     title: How can a crank move a slider?
     principle: Turn the crank and its pin traces a circle. A rod links the pin to a piston in a straight guide. Each turn pushes it out once and pulls it back once.
@@ -44,20 +100,20 @@ lessons:
         - Steam locomotive
         - Here it works in reverse. Steam moves the piston back and forth. A rod and pin make the wheel turn.
     sketch: Mark the places where the piston turns back.
-  ramps:
-    title: Why does a hill path zigzag?
-    principle: You are pulling a cart uphill. A longer path to the same height can have a gentler slope. When the wheels roll freely, it takes less force to pull up that slope.
+  turning-points:
+    title: How does a wheel lift a rod?
+    principle: The orange wheel turns around an axle away from its centre. So its edge is sometimes close to the axle and sometimes far away. Where the edge is farther out, it lifts the rod resting on it. A wheel like this is called a cam.
     cases:
-      loading-ramp:
-        - Moving house
-        - Both ramps take a box to the same height. Which ramp makes the rubber band stretch more as you pull?
-      path:
-        - Mountain path
-        - A trail winds from side to side across a steep hillside. With each step you climb a smaller distance upwards.
-      cardboard-wedge:
-        - A doorstop
-        - A wedge is a tiny ramp. Slide its thin end under a door. The farther you push, the thicker the part under the door becomes.
-    sketch: Draw a gentler path to the same cabin.
+      cam-dancer:
+        - Cam-driven dancer
+        - A disc with its hole off centre lifts the dancer once per turn. How many times will an oval with a centred hole lift it?
+      toy:
+        - Pull-along toy
+        - A bump sits on the wheel axle. Each turn of the wheels lifts the toy's head, and then it drops again.
+      engine:
+        - Car engine
+        - A row of cams sits on a turning rod. Each one pushes its valve open for a moment.
+    sketch: Draw the rod after another half turn.
   belt-drive:
     title: Which reel turns more times?
     principle: Turn one reel and the rubber band turns the other. If it grips, the same length of band passes both reels. The smaller reel has less distance around it, so it turns more times.
@@ -72,20 +128,6 @@ lessons:
         - Clothes in a dryer
         - A belt runs from the motor around the drum. The drum turns and the clothes tumble inside.
     sketch: Draw arrows to show how both reels turn.
-  turning-points:
-    title: What turns when you open a window?
-    principle: You turn a window handle and a catch slides into the frame. A hidden part can turn spinning into sliding. Watch the orange bump. When will the rod rise highest?
-    cases:
-      hanger-balance:
-        - Coat hanger
-        - Hang a scarf on one end. The hanger pivots around the hook and the scarf drops.
-      well-winch:
-        - Roller blind
-        - The tube turns and winds up the fabric. The bottom of the blind rises.
-      cam-dancer:
-        - Music box
-        - A bump on a turning wheel lifts a figure. Once the bump passes, the figure drops.
-    sketch: Draw the rod after another half turn.
   meshing-gears:
     title: Which way will the next gear turn?
     principle: In a hand whisk the teeth of one gear fit the gaps in the next. As three teeth pass the meeting point on one gear, three teeth pass on the other. The gears turn in opposite directions.
@@ -96,7 +138,7 @@ lessons:
       clock:
         - Clock
         - In a clock a small gear can drive a larger one. The large gear turns only part of the way round for each turn of the small gear.
-      extra-wheel:
+      gear-direction:
         - One more gear
-        - Put a third gear between two others. The direction changes twice, so the end gears turn the same way.
+        - Put a third gear between two others. Each meeting of teeth reverses the direction. Which way do the end gears turn now?
     check: Turn the 16-tooth gear half a turn clockwise. Draw both arrows. How far does the 8-tooth gear turn?

@@ -11,7 +11,7 @@ Use three clean, undamaged plastic lids of different diameters between 5 and 9 c
 - Read both lengths to the nearest millimetre and enter them in centimetres. Divide the circumference by the diameter and write the quotient on the corresponding strip. Help round to two decimal places. Compare all three estimates with the prediction.
 - A gap under the paper adds length. An off-centre measurement shortens the apparent diameter. Either can inflate the quotient. Repeat a surprising measurement before comparing it with the others.
 
-[NASA JPL’s Pi Day activities](https://www.jpl.nasa.gov/edu/resources/collection/pi-day-activities-for-the-classroom/) explain why the quotient for a circle is π, about 3.14. In the [comparison drawing](drawings/diameters.svg), each blue bracket represents one diameter. After three brackets, a little paper still separates the last bracket from the pencil mark.
+[NASA’s explanation of pi](https://www.nasa.gov/learning-resources/what-is-pi/) explains why the quotient for a circle is π, about 3.14. In the [comparison drawing](drawings/diameters.svg), each blue bracket represents one diameter. After three brackets, a little paper still separates the last bracket from the pencil mark.
 
 Allow an estimated 20 minutes for ages 10–12 with help. Reusing an old printout and lids with a borrowed pencil, ruler and scissors gives an estimated extra cost of CZK 0. No purchases or timings have been recorded.
 
@@ -35,10 +35,11 @@ These are geometry checks from `make model measuring-pi`. Each polygonal turn di
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Discovering pi* and update the supporting notes.
 - **v1.1** — Rewrite the reason around pi and add checked-science sources on the circle ratio.
 - **v1.0** — Introduce *Discovering pi* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: What Is Pi?, NASA. <https://www.nasa.gov/learning-resources/what-is-pi/>. "Pi is the circumference of a circle divided by the circle’s diameter. Pi is the same for any circle, no matter how big or small." Fetched 2026-12-15.
+[^1]: What Is Pi?, NASA. <https://www.nasa.gov/learning-resources/what-is-pi/>. "Pi is the circumference of a circle divided by the circle’s diameter." Fetched 2026-12-15.
 
 [^2]: What Is Pi?, NASA. <https://www.nasa.gov/learning-resources/what-is-pi/>. "Usually, the approximation of 3.14 is precise enough." Fetched 2026-12-15.
 

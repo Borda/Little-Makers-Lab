@@ -4,7 +4,7 @@ Compare three points for tying the same 1.5 m string to a curved paper kite. Use
 
 ## 📐 Design and checks
 
-The [Kamehameha Schools Bumble Bee handout](https://ksdigitalfiles.ksbe.edu/assets/ohana/kite_ohana.pdf#page=4) provides the curved-corner fold and a single tie position. This card uses metric A4 with three closely spaced holes along the taped fold. [NASA's description of the kite bridle point](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bridle-point/) explains why the pull location affects tilt. The best setting and the minimum breeze for this small sail need a flight trial.
+The curved corners and single tie point follow the Bumble Bee design from Kamehameha Schools. [NASA’s sled kite activity](https://www.nasa.gov/wp-content/uploads/2025/02/aero-pre-k-kites.pdf) shows how to reinforce paper with tape before punching holes for the line. This card uses metric A4 with three closely spaced holes along the taped fold. [NASA's description of the kite bridle point](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bridle-point/) explains why the pull location affects tilt. The best setting and the minimum breeze for this small sail need a flight trial.
 
 Follow the [ČEZ Distribuce](https://www.cezdistribuce.cz/webpublic/file/edee/dist/fileotherexport/distribuce/o-spolecnosti/bezpecnost-s-elektrinou.pdf) and [NASA](https://www.grc.nasa.gov/www/k-12/airplane/kitesafe.html) kite precautions. Use a permitted open field clear of electrical lines, roads, obstacles and other people. Check local rules and the forecast, stay away from airports, and postpone if rain, gusts or thunderstorms are expected. The adult staples, punches and releases. Keep the cotton string short and hold it in the hand without winding it around fingers or wrists. Take the kite and string home.
 
@@ -20,6 +20,7 @@ The assembled model joins both corners to the 6.5 cm staple and leaves 6 mm hole
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Short-string kite* and update the supporting notes.
 - **v1.1** — Reword the steps and reason, add a bridle point note and cite checked-science sources.
 - **v1.0** — Introduce *Short-string kite* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

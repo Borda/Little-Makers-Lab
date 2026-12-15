@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="push" d="M40 266H117V244L171 282L117 320V298H40Z"/>
+    <g id="house">
+      <path d="M-35 0V-50H35V0Z" fill="#FFFDF4" stroke="#463845" stroke-width="4"/>
+      <path d="M-45 -48L0 -88L45 -48Z" fill="#A75C49" stroke="#463845" stroke-width="4"/>
+      <path d="M-10 0V-26H10V0Z" fill="#67472F"/>
+    </g>
+    <path id="ash" d="M-50 -46L0 -91L50 -46L40 -40L0 -76L-40 -40Z" fill="#7B8DA2" stroke="#463845" stroke-width="3"/>
+  </defs>
+  <rect width="1000" height="360" rx="28" fill="#DBF1FA"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 290H1000V332Q1000 360 972 360H28Q0 360 0 332Z" fill="#6BA98B"/>
+    <path d="M200 126C186 80 236 40 300 50C380 28 470 58 550 52C650 46 740 76 790 104C730 126 620 112 530 124C430 130 330 122 250 130Z" fill="#BFCEDA" stroke="#7B8DA2" stroke-width="4"/>
+    <path d="M110 290L210 128H250L350 290Z" fill="#7B8DA2" stroke="#463845" stroke-width="5"/>
+    <path d="M214 132Q230 146 246 132" fill="none" stroke="#E9A073" stroke-width="8"/>
+    <path d="M222 156L208 196M238 160L246 186" fill="none" stroke="#D9573B" stroke-width="8"/>
+    <g fill="#463845">
+      <circle cx="332" cy="158" r="5"/>
+      <circle cx="350" cy="200" r="4"/>
+      <circle cx="368" cy="242" r="5"/>
+      <circle cx="412" cy="158" r="4"/>
+      <circle cx="430" cy="200" r="5"/>
+      <circle cx="448" cy="242" r="4"/>
+      <circle cx="492" cy="158" r="5"/>
+      <circle cx="510" cy="200" r="4"/>
+      <circle cx="528" cy="242" r="5"/>
+      <circle cx="572" cy="158" r="4"/>
+      <circle cx="590" cy="200" r="5"/>
+      <circle cx="608" cy="242" r="4"/>
+      <circle cx="652" cy="158" r="5"/>
+      <circle cx="670" cy="200" r="4"/>
+      <circle cx="688" cy="242" r="5"/>
+      <circle cx="732" cy="158" r="4"/>
+      <circle cx="750" cy="200" r="5"/>
+      <circle cx="768" cy="242" r="4"/>
+    </g>
+    <use xlink:href="#house" transform="translate(60 290)"/>
+    <use xlink:href="#house" transform="translate(520 290)"/>
+    <use xlink:href="#house" transform="translate(690 290)"/>
+    <use xlink:href="#ash" transform="translate(520 290)"/>
+    <use xlink:href="#ash" transform="translate(690 290)"/>
+    <path d="M440 287H600M640 287H780" fill="none" stroke="#7B8DA2" stroke-width="7"/>
+    <g fill="#066E69" stroke="#FFFFFF" stroke-width="7">
+      <use xlink:href="#push" transform="translate(10 -140) scale(0.7)"/>
+      <use xlink:href="#push" transform="translate(780 -30) scale(0.7)"/>
+    </g>
+  </g>
+</svg>

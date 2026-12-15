@@ -4,7 +4,7 @@ invitation: Slyšíš kroky za dveřmi a cítíš je v podlaze. Co se od bot dos
 lessons:
   vibration:
     title: Proč struna vypadá rozmazaně?
-    principle: Brnkneš a struna se tak rychle chvěje sem a tam, že ji vidíš rozmazaně. Rozkmitá i tělo kytary. Od něj se vzduchem šíří zvuk až k tobě.
+    principle: Brnkneš a struna se tak rychle chvěje sem a tam, že ji vidíš rozmazaně. Rozkmitá i tělo kytary a od něj se vzduchem šíří zvuk až k tobě. Čím rychleji se struna chvěje, tím vyšší tón slyšíš.
     cases:
       rice-drum:
         - Bubínek
@@ -16,18 +16,32 @@ lessons:
         - Kytara z krabičky
         - Při brnknutí na gumičku zahlédneš chvění. Tón závisí na tom, jak je gumička dlouhá, těžká a napnutá.
     sketch: Nakresli dvě krajní polohy struny.
+  pitch:
+    title: Proč komár píská a čmelák bručí?
+    principle: Komár mávne křídly za vteřinu mnohem víckrát než čmelák. Každé mávnutí strčí do vzduchu, a proto k uchu běží nárazy hustěji a tón zní výš. Ucho slyší nárazy jako tón až od asi dvaceti za vteřinu.
+    cases:
+      comb-siren:
+        - Hřeben a proužek
+        - Táhni proužkem po zubech hřebenu. Každý zub cvakne. Jak rychle musíš táhnout, aby se cvaky slily v tón?
+      straw-flute:
+        - Píšťala z brčka
+        - Foukáš přes okraj brčka a vzduch uvnitř se chvěje. Kratší sloupec vzduchu kmitá rychleji. Které brčko proto zapíská nejvýš?
+      water-xylophone:
+        - Sklenice s vodou
+        - Ťukneš lžičkou a sklo se chvěje. Voda u stěny kmitá s ním a zatěžuje ho. Zatížené sklo kmitá pomaleji. Zní plnější sklenice výš, nebo hlouběji?
+    sketch: Nakresli čárkami cvaky hřebenu při pomalém a při rychlém tahu.
   echoes:
     title: Kdo ti odpoví z druhé strany hřiště?
     principle: Tleskneš a za chvilku slyšíš další tlesknutí. Je to ozvěna. Zvuk potřebuje čas, aby doletěl ke vzdálené zdi, odrazil se a vrátil se k tobě.
     cases:
       bathroom:
         - V koupelně
-        - Od hladkých dlaždic se zpěv dobře odráží. Zvuk se k tobě vrací z mnoha stran a ještě chvíli doznívá.
-      bedroom:
-        - Pokoj se závěsy
-        - Závěsy a koberec část zvuku pohltí. Do uší se ti vrací méně odrazů a lépe rozumíš kamarádovi.
+        - Od stěn koupelny se zpěv odráží. Zvuk se k tobě vrací z mnoha stran a ještě chvíli doznívá.
+      rope-nodes:
+        - Švihadlo u sloupku
+        - Kmitej švihadlem přivázaným ke sloupku. Vlna doběhne ke sloupku a odrazí se zpátky jako tlesknutí od zdi. Kde se švihadlo skoro nehýbe?
       wall-echo:
-        - Stěna tělocvičny
+        - Zeď na hřišti
         - Na hřišti zaslechneš po tlesknutí ještě jedno. Když popojdeš ke zdi, má zvuk kratší cestu. Uslyšíš ho zvlášť?
     sketch: Nakresli cestu tlesknutí tam a zpátky.
   damping:
@@ -39,22 +53,22 @@ lessons:
         - Když do trubičky broukáš, rozechvěješ papír na konci. Zkus se ho lehce dotknout. Co teď slyšíš?
       vibration-isolation:
         - Podložka na stole
-        - Když ťukneš na krabičku, můžeš chvění cítit i ve stole. Co se změní, když pod krabičku dáš houbičku?
+        - Ťukneš na krabičku a chvění běží až do stolu. Měkká houbička pod krabičkou se stlačuje a část chvění pohltí. Ucítíš pak ve stole slabší chvění?
       damped-bell:
         - Zvonek na kole
-        - Po úderu se kovový zvonek chvěje a zvoní. Dotyk prstu chvění utlumí a zvonek rychle ztichne.
+        - Po úderu se kovový zvonek chvěje a zvoní. Prst mu při každém kmitu vezme kus pohybu, a zvonek proto rychle ztichne.
     sketch: Nakresli, jak se pohyb pravítka zmenšuje.
   sound-travel:
     title: Jak se klepání dostane až k uchu?
-    principle: Někdo zaťuká na dveře. Dřevo se zachvěje a rozkmitá vzduch v pokoji. Vzduchem se šíří střídavé stlačení a uvolnění až k tvému uchu. Co se rozechvělo jako první?
+    principle: Někdo zaťuká na dveře. Dřevo se zachvěje a strčí do vzduchu v pokoji. Stlačený vzduch strčí do dalšího, a tak stlačení doběhne až k tvému uchu. Stejně k tobě dojdou kroky za dveřmi, vzduchem i podlahou.
     cases:
       cup-telephone:
-        - Zvonek na kole
-        - Úder rozhýbe kov. Napnutý provázek přenese chvění ze dna jednoho kelímku na dno druhého.
-      water-xylophone:
-        - Cinknutí lžičky
-        - Když cinkneš o sklenici, chvěje se s ní i část vody. Přidaná voda může tón snížit.
+        - Telefon z kelímků
+        - Mluvíš do kelímku a jeho dno se chvěje. Napnutý provázek přenese chvění až na dno druhého kelímku. Co uslyšíš, když provázek povolíš?
+      spring-wave:
+        - Pružina na podlaze
+        - Šťouchni do konce pružiny. Závity se nahrnou k sobě a shluk běží až na druhý konec. Stejně vzduchem k uchu běží vlna stlačení.
       rain-stick:
         - Déšť na parapetu
-        - Každá kapka krátce rozkmitá plech. Když jich dopadá hodně, slyšíš šum.
+        - Každá kapka krátce rozkmitá plech. Chvění může projít i rámem okna, a tak slyšíš déšť i za zavřeným oknem.
     sketch: Nakresli cestu zvuku od dveří k uchu.

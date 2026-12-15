@@ -8,38 +8,38 @@ lessons:
     cases:
       hook-and-loop:
         - Zanesený pásek
-        - Když na háčcích ulpí chlupy z koberce, na očka jich zbude méně. Pásek se pak snáz rozepne.
-      yarn:
-        - Oko na svetru
-        - Každé oko v pletenině prochází jiným okem. Když se nit přetrhne, mohou se postupně uvolnit další oka.
+        - Když háčky zakryjí chlupy z koberce, nezachytí se v očkách. Pásek se pak snáz rozepne.
+      zip:
+        - Zip na bundě
+        - Vytáhni jezdec zipu na bundě a prohlédni si zoubky. Čím se zip liší od háčků na pásku?
       cardboard-loom:
         - Tkaná utěrka
         - Jeden provázek vede střídavě nad a pod ostatními. V dalším řádku se pořadí obrátí a nitě se navzájem přidrží.
     sketch: Nakresli, co na pásku uvidíš pod lupou.
   elasticity:
     title: Kam se vrátí natažená gumička?
-    principle: Natáhneš gumičku a cítíš, jak táhne zpátky. Když dáš ruce k sobě, gumička se zkrátí. Pružný materiál se po uvolnění vrací do původního tvaru.
+    principle: Gumičku lehce natáhni a pomalu povol. Oba konce drž. Proč se vrátí? Guma je z dlouhých zamotaných řetízků. Tahem je narovnáš. Když povolíš, zase se zamotají a gumička se zkrátí. Papír to neumí – ostrý přehyb v něm zůstane. Kde je hranice mezi pružným a trvalým ohybem?
     cases:
       elastic-strips:
         - Lem ponožky
         - Pružné nitky v lemu se roztáhnou přes patu. Pak se zase stáhnou kolem kotníku a ponožka nesjíždí.
       cushion:
         - Polštář na židli
-        - Když se posadíš, stlačíš pružné stěny bublinek v pěně. Jakmile vstaneš, polštář se znovu zvedne.
+        - Když se posadíš, pěna se stlačí. Jakmile vstaneš, pružná pěna se vrátí do původního tvaru a polštář se zvedne.
       paper-fatigue:
         - Ohyb na mapě
-        - Papír se po ostrém přehnutí sám nenarovná. Když mapu skládáš pořád stejně, vlákna v ohybu se časem začnou trhat.
+        - Papír není pružný jako guma. Ostrý přehyb v něm zůstane. Když mapu skládáš pořád stejně, ohyb se zeslabí a nakonec se mapa natrhne.
     sketch: Nakresli lem na patě a pak na kotníku.
   absorption:
     title: Kam zmizela kapka?
-    principle: Na obrázek ti spadly dvě kapky vody. Na holém papíře se voda vsákla mezi vlákna a skvrna se rozrostla. Vosk z voskovky vodu odpuzuje, takže na něm kapka drží tvar.
+    principle: Na obrázek ti spadly dvě kapky vody. Na holém papíře se skvrna rozrostla. Mezi vlákny jsou úzké skulinky a voda se jimi sama nasává, jako když papírový ubrousek nasaje vodu. Vosk skulinky zakryje a voda se ho nechytí, takže drží v kapce. Kapka ti tak prozradí, co se hodí na ručník a co na pláštěnku.
     cases:
       towel-absorption:
         - Mokrá lžička
         - Otřeš lžičku do bavlněné utěrky. Voda se šíří mezi nitkami a mokrá stopa se zvětšuje.
-      raincoat:
+      material-detective:
         - Déšť na kapuci
-        - Přes nepromokavou vrstvu pláštěnky se déšť nedostane. Když skloníš hlavu, kapky stečou z kapuce.
+        - Látka pláštěnky má vrstvu, která odpuzuje vodu, a voda se jí nechytí. Když skloníš hlavu, kapky z kapuce stečou.
       waxed-paper:
         - Mezera ve vosku
         - Co když mezi tahy voskovkou zbude úzká mezera? Tudy se voda může dostat až k vláknům.
@@ -50,26 +50,54 @@ lessons:
     cases:
       starch-suspension:
         - Hustá kaše
-        - I drobná zrnka se mohou posouvat. Při rychlém stlačení husté škrobové směsi si překážejí.
+        - Zrnka škrobu ve vodě po sobě kloužou jako karty v balíčku. Když směs stiskneš rychle, voda mezi zrnka nestihne natéct. Zrnka se zaklesnou a kaše na chvíli ztvrdne.
       paper-curl:
         - Mokrý plakát
         - Když se jedna strana papíru prodlouží víc než druhá, list se prohne. Delší strana je na vnějším oblouku.
       woven-notebooks:
         - Dva sešity
-        - Každá dvojice proložených stránek přidává další místo, kde tření brání posunutí.
+        - Proložené stránky se po sobě těžko posouvají, protože se o sebe třou na mnoha místech.
     sketch: Dokresli konce pěti karet po ohnutí balíčku.
+  knots:
+    title: Proč drží uzel a provázek?
+    principle: Oviň provázek kolem tyče a zatáhni. V každém ohybu se provázek tiskne k tyči a tření brzdí jeho klouzání. Čím víc ovinutí, tím víc míst brzdí, a proto provázek udrží těžší kbelík. I uzel drží třením.
+    cases:
+      knot-strength:
+        - Mašle na tkaničce
+        - V uzlu sevře očko celý konec provázku. V mašli prochází očkem jen přehyb. Zatáhneš za volný konec, přehyb se očkem vytáhne zpátky a mašle se rozváže.
+      yarn-rope:
+        - Stočený provázek
+        - Provázek je z vláken stočených kolem sebe. Tření mezi vlákny je drží pohromadě. Rozkruť konec provázku. Jak snadno se vlákna rozjedou?
+      mooring:
+        - Loďka u mola
+        - Lano ovinuté několikrát kolem sloupku udrží loďku, i když konec držíš jen lehce. Každé ovinutí přidá další tření.
+    sketch: Nakresli, kudy vede tkanička v uzlu na tvé botě.
+  notch:
+    title: Proč se sáček natrhne u zářezu?
+    principle: Táhneš za proužek fólie. Bez zářezu nese tah celá šířka proužku. Zářez tahu přehradí cestu, a tak se tah musí protlačit kolem jeho špičky. Tam se soustředí do malého místa, a proto fólie povolí právě u špičky.
+    cases:
+      foil-tear:
+        - Sáček bonbonů
+        - Na okraji sáčku je malý zářez. Tah se soustředí na jeho špičku, a tak sáček roztrhneš snadno i bez nůžek.
+      paper-composite:
+        - Vyztužená páska
+        - Trhlina v pásce běží, dokud nenarazí na pevné vlákno. Vlákno převezme tah od špičky trhliny, a tak se trhlina zastaví nebo uhne.
+      hardness-test:
+        - Rýha na skle
+        - Sklenář vyryje do skla rýhu kolečkem tvrdším než sklo. Když pak sklo ohne, tah se soustředí na dno rýhy a sklo praskne podél ní.
+    sketch: Nakresli proužek se dvěma zářezy a vyznač, kde začne trhlina.
   reinforcement:
     title: Proč má krabice uvnitř vlnky?
-    principle: Podívej se na hranu krabice. Uprostřed vidíš zvlněný papír. Drží hladké vrstvy od sebe a spojuje je. Při ohybu se vnější vrstva napíná a vnitřní stlačuje. Záleží i na tom, kudy vlnky vedou.
+    principle: Podívej se na hranu krabice. Uprostřed vidíš zvlněný papír. Drží hladké vrstvy od sebe a pevně je spojuje, takže po sobě nemohou klouzat jako karty. Když lepenku ohneš, vnější vrstva se musí natáhnout a vnitřní stlačit. Čím dál jsou vrstvy od sebe, tím víc se při stejném ohnutí natáhne vnější a stlačí vnitřní, a proto lepenka vzdoruje.
     cases:
       glued-joints:
         - Záložka obálky
         - Na široké záložce se tah rozloží na větší lepenou plochu. Spoj může vydržet větší zátěž.
       layered-cardboard:
         - Dno krabice
-        - Když přes sebe položíš dvě vrstvy s vlnkami napříč, může se deska lépe bránit ohybu ve druhém směru.
-      paper-composite:
-        - Vyztužená páska
-        - Pevná vlákna uvnitř pásky přenášejí tah přes trhlinku. Podobně mohou nitě zpevnit papír.
+        - Když na dno krabice položíš druhou vrstvu s vlnkami křížem, dno se méně prohne. Každá vrstva vzdoruje ohybu v jiném směru.
+      door:
+        - Lehké dveře
+        - Mnoho dveří je uvnitř skoro dutých. Papírové plástve drží dvě tenké desky od sebe, a tak se dveře neprohnou.
     sketch: Nakresli vlnky mezi oběma vrstvami.
-    check: Ohnutá lepenka připomíná duhu. Nakresli její dvě hladké vrstvy a mezi ně vlnky. Která vrstva se při ohnutí natáhne?
+    check: Ohnutá lepenka připomíná duhu. Nakresli dvě hladké vrstvy a mezi ně vyšší vlnky. Ohne se taková lepenka snáz, nebo hůř?

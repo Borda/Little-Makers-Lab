@@ -14,11 +14,11 @@ labs:
   - rain-streaks
   - windbreak-gap
   - drying-wind
-  - fog-visibility
-  - temperature-inversion
+  - cold-lid-cloud
+  - ground-level-cold
   - frost-patterns
   - snow-water
   - thunder-distance
   - weather-forecast
-cover: [cup-anemometer, rain-gauge, cloud-cover, fog-visibility, damp-pinecone, rain-shadow]
-related_lab: paper-windsock
+cover: [cup-anemometer, rain-gauge, cloud-cover, cold-lid-cloud, damp-pinecone, rain-shadow]
+related_lab: paper-pinwheel

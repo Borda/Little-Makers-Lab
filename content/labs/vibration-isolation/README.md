@@ -24,18 +24,19 @@ The [Blender model](scripts/vibration_isolation.py) checks the [example dimensio
 
 ## 🔬 Checked science
 
-- Vibration travels through a solid table, so a tap on the box can be felt in the wood.[^1]
+- Sound travels through solids.[^1] The wooden table is the solid in this test. Whether the child can feel the tap is an observation to record.
 - A machine placed on vibration isolators passes less vibration into the floor.[^2] The page was read through a fetch tool only, because the site refuses plain downloads (WebFetch only). It names no sponge or foam, so a kitchen sponge is a household model of an isolator.
 - A soft pad can use up vibration because a damping force removes energy from a vibrating system.[^3] The source treats a mass on a spring, so "the sponge squashes and uses up part of it" is a simplified picture.
 - The earlier card line "a washing machine stands on rubber feet" was not found in any source and is replaced by the isolator example above. unable to verify the washing machine example.
 
 ## 📝 Changelog
 
+- **v1.1** — Cite Baylor College of Medicine for sound transmission through solids.
 - **v1.1** — Add checked-science sources and replace the washing-machine example with a sponge isolator.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Quieting vibrations* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "This shows that sound can also travel through solids." Fetched 2026-12-15.
+[^1]: Sound, Baylor College of Medicine. <https://www.bcm.edu/healthcare/specialties/ear-nose-and-throat/for-patients/how-ear-works/sound>. "Sound waves travel fastest in solids, slower in liquids and slowest in air." Fetched 2026-12-15.
 
 [^2]: Noise: engineering controls, NIOSH (US CDC). <https://www.cdc.gov/niosh/noise/prevent/engineering.html>. "This prevents vibrations from travelling through the floor and generating noise where the worker is located." Fetched 2026-12-15 (WebFetch only).
 

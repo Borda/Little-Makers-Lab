@@ -8,7 +8,7 @@ Use a clean board, have an adult cut the slices and skip the activity if cucumbe
 
 ## 💧 Evidence
 
-The [Washington State University Extension activity](https://s3.wp.wsu.edu/uploads/sites/2100/2018/07/Whats-On-Your-Plate-Exploring-Food-Science-Craig.pdf#page=132) uses salt on cut cucumber and looks for moisture. [The Open University experiment](https://www.open.edu/openlearn/mod/oucontent/view.php?id=136559&section=_unit1.6) uses saline immersion and measures water loss by mass. This card uses dry salting and a visual comparison instead. The slice thickness, salt dose and wait are practical choices for a family trial. Puddle size and detectability still need testing with real cucumber.
+The [Washington State University Extension activity](https://s3.wp.wsu.edu/uploads/sites/2100/2018/07/Whats-On-Your-Plate-Exploring-Food-Science-Craig.pdf#page=132) uses salt on cut cucumber and looks for moisture. [University of Illinois Extension](https://extension.illinois.edu/gardening/preparing-cucumbers) describes soaking cucumbers in salt water to draw out moisture. This card uses dry salting and a visual comparison instead. The slice thickness, salt dose and wait are practical choices for a family trial. Puddle size and detectability still need testing with real cucumber.
 
 ## 📐 Model
 
@@ -23,6 +23,7 @@ The [geometry](dimensions.yaml) and [Blender model](scripts/cucumber_juice.py) d
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Cucumber juice* and update the supporting notes.
 - **v1.1** — Add checked-science sources, clarify the salt and water explanation, and reword the adult timing step.
 - **v1.0** — Introduce *Cucumber juice* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

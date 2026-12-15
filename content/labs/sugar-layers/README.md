@@ -20,12 +20,15 @@ The [scene](scripts/sugar_layers.py) illustrates a distinct boundary, a broader 
 ## 📚 Sources
 
 - [University of Oxford, Magic Rainbow](https://www.chem.ox.ac.uk/sitefiles/magic-rainbow-jul23.pdf) demonstrates layering solutions with different sugar concentrations. This version uses small room-temperature batches and compares three pours onto the same base.
-- [Children’s Minnesota, Density Rainbow](https://www.childrensmn.org/educationmaterials/teens/article/12946/experiments-density-rainbow/) describes wetting the wall and pouring over a spoon to reduce mixing. This version measures both portions and records the visible line at two times.
-- [American Chemical Society, Science Safety Tips](https://www.acs.org/education/celebrating-chemistry-editions/2023-ncw/science-safety-tips.html) supports adult supervision, avoiding tasting and prompt cleanup. See the [family water guidance](../../guide/langs/en.md).
+- Oxford’s instructions on page 2 direct the pour down the side of the glass. The family trial uses a spoon held low to reduce mixing. This version measures both portions and records the visible line at two times.
+- [Carnegie Mellon University’s laboratory safety rules](https://www.cmu.edu/gelfand/k12-educational-resources/super-sleuths/laboratory-safety.html) prohibit eating and drinking and call for immediate spill cleanup. Do not taste the samples. Follow the [family water guidance](../../guide/langs/en.md) for adult supervision.
 
 ## 📝 Changelog
 
+- **v1.1** — Refresh the sources and supporting notes for *Coloured sugar layers*.
+
 - **v1.1** — Reword the sugar-layer steps and add checked density sources.
+
 - **v1.0** — Introduce *Coloured sugar layers* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Magic Rainbow, University of Oxford Department of Chemistry. <https://www.chem.ox.ac.uk/sitefiles/magic-rainbow-jul23.pdf>. "Density is a measure of a substance’s mass per unit volume." Fetched 2026-12-15.

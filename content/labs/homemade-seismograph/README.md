@@ -4,7 +4,7 @@ Pull three paper strips under the same hanging felt-tip pen while the board stay
 
 ## 🔎 Evidence and preparation
 
-- A seismograph records relative motion between an anchored support and a suspended mass with inertia. The model uses a clay collar as its mass and draws on moving paper. It illustrates the method without giving calibrated ground motion or earthquake magnitude. [US Geological Survey, Keeping Track of Earthquakes](https://www.usgs.gov/programs/earthquake-hazards/seismographs-keeping-track-earthquakes)
+- A seismograph records relative motion between an anchored support and a suspended mass with inertia. The model uses a clay collar as its mass and draws on moving paper. It illustrates the method without giving calibrated ground motion or earthquake magnitude. [IRIS, Seismograph: Horizontal](https://www.iris.edu/hq/inclass/animation/seismograph_horizontal)
 - A classroom seismograph with a cardboard frame and felt-tip pen similarly moves paper at steady speed across the direction of shaking. This version tapes the guides in an open-front box and hangs the pen directly. Have an adult cut the paper and pull it. Use a clear, stable table and stop if the frame loosens. [Idaho National Laboratory, Build Your Own Seismograph](https://inl.gov/content/uploads/2024/11/Build-Your-Own-Seismograph.pdf)
 - Check contact on a scrap of paper first. If the pen skips, lower it a little. If it drags the paper, raise it until the strip moves freely while still taking ink. The pictured box is about 20 × 14 × 17 cm. Use one tall enough to leave several centimetres of string over the chosen pen. Typical consumables cost an estimated CZK 15–50 with a reused box and an existing felt-tip pen.
 
@@ -20,6 +20,7 @@ Run `make model homemade-seismograph` to check the marker reaches the paper and 
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Homemade seismograph* and update the supporting notes.
 - **v1.2** — Rename to Home seismograph, add checked-science sources, and add a sideways slide step.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Homemade seismograph* with Czech and English instructions, printable illustrations and a 3D assembly model.

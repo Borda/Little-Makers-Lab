@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g stroke="#153449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Clear night: the beam is not seen from the side and only lights the far wall. -->
+    <g transform="translate(0 0)">
+    <rect x="30" y="30" width="440" height="300" rx="20" fill="#2E4A66"/>
+    <ellipse cx="452" cy="130" rx="10" ry="36" fill="#FFE998" stroke="none"/>
+    <rect x="50" y="112" width="62" height="36" rx="10" fill="#31C2AC"/>
+    <path d="M110 110L130 100V160L110 150Z" fill="#18887E"/>
+    <ellipse cx="130" cy="130" rx="8" ry="30" fill="#FFFAEF"/>
+    <path d="M251 270Q290 232 329 270Q290 308 251 270Z" fill="#FFFFFF"/>
+    <circle cx="290" cy="270" r="14" fill="#53CFC1"/>
+    <circle cx="290" cy="270" r="5" fill="#153449"/>
+    </g>
+    <!-- Fog: droplets scatter the beam in all directions, and one ray reaches the eye. -->
+    <g transform="translate(500 0)">
+    <rect x="30" y="30" width="440" height="300" rx="20" fill="#7D93A9"/>
+    <path d="M130 116L440 76V184L130 144Z" fill="#FFE998" stroke="none"/>
+    <ellipse cx="452" cy="130" rx="10" ry="36" fill="#FFE998" stroke="none"/>
+    <circle cx="80" cy="70" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="170" cy="58" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="262" cy="80" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="356" cy="56" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="410" cy="112" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="200" cy="128" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="380" cy="152" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="160" cy="204" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="240" cy="214" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="350" cy="236" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="430" cy="256" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="80" cy="250" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="190" cy="294" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="400" cy="302" r="6" fill="#FFFFFF" stroke="none"/>
+    <circle cx="60" cy="186" r="6" fill="#FFFFFF" stroke="none"/>
+    <path d="M300 130l-34-30m34 30 40-26m-40 26 42 22m-42-26-40 26" fill="none" stroke="#BD4816" stroke-width="4"/>
+    <path d="M300 130L293 228" fill="none" stroke="#BD4816"/>
+    <path d="M280 216L293 230L306 217" fill="none" stroke="#BD4816"/>
+    <circle cx="300" cy="130" r="9" fill="#FFFFFF" stroke="#BD4816" stroke-width="4"/>
+    <rect x="50" y="112" width="62" height="36" rx="10" fill="#31C2AC"/>
+    <path d="M110 110L130 100V160L110 150Z" fill="#18887E"/>
+    <ellipse cx="130" cy="130" rx="8" ry="30" fill="#FFFAEF"/>
+    <path d="M251 270Q290 232 329 270Q290 308 251 270Z" fill="#FFFFFF"/>
+    <circle cx="290" cy="270" r="14" fill="#53CFC1"/>
+    <circle cx="290" cy="270" r="5" fill="#153449"/>
+    </g>
+  </g>
+</svg>

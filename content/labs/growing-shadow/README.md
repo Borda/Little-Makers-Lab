@@ -12,7 +12,7 @@ The [model](scripts/growing_shadow.py) projects the vertices of a 6 cm wide flat
 
 ## 💡 Sources and precautions
 
-[Science Buddies’ shadow-size activity](https://www.sciencebuddies.org/stem-activities/change-the-size-of-a-shadow) relates light-to-object distance to projected size. This version fixes the light and paper and compares three traced widths against the first outline.
+Science Buddies’ shadow-size activity inspired the comparison. The [OpenStax ray model](https://openstax.org/books/college-physics/pages/25-1-the-ray-aspect-of-light) treats light as travelling in straight lines. This version fixes the light and paper and compares three traced widths against the first outline.
 
 Use a normal visible-light household torch. The adult braces the torch and checks where the light falls. Stop if dazzled or if the setup moves, and turn on the room lights before moving around. [Swiss Federal Office of Public Health guidance on LED torches](https://www.bag.admin.ch/en/light-lighting-and-screens).
 
@@ -25,6 +25,7 @@ Use a normal visible-light household torch. The adult braces the torch and check
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Changing the size of a shadow* and update the supporting notes.
 - **v1.2** — Add a walkthrough drawing and rewrite the measuring step and reason text.
 - **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Changing the size of a shadow* with Czech and English instructions, printable illustrations and a 3D assembly model.

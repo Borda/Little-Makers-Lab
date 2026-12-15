@@ -1,6 +1,6 @@
 # 🥣 Grain size sieves
 
-Use two kitchen sieves to split a mystery mixture into three size fractions. Count the pieces in each fraction twice, re-mixing the same sample and using the same mesh order. Use the total to notice lost pieces. The [USGS sediment laboratory methods](https://www.usgs.gov/labs/new-mexico-water-science-center-sediment-laboratory/description-analysis) describe use of known sieve apertures to measure size distributions. This model uses pebbles, beans and rice at a larger scale and counts individual grains.
+Use two kitchen sieves to split a mystery mixture into three size fractions. Count the pieces in each fraction twice, re-mixing the same sample and using the same mesh order. Use the total to notice lost pieces. The [US corn grading standards, 7 CFR § 810.402](https://www.law.cornell.edu/cfr/text/7/810.402) use two sieves to separate material that passes through the larger holes but stays on the smaller sieve. This model uses pebbles, beans and rice and counts individual grains.
 
 Work indoors over a tray. Test each component first because openings and grains vary between kitchens. Keep pieces out of mouths and away from toddlers. Collect spills straight away. [CPSC guidance on small objects](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Toys).
 
@@ -12,5 +12,6 @@ The model measured 1.0 cm gaps across the coarse screen and 0.4 cm gaps across t
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Grain size sieves* and update the supporting notes.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Grain size sieves* with Czech and English instructions, printable illustrations and a 3D assembly model.

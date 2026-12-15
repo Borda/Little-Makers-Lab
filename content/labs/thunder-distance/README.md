@@ -2,7 +2,7 @@
 
 At an indoor table, draw a timeline and move paper flash and thunder markers for three simulated events. Keep the flash at zero, change only the delay and compare the estimated distances. A, B and C show delays of 6, 9 and 3 seconds, corresponding to approximately 2, 3 and 1 kilometre in the model.
 
-- [NOAA's thunder lesson](https://www.noaa.gov/jetstream/lightning/sound-of-thunder/learning-lesson-determining-distance-to-thunderstorm) explains that light arrives first and uses about 3 seconds per kilometre as an approximation for sound travel time. The speed of sound changes with temperature. The paper activity assumes a negligible light travel time and uses whole intervals. For Czech context, see [South Moravian Fire Rescue Service guidance](https://www.krizport.cz/pdf-generator/76534/single).
+- [NOAA's thunder lesson](https://www.noaa.gov/jetstream/lightning/sound-of-thunder/learning-lesson-determining-distance-to-thunderstorm) explains that light arrives first and uses about 3 seconds per kilometre as an approximation for sound travel time. The speed of sound changes with temperature. The paper activity assumes a negligible light travel time and uses whole intervals. For Czech context, see [South Moravian Fire Rescue Service guidance](https://www.krizport.cz/rady/chytre-blondynky-radi/extremni-klimaticke-jevy).
 - Use only the tabletop model indoors. It needs no real storm, flashing lamp or loud sound. Follow official safety guidance in a real storm.
 - Estimate under CZK 5 in paper or reuse scraps. A reusable pencil and ruler are estimated at CZK 10–60 altogether.
 
@@ -19,8 +19,12 @@ The model shows the planned 3 cm tick spacing and 2 cm paper markers. It checks 
 
 ## 📝 Changelog
 
+- **v1.2** — Link to the fire service article on thunderstorms.
+
 - **v1.2** — Add checked-science sources behind the thunder distance counts.
+
 - **v1.1** — Shorten the English text to fit the printable layout.
+
 - **v1.0** — Introduce *Lightning and thunder* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Understanding Lightning: Thunder, NOAA National Weather Service. <https://www.weather.gov/safety/lightning-science-thunder>. "Thunder is created when lightning passes through the air." Fetched 2026-12-15.

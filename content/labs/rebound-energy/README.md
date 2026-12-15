@@ -2,7 +2,7 @@
 
 ## 🧪 Family trial
 
-Drop the same bouncy ball without a push beside a vertical scale fixed to a wall above a level, hard indoor floor. Keep the floor, starting height, ball and viewpoint fixed. Compare the three peak heights using the bottom of the ball each time. Slow-motion footage from the side lets the child follow all three peaks in one drop. Without a camera, take each reading on a fresh drop and have a helper watch one numbered bounce. Estimates can vary with parallax and timing, so repeat if two peaks look alike. [Science Buddies’ bounce investigation](https://www.sciencebuddies.org/science-fair-projects/project-ideas/Phys_p071/physics/bouncy-balls) explains why rebound height tracks the energy available after impact and inspired the height measurement.
+Drop the same bouncy ball without a push beside a vertical scale fixed to a wall above a level, hard indoor floor. Keep the floor, starting height, ball and viewpoint fixed. Compare the three peak heights using the bottom of the ball each time. Slow-motion footage from the side lets the child follow all three peaks in one drop. Without a camera, take each reading on a fresh drop and have a helper watch one numbered bounce. Estimates can vary with parallax and timing, so repeat if two peaks look alike. [The University of Illinois bouncing ball lab](https://courses.physics.illinois.edu/phys211/sp2010/labs/lab4/index.html) tracks energy loss over successive bounces of a basketball. Here the child compares peak heights as a measure of the energy remaining.
 
 ## 🏠 Supplies and site
 
@@ -19,6 +19,7 @@ The [scene](scripts/rebound_energy.py) checks the scale zero against the floor a
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Energy in a bounce* and update the supporting notes.
 - **v1.2** — Add checked-science sources and reword the slow-motion video step and the bounce explanation.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Energy in a bounce* with Czech and English instructions, printable illustrations and a 3D assembly model.

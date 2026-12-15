@@ -27,8 +27,9 @@ The model projects the measured circular rims and adds an upper bound on spread 
 
 Straight rays from a small source keep spreading beyond the holes. With parallel front and wall planes, similar triangles give a scale factor equal to the full source-to-wall distance divided by the source-to-mask distance. The setup adapts the ray tracing and small-source ideas in the [OpenStax explanation of geometrical optics](https://openstax.org/books/physics/pages/16-1-reflection) and [University of Colorado pinhole demonstration](https://physicslabs.colorado.edu/demos/optics/geometrical-optics/pinhole/introducing-a-pinhole/).
 
-Use a steady LED beam and keep it aimed at the wall. Adults should check that the battery cover is secure and have the child stand to one side when switching on. Follow the torch's manual. The [GP Czech torch manual](https://webfiles.gpbatteries.com/gp_design/web_assets/files/P15_CM_Czech_V1-02.pdf#page=3) gives eye precautions for LED beams.
+Use a steady LED beam and keep it aimed at the wall. Adults should check that the battery cover is secure and have the child stand to one side when switching on. Follow the torch's manual. The [Swiss Federal Office of Public Health](https://www.bag.admin.ch/en/light-lighting-and-screens) advises against looking into an LED torch beam or aiming it at anyone’s eyes.
 
 ## 📝 Changelog
 
+- **v1.0** — Replace inaccessible sources for *Constellations in a box* and update the supporting notes.
 - **v1.0** — Introduce *Constellations in a box* with Czech and English instructions, printable illustrations and a 3D assembly model.

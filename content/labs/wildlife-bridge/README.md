@@ -18,6 +18,7 @@ The Blender model measures 1 cm of overlap on each verge with the 5 × 6 cm brid
 
 ## 📝 Changelog
 
+- **v1.2** — Shorten the English explanation heading to keep the guide on two pages.
 - **v1.1** — Clarify the cutting steps and reason, and add checked-science sources on road fragmentation.
 - **v1.0** — Introduce *Wildlife crossing* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -12,7 +12,7 @@ In the [measured geometry](dimensions.yaml), the starting bag is 15 × 22 cm. Wi
 
 ## 💡 Sources
 
-- [Sea to Summit roll-top closure guide](https://support.seatosummit.com/hc/en-us/articles/19361653630996-How-should-I-correctly-close-a-dry-bag-roll-top-closure) describes how to close a commercial dry bag and explains its limits. The lab uses a household bag with clothespins and a brief splash, so it models the repeated fold rather than protection during immersion.
+- [SealLine’s dry bag FAQ](https://cascadedesigns.com/pages/faq-sealline) describes how to close a commercial dry bag and explains its limits. The lab uses a household bag with clothespins and a brief splash, so it models the repeated fold rather than protection during immersion.
 - [CPSC guidance on plastic bags](https://www.cpsc.gov/Newsroom/News-Releases/2023/CPSC-Reminds-Early-Holiday-Shoppers-to-Follow-These-Top-Safety-Tips?language=en) identifies suffocation risk from thin plastic packaging. Follow the [family water guidance](../../guide/langs/en.md) at the tray.
 
 ## 🔬 Checked science
@@ -22,6 +22,7 @@ In the [measured geometry](dimensions.yaml), the starting bag is 15 × 22 cm. Wi
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *A roll-top bag* and update the supporting notes.
 - **v1.1** — Add checked-science sources for the bag safety claim and mark the fold claim unverified.
 - **v1.0** — Introduce *A roll-top bag* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

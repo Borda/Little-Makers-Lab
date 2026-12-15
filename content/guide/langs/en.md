@@ -43,7 +43,7 @@ Make your kit at home and try it in a garden, in the woods or by a river.
 - <img src="../actions/adult.svg" width="28" alt="🧑"> **By a river, pond or pool**, an adult must stay beside you and watch you the whole time. Stay on firm, dry ground away from the edge. Keep everything out of the water and never go in to fetch anything.
 - 🔥 **Always have an adult with you near fire.** Only the adult lights, tends and puts out the fire. Watch and draw from a safe spot. If conditions are unsuitable, choose a flame-free activity.
 
-**For adults.** Check site rules, permissions, weather and current restrictions before setting out. Skip fire in windy or dry conditions or if permission is uncertain. Stop if conditions change. In Czechia, see the Fire Rescue Service advice on [fire](https://hzscr.gov.cz/liberecky-kraj/jak-bezpecne-rozdelavat-ohen-v-prirode) and [water](https://hzscr.gov.cz/moravskoslezsky-kraj/bezpecne-u-vody) and the Nature Conservation Agency’s [visitor guidance](https://zezivotahmyzu.nature.cz/web/chko-brdy/jak-se-chovat-v-prirode).
+**For adults.** Check site rules, permissions, weather and current restrictions before setting out. Skip fire in windy or dry conditions or if permission is uncertain. Stop if conditions change. In Czechia, see the South Moravian Fire Rescue Service’s [fire safety advice](https://www.krizport.cz/rady/chytre-blondynky-radi/predchazeni-pozarum) and [outdoor swimming advice](https://www.krizport.cz/rady/chytre-blondynky-radi/preziti-v-prirode). See also the Nature Conservation Agency’s [visitor guidance](https://zezivotahmyzu.nature.cz/web/chko-brdy/jak-se-chovat-v-prirode).
 
 ## 👶 Pick a challenge
 

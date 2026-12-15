@@ -19,16 +19,17 @@ Physical contrast, print legibility and child use await trials.
 ## 🔬 Checked science
 
 - Two overlapping repeating patterns make light and dark ripples called moiré patterns.[^1]
-- Where the lines of one mesh hide the gaps of the other the spot is dark, and where the gaps line up light gets through, so the ripples are light and dark regions.[^2] The card says threads overlap and more paper shows through; the source says the clear gaps show through where the threads line up.
+- Where the lines of one mesh hide the gaps of the other the spot is dark, and where the gaps line up light gets through, so the ripples are light and dark regions.[^2] The card applies this to mesh by comparing how much white paper shows through the overlapping gaps.
 - A bigger misalignment makes the ripples thinner and closer together, which is the result to predict when the mesh is turned farther.[^3]
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Ripples in mesh* and update the supporting notes.
 - **v1.1** — Add checked-science sources behind the moiré pattern explanation.
 - **v1.0** — Introduce *Ripples in mesh* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Moire Patterns, Exploratorium. <https://www.exploratorium.edu/snacks/moire-patterns>. "Moiré patterns are created whenever one semitransparent object with a repetitive pattern is placed over another." Fetched 2026-12-15.
+[^1]: Moire Patterns, University of Arizona. <https://wp.optics.arizona.edu/oscoutreach/moire-patterns/>. "Moiré patterns magnify differences between two repetitive patterns." Fetched 2026-12-15.
 
-[^2]: Moire Patterns, Exploratorium. <https://www.exploratorium.edu/snacks/moire-patterns>. "Where the black lines on the front screen align with black lines on the rear, the neighboring clear areas show through, leaving a light region." Fetched 2026-12-15.
+[^2]: Fun with Fringes!, University of Wisconsin–Madison. <https://education.mrsec.wisc.edu/fun-with-fringes/>. "The fringes occur when the lines cross over each other, making it darker in some areas and lighter in others." Fetched 2026-12-15.
 
-[^3]: Moire Patterns, Exploratorium. <https://www.exploratorium.edu/snacks/moire-patterns>. "As the misalignment increases, the lines of the moiré pattern will appear thinner and closer together." Fetched 2026-12-15.
+[^3]: Moire Patterns, University of Arizona. <https://wp.optics.arizona.edu/oscoutreach/moire-patterns/>. "As the misalignment increases, the lines of the moiré pattern will appear thinner and closer together." Fetched 2026-12-15.

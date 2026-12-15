@@ -17,7 +17,7 @@ The [assembly](scripts/series_bulbs.py) fits a 5.00 × 1.44 cm representative AA
 ## 📚 Sources
 
 - [Teach Engineering series activity](https://www.teachengineering.org/activities/cub_electricity_lesson05_activity1) removes each bulb in turn in a two-bulb circuit. The three traced diagrams make this comparison available without a kit.
-- [Institute of Physics teaching guide](https://spark.iop.org/collections/adding-elements-circuits-teaching-and-learning-issues) explains reduced brightness when a second identical bulb is added. A drawn path shows continuity even when the real lamps are too dim to see.
+- In the same activity, the bulbs grow dimmer as more bulbs are added in series. A drawn path shows continuity even when the real lamps are too dim to see.
 - [OpenStax on electric hazards](https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body) describes short circuits, heat from worn insulation and how wet skin lowers resistance. Dry surfaces, classroom-rated equipment and disconnected power during adjustments are design choices of this lab. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) supplies representative AA dimensions.
 
 ## 🔬 Checked science
@@ -30,6 +30,7 @@ The [assembly](scripts/series_bulbs.py) fits a 5.00 × 1.44 cm representative AA
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Two bulbs in series* and update the supporting notes.
 - **v1.1** — Add checked-science sources and reword the shared path reason and challenge wording.
 - **v1.0** — Reuse shared 3D helpers for rounded electrical contacts, insulated leads and single-axis mesh measurements.
 - **v1.0** — Introduce *Two bulbs in series* with Czech and English instructions, printable illustrations and a 3D assembly model.

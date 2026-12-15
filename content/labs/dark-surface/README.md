@@ -1,6 +1,6 @@
 # ☀️ Comparing dark and light surfaces
 
-Which paper warms the thermometer underneath more when the same sunlight reaches both? The child measures matched black and white paper squares and compares paired readings. [NASA's Energy Absorption activity](https://mynasadata.larc.nasa.gov/lesson-plans/energy-absorption-school-yard-lab-activity) compares black and white paper. The [UCAR surface-albedo activity](https://scied.ucar.edu/activity/looking-surface-albedo) describes matching underside sensor positions and avoiding measurement shadows.
+Which paper warms the thermometer underneath more when the same sunlight reaches both? The child measures matched black and white paper squares and compares paired readings. The [University of Alaska Museum of the North’s Warm Up Experiment](https://www.uaf.edu/museum/education/kids-families/hands-on-programs/virtualearlyexplorers/sun/index.php) compares black and white paper or fabric in sunlight. The [UCAR surface-albedo activity](https://scied.ucar.edu/activity/looking-surface-albedo) describes matching underside sensor positions and avoiding measurement shadows.
 
 ## 🧪 Family trial
 
@@ -25,6 +25,7 @@ The [geometry check](scripts/dark_surface.py) measured two 10 cm squares spaced 
 
 ## 📝 Changelog
 
+- **v1.2** — Cite the University of Alaska Museum of the North for comparing black and white surfaces.
 - **v1.2** — Add checked-science sources for dark and light surface absorption.
 - **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Comparing dark and light surfaces* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -44,14 +44,15 @@ The checks establish static fit. Stiffness, how far a strip droops, light transm
 
 ## 🔬 Checked science
 
-- Water soaks into a porous material such as cloth or tissue by moving into the spaces between its fibres.[^1] The page defines the movement and names cloth and paper-towel fibres, but it does not describe how long a drop takes, so the 10-second count stays a design choice.
-- Smooth plastic and foil have no such spaces, so a drop stays on top: unable to verify. The USGS page defines porous materials but says nothing about plastic or foil.
+- Water moves through gaps between the fibres of a paper towel.[^1] We test whether cloth and tissue behave similarly. The 10-second count is a design choice.
+- Whether a drop stays on top of smooth plastic and foil is a prediction to test. The paper towel demonstration does not cover these materials.
 - Light passes only through what does not stop it.[^2] This is a simplified model: a real material can pass, reflect and absorb some light at once, so the card only asks for a yes-or-no check.
 
 ## 📝 Changelog
 
+- **v1.0** — Replace inaccessible sources for *Material detective* and update the supporting notes.
 - **v1.0** — Introduce *Material detective* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Capillary Action and Water, U.S. Geological Survey Water Science School. <https://www.usgs.gov/water-science-school/science/capillary-action-and-water>. "It is defined as the movement of water within the spaces of a porous material". Fetched 2026-12-15.
+[^1]: Send Water Walking, Ontario Science Centre. <https://www.ontariosciencecentre.ca/science-at-home/diy-science-fun/send-water-walking>. "The gaps act like capillary tubes, pulling the water upwards." Fetched 2026-12-15.
 
 [^2]: Wave Behaviors, NASA Science. <https://science.nasa.gov/ems/03_behaviors/>. "When a light wave encounters an object, they are either transmitted, reflected, absorbed, refracted, polarized, diffracted, or scattered depending on the composition of the object". Fetched 2026-12-15.

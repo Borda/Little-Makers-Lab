@@ -14,7 +14,7 @@ The [model](scripts/soil_erosion.py) measured three identical 10 × 12 cm soil w
 
 ## 💡 Sources
 
-- USDA Natural Resources Conservation Service explains how leaf litter shields soil from raindrop impact and movement. [Soil health on forestland](https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-on-forestland)
+- [Iowa State University Extension and Outreach](https://crops.extension.iastate.edu/encyclopedia/how-reduce-potential-soil-erosion-early-spring) explains how crop residue protects the soil surface against raindrop impact. The lab uses leaves as a model for this cover.
 - CDC guidance informs the use of clean bagged soil and handwashing. Early Learning Victoria informs the adult's tabletop water role and emptying trays after use. [soilSHOP guide](https://stacks.cdc.gov/view/cdc/111387/cdc_111387_DS1.pdf#page=15), [Water safety policy](https://www.earlylearning.vic.gov.au/water-safety-policy)
 
 ## 🔬 Checked science
@@ -26,6 +26,7 @@ The [model](scripts/soil_erosion.py) measured three identical 10 × 12 cm soil w
 
 ## 📝 Changelog
 
+- **v2.0** — Replace inaccessible sources for *Erosion on a slope* and update the supporting notes.
 - **v2.0** — Swap the improve challenge for yarn roots on slope A and add checked sources.
 - **v1.0** — Introduce *Erosion on a slope* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

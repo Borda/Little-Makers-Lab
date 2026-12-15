@@ -6,7 +6,7 @@ Does a folded towel lining change the ticking heard outside the same closed shoe
 
 Use one reused box with its lid, a 45 × 90 cm towel and a borrowed household clock under 9 cm tall that ticks without its alarm. Plan CZK 0 with reuse. Choose a quiet indoor table. Keep the clock centred and facing the same way, the listener's ears in the same position 30 cm from the front wall, and the lid seated fully on both closed runs. First listen with the lid off so the child knows which sound is the tick. Compare the next two runs to isolate the towel. Fold the towel into a strip about 8 cm high. Tuck the strip against the walls below the rim with the clock on the bare floor and clear of the towel. Record the three observations as 0 inaudible, 1 faint or 2 clear. Pause if background noise masks the tick. An equal score is valid.
 
-This adapts Science Buddies' classroom sound insulation investigation to one lining and a quiet, constant source. Sound hitting material can be transmitted, reflected or absorbed. The towel can absorb some sound before it reaches the walls. The result also depends on the clock, the box, any air gaps and the listening position. The ratings compare how audible the clock is in these setups. They do not measure isolation or absorption coefficients. [Science Buddies, Block That Noise!](https://www.sciencebuddies.org/teacher-resources/lesson-plans/sound-insulation)
+[NIOSH guidance on noise control](https://www.cdc.gov/niosh/noise/prevent/engineering.html) explains how porous textiles absorb sound and reduce reflections from hard surfaces. This activity tests whether a folded towel makes the ticking less audible outside the box. The result also depends on the clock, the box, any air gaps and the listening position. The ratings compare how audible the clock is in these setups. They do not measure isolation or absorption coefficients.
 
 ## 📐 Model
 
@@ -20,6 +20,7 @@ This adapts Science Buddies' classroom sound insulation investigation to one lin
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Sound-muffling box* and update the supporting notes.
 - **v1.1** — Clarify the towel placement step and rewrite the muffling reason with sources.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Sound-muffling box* with Czech and English instructions, printable illustrations and a 3D assembly model.

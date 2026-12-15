@@ -4,7 +4,7 @@ A marked nut advances along the same stationary bolt. Predict and read the trave
 
 ## 📚 Sources and trial design
 
-- On a single-start screw, one revolution advances by one thread pitch. We hold the bolt still and turn the nut to make that relationship visible. [US Air Force fastener guidance, Chapter 1](https://www.robins.af.mil/Portals/59/30%20Sept_TO_34-1-10.pdf#page=132)
+- On a single-start screw, one revolution advances by one thread pitch. We hold the bolt still and turn the nut to make that relationship visible. [Screw Threads](https://engineeringstatics.org/Chapter_09-screw-friction.html)
 - Use a blunt, burr-free bolt with a matching nut. An adult seats the bolt head in clay on a stable indoor table. Keep the small parts away from younger siblings. Stop if the parts bind or the bolt moves. [CPSC small-part and choking guidance](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs)
 - Reuse the hardware, marker and ruler. The clay and paper cost an estimated CZK 0–10 from household supplies. If the matching fastener is unavailable, borrow one. Prices and household availability have not been checked.
 
@@ -20,6 +20,7 @@ A marked nut advances along the same stationary bolt. Predict and read the trave
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Travelling nut* and update the supporting notes.
 - **v1.1** — Add a bottle-cap note, an adult-measured travel step and checked-science sources.
 - **v1.0** — Introduce *Travelling nut* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

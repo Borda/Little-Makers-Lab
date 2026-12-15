@@ -8,7 +8,7 @@
 
 [Find an activity](https://borda.github.io/Little-Makers-Lab/en/labs/) by chapter, age, time, difficulty or supplies. The catalogue includes tips for families, teachers, clubs and home educators.
 
-A family workshop book for children who want to build and test their own ideas. Adults lend a hand with specific tasks. Predict what will happen, build something from everyday materials, then measure the result indoors or outside. Read the [field, water and fire guidance](content/guide/langs/en.md) before choosing a site. The [Czech outline](content/langs/outline.cs.md) and its [English translation](OUTLINE.md) contain 435 ideas across 20 chapters. Run `make list` to see the available guides. The expanded selection has 402 projects, with 20 in each of the first 19 chapters and 22 in Outdoor survival skills. The other 33 ideas remain available for future editions. The 402 activities include 222 cards with a large illustrated assembly page, 172 compact cards, one bridge card with an extra challenge and seven longer construction guides. The chapters also include 108 illustrated readings.
+A family workshop book for children who want to build and test their own ideas. Adults lend a hand with specific tasks. Predict what will happen, build something from everyday materials, then measure the result indoors or outside. Read the [field, water and fire guidance](content/guide/langs/en.md) before choosing a site. The [Czech outline](content/langs/outline.cs.md) and its [English translation](OUTLINE.md) contain 458 ideas across 20 chapters. Run `make list` to see the available guides. The expanded selection has 406 projects, with at least 20 in each of the first 19 chapters and 22 in Outdoor survival skills; four chapters hold 21. The other 52 ideas remain available for future editions. The 406 activities include 243 cards with a large illustrated assembly page, 155 compact cards, one bridge card with an extra challenge and seven longer construction guides. The chapters also include 152 illustrated readings.
 
 > [!NOTE]
 > The guides are awaiting family trials. Every picture on a book or chapter cover opens a guide in that edition.
@@ -161,6 +161,14 @@ Run `make test` for the [local tool tests](tools/_tests/) and [GitHub Actions sc
 
 Run `make lint` to run `pre-commit run --all-files` on tracked files and check any new, non-ignored sources separately. Run `.venv/bin/pre-commit install` once per checkout to enable the same rules on staged changes. The first run may download hook environments. Formatters can update files in place. Inspect the changes and rerun the checks.
 
+The pre-commit link check runs offline. To check public links too, run the following command from a clean checkout.
+
+```bash
+lychee --config lychee.toml --no-progress --cache=false --hidden . content/project.yaml mkdocs.yml .github/ISSUE_TEMPLATE/config.yml
+```
+
+Lychee starts fresh in each CI job. A successful first check completes the job immediately. After a failure it retries two minutes later, reusing only successful responses from that job for up to 15 minutes. Persistent timeouts and access denials fail the job. Verify the cited content and PDF page numbers separately.
+
 For [parallel authoring](docs/authoring.md#parallel-authoring), assign distinct lab directories. Reserve repository-wide lint and combined builds for the person integrating the finished labs.
 
 The [pinned hooks](.pre-commit-config.yaml) check YAML, XML including SVG, JSON, TOML, spelling, file hygiene, Python and Markdown. English spelling checks skip Czech content. The installer includes pre-commit. Two hooks use Python 3.11. Homebrew setup includes this interpreter. On Linux, ensure `python3.11` is on PATH for linting.
@@ -189,7 +197,7 @@ Open `build/illustrated/cs/book.pdf` or `build/illustrated/en/book.pdf`. Run onl
 
 Local build and website utilities live in [tools](tools/). Scripts used only by GitHub Actions live in [.github/scripts](.github/scripts/).
 
-The [Build book workflow](.github/workflows/build-book.yaml) runs `make lint` in a dedicated job alongside pytest on pull requests and pushes to `main`. After tests and catalogue checks pass, the workflow builds the vector books. Illustrated chapters start once every vector book has built and uploaded successfully. A lint failure remains visible in the workflow and does not block PDF builds or uploads. Download the artifacts from the workflow run within one day.
+The [Build book workflow](.github/workflows/build-book.yaml) runs pytest on pull requests and pushes to `main`. After tests and catalogue checks pass, it builds the vector books. Illustrated chapters start once every vector book has built and uploaded successfully. Download the artifacts from the workflow run within one day. The [Check health workflow](.github/workflows/check-health.yaml) runs `make lint` and a separate [Lychee](https://github.com/lycheeverse/lychee) check for local and public links on pull requests and pushes to `main`. It repeats the link check every Monday, because a page can disappear later. A failure there never blocks a PDF build or upload.
 
 | Edition     | One job per                    | Download                          | Reproduce locally                    |
 | ----------- | ------------------------------ | --------------------------------- | ------------------------------------ |
@@ -229,6 +237,12 @@ Full workflow runs assemble the website from the same run’s PDF artifacts. Onl
 Production keeps chapter PDFs on Pages so links to individual pages still work. The [publisher](.github/scripts/publish_books.py) updates one GitHub prerelease per enabled language, currently `published-cs` and `published-en`. Use `releases/download/published-<language>/little-makers-lab-<language>.pdf` under the repository URL for the illustrated edition and append `-vector` before `.pdf` for the vector edition. Replace old direct links to `downloads/<language>/illustrated.pdf` and `downloads/<language>/book.pdf` with these URLs. The release notes record the exact build commit. The tags stay at their original commits.
 
 Only the publishing job has `contents: write`. It uses the workflow token after the books are assembled, checks that the source still matches `main` and verifies uploaded PDF hashes. Keep these prereleases mutable and preserve the ownership marker in their notes. Production Pages checks chapter order against the vector books and deploys independently of illustrated book assembly and publication. Assembly checks bookmarks against the matching vector book before upload. Only self-contained previews show file sizes for whole books because production downloads can point to an earlier build. A failed build can leave the previous downloads online. Until the first successful publication, the book links have no target. A file can briefly be unavailable during replacement, and an interruption between languages can leave different revisions online. Rerun the failed jobs for the current push while its artifacts are available, or let the next full push refresh the releases.
+
+### Book download counts
+
+Each language release records **Previous PDF downloads** for retired illustrated and vector files. For a running total, add each figure to the matching current asset’s `download_count` in the [Czech release](https://api.github.com/repos/Borda/Little-Makers-Lab/releases/tags/published-cs) or [English release](https://api.github.com/repos/Borda/Little-Makers-Lab/releases/tags/published-en). Preserve the counter line when editing release notes.
+
+The publisher reads aggregate GitHub counters during replacement without adding browser tracking. These figures can include automated downloads and repeat requests. They exclude chapter downloads, page views, files deleted before counting began, abandoned uploads from interrupted releases and downloads recorded after the snapshot. Website analytics count opted-in clicks separately. Adding those clicks to the GitHub totals would double-count some downloads.
 
 ### Optional website analytics
 

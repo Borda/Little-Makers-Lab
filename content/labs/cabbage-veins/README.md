@@ -12,8 +12,8 @@ The [model](scripts/cabbage_veins.py) uses the [illustrative dimensions](dimensi
 
 ## 📚 Sources
 
-- [University of São Paulo-hosted demonstration](https://www.esalq.usp.br/lepse/imgs/conteudo_thumb/Kindergarten-xylem-water-movement-demonstation-with-napa-cabbage-and-dyed-water.pdf) uses cut napa cabbage leaves and dyed water. This version pairs blue dye with plain water and records changes at three times.
-- [Science World](https://www.scienceworld.ca/resource/capillary-action/) explains dye movement in xylem and the role of water loss from leaves. It describes observations from about 30 minutes to overnight for a flower or celery. Actual napa cabbage timing will vary.
+- [Science World’s Capillary Action activity](https://www.scienceworld.ca/resource/capillary-action/) uses red and blue food colouring to show how water moves through celery. This version uses napa cabbage, compares blue water with plain water and records changes at three times.
+- Science World explains dye movement in xylem and the role of water loss from leaves. It describes observations from about 30 minutes to overnight for a flower or celery. Actual napa cabbage timing will vary.
 - [FDA produce handling](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) covers clean work surfaces and utensils. Keep the demonstration away from food being prepared to eat.
 
 ## 🔬 Checked science
@@ -24,8 +24,12 @@ The [model](scripts/cabbage_veins.py) uses the [illustrative dimensions](dimensi
 
 ## 📝 Changelog
 
+- **v1.2** — Explain how the dyed-water activity adapts a celery demonstration for cabbage.
+
 - **v1.2** — Rewrite the prediction, steps and reason, add a tree example and cite checked-science sources.
+
 - **v1.1** — Shorten the English text to fit the printable layout.
+
 - **v1.0** — Introduce *Tracing water through Chinese cabbage* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Capillary Action, Science World. <https://www.scienceworld.ca/resource/capillary-action/>. "the dissolved food colouring moves with the water through the xylem tubes into the celery stalk and leaves" Fetched 2026-12-15.

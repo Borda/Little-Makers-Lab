@@ -23,7 +23,7 @@ The [model](scripts/cardboard_loom.py) uses the [cut lengths](dimensions.yaml) a
 Allow an estimated CZK 0–20 in consumed materials with a reused box, leftover yarn and household tape. Borrow scissors, a ruler and a pencil. No purchase or local price check is recorded.
 
 - The [Utah Museum of Fine Arts rug activity](https://umfa.utah.edu/third-saturday-online/rug-weaving/) explains the alternating warp and weft. This version uses three individual lengths and taped ends to isolate a single change without a needle or notches.
-- The [Hirshhorn Museum’s cardboard loom](https://hirshhorn.si.edu/explore/make-a-cardboard-loom/) highlights the difficulty of cutting stiff cardboard. Here an adult makes all cuts.
+- [Derby Museums](https://derbymuseums.org/event/make-a-cardboard-loom/) requires adult supervision for its cardboard loom workshop. In this activity an adult makes all cuts because stiff cardboard can be hard for a child to cut.
 
 ## 🔬 Checked science
 
@@ -34,7 +34,10 @@ Allow an estimated CZK 0–20 in consumed materials with a reused box, leftover 
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Cardboard loom* and update the supporting notes.
+
 - **v1.1** — Add checked-science sources and explain how a pattern forms in the reason.
+
 - **v1.0** — Introduce *Cardboard loom* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Rug Weaving, Utah Museum of Fine Arts. <https://umfa.utah.edu/third-saturday-online/rug-weaving/>. "The warp is the set of strings that run vertical or up and down on the loom." Fetched 2026-12-15.

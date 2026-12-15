@@ -9,27 +9,27 @@ lessons:
     cases:
       rubber-band-car:
         - Rubber band car
-        - The band under the car shortens. It pulls on the back axle, turning both wheels together.
+        - The band under the car shortens and spins the rear axle. Two turns stretch it further. Will the car go twice as far?
       cable-car:
         - Cable car
         - It takes effort to lift the cabin to the top station. Gravity powers the trip back down.
-      scooter:
-        - Scooter
-        - Your foot pushes back against the pavement. The pavement pushes you forwards and off you go.
+      sail-car:
+        - Sail car
+        - Wind is moving air. It hits the sail and pushes it. Some of the wind’s energy sets the car rolling.
     sketch: Draw where the cable car can start on its own.
   motion:
     title: Why does the car keep rolling?
-    principle: Inertia keeps the car rolling when the band goes slack. Friction and air resistance slow it down. So can the band if it winds back up the other way.
+    principle: The band no longer pulls, yet the car keeps rolling. A moving thing keeps going until something slows it. What slows the car? Friction in the axles and air resistance. The faster it goes, the further it rolls before it stops. This keeping going is called inertia.
     cases:
       teddy-seat-belt:
         - Teddy in a cart
         - The cart stops against a cushion. Teddy keeps going unless a belt stops him along with the cart.
-      tram:
-        - Leaving a tram stop
-        - As the tram sets off, the seat presses against your back. That push gets you moving with the tram.
-      brakes:
+      balance-bike-stop:
+        - Stopping a balance bike
+        - Your shoes rub on the ground and take the bike’s speed away. The faster you go, the further you roll before you stop.
+      felt-brake:
         - Bike brakes
-        - The brake pads squeeze the wheel rim. Friction slows it down and warms the pads a little.
+        - The pads rub on the rim like felt on the toy car’s wheel. Friction slows the wheel and warms the rim a little.
     sketch: Draw where a ball goes when the car brakes.
   drive:
     title: How do pedals turn the back wheel?
@@ -37,14 +37,28 @@ lessons:
     cases:
       gears:
         - Going uphill
-        - A bigger rear sprocket makes it easier to pedal. You travel less far each time the pedals go round.
+        - The chain moves both sprockets by the same number of teeth. A bigger rear sprocket turns less per pedal turn. Uphill is easier, but you go less far.
       freewheel:
         - Downhill
-        - On a bike with a freewheel, you can rest your feet on the pedals. The back wheel keeps turning and may click.
+        - When you pedal, the chain pulls the rear wheel. Downhill you stop pedalling and the wheel spins freely on, faster than the pedals.
       wheel-size:
         - Two bicycles
         - In one turn without slipping, a wheel travels its circumference. How much further does a big wheel roll?
     sketch: Draw the chain’s path from the pedals.
+  paddle:
+    title: How does a boat push off the water?
+    principle: A paddle digs into the water and pushes it backwards. The water pushes the paddle forwards just as hard, so the boat moves forwards.
+    cases:
+      paddle-boat:
+        - Paddle boat
+        - The lower paddle of the wheel pushes water towards the stern. In return, the water pushes the boat towards the bow. Which way does the top paddle move?
+      scooter:
+        - Scooter
+        - Your foot pushes the pavement backwards. The pavement pushes you forwards and the scooter sets off.
+      flippers:
+        - Flippers
+        - Flippers push more water backwards than bare feet when you swim. So the water pushes you forwards harder.
+    sketch: Draw which way the wheel turns on a boat going backwards.
   direction:
     title: What takes you round a bend?
     principle: The road bends round a tree. Where would the car go without steering? The road pushes sideways on the tyres, towards the inside of the bend.
@@ -59,16 +73,30 @@ lessons:
         - Boat with a rudder
         - A tilted rudder turns the flow of water one way. The water pushes the stern of the boat the other way.
     sketch: Draw where the car would go without steering.
+  reversing:
+    title: Why does a trailer swing when you reverse?
+    principle: A trailer hangs on a drawbar that can turn at a joint on the car. When the car drives forwards, the drawbar pulls the trailer, so it lines up behind the car. When the car reverses, the drawbar pushes the trailer. A small angle then grows bigger.
+    cases:
+      trailer-reversing:
+        - Reversing with a trailer
+        - The reversing car pushes on the drawbar. Move the dot on the trailer 1 cm off the line. How far from the line will it be after reversing?
+      bending-train:
+        - Train round a bend
+        - A string loop joins the wagons, so they can turn like a trailer on its drawbar. On a bend their corners come closer. A longer loop gives them room so they do not touch.
+      truck:
+        - Lorry with a trailer
+        - The driver reverses slowly and keeps correcting the steering wheel. A small angle is straightened before the trailer jackknifes.
+    sketch: Draw how the trailer lines up when the car drives forwards again.
   grip:
     title: Why does a wheel spin on the spot?
     principle: On a firm path, friction gives the back wheel a grip on the ground. In mud, the tyre can push the mud backwards while you barely move.
     cases:
       rubber-tyres:
-        - Knobbly tyres
-        - Tall blocks of rubber dig into soft soil. This gives them something to push against as you pedal.
+        - Rubber tyres
+        - Rubber clings to the board and grips it. The wheel rolls instead of sliding.
       shoes:
         - Trainers in the gym
-        - Dust sticks to the soles. The tiny grains slide across the floor, so your shoes have less grip.
+        - Dust sticks to the soles, so your shoes no longer rub the floor with clean rubber. They grip less.
       grit:
         - Sand on ice
         - Grains of sand stick up above the smooth ice. Your soles catch on them and slip less.
@@ -89,11 +117,11 @@ lessons:
     sketch: Draw the trip out and the empty bus returning.
   wheel-contact:
     title: When does a wheel lift off the ground?
-    principle: A cart rests on four wheels on a flat board. Tilt the board slowly. Imagine a weighted string hanging from the centre of mass. When it points beyond the downhill wheels, the cart tips.
+    principle: A cart rests on four wheels on a flat board. Tilt the board slowly. Imagine a weighted string hanging from the orange dot. The dot marks the cart's centre of mass. When it points beyond the downhill wheels, the cart tips.
     cases:
       rail-wheels:
         - Train wheels
-        - A train wheel is slightly larger in diameter near its inner edge. If the axle shifts sideways, one wheel may travel farther per turn.
+        - Train wheels are wider on the inside of the track. If the wheelset shifts left, the left wheel travels further per turn. So the wheelset steers back to the middle.
       rocking-axle:
         - Rock on a track
         - A pivoting axle can tilt to follow the track. That helps both wheels stay on uneven ground.

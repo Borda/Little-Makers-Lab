@@ -16,17 +16,18 @@ The [local model](scripts/towel_absorption.py) measured a 5.00 cm cup opening an
 ## 🔬 Checked science
 
 - Capillary action is the key mechanism that governs how much a paper towel absorbs.[^1]
-- Capillary action happens when a liquid sticks to the walls more strongly than it sticks to itself, so narrow gaps between fibres can pull water in.[^2] This quote was read through WebFetch only, because the page blocks curl.
+- Capillary action happens when a liquid sticks to the walls more strongly than it sticks to itself, so narrow gaps between fibres can pull water in.[^2]
 - A towel with more pore space absorbs more through its thickness.[^3] The study tested paper towels; cotton and microfibre cloths follow the card's own comparison.
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Towel absorbency* and update the supporting notes.
 - **v1.2** — Add capillary-action sources, drop the 4-H citation and have an adult cut the squares.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Towel absorbency* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Dimensional Analysis of Absorbency in Paper Towels, BioResources, North Carolina State University. <https://bioresources.cnr.ncsu.edu/resources/dimensional-analysis-of-absorbency-in-paper-towels-a-study-of-three-and-two-dimensional-mechanisms/>. "Capillary action, or capillarity, is considered the key mechanism and basic theory that governs the absorbency of paper towels" Fetched 2026-12-15.
 
-[^2]: Capillary Action and Water, U.S. Geological Survey. <https://www.usgs.gov/water-science-school/science/capillary-action-and-water>. "Capillary action occurs when the adhesion to the walls is stronger than the cohesive forces between the liquid molecules." Fetched 2026-12-15. (WebFetch only)
+[^2]: Capillary Action, Chemistry LibreTexts. <https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/States_of_Matter/Properties_of_Liquids/Capillary_Action>. "Capillary action only occurs when the adhesive forces are stronger than the cohesive forces" Fetched 2026-12-15.
 
 [^3]: Dimensional Analysis of Absorbency in Paper Towels, BioResources, North Carolina State University. <https://bioresources.cnr.ncsu.edu/resources/dimensional-analysis-of-absorbency-in-paper-towels-a-study-of-three-and-two-dimensional-mechanisms/>. "three-dimensional absorbency is highly correlated with porosity" Fetched 2026-12-15.

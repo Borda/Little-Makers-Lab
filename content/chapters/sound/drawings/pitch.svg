@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" rx="28" fill="#FFF4DC"/>
+  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <g id="mosquito">
+      <ellipse cx="96" cy="52" rx="44" ry="13" transform="rotate(-25 96 52)" fill="#DDEFF7" fill-opacity="0.75" stroke-width="3"/>
+      <ellipse cx="102" cy="58" rx="44" ry="13" transform="rotate(-5 102 58)" fill="#DDEFF7" fill-opacity="0.75" stroke-width="3"/>
+      <ellipse cx="104" cy="70" rx="44" ry="13" transform="rotate(15 104 70)" fill="#DDEFF7" fill-opacity="0.75" stroke-width="3"/>
+      <path d="M78 104l-22 36M94 106l-8 42M112 104l14 40" fill="none" stroke-width="3"/>
+      <ellipse cx="108" cy="95" rx="48" ry="10" fill="#8C6A54"/>
+      <circle cx="54" cy="95" r="12" fill="#5B4537"/>
+      <path d="M43 99L14 110" fill="none" stroke-width="3"/>
+      <path d="M70 34q30 -18 60 0M64 20q36 -22 72 0" fill="none" stroke="#BC3B25" stroke-width="4"/>
+    </g>
+    <g id="bumblebee">
+      <ellipse cx="112" cy="212" rx="42" ry="18" transform="rotate(-20 112 212)" fill="#DDEFF7" fill-opacity="0.75" stroke-width="3"/>
+      <path d="M76 300l-10 24M104 304v24M130 300l10 24" fill="none" stroke-width="4"/>
+      <ellipse cx="112" cy="266" rx="54" ry="40" fill="#F7C548"/>
+      <path d="M92 230q-12 36 0 72M122 228q-12 38 0 76" fill="none" stroke="#153449" stroke-width="14"/>
+      <circle cx="54" cy="262" r="22" fill="#153449"/>
+      <path d="M86 186q26 -14 52 0" fill="none" stroke="#1C62A4" stroke-width="4"/>
+    </g>
+    <path d="M200 95q12.08 -60 24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0t24.17 0" fill="none" stroke="#BC3B25" stroke-width="6"/>
+    <path d="M200 265q48.33 -80 96.67 0t96.67 0t96.67 0t96.67 0t96.67 0t96.67 0" fill="none" stroke="#1C62A4" stroke-width="6"/>
+    <path d="M200 160v40M780 160v40M200 180H780" fill="none" stroke-width="4"/>
+    <path d="M840 60H960M840 77H960M840 94H960M840 111H960M840 128H960" fill="none" stroke-width="3"/>
+    <ellipse cx="895" cy="60" rx="14" ry="10" transform="rotate(-20 895 60)" fill="#BC3B25"/>
+    <path d="M908 56V8" fill="none" stroke-width="4"/>
+    <path d="M840 232H960M840 249H960M840 266H960M840 283H960M840 300H960" fill="none" stroke-width="3"/>
+    <ellipse cx="895" cy="300" rx="14" ry="10" transform="rotate(-20 895 300)" fill="#1C62A4"/>
+    <path d="M908 296V248" fill="none" stroke-width="4"/>
+  </g>
+</svg>

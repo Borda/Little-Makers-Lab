@@ -4,7 +4,7 @@ invitation: A drop travels from a cloud to a river and on to a tap. What could l
 lessons:
   pressure:
     title: Why do the water levels match?
-    principle: A clear tube joins the barrel at the bottom. The side with a higher water level pushes harder at the bottom. Water flows across until the levels match.
+    principle: You cannot see into the barrel, but a clear tube joins it at the bottom. A taller column of water pushes harder at the bottom, so water flows into the tube until the levels match. The level in the tube therefore shows how much water is left in the barrel.
     cases:
       watering-can:
         - Watering can
@@ -12,7 +12,7 @@ lessons:
       connected-vessels:
         - Two rain barrels
         - A pipe joins the barrels at the bottom. Take water out of just one barrel and the level falls in both.
-      water-lock:
+      lock:
         - Canal lock
         - Water flows into the lock from the higher stretch of river. Once the levels match, the top gates can open.
     sketch: Draw both levels after watering the garden.
@@ -23,9 +23,9 @@ lessons:
       foil-boat:
         - Foil boat
         - Tall sides keep water out. Even a boat made of thin foil can then push a lot of water aside.
-      floating-gauge:
-        - Rain barrel
-        - A lid floats on rainwater. When it rains, the water level rises and lifts the lid. How could you tell how much water arrived?
+      overflow-cup:
+        - The water level in the bath
+        - Climb into the bath and the water level rises. Your body pushes water aside and the water pushes you up, so you feel lighter in the water.
       ice:
         - Ice in lemonade
         - An ice cube weighs less than the same volume of lemonade. Only part of the cube needs to go under.
@@ -46,30 +46,56 @@ lessons:
     sketch: Draw the water in the bucket as you set off.
   adhesion:
     title: Why does water cling to a string?
-    principle: After rain, drops hang under the washing line. Water clings to the surface of the line, and its particles stick together too. This lets water cling to a sloping wet string as it runs down.
+    principle: After rain, drops hang under the washing line. Water clings to the line and its particles stick to each other, so the drop does not fall. In the fibres of paper, clinging water pulls more water through the narrow gaps, even uphill.
     cases:
       wet-string:
         - Water on a string
-        - Watch what happens as water is poured onto a sloping wet string. Where do drops break away?
-      window:
-        - Rain on a window
-        - Drops cling to the glass. When a bigger drop runs down, it leaves a wet trail.
-      spoon:
-        - A spoon by the sink
-        - Lift a rinsed spoon and a few drops still cling to its underside.
+        - Water clings to the string and to the water on it, so it slides down the slope. Where do drops break away?
+      water-climb:
+        - A sugar cube in tea
+        - Dip a corner of the cube in tea. Water clings to the grains and pulls the tea up through the narrow gaps.
+      floating-clip:
+        - A paper clip on the surface
+        - Water particles at the surface hold together like a thin skin. A paper clip laid flat only dents it.
     sketch: Draw where you think the water will go when you remove the string.
+  uphill:
+    title: How does water get uphill?
+    principle: A river always flows downhill because the Earth pulls water down. Something can pull, push or carry water up. Thin fibres and tubes that it clings to can pull it, and so can water falling down somewhere else. Pressure, such as a syringe plunger, can push it. A machine that you turn can carry it.
+    cases:
+      archimedes-screw:
+        - A screw at a sewage works
+        - A big screw lifts water at a sewage works. Water in each winding runs to the lowest point. As the screw turns, the windings climb and carry the water up.
+      siphon-flow:
+        - A toilet flush
+        - Water runs down the drain pipe and starts a siphon. The falling water pulls more water after it out of the bowl, until air gets into the pipe.
+      trees:
+        - Water in a tree
+        - Water rises from the roots through thin tubes all the way to the leaves. The leaves let it evaporate and so pull more water up after it.
+  hydraulics:
+    title: Why does the other plunger move?
+    principle: You press a syringe full of water and a plunger slides out at the other end of the tube. Water can hardly be squeezed, so the water you push must go somewhere else. It flows through the tube and pushes out the second plunger. Air can be squeezed. A bubble would squash first, so the syringes are filled without bubbles.
+    cases:
+      hydraulic-lift:
+        - A garage jack
+        - A jack pushes oil into a cylinder. The oil cannot be squeezed, so the piston lifts the car.
+      hydraulic-hand:
+        - A digger
+        - A pump pushes oil into a cylinder. The oil cannot be squeezed, so it pushes out a piston, and the piston lifts the digger’s arm.
+      dropper-submarine:
+        - A submarine in a bottle
+        - Squeeze the bottle. The water does not squeeze, but the bubble in the dropper does. Water flows into the dropper, so it gets heavier and sinks.
   water-pressure:
     title: Why do the last drops take so long?
-    principle: The tank on a garden shower is emptying. The column of water above the outlet gets shorter, so the pressure there falls. What happens to the stream when you refill the tank?
+    principle: The tank on a garden shower is emptying. The column of water above the outlet gets shorter. It pushes more weakly at the opening, so the water flows out more slowly. What happens to the stream when you refill the tank?
     cases:
       water-clock:
         - Rain barrel
         - Water runs faster from the bottom tap when the barrel is full than when it is nearly empty.
-      water-vortex:
-        - Stirring tea
-        - As you stir, the surface rises at the sides. Pressure at the bottom is then higher near the edge than in the middle.
-      hydraulic-lift:
-        - Barber chair
-        - A pedal can increase the pressure in a liquid. The liquid pushes a piston and the seat rises.
+      bottle-jets:
+        - Bottle with three holes
+        - Water squirts fastest from the bottom hole. The tallest column of water stands above it, so it pushes hardest there.
+      pool:
+        - Diving in a pool
+        - The deeper you dive, the harder the water presses on your ears. There is more water above you.
     sketch: How far will water reach from each tank? Draw the streams.
     check: Open both taps equally. Draw the streams and mark the one that lands farther away. What makes the difference?

@@ -15,7 +15,7 @@ Allow about 20 minutes for ages 7–12 with an adult. Estimated extra cost is CZ
 
 ## 🌱 Evidence
 
-[South African National Biodiversity Institute](https://pza.sanbi.org/lamiaceae) describes opposite pairs at right angles on successive levels in the mint family. [NC State Extension on spearmint](https://plants.ces.ncsu.edu/plants/mentha-spicata/common-name/mint/) and [sweet basil](https://plants.ces.ncsu.edu/plants/ocimum-basilicum/) supports the choice of herbs. The card turns the botanical description into a quarter turn and a drawing task. Following [Poison Control guidance on plants](https://www.poison.org/articles/plant), an adult identifies the herbs and the activity excludes tasting.
+[New South Wales Flora Online](https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=fm&name=Lamiaceae&page=nswfl) describes leaves in the mint family as opposite and mostly decussate. Its [glossary](https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?glossary=yes&ill=Fig.+2+D&page=nswfl&term=decussate) explains that successive pairs then sit at right angles to one another. The NC State Extension profiles of [spearmint](https://plants.ces.ncsu.edu/plants/mentha-spicata/common-name/mint/) and [sweet basil](https://plants.ces.ncsu.edu/plants/ocimum-basilicum/) support the choice of herbs. The card turns the botanical description into a quarter turn and a drawing task. Following [Poison Control guidance on plants](https://www.poison.org/articles/plant), an adult identifies the herbs and the activity excludes tasting.
 
 ## 📐 Geometry
 
@@ -25,4 +25,5 @@ Running `make model leaf-arrangement` checked all twelve leaf attachments and th
 
 ## 📝 Changelog
 
+- **v1.0** — Replace inaccessible sources for *Leaves on a stem* and update the supporting notes.
 - **v1.0** — Introduce *Leaves on a stem* with Czech and English instructions, printable illustrations and a 3D assembly model.

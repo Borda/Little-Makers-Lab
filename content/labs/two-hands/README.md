@@ -5,7 +5,7 @@ Draw circles with the same hand for 10 seconds in each of three trials. Rest the
 ## 📚 Sources and trial choices
 
 - [Franz, Zelaznik and McCabe, 1991](https://pubmed.ncbi.nlm.nih.gov/1759589/) found that trying different shapes simultaneously could change both trajectories. Their task used circles and lines.
-- [Franz, 2003](https://www.otago.ac.nz/__data/assets/pdf_file/0027/332829/bimanual-action-representation-a-window-to-human-evolution-in-taking-action-cognitive-neuroscience-perspectives-on-the-problem-of-intentional-acts-840934.pdf) discusses square and circle interference in section 9.3.2. The home activity uses three short paper trials and the child's own qualitative comparison. Fixed order allows practice to influence the result. The hand-swap challenge is a new comparison with the same three trials.
+- [Diedrichsen and colleagues, 2001, p. 493](https://www.diedrichsenlab.org/pubs/PsychSci_2001.pdf) describe the difficulty of drawing a circle with one hand and a rectangle with the other. The home activity uses a square, three short paper trials and the child's own qualitative comparison. Fixed order allows practice to influence the result. The hand-swap challenge is a new comparison with the same three trials.
 - Use ordinary colouring pencils at a seated indoor table. The adult times the trial. Pause if the child feels uncomfortable. The drawings are observations of that attempt and give no diagnostic result.
 - Estimated materials CZK 1 for an A4 sheet, or reuse the blank side of paper. Reuse matching pencils and a household timer or clock. No purchase checked.
 
@@ -21,6 +21,7 @@ Draw circles with the same hand for 10 seconds in each of three trials. Rest the
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Two hands at once* and update the supporting notes.
 - **v1.1** — Add checked-science sources on bimanual movement and reword the prediction, steps and challenges.
 - **v1.0** — Introduce *Two hands at once* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

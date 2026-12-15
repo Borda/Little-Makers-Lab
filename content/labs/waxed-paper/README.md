@@ -18,7 +18,7 @@ The 15-minute duration and ages 5–12 with assistance are estimates. Allow abou
 
 ## 📚 Sources
 
-- [American Chemical Society, Waterproof Wonders](https://www.acs.org/education/activities/waterproof-wonders.html) demonstrates applying wax crayon to paper to resist wetting. The card replaces the roof and rain test with equally timed drops on one flat sheet.
+- [Harn Museum of Art, Watercolor Resist Painting](https://harn.ufl.edu/resources/watercolor-resist-painting/) shows how wax crayon marks repel the water in watercolour paint. The card compares plain water drops on coated and uncoated halves of the same sheet after 30 seconds.
 - [Sesame Workshop, Science Experiments Using Water](https://sesameworkshop.org/resources/science-experiments-using-water/) describes adult help and the contrast between a bead on waxed paper and water soaking into absorbent paper.
 - [US Consumer Product Safety Commission, Art Materials](https://www.cpsc.gov/FAQ/art-materials) covers children's crayons and safety labelling. Follow the [family water guidance](../../guide/langs/en.md) during the trial.
 
@@ -26,11 +26,12 @@ The 15-minute duration and ages 5–12 with assistance are estimates. Allow abou
 
 - A drop on waxed paper stays a drop because the wax repels the water and the water sticks to itself.[^1] The source uses wax paper, not a wax crayon layer, so gaps in the crayon can still let water through.
 - Absorbent paper soaks the drop in.[^2]
-- A drop pulls into a rounded shape because of the cohesive forces of the water surface.[^3] This quote was read through WebFetch only, because the page blocks curl.
+- A drop pulls into a rounded shape because of the cohesive forces of the water surface.[^3]
 - Drops can seep through gaps in the wax: unable to verify, no allowed source found.
 
 ## 📝 Changelog
 
+- **v1.1** — Refresh the sources and supporting notes for *Waxed paper*.
 - **v1.1** — Add checked-science sources on drop shape and seepage through wax gaps.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Waxed paper* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -39,4 +40,4 @@ The 15-minute duration and ages 5–12 with assistance are estimates. Allow abou
 
 [^2]: Science Experiments Using Water, Sesame Workshop. <https://sesameworkshop.org/resources/science-experiments-using-water/>. "The paper towel attracts the water and it soaks in." Fetched 2026-12-15.
 
-[^3]: Surface Tension and Water, U.S. Geological Survey. <https://www.usgs.gov/water-science-school/science/surface-tension-and-water>. "droplets of water tend to be pulled into a spherical shape by the cohesive forces of the surface layer." Fetched 2026-12-15. (WebFetch only)
+[^3]: 11.8 Cohesion and Adhesion in Liquids: Surface Tension and Capillary Action, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action>. "Cohesive forces between molecules cause the surface of a liquid to contract to the smallest possible surface area." Fetched 2026-12-15.

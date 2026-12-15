@@ -35,12 +35,13 @@ The film gathers are illustrative. Adhesion, tension, motion, print quality and 
 
 ## 📝 Changelog
 
+- **v1.1** — Cite the Yale lesson on vibrating drumheads.
 - **v1.1** — Add checked-science sources and move tapping to the film, and reword the reason on vibration.
 - **v1.0** — Introduce *Drum with rice on top* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Carrousel Courier Jr., Seeing Sound & Vibrations (p. 4), Herschell Carrousel Factory Museum. <https://www.carrouselmuseum.org/uploads/6/0/3/8/6038428/carrousel_courier_jr._ii.pdf>. "Vibrations can cause sound, just like sound can cause vibrations as you have just proven with your sprinkles or rice." Fetched 2026-12-15.
 
-[^2]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "Sound can be produced by vibrating strings membranes, air columns, and many other vibrating objects." Fetched 2026-12-15.
+[^2]: The Science of Sound and Musical Instruments, Yale-New Haven Teachers Institute. <https://teachersinstitute.yale.edu/curriculum/units/2000/5/00.05.05/6>. "The strings on the guitar, or the air column in the clarinet, and the head of the drum are examples of vibrating systems." Fetched 2026-12-15.
 
 [^3]: University Physics Volume 1, section 16.6 Standing Waves and Resonance, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance>. "A node occurs at each end of the string." Fetched 2026-12-15.
 

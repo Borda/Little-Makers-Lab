@@ -17,7 +17,7 @@ The [model](scripts/toy_parachute.py) checks two bare balls 5 cm high at the sam
 
 ## 💡 Sources
 
-- [Science Buddies, Make a Parachute](https://www.sciencebuddies.org/stem-activities/parachutes) explains drag and a square canopy with four suspension lines. This version uses paper balls and taped corners, with an adult holding the canopy open for a low drop.
+- [City College of New York](https://ditc.ccny.cuny.edu/designTasks/parachute/howParaWork/howParWork3.html) explains how a falling canopy produces drag.[^1] This version uses a square canopy, four suspension lines, paper balls and taped corners, with an adult holding the canopy open for a low drop.
 - [CPSC toy safety guidance](https://www.cpsc.gov/Safety-Education/Safety-Education-Materials) covers cord entanglement and keeping strings away from young children. [NHS home safety advice](https://www.nhs.uk/conditions/baby/first-aid-and-safety/safety/baby-and-toddler-safety/) informs the choice to avoid climbing on furniture.
 
 ## 🔬 Checked science
@@ -29,10 +29,11 @@ The [model](scripts/toy_parachute.py) checks two bare balls 5 cm high at the sam
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Toy parachute* and update the supporting notes.
 - **v1.1** — Add a checked-science section with sources on drag, falling speed and safety.
 - **v1.0** — Introduce *Toy parachute* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Parachute Plummet: Physics and Aerodynamics Science Activity, Exploratorium. <https://www.exploratorium.edu/snacks/parachute-plummet>. "air is made of matter and will push back against an object moving through it." Fetched 2026-12-15.
+[^1]: Two Main Types of Parachutes and Their Parts, City College of New York. <https://ditc.ccny.cuny.edu/designTasks/parachute/howParaWork/howParWork3.html>. "a vertical drag force that opposes the direction of travel." Fetched 2026-12-15.
 
 [^2]: Velocity During Recovery, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rktvrecv.html>. "The terminal velocity depends on the weight, the drag coefficient, the air density and the reference area." Fetched 2026-12-15.
 

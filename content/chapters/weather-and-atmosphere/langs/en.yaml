@@ -1,23 +1,36 @@
 title: Weather and atmosphere
 question: Why is it raining beyond the hill but sunny here?
-invitation: You run out in your boots. The road is dry, yet water drips from the bus. Where has it been?
+invitation: You walk to school along a dry road. Yet water drips from the bus that has just pulled in. Where has it been?
 lessons:
   condensation:
     title: Who watered the grass last night?
-    principle: It never rained, yet your shoes are wet this morning. The grass got so cold overnight that water vapour in the air turned into tiny drops of dew on it.
+    principle: It never rained, yet your shoes are wet this morning. On a clear night the grass gives off heat to the sky and gets colder than the air. Vapour from the air turns into dew on the cold blades.
     cases:
       garden-dew:
-        - Glass of iced water
-        - The cold glass cools the air around it. Water vapour then forms droplets on the outside of the glass.
-      mirror:
-        - Misty mirror
-        - After a shower, the bathroom air is damp. Tiny droplets form on the cool mirror and scatter light.
+        - Table on the lawn
+        - The tabletop hides a patch of night sky from the grass. Where will you find more dew in the morning, on the open grass or under the table?
+      frost-patterns:
+        - White car window
+        - After a freezing night the car window is white. The glass is below 0 °C, so vapour freezes straight into frost on it.
       cloud-tracing:
         - Cloud by the window
-        - Clouds hold tiny water droplets or ice crystals. How will a cloud’s shape and position change in a few minutes?
+        - High above the ground the air cools and its vapour turns into cloud droplets. How will the cloud's shape change in a few minutes?
+  cold-valley:
+    title: Why is the valley frosty, the hill warmer?
+    principle: On a clear, calm night the grass gives off heat to the sky and cools the air above it too. Cold air is heavier, so it stays near the ground and gathers in the valley. There is more of it there, so frost comes sooner than on the hill. Wind stirs the air and the difference disappears.
+    cases:
+      ground-level-cold:
+        - Thermometers on a pole
+        - One thermometer hangs by the grass and the other at 150 cm. Which will show fewer °C on a calm morning? After you measure, explain why cold air stays low.
+      grass:
+        - White grass
+        - A thermometer 2 m up shows above 0 °C, yet the grass is white. The blades are colder than the air, so vapour freezes into frost on them.
+      vineyard:
+        - Vineyard on a slope
+        - Cold air gathers in the lowest parts of a valley. Where in the valley would you plant a vineyard so spring frost harms it less?
   swelling:
     title: Why does a wet pine cone close?
-    principle: After the rain you find a closed cone under a pine tree. When a scale soaks up water, one side swells more than the other. The scale bends towards the centre of the cone. It opens again as it dries.
+    principle: After the rain you find a closed cone under a pine tree. When a scale soaks up water, it changes shape. The scale bends towards the centre of the cone. It opens again as it dries.
     cases:
       damp-pinecone:
         - Cone under a pine
@@ -30,24 +43,24 @@ lessons:
         - After rainy days a wooden gate can stick. Damp wood swells and leaves less space in the frame.
   mountain-rain:
     title: Where did the rain go?
-    principle: Wind pushes moist air up a slope. The air cools as it rises and clouds can form. If some water falls as rain here, the land beyond the ridge may be drier.
+    principle: Wind pushes moist air up a slope. Higher up, less air presses on it, so it spreads out and cools. Vapour turns into drops and rain falls on the slope. Beyond the ridge the air sinks and warms. Little water is left in it, so less rain falls there.
     cases:
       rain-shadow:
-        - Two gardens
-        - Gardeners on one side of the hills need their watering cans more often. What would you measure in both gardens all summer?
+        - Dry behind the hills
+        - It rains less behind the hills than in front of them. Moist air leaves its water on the windward side of the hills.
       wind-vane:
-        - Flag on a tower
-        - The free end of the flag shows where the wind is going. The point of a weather vane usually faces into the wind.
+        - Vane on a cottage
+        - A vane on the roof shows where the wind comes from. So on which side of the mountains will more rain fall?
       rain-gauge:
-        - Water barrel
-        - A large roof feeds more water into a barrel than a little one. A rain gauge tells you how deep a layer of rain fell.
+        - Two gardens
+        - Gardeners on one side of the hills water more often. How many millimetres will a rain gauge show in each garden over the summer?
   gusts:
     title: Why is it calmer behind a fence?
-    principle: Wind flips the pages at the gate, but you can read by the hedge. Branches split the airflow. Some air passes through the gaps and some travels around and over the bush.
+    principle: Wind flips the pages at the gate, but by the hedge you can read in peace. Branches and leaves slow the air down. The denser the hedge, the more the wind drops just behind it. Farther away the wind picks up again.
     cases:
       windbreak-gap:
-        - Playground hedge
-        - Look at the ribbons. Which ones lift the most? Air usually moves more slowly in the shelter of a hedge.
+        - Flags behind the hedge
+        - Look at the flags in the picture. Where do they fly and where do they hang? Far behind the hedge the wind picks up again.
       cup-anemometer:
         - School roof
         - Spinning cups can reveal even a brief gust. How could you compare two breaks of the same length?
@@ -56,27 +69,53 @@ lessons:
         - Water vapour builds up around a wet shirt. A breeze carries it away and brings fresh air to the fabric.
   cloud-window:
     title: Does every cloud bring rain?
-    principle: A cloud shades the whole playground, yet no rain falls. Tiny drops need to grow large enough to make it all the way to the ground without evaporating.
+    principle: A cloud shades the playground, yet not a drop falls. Tiny droplets are so small that they stay in the cloud. Rain starts only when many small droplets merge into a big one. A small drop evaporates in dry air on the way down.
     cases:
       cloud-cover:
         - Blue windows
-        - Split a picture of the sky into equal squares. Is there more blue or more white altogether?
-      fog-visibility:
-        - Vanishing bus stop
-        - Fog is a cloud near the ground. Its droplets scatter light. The distant stop fades into the background before the nearby bench does.
+        - Small clouds on a fine day drop nothing, because their tiny droplets are so small that they stay in the cloud. How many dots of sky in the picture do they cover?
+      cold-lid-cloud:
+        - Drops under the lid
+        - Under a cold lid, vapour from lukewarm water turns into tiny drops. They join into bigger ones, as in a cloud. Where under the lid will you find the biggest drop?
       weather-fronts:
         - Blanket of cloud
         - At a warm front, warmer air slides up over cooler air. If it cools enough as it rises, a band of cloud forms.
+  pressure:
+    title: What do the lines on a weather map show?
+    principle: Each line on the map joins places with the same air pressure. Where the pressure rises towards the centre, there is a high. Its air sinks, so the sky is often clear. Where the pressure falls towards the centre, there is a low. Its air rises and cools, and vapour turns into cloud.
+    cases:
+      pressure-map:
+        - Paper pointer
+        - Move the tip from the outer line to the centre and read the numbers in hPa. How can you tell which map will have clear skies?
+      barometer:
+        - Barometer on the wall
+        - The barometer needle has been falling for hours. A low may be coming, and with it clouds. What will you take outside?
+      map:
+        - Map in the forecast
+        - A low is moving towards Czechia. Its air rises and cools. What weather do you expect at the weekend?
   timeline:
     title: How can you check a forecast?
-    principle: The morning forecast said rain. You stayed dry at the park, but it rained in the evening. Check the place and time before scoring a forecast. Rain in the next town does not count for yours.
+    principle: The morning forecast said rain. The park stayed dry, but it rained in the evening. A forecast estimates where the rain will move. A shower can miss the park by a little or come later. Score it only when the place and time both fit.
     cases:
       tilted-rain:
         - Moving band
-        - Two radar pictures show the same rain band a little farther along. In the next one it could split or fade away.
+        - Two radar pictures show the same rain band a little farther along. In the next one it could fade or get stronger.
       weather-forecast:
         - Football match
         - Kick-off is at three. Which helps more, a forecast for the whole day or one for the hour from three to four?
       records:
         - Class calendar
         - Draw a weather symbol at the same time each day. How will everyone agree when to count a day as rainy?
+  thunder:
+    title: Why does thunder come after the lightning?
+    principle: Lightning and thunder start at the same moment. Light reaches you almost at once, but sound travels only about 1 km in 3 seconds. So the thunder arrives later. The later you hear the thunder, the farther away that lightning was. During a storm, stay indoors.
+    cases:
+      thunder-distance:
+        - Cards on a line
+        - In the model the lightning sits on zero and the thunder a little farther along. Each 3 s step means about 1 km. Where will you put the thunder for a storm 2 km away?
+      fireworks:
+        - Fireworks over the town
+        - From a hill you see a rocket burst, and the bang comes after. Light travels to you faster than sound.
+      hammer:
+        - Hammer on a building site
+        - On a distant building site the hammer lands and the bang comes a moment later. What happens to the gap when you walk closer?

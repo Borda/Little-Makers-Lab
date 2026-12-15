@@ -3,22 +3,22 @@ question: Why is the Sun so bright when other stars look like tiny dots?
 invitation: Shadows turn and the Moon changes shape. What would you see if you watched Earth from far away?
 lessons:
   rotation:
-    title: Where does the sun go at night?
-    principle: It is getting dark in the garden. Earth turns on its axis and carries you with it. When your part of Earth turns away from the sun, night begins for you.
+    title: Where does the Sun go at night?
+    principle: It is getting dark in the garden. Earth turns on its axis and carries you with it. When your part of Earth turns away from the Sun, night begins for you.
     cases:
       day-and-night:
         - Morning at the window
-        - As Earth turns, your town moves back into the light. The sun appears above the eastern horizon.
+        - As Earth turns, your town moves back into the light. The Sun appears above the eastern horizon.
       pencil-sundial:
         - Sundial
-        - As Earth turns, light falls on the stick from a different direction. Its shadow moves from mark to mark.
+        - As Earth turns, light falls on the pencil from a different direction. Its shadow moves from mark to mark.
       picnic:
         - Picnic under a tree
-        - The sun shines from a different side in the afternoon. The tree’s shadow may move right off your picnic blanket.
+        - Earth has turned since the morning, so in the afternoon the Sun shines from a different side. The tree’s shadow may move right off your picnic blanket.
     sketch: Mark where dawn is breaking on Earth.
   phases:
     title: Why does the Moon seem to grow?
-    principle: A thin crescent yesterday, a little wider today. The sun lights half the Moon. As the Moon orbits Earth, the amount of that bright half you can see changes.
+    principle: A thin crescent yesterday, a little wider today. The Sun lights half the Moon. As the Moon orbits Earth, the amount of that bright half you can see changes.
     cases:
       eclipse-model:
         - A solar eclipse
@@ -28,21 +28,21 @@ lessons:
         - A quarter of an orbit after a new moon, you see half the Moon’s disc lit up. The other half looks dark.
       full-moon:
         - Full moon
-        - When the Moon is opposite the sun in the sky, its whole bright face points towards us. You see a round disc.
+        - When the Moon is opposite the Sun in the sky, its whole bright face points towards us. You see a round disc.
     sketch: Draw the Moon between first quarter and full.
   starlight:
     title: Why do stars differ in brightness?
-    principle: Two stars shine in the evening sky. The brighter one might give off more light or be closer to us. As light travels outwards, it spreads over a larger area.
+    principle: The Sun is a star like the ones in the night sky, only much closer to us. Light spreads out from a star in every direction. The farther it travels, the larger the area it lights, so less of it reaches your eye. That is why distant stars look like faint dots.
     cases:
-      our-star:
-        - Sunlight at the window
-        - The Sun is our nearest star. It makes its own light. The Moon reflects sunlight back to us.
       star-brightness:
-        - A torch on a walk
+        - A torch spot
         - Shine a torch on paper. Move the paper away. As the patch grows, each little square gets less light.
       beam:
         - Four squares
         - In the picture the same bundle of rays reaches four times the area at twice the distance.
+      tilted-seasons:
+        - Summer and winter
+        - In summer the midday rays arrive steeply and warm a small area. In winter the same light spreads at a slant over a larger area and warms less. We are not closer to the Sun in summer.
     sketch: Draw where the rays will travel next.
   star-patterns:
     title: Are stars in a constellation close together?
@@ -54,17 +54,17 @@ lessons:
       pencils-on-a-table:
         - Pencils on a table
         - Place two pencils on a table at different distances and look down at them and then from the side. When do they overlap?
-      constellation-box:
-        - Stars on a wall
-        - Light shining through three holes in a box makes a pattern on the wall. You can project a constellation of your own this way.
-    sketch: Draw the pattern you would expect to see from the side.
+      constellation-depth:
+        - Stars on threads
+        - Hang paper balls one behind another at different distances. From the front they form a constellation. Lean left. Which balls swap places? Which is really nearest?
+    sketch: Draw the pattern you think you will see from the side.
   changing-viewpoint:
     title: What changes as you walk around a lamp?
-    principle: A lamp stands in the middle of a room. From one side you see a window behind it. Walk around it and now you see a cupboard. The lamp stayed still. Your viewpoint changed.
+    principle: A lamp stands in the middle of a room. From one side you see a window behind it. Walk around it and now you see a cupboard. The lamp stayed still. Only your viewpoint changed, so you see the lamp against a different part of the room. The nearer something is, the more it shifts against the background when you move.
     cases:
-      tilted-seasons:
-        - Earth’s tilt
-        - The axis of Earth points nearly the same way all year. On opposite sides of its orbit, different halves of Earth tilt towards the Sun.
+      moon-from-a-car:
+        - The Moon follows the car
+        - From a car the Moon seems to travel with you. Roadside trees rush past because they are close. The Moon is so far away that your view hardly changes.
       pencil-parallax:
         - Pencil by a window
         - Each eye sees the pencil from a different spot. Bring it nearer and it appears to move farther against the distant background.
@@ -73,3 +73,31 @@ lessons:
         - Keep facing the chair as you walk round it and you turn too. The Moon similarly keeps the same side towards Earth.
     sketch: What will be behind the lamp halfway around?
     check: Draw a lamp between two children. One has a window behind them, the other a cupboard. Who sees the window behind the lamp?
+  gravity:
+    title: Why doesn’t the Moon fall down to Earth?
+    principle: Imagine a ball swinging round your hand on a string. The string pulls it towards your hand, yet the ball goes round. Earth pulls the Moon towards itself in the same way, only without a string. The Moon is moving fast sideways, so the pull only bends its path into a circle. It keeps falling towards Earth and keeps missing it.
+    cases:
+      gravity-well:
+        - Marble in a dip
+        - The slope bends the marble’s path towards the orange. Flicked faster, it makes more laps before the fabric slows it. Nothing slows the Moon, so it keeps circling.
+      binary-stars:
+        - Dancing double star
+        - Two stars pull on each other and both move sideways. So they circle round a shared point. The heavier star makes the smaller circle.
+      carousel:
+        - Chair swing ride
+        - The chain pulls the seat towards the middle, so the seat travels in a circle. If the chain went slack, the seat would set off in the direction it was moving and fall down at the same time.
+    sketch: Draw where the marble goes if you flick it straight at the orange.
+  turning-sky:
+    title: Why do the stars turn at night?
+    principle: In the evening you find the Big Dipper on one side of Polaris, and by morning on another. The stars have not moved. Earth turns and carries you with it, so the sky seems to turn the other way. Earth’s axis points almost exactly at Polaris, so the stars circle round it.
+    cases:
+      sky-map:
+        - Sky map
+        - Turn the map round Polaris in the direction the stars seem to move. Stars near it trace small circles and never sink below the horizon.
+      swivel-chair:
+        - On a swivel chair
+        - When you spin on a swivel chair, the room seems to rush past the other way. But you are the one turning.
+      star-trails:
+        - Star trails
+        - A camera on a tripod keeps its shutter open for a whole hour. Earth turns the camera meanwhile, so each star draws an arc round Polaris.
+    sketch: Draw where the Big Dipper will be after the sky turns halfway round.

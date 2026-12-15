@@ -32,11 +32,12 @@ The [Melbourne Symphony Orchestra’s kazoo activity](https://melbournesymphonyo
 
 ## 📝 Changelog
 
+- **v1.1** — Cite the NIDCD explanation of vocal fold vibration.
 - **v1.1** — Reword the covered-hole prediction and reason, and add checked-science sources on the membrane.
 - **v1.0** — Introduce *Paper buzzer* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Can You Kazoo? A buzzworthy science activity, Scientific American with Science Buddies. <https://www.scientificamerican.com/article/can-you-kazoo/>. "The hole is covered by a membrane that vibrates, resulting in a buzzing sound when people sing, speak or hum into the pipe." Fetched 2026-12-15.
 
-[^2]: Sound Waves: Characteristics and Applications (Grade 9 Exploration, chapter 10), NCERT, India. <https://ncert.nic.in/textbook/pdf/iesc110.pdf>. "In humans and some other animals, sound is produced by the vibration of vocal cords". Fetched 2026-12-15.
+[^2]: Taking Care of Your Voice, National Institute on Deafness and Other Communication Disorders. <https://www.nidcd.nih.gov/health/taking-care-your-voice>. "The sound of your voice is produced by vibration of the vocal folds" Fetched 2026-12-15.
 
 [^3]: Can You Kazoo? A buzzworthy science activity, Scientific American with Science Buddies. <https://www.scientificamerican.com/article/can-you-kazoo/>. "The hole in the tube relieves the pressure inside the tube, allowing air (and sound) to escape and reach your ears." Fetched 2026-12-15.

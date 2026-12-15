@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
+  <defs>
+    <path id="cup" d="M-70 0L-58 128Q-56 140 -44 140H44Q56 140 58 128L70 0Z"/>
+    <path id="cup-rim" d="M-70 0L-58 128Q-56 140 -44 140H44Q56 140 58 128L70 0" fill="none" stroke="#286885" stroke-width="5" stroke-linejoin="round"/>
+    <path id="drop" d="M0 -14Q9 0 9 6A9 9 0 0 1 -9 6Q-9 0 0 -14Z" fill="#F6E27A" stroke="#C9A62C" stroke-width="3"/>
+    <g id="flake" fill="#FFFFFF" stroke="#BCAD87" stroke-width="3">
+      <path d="M-11 -3Q-8 -11 1 -9Q11 -10 11 -1Q12 8 2 9Q-9 11 -11 3Z"/>
+    </g>
+  </defs>
+  <rect x="2" y="2" width="996" height="356" rx="38" fill="#FFF1D8"/>
+  <path d="M340 40V320" stroke="#E6CFA4" stroke-width="4" stroke-dasharray="10 12" stroke-linecap="round"/>
+  <ellipse cx="170" cy="324" rx="105" ry="12" fill="#F0DBB5"/>
+  <ellipse cx="480" cy="324" rx="85" ry="11" fill="#F0DBB5"/>
+  <ellipse cx="670" cy="324" rx="85" ry="11" fill="#F0DBB5"/>
+  <ellipse cx="860" cy="324" rx="85" ry="11" fill="#F0DBB5"/>
+  <g>
+    <path d="M100 62A70 46 0 0 0 240 62Z" fill="#F6D54A" stroke="#C9A62C" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M112 62A58 34 0 0 0 228 62Z" fill="#FBEB9A" stroke="none"/>
+    <path d="M170 62V94M170 62L132 84M170 62L208 84" stroke="#E7C94F" stroke-width="4" stroke-linecap="round"/>
+    <use xlink:href="#drop" x="170" y="130"/>
+    <use xlink:href="#drop" x="170" y="166"/>
+  </g>
+  <g transform="translate(170 180)">
+    <path d="M-90 0L-76 130Q-74 142 -62 142H62Q74 142 76 130L90 0Z" fill="#D9F0F6"/>
+    <path d="M-86 22L-75 130Q-73 141 -62 141H62Q73 141 75 130L86 22Z" fill="#FFFDF4"/>
+    <path d="M-86 22Q0 14 86 22" fill="none" stroke="#E4DCC4" stroke-width="4"/>
+    <use xlink:href="#flake" x="-38" y="36"/>
+    <use xlink:href="#flake" x="2" y="32"/>
+    <use xlink:href="#flake" x="40" y="40"/>
+    <use xlink:href="#flake" x="-14" y="56"/>
+    <use xlink:href="#flake" x="22" y="64"/>
+    <use xlink:href="#flake" x="-50" y="74"/>
+    <use xlink:href="#flake" x="54" y="82"/>
+    <path d="M-90 0L-76 130Q-74 142 -62 142H62Q74 142 76 130L90 0" fill="none" stroke="#286885" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-72 34Q-66 86 -52 118" fill="none" stroke="#FBFEFF" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g>
+    <circle cx="480" cy="104" r="44" fill="#F6D54A" stroke="#C9A62C" stroke-width="6"/>
+    <circle cx="480" cy="104" r="33" fill="#FBEB9A"/>
+    <path d="M480 71V137M447 104H513M457 81L503 127M503 81L457 127" stroke="#E7C94F" stroke-width="4" stroke-linecap="round"/>
+    <use xlink:href="#drop" x="480" y="166"/>
+  </g>
+  <g transform="translate(480 182)">
+    <use xlink:href="#cup" fill="#D9F0F6"/>
+    <path d="M-67 26L-58 128Q-56 139 -44 139H44Q56 139 58 128L67 26Z" fill="#E46AA4"/>
+    <use xlink:href="#cup-rim"/>
+  </g>
+  <g>
+    <path d="M670 58C620 64 616 132 652 150Q670 158 688 150C724 132 720 64 670 58Z" fill="#8A4FA8" stroke="#5B2F74" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M670 72V146M670 96L648 84M670 96L692 84M670 120L646 108M670 120L694 108" stroke="#C8A2DC" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(670 182)">
+    <use xlink:href="#cup" fill="#D9F0F6"/>
+    <path d="M-67 26L-58 128Q-56 139 -44 139H44Q56 139 58 128L67 26Z" fill="#8A4FA8"/>
+    <use xlink:href="#cup-rim"/>
+  </g>
+  <g>
+    <path d="M940 74L892 126" stroke="#9AA7AE" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="868" cy="140" rx="36" ry="20" fill="#C9D3D8" stroke="#7C8A92" stroke-width="5" transform="rotate(-30 868 140)"/>
+    <path d="M840 140Q856 116 884 124Q896 130 892 140Z" fill="#FFFFFF" stroke="#BCAD87" stroke-width="3"/>
+    <circle cx="858" cy="168" r="4" fill="#FFFFFF" stroke="#BCAD87" stroke-width="2"/>
+    <circle cx="866" cy="178" r="3" fill="#FFFFFF" stroke="#BCAD87" stroke-width="2"/>
+  </g>
+  <g transform="translate(860 182)">
+    <use xlink:href="#cup" fill="#D9F0F6"/>
+    <path d="M-67 26L-58 128Q-56 139 -44 139H44Q56 139 58 128L67 26Z" fill="#3F6FC9"/>
+    <use xlink:href="#cup-rim"/>
+  </g>
+</svg>

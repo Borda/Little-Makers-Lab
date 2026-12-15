@@ -20,7 +20,7 @@ The slight weight difference among cardboard bases remains in this comparison. S
 
 ## 💡 Sources
 
-- [Pressure under footings, OhioLINK thesis, section 2.1](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ohiou1179259867&disposition=inline#page=19) defines contact pressure as force per unit area. This trial changes the contact area at approximately constant load.
+- [Pressure under footings, OhioLINK thesis, section 2.1, PDF page 19](https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=ohiou1179259867) defines contact pressure as force per unit area. This trial changes the contact area at approximately constant load.
 - [The influence of foundation stiffness on surface strip foundations on sand](https://www.scielo.org.za/scielo.php?pid=S1021-20192017000200003&script=sci_arttext) shows that the local pressure in sand can also depend on the footing's stiffness. Use card stiff enough to remain flat under the pot.
 - [CDC, How to Safely Visit Oceans, Lakes, and Rivers](https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html) recommends keeping sand away from mouths and washing hands after playing in sand.
 
@@ -33,11 +33,12 @@ The slight weight difference among cardboard bases remains in this comparison. S
 
 ## 📝 Changelog
 
+- **v1.1** — Link to the OhioLINK thesis record and identify the contact pressure definition on PDF page 19.
 - **v1.1** — Add checked-science sources and replace the sand-safety link with CDC handwashing guidance.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Foundation on sand* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Pressure under Footings (section 2.1), Ohio University thesis via OhioLINK. <https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ohiou1179259867&disposition=inline#page=19>. "This is the contact force per unit area along the bottom of the footing." Fetched 2026-12-15.
+[^1]: Pressure under Footings (section 2.1, PDF page 19), Ohio University thesis via OhioLINK. <https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=ohiou1179259867>. "This is the contact force per unit area along the bottom of the footing." Fetched 2026-12-15.
 
 [^2]: Snow Shoes, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/99>. "Pressure is defined as force/unit area." Fetched 2026-12-15.
 

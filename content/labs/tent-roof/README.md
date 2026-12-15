@@ -1,6 +1,6 @@
 # ⛺ Tent roof
 
-Make a low roof from thin, stretchy fabric. Starting at the same spot each time, compare where a foam ball comes to rest when one corner is level with the others, 3 cm lower, and 6 cm lower. The three fixed attachments and the release point stay the same. A lower corner can make a downhill route from a hollow to the fabric edge. The curved shapes in [FM's fabric and membrane guidance, figure 3.1.1-5](https://www.fm.com/FMAApi/data/ApprovalStandardsDownload?isGated=false&itemId=%7B802BC3DA-D4B5-46D5-A739-E8A79226AACD%7D#page=11) illustrate how different attachment heights shape real membranes.
+Make a low roof from thin, stretchy fabric. Starting at the same spot each time, compare where a foam ball comes to rest when one corner is level with the others, 3 cm lower, and 6 cm lower. The three fixed attachments and the release point stay the same. A lower corner can make a downhill route from a hollow to the fabric edge. [Special Structures, hosted by MIT](https://web.mit.edu/4.464/www/SpecialStructures-Vol128No6.pdf) describes tents as structures that carry loads in tension. The three corner heights and the ball test are specific to this model.
 
 ## 📐 Build and evidence
 
@@ -17,6 +17,7 @@ Make a low roof from thin, stretchy fabric. Starting at the same spot each time,
 
 ## 📝 Changelog
 
+- **v1.1** — Replace inaccessible sources for *Tent roof* and update the supporting notes.
 - **v1.1** — Clarify why the ball escapes a low corner and add checked-science sources.
 - **v1.0** — Introduce *Tent roof* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

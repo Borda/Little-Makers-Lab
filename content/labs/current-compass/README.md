@@ -15,7 +15,7 @@ The [centimetre model](dimensions.yaml) places a 3.80 cm needle on the 5.20 cm c
 ## 📚 Sources
 
 - [OpenStax Physics, Magnetic Fields, Field Lines, and Force](https://openstax.org/books/physics/pages/20-1-magnetic-fields-field-lines-and-force) describes the deflection of a compass needle near a current-carrying wire.
-- [Institute of Physics classroom teaching guidance](https://spark.iop.org/collections/magnetic-fields-due-currents-wires) illustrates how compass position relates to the field around a wire. The paper comparison shows the sequence without requiring wiring.
+- [Figure 20.13 in OpenStax Physics](https://openstax.org/books/physics/pages/20-1-magnetic-fields-field-lines-and-force) shows the circular field lines around a straight wire. The paper comparison shows the sequence without requiring wiring.
 
 ## 🔬 Checked science
 
@@ -25,6 +25,7 @@ The [centimetre model](dimensions.yaml) places a 3.80 cm needle on the 5.20 cm c
 
 ## 📝 Changelog
 
+- **v1.2** — Replace inaccessible sources for *Current and a compass* and update the supporting notes.
 - **v1.2** — Add checked-science sources on magnetic fields around a current-carrying wire.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Current and a compass* with Czech and English instructions, printable illustrations and a 3D assembly model.

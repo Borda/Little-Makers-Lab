@@ -45,6 +45,7 @@ class _Release:
     draft: bool
     transaction: str | None
     assets: dict[str, dict[str, Any]]
+    previous_downloads: dict[str, int]
 
 
 class _GitHub:
@@ -161,6 +162,14 @@ def _state(api: _GitHub, language: str, release: dict[str, Any]) -> _Release:
     draft = release.get("draft")
     if not isinstance(draft, bool) or draft != pending:
         raise ValueError(f"Release {release_tag(language)} has inconsistent publication state")
+    # Legacy releases have no snapshot. A malformed snapshot must never reset a published total.
+    history = [line.strip() for line in body.splitlines() if line.lstrip().startswith("Previous PDF downloads")]
+    totals = {"illustrated": 0, "vector": 0}
+    if history:
+        counts = re.fullmatch(r"Previous PDF downloads \(illustrated ([0-9]+), vector ([0-9]+)\)", history[0])
+        if len(history) != 1 or not counts:
+            raise ValueError(f"Invalid download history for {release_tag(language)}")
+        totals = {"illustrated": int(counts[1]), "vector": int(counts[2])}
     release_id = _id(release)
     assets = {}
     for asset in api.list(f"/releases/{release_id}/assets"):
@@ -169,7 +178,7 @@ def _state(api: _GitHub, language: str, release: dict[str, Any]) -> _Release:
             raise ValueError(f"Duplicate asset {name} in release {release_tag(language)}")
         _id(asset)
         assets[name] = asset
-    return _Release(release_id, pending, None if pending else ownership[1], assets)
+    return _Release(release_id, pending, None if pending else ownership[1], assets, totals)
 
 
 def _check_main(api: _GitHub, commit: str) -> None:
@@ -289,7 +298,20 @@ def _promote(
             current = updated.assets.get(name, {})
             if not _matches(current, book) or _id(current) != staged[name]:
                 raise ValueError(f"GitHub did not confirm the promoted PDF digest for {name}")
-        payload: dict[str, Any] = {"body": _notes(language, transaction, commit), "make_latest": "false"}
+        # Snapshot only retired IDs after the swap. Saving the counters with the transaction
+        # marker keeps a retry after an ambiguous PATCH from adding the same counts twice.
+        totals = release.previous_downloads.copy()
+        for edition, name in asset_names(language).items():
+            if name not in release.assets:
+                continue
+            backup = updated.assets.get(f"{name}.previous-{transaction}-{staged[name]}", {})
+            count = backup.get("download_count")
+            if _id(backup) != _id(release.assets[name]) or type(count) is not int or count < 0:
+                raise ValueError(f"Invalid download snapshot for {name}")
+            totals[edition] += count
+        history = f"Previous PDF downloads (illustrated {totals['illustrated']}, vector {totals['vector']})"
+        body = f"{_notes(language, transaction, commit)}\n\n{history}"
+        payload: dict[str, Any] = {"body": body, "make_latest": "false"}
         if release.draft:
             if api.request("GET", f"/git/ref/tags/{release_tag(language)}", missing=True) is not None:
                 raise ValueError(f"Tag {release_tag(language)} appeared before the draft could be published")
