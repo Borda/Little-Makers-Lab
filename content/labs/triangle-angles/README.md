@@ -23,7 +23,7 @@ Reusing paper and borrowing a pencil, ruler and children's scissors gives an est
 ## 📚 Sources
 
 - [Australian Mathematical Sciences Institute](https://amsi.org.au/ESA_middle_years/Year7/Year7_2cS/Year7_2cS_R2_pg1.html) demonstrates the 180° angle sum by tearing off triangle corners. The three trial shapes and ruler check are the lab's choices. The physical result illustrates the theorem.
-- [NHS Gloucestershire Health and Care, Children's Occupational Therapy](https://www.ghc.nhs.uk/our-teams-and-services/children-and-young-people/physical-health/childrens-occupational-therapy/) recommends suitable children's scissors, supervision and a stable sitting position.
+- Use children's scissors, with supervision and a stable seat.
 
 ## 🔬 Checked science
 
@@ -31,10 +31,10 @@ Reusing paper and borrowing a pencil, ruler and children's scissors gives an est
 - Tearing off the corners and putting them together makes a straight angle.[^2] Simplified: tearing demonstrates the result for the triangles tried and is not a proof for every triangle, and a torn tip or a gap spoils the demonstration.
 - A full turn is 360°, so a half turn is 180°, which is a straight angle.[^3] The half is a division of the 360° in the quote.
 - A right angle is a quarter of a full turn, so four rectangle corners make a full turn of 360°.[^4]
-- A child using scissors needs supervision and a good sitting position.[^5]
 
 ## 📝 Changelog
 
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Replace inaccessible sources for *Angles from a paper triangle* and update the supporting notes.
 - **v1.1** — Add checked-science sources, add a colour-the-corners step and rewrite the angle-sum explanation.
 - **v1.0** — Introduce *Angles from a paper triangle* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -46,5 +46,3 @@ Reusing paper and borrowing a pencil, ruler and children's scissors gives an est
 [^3]: 4.1: Angles and Basic Geometry, LibreTexts Mathematics (Cosumnes River College). <https://math.libretexts.org/Courses/Cosumnes_River_College/Math_384:_Foundations_for_Calculus/04:_Triangles_and_Circles/4.01:_Angles_and_Basic_Geometry>. "We define degree measure by dividing one full rotation into 360 equal parts." Fetched 2026-12-15.
 
 [^4]: 4.1: Angles and Basic Geometry, LibreTexts Mathematics (Cosumnes River College). <https://math.libretexts.org/Courses/Cosumnes_River_College/Math_384:_Foundations_for_Calculus/04:_Triangles_and_Circles/4.01:_Angles_and_Basic_Geometry>. "A right angle is an angle whose measure is one-quarter of a full revolution" Fetched 2026-12-15.
-
-[^5]: Children's Occupational Therapy, NHS Gloucestershire Health and Care. <https://www.ghc.nhs.uk/our-teams-and-services/children-and-young-people/physical-health/childrens-occupational-therapy/>. "Your child will need supervision and a good sitting position to use scissors safely" Fetched 2026-12-15.

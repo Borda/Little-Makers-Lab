@@ -16,15 +16,13 @@ The [model](scripts/parcel_loading.py) uses the [dimensions](dimensions.yaml) to
 
 ## 🔬 Checked science
 
-- Scissors belong out of children's reach, so the adult cuts the box and puts the scissors away.[^1]
 - Loading in reverse delivery order keeps the first shipment accessible. One documented procedure starts at the bulkhead with the last stop's order and works back towards the door in a rear-loading van.[^2]
 
 ## 📝 Changelog
 
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - Source loading in reverse delivery order.
 - **v1.1** — Add checked-science sources, a scissors-safety note and an extra loading reason sentence.
 - **v1.0** — Introduce *Parcels in a delivery van* with Czech and English instructions, printable illustrations and a 3D assembly model.
-
-[^1]: Baby and toddler safety, NHS. <https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/>. "Keep scissors, knives and razors out of children's reach." Fetched 2026-12-15.
 
 [^2]: Ms S Brierley and others v Asda Stores Ltd, Employment Tribunal, United Kingdom, p. 32, paragraphs 81–82. <https://assets.publishing.service.gov.uk/media/69b2ad95c9de29c35c1258ec/Ms_S_Brierley___others_v_Asda_Stores_Ltd_-_2406372_08___others_-_judgment.pdf#page=32>. "the last delivery is loaded first, and the first delivery loaded last". Fetched 2026-12-16.

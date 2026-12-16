@@ -43,7 +43,7 @@ Use a vertical crop of the finished object with clear contrast and a short quest
 
 1. **Before sharing**, open each public link on a phone and check the language, printable guide and preview. Use an illustration of the model. Keep children, personal records and identifying details out of posts.
 2. **First week**, ask one relevant group moderator or newsletter editor whether a short invitation would fit. Share only where invited. Tell readers how you are connected to the project.
-3. **Second week**, try another audience or a pin in the matching language. Keep the activity the same. Invite adults to describe one result or confusing step through [the feedback options](../CONTRIBUTING.md).
+3. **Second week**, try another audience or a pin in the matching language. Keep the activity the same. Invite adults to describe one result or confusing step through [the feedback options](../.github/CONTRIBUTING.md).
 4. **After four weeks**, review the aggregate figures below. Correct unclear instructions first, reply with the revised guide and ask before thanking a contributor by handle. Avoid repeated promotions in the same group.
 
 ## 🛠️ Prepare GitHub

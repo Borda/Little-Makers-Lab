@@ -17,8 +17,8 @@ The colours distinguish textures. The backing thickness and fibre profiles are i
 ## 🔎 Sources and budget
 
 - [Velcro Companies](https://www.velcro.com/hook-and-loop/) describes how the two surfaces engage and gives shoe fasteners as an example. Its [explanation of peel](https://www.velcro.com/news-and-blog/2023/02/how-do-velcro-brand-fasteners-work/) describes the rows releasing in sequence. The comparison with two like pairs and the lift test are our own.
-- [Togambo](https://www.togambo.cz/suchy-zip-cerny-20mm) lists a 20 mm hook-and-loop pair for CZK 20 per metre. The 12 cm used in this activity costs CZK 2.40 at that rate, or nothing with scraps. Reuse household scissors, a ruler and a pencil. Borrow a magnifier or use a fingertip.
-- [University of Maine Extension](https://extension.umaine.edu/4h/youth/cloverbud-policies/) recommends direct supervision with scissors. Here the adult cuts the tape. Work indoors at a shaded table. Put the magnifier away if direct sunlight reaches it.
+- A 20 mm hook-and-loop pair was listed at CZK 20 per metre. The 12 cm used in this activity costs CZK 2.40 at that rate, or nothing with scraps. Reuse household scissors, a ruler and a pencil. Borrow a magnifier or use a fingertip.
+- The adult supervises scissor use and cuts the tape. Work indoors at a shaded table. Put the magnifier away if direct sunlight reaches it.
 
 ## 🔬 Checked science
 
@@ -29,6 +29,7 @@ The colours distinguish textures. The backing thickness and fibre profiles are i
 
 ## 📝 Changelog
 
+- Drop shop and craft supervision links and keep the practical notes.
 - **v2.0** — Update the tape cost and cite fire service guidance on magnifiers in sunlight.
 - **v2.0** — Replace the touch-only challenge with a magnifier look at a jacket zip.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.

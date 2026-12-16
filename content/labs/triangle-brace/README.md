@@ -24,7 +24,7 @@ This is a geometry check. Tape adhesion, crease stiffness, hand pressure and the
 
 - [TeachEngineering, History and Testing Shapes of Strength for Buildings](https://www.teachengineering.org/activities/cub_intro_lesson01_activity1) demonstrates a hinged square split into triangles. Folded card replaces the pinned strips.
 - [Structures, Unit 1 and Technology Study File 7](https://assets.ctfassets.net/pc40tpn1u6ef/file-24076/476c98b646e962301a643b89ecdf00b2/21141-16Structures.pdf#page=6) explains how reversing the push changes a diagonal from tension to compression and why opposing ties help. The flexible tape here works as a tie.
-- [Nottinghamshire County Council, Perlethorpe Safety Codes of Practice](https://www.nottinghamshire.gov.uk/media/1494905/perlethorpe-codes-of-practice.pdf#page=28) specifies rounded scissor ends. An adult supervises cutting in this activity.
+- Use rounded-end scissors. An adult supervises cutting in this activity.
 
 ## 🔬 Checked science
 
@@ -36,6 +36,7 @@ This is a geometry check. Tape adhesion, crease stiffness, hand pressure and the
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - Source cross-bracing in shelving.
 - **v1.1** — Replace inaccessible sources for *Triangular braces* and update the supporting notes.
 - **v1.1** — Add checked-science sources and a scaffolding example behind the diagonal brace explanation.

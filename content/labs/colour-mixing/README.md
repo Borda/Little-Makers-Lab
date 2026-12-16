@@ -16,7 +16,7 @@ The [model](scripts/colour_mixing.py) passed `make model colour-mixing`. Three 3
 
 Allow an estimated CZK 5–20 for the paint and card consumed, assuming existing school paints, scrap white card and a clean lid reserved for art. Borrow a brush, ruler, pencil and plastic droppers if needed. No purchases or prices were verified.
 
-Follow the [CPSC Art and Craft Safety Guide, section I](https://www.cpsc.gov/s3fs-public/pdfs/5015.pdf#page=5) for age labelling, adult supervision and clean hands. Choose washable, water-based liquid tempera for children. Keep art tools out of mouths and away from food. Stop and clean spills before continuing.
+Check the age label, supervise the child and keep hands clean. Choose washable, water-based liquid tempera for children. Keep art tools out of mouths and away from food. Stop and clean spills before continuing.
 
 ## 💡 Why shades vary
 
@@ -26,11 +26,10 @@ The [Science Learning Hub](https://www.sciencelearn.org.nz/resources/47-colours-
 
 - A paint looks coloured because it absorbs some colours of light and reflects others.[^1]
 - Each new colour of paint mixed in absorbs more and reflects less, so each blue drop changes the shade.[^2] Simplified: drop counts are not exact mixing ratios, and the page does not name a green result for yellow plus blue.
-- An adult supervises children closely with art materials.[^3]
-- Hands are washed after the work.[^4]
-- Read the product label for its intended use.[^5] Simplified: the page speaks of intended-use and cautionary labels, so the card’s “age labels” is a looser wording.
 
 ## 📝 Changelog
+
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 
 - **v1.1** — Replace inaccessible sources for *Paint colour chart* and update the supporting notes.
 
@@ -43,9 +42,3 @@ The [Science Learning Hub](https://www.sciencelearn.org.nz/resources/47-colours-
 [^1]: Colours of light, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/47-colours-of-light>. "Objects appear different colours because they absorb some colours (wavelengths) and reflected or transmit other colours." Fetched 2026-12-15.
 
 [^2]: Colours of light, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/47-colours-of-light>. "Each time another colour of paint is mixed in, there are more colours absorbed and less are reflected." Fetched 2026-12-15.
-
-[^3]: Art and Craft Safety Guide, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/pdfs/5015.pdf>. "Supervise children closely to prevent unintended uses of art materials." Fetched 2026-12-15.
-
-[^4]: Art and Craft Safety Guide, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/pdfs/5015.pdf>. "Wash hands after using materials." Fetched 2026-12-15.
-
-[^5]: Art and Craft Safety Guide, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/pdfs/5015.pdf>. "Look for products that are clearly labeled with information about intended uses." Fetched 2026-12-15.

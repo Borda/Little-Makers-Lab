@@ -4,7 +4,7 @@
 
 Measure three fresh 30 ml portions from the same tin of plain chickpeas in water. Keep them at the same room temperature. Use one clear straight-sided cup about 6 cm wide and a narrow hand whisk, cleaned and dried between tests. Whisk each portion for two minutes at the same steady pace. Start the five-minute wait as soon as the whisk comes out. At eye level, measure the thickness of the foam at the cup wall immediately and after five minutes. Read from the boundary with the liquid to the top of the foam at the same spot each time. Write zero when there is no foam. Stop to wipe spills. An adult should open and discard the tin, keep its sharp edge away from the child, and help with the liquid and timing.
 
-Check the label and skip if anyone handling the samples is sensitive to chickpeas or another ingredient. Do not taste the samples. A portion of one household tin and reused tools yield an estimated CZK 15–50 material cost. A measuring tablespoon marked 15 ml can replace the measuring jug. [Can opener and kitchen supervision guidance](https://www.eatright.org/food/home-food-safety/safe-cooking-and-prep/teaching-kids-to-cook) and [guidance on legume reactions](https://www.allergyuk.org/resources/reactions-to-legumes/).
+Check the label and skip if anyone handling the samples is sensitive to chickpeas or another ingredient. Do not taste the samples. A portion of one household tin and reused tools yield an estimated CZK 15–50 material cost. A measuring tablespoon marked 15 ml can replace the measuring jug. See [guidance on legume reactions](https://www.allergyuk.org/resources/reactions-to-legumes/).
 
 ## 💡 Evidence
 
@@ -23,6 +23,7 @@ The [geometry](dimensions.yaml) and [Blender setup](scripts/chickpea_foam.py) sh
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Rewrite the measuring steps and reason, and add checked-science sources on aquafaba foam.
 - **v1.0** — Introduce *Chickpea foam* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

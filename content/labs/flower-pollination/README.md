@@ -10,7 +10,7 @@ Allow 20 minutes for ages 6–12. Estimate CZK 5–15 of paint and paper with a 
 
 ## 🌱 Evidence
 
-The [U.S. Forest Service's pollination guide](https://www.fs.usda.gov/wildflowers/pollinators/documents/simpletruthbrochure.pdf#page=2) describes pollen travelling from an anther to a stigma. The brush represents the carrier and the white centres on the receiving flowers represent the landing surface of the stigma. Paint traces let a child count visits with transfer. The model ends before fertilisation. Paint quantity and stickiness differ from the properties of pollen grains. Adult supervision and use of small quantities of children's paint follow the [CPSC Art and Craft Safety Guide](https://www.cpsc.gov/s3fs-public/5015.pdf#page=5).
+The [U.S. Forest Service's pollination guide](https://www.fs.usda.gov/wildflowers/pollinators/documents/simpletruthbrochure.pdf#page=2) describes pollen travelling from an anther to a stigma. The brush represents the carrier and the white centres on the receiving flowers represent the landing surface of the stigma. Paint traces let a child count visits with transfer. The model ends before fertilisation. Paint quantity and stickiness differ from the properties of pollen grains. An adult supervises and provides only small quantities of children's paint.
 
 ## 📐 Geometry
 
@@ -24,6 +24,7 @@ The illustrative paper strip measures 26 × 10.6 cm. All four drawn flower centr
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Clarify the pollen transfer reason, add a new-strip step and cite checked-science sources.
 - **v1.0** — Introduce *Flower pollen transfer* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

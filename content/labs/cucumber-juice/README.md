@@ -4,7 +4,7 @@
 
 Use one cucumber at one temperature on a level kitchen table. Each of three pairs is two adjacent, equal-thickness slices, one salted and one unsalted. Pairing controls some of the variation in size and seed distribution. Give each slice its own dry saucer and compare after 15 minutes. Six matching saucers avoid differences in how the liquid spreads. Lift the unsalted slice first in each pair and wipe the fork clean and dry between slices. The visual categories distinguish small droplets from a pooled patch. When both slices form a puddle, compare their visible spread on the matched saucers and report ties. Spread can differ even at equal volume, so it is a qualitative observation.
 
-Use a clean board, have an adult cut the slices and skip the activity if cucumber is unsuitable for anyone handling it. Keep the samples out of snacks and stop to clean spills. Estimate for reused utensils and the portion of a cucumber and salt used is CZK 10–30. [Kitchen knife guidance for children](https://www.wcrf.org/living-well/children-families/young-cooks/safe-cooking-for-children/) and [food allergy guidance](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know).
+Use a clean board, have an adult cut the slices and skip the activity if cucumber is unsuitable for anyone handling it. Keep the samples out of snacks and stop to clean spills. Estimate for reused utensils and the portion of a cucumber and salt used is CZK 10–30. See [food allergy guidance](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know).
 
 ## 💧 Evidence
 
@@ -23,6 +23,7 @@ The [geometry](dimensions.yaml) and [Blender model](scripts/cucumber_juice.py) d
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Cucumber juice* and update the supporting notes.
 - **v1.1** — Add checked-science sources, clarify the salt and water explanation, and reword the adult timing step.
 - **v1.0** — Introduce *Cucumber juice* with Czech and English instructions, printable illustrations and a 3D assembly model.

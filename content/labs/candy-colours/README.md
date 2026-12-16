@@ -10,7 +10,7 @@ After two minutes, look once around the six gaps, including the last one back to
 
 The suggested 20 minutes for ages 7–12 and the two-minute observation point need a family trial. Check whether each colour is easy to see, whether the pour moves the sweets and whether the bands reach their neighbours in time. Keep all test materials out of mouths and stop to wipe spills. Follow the [family water guidance](../../guide/langs/en.md).
 
-Allow roughly CZK 60 for three small packets as a planning estimate. Check the local price and pack size before buying. [Globus lists a 38 g pack of Lentilky](https://www.globus.cz/globus/hypermarket/cela-nabidka/p/orion-lentilky-38-g-00410368004). Colour counts vary. Check for nine of each colour before starting. Use household tools. No purchase or physical trial has been recorded.
+Allow roughly CZK 60 for three small packets as a planning estimate. Check the local price and pack size before buying. A 38 g pack was listed. Colour counts vary. Check for nine of each colour before starting. Use household tools. No purchase or physical trial has been recorded.
 
 ## 📐 Model
 
@@ -29,6 +29,8 @@ All three trials share the same six positions. Only their colours change. The [B
 - The kind of sweet changes the speed, so all sweets in a test should be of one kind.[^5] The card also needs the sweets to have a sugar coating.
 
 ## 📝 Changelog
+
+- Drop shop and craft supervision links and keep the practical notes.
 
 - **v1.1** — Cite a 38 g pack of Lentilky and distinguish the budget estimate from the retail price.
 

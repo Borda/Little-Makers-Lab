@@ -8,7 +8,7 @@
 
 [Find an activity](https://borda.github.io/Little-Makers-Lab/en/labs/) by chapter, age, time, difficulty or supplies. The catalogue includes tips for families, teachers, clubs and home educators.
 
-A family workshop book for children who want to build and test their own ideas. Adults lend a hand with specific tasks. Predict what will happen, build something from everyday materials, then measure the result indoors or outside. Read the [field, water and fire guidance](content/guide/langs/en.md) before choosing a site. The [Czech outline](content/langs/outline.cs.md) and its [English translation](OUTLINE.md) contain 458 ideas across 20 chapters. Run `make list` to see the available guides. The expanded selection has 406 projects, with at least 20 in each of the first 19 chapters and 22 in Outdoor survival skills; four chapters hold 21. The other 52 ideas remain available for future editions. The 406 activities include 243 cards with a large illustrated assembly page, 155 compact cards, one bridge card with an extra challenge and seven longer construction guides. The chapters also include 152 illustrated readings.
+A family workshop book for children who want to build and test their own ideas. Adults lend a hand with specific tasks. Predict what will happen, build something from everyday materials, then measure the result indoors or outside. Read the [field, water and fire guidance](content/guide/langs/en.md) before choosing a site. The [Czech outline](content/langs/outline.cs.md) and its [English translation](OUTLINE.md) contain 482 ideas across 20 chapters. Run `make list` to see the available guides. The expanded selection has 406 projects, with at least 20 in each of the first 19 chapters and 22 in Outdoor survival skills; four chapters hold 21. The other 76 ideas remain available for future editions. The 406 activities include 243 cards with a large illustrated assembly page, 155 compact cards, one bridge card with an extra challenge and seven longer construction guides. The chapters also include 152 illustrated readings.
 
 > [!NOTE]
 > The guides are awaiting family trials. Every picture on a book or chapter cover opens a guide in that edition.
@@ -63,7 +63,11 @@ Use the latest PDF and follow the trial notes for the [car](content/labs/rubber-
 
 Adults can [ask questions and exchange ideas](https://github.com/Borda/Little-Makers-Lab/discussions) or [report a confusing step or request a feature](https://github.com/Borda/Little-Makers-Lab/issues/new/choose) in Czech or English. A single observation helps. Which fold was hard to follow? What changed when you tried it again? GitHub posts are public. Leave out names, photos, schools and other identifying details about children.
 
-See [support](SUPPORT.md), [community standards](CODE_OF_CONDUCT.md), [security reporting](SECURITY.md) and [how to contribute](CONTRIBUTING.md) for examples, translation and credit. The [sharing guide](docs/outreach.md) includes Czech and English invitations for families, teachers and clubs.
+See [support](.github/SUPPORT.md), [community standards](.github/CODE_OF_CONDUCT.md), [security reporting](.github/SECURITY.md) and [how to contribute](.github/CONTRIBUTING.md) for examples, translation and credit. The [sharing guide](docs/outreach.md) includes Czech and English invitations for families, teachers and clubs.
+
+## 💜 Support the project
+
+Little Makers Lab is free to use and share. [Sponsor Jirka Borovec on GitHub](https://github.com/sponsors/Borda) to support the time spent creating and maintaining the project, AI tools used to improve the guides and website, and materials or printing for trying activities. Sharing feedback or telling others about the project helps too.
 
 ## 🖨️ Build a PDF
 

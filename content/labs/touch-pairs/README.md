@@ -11,7 +11,7 @@ Which fabric can you match most often with your fingers? The [Czech outline](../
 
 Fingers can pick up differences in texture as well as thickness and stiffness. The [Society for Neuroscience introduction to touch](https://www.brainfacts.org/thinking-sensing-and-behaving/touch/2020/the-neuroscience-of-touch-and-pain-013020) explains how signals from skin reach the brain. The card connects these signals to the loops on a towel. Nine searches with these particular scraps cannot establish a general ranking of fabrics or hand sensitivity. The second hand also has the benefit of practice.
 
-[Leicestershire Partnership NHS Trust guidance on scissors](https://www.leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2) recommends supervision and putting down scissors before changing activities. An adult makes all cuts in this game.
+Put scissors down before changing activities. An adult makes all cuts in this game.
 
 The estimate of 20 minutes includes preparation. Estimated extra cost is CZK 0 with leftover fabric, a reused bag and an existing ruler, pencil and scissors. No purchases or family trials are recorded.
 
@@ -29,6 +29,7 @@ Running `make model touch-pairs` verified two 8 × 8 cm squares per 8 × 16 cm s
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources on skin receptors and touch pathways to the brain.
 - **v1.0** — Introduce *Match by touch* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

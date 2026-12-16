@@ -18,7 +18,7 @@ The [model](scripts/earthquake_table.py) checks 9 and 18 cm heights above a 30 �
 
 - [TeachEngineering, Testing the Effects of an Earthquake on the Structural Integrity of a Building](https://www.teachengineering.org/activities/nds-2787-earthquake-effects-structural-integrity-building) demonstrates a moving platform and different structural responses. This setup substitutes a hand-slid cardboard board and two strips of different lengths.
 - [Seismological Society of America, EduQuakes](https://www.seismosoc.org/Publications/SRL/SRL_78/srl_78-3_eq.html) describes classroom shake tables and calibrated reproduction of earthquake ground motion. The hand-driven activity allows a qualitative comparison of two towers.
-- [Acresfield Primary School, Design and Technology Risk Assessment](https://www.acresfield.cheshire.sch.uk/wp-content/uploads/2023/01/DT-Risk-Assessment-June-2023.pdf#page=7) covers hazards from cutting tools. An adult does the cutting in this activity.
+- An adult does the cutting in this activity.
 
 ## 🔬 Checked science
 
@@ -27,6 +27,7 @@ The [model](scripts/earthquake_table.py) checks 9 and 18 cm heights above a 30 �
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources on inertia and building sway; clarify the reason sentence.
 - **v1.0** — Introduce *Earthquake shake table* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

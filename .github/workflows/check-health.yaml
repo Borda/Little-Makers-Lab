@@ -63,6 +63,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
         with:
           persist-credentials: false
+      - name: Restore recent link results
+        # Only pull requests reuse results; a push to main and the weekly run ask every site again.
+        if: github.event_name == 'pull_request'
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
+        with:
+          path: .lycheecache
+          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: lychee-
       - name: Check local and web links
         id: first_check
         continue-on-error: true
@@ -81,3 +89,10 @@ jobs:
         if: steps.first_check.outcome == 'failure'
         uses: *lychee
         with: *lychee_options
+      - name: Save link results
+        # Save after a failure too, so the next pull request run only asks for the links that failed.
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
+        with:
+          path: .lycheecache
+          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}

@@ -20,21 +20,19 @@ Physical cutting accuracy, ease of transferring the grid and the child trial rem
 Estimated extra cost is CZK 0 with a clean flat box panel and borrowed pencils, ruler and scissors. No retail prices were checked.
 
 - [NRICH, Tangrams](https://nrich.maths.org/problems/tangrams) describes the seven-piece dissection of a square. The two cat arrangements and the height comparison use the coordinates in this lab.
-- [Leicestershire Partnership NHS Trust, Let me cut with scissors](https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2) gives guidance on supervising cutting. The adult handles the scissors here.
+- The adult handles the scissors here.
 
 ## 🔬 Checked science
 
 - The tangram is a square cut into seven pieces.[^1] The lab cuts one 12 × 12 cm square on the 3 cm grid.
 - Rearranging pieces keeps the area: the same pieces cover the same area in every arrangement.[^2] The source shows it with triangles and squares, not with the height of a shape, so the changing height is only measured in this lab.
-- A child with scissors needs an adult watching all the time.[^3] The adult cuts here.
 
 ## 📝 Changelog
 
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources and explain why the seven pieces keep the same area.
 - **v1.0** — Introduce *Tangram cat* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Tangrams, NRICH, University of Cambridge. <https://nrich.maths.org/problems/tangrams>. "The tangram is based on the dissection of a square into seven pieces." Fetched 2026-12-15.
 
 [^2]: 1.2: Finding Area by Decomposing and Rearranging, Illustrative Mathematics Grade 6 (LibreTexts). <https://math.libretexts.org/Bookshelves/Arithmetic_and_Basic_Math/Book:_Basic_Math_(Illustrative_Mathematics_-_Grade_6)/01:_Area_and_Surface_Area/1.01:_Lessons_Reasoning_to_Find_Area/1.1.02:_Finding_Area_by_Decomposing_and_Rearranging>. "These triangles can be rearranged into a large triangle. So the large triangle has the same area as the 2 squares." Fetched 2026-12-15.
-
-[^3]: Let me cut with scissors, Leicestershire Partnership NHS Trust. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2>. "Children with scissors should be supervised at all times." Fetched 2026-12-15.

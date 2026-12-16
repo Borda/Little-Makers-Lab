@@ -21,18 +21,17 @@ The static model checks card clearance. A family trial still needs to check hand
 Estimated extra cost is CZK 0 when reusing a clean opaque paper bag, a 12 × 12 cm offcut of white card and household tools. Borrow a ruler, scissors and blue and red felt-tip pens if needed. No purchase prices were checked.
 
 - [OpenStax, Independent and mutually exclusive events](https://openstax.org/books/introductory-statistics/pages/3-2-independent-and-mutually-exclusive-events) explains random sampling with replacement. This version uses two equal pairs of marked cards. With uniform random draws, each colour has a one-half chance on each draw, even after a streak.
-- [Leicestershire Partnership NHS Trust, Let me cut with scissors](https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2) recommends supervision and putting scissors down before changing activities. Here the adult handles the cutting to keep all four squares alike.
+- The adult handles the cutting to keep all four squares alike.
 
 ## 🔬 Checked science
 
 - Each card goes back into the bag after a draw, so every draw has the same chances and an earlier draw does not change the next one.[^1]
 - Ten draws from a fair bag do not have to split five and five: only over many draws does the share of each colour settle near its chance.[^2] The source states the long-run rule; the card's "only sometimes" is our own arithmetic (five and five happens in 252 of 1024 equally likely ten-draw sequences, about 25 %), which the page does not give.
 - With one red card removed, blue has two of the three cards, so blue has a 2 in 3 chance on each draw and red 1 in 3.[^3] This holds only when the cards feel the same, which is why the card says to replace any bent card. A short round can still end with red ahead.
-- An adult supervises scissors.[^4]
-- Scissors go down before the next activity.[^5]
 
 ## 📝 Changelog
 
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v2.0** — Add a coin-toss challenge to compare with colour draws, and add checked-science sources.
 - **v1.0** — Introduce *The colour draw* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
@@ -41,7 +40,3 @@ Estimated extra cost is CZK 0 when reusing a clean opaque paper bag, a 12 × 12 
 [^2]: 3.1 Terminology, Introductory Statistics, OpenStax. <https://openstax.org/books/introductory-statistics/pages/3-1-terminology>. "Even though the outcomes do not happen according to any set pattern or order, overall, the long-term observed relative frequency will approach the theoretical probability." Fetched 2026-12-15.
 
 [^3]: 3.1 Terminology, Introductory Statistics, OpenStax. <https://openstax.org/books/introductory-statistics/pages/3-1-terminology>. "count the number of outcomes for event A and divide by the total number of outcomes in the sample space." Fetched 2026-12-15.
-
-[^4]: Let me: cut with scissors, Leicestershire Partnership NHS Trust Children's Occupational Therapy Service. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf>. "Children with scissors should be supervised at all times." Fetched 2026-12-15.
-
-[^5]: Let me: cut with scissors, Leicestershire Partnership NHS Trust Children's Occupational Therapy Service. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf>. "Scissors should be put down before moving onto the next activity." Fetched 2026-12-15.

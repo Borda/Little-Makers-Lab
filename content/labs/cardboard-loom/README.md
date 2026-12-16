@@ -23,7 +23,7 @@ The [model](scripts/cardboard_loom.py) uses the [cut lengths](dimensions.yaml) a
 Allow an estimated CZK 0–20 in consumed materials with a reused box, leftover yarn and household tape. Borrow scissors, a ruler and a pencil. No purchase or local price check is recorded.
 
 - The [Utah Museum of Fine Arts rug activity](https://umfa.utah.edu/third-saturday-online/rug-weaving/) explains the alternating warp and weft. This version uses three individual lengths and taped ends to isolate a single change without a needle or notches.
-- [Derby Museums](https://derbymuseums.org/event/make-a-cardboard-loom/) requires adult supervision for its cardboard loom workshop. In this activity an adult makes all cuts because stiff cardboard can be hard for a child to cut.
+- An adult makes all cuts because stiff cardboard can be hard for a child to cut.
 
 ## 🔬 Checked science
 
@@ -33,6 +33,8 @@ Allow an estimated CZK 0–20 in consumed materials with a reused box, leftover 
 - Skipping one dip joins two visible stretches and so forms a pattern in woven cloth: unable to verify, the opened page names no such rule. The card's count of the longest run is our own measure.
 
 ## 📝 Changelog
+
+- Drop cutting and craft supervision links and keep the practical notes.
 
 - **v1.1** — Replace inaccessible sources for *Cardboard loom* and update the supporting notes.
 

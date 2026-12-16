@@ -1,8 +1,9 @@
 # Link checker settings shared by the pre-commit hook (adds --offline) and the CI job.
 # Check every Markdown and HTML file for broken local links and anchors and, in CI, for dead web links.
 no_progress = true
-# CI enables the cache only for the lifetime of a job.
-max_cache_age = "15m"
+# Pull request runs keep the cache, so a link that answered is not requested again for a day.
+# Errors are never cached; a push to main and the weekly run restore no cache.
+max_cache_age = "1d"
 cache_exclude_status = "..200, 300.."
 max_retries = 2
 retry_wait_time = 5
@@ -26,4 +27,10 @@ remap = [
 exclude = [
   '^https?://(127\.0\.0\.1|localhost)(:|/|$)',
   '^file:.*[/]docs/theme/.*(%7B%7B|\{\{)',
+  # Answered CI runners with 403; these links show release download counts.
+  '^https://api\.github\.com/repos/Borda/Little-Makers-Lab/releases/',
+  # DOIs: one exact address per entry, verified first, never all of doi.org or a prefix (docs/provenance.md).
+  # Times out from CI runners. Verified 2026-12-16: title, authors and cited quote match the publisher PDF. Rafique Ahmed, Davit Gigilashvili, "The Importance of Object-to-Background Distance when Evaluating Perceived Transmittance",
+  # London Imaging Meeting 2024, vol. 5, pp. 47-51, Society for Imaging Science and Technology, ISSN 2694-118X (no ISBN in the Crossref record).
+  '^https://doi\.org/10\.2352/lim\.2024\.5\.1\.11$',
 ]

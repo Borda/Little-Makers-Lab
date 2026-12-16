@@ -8,7 +8,7 @@ Dip slowly, tap quickly, then dip slowly again. Compare the resistance using the
 - [University of Wisconsin–Madison](https://www.physics.wisc.edu/outreach/wonders-of-physics-outreach-fellows/activities/oobleck-experiment/) demonstrates slow dipping and the solid-like response. The exact mixture depends on how closely the powder packs. Adult help with stirring also keeps loose powder and splashes contained. Wash hands after the trial.
 - [Ontario Science Centre](https://www.ontariosciencecentre.ca/science-at-home/diy-science-fun/oozing-oobleck) demonstrates gentle finger movements and quick taps. This card uses small, light taps over a tray instead of striking with the whole hand.
 - [Waitukaitis and Jaeger](https://www.nature.com/articles/nature11187) measured temporary jamming under impact in a dense cornstarch suspension. The card uses this mechanism to explain the feel of a tap.
-- Reuse the bowl, spoon, tray and measuring jug. The starch used costs approximately CZK 15–25 depending on the volume-to-mass conversion and brand. [Dr. Oetker lists Gustin as maize starch](https://www.oetker.cz/produktu/p/gustin). No purchase was made.
+- Reuse the bowl, spoon, tray and measuring jug. The starch used costs approximately CZK 15–25 depending on the volume-to-mass conversion and brand. Gustin is one brand of maize starch. No purchase was made.
 
 ## 📐 Geometry
 
@@ -24,6 +24,7 @@ The model measures 324.8 mL of bowl capacity, 1.65 cm of illustrative fill depth
 
 ## 📝 Changelog
 
+- Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Identify maize starch using the manufacturer’s Gustin listing.
 - **v1.1** — Add checked-science sources on oobleck and clarify the reason about tapping versus slow dipping.
 - **v1.0** — Introduce *Starch suspension* with Czech and English instructions, printable illustrations and a 3D assembly model.

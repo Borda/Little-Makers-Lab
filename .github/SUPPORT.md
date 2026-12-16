@@ -6,7 +6,7 @@ Adults can ask in Czech or English. GitHub posts are public. Keep children’s n
 
 Use [Discussions](https://github.com/Borda/Little-Makers-Lab/discussions) for questions about materials, printing or building the book. Share an observation in **Show and tell**. Include the guide title or link and the step you reached.
 
-For a print problem, mention the language, edition, page number and print scale. For a build problem, check [setup](README.md#setup) and include your operating system, command and the relevant error message with personal details removed.
+For a print problem, mention the language, edition, page number and print scale. For a build problem, check [setup](../README.md#setup) and include your operating system, command and the relevant error message with personal details removed.
 
 ## 📝 Report a specific problem
 

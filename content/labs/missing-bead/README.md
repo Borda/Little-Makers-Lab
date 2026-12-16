@@ -17,7 +17,7 @@ The [model](scripts/missing_bead.py) places a 12 × 12 cm grid on a 16 × 16 cm 
 Estimated extra cost is CZK 0 with a reused sheet, a card offcut and household tools. No purchases or current prices were recorded.
 
 - [CS Unplugged, Parity magic](https://www.csunplugged.org/en/topics/error-detection-and-correction/parity-magic-junior/) locates a turned card by the row and column with an odd number of marked cards. This version removes a paper counter and uses a prearranged four-by-four grid.
-- [Leicestershire Partnership NHS Trust, Let me cut with scissors](https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2) recommends safety supervision and putting down scissors before changing activities. Here the adult handles the cutting.
+- The adult handles the cutting.
 - [American Academy of Pediatrics, Home safety](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Home-Safety-Heres-How.aspx) advises keeping small objects such as beads out of reach of young children. Pick up all the counters after play.
 
 ## 🔬 Checked science
@@ -25,10 +25,10 @@ Estimated extra cost is CZK 0 with a reused sheet, a card offcut and household t
 - A grid whose every row and column holds an even number of counters is the starting position for the trick. [^1]
 - After one item changes, the only row and the only column with an odd count cross at that item. [^2] The source turns a card over and this card removes a counter, which changes the same one row count and one column count by one, so the finding rule is the same.
 - Small objects such as beads can be swallowed and can cause choking, so count the counters back into storage after play. [^3]
-- An adult supervises the scissors and puts them down before the next activity. [^4] [^5]
 
 ## 📝 Changelog
 
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources, an adult cutting step and a clearer odd-count reason.
 - **v1.0** — Introduce *Missing bead puzzle* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
@@ -37,7 +37,3 @@ Estimated extra cost is CZK 0 with a reused sheet, a card offcut and household t
 [^2]: Parity magic, CS Unplugged (Computer Science Education Research Group, University of Canterbury). <https://www.csunplugged.org/en/topics/error-detection-and-correction/parity-magic-junior/>. "the row with an odd number of black squares, and the column that has an odd number of black squares." Fetched 2026-12-15.
 
 [^3]: Home Safety: Here’s How, American Academy of Pediatrics (HealthyChildren.org). <https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Home-Safety-Heres-How.aspx>. "Check floors constantly for small objects that can be dangerous if a child swallows them. Examples include coins, beads, buttons, pins and pills." Fetched 2026-12-15.
-
-[^4]: Let me: cut with scissors, Leicestershire Partnership NHS Trust. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf>. "Children with scissors should be supervised at all times." Fetched 2026-12-15.
-
-[^5]: Let me: cut with scissors, Leicestershire Partnership NHS Trust. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf>. "Scissors should be put down before moving onto the next activity." Fetched 2026-12-15.

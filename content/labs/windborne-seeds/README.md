@@ -4,7 +4,7 @@ Which wing carries a paper seed farthest downwind? This one-page comparison take
 
 ## 🧪 Family trial
 
-Use a clear table indoors away from draughts. Provide an 8 × 12 cm rectangle of light paper, a 20 cm square of clean stiff card, a 30 cm ruler and a pencil. The adult can prepare the rectangles in advance. If cutting is needed, follow the NHS guidance on [rounded scissors](https://childrenandfamilyhealthdevon.nhs.uk/resources/scissor-skills-pre-scissor-activities-and-types-of-scissors/) and [seated supervision](https://www.ghc.nhs.uk/our-teams-and-services/children-and-young-people/physical-health/childrens-occupational-therapy/).
+Use a clear table indoors away from draughts. Provide an 8 × 12 cm rectangle of light paper, a 20 cm square of clean stiff card, a 30 cm ruler and a pencil. The adult can prepare the rectangles in advance. If cutting is needed, use rounded scissors, seated and supervised.
 
 1. Draw a seed within the bottom 3 cm of the wing. Set the ruler alongside the flight path, pointing away from the fan. Predict a distance in centimetres before each drop.
 2. Hold the paper by its top edge with the lower edge 12 cm above the table at the ruler's zero. Face its broad side towards the upright card. The adult centres the card at the height of the lower edge. Agree on a signal to release and make one simultaneous stroke from 20 cm to 10 cm away at a consistent pace. Stop if the card touches the paper or a hand.
@@ -33,6 +33,7 @@ Only geometry is verified. Airflow, landing distances, print readability and use
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Windborne seeds* and update the supporting notes.
 - **v1.1** — Note the adult cutting, clarify where the paper landed and rewrite the reason.
 - **v1.0** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.

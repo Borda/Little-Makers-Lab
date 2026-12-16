@@ -6,7 +6,7 @@ Ages 7–12 with an adult, about 20 minutes. Compare the motion of two identical
 
 On a clear indoor table away from draughts, set the threads in a straight line through the centre of an unopened 330 ml drink can. For both setups, keep the same card upright and centred on the thread line. Set its starting face 20 cm from the front thread and make one quick 5 cm push towards the can. For each row, watch its thread during the push and return the card after the observation. Wait for the threads to hang still and repeat until you have three observations per row. Record “still”, “one direction” or “changes direction” for each push. Removing the can while leaving both threads in place controls for the greater distance between the fan and the rear thread.
 
-Use intact, unopened cans, blunt pencils and child-appropriate modelling clay. The adult prepares the card and threads. Use two broad, stable clay bases and stop if a stand or the can starts to tip. Clear materials from the table after use. See the [CPSC guidance on children’s craft materials and supervision](https://www.cpsc.gov/s3fs-public/pdfs/5015.pdf#page=5).
+Use intact, unopened cans, blunt pencils and child-appropriate modelling clay. The adult prepares the card and threads. Use two broad, stable clay bases and stop if a stand or the can starts to tip. Clear materials from the table after use.
 
 Air can change direction behind a cylinder. The short threads adapt an airflow visualisation method used to detect changes in local flow direction. A single thread’s flutter can also come from its own motion or from the hand stroke, so it cannot identify individual vortices. Fan strength and thread weight affect repeatability. See [NASA Glenn’s overview of tuft visualisation](https://www.grc.nasa.gov/www/k-12/airplane/tunvsmoke.html) and [figure 3 in the Texas A&M cylinder-flow report](https://ntrs.nasa.gov/api/citations/19870019090/downloads/19870019090.pdf#page=9).
 
@@ -20,4 +20,5 @@ The render depicts the starting position. Thread response, repeatability, physic
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.0** — Introduce *Swirling air behind an obstacle* with Czech and English instructions, printable illustrations and a 3D assembly model.

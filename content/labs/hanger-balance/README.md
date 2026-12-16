@@ -4,7 +4,7 @@ A scale built from a symmetrical coat hanger compares an eraser with matching sh
 
 ## 🧰 Setup
 
-Use a sturdy indoor drying rack over a clear floor. An adult checks the rack and fixes each string against the cup with tape. Set the two hang points at equal distances from the hook and establish a level baseline with empty cups. Reset the pencil cup each time. Stop if the rack moves and store loose strings away from young children. [Health Canada arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html)
+Use a sturdy indoor drying rack over a clear floor. An adult checks the rack and fixes each string against the cup with tape. Set the two hang points at equal distances from the hook and establish a level baseline with empty cups. Reset the pencil cup each time. Stop if the rack moves and store loose strings away from young children.
 
 Estimated consumables are CZK 5–20 using cups, string and tape. Reuse the rack, hanger, scissors, ruler, eraser and matching short coloured pencils. The amount is a planning estimate.
 
@@ -19,6 +19,7 @@ The model measured 34 cm between notches and floor clearances of 12.97 cm at lev
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Coat hanger scales* and update the supporting notes.
 - **v1.1** — Reword the prediction question, add checked-science sources and a tape-levelling adjustment step.
 - **v1.0** — Introduce *Coat hanger scales* with Czech and English instructions, printable illustrations and a 3D assembly model.

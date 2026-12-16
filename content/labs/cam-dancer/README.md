@@ -4,7 +4,7 @@ A plate cam turns against a small flat square and makes the dancer rise and fall
 
 ## 🧰 Setup
 
-Work at a dry, level indoor table. The adult makes holes, blunts the skewer and helps if parts bind. Stop before adjusting the mechanism and keep fingers clear of the axle. Use tape and a snug fit at the cam hole. Use a short straw that lets the skewer slide freely and a square foot wider than the cam's sideward contact shift. Cost estimate for consumed card, paper, straw, tape and skewer is CZK 5–25 using an old box. Reuse the round pencil and borrow drawing and cutting tools. [Health Canada arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html)
+Work at a dry, level indoor table. The adult makes holes, blunts the skewer and helps if parts bind. Stop before adjusting the mechanism and keep fingers clear of the axle. Use tape and a snug fit at the cam hole. Use a short straw that lets the skewer slide freely and a square foot wider than the cam's sideward contact shift. Cost estimate for consumed card, paper, straw, tape and skewer is CZK 5–25 using an old box. Reuse the round pencil and borrow drawing and cutting tools.
 
 ## 📐 Geometry
 
@@ -19,6 +19,8 @@ The model swept each cam through one revolution in 5° steps. The centred circle
 - An oval cam gives two rises per turn: unable to verify. No allowed source states it. The two rises per turn and the 1.00 cm travel per rise come from the lab's own geometry model.
 
 ## 📝 Changelog
+
+- Drop cutting and craft supervision links and keep the practical notes.
 
 - **v1.1** — Replace inaccessible sources for *Cam-driven dancer* and update the supporting notes.
 

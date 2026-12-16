@@ -25,7 +25,7 @@ The [model](scripts/negative_bridge.py) checks 11 ticks at 1 cm spacing on a 21 
 Estimated extra cost is CZK 0 with used paper, a household ruler and a child-appropriate pencil. The coloured marks in the illustration serve as a visual cue. Ordinary pencil marks with signs also work.
 
 - [OpenStax Prealgebra, Introduction to Integers](https://openstax.org/books/prealgebra/pages/3-1-introduction-to-integers) uses both a thermometer and a number line with equal intervals. This activity moves a paper pointer through three drops from the same start.
-- [Health Canada, Arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html) recommends age-appropriate craft materials and close supervision.
+- Use age-appropriate craft materials under close supervision.
 
 ## 🔬 Checked science
 
@@ -35,6 +35,7 @@ Estimated extra cost is CZK 0 with used paper, a household ruler and a child-app
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.2** — Add checked-science sources and specify cutting the scrap and the ruler and scissors supplies.
 - **v1.1** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.

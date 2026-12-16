@@ -8,7 +8,7 @@ Work at a dry, well-lit table. Cut each 12 × 2 cm strip alongside an original s
 
 For comparison, TAPPI T 511 measures folding endurance by folding a paper strip back and forth under controlled tension.[^1] Here the child stops at a first visible split and applies pressure by hand. Results describe the samples and the method used. Paper thickness, grain direction and pressure can all affect a comparison. The paper types vary as whole materials. The extension tests just the direction of the strip on the same sheet. For more on fold testing and directional properties, see [TAPPI T 511](https://www.tappi.org/contentassets/58af997fbe9b4f40a7545ee183554082/2025/t511-b-2-d-1-sarg.pdf).
 
-A grown-up supervises cutting and helps if needed. Use child-sized round-tipped scissors and cut at the table. Stop using the scissors if they slip or snag, and ask the grown-up to cut that strip. This setup follows [NHS Lothian occupational therapy guidance](https://children.nhslothian.scot/wp-content/uploads/2022/05/Learning-to-cut-with-scissors.pdf).
+A grown-up supervises cutting and helps if needed. Use child-sized round-tipped scissors and cut at the table. Stop using the scissors if they slip or snag, and ask the grown-up to cut that strip.
 
 Estimated consumables are CZK 0–10 using offcuts and a reused bag. Borrow scissors, a ruler and a pencil from the household kit. Timing is a 20-minute planning estimate. No new purchases are required.
 
@@ -25,6 +25,7 @@ The [scene](scripts/paper_fatigue.py) checks all nine material and pose combinat
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - Source paper folding and flex fatigue, and qualify the paper-clip analogy.
 - **v1.1** — Replace inaccessible sources for *Paper fatigue* and update the supporting notes.
 - **v1.1** — Clarify the strip-cutting step and the fatigue reason, and mark unverified claims.

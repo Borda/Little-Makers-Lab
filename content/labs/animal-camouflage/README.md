@@ -10,7 +10,7 @@ Allow about 20 minutes for ages 6–12. Estimate CZK 10–30 for part of a head 
 
 ## 🌱 Evidence
 
-[Research on optimal background matching](https://research-information.bris.ac.uk/ws/portalfiles/portal/122226800/20170709.full.pdf) documents how colour and texture matching can affect detection by predators. This game adapts that principle to a human locating coloured paper forms. Human searches depend on individual vision, and the two pieces can differ in lightness as well as hue. Rounded scissors and adult supervision follow [Gateshead Health's scissor skills guidance](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/).
+[Research on optimal background matching](https://research-information.bris.ac.uk/ws/portalfiles/portal/122226800/20170709.full.pdf) documents how colour and texture matching can affect detection by predators. This game adapts that principle to a human locating coloured paper forms. Human searches depend on individual vision, and the two pieces can differ in lightness as well as hue. Use rounded scissors with adult supervision.
 
 ## 📐 Geometry
 
@@ -22,6 +22,8 @@ The [model](scripts/animal_camouflage.py) uses 8.4 × 4.8 cm illustrative leaves
 - An animal that matches its background looks like part of it, so a searcher passes over it.[^2] A green grasshopper hiding in grass and the idea that the eye finds an animal by the edge where colour changes are unable to verify, so the card no longer states them.
 
 ## 📝 Changelog
+
+- Drop cutting and craft supervision links and keep the practical notes.
 
 - **v1.1** — Cite the Bristol full text for background matching.
 

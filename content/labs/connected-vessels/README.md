@@ -28,7 +28,7 @@ Only geometry has been checked. Kinking, tape adhesion, visibility, settling, th
 
 - [Stony Brook University’s equilibrium tubes](https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level) illustrate how depth determines water pressure. We vary one rim of a single tube with both surfaces open to air.
 - [Louisiana State University’s teaching lab safety rules](https://apa.lsu.edu/ehs/safety/research/general_teaching_labs_safety_rules.php) call for reporting spills immediately and prohibit mouth suction when pipetting. Follow the [family water guidance](../../guide/langs/en.md) and have an adult fill the tube from above with a dropper. Never use mouth suction.
-- [Drátek lists clear 8 × 10 mm tubing](https://dratek.cz/arduino-platforma/232112-pvc-hadicka-8-x-10-mm-1-metr.html) at CZK 35 per metre. Allow about CZK 40 with tape if buying a metre and reusing a box, tray, ruler and dropper. Ask for a 54 cm offcut or have an adult prepare it beforehand. This estimate excludes delivery. No purchase or physical test is recorded.
+- Clear 8 × 10 mm tubing was listed at CZK 35 per metre. Allow about CZK 40 with tape if buying a metre and reusing a box, tray, ruler and dropper. Ask for a 54 cm offcut or have an adult prepare it beforehand. This estimate excludes delivery. No purchase or physical test is recorded.
 
 ## 🔬 Checked science
 
@@ -39,6 +39,7 @@ Only geometry has been checked. Kinking, tape adhesion, visibility, settling, th
 
 ## 📝 Changelog
 
+- Drop shop and craft supervision links and keep the practical notes.
 - Source liquid levels and explain the open watering-can analogy.
 - **v1.1** — Cite LSU’s rules on spills and pipetting.
 - **v1.1** — Add checked-science sources, reword the question and steps, and flag the unverified watering-can example.

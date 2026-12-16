@@ -10,7 +10,7 @@ In the 3D model each ribbon measures 28 cm along its middle and 3 cm across. The
 
 ## 🧰 Supplies and site
 
-Work on a dry indoor table. Paper and short strips of paper tape cost an estimated CZK 0–15. Use a household pencil, ruler and round-tipped scissors. The figure is a planning estimate, with no purchase recorded. [The Department for Education's fine motor guidance](https://help-for-early-years-providers.education.gov.uk/areas-of-learning/physical-development/fine-motor-skills) supports adult help with scissors. Stop and re-tape the join if it lifts.
+Work on a dry indoor table. Paper and short strips of paper tape cost an estimated CZK 0–15. Use a household pencil, ruler and round-tipped scissors. The figure is a planning estimate, with no purchase recorded. An adult helps with scissors. Stop and re-tape the join if it lifts.
 
 ## 🔬 Checked science
 
@@ -20,6 +20,7 @@ Work on a dry indoor table. Paper and short strips of paper tape cost an estimat
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and have an adult cut the three strips, with labelled strips A to C.
 - **v1.0** — Introduce *Möbius strip* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

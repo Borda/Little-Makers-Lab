@@ -4,7 +4,7 @@ Does a larger lid fit more of its own diameters around the rim? The [constant pe
 
 ## 🧪 Family trial
 
-Use three clean, undamaged plastic lids of different diameters between 5 and 9 cm. Look for a straight cylindrical band at least 6 mm tall with no tabs or ridges. Set them on a table indoors. Supervise cutting while seated, use round-tipped scissors and stop if a lid cracks. The [NHS scissor guidance](https://childrenandfamilyhealthdevon.nhs.uk/resources/scissor-skills-pre-scissor-activities-and-types-of-scissors/) recommends rounded tips and supervision.
+Use three clean, undamaged plastic lids of different diameters between 5 and 9 cm. Look for a straight cylindrical band at least 6 mm tall with no tabs or ridges. Set them on a table indoors. Supervise cutting while seated, use round-tipped scissors and stop if a lid cracks.
 
 - Before measuring, predict whether the count grows with lid size. Use three strips from the same A4 sheet, each 29.7 cm long and 6 mm wide. Keep the same ruler, units and snug fit throughout.
 - Move the ruler across the lid to find the widest reading between opposite outside edges. Wrap the strip around that same edge once. Hold the starting end in place and mark the outer layer where it returns to the start.
@@ -31,10 +31,10 @@ These are geometry checks from `make model measuring-pi`. Each polygonal turn di
 
 - The circumference divided by the diameter is the same number, pi, for every circle, big or small.[^1] Paper strips give a scatter around it because of slack and an off-centre diameter, so the three quotients will not match exactly.
 - Pi is about 3.14 for everyday work.[^2] The card says "about 3.14" because pi never ends.
-- Children need supervision with sharp scissors, and scissors should have rounded ends.[^3]
 
 ## 📝 Changelog
 
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Replace inaccessible sources for *Discovering pi* and update the supporting notes.
 - **v1.1** — Rewrite the reason around pi and add checked-science sources on the circle ratio.
 - **v1.0** — Introduce *Discovering pi* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -42,5 +42,3 @@ These are geometry checks from `make model measuring-pi`. Each polygonal turn di
 [^1]: What Is Pi?, NASA. <https://www.nasa.gov/learning-resources/what-is-pi/>. "Pi is the circumference of a circle divided by the circle’s diameter." Fetched 2026-12-15.
 
 [^2]: What Is Pi?, NASA. <https://www.nasa.gov/learning-resources/what-is-pi/>. "Usually, the approximation of 3.14 is precise enough." Fetched 2026-12-15.
-
-[^3]: Scissor Skills, pre-scissor activities and types of scissors, Children and Family Health Devon (NHS). <https://childrenandfamilyhealthdevon.nhs.uk/resources/scissor-skills-pre-scissor-activities-and-types-of-scissors/>. "Children will need supervision for sharp scissors. Make sure that scissors have rounded rather than pointy ends for safety." Fetched 2026-12-15.

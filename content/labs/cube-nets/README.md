@@ -10,7 +10,7 @@ The model checks the folded geometry in centimetres. A and B cover all six faces
 
 ## 🧰 Supplies and site
 
-Use an indoor flat table. Three paper scraps cost an estimated CZK 0–10. A household ruler, pencil and round-tipped scissors should suffice. Estimates are planning figures, with no purchase recorded. [The Department for Education's fine motor guidance](https://help-for-early-years-providers.education.gov.uk/areas-of-learning/physical-development/fine-motor-skills) supports adult modelling and help with scissors. Stop if the paper tears and try with a clean sheet.
+Use an indoor flat table. Three paper scraps cost an estimated CZK 0–10. A household ruler, pencil and round-tipped scissors should suffice. Estimates are planning figures, with no purchase recorded. An adult can show the cut and help with scissors. Stop if the paper tears and try with a clean sheet.
 
 ## 🔬 Checked science
 
@@ -19,6 +19,7 @@ Use an indoor flat table. Three paper scraps cost an estimated CZK 0–10. A hou
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - Restore the canonical NRICH reference.
 - **v1.1** — Add checked-science sources and reword the net-copying step with dashed inner lines.
 - **v1.0** — Introduce *Folding nets into cubes* with Czech and English instructions, printable illustrations and a 3D assembly model.

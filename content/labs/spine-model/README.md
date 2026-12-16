@@ -6,7 +6,7 @@ Six squares of reused corrugated cardboard represent vertebrae. Five smaller squ
 
 Inside, on a clear table, use the same squares and cord in every trial. Compare bare cardboard, one centre insert and five inserts. Start with the layers just touching and the cord slack. Keep the squares on edge and bend gently in the same direction. Stop at the first contact between inside cardboard edges and sketch the outline from above. In the first condition, contact can occur before any bend. The inserts change the starting length of the stack as well as the space between neighbouring pieces. The model demonstrates the combined effect of spaces along a chain and leaves force, range of motion and the exact way different discs deform for other experiments.
 
-Reuse cardboard and clean foam. Estimated cost of portions used is CZK 0–50. Existing supplies cover a short cord and modelling clay. Reuse a pencil, ruler and round-tipped scissors. Estimate CZK 150 or less to replace the reusable tools. Place parts on modelling clay to make the holes with a pencil, supervise cutting and stop if a hole tears. Keep the cord and small foam pieces away from toddlers. [Devon NHS scissors guidance](https://childrenandfamilyhealthdevon.nhs.uk/resources/scissor-skills-pre-scissor-activities-and-types-of-scissors/) · [NHS baby and toddler safety](https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/)
+Reuse cardboard and clean foam. Estimated cost of portions used is CZK 0–50. Existing supplies cover a short cord and modelling clay. Reuse a pencil, ruler and round-tipped scissors. Estimate CZK 150 or less to replace the reusable tools. Place parts on modelling clay to make the holes with a pencil, supervise cutting and stop if a hole tears. Keep the cord and small foam pieces away from toddlers. [NHS baby and toddler safety](https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/)
 
 ## 📐 Geometry
 
@@ -20,6 +20,7 @@ The [model](scripts/spine_model.py) measures the punched meshes for all three st
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources on discs and vertebral tilt, and reword the foam-insert steps.
 - **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Model spine* with Czech and English instructions, printable illustrations and a 3D assembly model.

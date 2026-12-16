@@ -30,7 +30,7 @@ These are geometry checks. With equal gaps, the centre line continues the same v
 
 [University of Colorado Boulder’s pinhole demonstration](https://physicslabs.colorado.edu/demos/optics/geometrical-optics/pinhole/introducing-a-pinhole/) shows inverted images of vertically spaced LEDs. This adaptation moves one LED torch between heights. [University of Iowa’s demonstration](https://instructional-resources.physics.uiowa.edu/6a6121-pinhole-camera-pinhole-images) explains the importance of contrast in a dark room.
 
-Use only the LED torch indoors, never sunlight. Keep the light away from faces. Never look through the hole. Switch off if dazzled or if a card falls. Check that the battery cover is secure. Following the [Fenton History Center’s guidance on making holes in card](https://fentonhistorycenter.org/wp-content/uploads/2021/04/Fenton-Kids-Activity-Whirlygig-Instructions.pdf), only the adult uses the pointed skewer.
+Use only the LED torch indoors, never sunlight. Keep the light away from faces. Never look through the hole. Switch off if dazzled or if a card falls. Check that the battery cover is secure. Only the adult uses the pointed skewer.
 
 ## 🔬 Checked science
 
@@ -42,6 +42,7 @@ Use only the LED torch indoors, never sunlight. Keep the light away from faces. 
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Indoor pinhole camera* and update the supporting notes.
 - **v1.1** — Add checked-science sources on the pinhole image and note the unverified torch-light safety point.
 - **v1.0** — Introduce *Indoor pinhole camera* with Czech and English instructions, printable illustrations and a 3D assembly model.

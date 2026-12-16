@@ -8,7 +8,7 @@ Work at a washable indoor table. The adult places the green middle square at a s
 
 [CERN’s playdough activity](https://educational-resources.web.cern.ch/playdough-core-sampling/) uses transparent straws to extract cores and drawings to record them. Here the child presses and twists the straw to retrieve a sample. The family version isolates sampling position on one block and uses identical clear tubes to inspect the cores in place. The test can locate a patch at a sampled point. A smaller patch can fall between bores, and soft clay can compress or smear at the edge. Real drilling uses specialist equipment and the model illustrates the information that can be recovered in a core.
 
-Choose soft, ready-to-use modelling clay labelled for the child's age. An adult shortens the straw and checks for smooth ends. If the straw bends or collapses, stop and replace it before trying again. Keep craft supplies away from food, and wash hands after handling the clay. [Health Canada arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html)
+Choose soft, ready-to-use modelling clay labelled for the child's age. An adult shortens the straw and checks for smooth ends. If the straw bends or collapses, stop and replace it before trying again. Keep craft supplies away from food, and wash hands after handling the clay.
 
 Allow 25 minutes for ages 6–12 with an adult. Budget CZK 60–130 for modelling clay, paper and a straw, or reuse supplies. A ruler, scissors and coloured pencils can come from the household. Estimated replacement costs are CZK 40, 100 and 80 respectively. These amounts are planning estimates without a local price check or recorded purchase.
 
@@ -21,16 +21,14 @@ The [model](scripts/geological_core.py) uses the [dimensions](dimensions.yaml) t
 ## 🔬 Checked science
 
 - A drill core is a cylinder of rock that shows the layers in the order they lie, from top to bottom.[^1] The straw core in the card copies this order of layers.
-- Wash your hands after handling craft materials such as clay.[^2]
 - A core shows only the spot below the drill, and engineers drill many times to learn more: unable to verify. Two searches found no source in the allowed kinds that states this directly. The first half follows from the definition of a core, the second half is listed for the family.
 
 ## 📝 Changelog
 
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.2** — Replace inaccessible sources for *Geological core sample* and update the supporting notes.
 - **v1.2** — Reword the slab and drilling steps, rewrite the layer reason, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Geological core sample* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Drilling, Kansas Geological Survey (GeoKansas, University of Kansas). <https://geokansas.ku.edu/drilling>. "Each core, from top to bottom, contains a section of several different rock layers." Fetched 2026-12-15.
-
-[^2]: Arts and crafts safety, Health Canada. <https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html>. "Wash your hands thoroughly after crafting." Fetched 2026-12-15.

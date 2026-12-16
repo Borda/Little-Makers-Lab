@@ -19,7 +19,7 @@ Card stiffness, tape adhesion and the visibility of the rocking need a physical 
 ## 📚 Sources
 
 - [University of Regina, Math Central, A three-legged stool](https://mathcentral.uregina.ca/qq/database/qq.09.00/teri1.html) explains the support plane and the need to keep weight above the support triangle. The model uses a reproducible bump and two press marks to isolate rocking.
-- [Gateshead Health, Scissor Skills](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/) recommends rounded tips and practice cutting thin card. Adult help covers the stiff card used here.
+- Use rounded tips. Adult help covers the stiff card used here.
 
 ## 🔬 Checked science
 
@@ -29,6 +29,7 @@ Card stiffness, tape adhesion and the visibility of the rocking need a physical 
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and correct the dot positions and the rocking challenge.
 - **v1.0** — Introduce *Stool on a bump* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

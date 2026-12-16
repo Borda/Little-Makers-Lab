@@ -11,7 +11,7 @@ The centimetre-scale [model](scripts/gapless_mosaic.py) measures a 15 × 10 cm p
 Estimated additional cost is CZK 0 with coloured paper offcuts, reused card and borrowed tools. No retail purchase is needed.
 
 - [NRICH, Tessellating Triangles](https://nrich.maths.org/problems/tessellating-triangles-1) explores when and how triangles tile. This postcard compares circles, squares and joined right triangles.
-- [Leicestershire Partnership NHS Trust, Let me cut with scissors](https://www.leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2) gives guidance on safe scissor activities. Here the adult handles the cutting and puts the scissors away.
+- The adult handles the cutting and puts the scissors away.
 
 ## 🔬 Checked science
 
@@ -23,6 +23,7 @@ Estimated additional cost is CZK 0 with coloured paper offcuts, reused card and 
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v2.0** — Test circles and squares beside triangles, with new drawings, model and checked tiling sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Mosaic without gaps* with Czech and English instructions, printable illustrations and a 3D assembly model.

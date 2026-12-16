@@ -11,8 +11,8 @@ The model measures aligned 8 × 8 cm faces and a total thickness of 0.564 cm in 
 ## 🧰 Sources and supplies
 
 - Board bends differently with flute orientation. The household comparison keeps dimensions and layer count fixed and observes a small hand-applied bend. [Four-point bending study abstract on Crossref](https://api.crossref.org/works/10.1002/pts.2471)
-- An adult cuts clean, dry cardboard with scissors. Use labelled school glue suitable for cardboard. [CPSC Art and Craft Safety Guide](https://www.cpsc.gov/s3fs-public/5015.pdf#page=5)
-- Reuse an uncreased section of a single-wall packaging box. Estimated consumables are CZK 30–40 when buying a whole glue stick, with a lower shared cost. Scissors, a ruler and pencil are household tools. [Koh-i-Noor school glue](https://eshop.koh-i-noor.cz/cs/%70rodukt/lepici-tycinka-36g)
+- An adult cuts clean, dry cardboard with scissors. Use labelled school glue suitable for cardboard.
+- Reuse an uncreased section of a single-wall packaging box. Estimated consumables are CZK 30–40 when buying a whole glue stick, with a lower shared cost. Scissors, a ruler and pencil are household tools.
 
 ## 🔬 Checked science
 
@@ -21,6 +21,7 @@ The model measures aligned 8 × 8 cm faces and a total thickness of 0.564 cm in 
 
 ## 📝 Changelog
 
+- Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Layered cardboard* and update the supporting notes.
 - **v1.1** — Add checked-science sources on bending direction and clarify the ruler lift and reason text.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.

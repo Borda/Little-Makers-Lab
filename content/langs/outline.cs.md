@@ -2,31 +2,31 @@
 
 ## 📚 Obsah encyklopedie
 
-Kniha obsahuje **406 pokusů ve 20 kapitolách**. Osnova obsahuje 458 námětů. [Průvodce značkami](../guide/langs/cs.md) vysvětluje pět fází, stav ověření, obtížnost a značky u jednotlivých kroků.
+Kniha obsahuje **406 pokusů ve 20 kapitolách**. Osnova obsahuje 482 námětů. [Průvodce značkami](../guide/langs/cs.md) vysvětluje pět fází, stav ověření, obtížnost a značky u jednotlivých kroků.
 
 ✓ označuje námět s hotovým návodem v knize. Fyzické ověření a vyzkoušení s dětmi ukazují razítka u návodu.
 
 | Č.  | Kapitola                       | Příklady projektů                       | Náměty | Návody v knize |
 | --- | ------------------------------ | --------------------------------------- | ------ | -------------- |
-| 01  | ⚙️ Jednoduché stroje           | Jeřáb, kladkostroj, vačkový mechanismus | 22     | 20             |
-| 02  | 🚗 Vozidla a doprava           | Autíčko na gumičku, autobus, lanovka    | 24     | 20             |
-| 03  | 💧 Voda a hydraulika           | Ponorka, přehrada, hydraulická ruka     | 22     | 20             |
-| 04  | 🌬️ Vzduch a létání             | Kluzák, padák, vznášedlo                | 22     | 20             |
-| 05  | 🏗️ Stavby                      | Mosty, kopule, simulátor zemětřesení    | 21     | 21             |
-| 06  | 🔦 Světlo a barvy              | Periskop, kaleidoskop, kamera           | 23     | 21             |
-| 07  | 🎵 Zvuky a vibrace             | Kytara, ozvěna, tlumení vibrací         | 24     | 20             |
-| 08  | 🧪 Kuchyňská chemie            | Indikátor pH, emulze, chromatografie    | 21     | 20             |
+| 01  | ⚙️ Jednoduché stroje           | Jeřáb, kladkostroj, vačkový mechanismus | 25     | 20             |
+| 02  | 🚗 Vozidla a doprava           | Autíčko na gumičku, autobus, lanovka    | 25     | 20             |
+| 03  | 💧 Voda a hydraulika           | Ponorka, přehrada, hydraulická ruka     | 24     | 20             |
+| 04  | 🌬️ Vzduch a létání             | Kluzák, padák, vznášedlo                | 24     | 20             |
+| 05  | 🏗️ Stavby                      | Mosty, kopule, simulátor zemětřesení    | 22     | 21             |
+| 06  | 🔦 Světlo a barvy              | Periskop, kaleidoskop, kamera           | 27     | 21             |
+| 07  | 🎵 Zvuky a vibrace             | Kytara, ozvěna, tlumení vibrací         | 26     | 20             |
+| 08  | 🧪 Kuchyňská chemie            | Indikátor pH, emulze, chromatografie    | 22     | 20             |
 | 09  | 🧱 Materiály                   | Nenewtonská kapalina, kompozity         | 23     | 20             |
-| 10  | 🌡️ Teplo a energie             | Termoska, solární ohřívač               | 22     | 21             |
-| 11  | 📐 Geometrie a matematika      | Plán pokoje, vzory, měření výšek        | 23     | 20             |
-| 12  | 🎲 Čísla a pravděpodobnost     | Galtonova deska, pravděpodobnostní hry  | 23     | 21             |
+| 10  | 🌡️ Teplo a energie             | Termoska, solární ohřívač               | 23     | 21             |
+| 11  | 📐 Geometrie a matematika      | Plán pokoje, vzory, měření výšek        | 25     | 20             |
+| 12  | 🎲 Čísla a pravděpodobnost     | Galtonova deska, pravděpodobnostní hry  | 24     | 21             |
 | 13  | 🌍 Země a geologie             | Model řeky, vrásnění, seismograf        | 22     | 20             |
 | 14  | 🌱 Rostliny a příroda          | Model opylování, šíření semen           | 25     | 20             |
-| 15  | 🫀 Tělo a smysly               | Mechanická ruka, model plic             | 24     | 20             |
+| 15  | 🫀 Tělo a smysly               | Mechanická ruka, model plic             | 26     | 20             |
 | 16  | 🪐 Vesmír a hvězdy             | Fáze Měsíce, jas a barvy hvězd          | 25     | 20             |
-| 17  | ⚡ Elektřina a magnetismus     | Elektrický kvíz, osvětlení domečku      | 23     | 20             |
+| 17  | ⚡ Elektřina a magnetismus     | Elektrický kvíz, osvětlení domečku      | 24     | 20             |
 | 18  | 🤖 Automatizace a logika       | Třídicí linka, mechanický robot         | 22     | 20             |
-| 19  | 🌦️ Počasí a atmosféra          | Srážkoměr, vítr, předpověď              | 22     | 20             |
+| 19  | 🌦️ Počasí a atmosféra          | Srážkoměr, vítr, předpověď              | 23     | 20             |
 | 20  | 🏕️ Výpravy a přežití v přírodě | Orientace, přístřeší, signály           | 25     | 22             |
 
 ## 💡 Pracovní náměty
@@ -67,6 +67,9 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - **Spojka ze dvou víček** – Přitiskni k sobě dvě víčka plochými stranami a zkus, jak silně je musíš tisknout, aby se při otáčení jednoho roztočilo i druhé.
 - ✓ **Otvírák na víčka** – Nasaď na víčko lahve kartonový kotouč 4, 8 nebo 12 cm a spočítej, kolik prstů na jeho okraji víčkem pohne.
 - ✓ **Šplhající panáček** – Protáhni dvě šňůrky šikmými brčky na zádech panáčka a zjisti, jak za ně střídavě tahat, aby vyšplhal nahoru.
+- **Kužel do kopce** – Pusť dvojitý papírový kužel po rozbíhavých pravítkách a sleduj jeho cestu mezi užším a širším koncem.
+- **Zavěšené kladívko** – Zavěs lehké kladívko na pravítko opřené o okraj stolu a hledej polohu, ve které soustava drží.
+- **Řetízek přes okraj** – Vytáhni konec dlouhého korálkového řetízku z nádoby přes její okraj a sleduj tvar padajícího oblouku.
 
 ### 02 • 🚗 Vozidla a doprava
 
@@ -96,6 +99,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Kolesová loď** – Lopatkovým kolem naviň gumičku na zádi loďky, pusť kolo, až je loďka na vodě, a porovnej směr plavby po navinutí na jednu a na druhou stranu.
 - ✓ **Kolik jízd zvládne autobus?** – Převez dvanáct cestujících mezi zastávkami a spočítej, kolik jízd tam potřebuješ se dvěma, čtyřmi a šesti místy.
 - ✓ **Stihneš přestup?** – Na papírové mapě porovnej cestu přímou linkou a kratší trasu s přestupem, když na druhý spoj musíš čekat.
+- **Cívka na provázku** – Táhni za provázek navinutý na cívce pod různými úhly a sleduj, kterým směrem se cívka kutálí.
 
 ### 03 • 💧 Voda a hydraulika
 
@@ -123,6 +127,8 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Přepážka v nádrži** – Vlož doprostřed průhledné nádoby přepážku a porovnej, jak se při zastavení rozlévá voda s přepážkou a bez ní.
 - ✓ **Odbočka v potrubí** – Rozděl proud vody do dvou hadiček a porovnej, kolik vody nateče do každé misky, když jednu hadičku trochu přiskřípneš.
 - ✓ **🧑 Proud za kamenem** – Z vyhlídky za zábradlím s dospělým sleduj pěnu na řece a zakresli, kde se za kamenem vrací proti proudu.
+- **Sklenice s kartičkou** – Nad dřezem obrať sklenici vody přikrytou pevnou kartičkou a sleduj, co se stane, když kartičku pustíš.
+- **Barvy ve sirupu** – Mezi dva průhledné kelímky se sirupem přidej kapky barvy, vnitřním kelímkem pomalu otoč a pak jej vrať zpět.
 
 ### 04 • 🌬️ Vzduch a létání
 
@@ -150,6 +156,8 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Větrání domečku** – Přidrž u okna papírového domečku třásně z kapesníčku a při ovívání dveří zjisti, kterým oknem vzduch uniká.
 - ✓ **Vrtule na klice** – Roztoč klikou papírovou vrtuli a podle třásní z kapesníčku zjisti, kam žene vzduch při otáčení na každou stranu.
 - ✓ **Bubliny na provázku** – Namoč smyčku z provázku do bublifuku a zkus pomalou chůzí vytáhnout z blány co nejdelší bublinu.
+- **Vzduchové dělo** – Vypusť z krabice s kulatým otvorem krátký proud vzduchu a zkus jím rozhýbat lehký papírový terč.
+- **Míček v proudu vzduchu** – Podrž lehký míček v proudu studeného vzduchu z fénu a pomalu měň směr proudu.
 
 ### 05 • 🏗️ Stavby
 
@@ -176,6 +184,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Tunel pod pískem** – Upěchuj vlhký písek kolem kartonové trubky a porovnej tvar vjezdu před jejím vytažením a po něm.
 - ✓ **Dilatační spára** – Přibliž k sobě konce dvou kartonových dílů silnice a porovnej, kdy se silnice vyboulí s mezerou mezi díly a kdy bez ní.
 - ✓ **Dveře se zarážkou** – Přesuň zarážku na kartonové podlaze blíž k pantu a porovnej, jak široký průchod zůstane pro figurku.
+- **Stolek na provázcích** – Napni provázky mezi dvěma částmi modelu stolku a vyzkoušej, jak se horní část drží nad podstavcem.
 
 ### 06 • 🔦 Světlo a barvy
 
@@ -204,6 +213,10 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - **Světelná stopa** – Zakryj půlku svíticí samolepky kartonem, posviť na ni baterkou a ve tmě po odkrytí porovnej obě poloviny.
 - ✓ **Pohyblivé vlny ze síťky** – Polož na sebe dva kousky síťky a jedním pomalu otáčej, až uvidíš široké vlny.
 - ✓ **Fotoaparát z krabic** – Posouvej plátno z pauzovacího papíru za lupou a změř, o kolik se posune mezi zaostřením na krajinu a na rám okna 1 m od lupy.
+- **Sklo v oleji** – Ponoř malou čirou skleněnou nádobku do oleje a porovnej, jak dobře vidíš její stěnu ve vodě a v oleji.
+- **Šipka za sklenicí** – Postav sklenici před nakreslenou šipku a pozoruj šipku při dolévání vody z různých vzdáleností.
+- **Černobílá barevná káča** – Roztoč černobílý kotouč s obloučky a sleduj, jaké barvy na něm při otáčení vidíš.
+- **Barevná lepicí páska** – Nalep vrstvy průhledné pásky na čirou fólii a prohlížej je mezi světlou obrazovkou a polarizačními brýlemi.
 
 ### 07 • 🎵 Zvuky a vibrace
 
@@ -233,6 +246,8 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Zvuková mapa lesa** – Doma si nakresli na papír kruh a z lesní cesty do něj pět minut zakresluj, odkud a z jaké dálky slyšíš různé zvuky.
 - ✓ **Jak ztišit vibrace** – Ťukni na krabičku na stole, pak ji podlož houbičkou a porovnej, jak silně cítíš chvění v desce stolu.
 - ✓ **Vlny na laně** – Rozkmitej švihadlo přivázané ke sloupku ve výšce pasu a při třech tempech porovnej počet oblouků i pohyb stužky uprostřed.
+- **Matice v balónku** – Roztoč kovovou matici uvnitř nafouknutého balónku a poslouchej, jak se zvuk mění s rychlostí.
+- **Ramínkové zvony** – Zavěs kovové ramínko na provázky a porovnej zvuk lehkého úderu při poslechu vzduchem a přes provázky.
 
 ### 08 • 🧪 Kuchyňská chemie
 
@@ -259,6 +274,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Škrob z brambory** – Propláchni nastrouhanou bramboru v misce s vodou a po čtvrt hodině opatrně slij vodu a prozkoumej dno.
 - ✓ **Krystalky na talířku** – Rozetři kapku silně slané vody po tmavém talířku a po zaschnutí lupou prozkoumej tvary krystalků.
 - ✓ **Pátrání po tuku** – Rozmáčkni mezi listy papíru slunečnicové semínko a kousek jablka a po zaschnutí prohlédni obě stopy proti světlu.
+- **Barvy v mléce** – Kápni potravinářské barvy na mléko a sleduj, co se s nimi stane po dotyku tyčinkou s kapkou saponátu.
 
 ### 09 • 🧱 Materiály
 
@@ -314,6 +330,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Dráha do kopce** – Pusť kuličku z vyznačeného místa v prohnutém žlábku a označ, jak vysoko vyjede na protější straně.
 - ✓ **Spřažená kyvadla** – Na společnou šňůru zavěs dvě stejně dlouhá kyvadla, rozhýbej jedno a sleduj, kdy se druhé rozhoupe víc.
 - ✓ **🧑 Tetelící se vzduch** – Pozoruj chvění obrysů nad rozpálenou dlažbou nebo s dospělým z bezpečného odstupu nad ohněm, který hlídá.
+- **Led na povel** – S dospělým opatrně ochlaď neotevřenou láhev čisté vody a sleduj, co se po jemném poklepání uvnitř objeví.
 
 ### 11 • 📐 Geometrie a matematika
 
@@ -342,6 +359,8 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - **Kde je střed kruhu** – Přelož papírový kruh dvěma různými směry přesně napůl a ověř kružítkem, kde se přehyby protínají.
 - ✓ **Vzor na dlažbě** – Poskládej barevné čtverce podle opakujícího se pravidla a odhal, které dílky v řadě chybí.
 - **Fotka bez natahování** – Zvětši obrázek v síti na dvojnásobnou šířku a zjisti, jak musíš změnit výšku, aby míč zůstal kulatý.
+- **Průchod pohlednicí** – Přelož papírovou kartičku, prostříhej ji střídavě z obou stran a rozlož vzniklý otvor.
+- **Papírový flexagon** – Slož pás trojúhelníků do šestiúhelníku a překlápěním hledej jeho skryté plochy.
 
 ### 12 • 🎲 Čísla a pravděpodobnost
 
@@ -370,6 +389,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - **Dvoje tikající hodiny** – Na časové ose označ každou čtvrtou a každou šestou sekundu a zjisti, kdy se obě značky znovu potkají.
 - ✓ **Honba za neznámou** – Vlož do tří obálek stejný počet kartiček, přidej dvě volné a nech kamaráda z celkového počtu odvodit obsah jedné obálky.
 - ✓ **Sčítání ptáků na zahradě** – Z okna si po minutách zapisuj počty ptáků na zahradě a zjisti, proč součet pozorování nemusí odpovídat počtu různých ptáků.
+- **Kostky bez vítěze** – Porovnej všechny možné dvojice výsledků tří zvláštních kostek a zjisti, kterou by sis vybral proti soupeřově kostce.
 
 ### 13 • 🌍 Země a geologie
 
@@ -456,6 +476,8 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - **Tep v rytmu kroků** – Nahmatej si na zápěstí tep a porovnej počet úderů za půl minuty před chůzí na místě a po ní.
 - ✓ **Čelist v pohybu** – Polož si prsty před uši a porovnej, jak se čelist pohne při otevření úst a jak při posunutí brady dopředu.
 - ✓ **Záhyby ve střevě** – Vylož vnitřek papírové trubky skládaným papírem a po rozložení porovnej jeho šířku s obvodem trubky.
+- **Vznášející se paže** – Jemně tlač hřbety rukou proti zárubním, potom ustup a sleduj, co dělají uvolněné paže.
+- **Kyvadlo a tmavé sklo** – Sleduj kyvadlo kývající se ze strany na stranu a porovnej jeho dráhu s tmavým sklem před jedním okem a bez něj.
 
 ### 16 • 🪐 Vesmír a hvězdy
 
@@ -514,6 +536,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Proud a střelka** – Porovnej polohu střelky na obrázcích před zapnutím a po zapnutí obvodu nebo ji pozoruj u vypůjčené stavebnice s kompasem.
 - **Dynamo na kliku** – Otáčej klikou ruční svítilny bez akumulátoru a sleduj, jak se s rychlostí otáčení mění jas světla.
 - ✓ **Elektrické auto** – Změř, za kolik sekund ujede autíčko 1 m s novými a se slabšími bateriemi.
+- **Ohýbání proudu vody** – Přibliž nabitý balónek k tenkému proudu vody a sleduj, jak se proud pohne.
 
 ### 18 • 🤖 Automatizace a logika
 
@@ -568,6 +591,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Voda ve sněhu** – Nech roztát stejně vysoké vrstvy sypkého a upěchovaného ledu a porovnej množství vody.
 - ✓ **Blesk a hrom** – Na cvičné časové ose porovnej prodlevy mezi bleskem a hromem a seřaď bouřky podle vzdálenosti.
 - ✓ **Souboj předpovědí** – Porovnej tři cvičné předpovědi s naměřenými teplotami a dej bod za každou odchylku do dvou stupňů včetně.
+- **Oblak v lahvi** – S dospělým připrav průhlednou láhev s trochou vody, stlač ji a po uvolnění sleduj změnu uvnitř.
 
 ### 20 • 🏕️ Výpravy a přežití v přírodě
 

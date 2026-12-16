@@ -17,7 +17,7 @@ The model checks fit. Cutting tolerance, card stiffness, friction, stability dur
 ## 💡 Sources
 
 - The [Exploratorium arch demonstration](https://annex.exploratorium.edu/structures/francais/class-english/archedbridge.html) uses a removable form and outer supports that receive the push from the angled blocks. This card uses foam wedges on a folded card form and records movement in repeated pulls.
-- The [CPSC Art and Craft Safety Guide](https://www.cpsc.gov/Safety-Education/Safety-Guides/hobbies/art-and-craft-safety-guide) informs adult supervision. The adult cuts the foam with the craft knife.
+- The adult cuts the foam with the craft knife.
 
 ## 🔬 Checked science
 
@@ -27,6 +27,7 @@ The model checks fit. Cutting tolerance, card stiffness, friction, stability dur
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - Cite adult supervision for foam cutting.
 - **v1.1** — Add checked-science sources and clarify the wedge wording and support steps.
 - **v1.0** — Reuse shared 3D helpers for mesh construction.

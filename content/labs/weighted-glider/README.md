@@ -5,7 +5,7 @@ Move the same piece of sticky tack along one folded glider and compare the appar
 ## 🔎 Design and sources
 
 - The [FAA Glider Flying Handbook, chapter 5](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/glider_handbook/faa-h-8083-13a.pdf#page=80) links a glider's fore-aft balance to its pitch response. The paper test moves one small mass to change the balance point while holding total mass and wing shape fixed. The resulting path depends on the actual folds, tack and launch and is left for the child to observe.
-- The [Chandra X-ray Center paper aircraft activity](https://chandra.si.edu/make/images/paper_airplanes.pdf) advises avoiding people and animals and identifies the launch angle as an influence on flight. The card uses gentle waist-height launches and soft sticky tack for ballast.
+- The [Chandra X-ray Center paper aircraft activity, archived copy of 2026-05-16](https://web.archive.org/web/20260516055240/https://chandra.si.edu/make/images/paper_airplanes.pdf) advises avoiding people and animals and identifies the launch angle as an influence on flight. The card uses gentle waist-height launches and soft sticky tack for ballast.
 - Estimated consumables cost is CZK 2–15 from reused paper and a piece of household sticky tack. Ordinary ruler and pencil are reusable. No purchases recorded.
 
 ## 📐 Geometry
@@ -19,6 +19,7 @@ The Blender build checked a 2 cm spine, a 17 cm spread across the wings and the 
 
 ## 📝 Changelog
 
+- Point the paper aircraft source at an archived copy, because the publisher page stopped answering.
 - **v1.1** — Add checked-science sources and reword the prediction, steps and challenges.
 - **v1.0** — Introduce *Glider with a sliding weight* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

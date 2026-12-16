@@ -21,7 +21,7 @@ The pencil width, paper thickness, pleats and band dimensions represent one poss
 
 ## 💡 Sources
 
-The [Melbourne Symphony Orchestra’s kazoo activity](https://melbournesymphonyorchestra-assets.s3.amazonaws.com/assets/File/5768.pdf) uses baking paper, a rubber band and a pencil hole. [BBC Children in Need](https://www.bbcchildreninneed.co.uk/changing-lives/pudsey-crafts/pudsey-crafts-homemade-kazoos/) assigns cutting and piercing to adults. [Scientific American](https://www.scientificamerican.com/article/can-you-kazoo/) explains how a vibrating membrane adds a buzz to the voice and tests a central vent and fingertip contact. This card keeps the vent open and compares three moments in one note.
+The [Melbourne Symphony Orchestra’s kazoo activity](https://melbournesymphonyorchestra-assets.s3.amazonaws.com/assets/File/5768.pdf) uses baking paper, a rubber band and a pencil hole. Cutting and piercing are adult jobs. [Scientific American](https://www.scientificamerican.com/article/can-you-kazoo/) explains how a vibrating membrane adds a buzz to the voice and tests a central vent and fingertip contact. This card keeps the vent open and compares three moments in one note.
 
 ## 🔬 Checked science
 
@@ -32,6 +32,7 @@ The [Melbourne Symphony Orchestra’s kazoo activity](https://melbournesymphonyo
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Cite the NIDCD explanation of vocal fold vibration.
 - **v1.1** — Reword the covered-hole prediction and reason, and add checked-science sources on the membrane.
 - **v1.0** — Introduce *Paper buzzer* with Czech and English instructions, printable illustrations and a 3D assembly model.

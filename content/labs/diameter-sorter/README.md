@@ -4,7 +4,7 @@ What is the smallest hole that lets each ball through? The [track switch](../mar
 
 ## 🧪 Family trial
 
-Use a stable indoor table. Cut the three openings across the middle of stiff cardboard with 2 cm between neighbouring cut edges. The adult cuts on a mat and puts the knife away before the tests. Tape one long edge to the matching side of the open box so the lid can lift to retrieve each ball. Stop if the lid bends or the hinge peels. [National Society for Education in Art and Design cutting guidance](https://www.nsead.org/resources/health-safety/h-s-machines-equipment-tools-and-processes/h-s-cutting-tools/)
+Use a stable indoor table. Cut the three openings across the middle of stiff cardboard with 2 cm between neighbouring cut edges. The adult cuts on a mat and puts the knife away before the tests. Tape one long edge to the matching side of the open box so the lid can lift to retrieve each ball. Stop if the lid bends or the hinge peels.
 
 Make three tightly crumpled, fully taped scrap-paper balls. Check their diameters in two directions to spot obvious flattening and keep each at least 5 cm across. Use only large, light balls with no detachable pieces. The U.S. small ball definition uses a 44.4 mm opening and a gravity test. The 5 cm minimum here is a project design choice. [CPSC small ball factsheet](https://www.cpsc.gov/s3fs-public/282.pdf)
 
@@ -22,6 +22,8 @@ The [model](scripts/diameter_sorter.py) checks the fixed aperture walls and comp
 - The U.S. small-ball threshold is a 44.4 mm diameter, so the 5 cm minimum ball here stays above it.[^4] The factsheet states the diameter only; the 5 cm minimum is a design choice of this lab.
 
 ## 📝 Changelog
+
+- Drop cutting and craft supervision links and keep the practical notes.
 
 - **v1.1** — Cite the US corn grading standard for round sieve openings.
 

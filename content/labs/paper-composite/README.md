@@ -9,8 +9,8 @@ The three pairs measure 8 × 8 cm. Each starts with a 2 cm centred slit through 
 ## 🧰 Sources and supplies
 
 - Fibres can reinforce a surrounding material and their arrangement affects how the composite responds. Paper and cotton make a simple way to watch whether a thread spans or redirects a tear. [TeachEngineering on matrix and reinforcement](https://www.teachengineering.org/activities/uoh_matlsci_lesson01_activity1)
-- Use labelled school glue at an indoor table, keep the short threads loose and discard offcuts. An adult makes the starter slits. Pull slowly away from faces and stop before jerking. [CPSC Art and Craft Safety Guide](https://www.cpsc.gov/s3fs-public/5015.pdf#page=5)
-- Estimated consumables are CZK 30–45 if buying a whole glue stick and using scrap thread. Reuse an uncreased sheet and borrow scissors and a ruler. [Koh-i-Noor school glue](https://eshop.koh-i-noor.cz/cs/%70rodukt/lepici-tycinka-36g)
+- Use labelled school glue at an indoor table, keep the short threads loose and discard offcuts. An adult makes the starter slits. Pull slowly away from faces and stop before jerking.
+- Estimated consumables are CZK 30–45 if buying a whole glue stick and using scrap thread. Reuse an uncreased sheet and borrow scissors and a ruler.
 
 ## 🔬 Checked science
 
@@ -21,6 +21,7 @@ The three pairs measure 8 × 8 cm. Each starts with a 2 cm centred slit through 
 
 ## 📝 Changelog
 
+- Drop shop and craft supervision links and keep the practical notes.
 - **v1.2** — Retitle the lab, rewrite the prediction, reason and steps, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Paper and thread composite* with Czech and English instructions, printable illustrations and a 3D assembly model.

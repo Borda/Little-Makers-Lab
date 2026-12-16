@@ -25,7 +25,7 @@ Estimated additional cost is CZK 0 with household paper and pencils. Use an ordi
 ## 📚 Sources
 
 - [University of Houston, Sieve of Eratosthenes](https://www.math.uh.edu/~irina/MATH3336/3336Notes/3336S43.pdf#page=3) illustrates the hundred-square sieve and its successive passes. This card adds count predictions before three checkpoints.
-- [Health Canada, Arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html) recommends age-appropriate craft materials and close supervision.
+- Use age-appropriate craft materials under close supervision.
 
 ## 🔬 Checked science
 
@@ -36,6 +36,7 @@ Estimated additional cost is CZK 0 with household paper and pencils. Use an ordi
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Change the grid to 20 × 20 cm, add stage guesses, reword the challenge, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Prime number sieve* with Czech and English instructions, printable illustrations and a 3D assembly model.

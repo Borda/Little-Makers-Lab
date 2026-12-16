@@ -4,7 +4,7 @@ Where does a marked cup complete more turns in one minute? Ages 8–12 with an a
 
 ## 🧪 Family trial
 
-Use four clean, matching paper cups about 5 cm across and 5 cm deep, two sturdy corrugated card strips, tape, a blunt eraser pencil, a short straight pin and modelling clay. Make a right-angled cross and tape a cup onto each end with the rim resting on the arm. Follow the top-view drawing so all mouths face around the pivot in the same sense. Put the dark mark on the outer side of one cup where it is visible from above. An adult makes a straight hole through the centre, holds the pin and buries the tip in the eraser. Keep about 1 mm slack between the pin head and upper arm. Turn the rotor by hand before testing and stop if a cup or the pin loosens. Remove the pin for storage. See the [CPSC craft guidance](https://www.cpsc.gov/s3fs-public/pdfs/5015.pdf#page=5).
+Use four clean, matching paper cups about 5 cm across and 5 cm deep, two sturdy corrugated card strips, tape, a blunt eraser pencil, a short straight pin and modelling clay. Make a right-angled cross and tape a cup onto each end with the rim resting on the arm. Follow the top-view drawing so all mouths face around the pivot in the same sense. Put the dark mark on the outer side of one cup where it is visible from above. An adult makes a straight hole through the centre, holds the pin and buries the tip in the eraser. Keep about 1 mm slack between the pin head and upper arm. Turn the rotor by hand before testing and stop if a cup or the pin loosens. Remove the pin for storage.
 
 Build on an indoor table, then take the rotor to an adult-approved garden. Choose one open spot and one spot sheltered by a wall or hedge. Use the same height and a stable, level surface such as the same portable stool at each site. Keep your body out of the airflow. Put the marked cup facing your counting position before starting. Count every return to that position during one minute, including zero if the cup stays still. Compare the open spot between two sheltered readings. Take the instrument home after the trial. A difference between the two runs in shelter can show that the air itself changed during the comparison.
 
@@ -27,6 +27,7 @@ The [model](scripts/cup_anemometer.py) uses [centimetres](dimensions.yaml) and c
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.2** — Shorten the English text, clarify the wind reason and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cup anemometer* with Czech and English instructions, printable illustrations and a 3D assembly model.

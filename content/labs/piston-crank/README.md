@@ -32,7 +32,7 @@ The six-page Czech guide was proofed in both editions. The PDF cutting sheet ret
 ## 📚 Sources and adaptations
 
 - [NASA’s Bore and Stroke](https://www.grc.nasa.gov/www/K-12/airplane/stroke.html) describes the two extremes of piston travel half a revolution apart. The cardboard linkage isolates that geometry. Two pin holes let the child change the crank radius while keeping the connecting rod length fixed.
-- The US Consumer Product Safety Commission’s [Art and Craft Safety Guide](https://www.cpsc.gov/Safety-Education/Safety-Guides/hobbies/art-and-craft-safety-guide) and [small parts guidance](https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Small-Parts-for-Toys-and-Childrens-Products) inform the supervision and storage precautions. Cutting cardboard, piercing holes and handling split pins are adult jobs here.
+- The US Consumer Product Safety Commission’s [small parts guidance](https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Small-Parts-for-Toys-and-Childrens-Products) informs the storage precautions. Cutting cardboard, piercing holes and handling split pins are adult jobs here.
 
 ## 🔬 Checked science
 
@@ -42,6 +42,7 @@ The six-page Czech guide was proofed in both editions. The PDF cutting sheet ret
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add a check-square step, correct the rail offset to 21 mm and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Piston and crank* with Czech and English instructions, printable illustrations and a 3D assembly model.

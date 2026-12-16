@@ -20,7 +20,7 @@ The 15-minute duration and ages 5–12 with assistance are estimates. Allow abou
 
 - [Harn Museum of Art, Watercolor Resist Painting](https://harn.ufl.edu/resources/watercolor-resist-painting/) shows how wax crayon marks repel the water in watercolour paint. The card compares plain water drops on coated and uncoated halves of the same sheet after 30 seconds.
 - [Sesame Workshop, Science Experiments Using Water](https://sesameworkshop.org/resources/science-experiments-using-water/) describes adult help and the contrast between a bead on waxed paper and water soaking into absorbent paper.
-- [US Consumer Product Safety Commission, Art Materials](https://www.cpsc.gov/FAQ/art-materials) covers children's crayons and safety labelling. Follow the [family water guidance](../../guide/langs/en.md) during the trial.
+- Use labelled children's crayons. Follow the [family water guidance](../../guide/langs/en.md) during the trial.
 
 ## 🔬 Checked science
 
@@ -31,6 +31,7 @@ The 15-minute duration and ages 5–12 with assistance are estimates. Allow abou
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Refresh the sources and supporting notes for *Waxed paper*.
 - **v1.1** — Add checked-science sources on drop shape and seepage through wax gaps.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.

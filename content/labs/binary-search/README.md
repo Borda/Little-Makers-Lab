@@ -4,7 +4,7 @@ How many cards do you turn over to find a number? In the [grid algorithm](../gri
 
 ## 🧪 Family trial
 
-Use seven matching, opaque paper scraps and a pencil at an indoor table. The pictured cards measure 5 × 8 cm. Smaller scraps work if two digits fit and the backs hide the numbers. Choose a pencil intended for children, following the [CPSC Art and Craft Safety Guide, page 5](https://www.cpsc.gov/s3fs-public/blk_media_5015.pdf#page=5). Estimated extra cost is CZK 0 with scraps and a household pencil. Ages 7–12 and 15 minutes are estimates.
+Use seven matching, opaque paper scraps and a pencil at an indoor table. The pictured cards measure 5 × 8 cm. Smaller scraps work if two digits fit and the backs hide the numbers. Choose a pencil intended for children. Estimated extra cost is CZK 0 with scraps and a household pencil. Ages 7–12 and 15 minutes are estimates.
 
 1. Write 1, 3, 4, 7, 10, 12 and 15 on separate cards. Sort them from left to right. Have an adult check the order. Turn each card face down in its own place. If the order gets mixed up, pause and rebuild the row.
 2. Vary only the target. For each search, predict how many cards you will reveal. Always turn over the middle card of the remaining row, even if you remember the answer. Stop on a match. Otherwise keep just the side that can contain the target.
@@ -29,10 +29,10 @@ The [model](scripts/binary_search.py) checks one [starting arrangement](dimensio
 - Binary search works on a sorted list and repeatedly halves the part that can still hold the target.[^1]
 - Every doubling of the range costs one more question, so 7 cards need at most 3 turns because 7 is one less than 2 × 2 × 2.[^2] The source states the doubling rule for guessing a number; the count for exactly 7 cards follows from it by arithmetic.
 - Searching a dictionary is a standard example of binary search, because its entries are sorted.[^3] The source says the search window is repeatedly halved; it does not claim every reader halves a printed book by hand.
-- Adults supervise closely when children use art materials such as pencils.[^4]
 
 ## 📝 Changelog
 
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources and clarify the sorted-row reason and adult supervision.
 - **v1.0** — Introduce *Halving the search* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
@@ -41,5 +41,3 @@ The [model](scripts/binary_search.py) checks one [starting arrangement](dimensio
 [^2]: Computer Science Unplugged, University of Canterbury. <https://classic.csunplugged.org/documents/books/english/CSUnplugged_OS_2015_v3.1.pdf>. "Every time the range doubles you just need one more question to find the answer." Fetched 2026-12-15.
 
 [^3]: CS100M Lab 12: Binary Search / Dictionary Search, Cornell University. <https://www.cs.cornell.edu/courses/cs100m/2006sp/Exercises/L12/lab12.pdf>. "Binary Search (a.k.a. lexicographic or dictionary search)." Fetched 2026-12-15.
-
-[^4]: Art and Craft Safety Guide, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/blk_media_5015.pdf>. "Supervise children closely to prevent unintended uses of art materials." Fetched 2026-12-15.

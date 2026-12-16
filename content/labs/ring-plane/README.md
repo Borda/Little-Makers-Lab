@@ -6,7 +6,7 @@ Reverse the same two-hoop airframe and compare its horizontal travel to first fl
 
 - The comparison adapts the reversible straw glider in [NASA's Kites educator guide](https://www.nasa.gov/wp-content/uploads/2025/02/aero-pre-k-kites.pdf#page=3). Reversing this airframe also reverses its fore-aft mass distribution. The trial compares complete orientations and cannot isolate one aerodynamic mechanism.
 - The [Florida Museum hoop glider](https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/16/2020/06/Hoop-Glider-Instructions.pdf) demonstrates the straw and overlapped paper strip build. The project uses two metric strip sizes cut from one sheet and a paper straw.
-- The [Chandra X-ray Center paper aircraft activity](https://chandra.si.edu/make/images/paper_airplanes.pdf) advises launching away from people and animals. The card adds adult lane control, low gentle releases, supervised scissor use and a stop rule.
+- The [Chandra X-ray Center paper aircraft activity, archived copy of 2026-05-16](https://web.archive.org/web/20260516055240/https://chandra.si.edu/make/images/paper_airplanes.pdf) advises launching away from people and animals. The card adds adult lane control, low gentle releases, supervised scissor use and a stop rule.
 - Estimated consumables cost is CZK 5–20 using household paper, straw and tape. Scissors, a ruler and a borrowed tape measure are reusable. No purchases recorded.
 
 ## 📐 Geometry
@@ -20,9 +20,10 @@ The local Blender model measured both hoops flush with the straw ends and each s
 
 ## 📝 Changelog
 
+- Point the drag source at its current NASA address and the paper aircraft source at an archived copy.
 - **v1.1** — Add checked-science sources and reword the hoop build, launch and comparison steps.
 - **v1.0** — Introduce *Hoop glider* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Size Effects on Drag, NASA Glenn Research Center Beginner's Guide to Aeronautics. <https://nasa.gov/aeronautics/aeronautics-stem/bga/size-effects-on-drag>. "Doubling the area doubles the drag." Fetched 2026-12-15.
+[^1]: Size Effects on Drag, NASA Glenn Research Center Beginner's Guide to Aeronautics. <https://www.nasa.gov/aeronautics/aeronautics-stem/bga/size-effects-on-drag/>. "Doubling the area doubles the drag." Fetched 2026-12-15.
 
 [^2]: Rocket Stability Condition, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/conditions-for-rocket-stability/>. "To increase the stability of your rocket, add weight to the nose, or increase the area of the fins." Fetched 2026-12-15.

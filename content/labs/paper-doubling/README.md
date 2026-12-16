@@ -17,17 +17,17 @@ The [model](scripts/paper_doubling.py) checks that the three 24 × 4 cm strips f
 Estimated extra cost is CZK 0 with one used sheet and ordinary household tools. No purchases or current prices were recorded.
 
 - [Australian Association of Mathematics Teachers, Folding patterns](https://topdrawer.aamt.edu.au/Patterns/Good-teaching/Concrete-to-abstract/Making-number-sequences-real/Folding-patterns) distinguishes sections from creases and explains the doubling sequence. This card uses three matching strips and collects predictions before counting.
-- [Leicestershire Partnership NHS Trust, Let me cut with scissors](https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf#page=2) recommends safety supervision and putting down scissors before changing activities. Here the adult cuts the strips.
+- The adult cuts the strips.
 
 ## 🔬 Checked science
 
 - Each fold in half doubles the number of equal parts, as the source table of parts shows. [^1]
 - There is one crease fewer than there are sections, so four parts show three creases. [^2] The source calls the creases "folds".
 - Every fold doubles the thickness of the stack, and the more folds, the harder it is to fold again, so the card says to stop when the paper is hard to fold. [^3] [^4]
-- An adult supervises the scissors and puts them down before the next activity. [^5]
 
 ## 📝 Changelog
 
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add a guessing step for one to three folds, reword the steps and add checked-science sources.
 - **v1.0** — Introduce *Doubling with folds* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
@@ -38,5 +38,3 @@ Estimated extra cost is CZK 0 with one used sheet and ordinary household tools. 
 [^3]: Folding a piece of paper in half, CSIRO (Double Helix). <https://blog.doublehelix.csiro.au/fold-paper-in-half>. "every time you fold the paper in half, you double the thickness." Fetched 2026-12-15.
 
 [^4]: Folding a piece of paper in half, CSIRO (Double Helix). <https://blog.doublehelix.csiro.au/fold-paper-in-half>. "the more folds you’ve made, the harder it is to fold again." Fetched 2026-12-15.
-
-[^5]: Let me: cut with scissors, Leicestershire Partnership NHS Trust. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf>. "Children with scissors should be supervised at all times." Fetched 2026-12-15.

@@ -4,7 +4,7 @@ Can the child tell which side a breeze comes from by looking at an arrow on a pi
 
 ## 🧪 Family trial
 
-Use a level indoor table away from draughts and put the arrow on a pencil held upright in modelling clay. Make a vertical card tail 5 cm along the straw and 6 cm tall and a triangular card point 3 cm long and 3 cm tall. Use the same light card for the tail and point. Hold the straw horizontally over a finger to find the balance point. An adult inserts a short straight pin vertically through that point and into the eraser. Rest the straw lightly on the eraser. Bury the sharp tip and leave a little slack below the pin head so the straw can turn. Stop if the pencil tips, the straw rubs or the pin loosens. Keep the pin under adult control and remove it for storage. See the [CPSC craft guidance](https://www.cpsc.gov/s3fs-public/pdfs/5015.pdf#page=5).
+Use a level indoor table away from draughts and put the arrow on a pencil held upright in modelling clay. Make a vertical card tail 5 cm along the straw and 6 cm tall and a triangular card point 3 cm long and 3 cm tall. Use the same light card for the tail and point. Hold the straw horizontally over a finger to find the balance point. An adult inserts a short straight pin vertically through that point and into the eraser. Rest the straw lightly on the eraser. Bury the sharp tip and leave a little slack below the pin head so the straw can turn. Stop if the pencil tips, the straw rubs or the pin loosens. Keep the pin under adult control and remove it for storage.
 
 Use a 15 × 15 cm rigid scrap of card as the hand fan. Point the arrow away from you before each observation and record the still baseline. From 25 cm to the side of the pivot, move the broad face of the fan toward the vane at tail height. Use three short strokes so the card cannot touch the arrow. Match stroke length and pace on the opposite side. Wait for the arrow to stop before recording its direction. Repeat if a hand stroke was too weak or the vane overshot and swung back. The two sides are compared with the same apparatus in the same initial orientation. Hand strokes vary, so observed turn angles are approximate.
 
@@ -24,6 +24,7 @@ The [model](scripts/wind_vane.py) uses [centimetres](dimensions.yaml) and depict
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v2.0** — Replace the Improve idea with a taped paper-strip tail and add checked-science sources.
 - **v1.0** — Introduce *Weather vane* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

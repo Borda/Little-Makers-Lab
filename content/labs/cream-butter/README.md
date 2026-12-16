@@ -4,7 +4,7 @@
 
 Use one batch of the same pasteurised whipping cream at one starting temperature. On a stable indoor table, pour 40 ml into each of three matching clear plastic tubs (120–150 ml) with secure screw-top lids. The adult checks each lid before shaking and swaps in if the child tires. Leave the first tub still throughout. Shake the second for up to five minutes and the third for up to twenty minutes. Shake in the same way, check each minute and stop when distinct butter clumps and free liquid appear. Record what you see and when separation starts. If there are no separated phases by the time limit, record the stage reached.
 
-Skip for milk sensitivity. Stop if a lid leaks or a hand or arm tires. Wipe spills and discard samples without tasting. Sharp or breakable containers are unnecessary. The estimated cost of 120 ml used is CZK 20–35. Reuse clean matching tubs and time the shaking with a household timer. See [Kunín’s 40% whipping cream](https://www.mlekarna-kunin.cz/vyrobky/) and [milk allergy guidance](https://www.foodallergy.org/living-food-allergy/food-allergy-essentials/common-allergens/milk).
+Skip for milk sensitivity. Stop if a lid leaks or a hand or arm tires. Wipe spills and discard samples without tasting. Sharp or breakable containers are unnecessary. The estimated cost of 120 ml used is CZK 20–35. Reuse clean matching tubs and time the shaking with a household timer. A 40% whipping cream was listed. See [milk allergy guidance](https://www.foodallergy.org/living-food-allergy/food-allergy-essentials/common-allergens/milk).
 
 ## 💡 Evidence
 
@@ -23,6 +23,7 @@ Each initial portion mesh held 39.97 ml with 4.50 cm of headspace. The lid skirt
 
 ## 📝 Changelog
 
+- Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Link to the producer’s 40% whipping cream listing.
 - **v1.1** — Clarify the cream and butter reason and add checked-science sources.
 - **v1.0** — Introduce *Butter from cream* with Czech and English instructions, printable illustrations and a 3D assembly model.

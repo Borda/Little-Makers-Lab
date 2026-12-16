@@ -4,7 +4,7 @@
 
 Compare one unroasted shelled sunflower seed, a piece of apple about 1 cm across and one drop of water on the same plain, uncoated A5 sheet. Mark three separated positions in pencil. Press the two solid samples through the folded paper with the back of a spoon, then remove them. Dab the water at the third position and use it as the drying control. After 20 minutes, wait longer if the control still looks wet. Compare each area with adjacent clean paper against the same indirect window light. A dark front-lit fruit stain does not establish translucency. If the paper tears, stop and compare a fresh sheet using less pressure.
 
-An adult cuts the apple and checks both ingredients and possible cross-contact before starting. Keep the samples out of snacks and use a clean, flat kitchen table. Estimate for the portions and paper used is CZK 5–20 with reused tools. [Kitchen knife guidance for children](https://www.wcrf.org/living-well/children-families/young-cooks/safe-cooking-for-children/) and [food allergy guidance](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know).
+An adult cuts the apple and checks both ingredients and possible cross-contact before starting. Keep the samples out of snacks and use a clean, flat kitchen table. Estimate for the portions and paper used is CZK 5–20 with reused tools. See [food allergy guidance](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know).
 
 ## 💡 Evidence
 
@@ -22,6 +22,7 @@ The [geometry](dimensions.yaml) and [Blender setup](scripts/grease_trace.py) sho
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Clarify the reason with a greasy paper bag example and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Fat detective* with Czech and English instructions, printable illustrations and a 3D assembly model.

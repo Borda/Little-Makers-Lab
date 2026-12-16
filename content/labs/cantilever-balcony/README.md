@@ -22,7 +22,7 @@ The 1 cm limit is the chosen pass criterion. Card deflection, grip, figure stabi
 
 - [PBS Building Big, Arm Cantilever](https://www.pbs.org/wgbh/buildingbig/educator/act_mini_cantilever.html) demonstrates the effect of placing the same load farther from a single support. This card keeps the figure at the edge and changes the length of the card projection.
 - [OpenStax University Physics, Torque](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque) explains how the moment of a force increases with its perpendicular lever arm. Here the figure's weight acts farther from the book edge as the overhang increases.
-- [Gateshead Health, Scissor Skills](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/) recommends rounded tips and identifies thin card as a practice material. An adult supervises cutting in this activity.
+- Use rounded tips. An adult supervises cutting in this activity.
 
 ## 🔬 Checked science
 
@@ -33,6 +33,7 @@ The 1 cm limit is the chosen pass criterion. Card deflection, grip, figure stabi
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and replace the tip-height measuring with a tape mark on the ruler.
 - **v1.0** — Introduce *Balcony without pillars* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

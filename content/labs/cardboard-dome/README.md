@@ -18,7 +18,7 @@ The [model](scripts/cardboard_dome.py) builds an 18 cm square footprint, a 12 cm
 
 - [IEEE TryEngineering, Design a Dome](https://tryengineering.org/resource/lesson-plan/design-dome/) tests a dome under a load at its top. This activity uses a folded faceted shell and a single light block.
 - [Auroville Earth Institute, Stability Notions](https://dev.earth-auroville.com/stability-notions/) describes load transfer from crown toward base in domes. The shell here makes the four paths visible and provides no quantitative analogy to masonry.
-- [Acresfield Primary School, Design and Technology Risk Assessment](https://www.acresfield.cheshire.sch.uk/wp-content/uploads/2023/01/DT-Risk-Assessment-June-2023.pdf#page=7) covers the hazards of cutting and age-appropriate scissor use. An adult does all cutting in this activity.
+- An adult does all cutting in this activity.
 
 ## 🔬 Checked science
 
@@ -27,6 +27,7 @@ The [model](scripts/cardboard_dome.py) builds an 18 cm square footprint, a 12 cm
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.2** — Shorten the steps and reason, and add checked-science sources on dome thrust.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cardboard dome* with Czech and English instructions, printable illustrations and a 3D assembly model.

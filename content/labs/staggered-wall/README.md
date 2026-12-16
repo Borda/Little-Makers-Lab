@@ -17,7 +17,7 @@ The number of falling pieces depends on friction, soft foam and the accuracy of 
 ## 💡 Sources
 
 - [Concrete Masonry & Hardscapes Association, Annotated Design and Construction Details, section 2A](https://www.cmha.org/wp-content/uploads/2024/03/CMU-MAN-001-03.pdf#page=62) distinguishes aligned and offset bonds. The card isolates overlap with dry foam, a different system from mortared or reinforced masonry.
-- The [CPSC Art and Craft Safety Guide](https://www.cpsc.gov/Safety-Education/Safety-Guides/hobbies/art-and-craft-safety-guide) informs adult supervision and cutting guidance.
+- An adult supervises any cutting.
 
 ## 🔬 Checked science
 
@@ -27,6 +27,7 @@ The number of falling pieces depends on friction, soft foam and the accuracy of 
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - Cite adult supervision for foam cutting.
 - **v1.1** — Add checked-science sources on running bond and reword the reason about offset blocks.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.

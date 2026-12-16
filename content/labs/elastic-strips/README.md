@@ -15,7 +15,7 @@ The [ASTM D2594/D2594M public scope](https://store.astm.org/d2594_d2594m-21.html
 
 ## ✂️ Preparation
 
-Work at a table indoors. [NHS Lothian’s scissor guidance](https://children.nhslothian.scot/wp-content/uploads/2022/05/Learning-to-cut-with-scissors.pdf) recommends supervision and a seated cutting position. Here the adult handles the scissors and puts them away before measuring. Keep both ends low over the table. Stop if the cloth resists or starts to tear. Ease off slowly without letting the strip snap back. Replace a stiff sample with a softer scrap.
+Work at a table indoors. The adult handles the scissors and puts them away before measuring. Keep both ends low over the table. Stop if the cloth resists or starts to tear. Ease off slowly without letting the strip snap back. Replace a stiff sample with a softer scrap.
 
 Allow about 20 minutes for ages 7–12. Estimated additional cost is CZK 0 with reclaimed scraps and an existing or borrowed ruler, fine felt-tip pen, scissors and clock with a second hand. No purchases or family trials have been recorded.
 
@@ -33,6 +33,7 @@ The extended pose keeps the grip lengths and strip width fixed for illustration.
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and measure the extra millimetres past 10 cm instead of the gap.
 - **v1.0** — Introduce *Elasticity of strips* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

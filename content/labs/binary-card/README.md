@@ -21,7 +21,7 @@ The [model](scripts/binary_card.py) verifies the 24 × 8 cm board and the fit of
 ## 📚 Sources
 
 - [CS Unplugged, How binary digits work](https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/) demonstrates doubling place values on separate two-state cards. Here a single marked card takes loose covers, keeping each position fixed during the test.
-- [Health Canada, Arts and crafts safety](https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html) recommends age-appropriate craft materials and close supervision.
+- Use age-appropriate craft materials under close supervision.
 
 ## 🔬 Checked science
 
@@ -31,6 +31,7 @@ The [model](scripts/binary_card.py) verifies the 24 × 8 cm board and the fit of
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.2** — Add checked-science sources and replace the supply list with a ruler, pencil and scissors line.
 - **v1.1** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.

@@ -46,9 +46,10 @@ The checks establish static fit. Trim from the overhanging stern, the grip of th
 - A twisted rubber band stores energy and gives it back when it untwists, which turns the wheel back.[^3] The source names twisting as a way to store elastic energy; how many turns this band holds is for the physical trial.
 - Young children must never be left alone near water, even for a moment, and an adult with swimming skills stays within arm's length.[^4] This is why the card asks for an adult at the water and allows only a bathtub or basin.
 - Small objects are a choking risk for young children, so the rubber band, tape and cut-off skewer points stay out of their reach.[^5]
-- The museum craft guidance calls for cutting sharp tips off barbecue skewers.[^6] The card assigns this cut to an adult.
 
 ## 📝 Changelog
+
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 
 - Source the loose-parts and skewer precautions.
 
@@ -65,5 +66,3 @@ The checks establish static fit. Trim from the overhanging stern, the grip of th
 [^4]: AAP releases updated drowning prevention recommendations, American Academy of Pediatrics (HealthyChildren.org). <https://www.healthychildren.org/English/news/Pages/AAP-releases-updated-drowning-prevention-recommendations.aspx>. "Never leave, even momentarily, young children alone or with another child while in or near bathtubs, pools, spas or standing or flowing water." Fetched 2026-12-15.
 
 [^5]: Choking Prevention for Babies and Children, American Academy of Pediatrics (HealthyChildren.org). <https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx>. "Young children can choke easily on food or small objects that they can reach." Fetched 2026-12-15.
-
-[^6]: Make Your Own Dinosaur Shadow Puppet, Materials, Natural History Museum of Los Angeles County. <https://nhm.org/learning-resource/make-your-own-dinosaur-shadow-puppet>. "cut the sharp ends off BBQ skewers". Fetched 2026-12-16.

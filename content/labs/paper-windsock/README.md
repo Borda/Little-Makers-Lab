@@ -13,7 +13,7 @@ Use a clear table indoors away from draughts. Provide an A5 sheet of light paper
 
 The [US National Weather Service definition](https://forecast.weather.gov/glossary.php?word=WIND+SOCK) describes a tapered fabric windsock pointing downwind. This straight paper model uses sideways air pressure to demonstrate the direction of a short puff. It cannot measure wind speed. The arrows show the intended comparison. The actual first swing is for the child to check.
 
-Follow the [CPSC craft guidance](https://www.cpsc.gov/s3fs-public/pdfs/5015.pdf#page=5) on supervision and child-appropriate materials. Keep string away from babies and toddlers during and after the activity following the [CPSC string warning](https://www.cpsc.gov/safety-education/safety-guides/toys/strings-and-straps-toys-can-strangle-young-children).
+Supervise the child and choose child-appropriate materials. Keep string away from babies and toddlers during and after the activity following the [CPSC string warning](https://www.cpsc.gov/safety-education/safety-guides/toys/strings-and-straps-toys-can-strangle-young-children).
 
 **Estimated budget.** Allow CZK 0–20 for the paper, string and tape used. Reuse card and borrow the ruler and pencil at no cost. These are planning estimates with no purchases or price survey.
 
@@ -27,5 +27,6 @@ The checks establish static fit. Adhesion, fan response, repeatability, print re
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Paper windsock* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -23,7 +23,7 @@ The geometry leaves the mast able to begin tilting. The amount of tilt, feel of 
 ## 📚 Sources
 
 - [OpenStax College Physics 2e, §4.5](https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces) explains the direction of the pull along a taut cable. The miniature has a clay pivot and low-tension fabric links to show the direction of their combined pull.
-- [Gateshead Health, Scissor Skills](https://www.gatesheadhealth.nhs.uk/resources/scissor-skills/) recommends rounded scissor tips. An adult handles anchor release so a line can go slack gradually.
+- Use rounded scissor tips. An adult handles anchor release so a line can go slack gradually.
 
 ## 🔬 Checked science
 
@@ -31,6 +31,8 @@ The geometry leaves the mast able to begin tilting. The amount of tilt, feel of 
 - Guy wires can support tall communication towers.[^2] The model uses three lines at one height to make their combined pull visible.
 
 ## 📝 Changelog
+
+- Drop cutting and craft supervision links and keep the practical notes.
 
 - **v1.1** — Update the references for cable tension and guyed towers.
 

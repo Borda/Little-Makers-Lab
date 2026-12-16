@@ -2,31 +2,31 @@
 
 ## 📚 Encyclopedia outline
 
-The book includes **406 projects across 20 chapters**. The outline contains 458 ideas. This outline is a translation of the [Czech original](content/langs/outline.cs.md). The [symbol guide](content/guide/langs/en.md) explains the five phases of each project, verification status, difficulty and the symbols used in each step.
+The book includes **406 projects across 20 chapters**. The outline contains 482 ideas. This outline is a translation of the [Czech original](content/langs/outline.cs.md). The [symbol guide](content/guide/langs/en.md) explains the five phases of each project, verification status, difficulty and the symbols used in each step.
 
 ✓ marks an idea with a guide in the book. Each guide records its own physical and child testing status.
 
 | No. | Chapter                      | Sample projects                            | Ideas | Guides in book |
 | --- | ---------------------------- | ------------------------------------------ | ----- | -------------- |
-| 01  | ⚙️ Simple machines           | Crane, block and tackle, cam mechanism     | 22    | 20             |
-| 02  | 🚗 Vehicles and transport    | Rubber band car, bus, cable car            | 24    | 20             |
-| 03  | 💧 Water and hydraulics      | Submarine, dam, hydraulic arm              | 22    | 20             |
-| 04  | 🌬️ Air and flight            | Glider, parachute, hovercraft              | 22    | 20             |
-| 05  | 🏗️ Structures                | Bridges, dome, earthquake simulator        | 21    | 21             |
-| 06  | 🔦 Light and colour          | Periscope, kaleidoscope, camera            | 23    | 21             |
-| 07  | 🎵 Sounds and vibrations     | Guitar, echoes, damping vibrations         | 24    | 20             |
-| 08  | 🧪 Kitchen chemistry         | pH indicator, emulsions, chromatography    | 21    | 20             |
+| 01  | ⚙️ Simple machines           | Crane, block and tackle, cam mechanism     | 25    | 20             |
+| 02  | 🚗 Vehicles and transport    | Rubber band car, bus, cable car            | 25    | 20             |
+| 03  | 💧 Water and hydraulics      | Submarine, dam, hydraulic arm              | 24    | 20             |
+| 04  | 🌬️ Air and flight            | Glider, parachute, hovercraft              | 24    | 20             |
+| 05  | 🏗️ Structures                | Bridges, dome, earthquake simulator        | 22    | 21             |
+| 06  | 🔦 Light and colour          | Periscope, kaleidoscope, camera            | 27    | 21             |
+| 07  | 🎵 Sounds and vibrations     | Guitar, echoes, damping vibrations         | 26    | 20             |
+| 08  | 🧪 Kitchen chemistry         | pH indicator, emulsions, chromatography    | 22    | 20             |
 | 09  | 🧱 Materials                 | Non-Newtonian fluid, composites            | 23    | 20             |
-| 10  | 🌡️ Heat and energy           | Insulated flask, solar heater              | 22    | 21             |
-| 11  | 📐 Geometry and mathematics  | Room plan, patterns, measuring heights     | 23    | 20             |
-| 12  | 🎲 Numbers and probability   | Galton board, games of chance              | 23    | 21             |
+| 10  | 🌡️ Heat and energy           | Insulated flask, solar heater              | 23    | 21             |
+| 11  | 📐 Geometry and mathematics  | Room plan, patterns, measuring heights     | 25    | 20             |
+| 12  | 🎲 Numbers and probability   | Galton board, games of chance              | 24    | 21             |
 | 13  | 🌍 Earth and geology         | Model river, rock folds, seismograph       | 22    | 20             |
 | 14  | 🌱 Plants and nature         | Pollination model, seed dispersal          | 25    | 20             |
-| 15  | 🫀 The body and the senses   | Mechanical hand, model lungs               | 24    | 20             |
+| 15  | 🫀 The body and the senses   | Mechanical hand, model lungs               | 26    | 20             |
 | 16  | 🪐 Space and stars           | Moon phases, star brightness and colours   | 25    | 20             |
-| 17  | ⚡ Electricity and magnetism | Electric quiz board, doll’s house lighting | 23    | 20             |
+| 17  | ⚡ Electricity and magnetism | Electric quiz board, doll’s house lighting | 24    | 20             |
 | 18  | 🤖 Automation and logic      | Sorting line, mechanical robot             | 22    | 20             |
-| 19  | 🌦️ Weather and atmosphere    | Rain gauge, wind, weather forecasts        | 22    | 20             |
+| 19  | 🌦️ Weather and atmosphere    | Rain gauge, wind, weather forecasts        | 23    | 20             |
 | 20  | 🏕️ Outdoor survival skills   | Navigation, shelter, signals               | 25    | 22             |
 
 ## 💡 Project ideas
@@ -67,6 +67,9 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - **Bottle cap clutch** – Press the flat sides of two bottle caps together and find out how firmly you need to press for one to turn the other.
 - ✓ **Bottle cap opener** – Fit a 4, 8 or 12 cm card disc over a bottle cap and count how many fingers on its rim it takes to turn the cap.
 - ✓ **Climbing figure** – Thread two strings through slanting straws on the figure’s back and find out how to pull them in turn to make it climb.
+- **Cone rolling uphill** – Release a double paper cone on diverging rulers and follow its path between the narrow and wide ends.
+- **Hanging hammer** – Hang a light hammer from a ruler resting on a table edge and find a position where the assembly balances.
+- **Chain over the rim** – Pull the end of a long bead chain over the rim of a container and watch the shape of the falling arch.
 
 ### 02 • 🚗 Vehicles and transport
 
@@ -96,6 +99,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Paddle boat** – Use the paddle wheel to wind the rubber band at the stern, release the wheel on the water and compare which way the boat goes when you wind it each way.
 - ✓ **How many bus trips?** – Take twelve passengers from one stop to another and count the outward trips with two, four and six seats.
 - ✓ **Can you make the connection?** – Use a paper map to compare a direct service with a shorter route that includes a wait for another bus.
+- **Spool on a string** – Pull a string wound around a spool at different angles and watch which way the spool rolls.
 
 ### 03 • 💧 Water and hydraulics
 
@@ -123,6 +127,8 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **A baffle in a tank** – Fit a divider across a clear tub and compare how the water sloshes when you stop the tub with and without the divider.
 - ✓ **Pipe junction** – Split a stream of water between two tubes and compare how much each bowl collects when you pinch one tube slightly.
 - ✓ **🧑 Current behind a rock** – Stay behind the railing with an adult, watch foam on the river and sketch where it swirls back behind a rock.
+- **Glass with a card** – Turn a glass of water covered by a stiff card upside down over a sink and watch what happens when you release the card.
+- **Colours in syrup** – Add drops of colour to syrup between two clear cups, slowly turn the inner cup and then turn it back.
 
 ### 04 • 🌬️ Air and flight
 
@@ -150,6 +156,8 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **House ventilation** – Hold tissue fringes at the windows of a paper house and fan the doorway to find out which window lets the air out.
 - ✓ **Crank propeller** – Turn a paper propeller with a handle and use tissue fringes to see which way it moves the air when you turn it each way.
 - ✓ **Bubbles on a string** – Dip a loop of string in bubble mixture and walk slowly to draw out the longest bubble you can.
+- **Air vortex cannon** – Send a short burst of air from a box with a round opening and try to move a light paper target.
+- **Ball in an air stream** – Hold a light ball in the cool air stream from a hair dryer and slowly change the direction of the stream.
 
 ### 05 • 🏗️ Structures
 
@@ -176,6 +184,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Tunnel under sand** – Pack damp sand around a cardboard tube and compare the shape of the entrance before and after you slide the tube out.
 - ✓ **Expansion joint** – Push two sections of cardboard road towards each other and compare when the road buckles with and without a gap between the sections.
 - ✓ **Adjustable doorstop** – Move the stop on a cardboard floor closer to the hinge and compare how wide a gap the door leaves for a figure.
+- **Table on strings** – Stretch strings between the two parts of a model table and test how the top stays above the base.
 
 ### 06 • 🔦 Light and colour
 
@@ -204,6 +213,10 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - **Glow in the dark** – Cover half a glow-in-the-dark sticker with card, shine a torch on it and uncover it to compare the halves in the dark.
 - ✓ **Ripples in mesh** – Lay two pieces of mesh on top of each other and slowly turn one until broad ripples appear.
 - ✓ **Box focus camera** – Slide a tracing-paper screen behind a magnifier and measure how far it moves when you refocus from the view outside to a window frame 1 m from the lens.
+- **Glass in oil** – Lower a small clear glass container into oil and compare how clearly you can see its wall in water and in oil.
+- **Arrow behind a glass** – Place a glass in front of a drawn arrow and observe the arrow from different distances as you add water.
+- **Black and white colour spinner** – Spin a black and white disc marked with arcs and observe what colours you see while it turns.
+- **Colours in clear tape** – Layer clear tape on transparent film and view it between a bright screen and polarised glasses.
 
 ### 07 • 🎵 Sounds and vibrations
 
@@ -233,6 +246,8 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Forest sound map** – Draw a circle at home, then spend five minutes on a woodland path marking the direction and distance of each sound you hear.
 - ✓ **Quieting vibrations** – Tap a box on a table, then rest it on a sponge and compare how strongly you feel the tabletop vibrate.
 - ✓ **Waves on a rope** – Wiggle a skipping rope tied to a post at waist height and compare the number of arcs and the movement of the ribbon in the middle at three speeds.
+- **Nut in a balloon** – Spin a metal nut inside an inflated balloon and listen to how the sound changes with its speed.
+- **Coat hanger bells** – Hang a metal coat hanger on strings and compare a gentle tap heard through the air and through the strings.
 
 ### 08 • 🧪 Kitchen chemistry
 
@@ -259,6 +274,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Starch from a potato** – Rinse a grated potato in a bowl of water and after fifteen minutes carefully pour off the water and inspect the bottom.
 - ✓ **Crystals on a saucer** – Spread a drop of strong salt solution over a dark saucer and inspect the crystal shapes with a magnifying glass once it dries.
 - ✓ **Fat detective** – Crush a sunflower seed and a piece of apple between sheets of paper and hold the marks up to the light once dry.
+- **Colours in milk** – Drop food colouring onto milk and watch what happens when you touch it with a cotton bud carrying a drop of washing-up liquid.
 
 ### 09 • 🧱 Materials
 
@@ -314,6 +330,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Uphill track** – Release a marble from a mark on a U-shaped track and mark how high it climbs on the other side.
 - ✓ **Coupled pendulums** – Hang two pendulums of the same length from the same cord, set one swinging and watch for the other to swing further.
 - ✓ **🧑 Heat shimmer** – Look for shimmering outlines above sun-warmed paving or, from a safe distance with an adult, above a fire they are tending.
+- **Ice on cue** – Carefully chill an unopened bottle of purified water with an adult and watch what appears inside after a gentle tap.
 
 ### 11 • 📐 Geometry and mathematics
 
@@ -342,6 +359,8 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - **Finding the centre of a circle** – Fold a paper circle in half in two different directions and use a compass to check where the creases meet.
 - ✓ **Tile pattern** – Arrange coloured squares in a repeating pattern and work out which pieces are missing from the row.
 - **A picture without stretching** – Double the width of a picture on a grid and work out how to change the height to keep a ball round.
+- **Walk through a card** – Fold a paper card, make alternating cuts from both sides and open out the resulting hole.
+- **Paper flexagon** – Fold a strip of triangles into a hexagon and flex it to find its hidden faces.
 
 ### 12 • 🎲 Numbers and probability
 
@@ -370,6 +389,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - **Two ticking clocks** – Mark every fourth and every sixth second on a timeline and find when the two marks next coincide.
 - ✓ **Mystery envelopes** – Put equal numbers of cards in three envelopes, add two loose cards and challenge a friend to work out each envelope’s share from the total.
 - ✓ **Garden bird count** – Count birds in the garden from a window every minute and explore why adding the counts can count the same bird twice.
+- **Dice without a champion** – Compare all possible pairs of outcomes from three special dice and find which die you would choose against your opponent’s.
 
 ### 13 • 🌍 Earth and geology
 
@@ -456,6 +476,8 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - **Pulse and footsteps** – Feel your pulse at your wrist and compare the number of beats in half a minute before and after marching on the spot.
 - ✓ **Jaw in motion** – Rest your fingers just in front of your ears and compare how your jaw moves when you open your mouth and when you slide your chin forwards.
 - ✓ **Folds inside the intestine** – Line a paper tube with pleated paper, unfold the lining and compare its width with the distance round the tube.
+- **Floating arms** – Gently press the backs of your hands against a door frame, then step away and observe your relaxed arms.
+- **Pendulum through a dark lens** – Watch a pendulum swing from side to side and compare its path with and without a dark lens over one eye.
 
 ### 16 • 🪐 Space and stars
 
@@ -514,6 +536,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Current and a compass** – Compare needle positions in pictures taken before and after switching on the circuit or watch a compass beside a borrowed circuit kit.
 - **Hand-cranked dynamo** – Turn the handle of a dynamo torch without a storage battery and watch how the brightness changes with speed.
 - ✓ **Electric car** – Time how long a toy car takes to cover 1 m with fresh and with weaker batteries.
+- **Bending a water stream** – Bring a charged balloon close to a thin stream of water and watch how the stream moves.
 
 ### 18 • 🤖 Automation and logic
 
@@ -568,6 +591,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Water in snow** – Melt equally deep layers of loose and packed ice and compare the amount of water they yield.
 - ✓ **Lightning and thunder** – Compare the delays between lightning and thunder on a practice timeline and order the storms by distance.
 - ✓ **Forecast contest** – Compare three practice forecasts with measured temperatures and give a point for each estimate within two degrees.
+- **Cloud in a bottle** – Prepare a clear bottle with a little water with an adult, squeeze it and observe the change inside after release.
 
 ### 20 • 🏕️ Outdoor survival skills
 

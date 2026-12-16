@@ -6,7 +6,7 @@ Do 4, 12 and 24 leaves from each notebook behave differently when pulled apart? 
 
 - [Science Buddies in Scientific American](https://www.scientificamerican.com/article/phone-book-friction/) demonstrates the effect with matching notebooks on a flat table and alternating leaves. This version uses three counts and a fixed overlap. Keep the activity seated at the centre of an indoor table, and stop if a sheet crumples. An adult can help place the first pair and unwind a stuck stack by opening the sheets one by one.
 - [Alarcón et al.](https://arxiv.org/abs/1508.03290) model and measure how angled leaves convert part of the outward pull into pressure on the overlap. This raises friction at the interfaces. A change in sheet count changes both the number of interfaces and the angles. The diagram exaggerates the paper thickness and angles to show the alternation.
-- Reuse two matching intact notebooks or budget CZK 18–30 for a pair. [VIKPAP lists a 40-sheet A5 notebook](https://www.vikpap.cz/skolni-sesit-544-a5-40-listu-linkovany) at CZK 12, or CZK 24 for two. Reuse the ruler and pencil. No purchase was made.
+- Reuse two matching intact notebooks or budget CZK 18–30 for a pair. A 40-sheet A5 notebook was listed at CZK 12, or CZK 24 for two. Reuse the ruler and pencil. No purchase was made.
 
 ## 📐 Geometry
 
@@ -19,6 +19,7 @@ The model checks 14.8 × 21 cm leaves alternating across an 8 cm overlap. With 4
 
 ## 📝 Changelog
 
+- Drop shop and craft supervision links and keep the practical notes.
 - Source friction in interleaved pages and the effect of more sheets.
 - **v1.1** — Replace inaccessible sources for *Interleaved notebooks* and update the supporting notes.
 - **v1.1** — Add checked-science sources and reword the sheet-count steps and reason.

@@ -42,21 +42,16 @@ The checks establish static fit and arithmetic. They do not establish how a chil
 
 - Taking the same amount from both sides of a balanced sum keeps it balanced, so setting the two loose cards aside from the total leaves the envelope cards in balance.[^1]
 - Dividing both sides of a balanced sum by the same non-zero number keeps it balanced, so the cards in the envelopes split into three equal piles.[^2] The same source teaches this with identical envelopes that hide equal numbers of counters.
-- An adult supervises a child who uses scissors.[^3]
-- Paper can cut skin, so the child handles it with care.[^4]
 - Small loose items, such as bits of paper cut from the cards, are kept away from children under three.[^5] The page speaks of small objects in general, not paper.
 - The card used to say a receipt gives a roll's price the same way. No source for that example was found, so it was replaced by a plain statement that mathematicians find unknowns this way.
 
 ## 📝 Changelog
 
+- Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.0** — Introduce *Mystery envelopes* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 2.1 Solve Equations Using the Subtraction and Addition Properties of Equality, Elementary Algebra 2e, OpenStax. <https://openstax.org/books/elementary-algebra-2e/pages/2-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality>. "When you subtract the same quantity from both sides of an equation, you still have equality." Fetched 2026-12-15.
 
 [^2]: 2.2 Solve Equations Using the Division and Multiplication Properties of Equality, Elementary Algebra 2e, OpenStax. <https://openstax.org/books/elementary-algebra-2e/pages/2-2-solve-equations-using-the-division-and-multiplication-properties-of-equality>. "When you divide both sides of an equation by any non-zero number, you still have equality." Fetched 2026-12-15.
-
-[^3]: Let me: cut with scissors, Leicestershire Partnership NHS Trust Children's Occupational Therapy Service. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf>. "Children with scissors should be supervised at all times." Fetched 2026-12-15.
-
-[^4]: Let me: cut with scissors, Leicestershire Partnership NHS Trust Children's Occupational Therapy Service. <https://leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf>. "Children should be careful with paper to avoid paper cuts." Fetched 2026-12-15.
 
 [^5]: Small Parts and Choking Hazard Labeling FAQs, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs>. "prevents deaths and injuries to children under three from choking on, inhaling, or swallowing small objects." Fetched 2026-12-15.

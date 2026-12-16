@@ -10,7 +10,7 @@ Start with the flat stack. Measure straight between the ends along the table. Pu
 
 The [National Park Service mountain building activity](https://www.nps.gov/flfo/learn/kidsyouth/mountain-building-pictures.htm) illustrates compression with a folded towel. Here three clay colours make one layer easy to follow at measured intervals. The [geology of Death Valley](https://www.nps.gov/deva/learn/nature/faults.htm) gives an example of real folds formed under compression. The model represents the change in shape only. It cannot reproduce conditions underground or determine the time and force needed to bend rock.
 
-Follow the [CPSC Art and Craft Safety Guide, page 5](https://www.cpsc.gov/s3fs-public/5015.pdf#page=5) for age labelling, supervision and handwashing. Choose ready-to-use clay approved for the child’s age, keep it out of mouths and away from food, and wash hands after handling it.
+An adult supervises and checks the age label. Choose ready-to-use clay approved for the child’s age, keep it out of mouths and away from food, and wash hands after handling it.
 
 Allow about 20 minutes for ages 7–12 with an adult. Estimate CZK 50–120 for a small pack of clay, CZK 50 for a millimetre ruler and CZK 10 for a pencil. Reuse supplies where available. These are planning estimates without a local price check or recorded purchase.
 
@@ -27,6 +27,7 @@ The [model](scripts/rock_folds.py) uses the [dimensions](dimensions.yaml) to dra
 
 ## 📝 Changelog
 
+- Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add paper to the supplies, clarify the push steps and rewrite the fold reason.
 - **v1.0** — Introduce *Model of rock folding* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
