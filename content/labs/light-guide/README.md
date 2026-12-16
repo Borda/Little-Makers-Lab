@@ -17,11 +17,12 @@ The studio stages a clear 20 × 3 cm ruler, two rests, a paper hood and a remova
 - Clear plastic can keep light inside by total internal reflection, so light bounces along it to the far end.[^1] The source uses a purpose-made light pipe with a sheath; a plain ruler also leaks some light through its faces.
 - Light that hits the inside wall at a large or grazing angle is reflected completely, so it stays in the plastic.[^2] The card's "shallow angle" means shallow to the wall, the grazing angle of the source.
 - An optical fibre guides light the same way.[^3] A modern fibre adds a cladding layer; the card's one-sentence version leaves that out.
-- The marks on the ruler scatter the light and so glow: unable to verify. No page opened states this, so the card keeps the sentence and the family may add a source.
+- Grooves and rough patches in a light guide let some light escape.[^5] This explains why etched or rough ruler marks can glow. The source tests a grooved gelatin guide, so the appearance of printed marks depends on the ruler.
 - Aim only a low-power diffuse LED torch and stop at glare or heat.[^4] The source gives no limit for a low-power torch; the wording is a design choice.
 
 ## 📝 Changelog
 
+- Source light leaking through grooves.
 - **v1.1** — List cereal-box card and scissors, rewrite the light reason, and add checked-science sources.
 - **v1.0** — Introduce *Light inside a ruler* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
@@ -30,5 +31,7 @@ The studio stages a clear 20 × 3 cm ruler, two rests, a paper hood and a remova
 [^2]: 25.4 Total Internal Reflection, College Physics, OpenStax. <https://openstax.org/books/college-physics/pages/25-4-total-internal-reflection>. "Light entering a thin fiber may strike the inside surface at large or grazing angles" Fetched 2026-12-15.
 
 [^3]: POPtics Light Pipes, University of Arizona Wyant College of Optical Sciences. <https://wp.optics.arizona.edu/oscoutreach/poptics-light-pipes/>. "This is a demonstration of how optical fibers work!" Fetched 2026-12-15.
+
+[^5]: Waveguide Activities and Demonstrations, Marilyn Garza, University of California, Santa Barbara and National Nanotechnology Infrastructure Network, "Gelatin Waveguide", p. 10. <https://nnci.net/sites/default/files/2021-08/Waveguide%20stations%20Addendum.pdf#page=10>. "the grooves produced by the plastic knife serve to provide surfaces from which light escapes." Fetched 2026-12-16.
 
 [^4]: Light, lighting and screens, Federal Office of Public Health FOPH (Switzerland). <https://www.bag.admin.ch/en/light-lighting-and-screens>. "Since blue light poses a risk to the retina of the eye above a certain intensity and irradiation time" Fetched 2026-12-15.

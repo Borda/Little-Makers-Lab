@@ -46,7 +46,7 @@
 
 - principle: A slider-crank turns a rotational motion into a translational one.[^22]
 - case piston-crank: The travel follows the radius of the crank: the vertical position of the sewing-machine needle depends on the radius of the lever on the crank shaft.[^23] Simplified: the source is an MIT course report on a sewing machine, and its formula is approximate (a sine wave).
-- case sewing: The needle rod moves only up and down, and the needle goes down through the fabric each stroke.[^24][^25]
+- case sewing: The needle rod moves only up and down,[^24] and the needle goes down through the fabric each stroke.[^25]
 - case train: A locomotive's pistons drive cranks on the wheels, so the straight thrust of the pistons turns the wheels.[^26]
 
 ## 🔬 turning-points
@@ -66,8 +66,8 @@
 ## 🔬 meshing-gears
 
 - principle: Meshed gears rotate in opposite directions.[^29] At the point of contact the teeth move at the same speed, so equal numbers of teeth pass.[^30]
-- case whisk: The gear with fewer teeth turns more times per turn of the larger gear.[^30][^33] Simplified: no source about whisks was opened. The case rests on the general gear rule.
-- case clock: A small gear driving a large one turns the large one by only a part of a turn.[^30][^33] Simplified: no source about clocks was opened. The case rests on the general gear rule.
+- case whisk: The gear with fewer teeth turns more times per turn of the larger gear.[^33] Simplified: no source about whisks was opened. The case rests on the general gear rule.
+- case clock: A small gear driving a large one turns the large one by only a part of a turn.[^33] Simplified: no source about clocks was opened. The case rests on the general gear rule.
 - case gear-direction: Each pair of meshed gears reverses direction, so a third gear in between restores the original direction.[^29]
 
 [^2]: University Physics Volume 1, §10.6 Torque, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/10-6-torque>. "Note that the greater the lever arm, the greater the magnitude of the torque." Fetched 2026-12-15.
@@ -118,7 +118,7 @@
 
 [^24]: How The Stiching Mechanism of A Sewing Machine Works, 2.972 course report, MIT. <https://web.mit.edu/2.972/www/reports/sewing_machine/sewing_machine.htm-1>. "the needle rod can only travel up and down" Fetched 2026-12-15.
 
-[^25]: How The Stiching Mechanism of A Sewing Machine Works, 2.972 course report, MIT. <https://web.mit.edu/2.972/www/reports/sewing_machine/sewing_machine.htm-1>. "The needle lowers and penetrates the fabric" Fetched 2026-12-15.
+[^25]: How a Stiching Mechanism in a Sewing Machine Works, Jonah Elgart, MIT 2.972 course report, "The steps of a stitch", step 1. <https://web.mit.edu/2.972/www/reports/sewing_machine/sewing_machine.htm-1>. "The needle lowers and penetrates the fabric" Fetched 2026-12-16.
 
 [^26]: LOCOMOTION No.1: An Assessment of its History and Modifications, National Railway Museum, Science Museum Group. <https://www.railwaymuseum.org.uk/sites/default/files/2023-10/Pages%20from%20LOCOMOTION%20report%20part%201.pdf>. "the alternating power of the pistons is communicated by parallel motions and sweep rods on each side to cranks upon the spokes of the running wheels" Fetched 2026-12-15.
 
@@ -134,4 +134,4 @@
 
 [^30]: 11.2 Belt- and Gear-Driven Systems, Mechanics Map, Engineering LibreTexts. <https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_Map_(Moore_et_al.)/11:_Rigid_Body_Kinematics/11.2:_Belt-_and_Gear-Driven_Systems>. "the speed of the teeth at the point of contact will be the same" Fetched 2026-12-15.
 
-[^33]: Introduction to Mechanisms, ch. 7 Gears, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt7.html>. "the velocity ratio of a pair of gears is the inverse ratio of their number of teeth" Fetched 2026-12-15.
+[^33]: Introduction to Mechanisms, §7.6.1 Velocity Ratio, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt7.html>. "the velocity ratio of a pair of gears is the inverse ratio of their number of teeth" Fetched 2026-12-16.

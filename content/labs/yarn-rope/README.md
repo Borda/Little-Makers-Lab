@@ -4,7 +4,7 @@ Three equal yarn lengths are taped together and turned on a table. Compare the s
 
 ## 🏠 Supplies and safety
 
-Use three scraps of the same thick yarn and masking tape. Estimated consumables are under CZK 15 from leftovers. Borrow a ruler and have an adult cut the yarn. Work at a clear indoor table. Keep yarn away from necks and collect the scraps afterward. [U.S. Consumer Product Safety Commission cord guidance](https://www.cpsc.gov/safety-education/safety-guides/toys/strings-and-straps-toys-can-strangle-young-children).
+Use three scraps of the same thick yarn and masking tape. Estimated consumables are under CZK 15 from leftovers. Borrow a ruler and have an adult cut the yarn. Work at a clear indoor table. Keep yarn away from necks and collect the scraps afterward.
 
 ## 📐 Checks
 
@@ -14,10 +14,11 @@ The model uses 20 cm strand centre lines and checks fit at both tape tabs. It re
 
 - Twisting three strands into a rope makes it shorter than the strands were.[^1]
 - A twisted strand follows a helix, a longer path than the straight length, so its ends come closer.[^2] This is the standard model for an inextensible strand. The study finds real strings deviate from it, faster at medium twist and slower at large twist, so the card says the strand hardly stretches and the measured lengths are approximate.
-- Strings and straps on toys can strangle young children, so the card keeps yarn on the table and away from necks.[^3] The page offers only this headline as readable text, no longer passage.
+- Strings around the neck can strangle infants, so the card keeps yarn on the table and away from necks.[^3]
 
 ## 📝 Changelog
 
+- Replace the neck-cord safety citation.
 - **v1.1** — Add checked-science sources, a 30 cm ruler size and a clearer spiral reason.
 - **v1.0** — Introduce *Three-strand yarn rope* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
@@ -25,4 +26,4 @@ The model uses 20 cm strand centre lines and checks fit at both tape tabs. It re
 
 [^2]: Hanlan, Davis and Durian, "Twist and Measure: Characterizing the Effective Radius of Strings and Bundles under Twisting Contraction", arXiv preprint. <https://arxiv.org/pdf/2301.07077>. "a helix representing the twisted structure of a string or bundle is mentally unrolled, forming a right triangle" Fetched 2026-12-15.
 
-[^3]: Strings and Straps on Toys Can Strangle Young Children, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/safety-education/safety-guides/toys/strings-and-straps-toys-can-strangle-young-children>. "Strings and Straps on Toys Can Strangle Young Children." (WebFetch only) Fetched 2026-12-15.
+[^3]: Strings, Cords and Necklaces Can Strangle Infants, U.S. Consumer Product Safety Commission, Publication 5095, p. 1. <https://www.cpsc.gov/s3fs-public/5095.pdf>. "who were strangled by strings, cords, ribbons, or necklaces around their necks." Fetched 2026-12-16.

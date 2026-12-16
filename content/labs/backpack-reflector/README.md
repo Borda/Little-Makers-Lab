@@ -15,9 +15,11 @@ Compare one rucksack reflector with the torch held at three lateral offsets. Kee
 ## 🔬 Checked science
 
 - A corner reflector made of three mirrors at 90° sends light back toward its source whatever the angle it arrives from.[^1] The card says light goes "mostly" back; real reflectors return a narrow cone, so the torch must be near the eye.
-- A driver sees the reflector because the car's lamps are near the driver's eyes: unable to verify from an allowed source (the road-safety pages tried could not be read), so the card wording stays and is listed for the family.
+- The reflector looks brighter to an observer near the light source. A driver sits close enough to the vehicle's headlights to see some of the returned light.[^2]
 
 ## 📝 Changelog
+
+- Cite retroreflection near vehicle headlights.
 
 - **v1.2** — Replace inaccessible sources for *Rucksack reflector* and update the supporting notes.
 
@@ -28,3 +30,5 @@ Compare one rucksack reflector with the torch held at three lateral offsets. Kee
 - **v1.0** — Introduce *Rucksack reflector* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Retroreflector, Physics Undergraduate Laboratories, University of Colorado Boulder. <https://physicslabs.colorado.edu/demos/optics/geometrical-optics/reflection-from-flat-surfaces/retroreflector/>. "Demonstrates that three mutually perpendicular mirrors reflect light directly back toward its source regardless of incident angle." Fetched 2026-12-15.
+
+[^2]: Research on Traffic Sign Retroreflective Sheeting Performance: A Synthesis of Practice, Minnesota Department of Transportation, "Basic Retroreflectivity Science". <https://rosap.ntl.bts.gov/view/dot/56868>. "If an observer is located close to the light source (such as a driver located behind a vehicle’s headlights)" Fetched 2026-12-16.

@@ -8,13 +8,13 @@ tools:
     alternative: toy block
 steps:
   - 🧑 An adult copies the map with points 3 cm apart. You put your counter on the ring.
-  - At every junction, try the directions in the order of the table row. Take the first one with no mark yet. Mark both ends of each new stretch.
-  - Are all the paths marked? Go back to the last untried turn. Count backward moves too.
-  - ✅ Record the total at the cross. Erase the marks, reset the counter and try the next row.
+  - Move right from the ring. Each move to the next point counts as one step. Mark both ends of each new path.
+  - At each point, read the row from the start. Take the first unmarked path. None left? Retrace your steps to a free turn. Count those steps too.
+  - ✅ Stop at the cross. Write down the number of moves. Erase the marks, return to the ring and try the next row.
 rows: [Order, My guess, Moves]
 variants: [Up · right · down, Right · down · up, Down · up · right]
 reason: Marks show where you have been. A dead end stops you, so go back to the last turn and try another.
-help: Copy the map with points 3 cm apart. If the counter slips, pause and restore its position.
+help: Read the directions afresh at each fork. Start row 1 together. Right, up, back, right. That makes 4 moves. If the counter slips, put it back.
 challenges:
   - Show a dead end and the way back.
   - How many moves apart were your shortest and longest runs?

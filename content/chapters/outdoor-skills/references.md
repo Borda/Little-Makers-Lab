@@ -23,15 +23,15 @@
 
 ## 🔬 grip
 
-- principle: Surfaces are rough when inspected closely.[^5] Friction depends on what the surfaces are made of, for example rubber-soled shoes slip less than leather soles.[^6] Tread design affects how well a shoe grips.[^16] Simplified: the sources do not describe tread lugs fitting between bumps and bracing against them. unable to verify that mechanism; it is the card's model, listed for the family. The Pittsburgh study was run on oily indoor floors.
+- principle: Surfaces are rough when inspected closely.[^5] Friction depends on the materials in contact,[^6] and tread design affects grip in tests on oily indoor floors.[^16] Tests of cleated shoes on sand show their projections engaging the surface.[^19] Lugs bracing against bumps describe the card's ribbed ramp model. The same contact geometry on real trails and the general comparison between smooth soles and deep treads on slopes remain marked `unable to verify`.
 - case boot-grip: child's own test. The child raises the ramp and sees which pad slides first; the roughness part is sourced in the principle.[^5]
-- case studs: child's own test. The child can compare a stud-like and a smooth sole; the bracing wording is the card's model (see principle).
+- case studs: Cleats can penetrate natural turf.[^20] The child compares that situation with a hard, smooth floor.
 - case mud: child's own test. The child can fill a tread with mud and slide the sole again; the bracing wording is the card's model (see principle).
 
 ## 🔬 shelter
 
-- principle: Rain runs downhill because of gravity.[^17] Simplified: no source states that water stops and collects in a dip; the child sees this when pouring water on the tarp.
-- case tarp-slope: Rain runs downhill because of gravity.[^17]
+- principle: Rain runs downhill because of gravity and can collect as a puddle in a depression that has no lower exit.[^17][^18] The same effect occurs in low areas on a roof and in the card's sagging tarp.[^21]
+- case tarp-slope: Rain runs downhill because of gravity and can collect in a dip.[^17][^18] The child applies this to the shape of the hood.
 - case tent-bracing: A flexible connector such as a rope or cable can exert pulls only along its length, so a cord holds against a push by pulling from the other side.[^7]
 - case rain-catcher: child's own test. The child compares two tubs in the rain; the card states no fact beyond the principle.
 
@@ -77,7 +77,15 @@
 
 [^16]: Shoe Tread Research Gains Traction, Swanson School of Engineering, University of Pittsburgh. <https://news.engineering.pitt.edu/shoe-tread-research-gains-traction/>. "can predict the impact of new tread designs on their traction performance" Fetched 2026-12-15.
 
+[^19]: A Mechanism Explaining Traction of Footwear on Natural Surfaces, pp. 22–23, Fourth Symposium on Footwear Biomechanics, University of Duisburg-Essen repository. <https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00000334/ISBFW99.pdf#page=22>. "these cleats ‘piggybacked’ on the failure wedge of sand." Fetched 2026-12-16.
+
+[^20]: Forefoot Plantar Pressure Distribution Inside the Soccer Boot During Running, Discussion, Fourth Symposium on Footwear Biomechanics, University of Duisburg-Essen repository. <https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00000334/ISBFW99.pdf>. "loading patterns experienced on turf, where cleat penetration occurs." Fetched 2026-12-16.
+
 [^17]: From My Backyard to Your Bay, section What is Runoff?, University of Maryland Extension. <https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/Backyardtobay.pdf>. "Runoff is water flowing downhill as it is pulled by gravity" Fetched 2026-12-15.
+
+[^18]: Water Cycle, Interception, NOAA Northwest River Forecast Center. <https://www.nwrfc.noaa.gov/info/water_cycle/hydrology.html>. "The interception can take place by vegetal cover or depression storage in puddles and in land formations such as rills and furrows." Fetched 2026-12-16.
+
+[^21]: Site Safety Analysis Report, §5.4.2.3.1 Rain Loads on Roofs, U.S. Department of Energy. <https://lmpublicsearch.lm.doe.gov/NonEktron/1480-062c-Site%20Safety%20Analysis%20Report%2C%20Chapter4-5.pdf#page=72>. "Water may concentrate as ponds in undrained low areas of a roof." Fetched 2026-12-16.
 
 [^7]: College Physics 2e, §4.5 Normal, Tension, and Other Examples of Forces, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces>. "can exert pulls only parallel to its length" Fetched 2026-12-15.
 

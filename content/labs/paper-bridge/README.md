@@ -28,13 +28,14 @@ The extension borrows the idea of measuring how far a structure deflects under a
 ## 🔬 Checked science
 
 - A flat strip of paper sags between two supports, and folding the paper into a shape makes a stronger bridge.[^1]
-- A folded edge that stands tall makes the sheet bend less. The source confirms that folding strengthens a paper bridge but does not state the depth rule behind it, so the card's cause chain (a taller edge bends less) stays a simplified model.[^2]
+- A folded edge can make a paper bridge stiffer.[^2] With the same paper, the deeper section moves material farther from the neutral axis, which increases resistance to bending.[^5]
 - Engineers judge a structure by how far it bends (its deformation), which is why the extension measures the bend in millimetres.[^3]
-- A middle support carries part of the load straight down to the table: unable to verify.
-- Metal shelves have folded edges for the same reason: unable to verify.
+- An intermediate support in contact with the bridge can carry part of the load down to the table. The textbook models an upward reaction at the extra support. The share of the load depends on the geometry and contacts.[^4]
+- Some sheet-metal shelves use folded front and side edges.[^6] The deeper edge provides the same bending-stiffness mechanism as the paper fold.[^5]
 
 ## 📝 Changelog
 
+- Source folded edges, extra supports and the shelf analogy.
 - **v1.1** — Replace inaccessible sources for *One-sheet bridge* and update the supporting notes.
 - **v1.1** — Add checked-science sources, reword the folded-edge steps and clarify the adult measuring.
 - **v1.0** — Introduce *A one-sheet bridge* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -43,4 +44,10 @@ The extension borrows the idea of measuring how far a structure deflects under a
 
 [^2]: Building Bridges, The Franklin Institute. <https://www.fi.edu/node/3223>. "Test how folding your paper into different structures can make a stronger bridge." Fetched 2026-12-15.
 
+[^5]: Estimation and Scaling in Physics, lecture 6, Bending Beams, p. 3, University of California San Diego. <https://tmurphy.physics.ucsd.edu/phys239/0102/lectures/twm_lecture6.pdf#page=3>. "I is made largest by putting mass far from the neutral axis, which is why an I-beam has the shape it does." Fetched 2026-12-16.
+
 [^3]: Statics: Internal Forces, Engineering Statics: Open and Interactive (D. W. Baker and W. Haynes). <https://engineeringstatics.org/Chapter_08-internal-forces.html>. "The controlling design parameter for most engineering systems is deformation." Fetched 2026-12-15.
+
+[^4]: Applied Strength of Materials for Engineering Technology, chapter 13, example 2, pp. 113–114, Barry Dupen, Indiana University – Purdue University Fort Wayne. <https://mdon.library.pfw.edu/digital/api/collection/p16776coll2/id/4359/download#page=113>. "The beam is supported at the ends and with a third support 1 meter from the right end." Fetched 2026-12-16.
+
+[^6]: Design Guidelines, section 12, Shelves, p. 12-4, North Dakota State University Facilities Management. <https://www.ndsu.edu/sites/default/files/documents/Design_Guidelines.pdf#page=80>. "Flange shelves down 3/4” on edges, with front and bearing edges flanged back 1/2”." Fetched 2026-12-16.

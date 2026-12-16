@@ -32,10 +32,11 @@ This is a geometry check. Tape adhesion, crease stiffness, hand pressure and the
 - A square or rectangle frame tends to collapse sideways when its corner joints can move, and a diagonal member across it turns the frame into two triangles.[^2]
 - A diagonal acts as a tie (pulled) for a push in one direction and as a strut (squeezed) for a push in the other direction. This is a simplified model for the card: the paper tape can only pull, so on the squeezed side it wrinkles instead of pushing back, which is the card's own reading of the source.[^3]
 - Scaffold frames are braced with diagonal braces.[^4]
-- Shelves also have slanted braces: unable to verify, so the card now names only scaffolding.
+- Some shelving units also use cross bracing to prevent sideways collapse.[^5] The card uses scaffolding as the example.
 
 ## 📝 Changelog
 
+- Source cross-bracing in shelving.
 - **v1.1** — Replace inaccessible sources for *Triangular braces* and update the supporting notes.
 - **v1.1** — Add checked-science sources and a scaffolding example behind the diagonal brace explanation.
 - **v1.0** — Reuse shared 3D helpers for length checks.
@@ -48,3 +49,5 @@ This is a geometry check. Tape adhesion, crease stiffness, hand pressure and the
 [^3]: Structures Post 16, The Engineering Council (Technology Enhancement Programme). <https://assets.ctfassets.net/pc40tpn1u6ef/file-24076/476c98b646e962301a643b89ecdf00b2/21141-16Structures.pdf>. "By placing just one member in the position shown it is possible for it to act as a strut or a tie depending upon the direction of collapse." Fetched 2026-12-15.
 
 [^4]: 29 CFR 1926.452(c)(2), Occupational Safety and Health Administration, reproduced by Cornell Legal Information Institute. <https://www.law.cornell.edu/cfr/text/29/1926.452>. "Frames and panels shall be braced by cross, horizontal, or diagonal braces" Fetched 2026-12-15.
+
+[^5]: Non-Structural Earthquake Seismic Bracing Safety Program, Heavy-Duty Shelving or Industrial Storage Rack, pp. 18–19, UC Berkeley Environment, Health & Safety. <https://ehs.berkeley.edu/sites/default/files/publications/non-structural_earthquake_seismic_bracing_safety_program.pdf#page=18>. "heavy duty shelving that has cross bracing or solid sides and backing that will prevent longitudinal collapse." Fetched 2026-12-16.

@@ -93,7 +93,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Boat with a rudder** – Build a little boat, turn the rudder and see where the bow points after the same gentle push.
 - ✓ **Trolley on a slope** – Stand a trolley sideways on a board and compare how far you can tilt it with the load on the roof and then on the floor of the trolley.
 - ✓ **Reversing a trailer** – Point the trailer slightly to the left and watch which way it turns as you reverse the car in a straight line.
-- ✓ **Paddle boat** – Wind the paddle wheel at the stern of a milk-carton boat, let it go on the water and find out which way to wind it to make the boat go forwards.
+- ✓ **Paddle boat** – Use the paddle wheel to wind the rubber band at the stern, release the wheel on the water and compare which way the boat goes when you wind it each way.
 - ✓ **How many bus trips?** – Take twelve passengers from one stop to another and count the outward trips with two, four and six seats.
 - ✓ **Can you make the connection?** – Use a paper map to compare a direct service with a shorter route that includes a wait for another bus.
 
@@ -109,13 +109,13 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Water wheel** – Direct the stream of water onto the other side of the wheel and watch which way it spins.
 - ✓ **Dam with a sluice gate** – Open the gate a little and watch where the current carries a leaf below the dam.
 - **Canal lock** – Fill the lock until the boat reaches the level of the upper canal.
-- ✓ **Bottle with three holes** – Stand a bottle with three taped holes one above another on a stool, pull off the tape and compare where the three jets land on the paving.
+- ✓ **Bottle with three holes** – Pull the tape off the bottle on the stool and measure how far the jets reach across the paving from three holes at different heights, each a centimetre further right than the one below.
 - ✓ **Hydraulic lift** – Push the plunger of a water-filled syringe and measure how far the platform rises at the other end of the tube.
 - ✓ **Hydraulic arm** – Find out which plunger to push to make the gripper close round a paper ball.
 - ✓ **Siphon over the rim** – Fill a tube under water, cover one end with a finger and move it over a lower bowl to see when the flow stops after you lift your finger.
 - ✓ **Overflow measure** – Lower a stone into a bowl filled to the brim and measure how much water spills into the tray.
 - ✓ **Paper clip on water** – Use a scrap of tissue to lay a paper clip on water and watch what happens when the tissue sinks.
-- ✓ **Archimedes’ screw** – Wind a tube round a bottle, dip the lower end of the bottle into water at an angle and try turning it to lift water to the top.
+- ✓ **Archimedes’ screw** – Hold the bottle with the tube wound round it at an angle in a bowl of water and compare how much water comes out of the tube's upper end when you turn the bottle each way.
 - ✓ **Water vortex** – Stir water in a clear bowl with a spoon and watch the dip in the middle from the side as the water slows down.
 - ✓ **Water down a thread** – Stretch a wet thread between two mugs and try to pour water along it from the higher mug to the lower one.
 - ✓ **Breakwater in a plastic basin** – Build a wall of blocks with a narrow gap in shallow water and watch how ripples made with a ruler spread beyond it.
@@ -164,7 +164,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Cardboard dome** – Join the pieces of cardboard into a dome and see if it can hold a block on top.
 - ✓ **Foundation on sand** – Stand the same tower on a narrow base and then a wide one and compare how far each sinks into the sand.
 - ✓ **Earthquake shake table** – Shake the board beneath two towers of different heights and watch which one sways more.
-- ✓ **Lifting bridge** – Hang paper clips on the string until the bridge rises and a boat with a mast can pass, and compare how many you need with 0, 1 and 2 counterweight balls.
+- ✓ **Lifting bridge** – Hang paper clips on the hook and compare how many you need with 0, 1 and 2 counterweight balls to raise the bridge high enough for a boat with a mast to pass.
 - ✓ **Staggered brickwork** – Build two block walls, offset every other row by half a block in one wall and compare what happens when you push gently from the side.
 - ✓ **Balcony without pillars** – Slide a cardboard balcony out from under a book and measure how far it can stick out with a figure on the very edge.
 - ✓ **Tiled roof** – Overlap strips of foil in two different directions on a sloping roof and use a dropper to find out where water gets underneath.
@@ -203,7 +203,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Stripes on a soap film** – Lift a bubble wand out of its solution and watch coloured bands travel across the film against a dark background.
 - **Glow in the dark** – Cover half a glow-in-the-dark sticker with card, shine a torch on it and uncover it to compare the halves in the dark.
 - ✓ **Ripples in mesh** – Lay two pieces of mesh on top of each other and slowly turn one until broad ripples appear.
-- ✓ **Box focus camera** – Slide a smaller box with a tracing-paper screen inside a larger box with a magnifier and measure where the screen must go for a sharp view outside and of the window frame 1 m from the lens.
+- ✓ **Box focus camera** – Slide a tracing-paper screen behind a magnifier and measure how far it moves when you refocus from the view outside to a window frame 1 m from the lens.
 
 ### 07 • 🎵 Sounds and vibrations
 
@@ -232,7 +232,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - **Bottle whistle** – Blow across the neck of an empty bottle and listen for a change in pitch when you cover part of the opening with a card.
 - ✓ **Forest sound map** – Draw a circle at home, then spend five minutes on a woodland path marking the direction and distance of each sound you hear.
 - ✓ **Quieting vibrations** – Tap a box on a table, then rest it on a sponge and compare how strongly you feel the tabletop vibrate.
-- ✓ **Waves on a rope** – Wiggle a skipping rope tied to a post slowly and then faster, count the arcs and find the spot that hardly moves.
+- ✓ **Waves on a rope** – Wiggle a skipping rope tied to a post at waist height and compare the number of arcs and the movement of the ribbon in the middle at three speeds.
 
 ### 08 • 🧪 Kitchen chemistry
 
@@ -302,7 +302,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Paper spiral above a radiator** – With an adult, model a radiator on a table and compare how many times the spiral turns in a minute over water at room temperature and at 38 °C.
 - ✓ **Melting ice with salt** – Sprinkle salt on one of two ice cubes and compare their surfaces with a magnifying glass.
 - **Solar water heater** – Leave one bottle in the sun and another in the shade and compare how much the water warms up in each.
-- ✓ **Solar oven box** – Cover a shoebox lid with foil, line the floor with black paper, cover the box with clear film and compare how many minutes a chocolate square takes to soften in the oven and next to it in the sun.
+- ✓ **Solar oven box** – Build an oven with foil on the lid and put two squares of chocolate in the sun at the same time, one inside the oven and one alongside, to compare how long they take to soften.
 - ✓ **Heat from friction** – Rub your palms together and compare their warmth with the backs of your hands.
 - ✓ **Thermometer in ice** – Add a little crushed ice to water and compare the thermometer readings as the ice melts and a few minutes later.
 - ✓ **Bubble on a bottle** – Stretch a soap film across the neck of an empty bottle and watch which way it bulges as you warm the bottle in your hands.
@@ -437,7 +437,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Mechanical hand** – Pull strings through straw guides to close the cardboard fingers, let elastic bands reopen them and compare gripping a paper ball with and without the thumb.
 - ✓ **Model spine** – Thread cardboard vertebrae onto a cord and test how the spine bends with and without foam spacers.
 - **Paper lungs with bellows** – Squeeze the bellows halfway and then all the way and compare how much the paper lungs expand.
-- ✓ **Diaphragm in a bottle** – Pull the rubber sheet on the bottom of a cut bottle down 2 cm and 4 cm and measure how the balloon inside inflates.
+- ✓ **Diaphragm in a bottle** – Measure the width of the balloon inside the bottle before pulling the sheet down, then with the sheet pulled down 2 cm and 4 cm.
 - ✓ **Blind spot** – Cover one eye, look at the cross and bring the paper closer until the dot beside it disappears.
 - ✓ **Depth perception** – Try touching the ends of two straws together with one eye closed and then with both eyes open.
 - ✓ **Falling ruler** – Catch a ruler as a friend drops it between your fingers and compare how many centimetres it falls each time.
@@ -467,7 +467,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Seasons on Earth** – Keep the axis pointing the same way as you move a globe around a lamp and compare the light at each pole.
 - ✓ **Pencil sundial** – Trace the shadow of an upright pencil on paper and measure how far its tip moves in half an hour.
 - **Constellations in a box** – Shine a torch through holes in a box and see if you can recognise your constellation on the wall.
-- ✓ **Stars at different distances** – Hang paper balls on threads in rows one behind another and compare the star pattern from different places.
+- ✓ **Stars at different distances** – Hang paper balls on threads from a piece of cardboard supported by four tubes and compare the star pattern from three places.
 - ✓ **Craters in sand** – Drop the same light ball into slightly damp sand from three heights and measure the crater widths.
 - ✓ **Planets to scale** – Draw Earth and Jupiter to the same scale and see how many Earths fit side by side across Jupiter.
 - ✓ **Parallax with a pencil** – Hold a pencil in front of a ruler, close each eye in turn and watch where the tip appears to move.
@@ -520,7 +520,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 **Why does it matter?** You can walk up to the automatic doors of a shop with your hands full. As soon as a sensor detects your movement, it signals a motor to open the doors.
 
 - **Algorithm on a square grid** – Arrange arrows to show the way to the treasure and ask a friend to follow them with a counter.
-- ✓ **Program drum** – Tape straw pieces onto a turning drum and find out in what order they raise the robot's arms A and B.
+- ✓ **Program drum** – Move the straw pieces on a turning drum and compare the order in which they lift the robot's straw arms A and B.
 - ✓ **Lost paper robot** – Move the robot according to its program and fix the one command card that makes it bump into an obstacle.
 - ✓ **Punched card** – Slide a punched card under a row of windows and record which ones let light through at each step.
 - ✓ **Marble track switch** – Flip the switch at a fork in the track and try to send each marble into a different cup.
@@ -563,7 +563,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Drying in the wind** – Fan one of two equally wet patches and compare their sizes after two minutes.
 - **Looking through fog** – Add translucent layers in front of a picture and see which shapes disappear into the fog first.
 - **Temperature inversion** – Compare temperatures at different heights and find a layer where the air is warmer at the top.
-- ✓ **Temperature at two heights** – On a clear, calm morning in the garden, compare a thermometer just above the grass with one at 150 cm and find where it is colder.
+- ✓ **Temperature at two heights** – On a clear, calm morning, read two identical outdoor thermometers at the same time, one 5 cm above the grass and one 150 cm above it, and compare the readings.
 - ✓ **Frost on a mug** – Chill a mug with an adult and watch where the first white crystals appear on the outside.
 - ✓ **Water in snow** – Melt equally deep layers of loose and packed ice and compare the amount of water they yield.
 - ✓ **Lightning and thunder** – Compare the delays between lightning and thunder on a practice timeline and order the storms by distance.

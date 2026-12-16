@@ -20,11 +20,14 @@ The miniature [model](scripts/landmark_map.py) uses a 20 × 15 cm ground tile an
 ## 🔬 Checked science
 
 - Turning a map to match the direction you are looking is a basic map skill used in fieldwork.[^1] The source names the skill; it does not show that every direction on a turned sketch plan points at the real place, which depends on how well the two landmarks are drawn.
-- One landmark turns the plan and the second shows whether it fits: unable to verify.
+- Match the direction of the first landmark and use the second to check the plan's orientation from the marked viewing spot.[^2] The field manual orients a map by matching two visible landmarks to their map positions. The lab separates the first alignment and the second check.
 
 ## 📝 Changelog
 
+- Source the landmark alignment procedure.
 - **v1.1** — Rewrite the prediction question and turn test steps, and add checked-science sources.
 - **v1.0** — Introduce *Map by landmarks* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Designing a coherent geography curriculum for 11-16 year olds, Ordnance Survey. <https://www.ordnancesurvey.co.uk/documents/resources/designing-a-geography-curriculum-secondary-greyscale.pdf>. "An important map skill is orientating the map to match the location and direction of view of the map user, either whilst conducting fieldwork" Fetched 2026-12-15.
+
+[^2]: Basic Land Navigation, National Wildfire Coordinating Group, p. 111, Table 6-1. <https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo249583/pdf/GOVPUB-A13-PURL-gpo249583.pdf#page=112>. "Select two prominent topographical features or landmarks that are visible to you and shown on the map." Fetched 2026-12-16.

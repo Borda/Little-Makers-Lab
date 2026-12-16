@@ -16,7 +16,7 @@
 
 ## 🔬 cells
 
-- principle: A dry-cell battery runs on the oxidation of zinc.[^9] Photovoltaic devices convert sunlight into electrical energy.[^10] Current is proportional to the voltage that pushes it, so a weaker push gives a smaller current.[^6] unable to verify: the lemon claim that zinc from the nail slowly dissolves in the acid juice and that this change drives the current. Simplified: the zinc source covers a dry cell, not a lemon.
+- principle: In a lemon battery, zinc on a galvanised nail releases zinc ions into the acid and supplies electrons to the external circuit.[^42] A dry-cell battery also runs on the oxidation of zinc.[^9] Photovoltaic devices convert sunlight into electrical energy.[^10] With resistance held constant, a lower voltage gives a smaller current.[^6]
 - case lemon-battery: When voltage sources are in series their emfs add, and a cell put in backward makes the total smaller.[^7][^8]
 - case solar-electricity: Photovoltaic devices convert sunlight into electrical energy.[^10] Simplified: no source about garden lamps or accumulators was opened, so "less light, shorter evening" rests on the general rule.
 - case electric-car: Current is proportional to the voltage applied.[^6] Simplified: the case also assumes a weaker battery gives a lower voltage, which no opened source states for toy cars.
@@ -26,7 +26,7 @@
 - principle: How much current flows depends on how hard the voltage pushes it.[^6] Shocks below about 5 mA are described as apparently harmless, and the threshold of sensation is only 1 mA.[^12] Two AA cells give about 3 V, far below a socket. Simplified: the source works with 120 V, and the 3 V figure is the family's own arithmetic from Ohm's law, not a quote. The card wording was softened to "could pass through you and hurt you badly", because the source says dry skin at 120 V passes a harmless current and wet skin a dangerous one.[^11]
 - case conductivity-tester: Insulation on the wires keeps current inside, and worn insulation lets wires touch.[^37] Simplified: no source about a lamp cable was opened. The case rests on the general insulator rule.[^5]
 - case bath: When skin is wet, salts go into ion form and lower its resistance significantly.[^11]
-- case kite: Transmission lines carry voltages of 330,000 volts or more.[^13] unable to verify: that current can jump to a damp kite string. Left on the card as a standard precaution and listed for the family.
+- case kite: High-voltage transmission lines can arc to a nearby kite and carry current down its string.[^13][^43] Safety guidance warns against wet kite string and against flying any kite near overhead lines.[^41]
 
 ## 🔬 charge
 
@@ -37,9 +37,9 @@
 
 ## 🔬 magnets
 
-- principle: Only certain materials, such as iron, cobalt, nickel and gadolinium, show strong magnetic effects.[^21] Regions called domains act like small bar magnets, and a magnet nearby lines them up.[^23][^24] Other materials show only weak effects.[^22] Simplified: aluminium is not named on the page. The weak-effects line is the only support for the card's statement about it. unable to verify: that steel is mostly iron, and that some stainless steel spoons are not attracted. No allowed source was opened for either.
+- principle: Only certain materials, such as iron, cobalt, nickel and gadolinium, show strong magnetic effects.[^21] Regions called domains act like small bar magnets, and a magnet nearby lines them up.[^23][^24] Steel is mostly iron.[^38] Some stainless steels respond only weakly to a household magnet, depending on the grade.[^39] Aluminium is paramagnetic and has a weak response compared with iron.[^22][^40] The card refers to the strong alignment of ferromagnetic domains.
 - case magnetic-maze: A magnet attracts the iron in a refrigerator door.[^20] Simplified: the picture is held by friction, which opposes relative motion between surfaces in contact.[^25] No source about magnets through paper was opened.
-- case magnetic-sorter: Only certain materials show strong magnetic effects and aluminium is not among them.[^21] Simplified: aluminium is not named, see the principle.
+- case magnetic-sorter: Aluminium responds weakly compared with ferromagnetic materials such as iron.[^22][^40] The card compares what a household magnet can lift in this setup.
 - case clip-chain: A magnet near unmagnetized ferromagnetic material makes it locally magnetic with unlike poles closest.[^24]
 
 ## 🔬 magnetic-poles
@@ -70,6 +70,8 @@
 
 [^8]: College Physics 2e, §21.2 Electromotive Force: Terminal Voltage, OpenStax. <https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage>. "if the cells oppose one another, such as when one is put into an appliance backward, the total emf is less" Fetched 2026-12-15.
 
+[^42]: How to make a lemon battery, Australian National University College of Science and Medicine. <https://science.anu.edu.au/engagement/science-lab-experiments-home-school/how-make-lemon-battery>. "Zinc on the galvanised nail undergoes oxidation, losing electrons and releasing zinc ions into the acid." Fetched 2026-12-16.
+
 [^9]: Chemistry 2e, §17.5 Batteries and Fuel Cells, OpenStax. <https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells>. "The spontaneous cell reaction involves the oxidation of zinc" Fetched 2026-12-15.
 
 [^10]: Solar Photovoltaic Technology Basics, U.S. Department of Energy. <https://www.energy.gov/eere/solar/solar-photovoltaic-technology-basics>. "Photovoltaic (PV) materials and devices convert sunlight into electrical energy." Fetched 2026-12-15.
@@ -85,6 +87,10 @@
 [^37]: College Physics 2e, §20.6 Electric Hazards and the Human Body, OpenStax. <https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body>. "Insulation on wires leading to an appliance has worn through, allowing the two wires to come into contact." Fetched 2026-12-15.
 
 [^13]: College Physics 2e, §20.5 Alternating Current versus Direct Current, OpenStax. <https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current>. "to 330,000 volts (or more in some places worldwide)" Fetched 2026-12-15.
+
+[^43]: Power Line Safety, Bonneville Power Administration, Kites, model airplanes, drones. <https://www.bpa.gov/environmental-initiatives/land-and-right-of-ways/power-line-safety>. "Electricity can arc and destroy your equipment, or worse, travel down the kite string and electrocute you." Fetched 2026-12-16.
+
+[^41]: Energy Safety Tips, Power Lines, Indiana Office of Utility Consumer Counselor. <https://www.in.gov/oucc/electric/tips-and-publications/energy-safety-tips/>. "Never fly a kite with a wet string, even in fair weather". Fetched 2026-12-16.
 
 [^14]: College Physics 2e, §18.1 Static Electricity and Charge: Conservation of Charge, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge>. "Some atoms and molecules have a greater affinity for electrons than others and will become negatively charged by close contact in rubbing" Fetched 2026-12-15.
 
@@ -104,7 +110,13 @@
 
 [^24]: College Physics 2e, §22.2 Ferromagnets and Electromagnets, OpenStax. <https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets>. "it causes local magnetization of the material with unlike poles closest" Fetched 2026-12-15.
 
+[^38]: Metals in America's Historic Buildings, National Park Service, "Iron and Steel", PDF p. 6. <https://www.nps.gov/orgs/1739/upload/book-metals-in-america-part-4.pdf#page=6>. "an alloy of iron and carbon that contains not more than 2% carbon" Fetched 2026-12-16.
+
+[^39]: Metals in America's Historic Buildings, National Park Service, "Stainless Steel", PDF p. 6. <https://www.nps.gov/orgs/1739/upload/book-metals-in-america-part-4.pdf#page=6>. "It is non-magnetic, but ferritic chromium stainless steel is magnetic." Fetched 2026-12-16.
+
 [^22]: College Physics 2e, §22.2 Ferromagnets and Electromagnets, OpenStax. <https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets>. "Other materials exhibit weak magnetic effects, which are detectable only with sensitive instruments." Fetched 2026-12-15.
+
+[^40]: Magnetic materials, Physics Lecture Demonstrations, University of California, Santa Barbara. <https://www.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/68.69.html>. "Aluminum has one unpaired electron, and it is paramagnetic." Fetched 2026-12-16.
 
 [^20]: College Physics 2e, §22.1 Magnets, OpenStax. <https://openstax.org/books/college-physics-2e/pages/22-1-magnets>. "All magnets attract iron, such as that in a refrigerator door." Fetched 2026-12-15.
 

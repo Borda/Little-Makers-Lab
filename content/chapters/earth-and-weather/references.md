@@ -47,14 +47,14 @@
 - principle: Angular corners of rock fragments wear off by abrasion during transport.[^25] A more rounded grain has travelled longer or been moved more energetically.[^26]
 - case pebble-rounding: Rounding happens because sharp corners are removed by abrasion during transport.[^25]
 - case river-bed: Coarse sediment lies nearer to the source and fine sediment is carried farther away,[^27] and rounder grains imply a longer transport distance.[^26] Simplified: this is a tendency, since the hardness of the mineral also matters.
-- case glass: unable to verify. No source about sea glass was opened. The card now says the knocks can wear its edges down as they do on stones, resting on the general rule that abrasion during transport removes the corners of rock fragments.[^25]
+- case glass: Wave action rounds shards of beach glass, just as abrasion during transport wears down the corners of rock fragments.[^48][^25]
 
 ## 🔬 wind
 
 - principle: Typical winds suspend particles less than 0.2 millimetres in diameter and scatter them aloft as dust or haze,[^43] while sand moves by saltation, in short hops.[^30] In wind, as in water, the load depends on wind velocity.[^45] Simplified: that grains pile up where the wind weakens is an inference from that dependence, not a sentence in a source. The card no longer says that the longer a grain falls the farther it goes.
 - case volcanic-ash: Wind can carry ash thousands of miles,[^28] and the ash that falls from a cloud drifting downwind becomes smaller and forms a thinner layer with distance.[^29]
 - case sand-dunes: Clumps of vegetation often anchor sediment that has accumulated,[^44] and wind blowing up a dune carries sand to the crest, depositing layers of it.[^31] Simplified: that sand piles up behind a tuft follows from the anchoring; no source describes it.
-- case snow: unable to verify. No source was read about snow drifts at a fence. The card now only asks the child to watch where the snow lands and where a drift grows.
+- case snow: A snow fence slows the wind and allows the snow it carries to settle. In the porous snow fence example, most deposition is downwind, and a smaller drift forms upwind.[^49] The child observes where a drift forms at their fence.
 
 [^20]: What is a watershed?, National Ocean Service, NOAA. <https://oceanservice.noaa.gov/facts/watershed.html>. "creeks and streams flow from higher ground to rivers" Fetched 2026-12-15.
 
@@ -136,6 +136,8 @@
 
 [^27]: 5.3: Sedimentary Rocks, An Introduction to Geology, Geosciences LibreTexts. <https://geo.libretexts.org/Bookshelves/Geology/Book%3A_An_Introduction_to_Geology_(Johnson_Affolter_Inkenbrandt_and_Mosher)/05%3A_Weathering_Erosion_and_Sedimentary_Rocks/5.03%3A_Sedimentary_Rocks>. "nearer to the source of sediment, while fine sediments are carried farther away" Fetched 2026-12-15.
 
+[^48]: Beaches and Sand, Exploring Our Fluid Earth, University of Hawaiʻi at Mānoa. <https://manoa.hawaii.edu/exploringourfluidearth/physical/coastal-interactions/beaches-and-sand>. "is formed when shards of manufactured glass are rounded and frosted by wave action." Fetched 2026-12-16.
+
 [^43]: Eolian Processes, Geology of Deserts, U.S. Geological Survey. <https://pubs.usgs.gov/gip/deserts/eolian/>. "Typical winds near the Earth's surface suspend particles less than 0.2 millimeters in diameter and scatter them aloft as dust or haze." Fetched 2026-12-15.
 
 [^30]: 13.3: Desert Weathering and Erosion, An Introduction to Geology, Geosciences LibreTexts. <https://geo.libretexts.org/Bookshelves/Geology/Book%3A_An_Introduction_to_Geology_(Johnson_Affolter_Inkenbrandt_and_Mosher)/13%3A_Deserts/13.03%3A_Desert_Weathering_and_Erosion>. "Sand size material moves by a process called saltation in which sand grains are lifted into the moving air and carried a short distance" Fetched 2026-12-15.
@@ -149,3 +151,5 @@
 [^44]: 13.3: Desert Weathering and Erosion, An Introduction to Geology, Geosciences LibreTexts. <https://geo.libretexts.org/Bookshelves/Geology/Book%3A_An_Introduction_to_Geology_(Johnson_Affolter_Inkenbrandt_and_Mosher)/13%3A_Deserts/13.03%3A_Desert_Weathering_and_Erosion>. "In places with sand dunes, clumps of vegetation often anchor sediment that has accumulated on the desert surface." Fetched 2026-12-15.
 
 [^31]: 13.4: Desert Landforms, An Introduction to Geology, Geosciences LibreTexts. <https://geo.libretexts.org/Bookshelves/Geology/Book%3A_An_Introduction_to_Geology_(Johnson_Affolter_Inkenbrandt_and_Mosher)/13%3A_Deserts/13.04%3A_Desert_Landforms>. "As the wind blows up the windward side of the dune, it carries sand to the dune crest depositing layers of sand" Fetched 2026-12-15.
+
+[^49]: Controlling Blowing and Drifting Snow with Snow Fences and Road Design, Ronald D. Tabler, National Cooperative Highway Research Program, figs. 3.30–3.31, archived by SUNY College of Environmental Science and Forestry. <https://www.esf.edu/willow/documents/Tabler2003-ControllingBlowingandDriftingSnow.pdf#page=86>. "Wind speed reduction contours on the lee side of a 50% porous snow fence" Fetched 2026-12-16.

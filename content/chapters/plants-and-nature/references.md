@@ -30,9 +30,9 @@
 
 ## 🔬 beak-shapes
 
-- principle: A bird's beak shape helps it get a specific type of food.[^22] Seed eaters had thicker beaks for breaking seeds, and insect eaters had spear-like beaks for stabbing prey.[^23] Simplified: the source describes Darwin's finches, which the card calls "some finches". A blackbird and a duck are not covered by the source.
-- case blackbird-in-the-grass: No outside claim: it asks the child to watch which part of the beak closes on a worm. unable to verify the mechanism of a blackbird's grip; the card no longer states one.
-- case duck-on-a-pond: unable to verify the fine combs along a duck's beak and how a duck separates food from water. No source from the allowed kinds was opened, so the card now asks the child to watch the beak and gives no mechanism.
+- principle: Common blackbirds eat earthworms and forage in lawns and soil.[^35] A bird's beak shape helps it get a specific type of food.[^22] Among Darwin's finches, seed eaters had thicker beaks for breaking seeds and insect eaters had spear-like beaks for stabbing prey.[^23]
+- case blackbird-in-the-grass: Common blackbirds stop and tilt their heads while looking for worms on the ground.[^36] Which part of the beak grips the prey is the child's observation.
+- case duck-on-a-pond: Dabbling ducks feed at or just below the water surface.[^37] Comb-like ridges called lamellae help waterfowl strain food from water.[^38] The card invites the child to observe what happens to the water and food.
 - case bird-beaks: No outside claim: it is a tool test with a peg and a spoon.
 
 ## 🔬 visible-traces
@@ -98,9 +98,17 @@
 
 [^21]: 30.2 Stems - Biology 2e, OpenStax. <https://openstax.org/books/biology-2e/pages/30-2-stems>. "where it can give rise to a branch or a flower". Fetched 2026-12-15.
 
+[^35]: Common Blackbird, Feeding and diet, Australian Museum. <https://australian.museum/learn/animals/birds/common-blackbird/>. "The Common Blackbird eats insects, earthworms, snails, spiders and a range of seeds and fruit." Fetched 2026-12-16.
+
 [^22]: 18.1 Understanding Evolution - Biology 2e, OpenStax. <https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution>. "each finch's varied beaks helped the birds acquire a specific type of food". Fetched 2026-12-15.
 
 [^23]: 18.1 Understanding Evolution - Biology 2e, OpenStax. <https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution>. "seed-eating finches had stronger, thicker beaks for breaking seeds, and insect-eating finches had spear-like beaks for stabbing their prey". Fetched 2026-12-15.
+
+[^36]: Common Blackbird, Avise's Birds of the World, University of California, Irvine. <https://avise-birds.bio.uci.edu/passeriformes/turdidae/turdus_merula/index.html>. "hops or runs on the ground, often stopping to cock its head and listen for the worms" Fetched 2026-12-16.
+
+[^37]: Waterfowl, Physical Attributes, Texas A&M AgriLife Extension. <https://wildlife.tamu.edu/wildlifemanagement/waterfowl/>. "on the surface by skimming or just below the surface by dipping their upper body into the water." Fetched 2026-12-16.
+
+[^38]: Waterfowl Coloring Book, Vocabulary words, Alaska Department of Fish and Game. <https://www.newsrelease.adfg.alaska.gov/static/education/educators/pdfs/waterfowl-coloring-book.pdf#page=3>. "Tiny, comb-like ridges inside waterfowl bills and tongue that help strain food from water." Fetched 2026-12-16.
 
 [^24]: 19.3 Adaptive Evolution - Biology 2e, OpenStax. <https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution>. "the moths were predominately light in color, which allowed them to blend in with the light-colored trees and lichens in their environment". Fetched 2026-12-15.
 

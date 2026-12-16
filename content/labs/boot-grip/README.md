@@ -12,11 +12,14 @@ Use the same lightweight block and the same dry ribbed ramp with a plain pad and
 ## 🔬 Checked science
 
 - A block at rest on a surface stays put while static friction can match the force on it and slips once that force is large enough, which is why a block starts to slide only when the ramp is tilted far enough.[^1] The source shows this with a pushed crate, not a ramp, and its incline example covers sliding at constant speed, so the tilt height here is a result for these pads and this ramp only.
-- The raised strips brace against the ribs of the ramp, and boot treads grip the same way: unable to verify. The friction page opened gives the grip of rubber against leather and the contact of rough surfaces but says nothing about tread patterns bracing against ridges, so the card's remark about boot treads is listed for the family as an unsupported everyday example.
+- The ramp isolates a contact between a raised strip and a rib. The trial checks whether that contact delays sliding. Studded football boots illustrate a related mechanism. In the driest turf samples, the studs penetrated less and met less resistance as they moved through the turf.[^2] The ramp does not establish how an ordinary walking boot grips a particular surface.
 
 ## 📝 Changelog
 
+- Support the studded-boot comparison and delimit the ramp model.
 - **v1.1** — Reword the ramp steps and add a build drawing, plus checked friction sources.
 - **v1.0** — Introduce *Boot sole pattern* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 5.1 Friction, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/5-1-friction>. "if you finally push hard enough, the crate seems to slip suddenly and starts to move." Fetched 2026-12-15.
+
+[^2]: Clarke and Carré, The influence of gravimetric moisture content on studded shoe–surface interactions in soccer, Sports Engineering, University of Sheffield via White Rose Research Online, §4.3 Dry soil traction mechanism. <https://eprints.whiterose.ac.uk/id/eprint/106891/1/art%253A10.1007%252Fs12283-016-0220-z.pdf>. "the traction force is mainly affected by the low stud penetration, therefore the ploughing traction force and skin friction are relatively low" Fetched 2026-12-16.

@@ -23,10 +23,11 @@ The model checks fit. Cutting tolerance, card stiffness, friction, stability dur
 
 - The weight of the wedges passes from block to block down to the end supports, which the source calls buttresses.[^1] The source describes this for a bridge arch; the card's "the side wedges push on the books and the books push back" is the same support idea in a simpler form.
 - An arch holds because of its shape: a flat form of the same blocks would collapse.[^2][^3]
-- An adult cuts the foam with a craft knife: unable to verify (the CPSC guide page returned no readable text on children and knives).
+- An adult cuts the foam with the craft knife in this activity. NASA's craft guidance recommends adult help or supervision for younger children using a craft knife.[^4]
 
 ## 📝 Changelog
 
+- Cite adult supervision for foam cutting.
 - **v1.1** — Add checked-science sources and clarify the wedge wording and support steps.
 - **v1.0** — Reuse shared 3D helpers for mesh construction.
 - **v1.0** — Introduce *Block arch* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -36,3 +37,5 @@ The model checks fit. Cutting tolerance, card stiffness, friction, stability dur
 [^2]: Catenary Arch (Arched Bridge), Exploratorium. <https://annex.exploratorium.edu/structures/francais/class-english/archedbridge.html>. "If its form were flat, it would collapse." Fetched 2026-12-15.
 
 [^3]: Catenary Arch (Arched Bridge), Exploratorium. <https://annex.exploratorium.edu/structures/francais/class-english/archedbridge.html>. "The bridge holds thanks to its arched shape; instead of collapsing, the blocks consolidate themselves and hold tightly together." Fetched 2026-12-15.
+
+[^4]: Winter Break Activities, Craft Stick Aircraft, NASA. <https://www.nasa.gov/wp-content/uploads/2023/12/winter-break-activities-v5.pdf?emrc=eea377>. "If completing this activity with younger children, please provide adult assistance or supervision." Fetched 2026-12-16.

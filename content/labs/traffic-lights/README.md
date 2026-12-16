@@ -1,6 +1,6 @@
 # 🚦 Paper traffic lights
 
-Use four paper states and a movable arrow to build a desktop program. The arrow shows the stored state and a press followed by a release moves it one place. A full cycle is red → red and yellow → green → yellow → red. The Czech wording of the signal patterns is not yet checked against the law (see Checked science). The button timing is a rule for this tabletop model.
+Use four paper states and a movable arrow to build a desktop program. The arrow shows the stored state and a press followed by a release moves it one place. The model cycles through red → red and yellow → green → yellow → red.
 
 ## 🧪 Trial
 
@@ -14,16 +14,16 @@ For ages 10 and up, a borrowed micro:bit can show state numbers 1–4 on its LED
 
 ## 🔬 Checked science
 
-- A road signal shows red and amber together before green, and the pair means keep stopped until green shows.[^1] This is the United Kingdom signal. The order red, red and yellow, green, yellow, red is the model's cycle.
-- The Czech signal patterns in Act No. 361/2000 Coll., § 70(2): unable to verify, because the e-Sbírka page fails its TLS check and returned no text, so the earlier link was removed.
+- The four cards match Czech road-safety teaching examples of vehicle signals showing red, red and yellow together, green, or yellow.[^1]
 - A machine can remember its current state and change it with each input, like the arrow marking which card is on.[^2] The source is a formal model with symbols; the paper arrow is an everyday picture of it.
 
 ## 📝 Changelog
 
+- Source the four Czech vehicle signal patterns.
 - **v1.2** — Add checked-science sources, flag the unchecked Czech signal law, and reword the press test.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Paper traffic lights* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: The Highway Code: Light signals controlling traffic, GOV.UK. <https://www.gov.uk/guidance/the-highway-code/light-signals-controlling-traffic>. "Do not pass through or start until GREEN shows." Fetched 2026-12-15.
+[^1]: Metodika jednotné výuky na dopravním hřišti, IV. ročník, díl 14, PDF page 68, Centrum dopravního výzkumu. <https://www.detivdoprave.cz/files/zs-iv-rocnik-mlady-cyklista-priprava-zaku-pro-ziskani-prukazu-cyklisty-2017.pdf>. "Tento signál se současně svítícím červeným světlem „Stůj!“ značí povinnost připravit se k jízdě." Fetched 2026-12-16.
 
 [^2]: Models of Computation, Lecture 3: Finite-State Machines, University of Illinois Urbana-Champaign CS 374. <https://courses.grainger.illinois.edu/CS374AL1/fa2024/lec/notes/models/03-automata.pdf>. "At all times, the machine has a current state q." Fetched 2026-12-15.

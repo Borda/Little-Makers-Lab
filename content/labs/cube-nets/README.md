@@ -19,9 +19,10 @@ Use an indoor flat table. Three paper scraps cost an estimated CZK 0–10. A hou
 
 ## 📝 Changelog
 
+- Restore the canonical NRICH reference.
 - **v1.1** — Add checked-science sources and reword the net-copying step with dashed inner lines.
 - **v1.0** — Introduce *Folding nets into cubes* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Christmas Boxes, NRICH (University of Cambridge). <https://nrich.maths.org/974>. "Find all the ways to cut out a 'net' of six squares that can be folded into a cube." Fetched 2026-12-15.
+[^1]: Christmas Boxes, NRICH (University of Cambridge). <https://nrich.maths.org/problems/christmas-boxes>. "Find all the ways to cut out a 'net' of six squares that can be folded into a cube." Fetched 2026-12-16.
 
-[^2]: Christmas Boxes, NRICH (University of Cambridge). <https://nrich.maths.org/974>. "There were 11 possibilites in total" Fetched 2026-12-15.
+[^2]: Christmas Boxes, NRICH (University of Cambridge). <https://nrich.maths.org/problems/christmas-boxes>. "There were 11 possibilites in total" Fetched 2026-12-16.

@@ -54,6 +54,7 @@ No physical trial has been recorded. Open questions for the trial are whether th
 
 ## 📝 Changelog
 
+- **v1.1** — Show digits on the rendered wheel and list the paper circle and numbering in both languages.
 - **v1.0** — Introduce *Traffic counter* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Mechanisms and machines slides (inclined plane, ratchet), NPTEL course 112103109. <https://archive.nptel.ac.in/content/storage2/courses/112103109/chap2/slides/lec3_slides/slide12.htm>. "A ratchet is a device that allows a wheel to turn in only one direction." Fetched 2026-12-15.

@@ -20,7 +20,14 @@
 <path d="M222.0 94.8H247.6M222.0 129.2H247.6" fill="none" stroke="#153449" stroke-width="2.5"/>
 <path d="M222.0 94.8q-5 8.6 0 17.2t0 17.2" fill="none" stroke="#153449" stroke-width="2"/>
 <path d="M243.6 80.0H247.6V144.0H243.6Z" fill="#F4F7F8" stroke="#153449" stroke-width="2.5"/>
-<path d="M286.0 96.8H290.8V127.2H286.0Z" fill="#F0533D" stroke="#153449" stroke-width="2.5"/>
+<g fill="#F0533D" stroke="#153449" stroke-width="1.8">
+<rect x="280" y="95" width="6" height="34" rx="3"/>
+<rect x="286" y="95" width="6" height="34" rx="3"/>
+<rect x="292" y="95" width="6" height="34" rx="3"/>
+</g>
+<path d="M305 89C329 119 310 163 290 139" fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round"/>
+<path d="M286 132L300 138L289 146Z" fill="#1C62A4"/>
+<text x="326" y="82" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">3×</text>
 <path d="M389.7 92.8H393.7V131.2H389.7Z" fill="#F4F7F8" stroke="#153449" stroke-width="2.5"/>
 <path d="M288.4 86.0L262.8 86.0" fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round"/>
 <path d="M250.8 86.0L262.8 80.0L262.8 92.0Z" fill="#1C62A4"/>

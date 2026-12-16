@@ -12,7 +12,7 @@
 - principle: Pulling a rubber band makes its polymer chains uncoil.[^4] The chains prefer to be coiled and get tangled together, so they coil up again when you let go.[^5] Below its elastic limit a material restores its shape, and beyond it the material cannot recover, which is the line between a springy bend and a lasting one.[^6][^7] Simplified: the sources describe rubber and ordinary materials. A paper fold staying is the plastic case, and no source about paper folds was opened.
 - case elastic-strips: Elastic material restores its shape once the stress is removed.[^6] Simplified: no allowed source about sock elastic was opened, so the case rests on the general elastic rule.
 - case cushion: Elastic material restores its shape once the stress is removed.[^6] Simplified: no allowed source about foam cells was opened. The card now says only that springy foam returns to its shape.
-- case paper-fatigue: Beyond the elastic limit a material cannot recover its original shape.[^7] Repeated loading of paper damages it, and the damage can build up by fibres fracturing.[^35] Simplified: the study loads paper in tension, not by folding, so a weakening crease is the card's own extension. The card says the crease weakens, without naming broken fibres.
+- case paper-fatigue: Beyond the elastic limit a material cannot recover its original shape.[^7] Paper can break after repeated folding in the same place.[^35] The card models this with a hand-folded map. The standard test holds a strip of paper under tension.
 
 ## 🔬 absorption
 
@@ -26,13 +26,13 @@
 - principle: Strain at a point in a bent beam is its distance from the neutral axis divided by the radius of the bend, so the outer layer takes a longer path.[^15][^16] Simplified: the sources treat a solid beam, and the claim that cards must slide past each other in a deck is the card's own model.
 - case starch-suspension: Starch grains in water move past one another easily, and a sudden stress forces them together and squeezes out the water.[^12][^13] Pressure makes the mixture solid-like.[^14]
 - case paper-curl: Two bonded layers that change length differently bend the strip.[^19] Simplified: the source is about two metals heated, and no source about wet paper was opened.
-- case woven-notebooks: Interleaved sheets resist separation because of the accumulated friction between the pages, and the harder you pull the greater the friction.[^33][^34] Simplified: the source is a Physics Today article about interleaved phone books, not an allowed-list kind, and the card keeps only the rubbing-in-many-places part.
+- case woven-notebooks: Interleaved sheets resist separation because the pages press and rub against each other at many interfaces.[^33]
 
 ## 🔬 knots
 
 - principle: The number of wraps dramatically increases the friction force on a rope.[^27] Friction is always proportional to the normal force, the force pressing the surfaces together.[^26] A knot is held by friction too.[^30] Simplified: the source covers friction in rope knots and hitches, so the card now says only that friction holds a knot and no longer says how the pull squeezes its loops.
-- case knot-strength: A knot is held by friction.[^30][^26] unable to verify the bow-versus-knot lace routing and that a bow slides out when pulled. No allowed source describes it, so the card keeps it as a description the child can check by tying both.
-- case yarn-rope: Twist is given to yarn to hold the fibres together, and more twist raises the lateral force holding them.[^31][^32] Friction is proportional to the normal force, so a larger lateral force means more friction between the fibres.[^26] Simplified: the course page names the lateral force and does not use the word friction, so the link to friction is our inference from the friction rule.
+- case knot-strength: A knot is held by friction.[^30][^26] In the square-knot version of a shoelace bow, folds of the lace go through the knot centre and form loops.[^38] Pulling a free end releases the bow.[^39]
+- case yarn-rope: Twist presses the fibres together in spun yarn, and friction between the fibres helps hold it together.[^31][^32][^40] The ring-spinning course notes that greater friction between the fibres reduces the twist needed to make the yarn.
 - case mooring: More wraps of rope around a rod raise the friction greatly.[^27] Simplified: the source is a rope-rescue paper, and the effect grows exponentially with the wrap angle.
 
 ## 🔬 notch
@@ -63,7 +63,7 @@
 
 [^7]: Plastic deformation: strength and ductility, Mechanical Properties of Materials, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/mechanical_properties/plastic.php>. "where the material cannot recover to its original shape." Fetched 2026-12-15.
 
-[^35]: High-cycle fatigue damage accumulation in paper, Communications Materials, Na, Paluskiewicz and Muhlstein. <https://www.nature.com/articles/s43246-020-0025-2>. "We found that fatigue damage can accumulate via a fiber fracture mechanism" Fetched 2026-12-15.
+[^35]: Folding endurance of paper (MIT tester), TAPPI T 511 ballot draft, §4.3, PDF p. 2. <https://www.tappi.org/contentassets/58af997fbe9b4f40a7545ee183554082/2025/t511-b-2-d-1-sarg.pdf#page=2>. "Counter, for registering the number of double folds required to break the specimen" Fetched 2026-12-16.
 
 [^8]: 10.2 Properties of Liquids, Chemistry 2e, OpenStax. <https://openstax.org/books/chemistry-2e/pages/10-2-properties-of-liquids>. "capillary action—when a liquid flows within a porous material due to the attraction of the liquid molecules to the surface of the material" Fetched 2026-12-15.
 
@@ -91,9 +91,7 @@
 
 [^19]: The bi-material strip, Thermal Expansion, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/thermal-expansion/bimaterial-strip.php>. "the difference in unconstrained lengths gives rise to internal stresses within the strip, causing it to bend." Fetched 2026-12-15.
 
-[^33]: Why can’t you separate interleaved books?, Physics Today, American Institute of Physics. <https://physicstoday.aip.org/quick-study/why-cant-you-separate-interleaved-books>. "Because of the way interpenetrating sheets deform, the harder you pull, the greater the friction force resisting separation." Fetched 2026-12-15.
-
-[^34]: Why can’t you separate interleaved books?, Physics Today, American Institute of Physics. <https://physicstoday.aip.org/quick-study/why-cant-you-separate-interleaved-books>. "Take two phone books, interleave their sheets, and attempt to separate the books by pulling on their spines. You cannot do it." Fetched 2026-12-15.
+[^33]: Lifting Weights with Paper, Figure 3, Physics Undergraduate Labs, University of Colorado Boulder. <https://physicslabs.colorado.edu/demos/mechanics/applications-of-newtons-laws/friction/lifting-weights-with-paper/>. "Hundreds of interleaved pages create thousands of friction interfaces, making them virtually impossible to pull apart." Fetched 2026-12-16.
 
 [^27]: The Mechanics of Friction in Rope Rescue, S. W. Attaway, International Technical Rescue Symposium paper hosted by MIT. <https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf>. "the number of wraps will dramatically increase the frictional force" Fetched 2026-12-15.
 
@@ -101,9 +99,15 @@
 
 [^30]: The physics of knots, Ben Crowell, Light and Matter. <https://lightandmatter.com/article/knots.html>. "knots made using physical pieces of cord and held together by friction" Fetched 2026-12-15.
 
+[^38]: The roles of impact and inertia in the failure of a shoelace knot, Figure 14h–i, Proceedings of the Royal Society A, University of California eScholarship. <https://escholarship.org/content/qt7qs984k7/qt7qs984k7_noSplash_66a8485e2a04a2d12bd2baeb463325cf.pdf#page=15>. "the strong knot is equivalent to the square knot with its free ends (yellow and orange) tucked into the knot centre to create loops." Fetched 2026-12-16.
+
+[^39]: Shoe-String Theory: Science Shows Why Shoelaces Come Untied, Research UC Berkeley. <https://vcresearch.berkeley.edu/news/shoe-string-theory-science-shows-why-shoelaces-come-untied-0>. "To untie my knots, I pull on the free end of a bow tie and it comes undone." Fetched 2026-12-16.
+
 [^31]: Yarn twist, NPTEL course 116102029, IIT Delhi. <https://archive.nptel.ac.in/content/storage2/courses/116102029/yarn%20twist/introduction%20of%20yarn%20twist.html>. "Twist is the measure of the spiral turns given to yarn in order to hold the fibres or threads together." Fetched 2026-12-15.
 
 [^32]: Yarn twist, NPTEL course 116102029, IIT Delhi. <https://archive.nptel.ac.in/content/storage2/courses/116102029/yarn%20twist/introduction%20of%20yarn%20twist.html>. "As the twist increases, the lateral force holding the fibres together is increased" Fetched 2026-12-15.
+
+[^40]: Ring Spun Yarns, FAQ 4, NPTEL. <https://archive.nptel.ac.in/content/storage2/courses/116102038/download/faqmod4.pdf#page=1>. "Also low twist is required because of greater interfibre friction." Fetched 2026-12-16.
 
 [^20]: Why do cracks weaken a material?, Brittle Fracture, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/brittle_fracture/weaken.php>. "So the breaking strength falls by a greater factor than the reduction in cross-sectional area." Fetched 2026-12-15.
 

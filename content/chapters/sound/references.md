@@ -4,7 +4,7 @@
 
 - principle: A vibrating string pushes the air, and the pushes move out as a sound wave with the same frequency as the string.[^1] The string also passes its vibration to the guitar body and the air inside it, which helps make the sound audible.[^2] A higher frequency is heard as a higher pitch, because pitch is the perception of frequency.[^3] The card's "looks blurred" is the same eye effect the source describes for a fast-moving card edge, and no source describes a plucked string.[^4]
 - case rice-drum: Vibrations cause sound, and sound makes light things such as rice move.[^5] Simplified: the source is a museum activity with sprinkles or rice, not a drum skin measurement.
-- case vibrating-ruler: A shorter overhanging end vibrates faster and gives a higher pitch.[^6][^3] Simplified: the source is a teacher guide, not a listed source kind, and gives the rule without a cause.
+- case vibrating-ruler: Shortening the overhanging part of the same ruler makes it vibrate faster.[^6] The higher frequency gives a higher pitch.[^3]
 - case rubber-band-guitar: Pitch depends on the length, the weight per length and the tension of a string.[^7][^8][^9] Simplified: the source treats a guitar string, and a stretchy rubber band changes tension and weight per length when stretched.
 
 ## 🔬 pitch
@@ -24,9 +24,9 @@
 ## 🔬 damping
 
 - principle: A damping force removes energy from a vibrating system, so the vibration fades.[^25] Heavy damping gives small oscillations.[^26] Simplified: the sources treat a mass on a spring and a car suspension, and a finger on a ruler is the card's version.
-- case paper-kazoo: A kazoo has a membrane that vibrates and buzzes when a person hums into the pipe.[^28] Touching a vibrating object damps the vibration and the sound fades quickly.[^27] Simplified: the touch case rests on the cymbal source, and the kazoo source is a magazine article, not a listed source kind.
-- case vibration-isolation: A machine on vibration isolators passes less vibration into the floor.[^29] A damping force removes energy from a vibrating system.[^25] Simplified: the isolator page names no sponge or foam, so a kitchen sponge is a household model of an isolator (WebFetch only).
-- case damped-bell: A finger on a ringing cymbal damps it, and the sound fades very quickly.[^27] Simplified: the source is a school textbook publisher and names a cymbal, not a bicycle bell.
+- case paper-kazoo: A kazoo sounds when humming sets its membrane vibrating.[^28] Touching the film is the card's example of contact damping, as when a percussionist stops a ringing cymbal by hand.[^25][^27]
+- case vibration-isolation: A machine on vibration isolators passes less vibration into the floor.[^29] A damping force removes energy from a vibrating system.[^25] The kitchen sponge is the card's household model of an isolator.
+- case damped-bell: Touching the ringing bicycle bell models hand damping as used on a cymbal.[^25][^27] The cited percussion source covers a cymbal.
 
 ## 🔬 sound-travel
 
@@ -45,7 +45,7 @@
 
 [^5]: Carrousel Courier Jr., Seeing Sound & Vibrations (p. 4), Herschell Carrousel Factory Museum. <https://www.carrouselmuseum.org/uploads/6/0/3/8/6038428/carrousel_courier_jr._ii.pdf>. "Vibrations can cause sound, just like sound can cause vibrations as you have just proven with your sprinkles or rice." Fetched 2026-12-15.
 
-[^6]: Sound All Around, Teacher's Guide (p. 27), National Science Teaching Association (a teachers' association, not a listed source kind). <https://static.nsta.org/pdfs/EbookTeachersGuideSample-SoundAllAround.pdf>. "will increase in speed of vibration and rise in pitch according to the length of the ruler overhanging the table" Fetched 2026-12-15.
+[^6]: Vibrating Ruler, Grade 4 Wave Packet, version 2, p. 53, LIGO Laboratory. <https://dcc.ligo-wa.caltech.edu/public/0114/T1400443/002/grade4_wave_packet_version_2_0914.pdf#page=53>. "The end of the ruler moves up and down faster – it gets very blurry". Fetched 2026-12-16.
 
 [^7]: Waves on a Guitar String Caught on Camera, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/43486>. "Longer strings can vibrate at lower frequencies than shorter strings." Fetched 2026-12-15.
 
@@ -87,11 +87,11 @@
 
 [^26]: 16.8 Forced Oscillations and Resonance, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/16-8-forced-oscillations-and-resonance>. "if you want small-amplitude oscillations, such as in a car’s suspension system, then you want heavy damping" Fetched 2026-12-15.
 
-[^28]: Can You Kazoo? A buzzworthy science activity, Scientific American with Science Buddies (a magazine, not a listed source kind). <https://www.scientificamerican.com/article/can-you-kazoo/>. "The hole is covered by a membrane that vibrates, resulting in a buzzing sound when people sing, speak or hum into the pipe." Fetched 2026-12-15.
+[^28]: The Kazoo, Hamaad Ahmad, Physics 406 course project, University of Illinois Urbana-Champaign, p. 1. <https://courses.physics.illinois.edu/phys406/sp2017/Student_Projects/Spring15/Hamaad_Ahmad_Physics_406_Final_Report_Sp15.pdf#page=1>. "The noise is activated when the player hums into the kazoo, which vibrates the membrane." Fetched 2026-12-16.
 
-[^27]: Science@School: Changing sounds (5F), teacher's guide, Curriculum Visions (a school textbook publisher, not a listed source kind). <https://www.curriculumvisions.com/newhome/literacyWorksheets/science/yr5/5F/5FTG.pdf>. "damp the vibration and the sound fades very quickly" Fetched 2026-12-15.
+[^27]: Percussion Music, Special Symbols, p. 22, Eastman School of Music archive, University of Rochester. <https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=185479&itemId=34356#page=23>. "Cymbal, Triangle, and Gongs should be damped with the hand". Fetched 2026-12-16.
 
-[^29]: Noise: engineering controls, NIOSH (US CDC). <https://www.cdc.gov/niosh/noise/prevent/engineering.html>. "This prevents vibrations from travelling through the floor and generating noise where the worker is located." Fetched 2026-12-15 (WebFetch only).
+[^29]: Implement Engineering Controls, Isolate machine vibration, NIOSH (US CDC). <https://www.cdc.gov/niosh/noise/prevent/engineering.html>. "This prevents vibrations from travelling through the floor and generating noise where the worker is located." Fetched 2026-12-16.
 
 [^30]: 17.1 Sound, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/17-1-sound>. "The physical phenomenon of sound is defined to be a disturbance of matter that is transmitted from its source outward." Fetched 2026-12-15.
 
@@ -99,11 +99,11 @@
 
 [^32]: 17.2 Speed of Sound, Frequency, and Wavelength, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength>. "Because liquids and solids are relatively rigid and very difficult to compress, the speed of sound in such media is generally greater than in gases." Fetched 2026-12-15.
 
-[^33]: Talk through a String Telephone (Bring Science Home: Activity 5), Scientific American (a magazine, not a listed source kind). <https://www.scientificamerican.com/article/talk-through-a-string-telephone-bring-science-home/>. "your voice vibrated the air inside of the cup, which in turn made the bottom of the cup vibrate" Fetched 2026-12-15.
+[^33]: The Science of Telephones, Virginia Cooperative Extension, p. 1. <https://ext.vt.edu/content/dam/ext_vt_edu/topics/4h-youth/makers/files/ww1-science-behind-it-telephones.pdf#page=1>. "vibrating the bottom of the cup." Fetched 2026-12-16.
 
-[^34]: Talk through a String Telephone (Bring Science Home: Activity 5), Scientific American (a magazine, not a listed source kind). <https://www.scientificamerican.com/article/talk-through-a-string-telephone-bring-science-home/>. "These vibrations were transferred to the string and then into the bottom of your partner's cup" Fetched 2026-12-15.
+[^34]: The Science of Telephones, Virginia Cooperative Extension, p. 1. <https://ext.vt.edu/content/dam/ext_vt_edu/topics/4h-youth/makers/files/ww1-science-behind-it-telephones.pdf#page=1>. "The vibrations are transferred to the string, across the string and into the bottom of the other cup." Fetched 2026-12-16.
 
-[^35]: Talk through a String Telephone (Bring Science Home: Activity 5), Scientific American (a magazine, not a listed source kind). <https://www.scientificamerican.com/article/talk-through-a-string-telephone-bring-science-home/>. "When the string goes slack, the vibrations dissipate more easily and get lost along the way." Fetched 2026-12-15.
+[^35]: Ear Guitar, Exploratorium Science Explorer. <https://annex.exploratorium.edu/science-explorer/ear_guitar.html>. "If the string is loose, the sound vibrations die out before they reach the other cup." Fetched 2026-12-16.
 
 [^36]: Would a Tin-can Phone Work in Space?, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/84976>. "The sound waves in a tin-can phone don't travel in air" Fetched 2026-12-15.
 

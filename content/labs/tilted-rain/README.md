@@ -15,10 +15,11 @@ Run `make model tilted-rain` to check the frame and cover fit and that the rain 
 
 - Wind carries rain clouds along, so a rain band moves.[^1] The source says clouds can also stay in place while the wind passes through them.
 - A radar map estimates where rain clouds are and is meant to be played as an animation to judge their motion.[^2]
-- Real rain can weaken, because clouds form and dissipate and change shape.[^3] That it can also speed up or change direction: unable to verify, no source found in two attempts. The card keeps the sentence and the family can decide.
+- Rain can weaken as its clouds dissipate.[^3] The speed and direction of a storm carrying rain can also change.[^4]
 
 ## 📝 Changelog
 
+- Source changes in storm motion and weakening rain.
 - **v1.1** — Add checked-science sources on rain-band motion and reword the reason on moving clouds.
 - **v1.0** — Introduce *Tracking rain* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
@@ -27,3 +28,5 @@ Run `make model tilted-rain` to check the frame and cover fit and that the rain 
 [^2]: Jak používat meteorologické radary?, Czech Hydrometeorological Institute (ČHMÚ). <https://www.chmi.cz/-/jak-pou%C5%BE%C3%ADvat-meteorologick%C3%A9-radary->. "Pro vyhodnocení pohybu srážkové oblačnosti je vhodné radarová data animovat." Fetched 2026-12-15.
 
 [^3]: How clouds form, NOAA JetStream. <https://www.noaa.gov/jetstream/clouds/how-clouds-form>. "This is why clouds appear and disappear as well as constantly change shape." Fetched 2026-12-15.
+
+[^4]: Event Ready Guide, Understanding Storm Speed and Motion, National Weather Service. <https://www.weather.gov/media/crh/eventready/Event_Ready_Guide.pdf#page=11>. "Storm speed and direction can change over a short period of time and can be difficult to predict." Fetched 2026-12-16.

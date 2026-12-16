@@ -51,6 +51,7 @@ The checks establish static fit and the ideal pressures. Seal friction, leaks pa
 
 ## 📝 Changelog
 
+- **v1.1** — Show three turns of the elastic band in the walkthrough and construction detail.
 - **v1.0** — Cite Physics LibreTexts for the bulk modulus of water.
 - **v1.0** — Introduce *Air spring in a syringe* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

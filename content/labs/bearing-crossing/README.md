@@ -13,11 +13,16 @@ Use leftover yarn or paper, an ordinary ruler and a pencil at a table. Estimated
 ## 🔬 Checked science
 
 - Straight lines in a plane that never meet are parallel, so two parallel threads give no crossing and no position.[^1] The source defines parallel lines; the card uses it for the challenge about parallel lines.
-- Two crossing threads meet at one point, which fixes the site: unable to verify (no source found).
+- Two distinct straight lines that cross meet at exactly one point.[^2] The stretched threads model the two lines and pick out the single site they share. In field navigation, the crossing of measured bearings gives an estimated position.[^3]
 
 ## 📝 Changelog
 
+- Source the intersection of two bearings.
 - **v1.1** — Add checked-science section with sources on parallel lines and crossing threads.
 - **v1.0** — Introduce *Finding my position* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 1.2: Book 1 Definitions, Modern Geometry by Wayne Bishop, LibreTexts Mathematics. <https://math.libretexts.org/Bookshelves/Geometry/Modern_Geometry_(Bishop)/01:_Euclids_Elements_Props_1-28_of_Book_1/1.02:_Book_1_Definitions>. "straight lines which, being in the same plane and being produced indefinitely in both directions, do not meet one another in either direction" Fetched 2026-12-15.
+
+[^2]: 2.2 Lines and half-lines, Euclidean Plane and its Relatives by Anton Petrunin, Mathematics LibreTexts, Proposition 1. <https://math.libretexts.org/Bookshelves/Geometry/Euclidean_Plane_and_its_Relatives_(Petrunin)/02:_Axioms/2.02:_Lines_and_half-lines>. "Any two distinct lines intersect at most at one point." Fetched 2026-12-16.
+
+[^3]: Basic Land Navigation, National Wildfire Coordinating Group, p. 130, Table 6-9. <https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo249583/pdf/GOVPUB-A13-PURL-gpo249583.pdf#page=131>. "where these lines intersect is your position." Fetched 2026-12-16.

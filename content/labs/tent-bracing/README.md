@@ -17,11 +17,14 @@ The [geometry file](dimensions.yaml) specifies the fold and anchor distances. Bl
 ## 🔬 Checked science
 
 - A string or rope can only pull along its own length, so a guy line can hold the roof only by pulling back along its own length, against the pull on the tent.[^1] The source treats an ideal flexible connector; real string stretches and sags a little, which is why the card tapes the line only just taut.
-- A tent rope at a peg works the same way: unable to verify. No allowed source for tent guy lines was found, so the sentence is listed for the family as an unsupported everyday example.
+- A real guy rope also pulls the tent towards a ground anchor when taut.[^1][^2] The model uses a band for the sideways load. Real tents can use several ropes and anchor designs.
 
 ## 📝 Changelog
 
+- Source anchored guylines and delimit the model.
 - **v1.1** — Reword the materials and steps, add a guy-line explanation and checked-science sources.
 - **v1.0** — Introduce *A tent with a guy line* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 4.5 Normal, Tension, and Other Examples of Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces>. "Any flexible connector, such as a string, rope, chain, wire, or cable, can exert pulls only parallel to its length" Fetched 2026-12-15.
+
+[^2]: USAP Peninsula Field Manual, U.S. Antarctic Program, Anchoring the Tent, pp. 79–80. <https://www.usap.gov/usapgov/travelAndDeployment/documents/USAP-Peninsula-Field-Manual-2026-FieldCampOps.pdf#page=15>. "attach guylines to the stakes." Fetched 2026-12-16.

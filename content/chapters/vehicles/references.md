@@ -40,7 +40,7 @@
 - principle: When a trailer is backed, the hitch angle can keep growing instead of settling.[^31] The vehicle pulls forward so that the hitch angle can be recovered.[^32]
 - case trailer-reversing: The hitch angle keeps increasing if the system continues to back.[^31] Simplified: the study is about a car and trailer at low speed, and the card's toy shows only the growth of a small offset.
 - case bending-train: Rolling stock must keep inter-vehicle clearances when it negotiates tight curves.[^33] Simplified: the standard tests clearance, and no source says that a longer string loop gives the room. That part is the card's own trial.
-- case truck: Steering corrects the hitch angle as long as the system stays inside the non-jackknifing region.[^34] Simplified: the source describes a controller, not a driver, and the card's "reverse slowly" advice is a design choice, unable to verify.
+- case truck: Steering can correct the hitch angle inside the non-jackknifing region.[^34] A commercial driver's manual recommends reversing slowly to make it easier to correct steering and stop.[^48]
 
 ## 🔬 grip
 
@@ -51,7 +51,7 @@
 
 ## 🔬 transport
 
-- principle: unable to verify and not needed. The lesson counts trips for 12 children and 6 seats, which is arithmetic, not a scientific claim.
+- principle: The lesson divides 12 children by six seats to count trips. The numbers are given in the problem.
 - case bus-capacity: Arithmetic only (12 children, 4 free seats, 3 trips). No source needed.
 - case transfer-timetable: Arithmetic only (20 minutes against 15 + 8 = 23 minutes). No source needed.
 - case parcel-loading: A packing and ordering choice, not a scientific claim. No source needed.
@@ -130,6 +130,8 @@
 [^33]: RSU 200 Series, Minimum Operating Standards for Rolling Stock, section 23.1, Transport for NSW. <https://standards.transport.nsw.gov.au/_entity/annotation/e48193ab-a435-ed11-9db2-000d3ae019e0>. "A static vehicle-vehicle swing test is designed to ensure adequate inter-vehicle clearances and inter-vehicle coupling compatibility" Fetched 2026-12-15.
 
 [^34]: The Effect of Sideslip on Jackknife Limits During Low Speed Trailer Operation, Zhe Leng and Mark A. Minor, University of Utah, arXiv preprint, p. 1. <https://arxiv.org/abs/2207.07198>. "Steering commands are either limited to prevent" Fetched 2026-12-15.
+
+[^48]: Oregon Commercial Driver Manual, §2.2.4 Backing Safely, Oregon Department of Transportation. <https://www.oregon.gov/odot/DMV/Pages/Online_CDL_Manual_2/Section_2.aspx>. "Always back as slowly as possible. Use the lowest reverse gear. That way you can more easily correct any steering errors." Fetched 2026-12-16.
 
 [^35]: 4.4 Newton's Third Law of Motion: Symmetry in Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces>. "a car accelerates because the ground pushes forward on the drive wheels in reaction to the drive wheels pushing backward on the ground" Fetched 2026-12-15.
 

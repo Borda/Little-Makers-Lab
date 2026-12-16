@@ -154,5 +154,5 @@ def assemble() -> None:
     _cloth(d)
     mat = material("Slate mat", (0.5, 0.64, 0.72), (30, 30, 30), 0.004, 0.8)
     kitchen_table(d["mat_width"], d["mat_depth"], mat)
-    light((-25, -45, 55), (0, 0, 1), 8000, 40)
-    light((35, -20, 45), (0, 0, 1), 5200, 35)
+    light((-25, -45, 55), (0, 0, 1), 17500, 40)
+    light((35, -20, 45), (0, 0, 1), 10500, 35)

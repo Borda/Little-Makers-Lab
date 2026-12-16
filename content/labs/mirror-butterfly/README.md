@@ -34,13 +34,16 @@ Reuse a postcard and pencils and borrow a flat shatterproof school mirror with s
 
 - A flat mirror forms an image behind the mirror, the same size as the object.[^1]
 - The image is as far behind the mirror as the object is in front of it, so the wing and its reflection meet at the mirror.[^2] The page prints the symbols doubled in its text.
-- Holding the mirror by the top edge at a shaded table, and setting aside a damaged mirror, is a safety choice for this card: unable to verify with a source opened in this session.
+- Stop if the mirror is chipped or cracked, since damaged glass can cut.[^3] Holding the top edge at a shaded table is a setup choice for this experiment.
 
 ## 📝 Changelog
 
+- Source the broken-glass precaution.
 - **v1.1** — Add checked-science sources for the mirror image and safety notes.
 - **v1.0** — Introduce *Mirror symmetry* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Images Formed by Plane Mirrors, University Physics Volume 3, OpenStax. <https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors>. "Images in a plane mirror are the same size as the object, are located behind the mirror" Fetched 2026-12-15.
 
 [^2]: Images Formed by Plane Mirrors, University Physics Volume 3, OpenStax. <https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors>. "the object distance d o d o is the same as the image distance d i d i" Fetched 2026-12-15.
+
+[^3]: Laboratory Safety Manual, §7.4.3 Injection, Cornell University Environment, Health and Safety. <https://ehs.cornell.edu/research-safety/chemical-safety/laboratory-safety-manual/chapter-7-safe-chemical-use/74-routes-2>. "Inspect all glassware for chips and cracks before use, and immediately discard any glassware or plasticware that is damaged." Fetched 2026-12-16.

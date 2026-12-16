@@ -39,15 +39,18 @@ The checks establish static fit only: equal water, a half tablet that lies flat 
 
 ## 🔬 Checked science
 
-- An acid and baking soda (sodium bicarbonate) react and make bubbles of carbon dioxide gas.[^1] That an effervescent vitamin tablet holds exactly such an acid and a carbonate is `unable to verify` here (no readable source on tablet composition); the tablet label is the check.
+- An acid and baking soda (sodium bicarbonate) react and make bubbles of carbon dioxide gas.[^1] One effervescent vitamin C formulation lists both sodium hydrogen carbonate and citric acid.[^4] Check the tube for these ingredients before using this explanation. Formulations vary.
 - A higher temperature gives a larger share of particles with enough energy to react, so the reaction runs faster.[^2][^3] Dissolving of the tablet also matters in the real cup, so the model explains the trend and gives no number of seconds.
 - The old card example, sugar dissolving sooner in warm tea, was `unable to verify` and was removed from the card.
 
 ## 📝 Changelog
 
+- **v1.1** — Add a tablet symbol and document ingredients in a verified formulation.
 - **v1.0** — Introduce *Fizzy tablet race* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 4.2 Classifying Chemical Reactions, Chemistry 2e, OpenStax (Rice University). <https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions>. "When it reacts with an acid such as lemon juice, buttermilk, or sour cream in a batter, bubbles of carbon dioxide gas are formed" Fetched 2026-12-15.
+
+[^4]: Redoxon Double Action 1000 mg/10 mg Effervescent Tablets, Summary of Product Characteristics, §§2 and 6.1, Health Products Regulatory Authority, Ireland. <https://assets.hpra.ie/products/Human/13397/Licence_PA1410-050-001_10112022095741.pdf#page=6>. "Sodium hydrogen carbonate Anhydrous sodium carbonate Anhydrous citric acid" Fetched 2026-12-16.
 
 [^2]: 12.5 Collision Theory, Chemistry 2e, OpenStax (Rice University). <https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory>. "A higher temperature represents a correspondingly greater fraction of molecules possessing sufficient energy" Fetched 2026-12-15.
 

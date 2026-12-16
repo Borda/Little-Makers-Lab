@@ -9,31 +9,31 @@
 
 ## 🔬 cold-valley
 
-- principle: Grass and other surfaces cool first and then cool the air above them.[^1] Cold, dense air settles into the lower parts of a valley.[^9] Stronger wind mixes the air, which keeps temperatures from dropping.[^10] Simplified: the valley sentence comes from a page about valley fog and the wind sentence from a page about fog. The claim that frost comes in the valley before the hill follows from them, and no opened source states it for frost directly.
+- principle: Grass and other surfaces cool first and then cool the air above them.[^1] Cold, dense air settles into the lower parts of a valley, where ground frost can form sooner than on the slopes in calm, clear weather.[^9][^50] Stronger wind mixes the air, which keeps temperatures from dropping.[^10]
 - case ground-level-cold: The ground can be a few degrees colder than the air on a clear night, and surfaces cool the air above them.[^2][^1] Simplified: no source gives the heights used on the card (grass level and 150 cm).
 - case grass: The ground, or a car, can drop a few degrees below the air temperature on a clear night, so frost can appear while the air thermometer reads above zero.[^2][^6]
-- case vineyard: Cold, dense air settles into the lower parts of a valley.[^9] The card now only states this and asks where to plant. The earlier wording that growers plant vines on slopes and that spring frost would kill the flowers is unable to verify, because no opened source covers vineyards.
+- case vineyard: Cold, dense air settles into the lower parts of a valley.[^9] Planting on a slope where cold air drains away can reduce damage from spring ground frost.[^50]
 
 ## 🔬 swelling
 
-- principle: A pine cone's scales gape open when it is dry and close up when it is damp.[^11][^12] The response is passive: the structure of the scale and its cell walls respond to the changing humidity.[^13] Simplified: the source does not say that one side of the scale swells more than the other, so the card no longer says it.
-- case damp-pinecone: Closed when damp and open when dry is the observation the question asks the child to compare.[^11][^12]
-- case paper: unable to verify. No opened source states that a wet spot on paper expands more than the dry paper around it.
-- case door: unable to verify. No opened source states that damp wood swells and a gate sticks. The Forest Products Laboratory server returned an error, so the Wood Handbook could not be opened.
+- principle: A mature pine cone's scales open when it is dry and close when it is damp.[^11] Parts of each scale respond differently to water, which changes the scale's shape.[^13]
+- case damp-pinecone: Closed when damp and open when dry is the observation the question asks the child to compare.[^11]
+- case paper: Paper fibres swell when wet.[^51] When one area of a sheet is wetter than its surroundings, the sheet can buckle there as it dries.[^52]
+- case door: Wood can swell in damp weather and leave too little clearance for the gate to move freely.[^53]
 
 ## 🔬 mountain-rain
 
-- principle: Air forced up a slope expands and cools as pressure falls with height, and its moisture condenses into cloud and falls as rain on the windward side.[^14][^15][^16] Air that descends the lee side is compressed and ends up warmer and drier.[^17][^18] Simplified: the Met Office page says this rain-out story is only one of four mechanisms behind the foehn effect, the others being draw-down of air from aloft, turbulent mixing and radiative warming.
-- case rain-shadow: A rain shadow is an area of reduced precipitation on the lee side of a mountain barrier.[^18] The card no longer names Žatec and Louny. The earlier claim that it rains less around them than in most of Czechia is unable to verify, because no opened source gives it.
-- case wind-vane: Wind direction is the direction the wind blows from.[^19] unable to verify that a vane shows it. No opened source describes a wind vane.
+- principle: Air forced up a slope expands and cools as pressure falls with height.[^14][^15] Its moisture can condense into cloud, and rain often falls on the windward side.[^16] Air that descends the lee side is compressed and ends up warmer and drier.[^17][^18] Simplified: the Met Office page says this rain-out story is only one of four mechanisms behind the foehn effect, the others being draw-down of air from aloft, turbulent mixing and radiative warming.
+- case rain-shadow: Rain often falls on the windward side of mountains, while a rain shadow is an area of reduced precipitation on the lee side.[^16][^18] The card no longer names Žatec and Louny. The earlier claim that it rains less around them than in most of Czechia is unable to verify, because no opened source gives it.
+- case wind-vane: A wind vane points towards the direction the wind comes from.[^19]
 - case rain-gauge: A rain gauge measures the quantity of rain that has fallen.[^20] Simplified: the idea that gardens on the dry side need more watering rests on the rain-shadow rule.[^18]
 
 ## 🔬 gusts
 
 - principle: Windbreaks are planted mainly to slow the wind.[^21] The denser the windbreak, the greater the wind-speed reduction close to it.[^22] Farther away the wind regains the speed it had in the open field.[^23] Simplified: the sources describe whole windbreaks, so "branches and leaves slow the air" is that effect in a hedge. The earlier sentences on air trickling through gaps and eddying behind a solid wall are unable to verify and were removed.
 - case windbreak-gap: A gap in a windbreak funnels the wind and makes it faster than in the open field.[^24] Farther behind a windbreak the wind regains its open-field speed.[^23] The earlier claim that the stream returns down to the ground is unable to verify and was removed.
-- case cup-anemometer: An anemometer measures the speed of the wind, and a gust is a rapid change of speed between peaks and lulls.[^25][^26] Simplified: no source says that spinning cups reveal a brief gust. That follows from the cups following the wind speed.
-- case drying-wind: Evaporation is inhibited by high humidity.[^27] Simplified: unable to verify that a breeze carries the vapour away and brings fresh air. The opened source states only the humidity effect.
+- case cup-anemometer: An anemometer measures the speed of the wind, and a gust is a rapid change of speed between peaks and lulls.[^25][^26] The cups spin faster when the wind blows faster.[^54]
+- case drying-wind: A breeze carries water vapour away from the surface of wet laundry.[^55] High humidity slows drying.[^27][^55]
 
 ## 🔬 cloud-window
 
@@ -46,7 +46,7 @@
 
 - principle: Weather charts use isobars, lines connecting points of equal sea-level pressure, to show highs and lows.[^35] Descending air in a high reduces cloud formation, which gives settled weather.[^36] Rising air in a low cools, and its water vapour condenses into clouds and precipitation.[^37] Simplified: the card no longer says the sinking air in a high warms, because the opened pressure page does not say it.
 - case pressure-map: Pressure is measured in hectopascals (hPa), and isobars join equal pressure.[^38][^35] Simplified: a map with a calm centre and clear skies is the high described in the principle.[^36]
-- case barometer: A barometer measures atmospheric pressure.[^39] Pressure tendency is the amount and character of the pressure change over a period.[^40] A low brings rising air and cloud.[^37] Simplified: unable to verify that a needle falling for hours means a low is approaching. The card hedges with "possibly".
+- case barometer: A barometer measures atmospheric pressure.[^39] Pressure tendency is the amount and character of its change over a period.[^40] Falling pressure can signal an approaching low,[^56] whose rising air can cool and form clouds.[^37]
 - case map: Low pressure generally brings unsettled weather, and its rising air cools.[^41][^37]
 
 ## 🔬 timeline
@@ -81,25 +81,31 @@
 
 [^9]: What is fog?, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/fog>. "Forms where cold dense air settles into the lower parts of a valley, condensing and forming fog." Fetched 2026-12-15.
 
+[^50]: Vineyard Site Selection, North Carolina Winegrape Grower's Guide, NC State Extension, "Types of Cold Weather Events in Late Winter and Spring". <https://content.ces.ncsu.edu/north-carolina-winegrape-growers-guide/chapter-4-vineyard-site-selection>. "belts that develop upslope where cold air can drain away from the vineyard to avoid damage from radiation frosts." Fetched 2026-12-16.
+
 [^10]: What is fog?, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/fog>. "too strong and the moisture will be mixed through the air and probably keep temperatures too high" Fetched 2026-12-15.
 
-[^11]: How pine cones open, Nature 390, 668 (1997), by C. Dawson, J. F. V. Vincent and A.-M. Rocca of the Centre for Biomimetics, University of Reading, Nature (peer-reviewed journal, not a listed source kind). <https://www.nature.com/articles/37745>. "The scales gape open when it is dry" Fetched 2026-12-15.
+[^11]: The cracking of Scots pine (Pinus sylvestris) cones, Horstmann et al., Frontiers in Plant Science, Introduction. <https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.982756/full>. "The cones continue to close (under wet environmental conditions) and to re-open (under dry conditions) afterwards." Fetched 2026-12-16.
 
-[^12]: How pine cones open, Nature 390, 668 (1997), by C. Dawson, J. F. V. Vincent and A.-M. Rocca of the Centre for Biomimetics, University of Reading, Nature (peer-reviewed journal, not a listed source kind). <https://www.nature.com/articles/37745>. "When it is damp, the scales close up." Fetched 2026-12-15.
+[^13]: The cracking of Scots pine (Pinus sylvestris) cones, Horstmann et al., Frontiers in Plant Science, Introduction. <https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.982756/full>. "different swelling behaviour, water permeability, and mechanics" Fetched 2026-12-16.
 
-[^13]: How pine cones open, Nature 390, 668 (1997), by C. Dawson, J. F. V. Vincent and A.-M. Rocca of the Centre for Biomimetics, University of Reading, Nature (peer-reviewed journal, not a listed source kind). <https://www.nature.com/articles/37745>. "the mechanism is passive: the structure of the scale and the walls of the cells composing the scale respond to changing relative humidity" Fetched 2026-12-15.
+[^51]: Capillary action flowers, Australian National University, "How does it work?". <https://science.anu.edu.au/engagement/science-lab-experiments-home-school/fun-magic-flowers>. "The fibres swell as they become wet." Fetched 2026-12-16.
+
+[^52]: Observations on the Drying of Paper: Five Drying Methods and the Drying Process, Jane E. Sugarman and Timothy J. Vitale, Journal of the American Institute for Conservation, p. 176. <https://cool.culturalheritage.org/jaic/articles/jaic31-02-003.html>. "one area is wetter than the adjacent area in a sheet (i.e., the sheet displays small puddles of water), local planar distortion or cockling results." Fetched 2026-12-16.
+
+[^53]: Care and Repair of the House, National Bureau of Standards Circular 489, "Swelling", p. 77. <https://www.govinfo.gov/content/pkg/GOVPUB-C13-1c4707d724508a0a7f8cdae347b1f81e/pdf/GOVPUB-C13-1c4707d724508a0a7f8cdae347b1f81e.pdf#page=91>. "In damp weather wood doors may absorb moisture, causing them to swell and bind." Fetched 2026-12-16.
 
 [^14]: Foehn effect, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/wind/foehn-effect>. "When air is forced upwards over elevated terrain, it expands and cools due to the decrease in pressure with height." Fetched 2026-12-15.
 
 [^15]: Rain, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/rain>. "When the wind pushes air towards a hill, it is forced upwards, as it cannot go inside the hill." Fetched 2026-12-15.
 
-[^16]: Glossary entry "Orographic Lifting", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=orographic+lift>. "If the cooling is sufficient, water vapor condenses into clouds. Additional cooling results in rain or snow." Fetched 2026-12-15.
+[^16]: The Orographic Effect, EARTH 111: Water: Science and Society, Penn State University. <https://courses.ems.psu.edu/earth111/node/751>. "it is common for rain to be concentrated on the windward side of mountains" Fetched 2026-12-16.
 
 [^17]: Foehn effect, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/wind/foehn-effect>. "becomes warmer and drier on the leeside after it is compressed with descent due to the increase in pressure towards the surface" Fetched 2026-12-15.
 
 [^18]: Glossary entry "Rain Shadow", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=rain+shadow>. "caused by warming of air and dissipation of cloudiness as air descends the barrier" Fetched 2026-12-15.
 
-[^19]: Glossary entry "Wind Direction", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=wind+direction>. "The true direction from which the wind is blowing at a given location" Fetched 2026-12-15.
+[^19]: Make your own wind vane, Met Office. <https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/weather-station/wind-vane>. "The arrow always shows the direction the wind is blowing from." Fetched 2026-12-16.
 
 [^20]: Glossary entry "Rain Gauge", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=rain+gauge>. "An instrument for measuring the quantity of rain that has fallen." Fetched 2026-12-15.
 
@@ -114,6 +120,10 @@
 [^25]: Glossary entry "Anemometer", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=anemometer>. "An instrument used for measuring the speed of the wind." Fetched 2026-12-15.
 
 [^26]: Glossary entry "Gust", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=gust>. "A rapid fluctuation of wind speed with variations of 10 knots or more between peaks and lulls." Fetched 2026-12-15.
+
+[^54]: Anemometer, National Weather Service, p. 1. <https://www.weather.gov/media/ohx/PDF/Anemometer.pdf>. "the faster an anemometer spins, the faster the wind is." Fetched 2026-12-16.
+
+[^55]: Evaporation, Condensation, and the Water Cycle, RESPeCT Grade 5 Water Cycle Module, Cal Poly Pomona and BSCS, p. 13. <https://www.cpp.edu/respect/resources/documents_5th/gr5.wc_content_background.pdf#page=13>. "The water vapor that the wind blows away is replaced by more water vapor" Fetched 2026-12-16.
 
 [^27]: 13.6 Humidity, Evaporation, and Boiling, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/13-6-humidity-evaporation-and-boiling>. "Because evaporation is inhibited by high humidity, we feel hotter at a given temperature when the humidity is high." Fetched 2026-12-15.
 
@@ -142,6 +152,8 @@
 [^39]: Glossary entry "Barometer", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=barometer>. "An instrument that measures atmospheric pressure." Fetched 2026-12-15.
 
 [^40]: Glossary entry "Pressure Tendency", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=pressure+tendency>. "The character and amount of atmospheric pressure change during a specified period of time" Fetched 2026-12-15.
+
+[^56]: Meteorology: An Educator’s Resource for Inquiry-Based Learning for Grades 5–9, NASA, p. 80. <https://gpm.nasa.gov/education/node/61>. "A declining barometer pressure indicates an approach of a low-pressure system" Fetched 2026-12-16.
 
 [^41]: High and low pressure, Met Office. <https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure>. "Generally, low pressure brings unsettled weather, while high pressure leads to settled conditions." Fetched 2026-12-15.
 

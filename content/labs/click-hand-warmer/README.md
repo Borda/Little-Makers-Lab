@@ -43,6 +43,7 @@ The pad size is a design choice. A bought pad has its own size, so the card tell
 
 ## 📝 Changelog
 
+- **v1.1** — Brighten the opening render.
 - **v1.0** — Introduce *Click hand warmer* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Chemistry 2e, section 11.3 Solubility, OpenStax. <https://openstax.org/books/chemistry-2e/pages/11-3-solubility>. "This hand warmer produces heat when the sodium acetate in a supersaturated solution precipitates." Fetched 2026-12-15.

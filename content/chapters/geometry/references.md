@@ -19,7 +19,7 @@
 - principle: A repeating pattern is a group of shapes that fit together and repeat.[^8] The tiler's group of three repeating over and over is the card's own example of that idea, so the missing tile under the mat follows from the repeat.
 - case tile-pattern: Splitting a repeating row into equal groups finds each position, as in any repeating pattern.[^8] The arithmetic (tenth place is the first colour of a group) is ours.
 - case beads: This is a design choice, not a science claim: a craft activity that threads the same group of beads again and again and checks the pattern by touch. The idea of a repeating group is the one in the tiler's hallway.[^8]
-- case week: unable to verify. No opened source gives the seven-day cycle of the week, which is a calendar convention. The answer follows from counting: ten days is one week and three more days.
+- case week: In the ISO week calendar, seven days run from Monday to Sunday and the next Monday starts a new week.[^25] Ten days from a Monday is one week plus three days, which lands on a Thursday.
 
 ## 🔬 right-angles
 
@@ -54,7 +54,7 @@
 - principle: Slicing a solid exposes a flat face called a cross section,[^17] and a net is a two-dimensional figure that can be folded into a polyhedron.[^18] Simplified: a single flat view shows only part of a solid because paper has two dimensions and a solid three. That is our reasoning, and the card no longer says that builders draw a house from several sides, which no opened source supports.
 - case cube-nets: A cube has 6 faces and they are all squares, and a net is a flat figure that folds into it.[^19][^18] Simplified: the card's net with four squares in a row is one possible net, and we place the other two by folding.
 - case clay-sections: Slicing a three-dimensional object exposes a cross section,[^17] and many different cross sections are possible when slicing the same object.[^23] The card now asks the child to cut straight across and at a slant and compare the shapes, with no claim about circle or oval.
-- case side-view: Simplified: a view from above shows no height because a flat picture has two dimensions,[^17] which is our reasoning. unable to verify: no opened source describes the views needed to rebuild a stack of cubes.
+- case side-view: A plain top view of vertical cube stacks shows their positions without their heights. Even five flat views can hide shorter stacks. A top view labelled with each stack's height gives enough information to rebuild the arrangement.[^26]
 
 [^1]: 1.1.3: Making Scaled Copies, Mathematics LibreTexts (Illustrative Mathematics Grade 7). <https://math.libretexts.org/Bookshelves/PreAlgebra/Pre-Algebra_I_(Illustrative_Mathematics_-_Grade_7)/01:_Scale_Drawings/1.01:_New_Page/1.1.3:_Making_Scaled_Copies>. "Creating a scaled copy involves multiplying the lengths in the original figure by a scale factor." Fetched 2026-12-15.
 
@@ -73,6 +73,8 @@
 [^20]: Lesson 2: Finding Area by Decomposing and Rearranging, Grade 6 Unit 1, Illustrative Mathematics (Kendall Hunt). <https://im.kendallhunt.com/MS/teachers/1/1/2/index.html>. "If a figure is decomposed and rearranged to compose another figure, then its area is the same as the area of the original figure." Fetched 2026-12-15.
 
 [^8]: 1.5.1: Rotate and Tessellate, Mathematics LibreTexts (Illustrative Mathematics Grade 8). <https://math.libretexts.org/Bookshelves/PreAlgebra/Pre-Algebra_II_(Illustrative_Mathematics_-_Grade_8)/01:_Rigid_Transformations_and_Congruence/1.05:_Let's_Put_It_to_Work/1.5.00:_Rotate_and_Tessellate>. "A tessellation is a repeating pattern of one or more shapes. The sides of the shapes fit together perfectly and do not overlap." Fetched 2026-12-15.
+
+[^25]: ISO 8601:2004, §§2.2.8 and 3.2.2, International Organization for Standardization. <https://projects.csail.mit.edu/workbench/update/guides/03%20-%20Timex%20ISO%208601%20Standard.pdf#page=15>. "Each calendar week has seven calendar days as indicated in Table 2." Fetched 2026-12-16.
 
 [^9]: 8.2 Non-right Triangles: Law of Cosines, Precalculus 2e, OpenStax. <https://openstax.org/books/precalculus-2e/pages/8-2-non-right-triangles-law-of-cosines>. "sum of the squares of the other two sides minus twice the product of the other two sides and the cosine of the included angle" Fetched 2026-12-15.
 
@@ -103,3 +105,5 @@
 [^19]: Lesson 14: Nets and Surface Area, Grade 6 Unit 1, Illustrative Mathematics (Kendall Hunt). <https://im.kendallhunt.com/MS/students/1/1/14/index.html>. "a cube has 6 faces, and they are all squares" Fetched 2026-12-15.
 
 [^23]: 7.3.1: Slicing Solids, Mathematics LibreTexts (Illustrative Mathematics Grade 7). <https://math.libretexts.org/Bookshelves/PreAlgebra/Pre-Algebra_I_(Illustrative_Mathematics_-_Grade_7)/07:_Untitled_Chapter_7/7.03:_New_Page/7.3.1:_Slicing_Solids>. "Many different cross sections are possible when slicing the same three-dimensional object." Fetched 2026-12-15.
+
+[^26]: Building Perspectives, module 3, pp. 1–2, University of Houston. <https://online.math.uh.edu/MiddleSchool/Modules/Module_3_Measurement/Content/BuildingPerspectives-TEXT.pdf#page=2>. "It is a view from the top, with the number of cubes in each vertical stack listed at the top of that stack." Fetched 2026-12-16.

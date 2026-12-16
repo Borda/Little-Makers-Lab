@@ -17,10 +17,11 @@ The model uses a 12 cm disc, 1.5 cm centre opening, 1.2 mm thickness and three l
 - The pattern of fine tracks on a CD works as a reflection diffraction grating that splits white light into colours.[^1] The lamp’s spectrum limits which colours can appear.
 - Tilting the disc changes which colour is reinforced at the viewer's angle, so the colours shift as the disc moves.[^2]
 - Reflected laser light can still injure eyes.[^3] This lab excludes lasers and concentrated light sources and uses only a shaded, diffuse white LED lamp.
-- The card no longer says that a bank-card hologram shimmers the same way: unable to verify, so the sentence was removed from both languages.
+- Embossed bank-card holograms also use diffraction from a surface-relief grating. The hologram encodes an image, while the disc's tracks store data and spread the reflected colours.[^1][^4] The bank-card example is background for maintainers.
 
 ## 📝 Changelog
 
+- Source the bank-card diffraction analogy.
 - **v1.1** — Cite OpenStax on CD diffraction and the FDA on reflected laser light.
 - **v1.1** — Add checked-science sources and clarify always lifting the same CD edge.
 - **v1.0** — Introduce *Spectrum on a CD* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -30,3 +31,5 @@ The model uses a 12 cm disc, 1.5 cm centre opening, 1.2 mm thickness and three l
 [^2]: College Physics, Introduction to Wave Optics, Figure 27.1, OpenStax. <https://openstax.org/books/college-physics/pages/27-introduction-to-wave-optics>. "The colors reflected by this compact disc vary with angle and are not caused by pigments." Fetched 2026-12-15.
 
 [^3]: Laser Toys: How to Keep Kids Safe, US Food and Drug Administration. <https://www.fda.gov/consumers/consumer-updates/laser-toys-how-keep-kids-safe>. "will reflect off and still be hazardous to anyone in the room." Fetched 2026-12-15.
+
+[^4]: White-Light Transmission “Rainbow” Holograms, Holographic Imaging, MIT OpenCourseWare, ch. 14, p. 1. <https://ocw.mit.edu/courses/mas-450-holographic-imaging-spring-2003/d8da840f0c0acd685106df4617eebf91_ch14rainbowholograms.pdf>. "The new process involved producing a surface-relief or undulating-surface grating" Fetched 2026-12-16.

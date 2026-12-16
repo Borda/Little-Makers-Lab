@@ -38,12 +38,13 @@ The model checks rigid fit. It assumes concentric holes, even caps and centred s
 
 - A wheel rolls forward far more easily than it slides sideways.[^1] The rolling coefficient of 0.01 is a typical value for objects that roll well, and the sliding value of 0.3 is for wood on wood. Cardboard and bottle caps on a floor give other numbers, so treat both as examples of the size of the gap.[^2]
 - In a turn the outer wheel travels further than the inner wheel, so the two must turn at different speeds.[^3]
-- The statement that the skewer makes both wheels turn together so they may slip a little in a turn: unable to verify. No allowed source read in this session says it for a toy axle. The wording is already hedged with "may".
-- The pull wagon example, where the front axle turns with the handle: unable to verify. It describes the picture, and no allowed source was found for the wagon design.
+- Equal wheels fixed to a common axle turn together. On a curve their paths have different lengths, so a wheel can slip.[^3] The skewer models the rigid axle. Whether the toy slips visibly depends on the wheel and floor contact.
+- Moving the pole sideways steers a historic pull wagon by pivoting the entire front axle.[^6] The picture models the same linkage with a hand-held handle.
 - Small parts are a choking risk for children under 3, so the card keeps them away from toddlers.[^4]
 
 ## 📝 Changelog
 
+- Source rigid-axle slip and steering by pivoting the front axle.
 - **v1.1** — Cite Sesame Workshop for the wheel and axle construction.
 - **v1.1** — Add checked-science sources on rolling friction, turning wheels and small-part safety.
 - **v1.0** — Introduce *Steering with the front axle* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -53,5 +54,7 @@ The model checks rigid fit. It assumes concentric holes, even caps and centred s
 [^2]: Static Friction, HyperPhysics (R. Nave), Georgia State University. <http://hyperphysics.phy-astr.gsu.edu/hbase/frict2.html>. "Typical results for the woods I have used are 0.4 for the static coefficient and 0.3 for the kinetic coefficient." Fetched 2026-12-15.
 
 [^3]: How a Differential Works, MIT course 2.972. <https://www.mit.edu/course/2/2.972/OldFiles/www/reports/differential/differential.html>. "the outside wheel has to turn faster than the inside one in order to cover the greater distance in the same amount of time." Fetched 2026-12-15.
+
+[^6]: Stage Waggons and Coaches, Ron Vineyard, Colonial Williamsburg Foundation Library Research Report RR0380, p. 12. <https://digitalcollections.colonialwilliamsburg.org/API/Download/v1_0/GetOriginalLimited?Identifier=CW114QJL&SourceAction=API_VIEW_DETAILS_TRX&UsePreviewPdf=False#page=17>. "turning the wagon by moving the pole from side to side, pivoting the front axle assembly." Fetched 2026-12-16.
 
 [^4]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "Don't give toys with small parts or accessories to children under 3 years old." (WebFetch only) Fetched 2026-12-15.

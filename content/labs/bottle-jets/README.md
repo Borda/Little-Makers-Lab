@@ -14,7 +14,7 @@ Work outdoors on dry, flat paving. Stop in rain, frost or wind. Provide an empty
 
 To repeat, dry the bottle, stick on a new strip, refill to the line and use a dry patch of paving. Wet tape will not stick again.
 
-**Why the order depends on the stand.** Water leaves a hole at a depth *h* below the surface at about the speed of a fall through *h* (Torricelli's law; Feynman, Leighton and Sands, *The Feynman Lectures on Physics*, vol. II, ch. 40). A jet that then falls a height *y* to the ground travels about 2√(*h*·*y*) forward. The bottom hole has the most water above it but the shortest fall. With the bottle on the ground the middle jet reaches furthest, and the top and bottom jets land at about the same place. The 30 cm stool gives every jet a long fall, so the deepest, fastest jet lands furthest. The 🚀 challenge for the oldest children uses exactly this twist. The card explains the push, not the distance.
+**Why the order depends on the stand.** Water leaves a hole at a depth *h* below the surface at about the speed of a fall through *h* (Torricelli's law).[^2] A horizontal jet that then falls a height *y* to the ground travels about 2√(*h*·*y*) forward in the ideal model.[^5] The bottom hole has the most water above it but the shortest fall. With the bottle on the ground the middle jet reaches furthest, and the top and bottom jets land at about the same place. The 30 cm stool gives every jet a long fall, so the deepest, fastest jet lands furthest. The 🚀 challenge for the oldest children uses this difference.
 
 **Design choices.**
 
@@ -47,18 +47,24 @@ The checks establish static fit and the ideal landing order. Hole edges, a skewe
 ## 🔬 Checked science
 
 - Pressure in water grows with depth, so the water above the lowest hole pushes hardest.[^1]
-- Water leaves a hole at the speed it would have after falling from the surface to that hole, so the deepest hole gives the fastest jet.[^2] The card’s clause that a higher jet also falls longer is simple kinematics, worked out in the README’s explanation; no source was fetched for it.
-- A dam is thickest at the bottom because the push of the water grows with depth.[^3][^1] The source gives the Hoover Dam’s thickness (arch-gravity, so the shape also depends on weight and arch action); the link to pressure comes from the previous bullets.
-- Bottle caps are small parts and a choking hazard for children under three.[^4]
+- In the ideal flow model, water leaves a hole at the speed it would have after falling from the surface to that hole, so the deepest hole gives the fastest jet.[^2]
+- A horizontal jet from a higher hole takes longer to fall to the same level. This follows from the vertical-motion equation with zero initial vertical speed and negligible air resistance.[^5]
+- Greater water pressure at greater depth is one reason the base of a dam like Hoover Dam is thicker than the top.[^1][^3] The curved shape and the dam's weight also help it carry the load.[^6]
+- Small parts can choke children under three.[^4] Keep the loose bottle caps away from them.
 
 ## 📝 Changelog
 
+- Source ideal jet speed, fall time, dam shape and loose-cap safety.
 - **v1.0** — Introduce *Bottle with three holes* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^2]: 12.3 The Most General Applications of Bernoulli’s Equation, College Physics 2e, OpenStax, "Torricelli’s Theorem". <https://openstax.org/books/college-physics-2e/pages/12-3-the-most-general-applications-of-bernoullis-equation>. "This is simply a kinematic equation for any object falling a distance" Fetched 2026-12-16.
+
+[^5]: 5.3 Projectile Motion, Physics, OpenStax. <https://openstax.org/books/physics/pages/5-3-projectile-motion>. "The time a projectile is in the air depends only on its vertical motion." Fetched 2026-12-16.
 
 [^1]: 14.1 Fluids, Density, and Pressure, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure>. "the pressure of the atmosphere plus the pressure due to the weight of the fluid" Fetched 2026-12-15.
 
-[^2]: 12.3 The Most General Applications of Bernoulli’s Equation (Torricelli’s Theorem), College Physics, OpenStax via LibreTexts. <https://phys.libretexts.org/Bookshelves/College_Physics/College_Physics_1e_(OpenStax)/12:_Fluid_Dynamics_and_Its_Biological_and_Medical_Applications/12.03:_The_Most_General_Applications_of_Bernoullis_Equation>. "if resistance is negligible, the speed is just what it would be if the water fell" Fetched 2026-12-15.
+[^3]: Hoover Dam Factoids for Kids, U.S. Bureau of Reclamation. <https://www.usbr.gov/lc/hooverdam/educate/kidfacts.html>. "Hoover Dam is shaped like a huge curved axe head, 45 ft. wide at the top and 660 ft. thick at the bottom." Fetched 2026-12-16.
 
-[^3]: Hoover Dam, American Society of Civil Engineers (Historic Landmarks). <https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/hoover-dam>. "It is 660 feet thick at its base, 45 feet thick at its crest" Fetched 2026-12-15.
+[^6]: Hoover Dam Frequently Asked Questions and Answers, U.S. Bureau of Reclamation. <https://www.usbr.gov/lc/hooverdam/faqs/damfaqs.html>. "A concrete arch-gravity type, in which the water load is carried by both gravity action and horizontal arch action." Fetched 2026-12-16.
 
 [^4]: Small Parts for Toys and Children’s Products, US Consumer Product Safety Commission. <https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Small-Parts-for-Toys-and-Childrens-Products>. "intended for use by children under 3 that present a choking, aspiration, or ingestion hazard because of small parts" Fetched 2026-12-15. (WebFetch only; the site blocks scripted downloads.)

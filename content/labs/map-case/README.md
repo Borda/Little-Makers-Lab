@@ -11,10 +11,13 @@ Trace a route and draw six symbols. Compare the same sheet in two matching sleev
 
 ## 🔬 Checked science
 
-- A drop of water on clear plastic is curved and acts as a magnifying lens.[^1][^2] The page shows a flat drop on plastic wrap; a sleeve with creases is the lab’s own test, and any statement about glare or about raindrops on a window is unable to verify.
+- A drop of water on clear plastic is curved and acts as a magnifying lens.[^1][^2]
+- A crease changes the surface angle, which can redirect reflected light towards the viewer as glare.[^3] The sleeve trial checks where glare appears and whether the mark still looks clear.
+- Raindrops bend light and change how the scene looks through a window. Each drop can show a tiny view of the scene.[^4]
 
 ## 📝 Changelog
 
+- Source refraction through drops and glare from creases.
 - **v1.2** — Rewrite the drop-lens steps and reason, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Wet map sleeve* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -22,3 +25,7 @@ Trace a route and draw six symbols. Compare the same sheet in two matching sleev
 [^1]: Why do you always hear about curved lenses? (Exploratopia), Exploratorium. <https://annex.exploratorium.edu/exploratopia/activity_curves.html>. "A drop of water makes a fine magnifying lens." Fetched 2026-12-15.
 
 [^2]: Why do you always hear about curved lenses? (Exploratopia), Exploratorium. <https://annex.exploratorium.edu/exploratopia/activity_curves.html>. "You just made yourself a bunch of convex, or magnifying, lenses." Fetched 2026-12-15.
+
+[^3]: 25.2 The Law of Reflection, College Physics 2e, OpenStax, Figure 25.4. <https://openstax.org/books/college-physics-2e/pages/25-2-the-law-of-reflection>. "The angles are measured relative to the perpendicular to the surface at the point where the ray strikes the surface." Fetched 2026-12-16.
+
+[^4]: Foundations of Computer Vision, MIT, §3.10 Looking at Raindrops and Figure 3.12. <https://visionbook.mit.edu/visionscience.html>. "Every raindrop refracts a panorama of the scene around it" Fetched 2026-12-16.

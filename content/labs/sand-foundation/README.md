@@ -29,10 +29,11 @@ The slight weight difference among cardboard bases remains in this comparison. S
 - Pressure is force divided by area, and for a footing it is the contact force per unit area along its base.[^1][^2]
 - A larger contact area gives less pressure for the same weight, which is why snowshoes keep a walker from sinking.[^3] The source treats snow loosely; the card measures sand, where a stiff base and the sand's packing also matter.
 - Keep sand away from mouths and wash hands after playing in sand.[^4]
-- The warning to stop if dust rises: unable to verify (no allowed source found for dust from play sand).
+- Airborne dust can be inhaled.[^5] The activity uses visible dust as a practical cue to stop and avoid exposure. The source gives general inhalation guidance.
 
 ## 📝 Changelog
 
+- Source the dust inhalation precaution.
 - **v1.1** — Link to the OhioLINK thesis record and identify the contact pressure definition on PDF page 19.
 - **v1.1** — Add checked-science sources and replace the sand-safety link with CDC handwashing guidance.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
@@ -45,3 +46,5 @@ The slight weight difference among cardboard bases remains in this comparison. S
 [^3]: Snow Shoes, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/99>. "Their area is much larger than yours, so the pressure that you exert on the snow is much less" Fetched 2026-12-15.
 
 [^4]: How to Safely Visit Oceans, Lakes, and Rivers, Centers for Disease Control and Prevention. <https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html>. "Wash your hands for 20 seconds before eating food, especially if you have been playing in or touching sand." Fetched 2026-12-15.
+
+[^5]: Exposure Assessment Tools by Routes, Inhalation, U.S. Environmental Protection Agency. <https://www.epa.gov/expobox/exposure-assessment-tools-routes-inhalation>. "Inhalation exposure can result from breathing air that is contaminated with particulate matter (e.g., dust)" Fetched 2026-12-16.

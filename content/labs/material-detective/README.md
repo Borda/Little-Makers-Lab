@@ -8,7 +8,7 @@ Use a kitchen table in a shaded corner. Provide six strips of 5 × 12 cm cut fro
 
 1. Lay the six strips in a row. The child guesses in the table how many strips pass each test: bends, lets light through, soaks up a drop.
 2. Bend: press a strip to the table with 7 cm on the table and 5 cm over the edge. Look at the free end: does it hang down or stick out? Do all six strips.
-3. Light: stand the torch with its light up, cover the lens on all sides with a strip and look from above in a dim corner. Light shows through or it does not. Do all six strips.
+3. Light: stand the torch with its light up, cover the lens completely with a strip and hold it in place. Stand to the side and look for a bright patch on the ceiling or on white paper held above the strip. Never look into the torch. Do all six strips.
 4. Drop: lay a strip on the saucer and put one drop from a dropper held 1 cm above it. Count slowly to 10. The drop has either vanished into the strip or stays on top. Dry the saucer between strips.
 5. Count how many strips passed each test and compare with the guesses. Sort the strips into the three boxes. A strip that suits two boxes goes into the better one; the child says why. Reset by emptying the boxes and drying the saucer.
 
@@ -50,6 +50,7 @@ The checks establish static fit. Stiffness, how far a strip droops, light transm
 
 ## 📝 Changelog
 
+- **v1.1** — Direct the child to observe the ceiling or paper instead of the torch.
 - **v1.0** — Replace inaccessible sources for *Material detective* and update the supporting notes.
 - **v1.0** — Introduce *Material detective* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

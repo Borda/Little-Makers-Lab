@@ -52,12 +52,15 @@ The checks establish static fit and the ideal thin-lens positions. Picture brigh
 
 - A lens focuses a far-away object close to its focal plane.[^1] This is the thin-lens idealisation; a real magnifier has lens faults and its focal length differs a little from the label.
 - As the object comes nearer, the sharp picture moves farther behind the lens, so the screen must move back to refocus.[^2] The page treats a thin lens; the card numbers are the ideal values.
-- Never aim a magnifier at the Sun because focused sunlight sets paper alight: unable to verify from an allowed source (two attempts; fire-service page not readable), so the safety wording stays unchanged and is listed for the family.
+- Keep the magnifier out of direct sunlight because it can concentrate sunlight enough to ignite combustible material such as paper.[^3]
 
 ## 📝 Changelog
 
+- Source the ignition precaution for focused sunlight.
 - **v1.0** — Introduce *Box focus camera* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 2.5: Thin Lenses, LibreTexts (OpenStax University Physics, Volume 3). <https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_III_-_Optics_and_Modern_Physics_(OpenStax)/02%3A_Geometric_Optics_and_Image_Formation/2.05%3A_Thin_Lenses>. "An object much farther than the focal length f from the lens should produce an image near the focal plane" Fetched 2026-12-15.
 
 [^2]: 2.5: Thin Lenses, LibreTexts (OpenStax University Physics, Volume 3). <https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_III_-_Optics_and_Modern_Physics_(OpenStax)/02%3A_Geometric_Optics_and_Image_Formation/2.05%3A_Thin_Lenses>. "As the object approaches the focal plane, the image distance diverges to positive infinity." Fetched 2026-12-15.
+
+[^3]: Wildfire Investigation, National Interagency Fire Center, "Refraction - magnification". <https://www.nifc.gov/fire-information/fire-prevention-education-mitigation/wildfire-investigation>. "Avoid focusing convex glass lens, curved mirror, or magnifying glass on dry objects." Fetched 2026-12-16.

@@ -4,7 +4,7 @@
 
 - principle: Wool and goose-down are good insulators because they hold many small pockets of air, and air conducts heat poorly.[^1] So the body loses heat more slowly. Simplified: the source gives the poor conductivity of air and the pockets. The card's "cannot flow away" (no air circulation inside a small pocket) is not stated there.
 - case duvet: Goose-down feathers are named as a good insulator because they hold many small pockets of air.[^1][^2] Simplified: no source about shaking out a duvet was opened. The fluffing step rests on the pocket-of-air rule.
-- case window: unable to verify. No source about the air layer between two window panes was opened. The card relies on the general rule that still air conducts heat poorly.[^1]
+- case window: A thin gap between two panes limits air circulation and reduces heat loss because air conducts heat poorly.[^1][^28] The example uses an air-filled window. Some windows use argon or krypton in the gap.[^29]
 - case homemade-thermos: A layer that holds air slows heat conduction.[^1] Simplified: the ice-lasts-longer result is the card's own test. The sources do not describe a scarf on a bottle.
 
 ## 🔬 melting
@@ -37,7 +37,7 @@
 
 ## 🔬 energy-transfer
 
-- principle: Total energy stays constant in any process, but it may change form.[^23] When something is stopped by nonconservative forces, its mechanical energy turns into thermal energy, sound and surface distortion.[^24] unable to verify: the step "a ball briefly changes shape and springs back" has no opened source.
+- principle: A bouncing ball deforms on impact and regains its shape, converting stored elastic energy back to motion.[^30] Some mechanical energy becomes thermal energy or sound.[^24] Total energy stays constant as it changes form.[^23]
 - case rebound-energy: Some mechanical energy goes into surface distortion, thermal energy and sound.[^24] Simplified: the source does not compare a mat with a floor. The comparison is the card's own test.
 - case friction-heat: Surfaces are rough up close,[^25] and friction creates thermal energy.[^18] Simplified: the card's "tiny bumps catch and jiggle" is a picture for the roughness, not a quote.
 - case ball-transfer: In a head-on collision with a stationary object of equal mass the projectile comes to rest and the target moves off at the same velocity, like a cue ball on a pool table.[^26][^27] Simplified: that is the ideal elastic case. A real ball only almost stops.
@@ -45,6 +45,10 @@
 [^1]: 14.5 Conduction, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/14-5-conduction>. "Like Styrofoam, these all incorporate many small pockets of air, taking advantage of air’s poor thermal conductivity." Fetched 2026-12-15.
 
 [^2]: 14.5 Conduction, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/14-5-conduction>. "Other good insulators include fiberglass, wool, and goose-down feathers." Fetched 2026-12-15.
+
+[^28]: 8.7 Convection, Tuskegee University Algebra Based Physics I, Physics LibreTexts. <https://phys.libretexts.org/Courses/Tuskegee_University/Algebra_Based_Physics_I/08:_Heat_and_Heat_Transfer_Methods/8.07:_Convection>. "which prevents convection and takes advantage of air’s low conductivity to prevent greater loss." Fetched 2026-12-16.
+
+[^29]: Guidelines for Energy Efficient Windows in New Construction, U.S. Department of Energy, "What Makes an Energy-Efficient Window?", PDF p. 6. <https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/ns/eemtg082011_c16_window_new.pdf#page=6>. "Thermal resistance is increased with argon and krypton gas fills" Fetched 2026-12-16.
 
 [^3]: 14.5 Conduction, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/14-5-conduction>. "the heat loss during the same time interval is greater for skin in contact with the tiles than with the carpet" Fetched 2026-12-15.
 
@@ -86,9 +90,11 @@
 
 [^22]: 16.7 Damped Harmonic Motion, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/16-7-damped-harmonic-motion>. "To keep a child happy on a swing, you must keep pushing." Fetched 2026-12-15.
 
-[^23]: 7.6 Conservation of Energy, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy>. "It may change in form or be transferred from one system to another, but the total remains the same." Fetched 2026-12-15.
+[^30]: 24.06 Elastic versus inelastic balls, University of California, Santa Barbara Department of Physics. <https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/24.06.html>. "To whatever extent the objects are deformed, they return to their original shape, and in doing so convert this potential energy back into kinetic energy." Fetched 2026-12-16.
 
 [^24]: 7.5 Nonconservative Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/7-5-nonconservative-forces>. "dissipate its mechanical energy as thermal energy, sound, and surface distortion" Fetched 2026-12-15.
+
+[^23]: 7.6 Conservation of Energy, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy>. "It may change in form or be transferred from one system to another, but the total remains the same." Fetched 2026-12-15.
 
 [^25]: 5.1 Friction, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/5-1-friction>. "Close-up inspection of these surfaces shows them to be rough." Fetched 2026-12-15.
 

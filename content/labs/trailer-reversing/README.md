@@ -21,10 +21,12 @@ The model checks a 6 cm skewer through a 4 cm straw, a vertical pivot with a 0.0
 ## 🔬 Checked science
 
 - When a trailer reverses, a small change from an unstable hitch angle can grow until the trailer jackknifes.[^1] The study models a truck and trailer. This toy shows the initial change in angle. Slip and play in the cardboard joint affect the trial.
-- Small parts such as caps, a pin and skewer pieces are a choking risk for young children, so they stay out of their reach.[^2] The source covers small objects in general; the sharp skewer end is a separate adult-cut safety rule of the card (unable to verify in a source here).
+- Small parts such as caps, a pin and skewer pieces are a choking risk for young children, so they stay out of their reach.[^2]
+- The museum craft guidance calls for cutting sharp tips off barbecue skewers.[^3] The card assigns blunting the skewer to an adult.
 
 ## 📝 Changelog
 
+- Source loose-part and skewer precautions.
 - **v2.0** — Replace inaccessible sources for *Reversing with a trailer* and update the supporting notes.
 - **v2.0** — Add a measured distance-from-line column for the dot's swing.
 - **v1.1** — Shorten the English text to fit the printable layout.
@@ -33,3 +35,5 @@ The model checks a 6 cm skewer through a 4 cm straw, a vertical pivot with a 0.0
 [^1]: Mohit Kumar Garg, Optimal Trajectory Planning and Control for Automated Truck and Trailer Systems, Karlsruhe Institute of Technology. <https://publikationen.bibliothek.kit.edu/1000180649/158745322>. "any small perturbation in the hitch angle will result in jackknifing" Fetched 2026-12-15.
 
 [^2]: Choking Prevention for Babies and Children, American Academy of Pediatrics (HealthyChildren.org). <https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx>. "Young children can choke easily on food or small objects that they can reach." Fetched 2026-12-15.
+
+[^3]: Make Your Own Dinosaur Shadow Puppet, Materials, Natural History Museum of Los Angeles County. <https://nhm.org/learning-resource/make-your-own-dinosaur-shadow-puppet>. "cut the sharp ends off BBQ skewers". Fetched 2026-12-16.

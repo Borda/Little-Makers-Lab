@@ -14,18 +14,16 @@ The model checks 14.8 × 21 cm leaves alternating across an 8 cm overlap. With 4
 
 ## 🔬 Checked science
 
-- Pulling the books apart squeezes the interleaved sheets together, so friction between them grows.[^1] The card keeps this model: angled sheets press the layers together.
-- The more sheets are interleaved, the more force it takes to pull the books apart, and it rises sharply.[^2] The source tests booklets with a controlled overlap and sheet count, as this card does.
-- More contact area is not the reason: a plain stack of paper has plenty of area and still falls apart, so the card says "more squeezed layers", not "more surfaces".[^3]
+- Pulling the books apart squeezes the interleaved sheets together, so friction between them grows.[^1] The angled sheets turn part of the outward pull into pressure on the overlap.
+- Adding interleaved sheets increases the force needed to pull the books apart.[^1][^2] The demonstration illustrates the role of separate contacts and the force pressing the sheets together. The growth rate depends on the geometry. The card compares whether sliding starts under a gentle pull.
 
 ## 📝 Changelog
 
+- Source friction in interleaved pages and the effect of more sheets.
 - **v1.1** — Replace inaccessible sources for *Interleaved notebooks* and update the supporting notes.
 - **v1.1** — Add checked-science sources and reword the sheet-count steps and reason.
 - **v1.0** — Introduce *Interleaved notebooks* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Phone Book Friction, Science Buddies and Ben Finio in Scientific American. <https://www.scientificamerican.com/article/phone-book-friction/>. "the interleaved sheets in the middle get squeezed together as you try to pull the books apart." Fetched 2026-12-15.
+[^1]: Inseparable books, Ciênsação Open Educational Resources. <https://www.sciensation.org/hands-on_experiments/e5064p_interleavedBooks.html>. "The more you pull, the more the pages press onto each other." Fetched 2026-12-16.
 
-[^2]: Alarcón et al., "Self-amplification of solid friction in interleaved assemblies", Physical Review Letters 116 (2016), arXiv preprint page. <https://arxiv.org/abs/1508.03290>. "the force required increases sharply with the number of sheets" Fetched 2026-12-15.
-
-[^3]: Phone Book Friction, Science Buddies and Ben Finio in Scientific American. <https://www.scientificamerican.com/article/phone-book-friction/>. "This is also incorrect—a regular stack of paper will easily fall apart, even though there is lots of surface area in contact between the sheets." Fetched 2026-12-15.
+[^2]: Lifting Weights with Paper, Physics Undergraduate Labs, University of Colorado Boulder. <https://physicslabs.colorado.edu/demos/mechanics/applications-of-newtons-laws/friction/lifting-weights-with-paper/>. "friction scales with the number of contact surfaces and with perpendicular applied forces." Fetched 2026-12-16.

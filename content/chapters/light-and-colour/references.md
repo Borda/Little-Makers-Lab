@@ -11,12 +11,12 @@
 
 - principle: A beam passing through water mixed with milk scatters light.[^5][^7] In a cloud, water droplets scatter the sunlight.[^6] Simplified: the card says droplets throw light "to all sides" and the sources say "scattered"; the card also says clear night air shows little beam, and no opened source measures that.
 - case milky-beam: Milk particles in water make the beam visible from the side, where the scattered light can look bluish.[^7] Simplified: the card says milk particles scatter light like fog droplets, and the sources cover milk and cloud droplets separately.
-- case translucent-window: unable to verify. No opened source describes frosted glass blurring a distant object. The card keeps it as a model of blurring, not as a fact about how the glass is made.
+- case translucent-window: Frosted glass scatters transmitted light.[^38] Objects appear sharper when closer to the glass because the rays that leave a patch of glass in different directions spread over a larger area at a greater distance.[^39] Simplified: how far away a hand can still be recognised depends on the glass and the conditions.
 - case sky: Blue light is scattered more than the other colours because it travels as shorter waves.[^8] When the Sun is on the horizon its light takes a longer path through the air, so more blue is scattered away and reds and yellows pass through to your eyes.[^9][^10] Simplified: the sources give a reddish-orange sunset, the card says "red".
 
 ## 🔬 reflection
 
-- principle: A mirror reflects light so that the angle of reflection equals the angle of incidence.[^11] Two mirrors in a periscope each follow this rule. unable to verify: no opened source describes a periscope, so the periscope path is the law of reflection applied twice.
+- principle: A mirror reflects light so that the angle of reflection equals the angle of incidence.[^11] A simple two-mirror periscope applies the rule twice. The top mirror reflects light down to the lower one, which reflects it toward the eye.[^40]
 - case mirror-butterfly: A mirror image is exactly as far behind the mirror as you stand in front of it.[^12]
 - case spoon-mirror: A concave (converging) mirror makes the rays from one point of an object cross each other, which gives a real, inverted image.[^13] Simplified: a spoon is a small, imperfect spherical mirror, so its image is distorted.
 - case ghost-box: At the boundary of two transparent materials part of a beam is reflected and part continues through.[^14] Simplified: no source about a shop window was opened. That the reflection stands out when the shop goes dark follows from there being less light from inside.
@@ -63,6 +63,10 @@
 
 [^6]: Why are clouds white?, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/clouds/why-are-clouds-white>. "But in a cloud, sunlight is scattered by much larger water droplets." Fetched 2026-12-15.
 
+[^38]: Frosted glass, Art & Architecture Thesaurus, Getty Research Institute. <https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=clay&subjectid=300419487>. "producing a pitted surface on one side that scatters the light." Fetched 2026-12-16.
+
+[^39]: The Importance of Object-to-Background Distance when Evaluating Perceived Transmittance, p. 47 and Figures 1–2, Rafique Ahmed and Davit Gigilashvili (Norwegian University of Science and Technology), Society for Imaging Science and Technology. <https://doi.org/10.2352/lim.2024.5.1.11>. "objects closer behind a frosted glass window appear sharper than those that are further behind" Fetched 2026-12-16.
+
 [^8]: Why Is the Sky Blue?, NASA Space Place. <https://spaceplace.nasa.gov/blue-sky/en/>. "Blue light is scattered more than the other colors because it travels as shorter, smaller waves." Fetched 2026-12-15.
 
 [^9]: Why Is the Sky Blue?, NASA Space Place. <https://spaceplace.nasa.gov/blue-sky/en/>. "Even more of the blue light is scattered, allowing the reds and yellows to pass straight through to your eyes." Fetched 2026-12-15.
@@ -70,6 +74,8 @@
 [^10]: Why Is the Sky Blue?, NASA Space Place. <https://spaceplace.nasa.gov/blue-sky/en/>. "its light is passing through more of the atmosphere" Fetched 2026-12-15.
 
 [^11]: College Physics 2e, §25.2 The Law of Reflection, OpenStax. <https://openstax.org/books/college-physics-2e/pages/25-2-the-law-of-reflection>. "The law of reflection is very simple: The angle of reflection equals the angle of incidence." Fetched 2026-12-15.
+
+[^40]: Make a Periscope, How does my periscope work?, Exploratorium. <https://annex.exploratorium.edu/science-explorer/periscope.html>. "That reflected light hits the second mirror at a 45-degree angle and reflects away at the same angle, right into your eye." Fetched 2026-12-16.
 
 [^12]: College Physics 2e, §25.2 The Law of Reflection, OpenStax. <https://openstax.org/books/college-physics-2e/pages/25-2-the-law-of-reflection>. "our image is exactly the same distance behind the mirror as we stand away from the mirror" Fetched 2026-12-15.
 

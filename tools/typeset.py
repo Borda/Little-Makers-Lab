@@ -140,6 +140,8 @@ MARKS = {
     "supplies/clothespin": "🧷",
     "supplies/water": "💧",
     "supplies/string": "🧶",
+    "supplies/bean": "🫘",
+    "supplies/fizzy-tablet": "💊",
     "supplies/clay": "🟤",
     "supplies/spaghetti": "🍝",
     "supplies/foil": "🩶",

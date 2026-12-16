@@ -54,6 +54,21 @@ def _wheel(d, orientation):
         )
     gear = material("Teal card", (0.09, 0.48, 0.5), (22, 22, 24), 0.004)
     wheel = mesh_object("Cardboard wheel", vertices, faces, gear)
+    # Centre each digit between radial cuts, clear of the split pin and the pawl.
+    ink = material("Pencil marks", (0.015, 0.025, 0.035), (22, 22, 24), 0.001)
+    radius = inner * 0.72
+    for number in range(d["teeth"]):
+        angle = orientation + (number + 0.5) * 2 * pi / d["teeth"]
+        bpy.ops.object.text_add(
+            location=(cx + radius * cos(angle), cy + radius * sin(angle), depth + thickness + 0.002)
+        )
+        digit = bpy.context.object
+        digit.parent = wheel
+        digit.data.body = str(number)
+        digit.data.align_x = "CENTER"
+        digit.data.align_y = "CENTER"
+        digit.data.size = 0.95
+        digit.data.materials.append(ink)
     metal = material("Split pin", (0.81, 0.77, 0.65), (8, 8, 9), 0.002)
     for name, radius, height, z in (("shaft", d["brad_diameter"] / 2, depth + thickness, 0), ("head", 0.41, 0.085, 1)):
         centre = (depth + thickness) / 2 if not z else depth + thickness + 0.06

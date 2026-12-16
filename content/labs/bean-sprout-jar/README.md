@@ -42,13 +42,16 @@ The checks establish static fit. Water uptake, the rise at each time, the effect
 
 ## 🔬 Checked science
 
-- Soaking in water makes dry beans swell and take up more room: unable to verify. The card keeps this as the reason and no allowed source was opened.
+- Dry beans absorb water and expand as they soak.[^3] The height of the layer at each reading is for the child to measure.
 - A bean's first root grows downward.[^1] The source describes a germinating seed; it says nothing about a bean lying on a damp towel, so the card only asks the child to predict and look.
 - Raw beans are not food: as few as four or five raw kidney beans can make a person ill.[^2] The source names kidney beans (red kidney beans carry the most toxin); the card applies the same caution to every dry bean as a simple safety margin.
 
 ## 📝 Changelog
 
+- **v1.1** — Add a bean symbol and cite water uptake and swelling.
 - **v1.0** — Introduce *Sprouting bean jar* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^3]: How to Store and Cook Dried Beans, Step 3, University of Maine Cooperative Extension. <https://extension.umaine.edu/food-health/2021/09/02/how-to-store-and-cook-dried-beans/>. "dry beans will absorb water while they soak, so make sure to use a large pot with extra room to allow them to expand." Fetched 2026-12-16.
 
 [^1]: Biology 2e, section 32.2 Pollination and Fertilization, OpenStax. <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>. "As it grows downward to form the tap root, lateral roots branch off to all sides" Fetched 2026-12-15.
 

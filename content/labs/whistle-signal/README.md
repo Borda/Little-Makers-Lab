@@ -17,7 +17,7 @@ Zero is a valid result, and so is three at every mark. In that case use the thir
 
 **Why three.** Three sounds make a short count the youngest child can show on one hand. The count of three is a design choice, not a standard signal. The card does not teach three blasts as a call for help or any other rule. The caller agrees the friend's signal (one finger per sound) before the test.
 
-**Safety.** A plastic whistle is loud close to the ear, so it is blown away from people and the first mark is 15 steps (about 6.8 m) from the listener (a design choice, not a measured safe distance). A cord round a child's neck is a strangling hazard (the CPSC page [Strings and Straps on Toys Can Strangle Young Children](https://www.cpsc.gov/safety-education/safety-guides/toys/strings-and-straps-toys-can-strangle-young-children)), so the whistle is held in the hand. A small whistle is a small part for children under three. Keep the children in sight, away from roads, and stop at dusk, in strong wind, in heavy traffic noise or if other people are disturbed. Check local rules for the site.
+**Safety.** A plastic whistle is loud close to the ear, so it is blown away from people. The first mark is 15 steps from the corner by design. Hold the whistle in the hand without a neck cord. Keep a small whistle out of reach of children under three. Keep the children in sight, away from roads, and stop at dusk, in strong wind, in heavy traffic noise or if other people are disturbed. Check local rules for the site.
 
 ## 📐 Geometry
 
@@ -37,10 +37,12 @@ The marks are drawn 40 cm wide so that they show in the opening view. Real pebbl
 - Low sounds bend round obstacles better than high ones.[^2] This is the reason a wall leaves a quieter shadow behind it, but the card does not say how much quieter, and a 12 m wall is a large obstacle, so whether the whistle or the voice is heard more often round the corner is left to the trial.
 - The human ear is most sensitive to tones between about 2000 and 5000 Hz.[^3] Whether a plastic whistle sounds mainly in that range is unable to verify: no allowed source for the whistle's pitch was opened, so the card's remark that the whistle's sharp tone stands out remains a guess for the child to test.
 - Loud sound close to the ear can damage hearing, so the whistle is blown away from people and the first mark is 15 steps away.[^4] The 15 steps is a design choice, not a measured safe distance.
-- Strings and straps on toys can strangle young children, so the whistle is held in the hand and has no neck cord.[^5] The page offers only this headline as readable text, no longer passage.
+- Strings and straps can strangle young children if they twist around the neck, so the whistle is held in the hand and has no neck cord.[^5]
+- Small parts can choke young children, so keep a small whistle out of reach of children under three.[^6]
 
 ## 📝 Changelog
 
+- Replace the neck-cord source and cite the small-parts precaution.
 - **v1.0** — Introduce *Whistle round the corner* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 17.3 Sound Intensity, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity>. "the energy of the sound wave is spread over a larger area as distance increases, so the intensity decreases" Fetched 2026-12-15.
@@ -51,4 +53,6 @@ The marks are drawn 40 cm wide so that they show in the opening view. Real pebbl
 
 [^4]: Noise-Induced Hearing Loss (NIHL), National Institute on Deafness and Other Communication Disorders. <https://www.nidcd.nih.gov/health/noise-induced-hearing-loss>. "A good rule of thumb is to avoid noises that are too loud, too close, or last too long." Fetched 2026-12-15.
 
-[^5]: Strings and Straps on Toys Can Strangle Young Children, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/safety-education/safety-guides/toys/strings-and-straps-toys-can-strangle-young-children>. "Strings and Straps on Toys Can Strangle Young Children" Fetched 2026-12-15.
+[^5]: Strings and Straps on Toys Can Strangle Young Children, U.S. Consumer Product Safety Commission, Publication 5100, p. 1. <https://www.cpsc.gov/s3fs-public/5100.pdf>. "can strangle a young child if they become twisted around the neck." Fetched 2026-12-16.
+
+[^6]: Small Parts and Choking Hazard Labeling FAQs, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs>. "prevents deaths and injuries to children under three from choking on, inhaling, or swallowing small objects" Fetched 2026-12-16.

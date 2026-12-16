@@ -15,7 +15,7 @@ Work at a kitchen table. Provide an empty, dry 0.5 l PET bottle with its screw c
 
 Finger count is a coarse measure. Two discs may need the same number, and a strong child may turn every disc with one finger. In that case, the child compares how hard the single push felt and the adult can close the cap slightly further for all three discs, marking a new line. Repeat the whole set before drawing conclusions.
 
-**Why it turns.** A push on the rim of a large disc acts far from the middle of the cap, so the same push gives a larger turning effect on the cap. This is the wheel and axle: the cap is the axle and the disc the wheel. David Macaulay explains the wheel and axle among the simple machines in *The Way Things Work*. The same rule appears in the [ruler seesaw](../ruler-seesaw/README.md) as balance at a distance. The steering wheel of a car and the handle of a water tap use it. The card states the cause, not the result.
+**Why it turns.** A push on the rim of a large disc acts far from the middle of the cap, so the same push gives a larger turning effect on the cap.[^1] The disc and cap act as a wheel and axle.[^2] The same rule appears in the [ruler seesaw](../ruler-seesaw/README.md) as balance at a distance. A car steering wheel uses the same principle.[^4]
 
 **Safety.** The adult does all cutting with scissors. A loose bottle cap is a small part, so keep caps away from children under three. The bottle stays empty and dry, so no water precautions apply.
 
@@ -41,15 +41,18 @@ The checks establish static fit. Thread friction, the closing torque at the line
 
 - A push on the rim of a big disc acts far from the middle of the cap, so it turns the cap harder.[^1]
 - A wheel on an axle gives a bigger turning effect the larger its radius is compared with the axle’s.[^2] This is the ideal value without friction. The card counts fingers, so it gives only a rough comparison.
-- A car steering wheel is large for the same reason: unable to verify. No allowed source found in two attempts for steering wheels, so the family should decide whether to keep this example.
+- A car steering wheel uses a larger radius at the rim to increase the turning effect of the driver's push.[^4]
 - Small parts are a choking hazard for children under three.[^3] The page does not name bottle caps; that a loose cap is small enough to count is the card's precaution, not a quotation.
 
 ## 📝 Changelog
 
+- Source the steering-wheel leverage analogy.
 - **v1.0** — Introduce *Bottle cap opener* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 9.2 The Second Condition for Equilibrium, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium>. "Also, the magnitude of the torque is greater when the lever arm is longer." Fetched 2026-12-15.
 
 [^2]: 9.3 Simple Machines, Physics, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "the ideal mechanical advantage is calculated by dividing the radius of the wheel by the radius of the axle" Fetched 2026-12-15.
+
+[^4]: Levers That Lift, TeachEngineering, University of Colorado Boulder. <https://www.teachengineering.org/lessons/cub_simp_machines_lesson03>. "to benefit from a magnified torque, such as the case with a steering wheel." Fetched 2026-12-16.
 
 [^3]: Small Parts for Toys and Children’s Products, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Small-Parts-For-Toys-And-Childrens-Products>. "that present a choking, aspiration, or ingestion hazard because of small parts are banned hazardous substances" Fetched 2026-12-15.

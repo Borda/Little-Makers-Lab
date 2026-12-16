@@ -46,12 +46,13 @@ The checks establish static fit of the site, the bike and the measuring tape. Sp
 
 - Shoes rubbing the ground slow a bike because friction opposes the motion of surfaces that rub.[^1]
 - A bicycle brake slows the bike by adding friction at the wheel.[^2] This supports the card line that on a bicycle the brake does what the shoes do.
-- Loose, soft ground makes wheeled vehicles harder to move, so a pushchair is hard to push in sand.[^3] The source covers sand; that grass slows wheels the same way is a simplified picture, unable to verify for grass in an allowed source, so the card now says only that the soft ground slows the wheels.
+- Loose sand can make a pushchair harder to push.[^3] A study reviewed in the wheelchair literature found higher forces and torques on grass when starting to roll.[^6] That result concerns a wheelchair starting from rest. This activity compares where a balance bike stops on grass and tarmac.
 - A child wears a helmet on every ride, because a fall cannot be predicted.[^4]
 - A faster arrival needs a much longer stop because the energy of motion grows with the square of the speed.[^5] The source gives the kinetic energy formula; the longer stop is the consequence the README draws from it.
 
 ## 📝 Changelog
 
+- Source rolling resistance in sand and rough grass.
 - **v1.0** — Introduce *Balance bike stopping distance* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: University Physics Volume 1, 6.2 Friction, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/6-2-friction>. "Friction is a force that opposes relative motion between systems in contact." Fetched 2026-12-15.
@@ -59,6 +60,8 @@ The checks establish static fit of the site, the bike and the measuring tape. Sp
 [^2]: Science of Cycling: Braking, Exploratorium. <https://annex.exploratorium.edu/cycling/brakes1.html>. "they increase the amount of friction (usually on the wheel) allowing the rider to slow or stop." Fetched 2026-12-15.
 
 [^3]: Rolling resistance on sand, Burns, Balmforth and Hewitt, University of British Columbia and University of Oxford (Proceedings of the Royal Society A). <https://personal.math.ubc.ca/~njb/Research/rollit.pdf>. "sandy surfaces often present substantial difficulties to wheeled vehicles" Fetched 2026-12-15.
+
+[^6]: Scoping review of the rolling resistance testing methods and factors that impact manual wheelchairs, P. A. Ott and J. L. Pearlman, table 15, hosted by the U.S. National Library of Medicine. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7863146/>. "Greater forces and torques were found on grass, interlocking pavers, and the ramp." Fetched 2026-12-16.
 
 [^4]: How to Get Your Child to Wear a Bicycle Helmet, American Academy of Pediatrics (HealthyChildren.org). <https://www.healthychildren.org/English/safety-prevention/at-play/Pages/How-to-Get-Your-Child-to-Wear-a-Bicycle-Helmet.aspx>. "It's important to wear a helmet on every ride." Fetched 2026-12-15.
 

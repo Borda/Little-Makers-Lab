@@ -111,7 +111,7 @@
 
 [^22]: How Do Wind Turbines Work?, Wind Energy Technologies Office, U.S. Department of Energy. <https://www.energy.gov/eere/wind/how-do-wind-turbines-work>. "The force of the lift is stronger than the drag and this causes the rotor to spin." Fetched 2026-12-15.
 
-[^19]: Aviation Science Activities for Elementary Grades (GA-20-30-30), Federal Aviation Administration, activity "a windsock". <https://www.faa.gov/sites/faa.gov/files/education/educators/curriculum/k12/Elem_Aviation_Science_Activities.pdf>. "will droop if there is not enough wind to keep it extended" Fetched 2026-12-15.
+[^19]: Aviation Science Activities for Elementary Grades (GA-20-30-30), Federal Aviation Administration, activity 76 "Make a windsock", p. 23. <https://www.faa.gov/sites/faa.gov/files/education/educators/curriculum/k12/Elem_Aviation_Science_Activities.pdf>. "will droop if there is not enough wind to keep it extended" Fetched 2026-12-16.
 
 [^33]: Aviation Science Activities for Elementary Grades (GA-20-30-30), Federal Aviation Administration, activity "air has pressure". <https://www.faa.gov/sites/faa.gov/files/education/educators/curriculum/k12/Elem_Aviation_Science_Activities.pdf>. "they press with force against whatever they touch" Fetched 2026-12-15.
 

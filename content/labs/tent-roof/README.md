@@ -13,10 +13,11 @@ Make a low roof from thin, stretchy fabric. Starting at the same spot each time,
 
 - A ball on a sloped cloth rolls down it because the part of its weight that pulls along the slope speeds it up.[^1] The card also treats the stretched T-shirt as a rigid slope, but real cloth stretches and folds, so the ball path needs a physical trial.
 - Small balls and small-part toys are kept away from children under 3, so an adult picks a ball size to match the youngest child.[^2]
-- The card line "tents are stretched at every corner" is unable to verify: no allowed source was readable in two attempts, so it stays a family-check item.
+- Some tents use lines from their corners to stakes to pull the fabric outward.[^3] The manual describes a mountain tent. The activity models one way to tension fabric at the corners.
 
 ## 📝 Changelog
 
+- Source the use of corner guylines.
 - **v1.1** — Replace inaccessible sources for *Tent roof* and update the supporting notes.
 - **v1.1** — Clarify why the ball escapes a low corner and add checked-science sources.
 - **v1.0** — Introduce *Tent roof* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -24,3 +25,5 @@ Make a low roof from thin, stretchy fabric. Starting at the same spot each time,
 [^1]: Inclined Planes (section 5.4), Physics, OpenStax. <https://openstax.org/books/physics/pages/5-4-inclined-planes>. "causes the object to accelerate down the incline" Fetched 2026-12-15.
 
 [^2]: Toys, Safety Education Centers, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Toys>. "Keep small balls and toys with small parts away from children younger than age 3." Fetched 2026-12-15.
+
+[^3]: Principles of Cold Weather Clothing and Equipment, TM 10-275, §67, p. 56, U.S. War Department. <https://www.govinfo.gov/content/pkg/GOVPUB-W-9c87e70d9be8c6094d9d50191b4ed150/pdf/GOVPUB-W-9c87e70d9be8c6094d9d50191b4ed150.pdf#page=86>. "To anchor the corners, tie ropes to the loops at the corners and stake them to the front or back peg." Fetched 2026-12-16.

@@ -22,10 +22,11 @@ The [model](scripts/soil_erosion.py) measured three identical 10 × 12 cm soil w
 - Raindrops hitting bare soil knock soil particles loose.[^1]
 - Cover such as crop residue helps prevent soil erosion.[^2] The source describes residue on farm fields, so leaves on a tray are a model of the same protection.
 - Slower runoff has less energy and is less likely to erode soil.[^3] The source names plant stems as the thing that slows the water, so leaves on a slope stand in for it.
-- Gardeners cover bare beds: unable to verify. No source found in the allowed kinds for gardens in two searches, only for farm fields. Listed for the family.
+- Gardeners cover exposed beds with mulch to protect the soil from raindrop impact and reduce erosion.[^4]
 
 ## 📝 Changelog
 
+- Source mulch protection from rain.
 - **v2.0** — Replace inaccessible sources for *Erosion on a slope* and update the supporting notes.
 - **v2.0** — Swap the improve challenge for yarn roots on slope A and add checked sources.
 - **v1.0** — Introduce *Erosion on a slope* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -35,3 +36,5 @@ The [model](scripts/soil_erosion.py) measured three identical 10 × 12 cm soil w
 [^2]: How to reduce potential soil erosion early in the spring, Iowa State University Extension and Outreach. <https://crops.extension.iastate.edu/encyclopedia/how-reduce-potential-soil-erosion-early-spring>. "Residue cover is not only good for preventing soil erosion." Fetched 2026-12-15.
 
 [^3]: Concentrated Flow Paths: An Introduction, Penn State Extension. <https://extension.psu.edu/concentrated-flow-paths-an-introduction>. "Slowing water runoff velocity reduces the energy of the water, lessening the chances of soil erosion." Fetched 2026-12-15.
+
+[^4]: Mulching for soil and garden health, University of Minnesota Extension. <https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health>. "Mulch protects soil from the impact of heavy rainfall and reduces surface crusting and erosion." Fetched 2026-12-16.

@@ -18,14 +18,22 @@ The [scene](scripts/paper_fatigue.py) checks all nine material and pose combinat
 
 ## 🔬 Checked science
 
-- Folding a paper strip back and forth at the same crease damages the fibres until it splits, which is called material fatigue: unable to verify, the allowed sources found were blocked or missing.
-- A bent wire breaks the same way: unable to verify, no allowed source opened.
+- Repeated folding can break a paper strip. The standard test bends a strip back and forth under longitudinal tension until it breaks.[^2] The card uses hand pressure and stops at the first visible split.
+- Repeated flexing can weaken paper by cracking the material between fibres and sometimes loosening the bonds between them.[^3] The study measured machine flexing. For the hand test, we were unable to verify the exact microscopic cause of the first visible split.
+- A wire paper clip can break after repeated bending. The shared idea is fatigue under repeated loading.[^4] The paper and the metal can fail by different microscopic mechanisms.
 - TAPPI T 511 defines a double fold as bending the sample backwards and forwards along the same line.[^1]
 
 ## 📝 Changelog
 
+- Source paper folding and flex fatigue, and qualify the paper-clip analogy.
 - **v1.1** — Replace inaccessible sources for *Paper fatigue* and update the supporting notes.
 - **v1.1** — Clarify the strip-cutting step and the fatigue reason, and mark unverified claims.
 - **v1.0** — Introduce *Paper fatigue* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Folding endurance of paper (MIT tester), TAPPI T 511, section 3.2, p. 2. <https://www.tappi.org/contentassets/58af997fbe9b4f40a7545ee183554082/2025/t511-b-2-d-1-sarg.pdf>. "one complete oscillation of the test piece, during which it is folded first backwards then forwards about the same line." Fetched 2026-12-15.
+[^1]: Folding endurance of paper (MIT tester), TAPPI T 511 ballot draft, section 3.2, p. 2. <https://www.tappi.org/contentassets/58af997fbe9b4f40a7545ee183554082/2025/t511-b-2-d-1-sarg.pdf>. "one complete oscillation of the test piece, during which it is folded first backwards then forwards about the same line." Fetched 2026-12-16.
+
+[^2]: Folding endurance of paper (MIT tester), TAPPI T 511 ballot draft, §4.3, PDF p. 2. <https://www.tappi.org/contentassets/58af997fbe9b4f40a7545ee183554082/2025/t511-b-2-d-1-sarg.pdf#page=2>. "Counter, for registering the number of double folds required to break the specimen" Fetched 2026-12-16.
+
+[^3]: Effect of Flexing on the Mechanical Properties of Paper, E. L. Graminski, National Bureau of Standards, Fundamental Research Symposium proceedings, Conclusions, p. 781. <https://bioresources.cnr.ncsu.edu/wp-content/uploads/2022/03/1973.2.761.pdf#page=21>. "At times, interfibre debonding occurs during flexing, resulting in substantial deterioration of most physical properties in both directions of paper." Fetched 2026-12-16.
+
+[^4]: Class Notes: Week 10, Introduction to Biological Engineering Design, MIT OpenCourseWare. <https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/lecture-and-studio-notes/wk10/>. "But bend the paperclip wide a few times and it’s likely to break." Fetched 2026-12-16.

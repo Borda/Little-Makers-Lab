@@ -18,13 +18,16 @@ The [model](scripts/transfer_timetable.py) checks that the marker fits at all th
 
 ## 🔬 Checked science
 
-- unable to verify: that a trip with a transfer takes the ride time plus the wait for the next bus. A NACTO page could not be opened (HTTP 403 twice) and a TU Delft record page did not state it. The card keeps the sentence, which is plain arithmetic of the timetable on the card.
+- Passenger travel time includes time aboard and time waiting for connections.[^2] The card adds the scheduled rides and the wait at one stop. A real trip can also include walking to and from stops.
 - Small objects such as a lid are kept out of a baby's reach, so the card says to use folded paper when toddlers are near.[^1]
 
 ## 📝 Changelog
 
+- Source ride and connection time.
 - **v1.1** — Add a minute timeline to the map for tracking waits and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for flat disc construction.
 - **v1.0** — Introduce *Can you make the connection?* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^2]: Public Transit in America 2017, National Center for Transit Research, Figure 32 and discussion, PDF p. 42, archived by the U.S. Department of Transportation. <https://rosap.ntl.bts.gov/view/dot/55577/dot_55577_DS1.pdf#page=42>. "wait for the vehicle to arrive" Fetched 2026-12-16.
 
 [^1]: Baby and toddler safety, NHS. <https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/>. "Keep small objects, such as buttons, coins and small toy parts, out of your baby's reach." Fetched 2026-12-15.

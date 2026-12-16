@@ -21,16 +21,19 @@ The [model](scripts/spaghetti_tower.py) uses the [dimensions in centimetres](dim
 ## 🔬 Checked science
 
 - A slender strand under a squeezing load can suddenly bend sideways (buckle) once the load passes a critical value, so a leg can buckle before the clay lets go.[^1]
-- The more the legs slant, the more each leg pushes its foot outward: unable to verify with a source on tripods. Textbook force resolution splits a push into vertical and horizontal parts, but no allowed page states the tripod case, so the card keeps this as its own simplified model.
+- In a symmetric tripod with a centred load, each ideal compression leg carries one third of the vertical load. The force runs along the leg.[^4] The outward push is that vertical share times the tangent of the leg’s angle from vertical, so it increases as the leg slants. This model assumes straight legs, friction holding the feet and loading at the ends. Actual strand deflection and failure still require a physical trial.
 - Spaghetti can poke eyes and its snapped fragments can fly into them, so keep the ends and pieces away from faces.[^2]
 - Use only modelling clay made for children, and have children wash their hands after the task (page opened through WebFetch only, since the host rejects scripted downloads).[^3]
 
 ## 📝 Changelog
 
+- Explain outward thrust in the ideal tripod model.
 - **v2.0** — Replace the height test with a coin-loading test of how much each tripod holds.
 - **v1.0** — Introduce *Spaghetti tower* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Chapter 15: Columns, Engineering LibreTexts (Strength of Materials). <https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Strength_of_Materials/15:_Columns>. "When the compressive load reaches a critical point, columns may undergo sudden sideways deflection, a phenomenon known as buckling." Fetched 2026-12-15.
+
+[^4]: Statics, lecture 22, Two-force members, p. 264, Purdue University. <https://www.purdue.edu/freeform/statics/wp-content/uploads/sites/13/2019/10/Lecture_22_Filled.pdf#page=3>. "The forces acting on the member must be collinear and act along the line connecting the two points C and D" Fetched 2026-12-16.
 
 [^2]: Spaghetti towers, Royal Institution. <https://www.rigb.org/sites/default/files/attachments/spaghettitowers_infosheet_0_1.pdf>. "avoid poking it into a body part, especially the eyes, and be careful to avoid shooting fragments into eyes when snapping it." Fetched 2026-12-15.
 

@@ -7,11 +7,11 @@ Predict and measure the rise of an unloaded cardboard platform after moving 1, 2
 - A raised piston receives the volume displaced by the other piston. Equal bore areas give equal travel in an ideal, liquid-filled circuit. Bubbles, sticking, compliant tubing and leaks can change the measured rise. [OpenStax, Pascal’s Principle and Hydraulics](https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics), [NASA equal-volume explanation](https://www.grc.nasa.gov/www/k-12/WindTunnel/Activities/Pascals_principle.html)
 - A water-filled pair of syringes can drive a moving part. The platform here rides directly on one plunger. Over the tray, fill A and purge the 24 cm hose before setting A to 6.8 ml. Seat B fully, wet its tip and connect it. Press A to 6 ml before reading the initial height. Keep the platform empty. For the optional wider B, start again with the same A, hose, cardboard and box. [TeachEngineering fluid forces activity](https://www.teachengineering.org/activities/rice-3008-fluid-forces-bridges-hydraulic-systems-activity)
 - Use only clean, needle-free syringes and cold water on an indoor table, with adult assistance. Keep faces clear of the ends. Stop if a joint moves, a plunger sticks or water escapes. Dry any spill before restarting. [Czech State Health Institute home injury prevention](https://epoz.szu.cz/wp-content/uploads/2023/03/Prevence-%C3%BAraz%C5%AF-v-dom%C3%A1cnosti.pdf#page=17)
-- The family approved borrowing the two dedicated oral dosing syringes with fitting soft tubing. Check actual dispenser tip geometry and use a close fit. Example 4/6 mm aquarium tubing was listed at CZK 12 per metre. Reused cardboard, tape and water are estimated at under CZK 10 per run. No purchases recorded. [Czech tubing listing](https://www.sklorex.cz/hadicka-silikonova-bila-1-m/)
+- The family approved borrowing the two dedicated oral dosing syringes with fitting soft tubing. Check actual dispenser tip geometry and use a close fit. Example 4/6 mm aquarium tubing was listed at CZK 19 per metre. Reused cardboard, tape and water are estimated at under CZK 10 per run. No purchases recorded. [Czech tubing listing](https://www.4tropical.cz/hadicka-silikonova-4-6mm-na-miru-po-1-metru/)
 
 ## 📐 Geometry
 
-**ASSUMED, not measured: bore assumed, measure the real syringe with a ruler.** The card tells the child to measure the 20 ml syringe's width and shows its rise as about 11 mm (≈), valid only for the assumed bore. The optional 20 ml B uses a 19.05 mm bore, a typical nominal value for a BD 20 ml syringe in syringe pump diameter tables (reference to check against the actual product: New Era Pump Systems, *NE-1000 Programmable Single Syringe Pump User’s Manual*, syringe diameters). The table could not be checked live. Capacity alone does not determine bore. All other dimensions below are design estimates for a straight, central Luer-slip tip and this mounting position. No fit with the family's oral dispensers is implied.
+**Design assumption: measure the real syringe bore.** The model uses a 19.05 mm bore for the optional 20 ml syringe B. The [NE-1000 User Manual, §12.7](https://store-j604a37zk5.mybigcommerce.com/content/pdfs/NE-1000_Syringe_Pump_User_Manual.pdf#page=55) from New Era Pump Systems lists an inside diameter of 19.05 mm for B-D and 20.05 mm for HSW Norm-Ject at the same 20 ml capacity. Table checked 2026-12-16. The card's rise of about 11 mm uses the model bore. The family's syringe bore remains unmeasured. The other dimensions below are estimates for a straight, central Luer-slip tip in this mounting position.
 
 Before trying the optional syringe, have an adult check the following measurements.
 
@@ -36,6 +36,7 @@ Both model hoses measure 24.00 cm with 0.60 cm insertion at each end. The wider 
 
 ## 📝 Changelog
 
+- Cite the syringe table and identify the bore as model-specific.
 - **v2.0** — Add a 20 ml syringe challenge, measurement tables and model checks, and replace the barber chair example.
 - **v1.0** — Introduce *Hydraulic lift* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

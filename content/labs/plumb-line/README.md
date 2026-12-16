@@ -38,10 +38,11 @@ The mesh assumes straight edges, a knot at the straw tip and a stationary thread
 - A plumb weight that hangs freely and stands still pulls its line vertical, and gravity makes objects fall vertically.[^1]
 - Builders and surveyors use the plumb line to check that walls are straight.[^2]
 - A wider gap at the bottom means the roof leans right and a narrower gap means it leans left: this is the card's own geometry from the model table above, not a sourced claim.
-- Balls 44.4 mm across or smaller are banned for children under 3 because they can be swallowed, which is why the 2 cm clay ball and the thread stay away from toddlers. The source covers toy balls only, so the thread hazard is the card's own caution: unable to verify.[^3]
+- U.S. toy safety rules ban balls 44.4 mm across or smaller when intended for children under 3.[^3] Long toy cords can wrap around a young child's neck.[^4] Keep the small clay ball and thread away from toddlers during this activity.
 
 ## 📝 Changelog
 
+- Source toy-ball and cord precautions.
 - **v1.1** — Add checked-science sources and a bricklayer note to the reason text.
 - **v1.0** — Introduce *Builder’s plumb line* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
@@ -50,3 +51,5 @@ The mesh assumes straight edges, a knot at the straw tip and a stationary thread
 [^2]: NOAA Reprint of Basic Geodesy, National Oceanic and Atmospheric Administration. <https://geodesy.noaa.gov/PUBS_LIB/basgeo.pdf>. "We use either the plumb line or the level to determine them, for instance, to secure straight walls, horizontal floors" Fetched 2026-12-15.
 
 [^3]: Child Safety Protection Act Fact Sheet, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/282.pdf>. "Any ball with a diameter of 1.75 inches (44.4mm) or less that is intended for use by children younger than 3 years of age is banned." Fetched 2026-12-15.
+
+[^4]: For Kids’ Sake: Think Toy Safety, Cords And Strings, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_281.pdf#page=2>. "Toys with long strings or cords are dangerous for infants and very young children." Fetched 2026-12-16.

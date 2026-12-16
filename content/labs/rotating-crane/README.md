@@ -29,11 +29,12 @@ The load radius is the horizontal distance from the pivot to the hoist line. A f
 
 ## 📝 Changelog
 
+- Use the OSHA source for the crane definitions and requirements.
 - **v1.2** — Replace inaccessible sources for *Rotating crane* and update the supporting notes.
 - **v1.2** — Add checked-science sources, move the hit marks to 8 and 12 cm from the wall and clarify setup.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rotating crane* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: 29 CFR 1910.180 Crawler locomotive and truck cranes, eCFR, US Government. <https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-29?part=1910&section=1910.180>. "Swing means the rotation of the superstructure for movement of loads in a horizontal direction about the axis of rotation." Fetched 2026-12-15.
+[^1]: Crawler locomotive and truck cranes, 29 CFR § 1910.180(a)(40), Electronic Code of Federal Regulations. <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-N/section-1910.180>. "the rotation of the superstructure for movement of loads in a horizontal direction" Fetched 2026-12-16.
 
-[^2]: 29 CFR 1910.180 Crawler locomotive and truck cranes, eCFR, US Government. <https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-29?part=1910&section=1910.180>. "Radius of the load is the horizontal distance from a projection of the axis of rotation" Fetched 2026-12-15.
+[^2]: Crawler locomotive and truck cranes, 29 CFR § 1910.180(c)(1)(ii)(c), Electronic Code of Federal Regulations. <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-N/section-1910.180>. "horizontal distance from a projection of the axis of rotation" Fetched 2026-12-16.

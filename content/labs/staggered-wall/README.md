@@ -23,10 +23,11 @@ The number of falling pieces depends on friction, soft foam and the accuracy of 
 
 - Masonry walls are normally laid in running bond, where the vertical joints of one course are offset from the course below.[^1] This is a trade source, so read it as a building practice, not as a measurement.
 - Walls with aligned vertical joints (stack bond) need extra horizontal reinforcing steel to keep the wall continuous.[^2][^3][^4] The card uses dry foam without mortar, and "does not split into columns" is shorthand for losing that continuity.
-- An adult cuts the foam with a craft knife: unable to verify (the CPSC guide page returned no readable text on children and knives).
+- An adult cuts the foam with the craft knife on a cutting mat in this activity. NASA's craft guidance recommends adult help or supervision for younger children using a craft knife.[^5]
 
 ## 📝 Changelog
 
+- Cite adult supervision for foam cutting.
 - **v1.1** — Add checked-science sources on running bond and reword the reason about offset blocks.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Staggered brickwork* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -38,3 +39,5 @@ The number of falling pieces depends on friction, soft foam and the accuracy of 
 [^3]: Annotated Design and Construction Details, section 2A Bond Patterns, Concrete Masonry & Hardscapes Association. <https://www.cmha.org/wp-content/uploads/2024/03/CMU-MAN-001-03.pdf#page=62>. "To ensure structural continuity along the length of a wall constructed in stack bond" Fetched 2026-12-15.
 
 [^4]: Annotated Design and Construction Details, section 2A Bond Patterns, Concrete Masonry & Hardscapes Association. <https://www.cmha.org/wp-content/uploads/2024/03/CMU-MAN-001-03.pdf#page=62>. "requires a minimum amount of horizontal reinforcing steel to be included." Fetched 2026-12-15.
+
+[^5]: Winter Break Activities, Craft Stick Aircraft, NASA. <https://www.nasa.gov/wp-content/uploads/2023/12/winter-break-activities-v5.pdf?emrc=eea377>. "If completing this activity with younger children, please provide adult assistance or supervision." Fetched 2026-12-16.

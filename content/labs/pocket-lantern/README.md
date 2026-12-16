@@ -11,10 +11,12 @@ Make a model tent from a shoebox. Count the crosses visible on its side walls an
 
 ## 🔬 Checked science
 
-- Paper spreads light in many directions.[^1][^2] Both sources describe light bouncing off a rough paper surface; light passing through translucent baking paper, and the glow of a lamp inside a tent, are unable to verify here and stay a prediction for the trial.
+- Ordinary white paper reflects light in many directions.[^1][^2] A translucent sheet can also spread light as it lets some through, as shown with wax paper.[^3] The arch uses baking paper. The trial compares where that sheet sends light from the torch.
+- A tent made from translucent material can glow when lit from inside.[^4] The example uses a translucent polyester membrane. A tent that blocks light would behave differently.
 
 ## 📝 Changelog
 
+- Source scattering through paper and the illuminated-tent analogy.
 - **v1.2** — Replace inaccessible sources for *Model tent lantern* and update the supporting notes.
 - **v1.2** — Fix the arch feet with tape, reword the reason, and add checked-science sources on scattering.
 - **v1.1** — Shorten the English text to fit the printable layout.
@@ -23,3 +25,7 @@ Make a model tent from a shoebox. Count the crosses visible on its side walls an
 [^1]: 1.2 The Law of Reflection, University Physics Volume 3, OpenStax. <https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection>. "When you look at a piece of white paper, you are seeing light scattered from it." Fetched 2026-12-15.
 
 [^2]: 1.2 The Law of Reflection, University Physics Volume 3, OpenStax. <https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection>. "it is reflected in many different directions, or diffused." Fetched 2026-12-15.
+
+[^3]: Investigating Special Properties of Light, Molecular Expressions, Florida State University, Learning Center 2. <https://micro.magnet.fsu.edu/optics/activities/teachers/properties.html>. "Translucent materials, such as wax paper, allow some light to pass through, but most of the light is scattered." Fetched 2026-12-16.
+
+[^4]: Press release No. 59 B, The Museum of Modern Art, p. 1. <https://www.moma.org/documents/moma_press-release_333126.pdf#page=1>. "At night, illuminated from within, it will look like a giant glowing strange bird hovering over the Terrace." Fetched 2026-12-16.

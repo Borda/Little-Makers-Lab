@@ -35,10 +35,11 @@ Only geometry has been checked. Kinking, tape adhesion, visibility, settling, th
 - Water in connected open tubes stands at the same level whatever their shape.[^1]
 - In still water the pressure depends only on depth, not on the shape of the container.[^2]
 - The pressure at a depth is the air pressure plus the pressure from the weight of the water above, so a taller column pushes harder below.[^3]
-- The card’s example of a watering-can spout: unable to verify. No source we may use was found in the checks, so the family decides whether to keep it.
+- Connected tubes of different shapes settle at the same water level.[^4] The watering can is an application of this rule. The body and spout must both be open to the air and connected below the water surface.
 
 ## 📝 Changelog
 
+- Source liquid levels and explain the open watering-can analogy.
 - **v1.1** — Cite LSU’s rules on spills and pipetting.
 - **v1.1** — Add checked-science sources, reword the question and steps, and flag the unverified watering-can example.
 - **v1.0** — Introduce *Connected vessels* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -48,3 +49,5 @@ Only geometry has been checked. Kinking, tape adhesion, visibility, settling, th
 [^2]: F1-06 Water Seeks Its Own Level, Stony Brook University Physics Lab Demo. <https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level>. "To show that pressure is dependent only on depth, not the shape of the container." Fetched 2026-12-15.
 
 [^3]: 14.1 Fluids, Density, and Pressure, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure>. "the pressure of the atmosphere plus the pressure due to the weight of the fluid" Fetched 2026-12-15.
+
+[^4]: Statics of Fluids, Fluid Level Tubes, University of Colorado Boulder Physics Undergraduate Labs. <https://physicslabs.colorado.edu/demos/fluid-mechanics/statics-of-fluids/>. "Connected tubes of different shapes (straight, zigzag, spiral, S-curve) all equilibrate to the same water level" Fetched 2026-12-16.
