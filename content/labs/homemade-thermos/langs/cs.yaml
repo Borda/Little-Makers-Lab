@@ -18,16 +18,19 @@ steps:
 rows: [Čas, Bez šály, Se šálou]
 variants: [Start, 10 min, 20 min]
 reason: Kde zbylo víc ledu? Vyšel ti tip? Šála zachytí vzduch. Ten vede teplo špatně, a tak voda pod šálou přijímá teplo z pokoje pomaleji.
-help: Doma dohlížejte na pokus a měřte uprostřed vody. Při rozlití zastavte a hned vodu utřete.
+help: Doma dohlížejte na pokus a měřte uprostřed vody. Při rozlití zastavte a hned vodu utřete. Velké lahve stříhejte vy, okraj přelepte. Vatu mimo batolata.
 challenges:
   - Ukaž, kde čekáš víc ledu.
   - O kolik stupňů se voda ohřála?
-  - Pomůže další vrstva? Tip ověř.
+  - Odhadni nejlepší výplň termosky.
 how: 🛠️ Postav lahve vedle sebe
 why: 💡 Pochop, jak šála izoluje
 test: 🧪 Vyzkoušej obě lahve
 improve: 🚀 Vylepši termosku
 gap: Výška vody v každé lahvi
+craft_link: Termosky
+craft_title: Termosky z lahví
+craft_hint: "Proužkem označ na 3 velkých lahvích 10 cm. Dospělý je ustřihne a okraj přelepí. Do 3 dalších stejných lahví nalij s dospělým 6 cm vody z téhož džbánu. Každou obal jinou výplní: vatou, alobalem, bublinkovou fólií. Vatu drž mimo batolata. Měř jako na kartě."
 construction:
   - [
       "Připrav dvojici",

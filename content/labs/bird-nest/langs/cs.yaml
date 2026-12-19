@@ -19,16 +19,19 @@ steps:
 rows: [Okraj, Můj tip, "Udržel?"]
 variants: [3 cm, 2 cm, 1 cm]
 reason: Tíha táhne nakloněné vajíčko k nižšímu okraji. Vyšší okraj ho zadrží, proto vejce nevypadnou, když vítr kývá větví.
-help: Pomozte s pletením, stříháním a nakláněním nad tácem. Skutečná hnízda nechte být.
+help: Pomozte s pletením, stříháním a nakláněním nad tácem. Skutečná hnízda nechte být. Vatu držte z dosahu batolat.
 challenges:
   - Ukaž, kterým směrem se vajíčko pohnulo.
   - Jaký nejnižší okraj vajíčko udržel?
-  - Otoč vajíčko v hnízdě o čtvrt otáčky. Zkus stejný náklon.
+  - Jakou plošku udělá pád do vaty?
 how: 🛠️ Upleť hnízdo
 why: 💡 Pochop roli okraje
 test: 🧪 Porovnej výšky
 improve: 🚀 Vylepši zkoušku
 gap: Šířka dna
+craft_link: Plato
+craft_title: Hnízdo z plata
+craft_hint: Dospělý vystřihne z čistého plata 2 důlky a zkrátí je na 3 cm. Jeden vystel vatou. Vždy v dlaních vyválej vajíčko podle obrysu. Pusť ho do středu. Zapiš šířku plošky podle kroužků. Nakláněj jako na str. 1. Okraj stříhá dospělý. Vatu drž z dosahu batolat.
 construction:
   - [
       "Propleť první pruh",

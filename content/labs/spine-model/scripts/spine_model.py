@@ -1,34 +1,38 @@
 """Build the cardboard spine and measure its three starting stacks.
 
 Purpose: Give the illustrator a centimetre-scale view of the experimental model and verify that the cord fits.
+    Also measure the optional spine of closed toilet-roll drums that uses the same foam inserts.
 Scope: Read the prepared dimensions in out/geometry.json. Make pierced cardboard and foam pieces in the
     three trial configurations, with the holes at the same height above the desk. Use a static straight stack
-    for each fit check. No forces or deformations are simulated.
+    for each fit check. No forces or deformations are simulated. The drum spine is checked for the narrowest
+    and widest roll and hidden from the opening render. Its tilt limit assumes foam that does not squash.
 Usage: Run make model spine-model or make render spine-model at the repository root.
 Outputs: Fill the shared studio with the five-insert starting stack, cord and desk. Print fit for all three variants.
+    Print the rolls needed, the drum stack lengths, the band overlap, the foam margin and the cord reserve.
 Failure: Raise ValueError for invalid sizes or a mesh that does not match the assembled dimensions.
+    Raise ValueError if a roll gives too few rings, a foam insert overhangs a lid or the knotted cord is too short.
 Used by: The shared studio for the illustrated standalone lab and chapter openings.
 """
 
 from itertools import pairwise
-from math import cos, pi, sin
+from math import asin, ceil, cos, degrees, floor, hypot, pi, sin
 
 import bpy
-from geometry import check_length
+from geometry import check_length, check_marking_band, mesh_bounds, mesh_object
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
 
-def _piece(name, start, thickness, width, centre, radius, finish):
-    """Mesh a square slab around a straight circular hole parallel to the cord."""
+def _piece(name, start, thickness, width, centre, radius, finish, *, round_edge=False):
+    """Mesh a square slab, or a round lid, around a straight circular hole parallel to the cord."""
     vertices = []
     segments = 32
-    # The outer loop follows the square perimeter and includes each corner.
+    # The outer loop follows the square perimeter and includes each corner, or the circle of a round lid.
     for x in (start, start + thickness):
         for index in range(segments):
             angle = 2 * pi * index / segments
             y, z = cos(angle), sin(angle)
-            reach = width / (2 * max(abs(y), abs(z)))
+            reach = width / 2 if round_edge else width / (2 * max(abs(y), abs(z)))
             vertices.extend([(x, y * reach, centre + z * reach), (x, y * radius, centre + z * radius)])
     faces = []
     back = 2 * segments
@@ -100,6 +104,167 @@ def _cord(length, stack, height, radius):
     curve.materials.append(material("Blue cotton", (0.024, 0.33, 0.45), (24, 24, 50), 0.015))
 
 
+def _tube(name: str, start: float, length: float, ring: tuple, finish: bpy.types.Material) -> bpy.types.Object:
+    """Model one open toilet-roll ring lying on its side, with its axis along the cord.
+
+    Args:
+        name: Blender object name.
+        start: Position of the first cut end along the cord.
+        length: Height of the ring, measured along the cord.
+        ring: Outer radius, wall thickness and height of the axis above the desk.
+        finish: Material for the roll cardboard.
+
+    Returns:
+        The closed tube mesh with outer, inner and both cut-end faces.
+
+    Examples:
+        >>> part = _tube("Toilet-roll ring", 0, 2, (2.0, 0.1, 2.0), roll)  # doctest: +SKIP
+    """
+    radius, wall, centre = ring
+    sides = 64
+    loops = ((radius, start), (radius, start + length), (radius - wall, start + length), (radius - wall, start))
+    vertices = [
+        (x, r * cos(2 * pi * i / sides), centre + r * sin(2 * pi * i / sides)) for r, x in loops for i in range(sides)
+    ]
+    faces: list[tuple[int, int, int, int]] = []
+    for loop in range(len(loops)):
+        first, second = loop * sides, (loop + 1) % len(loops) * sides
+        faces.extend((first + i, first + (i + 1) % sides, second + (i + 1) % sides, second + i) for i in range(sides))
+    return mesh_object(name, vertices, faces, finish)
+
+
+def _roll_supply(d: dict) -> tuple[int, int]:
+    """Count the rings one roll gives and the rolls the six drum vertebrae need.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Returns:
+        Rings cut from one roll and the number of rolls for all vertebrae.
+
+    Raises:
+        ValueError: If a roll gives fewer than three rings of the marked height.
+
+    Examples:
+        >>> _roll_supply({"roll_length": 10, "ring_height": 2, "cards": 6})
+        (5, 2)
+    """
+    per_roll = floor(d["roll_length"] / d["ring_height"] + 1e-9)
+    if per_roll < 3:
+        raise ValueError("Each roll must give at least three rings of the marked height")
+    return per_roll, ceil(d["cards"] / per_roll)
+
+
+def _rim_tilt(radius: float, foam_half: float, gap: float) -> float:
+    """Return the tilt in degrees at which two facing rims touch if the foam keeps its shape.
+
+    One face turns about the inner edge of the foam. Its rim lies radius - foam_half beyond that edge and
+    touches the facing plate after it has swung through the foam thickness.
+
+    Args:
+        radius: Distance from the cord to the rim on the inside of the bend.
+        foam_half: Distance from the cord to the inner edge of the foam.
+        gap: Foam thickness between the two faces.
+
+    Returns:
+        Tilt of one joint in degrees, or 90 if the rim can never reach the facing plate.
+
+    Examples:
+        >>> round(_rim_tilt(2.0, 1.0, 0.8), 1)
+        53.1
+    """
+    reach = radius - foam_half
+    return 90.0 if gap >= reach else degrees(asin(gap / reach))
+
+
+def _drum_stack(d: dict, inserts: list, diameter: float, finishes: tuple) -> tuple[float, list]:
+    """Thread six closed drums and the chosen foam inserts in a straight row and measure every layer.
+
+    Each drum is a lid, a toilet-roll ring and a second lid. A foam insert follows the drums listed in inserts.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        inserts: Drum numbers that are followed by a foam insert.
+        diameter: Outer roll diameter, which is also the diameter of the traced lids.
+        finishes: Materials for the roll, the lids and the foam.
+
+    Returns:
+        Stack length in centimetres and all parts, first lid first.
+
+    Raises:
+        ValueError: If a layer does not abut its neighbour or misses its size.
+
+    Examples:
+        >>> length, parts = _drum_stack(d, [3], 4, (roll, cream, foam))  # doctest: +SKIP
+    """
+    roll, cream, foam = finishes
+    centre, hole = diameter / 2, d["hole_radius"]
+    lid, ring = d["lid_thickness"], d["ring_height"]
+    length = d["cards"] * (ring + 2 * lid) + len(inserts) * d["foam_thickness"]
+    start, parts = -length / 2, []
+    for index in range(1, d["cards"] + 1):
+        front = _piece("Drum lid", start, lid, diameter, centre, hole, cream, round_edge=True)
+        start = _measure_piece(front, start, diameter, lid, centre, hole)
+        tube = _tube("Toilet-roll ring", start, ring, (diameter / 2, d["roll_wall"], centre), roll)
+        (x0, x1), (y0, y1), _ = mesh_bounds(tube)
+        check_length("Ring start", x0, start)
+        check_length("Ring height", x1 - x0, ring)
+        check_length("Ring diameter", y1 - y0, diameter)
+        back = _piece("Drum lid", x1, lid, diameter, centre, hole, cream, round_edge=True)
+        start = _measure_piece(back, x1, diameter, lid, centre, hole)
+        parts += [front, tube, back]
+        if index in inserts:
+            insert = _piece("Foam insert", start, d["foam_thickness"], d["foam_width"], centre, hole, foam)
+            start = _measure_piece(insert, start, d["foam_width"], d["foam_thickness"], centre, hole)
+            parts.append(insert)
+    check_length("Drum stack length", start + length / 2, length)
+    return length, parts
+
+
+def _drum_spines(d: dict, finishes: tuple) -> None:
+    """Check the toilet-roll spine for the narrowest and widest roll, then remove it from the render.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        finishes: Materials for the roll, the lids and the foam.
+
+    Raises:
+        ValueError: If a foam insert overhangs a lid or the knotted cord cannot open a gap for an insert.
+
+    Examples:
+        >>> _drum_spines(d, (roll, cream, foam))  # doctest: +SKIP
+    """
+    per_roll, rolls = _roll_supply(d)
+    foam_half, gap = d["foam_width"] / 2, d["foam_thickness"]
+    # Each knot takes a short length of cord at both ends, and the rest must hold every layer plus one open gap.
+    threaded = d["drum_cord"] - 2 * d["knot_reserve"]
+    for diameter in d["roll_diameters"]:
+        # A square insert turned on the cord reaches its corner, so compare the half diagonal with the lid radius.
+        margin = diameter / 2 - hypot(foam_half, foam_half)
+        if margin < d["min_foam_margin"]:
+            raise ValueError("Each foam insert must stay on the lid even when it turns on the cord")
+        overlap = check_marking_band(d, diameter)
+        lengths = []
+        for inserts in d["insert_after"]:
+            length, parts = _drum_stack(d, inserts, diameter, finishes)
+            lengths.append(length)
+            for part in parts:
+                bpy.data.objects.remove(part, do_unlink=True)
+        spare = threaded - lengths[-1]
+        if spare < d["clip_gap"]:
+            raise ValueError("Leave enough knotted cord to slide two drums apart and clip in a foam insert")
+        print(
+            f"Drum spine, {diameter} cm roll: stacks {' / '.join(f'{x:.2f}' for x in lengths)} cm, "
+            f"band overlap {overlap:.2f} cm, foam margin {margin:.2f} cm, {spare:.2f} cm threaded cord to spare, "
+            f"rim contact after {_rim_tilt(diameter / 2, foam_half, gap):.1f}° per joint with rigid foam"
+        )
+    print(
+        f"Drum supply: {per_roll} rings of {d['ring_height']} cm per {d['roll_length']} cm roll, {rolls} rolls, "
+        f"{2 * d['cards']} lids, {d['drum_cord']} cm cord; card squares reach rim contact after "
+        f"{_rim_tilt(d['card_width'] / 2, foam_half, gap):.1f}° per joint with rigid foam"
+    )
+
+
 def assemble() -> None:
     """Check the three starting stacks and retain the five-foam assembly for the studio."""
     d = dimensions()
@@ -137,6 +302,10 @@ def assemble() -> None:
                 bpy.data.objects.remove(part, do_unlink=True)
 
     _cord(d["cord_length"], length, height, radius)
+    # The optional drum spine shares the foam and the stop rule, so it is measured here and kept out of the opening.
+    roll = material("Grey toilet-roll card", (0.58, 0.50, 0.40), (18, 18, 18), 0.012)
+    cream = material("Cream cereal carton", (0.82, 0.70, 0.49), (22, 22, 22), 0.011)
+    _drum_spines(d, (roll, cream, foam))
     desk = material("Blue slate", (0.054, 0.13, 0.23), (20, 20, 20), 0.006, 0.86)
     box("Desk", (0, 0, -0.5), (70, 65, 1), desk, 0)
     light((-5, -12, 16), (0, 0, 1.5), 2600, 10)

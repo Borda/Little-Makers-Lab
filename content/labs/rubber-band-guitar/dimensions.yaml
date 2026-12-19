@@ -7,3 +7,16 @@ band_widths: [0.2, 0.4, 0.6]
 band_centres: [-2.6, 0, 2.6]
 band_thickness: 0.09
 relaxed_flat_length: 13
+# Optional tin-can guitar. A twin of band B crosses the opening of an upright can and passes under its base.
+# Outer diameter and height of the widest and the narrowest modelled can, one at each end of can_window.
+can_sizes: [[8.5, 5], [6.5, 8]]
+can_wall: 0.02
+# Tape folded over the rim: thickness and reach down each side.
+rim_tape: [0.015, 0.9]
+# Allowed can diameter plus height, read on the printed strip from the table up the side and across the top.
+can_window: [13.5, 14.5]
+gauge_strip: [16, 2]
+# Toilet-roll neck lying on the table against the can, away from the band.
+roll_diameters: [4, 5]
+roll_length: 10
+roll_wall: 0.1

@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215">
+  <defs>
+    <g id="scissors" fill="none" stroke="#BC3B25" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="-2.1" cy="-2.2" r="1.6"/>
+      <circle cx="-2.1" cy="2.2" r="1.6"/>
+      <path d="M-0.7-1.6 6 2.8M-0.7 1.6 6-2.8"/>
+    </g>
+    <!-- The adult action symbol from content/guide/actions/adult.svg, 64 units wide. -->
+    <g id="adult" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M7 58Q8 37 32 37Q56 37 57 58Z" fill="#ff7c15"/>
+      <circle cx="32" cy="23" r="18" fill="#ffce91"/>
+      <path d="M14 23Q12 4 32 4Q51 4 50 22Q39 20 33 12Q26 20 14 23Z" fill="#a34e28"/>
+      <path d="M24 24V26M40 24V26M28 32Q32 36 36 32M19 56V51M45 56V51"/>
+    </g>
+    <g id="pencil">
+      <path d="M0 0 3.2-1.4V1.4Z" fill="#E8BF90" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
+      <path d="M0 0 1.1-0.48V0.48Z" fill="#153449"/>
+      <path d="M3.2-1.4H17V1.4H3.2Z" fill="#F0AB31" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
+      <path d="M17-1.4H19.5V1.4H17Z" fill="#E57D8C" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- Full-size narrower piston for the roll: 7 × 3.4 cm, pin hole 1.5 cm from the left end, eye dot 2.5 cm further. -->
+  <rect x="6.00" y="6.00" width="70.00" height="34.00" rx="0" fill="#68AEF1" stroke="#153449" stroke-width="0.7"/>
+  <circle cx="21.00" cy="23.00" r="1.50" fill="#FFFFFF" stroke="#153449" stroke-width="0.5"/>
+  <ellipse cx="46.00" cy="23.00" rx="2.20" ry="2.53" fill="#FFFAEF" stroke="#153449" stroke-width="0.4"/>
+  <ellipse cx="46.66" cy="23.00" rx="0.88" ry="1.32" fill="#153449"/>
+  <text x="64.00" y="25.00" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5" text-anchor="middle" fill="#153449">1×</text>
+  <use href="#scissors" transform="translate(6 3.6) scale(.8)"/>
+  <use href="#adult" transform="translate(12 .1) scale(.09)"/>
+  <path d="M6.00 43.50 L76.00 43.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M6.00 42.00 L6.00 45.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M76.00 42.00 L76.00 45.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="41.00" y="48.90" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">70 mm</text>
+  <path d="M80.00 6.00 L80.00 40.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M78.50 6.00 L81.50 6.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M78.50 40.00 L81.50 40.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="81.50" y="25.00" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="start" fill="#1C62A4">34 mm</text>
+  <!-- Full-size square. Cut five more. -->
+  <rect x="98.00" y="6.00" width="15.00" height="15.00" rx="0" fill="#F2D39F" stroke="#153449" stroke-width="0.7"/>
+  <circle cx="105.50" cy="13.50" r="1.50" fill="#FFFFFF" stroke="#153449" stroke-width="0.5"/>
+  <text x="105.50" y="29.00" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5" text-anchor="middle" fill="#153449">5×</text>
+  <!-- Full-size strip for the top of the roll: 8.5 cm long, slot 2 cm wide, closed ring 1.8 cm. -->
+  <rect x="6.00" y="55.00" width="85.00" height="20.00" rx="0" fill="#FFF6DD" stroke="#153449" stroke-width="0.7"/>
+  <rect x="6.00" y="55.00" width="67.00" height="20.00" rx="0" fill="#F7C9BF" stroke="#BC3B25" stroke-width="0.6"/>
+  <path d="M73.00 55.00 L73.00 75.00" fill="none" stroke="#BC3B25" stroke-width="0.6" stroke-linecap="round" stroke-dasharray="1.6 1.2"/>
+  <use href="#scissors" transform="translate(8 55) rotate(0)"/>
+  <use href="#adult" transform="translate(15 46.5) scale(.125)"/>
+  <path d="M6.00 78.50 L91.00 78.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M6.00 77.00 L6.00 80.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M91.00 77.00 L91.00 80.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="48.50" y="83.90" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">85 mm</text>
+  <path d="M73.00 52.50 L91.00 52.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M73.00 51.00 L73.00 54.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M91.00 51.00 L91.00 54.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="82.00" y="50.90" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">18 mm</text>
+  <path d="M94.00 55.00 L94.00 75.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M92.50 55.00 L95.50 55.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M92.50 75.00 L95.50 75.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="95.50" y="66.60" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="start" fill="#1C62A4">20 mm</text>
+  <!-- Calibration square. -->
+  <rect id="calibration-square" x="117" y="6" width="50" height="50" fill="none" stroke="#153449" stroke-width="0.6"/>
+  <text x="142.00" y="32.60" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5" text-anchor="middle" fill="#153449">5 × 5 cm</text>
+  <!-- Picture 1. -->
+  <rect x="0.60" y="87.00" width="55.50" height="63.00" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="7.50" cy="93.90" r="4.30" fill="#153449" stroke="#153449" stroke-width="0"/>
+  <text x="7.50" y="95.60" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">1</text>
+  <use href="#adult" transform="translate(1 133) scale(.125)"/>
+  <path d="M5.60 113.00 H12.60 V131.00 H5.60Z" fill="#C9A57A" stroke="#153449" stroke-width="0.4" stroke-dasharray="1.2 1" opacity="0.45"/>
+  <rect x="12.60" y="113.00" width="36.00" height="18.00" rx="0" fill="#C9A57A" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="48.60" cy="122.00" rx="2.6" ry="9" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="48.60" cy="122.00" rx="2.1" ry="8.3" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <rect x="12.60" y="113.00" width="28.38" height="4.40" rx="1" fill="#7E5F43" stroke="#153449" stroke-width="0.4"/>
+  <path d="M12.60 109.00 L12.60 135.00" fill="none" stroke="#BC3B25" stroke-width="0.6" stroke-linecap="round" stroke-dasharray="1.6 1.2"/>
+  <use href="#scissors" transform="translate(12.60 138.00) rotate(-90)"/>
+  <path d="M12.60 141.00 L48.60 141.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M12.60 139.50 L12.60 142.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M48.60 139.50 L48.60 142.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="30.60" y="146.40" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">85 mm</text>
+  <path d="M40.98 109.50 L48.60 109.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M40.98 108.00 L40.98 111.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M48.60 108.00 L48.60 111.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="44.79" y="107.90" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">18 mm</text>
+  <!-- Picture 2. -->
+  <rect x="57.30" y="87.00" width="55.50" height="63.00" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="64.20" cy="93.90" r="4.30" fill="#153449" stroke="#153449" stroke-width="0"/>
+  <text x="64.20" y="95.60" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">2</text>
+  <use href="#adult" transform="translate(99 101) scale(.125)"/>
+  <circle cx="78.30" cy="124.00" r="16.15" fill="#C9C3B6" stroke="#153449" stroke-width="0.5"/>
+  <circle cx="78.30" cy="124.00" r="14.96" fill="#F4F1EA" stroke="#153449" stroke-width="0.4"/>
+  <circle cx="78.30" cy="124.00" r="0.90" fill="#153449" stroke="#153449" stroke-width="0"/>
+  <text x="78.30" y="130.00" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">O</text>
+  <circle cx="83.40" cy="124.00" r="0.90" fill="#153449" stroke="#153449" stroke-width="0"/>
+  <text x="83.40" y="130.00" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">A</text>
+  <circle cx="88.50" cy="124.00" r="0.90" fill="#153449" stroke="#153449" stroke-width="0"/>
+  <text x="88.50" y="130.00" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">B</text>
+  <path d="M78.10 132.50 L83.40 132.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M78.10 131.00 L78.10 134.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M83.40 131.00 L83.40 134.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="80.75" y="137.90" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">15 mm</text>
+  <path d="M78.10 119.50 L88.50 119.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M78.10 118.00 L78.10 121.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M88.50 118.00 L88.50 121.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="83.30" y="117.90" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">30 mm</text>
+  <path d="M62.15 143.00 L94.45 143.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M62.15 141.50 L62.15 144.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M94.45 141.50 L94.45 144.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="78.30" y="148.40" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">90–100 mm</text>
+  <path d="M89.50 123.00 L99.50 115.00" stroke="#153449" stroke-width="1.1" stroke-linecap="round"/>
+  <rect x="98.50" y="110.50" width="6.00" height="3.20" rx="1" fill="#A34E28" stroke="#153449" stroke-width="0.35"/>
+  <!-- Picture 3. -->
+  <rect x="114.00" y="87.00" width="55.50" height="63.00" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="120.90" cy="93.90" r="4.30" fill="#153449" stroke="#153449" stroke-width="0"/>
+  <text x="120.90" y="95.60" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">3</text>
+  <use href="#adult" transform="translate(126 89.8) scale(.125)"/>
+  <g fill="#E0A33A" stroke="#153449" stroke-width=".35">
+    <path d="M139 92v6l1-2 1 2v-6Z"/>
+    <ellipse cx="140" cy="92" rx="2.4" ry="1"/>
+  </g>
+  <text x="147" y="96" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5" text-anchor="middle" fill="#153449">2×</text>
+  <rect x="116.00" y="107.00" width="52.00" height="28.00" rx="0" fill="#F2D39F" stroke="#153449" stroke-width="0.45"/>
+  <rect x="138.00" y="112.80" width="30.00" height="4.00" rx="0" fill="#41B6AC" stroke="#153449" stroke-width="0.35"/>
+  <rect x="138.00" y="125.20" width="30.00" height="4.00" rx="0" fill="#41B6AC" stroke="#153449" stroke-width="0.35"/>
+  <path d="M163.60 125.20 V129.20" stroke="#153449" stroke-width="0.5"/>
+  <path d="M164.80 127.20 l2 -1.2 v2.4 Z M164.80 127.20 q-0.6 -1.8 -2.4 -0.2" fill="#F4704E" stroke="#153449" stroke-width="0.3"/>
+  <rect x="146.60" y="116.50" width="17.00" height="9.00" rx="0" fill="#C9A57A" stroke="#153449" stroke-width="0.45"/>
+  <rect x="146.60" y="119.00" width="13.40" height="4.00" rx="0" fill="#7E5F43" stroke="#153449" stroke-width="0.35"/>
+  <rect x="147.60" y="115.70" width="15.00" height="1.60" rx="0" fill="#FAC151" stroke="#153449" stroke-width="0.25"/>
+  <rect x="147.60" y="124.70" width="15.00" height="1.60" rx="0" fill="#FAC151" stroke="#153449" stroke-width="0.25"/>
+  <circle cx="128.00" cy="121.00" r="9.50" fill="#C9C3B6" stroke="#153449" stroke-width="0.45"/>
+  <circle cx="128.00" cy="121.00" r="8.80" fill="#F4F1EA" stroke="#153449" stroke-width="0.35"/>
+  <circle cx="128.00" cy="121.00" r="0.90" fill="#E0A33A" stroke="#153449" stroke-width="0.3"/>
+  <text x="128.00" y="127.20" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">O</text>
+  <path d="M118 103h4v8h-4zM118 131h4v8h-4zM158 131h4v8h-4zM154 103h4v8h-4z" fill="#FAC151" stroke="#153449" stroke-width=".25"/>
+  <path d="M128 100v9m-2-3 2 3 2-3" stroke="#1C62A4" stroke-width=".7" fill="none"/>
+  <path d="M163.60 109.00 L163.60 116.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="1.2 0.9"/>
+  <path d="M163.60 104.00 L163.60 106.30" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M163.60 108.50 L162.40 106.30 L164.80 106.30Z" fill="#1C62A4"/>
+  <text x="168.00" y="147.50" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="end" fill="#1C62A4">22 mm</text>
+  <path d="M163.60 141.00 L168.00 141.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M163.60 139.50 L163.60 142.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M168.00 139.50 L168.00 142.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- Picture 4. -->
+  <rect x="0.60" y="151.50" width="55.50" height="63.00" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="7.50" cy="158.40" r="4.30" fill="#153449" stroke="#153449" stroke-width="0"/>
+  <text x="7.50" y="160.10" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">4</text>
+  <use href="#adult" transform="translate(45.60 154.50) scale(0.125)"/>
+  <rect x="20.60" y="169.50" width="28.00" height="13.60" rx="0" fill="#68AEF1" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="36.60" cy="176.30" rx="1.60" ry="1.84" fill="#FFFAEF" stroke="#153449" stroke-width="0.4"/>
+  <ellipse cx="37.08" cy="176.30" rx="0.64" ry="0.96" fill="#153449"/>
+  <rect x="6.60" y="172.30" width="26.00" height="8.00" rx="0" fill="#FAC151" stroke="#153449" stroke-width="0.4"/>
+  <rect x="23.60" y="173.30" width="6.00" height="6.00" rx="0" fill="#F2D39F" stroke="#153449" stroke-width="0.35"/>
+  <circle cx="26.60" cy="176.30" r="1.50" fill="#E0A33A" stroke="#153449" stroke-width="0.35"/>
+  <rect x="18.60" y="193.50" width="32.00" height="18.00" rx="0" fill="#C9A57A" stroke="#153449" stroke-width="0.45"/>
+  <rect x="18.60" y="193.50" width="24.50" height="3.60" rx="1" fill="#7E5F43" stroke="#153449" stroke-width="0.35"/>
+  <ellipse cx="18.60" cy="202.50" rx="2.4" ry="9" fill="#7E5F43" stroke="#153449" stroke-width="0.45"/>
+  <rect x="5.60" y="198.70" width="18.00" height="2.20" rx="0" fill="#68AEF1" stroke="#153449" stroke-width="0.35"/>
+  <path d="M8.60 207.50 L13.40 207.50" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M15.60 207.50 L13.40 208.70 L13.40 206.30Z" fill="#1C62A4"/>
+  <!-- Picture 5. -->
+  <rect x="57.30" y="151.50" width="55.50" height="63.00" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="64.20" cy="158.40" r="4.30" fill="#153449" stroke="#153449" stroke-width="0"/>
+  <text x="64.20" y="160.10" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">5</text>
+  <use href="#adult" transform="translate(70 154) scale(.125)"/>
+  <path d="M79.8 163v8m-1.6-2 1.6 2 1.6-2" stroke="#1C62A4" stroke-width=".7" fill="none"/>
+  <g stroke="#153449" stroke-width=".4">
+    <path d="M89 164h12v10H89zM89 176h12v2H89zM89 180h12v2H89z" fill="#F2D39F"/>
+    <circle cx="95" cy="169" r="1.4" fill="white"/>
+  </g>
+  <text x="95" y="161" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">4–6×</text>
+  <text x="68" y="187" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">A</text>
+  <path d="M68 189l8 14" stroke="#1C62A4" stroke-width=".5"/>
+  <path d="M75 202l4 4-1-5z" fill="#1C62A4"/>
+  <rect x="60.30" y="207.50" width="49.50" height="2.00" rx="0" fill="#F2D39F" stroke="#153449" stroke-width="0.35"/>
+  <path d="M71.30 203.50 V207.50 H88.30 V203.50" fill="#F4F1EA" stroke="#153449" stroke-width="0.6"/>
+  <rect x="75.80" y="203.70" width="8.00" height="3.20" rx="0" fill="#F2D39F" stroke="#153449" stroke-width="0.3"/>
+  <rect x="75.80" y="200.50" width="8.00" height="3.20" rx="0" fill="#F2D39F" stroke="#153449" stroke-width="0.3"/>
+  <rect x="75.80" y="197.30" width="8.00" height="3.20" rx="0" fill="#F2D39F" stroke="#153449" stroke-width="0.3"/>
+  <rect x="75.80" y="194.10" width="8.00" height="3.20" rx="0" fill="#F2D39F" stroke="#153449" stroke-width="0.3"/>
+  <rect x="75.80" y="190.90" width="8.00" height="3.20" rx="0" fill="#F2D39F" stroke="#153449" stroke-width="0.3"/>
+  <rect x="73.80" y="187.70" width="29.00" height="3.20" rx="0" fill="#FAC151" stroke="#153449" stroke-width="0.4"/>
+  <rect x="79.20" y="175.90" width="1.20" height="31.60" rx="0" fill="#FFFFFF" stroke="#153449" stroke-width="0.35"/>
+  <ellipse cx="79.80" cy="175.30" rx="1.7" ry="2.3" fill="#FFFFFF" stroke="#153449" stroke-width="0.4"/>
+  <circle cx="101.80" cy="197.50" r="10.00" fill="#C9A57A" stroke="#153449" stroke-width="0.45"/>
+  <circle cx="101.80" cy="197.50" r="9.30" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <rect x="94.30" y="194.10" width="15.00" height="3.20" rx="0" fill="#68AEF1" stroke="#153449" stroke-width="0.35"/>
+  <rect x="98.30" y="190.90" width="7.00" height="3.20" rx="0" fill="#F2D39F" stroke="#153449" stroke-width="0.3"/>
+  <path d="M73.50 207.50 L73.50 193.50" fill="none" stroke="#1C62A4" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M73.50 191.30 L74.70 193.50 L72.30 193.50Z" fill="#1C62A4"/>
+  <path d="M73.50 191.30 L73.50 205.30" fill="none" stroke="#1C62A4" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M73.50 207.50 L72.30 205.30 L74.70 205.30Z" fill="#1C62A4"/>
+  <path d="M90.30 207.50 L90.30 193.50" fill="none" stroke="#1C62A4" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M90.30 191.30 L91.50 193.50 L89.10 193.50Z" fill="#1C62A4"/>
+  <path d="M90.30 191.30 L90.30 205.30" fill="none" stroke="#1C62A4" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M90.30 207.50 L89.10 205.30 L91.50 205.30Z" fill="#1C62A4"/>
+  <text x="86.80" y="185.70" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6" text-anchor="middle" fill="#1C62A4">=</text>
+  <!-- Picture 6. -->
+  <rect x="114.00" y="151.50" width="55.50" height="63.00" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="120.90" cy="158.40" r="4.30" fill="#153449" stroke="#153449" stroke-width="0"/>
+  <text x="120.90" y="160.10" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">6</text>
+  <use href="#adult" transform="translate(159 154) scale(.125)"/>
+  <text x="132" y="166" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">1×</text>
+  <rect x="144" y="156" width="14" height="6" fill="#FFF6DD" stroke="#153449" stroke-width=".35"/>
+  <path d="M147 162v-3m2 3v-1.6m2 1.6v-1.6m2 1.6v-3m2 3v-1.6" stroke="#153449" stroke-width=".45"/>
+  <text x="146.8" y="166.4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">0</text>
+  <rect x="146.60" y="179.00" width="17.00" height="9.00" rx="0" fill="#C9A57A" stroke="#153449" stroke-width="0.45"/>
+  <rect x="146.60" y="181.50" width="13.40" height="4.00" rx="0" fill="#7E5F43" stroke="#153449" stroke-width="0.35"/>
+  <rect x="146.60" y="176.80" width="13.40" height="2.00" rx="0" fill="#FFF6DD" stroke="#153449" stroke-width="0.25"/>
+  <ellipse cx="153.00" cy="183.50" rx="1.40" ry="1.61" fill="#FFFAEF" stroke="#153449" stroke-width="0.4"/>
+  <ellipse cx="153.42" cy="183.50" rx="0.56" ry="0.84" fill="#153449"/>
+  <path d="M147.00 176.50 L147.00 179.10" fill="none" stroke="#153449" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M159.00 176.50 L159.00 179.10" fill="none" stroke="#153449" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M147.00 173.50 L159.00 173.50" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M147.00 172.00 L147.00 175.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M159.00 172.00 L159.00 175.00" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="153.00" y="171.90" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">? cm</text>
+  <circle cx="128.00" cy="183.50" r="9.50" fill="#C9C3B6" stroke="#153449" stroke-width="0.45"/>
+  <circle cx="128.00" cy="183.50" r="8.80" fill="#F4F1EA" stroke="#153449" stroke-width="0.35"/>
+  <rect x="131.00" y="181.50" width="18.00" height="4.00" rx="0" fill="#FAC151" stroke="#153449" stroke-width="0.35"/>
+  <circle cx="128" cy="183.5" r=".9" fill="#E0A33A" stroke="#153449" stroke-width=".3"/>
+  <circle cx="131" cy="183.5" r="1.45" fill="white" stroke="#153449" stroke-width=".4"/>
+  <text x="131" y="180" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">A</text>
+  <path d="M147 179v6m12-6v6" stroke="#1C62A4" stroke-width=".45" stroke-dasharray="1 .6"/>
+  <path d="M148 190h10m-8-1.3-2 1.3 2 1.3m6-2.6 2 1.3-2 1.3" stroke="#1C62A4" stroke-width=".6" fill="none"/>
+  <path d="M124.14 195.39 L122.33 194.64 L120.65 193.61 L119.16 192.34 L117.89 190.85 L116.86 189.17 L116.11 187.36 L115.65 185.46 L115.50 183.50 L115.65 181.54 L116.11 179.64 L116.86 177.83 L117.89 176.15" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M116.86 177.83 L116.74 178.03" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M117.89 176.15 L117.76 178.66 L115.71 177.40Z" fill="#1C62A4"/>
+  <g transform="translate(118 202)">
+    <path d="M0 0h10" stroke="#153449" stroke-width=".5"/>
+    <circle r="1" fill="#E0A33A" stroke="#153449" stroke-width=".35"/>
+    <circle cx="5" r="1" fill="#153449"/>
+    <circle cx="10" r="1" fill="#153449"/>
+    <ellipse cx="5" rx="1.8" ry="2.5" fill="white" stroke="#1C62A4" stroke-width=".6"/>
+  </g>
+  <text x="123" y="211" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">A</text>
+  <g transform="translate(136 202)">
+    <path d="M0 0h10" stroke="#153449" stroke-width=".5"/>
+    <circle r="1" fill="#E0A33A" stroke="#153449" stroke-width=".35"/>
+    <circle cx="5" r="1" fill="#153449"/>
+    <circle cx="10" r="1" fill="#153449"/>
+    <ellipse cx="10" rx="1.8" ry="2.5" fill="white" stroke="#1C62A4" stroke-width=".6"/>
+  </g>
+  <text x="141" y="211" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">B</text>
+  <g transform="translate(154 202)">
+    <path d="M0 0h10" stroke="#153449" stroke-width=".5"/>
+    <circle r="1" fill="#E0A33A" stroke="#153449" stroke-width=".35"/>
+    <circle cx="5" r="1" fill="#153449"/>
+    <circle cx="10" r="1" fill="#153449"/>
+    <ellipse cx="5" rx="1.8" ry="2.5" fill="white" stroke="#1C62A4" stroke-width=".6"/>
+  </g>
+  <text x="159" y="211" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">A</text>
+  <path d="M130 202h4m-2-1.6 2 1.6-2 1.6M148 202h4m-2-1.6 2 1.6-2 1.6" stroke="#1C62A4" stroke-width=".7" fill="none"/>
+  <path d="M166.50 181.50 q2 2 0 4" fill="none" stroke="#89C364" stroke-width="1"/>
+  <path d="M165.10 190.50 l2.6 -1.5 v3 Z M165.10 190.50 q-0.8 -2.2 -3 -0.2 q2.2 2 3 0.2" fill="#F4704E" stroke="#153449" stroke-width="0.3"/>
+</svg>

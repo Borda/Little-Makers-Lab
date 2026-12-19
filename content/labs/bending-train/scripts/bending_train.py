@@ -1,23 +1,38 @@
 """Stage a cardboard train on a right-angle track and measure corner clearance.
 
 Purpose: Check how far a coupling must span before the inner corners of the two carriages touch.
+    Also measure the optional carriages cut from toilet rolls and compare them with the boxes at the same gap.
 Scope: Read centimetres from out/geometry.json and place matching rectangular boxes on two perpendicular
     lines. Hold one end a fixed distance from the turn and vary the other end along its axis.
+    The roll carriages are checked for the narrowest and widest roll and hidden from the opening render.
 Usage: Run make model bending-train or make lab bending-train from the repository root.
 Outputs: Add the engine and carriage, paper angle, tape tabs and longest string loop to a shared studio scene.
+    Report the span at which two roll carriages touch, the box span at the same gap and the joined clearance.
 Failure: Raise ValueError if the nominal footprints lose their common crossing region, the couplings do not
     include distinct outcomes, or the longest span and the assembled connection disagree.
+    Raise ValueError if a roll carriage misses the corner, its base sticks out or the roll and box spans
+    are too close to tell apart with a ruler.
 Used by: tools/studio.py during local model checks and illustrated opening builds.
 """
 
-from math import cos, hypot, isclose, pi, sin, sqrt, tau
+from math import cos, floor, hypot, isclose, pi, sin, sqrt, tau
 
 import bpy
+from geometry import mesh_bounds, mesh_object
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
+#: Smallest distance a roll carriage must reach past the rear face of the fixed one, so the rims surely meet.
+MIN_RIM_OVERLAP = 0.75
+#: Smallest difference between the box and roll contact spans that a child can read on a ruler.
+MIN_SPAN_DIFFERENCE = 0.4
+#: Smallest clearance left between the rims when the chosen loop joins two roll carriages.
+MIN_LOOP_CLEARANCE = 0.25
+#: Smallest card width left under a roll on each side of the base strip, so the base never becomes the corner.
+MIN_BASE_INSET = 0.25
 
-def _loop(start, end, radius, finish):
+
+def _loop(start, end, radius, finish) -> bpy.types.Object:
     """Build a closed two-strand string loop stretched between the tape tabs."""
     chord = end - start
     lateral = Vector((-chord.y, chord.x, 0)).normalized() * 0.15
@@ -42,6 +57,179 @@ def _loop(start, end, radius, finish):
     loop = bpy.data.objects.new("Closed coupling loop", curve)
     bpy.context.collection.objects.link(loop)
     curve.materials.append(finish)
+    return loop
+
+
+def _tube(name: str, centre: Vector, axis: int, size: tuple, surface: bpy.types.Material) -> bpy.types.Object:
+    """Model an open toilet-roll segment lying on its side with its axis along x or y.
+
+    Args:
+        name: Blender object name.
+        centre: Middle of the tube axis in centimetres.
+        axis: World axis of the tube, 0 for x and 1 for y.
+        size: Outer radius, wall thickness and length in centimetres.
+        surface: Material for the cardboard.
+
+    Returns:
+        The closed tube mesh with outer, inner and both end faces.
+
+    Examples:
+        >>> tube = _tube("Roll", Vector((0, 0, 2.3)), 0, (2.25, 0.08, 5), card)  # doctest: +SKIP
+    """
+    radius, wall, length = size
+    along = Vector((1, 0, 0)) if axis == 0 else Vector((0, 1, 0))
+    across = Vector((0, 1, 0)) if axis == 0 else Vector((1, 0, 0))
+    sides = 64
+    loops = ((radius, -length / 2), (radius, length / 2), (radius - wall, length / 2), (radius - wall, -length / 2))
+    vertices = [
+        tuple(centre + along * s + across * (r * cos(tau * i / sides)) + Vector((0, 0, r * sin(tau * i / sides))))
+        for r, s in loops
+        for i in range(sides)
+    ]
+    faces: list[tuple[int, int, int, int]] = []
+    for loop in range(len(loops)):
+        start, end = loop * sides, (loop + 1) % len(loops) * sides
+        faces.extend((start + i, start + (i + 1) % sides, end + (i + 1) % sides, end + i) for i in range(sides))
+    return mesh_object(name, vertices, faces, surface)
+
+
+def _roll_carriage(d: dict, centre: tuple, axis: int, radius: float, finishes: tuple) -> list:
+    """Tape one toilet-roll segment on a narrow card base that stops it rolling.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        centre: Plan centre of the carriage on the paper, x and y.
+        axis: World axis of the carriage, 0 for x and 1 for y.
+        radius: Outer roll radius.
+        finishes: Materials for the roll and the card base.
+
+    Returns:
+        The roll first, then its base.
+
+    Examples:
+        >>> roll, base = _roll_carriage(d, (-3.5, 0), 0, 2.25, (card, kraft))  # doctest: +SKIP
+    """
+    roll_card, base_card = finishes
+    base_length, base_width, thickness = d["carriage_base"]
+    paper_top = d["paper"][2]
+    size = (base_length, base_width, thickness) if axis == 0 else (base_width, base_length, thickness)
+    base = box("Roll carriage base", (*centre, paper_top + thickness / 2), size, base_card, 0)
+    middle = Vector((*centre, paper_top + thickness + radius))
+    roll = _tube("Toilet-roll carriage", middle, axis, (radius, d["roll_wall"], d["carriage_length"]), roll_card)
+    return [roll, base]
+
+
+def _check_roll_supply(d: dict, diameter: float) -> tuple[int, float]:
+    """Count the carriages per roll and the overlap of the marking band around it.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        diameter: Outer roll diameter.
+
+    Returns:
+        Carriages cut from one roll and the band overlap after one turn.
+
+    Raises:
+        ValueError: If a roll gives fewer than two carriages, the band misses the cut line or fails to close,
+            or the base sticks out of the roll in plan.
+
+    Examples:
+        >>> _check_roll_supply({"roll_length": 10, "carriage_length": 5, "marking_band": [16, 5],
+        ...     "band_overlap": 0.25, "carriage_base": [5, 3, 0.04]}, 5)[0]
+        2
+    """
+    per_roll = floor(d["roll_length"] / d["carriage_length"] + 1e-9)
+    band_length, band_width = d["marking_band"]
+    overlap = band_length - pi * diameter
+    base_length, base_width, _ = d["carriage_base"]
+    if per_roll < 2:
+        raise ValueError("Each roll must give two carriages for the test")
+    if not isclose(band_width, d["carriage_length"], abs_tol=1e-5) or overlap < d["band_overlap"]:
+        raise ValueError("The marking band must be one carriage wide and overlap itself around the widest roll")
+    if base_length > d["carriage_length"] + 1e-5 or (diameter - base_width) / 2 < MIN_BASE_INSET:
+        raise ValueError("The card base must stay inside the roll outline so the rims remain the corners")
+    return per_roll, overlap
+
+
+def _roll_pair(d: dict, radius: float, finishes: tuple) -> tuple[float, float, list]:
+    """Slide one roll carriage until its rim touches the fixed one, then join them with the chosen loop.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        radius: Outer roll radius.
+        finishes: Materials for the roll, the card base and the string.
+
+    Returns:
+        Span between the bottom rim points at contact, rim clearance with the chosen loop and all parts.
+
+    Raises:
+        ValueError: If the moving roll would pass the fixed one without meeting it or the loop bumps.
+
+    Examples:
+        >>> span, clearance, parts = _roll_pair(d, 2.25, (card, kraft, red))  # doctest: +SKIP
+    """
+    gap, length = d["roll_gap"], d["carriage_length"]
+    fixed = _roll_carriage(d, (-gap - length / 2, 0), 0, radius, finishes[:2])
+    moving = _roll_carriage(d, (0, 20), 1, radius, finishes[:2])
+    bpy.context.view_layer.update()
+    (_, rear), (_, side), _ = mesh_bounds(fixed[0])
+    if rear - mesh_bounds(moving[0])[0][0] < MIN_RIM_OVERLAP:
+        raise ValueError("The moving roll must reach well past the rear rim of the fixed roll")
+    for part in moving:
+        part.location.y += side + length / 2 - 20
+    bpy.context.view_layer.update()
+    if not isclose(mesh_bounds(moving[0])[1][0], side, abs_tol=1e-4):
+        raise ValueError("The moving rim must stop exactly at the side of the fixed roll")
+    contact = hypot(rear, side)
+    reach = sqrt(d["roll_loop"] ** 2 - rear**2)
+    for part in moving:
+        part.location.y += reach - side
+    bpy.context.view_layer.update()
+    clearance = mesh_bounds(moving[0])[1][0] - side
+    if clearance < MIN_LOOP_CLEARANCE:
+        raise ValueError("The chosen loop must keep the roll rims apart on the bend")
+    # The loop is taped inside each rim at its lowest point, so both ends sit at the same height on the track lines.
+    low = d["paper"][2] + d["carriage_base"][2] + d["roll_wall"]
+    string = _loop(Vector((rear, 0, low)), Vector((0, reach, low)), d["string_radius"], finishes[2])
+    return contact, clearance, [*fixed, *moving, string]
+
+
+def _roll_carriages(d: dict, box_edge: float, finishes: tuple) -> None:
+    """Check the roll carriages for the narrowest and widest roll, compare them with the boxes, then hide them.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        box_edge: Measured half-width of the cardboard boxes.
+        finishes: Materials for the roll, the card base and the string.
+
+    Raises:
+        ValueError: If the roll and box contact spans are too close to compare with a ruler.
+
+    Examples:
+        >>> _roll_carriages(d, 3.0, (card, kraft, red))  # doctest: +SKIP
+    """
+    gap, loop = d["roll_gap"], d["roll_loop"]
+    box_contact = hypot(gap, box_edge)
+    box_signed = sqrt(loop**2 - gap**2) - box_edge
+    for diameter in d["roll_diameters"]:
+        per_roll, overlap = _check_roll_supply(d, diameter)
+        contact, clearance, parts = _roll_pair(d, diameter / 2, finishes)
+        if box_contact - contact < MIN_SPAN_DIFFERENCE:
+            raise ValueError("Boxes and roll carriages must touch at clearly different spans")
+        for part in parts:
+            part.hide_render = True
+            part.hide_set(True)
+        print(
+            f"Roll carriages, {diameter:g} cm roll: rims touch at {contact:.2f} cm span, "
+            f"{box_contact - contact:.2f} cm shorter than the boxes; {loop:g} cm loop leaves {clearance:.2f} cm; "
+            f"rim reaches {diameter / 2 - gap:.2f} cm past the rear at {gap:g} cm and "
+            f"{diameter / 2 - d['fixed_end']:.2f} cm at {d['fixed_end']:g} cm; band overlap {overlap:.2f} cm; "
+            f"{per_roll} carriages per roll."
+        )
+    print(
+        f"Boxes at the same {gap:g} cm gap touch at {box_contact:.2f} cm span; "
+        f"the {loop:g} cm loop gives a signed gap of {box_signed:+.2f} cm."
+    )
 
 
 def _dress_train(d, engine, carriage):
@@ -226,5 +414,8 @@ def assemble() -> None:
     _dress_train(d, fixed, moving)
     roof_z = paper_z + height + 0.006
     box("Carriage carton fold", (0, moving.location.y, roof_z), (0.06, length - 0.08, 0.014), tape, 0.006)
+    # The optional roll carriages use the same bend with their own gap, so they stay out of the opening render.
+    roll = material("Grey toilet-roll card", (0.58, 0.50, 0.40), (18, 18, 18), 0.012)
+    _roll_carriages(d, box_edge, (roll, cream, string))
     light((-13, -10, 23), (-2, 4, 0), 4800, 13)
     light((16, 15, 21), (-2, 4, 0), 3400, 19)

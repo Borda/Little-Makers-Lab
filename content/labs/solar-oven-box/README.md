@@ -48,6 +48,33 @@ Positive distances lie towards the lid. Sunlight therefore reaches the whole cho
 
 The checks establish static fit and straight-ray light paths. Temperature, softening time, wind, film sag and a child's completion need a physical trial. No family results are recorded.
 
+## 🍼 Bottle trough
+
+The optional [bottle trough sheet](drawings/craft.svg) adds a curved foil mirror made from half of a clean plastic bottle. The card route stays complete. Its last challenge now points to the trough, and the card footer links to the sheet.
+
+- **Pictures 1–4.** An adult cuts out the strip. The sheet prints a 15 × 3 cm marking strip and the 5 × 5 cm calibration square at full size. The child lays the strip along the straight side of a 1.5 l or 2 l bottle, draws along its long edge and at both ends, turns the bottle half a turn and draws again. An adult cuts off both ends, cuts the tube in half along the long lines and tapes every cut edge. The child lines one half with foil, shiny side up, folds the foil over the rims and tapes it on the outside.
+- **Pictures 5–6.** Follow the two arrows from the chocolate bar to place equal squares. The rounded, shiny edges above the two time boxes show when to record each result. The trough goes in before the film. For an oven that is already built, the adult peels off the film and the child stretches new film afterwards. In the shade, the child tapes the trough to the black paper beside the middle square, its length pointing at the lid. A fresh square goes in the middle and another in the bottom of the trough, both the same distance from the lid. Both squares share the same oven, film, sun and start time, so the curved foil is the main change. The square in the trough lies on foil rather than black paper, so the surface under it changes too. Every 5 minutes, the child looks from the side, steeply down over the end wall nearest the trough, as the card already asks. The child writes the minutes for each square. One run only suggests a difference, so repeat it on another sunny day at the same hour.
+- **Safety.** An adult cuts the strip and bottle, tapes the cut edges and handles the hot oven. Let it cool in the shade before the adult removes the film. Never aim the shiny trough at eyes, faces or anything flammable. The scissors on the sheet carry the adult symbol. Picture 4 warns about glare and picture 6 shows adult supervision in the sun. The build uses tape only. A metal can was not used because cutting it lengthwise leaves a long sharp edge.
+- **Card text.** The four existing sentences in the adult box are unchanged, followed by *Lahev řežte a hrany olepte vy. Žlábkem nemiřte na oči, obličej ani hořlaviny.* To keep the card on one page, the box size no longer says *asi*, and the third supply reads *Fólie a 3 kostičky z jedné tabulky*. The English text matches. The replaced challenge, covering the lid foil with paper, still makes a good extra run.
+
+`make model solar-oven-box` builds the trough beside the middle square for the narrowest and widest bottle. It hides the trough from the render, so the opening image is unchanged. The light check traces straight rays across the trough. With the trough pointing at the sun, each ray falls straight down in the cross-section. It travels towards the lid in proportion to its path, so one trace serves every elevation. For each elevation the model drops rays that the front wall blocks or that would need foil in front of the trough's cut end. It counts rays that end on the top or sides of the square after up to four reflections. Light lost at each reflection is ignored.
+
+| Check                                                        | Bottle 8 cm across | Bottle 11 cm across |
+| ------------------------------------------------------------ | ------------------ | ------------------- |
+| Trough width × length (cm)                                   | 8.00 × 15.00       | 11.00 × 15.00       |
+| Gap to the middle square / to the end wall (cm)              | 3.30 / 3.20        | 1.80 / 1.70         |
+| Trough rim below the film (cm)                               | 6.67               | 5.17                |
+| Bottom of the square above the black paper (cm)              | 0.22               | 0.16                |
+| Width of sunbeam on the square at 45° / 55° / 63° (cm)       | 5.55 / 5.61 / 5.61 | 5.08 / 5.49 / 5.49  |
+| Same width as a multiple of the 2.4 cm a flat square catches | 2.31 / 2.34 / 2.34 | 2.12 / 2.29 / 2.29  |
+
+- The trough runs from 6.20 cm in front of the box centre to 8.80 cm behind it, 0.4 cm short of the back wall. Its square lies 4 cm towards the lid, like the middle square, and is lit directly at every listed elevation.
+- The 15 cm strip and the trough length are checked to match. They must be redrawn together if the length changes.
+- Seen from the side over the end wall, the sight line to the trough square slopes down at about 58° and clears the trough rim. The model checks this for both bottles.
+- Two other mounts were considered before the design was chosen. In a scratch trace, half a bottle lying along the lid sent less light into the box than the strip of flat lid it covers. Half a bottle standing upright on the lid was assessed from its opening alone: that opening is no wider than the lid strip it covers, so it cannot add light. The trough therefore sits inside the oven. It does not add light to the box. It gathers the light that falls on its opening onto one square.
+
+Open limits: the bottle diameters and a straight side of at least 15 cm are assumptions, not measured local bottles. Kitchen foil, wrinkles and ribs on the bottle lose some light at each reflection. The trough covers 8 to 11 × 15 cm of black paper, so the oven air may warm a little less. The model predicts no winner. Whether rounded edges can be seen inside the trough through the film needs a physical trial. So does any glare from the trough and the lid towards the child's eyes, which the straight-ray model does not trace. The blind picture check and a child trial are also pending. Estimated extra cost is a reused bottle, a little more foil and tape and two more squares from the same bar, within the existing budget. No prices have been checked.
+
 ## 🔬 Checked science
 
 - Black is the most effective absorber of radiation, so the black paper takes in more of the light than a pale surface would.[^1]
@@ -57,6 +84,7 @@ The checks establish static fit and straight-ray light paths. Temperature, softe
 
 ## 📝 Changelog
 
+- **v2.0** — Add an optional household-parts build, *Bottle trough*, with numbered pictures, adult marks and a print-size check, and update the supply list, update the adult help, adapt the challenges to the new build.
 - **v1.0** — Introduce *Solar oven box* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 11.2 Heat, Specific Heat, and Heat Transfer, OpenStax Physics. <https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer>. "Black is the most effective absorber and radiator, and white is the least effective." Fetched 2026-12-15.

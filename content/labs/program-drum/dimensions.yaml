@@ -33,3 +33,14 @@ programs:
   - [[B, 2], [A, 3]]
   - [[A, 2], [B, 2]]
 expected: ["A B", "B A", "AB"]
+# Optional egg-box program tray. Design assumptions for a clean 10-egg box, not measurements of local boxes.
+tray_cells: [2, 5]
+cup_widths: [4, 5]
+cup_depth: 3
+cup_taper: 0.7
+cup_gap: 0.5
+ball_gauge: 4
+ball_range: [3.7, 4.3]
+balls: 3
+min_ball_show: 0.5
+tray_offset: 60

@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: rubber-band-car
 generator: car-parts
 views:
@@ -26,12 +26,15 @@ illustrations:
   - drawings/generated/body-parts.svg
   - drawings/generated/body-assembly.svg
   - drawings/cover.svg
+  - drawings/bottle-prepare.svg
+  - drawings/bottle-caps.svg
+  - drawings/bottle-belts.svg
   - drawings/generated/drive.svg
   - drawings/wheel-turns.svg
 troubleshooting:
   - { image: drawings/loose-wheel.svg, step: 8 }
   - { image: drawings/slipping-band.svg, step: 12 }
-  - { image: drawings/roll-back.svg, step: 17 }
+  - { image: drawings/roll-back.svg, step: 20 }
   - { image: drawings/short-run.svg, step: 9 }
 trial_values: [1, 2]
 sheet:

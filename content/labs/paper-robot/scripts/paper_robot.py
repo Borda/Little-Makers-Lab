@@ -1,20 +1,38 @@
 """Stage a paper maze and verify each proposed repair against its printed map.
 
 Purpose: Model a robot token, a fixed map and interchangeable paper command cards.
+    Also measure the optional toilet-roll robot on egg-carton feet and its larger map.
 Scope: Resolve each command as a one-square translation on a grid measured from
     the finished mesh. The blocked square is represented by a drawn cross.
+    The roll robot is checked for the narrowest and widest roll and cups and hidden from the opening render.
 Usage: Run make model paper-robot or make render paper-robot from the project root.
 Outputs: Add the table scene used by the lab and chapter art and report the first
     stopped command, last legal cell and tightest measured clearance on each run.
+    Report the roll robot height, footprint, cup support and its end square on the larger map.
 Failure: Raise ValueError if any route, fit or contact differs from the lab design.
+    Raise ValueError if a foot floats, the roll misses a cup floor or the robot touches a line on the larger map.
 Used by: The shared Blender studio for geometry verification and lab opening images.
 """
 
-from math import cos, isclose, pi, sin
+from itertools import product
+from math import cos, hypot, isclose, pi, sin
 
 import bpy
-from geometry import evaluated_box_bounds
+from geometry import evaluated_box_bounds, mesh_bounds, mesh_object
 from studio import box, dimensions, light, material
+
+#: Map directions of the command arrows. The robot moves one square without turning.
+DIRECTIONS = {"U": (0, 1), "L": (-1, 0), "R": (1, 0), "": (0, 0)}
+#: Each trial second command with the first stopped command, or None, and the last legal square.
+ROUTES = (("R", (2, 0, 1)), ("L", (2, 0, 1)), ("U", (None, 2, 2)))
+#: Square holding the drawn cross, counted from the circle at the lower left.
+CROSS = (1, 1)
+#: Squares along each side of both maps.
+SQUARES = 3
+#: Segments around each round part of the roll robot.
+SIDES = 48
+#: Centre of the hidden larger map, well away from the table scene.
+LARGE_MAP_X = 90.0
 
 
 def _mark(name, origin, points, ink):
@@ -24,6 +42,105 @@ def _mark(name, origin, points, ink):
     figure = bpy.data.objects.new(name, mesh)
     bpy.context.collection.objects.link(figure)
     figure.data.materials.append(ink)
+
+
+def _grid(centre: tuple, cell: float, height: float, line: float, ink) -> list[list[bpy.types.Object]]:
+    """Draw the four column and four row lines of a three-by-three map.
+
+    Args:
+        centre: Middle of the map on the table, x then y.
+        cell: Spacing of the lines.
+        height: Height of the paper top.
+        line: Width of a drawn line.
+        ink: Material for the lines.
+
+    Returns:
+        The column lines and the row lines, each from low to high.
+
+    Examples:
+        >>> columns, rows = _grid((0, 0), 5, 0.035, 0.14, ink)  # doctest: +SKIP
+    """
+    lines: list[list[bpy.types.Object]] = [[], []]
+    for i in range(SQUARES + 1):
+        offset = (i - SQUARES / 2) * cell
+        size = SQUARES * cell
+        lines[0].append(box("Column", (centre[0] + offset, centre[1], height + 0.001), (line, size, 0.002), ink, 0))
+        lines[1].append(box("Row", (centre[0], centre[1] + offset, height + 0.002), (size, line, 0.002), ink, 0))
+    return lines
+
+
+def _walk(second: str) -> tuple[int | None, tuple[int, int], list[tuple[int, int]]]:
+    """Run one command row from the circle and stop before the cross or the edge.
+
+    Args:
+        second: Arrow on the second command card.
+
+    Returns:
+        The stopped command number or None, the last legal square and every square entered.
+
+    Examples:
+        >>> _walk("U")
+        (None, (2, 2), [(0, 0), (0, 1), (0, 2), (1, 2), (2, 2)])
+        >>> _walk("R")
+        (2, (0, 1), [(0, 0), (0, 1)])
+    """
+    x, y = 0, 0
+    visited: list[tuple[int, int]] = []
+    for number, move in enumerate(("", "U", second, "R", "R")):
+        dx, dy = DIRECTIONS[move]
+        square = x + dx, y + dy
+        if square == CROSS or not all(0 <= axis < SQUARES for axis in square):
+            return number, (x, y), visited
+        x, y = square
+        visited.append(square)
+    return None, (x, y), visited
+
+
+def _clearance(footprint: list, edges: list, squares: list, cell: float) -> float:
+    """Return the smallest gap between a footprint and the ink lines of the squares it enters.
+
+    Args:
+        footprint: Horizontal bounds of the robot on the start square, x then y.
+        edges: Bounds of the drawn lines across each axis, from low to high.
+        squares: Squares the robot enters.
+        cell: Spacing of the lines.
+
+    Returns:
+        The tightest gap in centimetres. A negative value means the robot covers a line.
+
+    Examples:
+        >>> _clearance([(-2, 2), (-2, 2)], [[(-2.57, -2.43)] * 2, [(-2.57, -2.43)] * 2], [(0, 0)], 5)  # doctest: +SKIP
+    """
+    gaps = []
+    for square in squares:
+        for axis, index in enumerate(square):
+            near, far = footprint[axis]
+            low, high = edges[axis][index][1], edges[axis][index + 1][0]
+            gaps += [near + index * cell - low, high - far - index * cell]
+    return min(gaps)
+
+
+def _line_edges(lines: list, sheet: list) -> list:
+    """Measure the drawn lines and check that the grid fits on its paper.
+
+    Args:
+        lines: Column lines and row lines from the grid step.
+        sheet: Bounds of the paper along each axis.
+
+    Returns:
+        Bounds of each line across its own axis, from low to high.
+
+    Raises:
+        ValueError: If a line leaves the paper.
+
+    Examples:
+        >>> edges = _line_edges(lines, evaluated_box_bounds(paper))  # doctest: +SKIP
+    """
+    edges = [[evaluated_box_bounds(line)[axis] for line in group] for axis, group in enumerate(lines)]
+    for axis, marks in enumerate(edges):
+        if marks[0][0] < sheet[axis][0] or marks[-1][1] > sheet[axis][1]:
+            raise ValueError("The grid must fit on the paper")
+    return edges
 
 
 def _check_routes(robot, paper, lines, cards, cell):
@@ -40,29 +157,211 @@ def _check_routes(robot, paper, lines, cards, cell):
             if all(a[0] < b[1] and b[0] < a[1] for a, b in zip(card_bounds[:2], other_bounds[:2])):
                 raise ValueError("Command cards overlap")
 
-    edges = [[evaluated_box_bounds(line)[axis] for line in group] for axis, group in enumerate(lines)]
-    for axis, marks in enumerate(edges):
-        if marks[0][0] < sheet[axis][0] or marks[-1][1] > sheet[axis][1]:
-            raise ValueError("The grid must fit on the paper")
-    directions = {"U": (0, 1), "L": (-1, 0), "R": (1, 0), "": (0, 0)}
-    for second, expected in (("R", (2, 0, 1)), ("L", (2, 0, 1)), ("U", (None, 2, 2))):
-        x, y = 0, 0
-        stopped = None
-        clearance = cell
-        for number, move in enumerate(("", "U", second, "R", "R")):
-            dx, dy = directions[move]
-            next_square = x + dx, y + dy
-            if next_square == (1, 1) or not all(0 <= axis < 3 for axis in next_square):
-                stopped = number
-                break
-            x, y = next_square
-            for axis, index in enumerate(next_square):
-                near, far = token[axis]
-                low, high = edges[axis][index][1], edges[axis][index + 1][0]
-                clearance = min(clearance, near + index * cell - low, high - far - index * cell)
+    edges = _line_edges(lines, sheet)
+    for second, expected in ROUTES:
+        stopped, (x, y), visited = _walk(second)
+        clearance = _clearance(token[:2], edges, visited, cell)
         if (stopped, x, y) != expected or clearance <= 0:
             raise ValueError(f"Unexpected result or inadequate clearance with second command {second}")
         print(f"Second command {second}: blocked command {stopped}, end {(x, y)}, clearance {clearance:.3f} cm")
+
+
+def _tube(name: str, centre: tuple, radius: float, wall: float, height: float, surface) -> bpy.types.Object:
+    """Model an open cardboard tube standing on one end.
+
+    Args:
+        name: Blender object name.
+        centre: Centre of the bottom edge in centimetres.
+        radius: Outer radius of the tube.
+        wall: Wall thickness.
+        height: Length of the tube.
+        surface: Material for the cardboard.
+
+    Returns:
+        The closed tube mesh with outer, inner, top and bottom faces.
+
+    Examples:
+        >>> roll = _tube("Toilet roll", (0, 0, 3), 2.25, 0.1, 10, card)  # doctest: +SKIP
+    """
+    x, y, z = centre
+    loops = ((radius, 0), (radius, height), (radius - wall, height), (radius - wall, 0))
+    vertices = [
+        (x + r * cos(2 * pi * i / SIDES), y + r * sin(2 * pi * i / SIDES), z + h)
+        for r, h in loops
+        for i in range(SIDES)
+    ]
+    faces: list[tuple[int, ...]] = []
+    for loop in range(len(loops)):
+        start, end = loop * SIDES, (loop + 1) % len(loops) * SIDES
+        faces.extend((start + i, start + (i + 1) % SIDES, end + (i + 1) % SIDES, end + i) for i in range(SIDES))
+    return mesh_object(name, vertices, faces, surface)
+
+
+def _cup(name: str, centre: tuple, rim: float, depth: float, taper: float, surface) -> bpy.types.Object:
+    """Model one egg-carton cup turned over, its rim on the map and its closed floor on top.
+
+    Args:
+        name: Blender object name.
+        centre: Centre of the rim in centimetres.
+        rim: Width across the rim.
+        depth: Height of the cup.
+        taper: Narrowing of each side from the rim to the floor.
+        surface: Material for the moulded pulp.
+
+    Returns:
+        The cup shell with a closed floor and an open rim.
+
+    Examples:
+        >>> foot = _cup("Egg-carton foot", (-2.25, 0, 0.035), 4.5, 3, 0.7, pulp)  # doctest: +SKIP
+    """
+    x, y, z = centre
+    loops = ((rim / 2, 0), (rim / 2 - taper, depth))
+    vertices = [
+        (x + r * cos(2 * pi * i / SIDES), y + r * sin(2 * pi * i / SIDES), z + h)
+        for r, h in loops
+        for i in range(SIDES)
+    ]
+    vertices.append((x, y, z + depth))
+    faces: list[tuple[int, ...]] = [(i, (i + 1) % SIDES, SIDES + (i + 1) % SIDES, SIDES + i) for i in range(SIDES)]
+    faces.extend((SIDES + i, SIDES + (i + 1) % SIDES, 2 * SIDES) for i in range(SIDES))
+    return mesh_object(name, vertices, faces, surface)
+
+
+def _roll_robot(d: dict, start: tuple, sizes: tuple, finishes: tuple) -> list:
+    """Stand a toilet roll on a joined pair of egg-carton cups turned over.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        start: Centre of the start square on the larger map, x, y and the paper top.
+        sizes: Roll diameter and cup rim width.
+        finishes: Materials for the roll and the cups.
+
+    Returns:
+        The left foot, the right foot and the roll.
+
+    Examples:
+        >>> parts = _roll_robot(d, (78, -12, 0.035), (5, 5), (card, pulp))  # doctest: +SKIP
+    """
+    diameter, rim = sizes
+    card, pulp = finishes
+    x, y, z = start
+    feet = [
+        _cup("Egg-carton foot", (x + side * rim / 2, y, z), rim, d["cup_depth"], d["cup_taper"], pulp)
+        for side in (-1, 1)
+    ]
+    roll = _tube("Toilet-roll body", (x, y, z + d["cup_depth"]), diameter / 2, d["roll_wall"], d["roll_length"], card)
+    return [*feet, roll]
+
+
+def _check_robot(d: dict, parts: list, start: tuple, sizes: tuple) -> tuple[list, float, float]:
+    """Check that the roll stands on both cup floors and the feet rest on the map.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        parts: Left foot, right foot and roll.
+        start: Centre of the start square, x, y and the paper top.
+        sizes: Roll diameter and cup rim width.
+
+    Returns:
+        The footprint bounds along x and y, the height above the map and the smallest overlap of the roll rim with
+        a cup floor.
+
+    Raises:
+        ValueError: If a foot floats, the roll misses a cup floor or the robot misses its height.
+
+    Examples:
+        >>> footprint, height, overlap = _check_robot(d, parts, (78, -12, 0.035), (5, 5))  # doctest: +SKIP
+    """
+    diameter, rim = sizes
+    limits = [mesh_bounds(part) for part in parts]
+    *feet, roll = limits
+    base = start[2]
+    if not all(isclose(foot[2][0], base, abs_tol=1e-5) for foot in feet):
+        raise ValueError("Both egg-carton feet must rest on the map")
+    if not isclose(roll[2][0], base + d["cup_depth"], abs_tol=1e-5):
+        raise ValueError("The roll must stand on the cup floors")
+    axis_x, axis_y = (sum(roll[0]) / 2, sum(roll[1]) / 2)
+    floor = rim / 2 - d["cup_taper"]
+    overlaps = []
+    for foot in feet:
+        distance = hypot(sum(foot[0]) / 2 - axis_x, sum(foot[1]) / 2 - axis_y)
+        # The roll rim rests on a cup floor only where its circle passes over that flat disc.
+        overlaps.append(floor - abs(diameter / 2 - distance))
+    if min(overlaps) <= 0:
+        raise ValueError("The roll rim must rest on the floor of each cup")
+    if not isclose(feet[0][0][1], feet[1][0][0], abs_tol=1e-5):
+        raise ValueError("The two cups must stay joined at their rims")
+    if not isclose(axis_x, feet[0][0][1], abs_tol=1e-5) or not isclose(axis_x, start[0], abs_tol=1e-5):
+        raise ValueError("The roll must stand on the middle of the joined feet")
+    height = max(limit[2][1] for limit in limits) - base
+    if not isclose(height, d["cup_depth"] + d["roll_length"], abs_tol=1e-4):
+        raise ValueError("The roll robot misses its height")
+    footprint = [(min(limit[axis][0] for limit in limits), max(limit[axis][1] for limit in limits)) for axis in (0, 1)]
+    return footprint, height, min(overlaps)
+
+
+def _large_map(d: dict, finishes: tuple) -> tuple:
+    """Lay four A4 sheets two by two and draw the same map with larger squares.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        finishes: Materials for the paper and the ink.
+
+    Returns:
+        The paper, its line bounds and the centre of the start square with the paper top.
+
+    Examples:
+        >>> paper, edges, start = _large_map(d, (white, ink))  # doctest: +SKIP
+    """
+    white, ink = finishes
+    width, length = d["a4"]
+    thick, cell = d["thickness"], d["large_cell"]
+    paper = box("Large map", (LARGE_MAP_X, 0, thick / 2), (2 * width, 2 * length, thick), white, thick / 4)
+    lines = _grid((LARGE_MAP_X, 0), cell, thick, d["line"], ink)
+    edges = _line_edges(lines, evaluated_box_bounds(paper))
+    for part in [paper, *lines[0], *lines[1]]:
+        part.hide_render = True
+        part.hide_set(True)
+    return paper, edges, (LARGE_MAP_X - cell, -cell, thick)
+
+
+def _roll_robots(d: dict, finishes: tuple) -> None:
+    """Run the same rows with the roll robot on the larger map for the narrowest and widest parts.
+
+    The same cards give the same squares as the card robot by construction, so only the fit is checked.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        finishes: Materials for the paper, the ink, the roll and the cups.
+
+    Raises:
+        ValueError: If the robot covers a line on any square it enters.
+
+    Examples:
+        >>> _roll_robots(d, (white, ink, card, pulp))  # doctest: +SKIP
+    """
+    white, ink, card, pulp = finishes
+    cell = d["large_cell"]
+    _, edges, start = _large_map(d, (white, ink))
+    for sizes in product(d["roll_diameters"], d["cup_widths"]):
+        parts = _roll_robot(d, start, sizes, (card, pulp))
+        footprint, height, overlap = _check_robot(d, parts, start, sizes)
+        ends = []
+        clearance = cell
+        for second, _ in ROUTES:
+            _, end, visited = _walk(second)
+            clearance = min(clearance, _clearance(footprint, edges, visited, cell))
+            ends.append(f"{second} {end}")
+        if clearance <= 0:
+            raise ValueError("The roll robot must fit inside every square it enters")
+        for part in parts:
+            part.hide_render = True
+            part.hide_set(True)
+        print(
+            f"Roll robot, {sizes[0]} cm roll on {sizes[1]} cm cups: height {height:.3f} cm, footprint "
+            f"{footprint[0][1] - footprint[0][0]:.2f} × {footprint[1][1] - footprint[1][0]:.2f} cm, "
+            f"{overlap:.2f} cm rim over each cup floor, clearance {clearance:.3f} cm, ends {', '.join(ends)}"
+        )
 
 
 def assemble() -> None:
@@ -76,14 +375,12 @@ def assemble() -> None:
     yellow = material("Amber paper", (0.93, 0.54, 0.09), (17, 17, 17), 0.004)
     ink = material("Midnight ink", (0.014, 0.024, 0.041), (8, 8, 8), 0.002)
     red = material("Russet ink", (0.56, 0.055, 0.029), (8, 8, 8), 0.002)
+    roll = material("Grey toilet-roll card", (0.58, 0.50, 0.40), (18, 18, 18), 0.012)
+    pulp = material("Grey egg-carton pulp", (0.55, 0.53, 0.48), (20, 20, 20), 0.015)
     box("Table", (0, 0, -1), (160, 160, 2), table, 0.1)
     centre = -2 * (card + gap)
     paper = box("Map", (centre, 0, thick / 2), (sheet, sheet, thick), white, thick / 4)
-    lines: list[list[bpy.types.Object]] = [[], []]
-    for i in range(4):
-        offset = (i - 1.5) * cell
-        lines[0].append(box("Column", (centre + offset, 0, thick + 0.001), (line, 3 * cell, 0.002), ink, 0))
-        lines[1].append(box("Row", (centre, offset, thick + 0.002), (3 * cell, line, 0.002), ink, 0))
+    lines = _grid((centre, 0), cell, thick, line, ink)
     for sign in (-1, 1):
         cross = box("Obstacle", (centre, 0, thick + 0.003), (cell * 0.7, line * 3, 0.002), red, 0)
         cross.rotation_euler.z = sign * pi / 4
@@ -117,5 +414,7 @@ def assemble() -> None:
         ]
         _mark("Command arrow", (x, y, thick + 0.003), arrow, ink)
     _check_routes(robot, paper, lines, cards, cell)
+    # The optional roll robot walks its own larger map with the same cards, so it stays out of the opening render.
+    _roll_robots(d, (white, ink, roll, pulp))
     light((-20, 15, 35), (0, 0, 0), 18000, 21)
     light((24, -20, 30), (0, 0, 0), 9000, 28)

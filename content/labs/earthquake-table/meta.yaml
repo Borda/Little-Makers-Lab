@@ -1,4 +1,4 @@
-version: v1.1
+version: v2.0
 model: earthquake-table
 views:
   preview: { position: [31, -42, 34], target: [0, 0, 8], scale: 53, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 9 / 18 cm
 comparison: drawings/stroke.svg
+craft: drawings/craft.svg

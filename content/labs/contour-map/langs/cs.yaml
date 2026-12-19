@@ -17,16 +17,19 @@ steps:
 rows: [Pár čar, Vlevo (cm), Vpravo (cm)]
 variants: [A, B, C]
 reason: Čára spojuje místa stejné výšky. Prudký svah stoupá rychle, proto jsou tam čáry blíž u sebe. Vyšel ti tip?
-help: Karton stříhejte vy. Na rovném stole srovnejte ujíždějící patra.
+help: Karton stříhejte vy. Na rovném stole srovnejte ujíždějící patra. Z plata vystřihněte důlky a nastřihněte rohy. Vatu držte mimo dosah batolat.
 challenges:
   - Ukaž na mapě nejvyšší patro.
   - O kolik je schod vlevo širší?
-  - Posuň patra doprostřed a překresli mapu.
+  - Odhadni, na kterém kopci z plata budou čáry nejblíž.
 how: 🛠️ Slož kopec
 why: 💡 Pochop mapu
 test: 🧪 Porovnej mezery
 improve: 🚀 Změň sklon
 gap: Mezery mezi čarami
+craft_link: Kopce
+craft_title: Kopce z plata
+craft_hint: Dospělý vystřihne z plata 2 důlky a jednomu nastřihne 4 rohy. Rukou ho stlač na 2 cm. Oba přichyť páskou na A4. Mezery vyplň vatou. Tužkou na čtvercích z karty obtáhni oba kopce. Čáry překresli shora fixem na fólii. Vatu drž mimo dosah batolat.
 construction:
   - ["Vystřihni patra", "Na karton narýsuj čtverce 14, 11, 8 a 5 cm. Očísluj je 1 až 4. 🧑 Dospělý je vystřihne."]
   - [

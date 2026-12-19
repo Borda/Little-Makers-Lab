@@ -1,19 +1,249 @@
 """Check how the feet of the small cardboard stool meet its model floor.
 
 Purpose: Measure the seat, cubes and bump and distinguish a three-point contact plane from a rocking square.
+    Also measure the optional taller stool that stands on four whole toilet rolls on the same floor.
 Scope: Dimensions are in centimetres. The analysis treats the middle of each foot as a point and compares
     support heights. The scene uses real cube meshes and rotates them to touch the raised and lower surfaces.
+    The roll stool is checked for the narrowest and widest roll and hidden from the opening render.
     Card compression, tape stretch, hand force and slipping are outside this geometry check.
 Usage: Run make model uneven-stool or make render uneven-stool from the repository root.
 Outputs: Create the assembled four-legged stool on the raised floor in Blender and print contact measurements.
+    Report the roll positions, edge gaps, bump margin, clearances and seat tilt of the roll stool.
 Failure: Raise ValueError when the model would place a block outside its seat or the trials lack distinct contacts.
+    Raise ValueError when a roll leaves its seat or bump, a card square reaches a foot on the floor,
+    or a press mark leaves the three-legged footprint.
 Used by: The shared Blender studio for this lab's preview and illustrated opening.
 """
 
-from math import asin, isclose
+from dataclasses import dataclass
+from math import asin, atan, degrees, hypot, isclose
 
+import bpy
+from geometry import check_length, mesh_bounds, smooth_cylinder
 from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
+
+#: Press marks on the seat, in centimetres from its centre. Both stools use the same two marks.
+PRESS_MARKS = ((-0.7, -0.7), (0.7, 0.7))
+#: Smallest card rim left round a roll on its square, so a slightly misplaced square still lifts the whole foot.
+MIN_SQUARE_RIM = 0.5
+#: Smallest gap between a card square and a roll that must stand on the floor beside it.
+MIN_FOOT_CLEARANCE = 1.0
+#: Smallest gap between two neighbouring rolls on the seat, so tape fits between them.
+MIN_ROLL_GAP = 1.0
+
+
+@dataclass(frozen=True)
+class RollLayout:
+    """Measured plan of the toilet-roll stool for one roll diameter.
+
+    Attributes:
+        diameter: Outer roll diameter in centimetres.
+        offset: Distance from the seat centre to each corner roll centre along both axes.
+        roll_gap: Gap between neighbouring corner rolls.
+        square_rim: Card margin round a roll standing on the bump or the packing square.
+        foot_clearance: Smallest gap between either card square and a roll on the floor.
+        square_gap: Gap between the bump and the packing square on the floor.
+        tilt: Seat tilt in degrees when the four-legged stool rests on the bump.
+    """
+
+    diameter: float
+    offset: float
+    roll_gap: float
+    square_rim: float
+    foot_clearance: float
+    square_gap: float
+    tilt: float
+
+
+def _square_gap(centre: tuple, side: float, foot: tuple, radius: float) -> float:
+    """Return the plan gap between a card square and a round foot.
+
+    Args:
+        centre: Centre of the square in centimetres.
+        side: Side of the square.
+        foot: Centre of the foot.
+        radius: Radius of the foot.
+
+    Returns:
+        Shortest distance from the square's edge to the foot's edge. A negative value means they overlap.
+
+    Examples:
+        >>> _square_gap((0, 0), 6, (6, 0), 2.5)
+        0.5
+    """
+    dx = max(abs(foot[0] - centre[0]) - side / 2, 0)
+    dy = max(abs(foot[1] - centre[1]) - side / 2, 0)
+    return hypot(dx, dy) - radius
+
+
+def _inside_triangle(point: tuple, corners: tuple) -> bool:
+    """Check that a press mark lies strictly inside the triangle of three foot centres.
+
+    Args:
+        point: Press mark in centimetres.
+        corners: Three foot centres.
+
+    Returns:
+        True when the mark is on the same side of all three edges.
+
+    Examples:
+        >>> _inside_triangle((0, 0), ((-3, 3), (3, 3), (0, -3)))
+        True
+    """
+    signs = []
+    for (ax, ay), (bx, by) in zip(corners, corners[1:] + corners[:1], strict=True):
+        signs.append((bx - ax) * (point[1] - ay) - (by - ay) * (point[0] - ax))
+    return all(s > 0 for s in signs) or all(s < 0 for s in signs)
+
+
+def _roll_layout(d: dict, diameter: float) -> RollLayout:
+    """Place the rolls, the bump and the packing square for one roll diameter and check their fit.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        diameter: Outer roll diameter.
+
+    Returns:
+        The measured plan of the roll stool.
+
+    Raises:
+        ValueError: If rolls crowd each other or the seat, a square misses its roll or reaches a foot on the floor,
+            a part leaves the floor, or a press mark leaves the three-legged footprint.
+
+    Examples:
+        >>> keys = {"roll_seat_side": 14, "roll_edge_gap": 1, "roll_square_side": 6, "floor_side": 16}
+        >>> _roll_layout({**keys, "shim_layers": 2, "card_thickness": 0.3, "roll_length": 10}, 5).offset
+        3.5
+    """
+    side, radius = d["roll_square_side"], diameter / 2
+    a = d["roll_seat_side"] / 2 - d["roll_edge_gap"] - radius
+    rise = d["shim_layers"] * d["card_thickness"]
+    rear_left, rear_right, front_right, front_left, front_middle = (-a, a), (a, a), (a, -a), (-a, -a), (0, -a)
+    # The bump lifts the back left roll. The packing square goes under the front left roll in the last challenge.
+    clearances = [_square_gap(rear_left, side, foot, radius) for foot in (rear_right, front_left, front_middle)]
+    clearances += [_square_gap(front_left, side, foot, radius) for foot in (rear_right, front_right)]
+    layout = RollLayout(
+        diameter,
+        a,
+        2 * a - diameter,
+        (side - diameter) / 2,
+        min(clearances),
+        2 * a - side,
+        degrees(atan(rise / (2 * a))),
+    )
+    if layout.roll_gap < MIN_ROLL_GAP or a <= radius:
+        raise ValueError(f"Rolls {diameter:g} cm across crowd each other on the seat")
+    if layout.square_rim < MIN_SQUARE_RIM or layout.foot_clearance < MIN_FOOT_CLEARANCE or layout.square_gap <= 0:
+        raise ValueError(f"Card squares do not fit round rolls {diameter:g} cm across")
+    if a + max(radius, side / 2) > d["floor_side"] / 2 or not 0 < rise < d["roll_length"]:
+        raise ValueError("The roll stool and its squares must stay on the floor card")
+    tripod = (rear_left, rear_right, front_middle)
+    if not all(_inside_triangle(mark, tripod) for mark in PRESS_MARKS):
+        raise ValueError("Both press marks must stay inside the three-legged roll stool")
+    return layout
+
+
+def _check_rocking(d: dict, a: float) -> None:
+    """Confirm that the bump lifts one roll of four, the packing square levels it, and three rolls always touch.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        a: Distance from the seat centre to each corner roll centre along both axes.
+
+    Raises:
+        ValueError: If the four feet already share a plane on the bump, stay off a plane with the packing square,
+            or the three feet are collinear.
+
+    Examples:
+        >>> _check_rocking({"shim_layers": 2, "card_thickness": 0.3}, 3.5)  # doctest: +SKIP
+    """
+    rise = d["shim_layers"] * d["card_thickness"]
+    rear_left, rear_right = Vector((-a, a, rise)), Vector((a, a, 0))
+    front_right, front_middle = Vector((a, -a, 0)), Vector((0, -a, 0))
+
+    def off_plane(front_left: Vector) -> float:
+        """Height of the front left foot above the plane through the other three feet."""
+        normal = (rear_right - rear_left).cross(front_right - rear_left)
+        return (front_left - rear_left).dot(normal) / normal.z
+
+    if isclose(off_plane(Vector((-a, -a, 0))), 0, abs_tol=1e-6):
+        raise ValueError("The bump must lift one of the four rolls")
+    if not isclose(off_plane(Vector((-a, -a, rise))), 0, abs_tol=1e-6):
+        raise ValueError("A packing square as thick as the bump must level all four rolls")
+    if isclose((rear_right - rear_left).cross(front_middle - rear_left).z, 0, abs_tol=1e-6):
+        raise ValueError("The three rolls must not stand in a line")
+
+
+def _build_roll_stool(d: dict, layout: RollLayout, finishes: tuple) -> float:
+    """Stand the four-legged roll stool level on the floor card, measure it and hide it from renders.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        layout: Checked plan for one roll diameter.
+        finishes: Materials for the rolls, the seat and the card squares.
+
+    Returns:
+        Measured height of the seat top above the floor card.
+
+    Raises:
+        ValueError: If a measured edge gap, square rim or stool height differs from the plan.
+
+    Examples:
+        >>> height = _build_roll_stool(d, _roll_layout(d, 5), (roll, board, kraft))  # doctest: +SKIP
+    """
+    roll, board, kraft = finishes
+    card, length, side = d["card_thickness"], d["roll_length"], d["roll_square_side"]
+    a, radius = layout.offset, layout.diameter / 2
+    seat = box("Roll stool seat", (0, 0, card + length + card / 2), (d["roll_seat_side"],) * 2 + (card,), board, 0)
+    (sx0, sx1), (sy0, sy1), (_, seat_top) = mesh_bounds(seat)
+    parts, edge_gaps = [seat], []
+    for x, y in ((-a, a), (a, a), (a, -a), (-a, -a)):
+        leg = smooth_cylinder("Toilet-roll leg", (x, y, card + length / 2), radius, length, roll, sides=48)
+        (rx0, rx1), (ry0, ry1), (bottom, _) = mesh_bounds(leg)
+        check_length("Roll foot on the floor card", bottom, card)
+        edge_gaps.append(min(rx0 - sx0, sx1 - rx1, ry0 - sy0, sy1 - ry1))
+        parts.append(leg)
+    check_length("Roll edge gap", min(edge_gaps), d["roll_edge_gap"])
+    # The bump squares share the back left roll's plan position. Only their rim round the roll is measured here;
+    # the tilted resting pose on the bump is checked in plan by _check_rocking.
+    for layer in range(d["shim_layers"]):
+        square = box("Roll stool bump", (-a, a, card * (1.5 + layer)), (side, side, card), kraft, 0)
+        (bx0, bx1), (by0, by1), _ = mesh_bounds(square)
+        check_length("Bump rim round the roll", min(-a - radius - bx0, bx1 - (-a + radius)), layout.square_rim)
+        check_length("Bump rim round the roll", min(a - radius - by0, by1 - (a + radius)), layout.square_rim)
+        parts.append(square)
+    for part in parts:
+        part.hide_render = True
+        part.hide_set(True)
+    return seat_top - card
+
+
+def _roll_stools(d: dict, board: bpy.types.Material, kraft: bpy.types.Material) -> None:
+    """Check the optional toilet-roll stool for the narrowest and widest roll.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        board: Seat material.
+        kraft: Material for the card squares.
+
+    Raises:
+        ValueError: If any roll diameter fails a fit, rocking or height check.
+
+    Examples:
+        >>> _roll_stools(dimensions(), board, kraft)  # doctest: +SKIP
+    """
+    roll = material("Toilet-roll core", (0.62, 0.45, 0.28), (16, 14, 10), 0.01)
+    for diameter in d["roll_diameters"]:
+        layout = _roll_layout(d, diameter)
+        _check_rocking(d, layout.offset)
+        height = _build_roll_stool(d, layout, (roll, board, kraft))
+        check_length("Roll stool height", height, d["roll_length"] + d["card_thickness"])
+        print(
+            f"Roll {diameter:g} cm: centres ±{layout.offset:g} cm, roll gap {layout.roll_gap:g} cm, "
+            f"square rim {layout.square_rim:g} cm, foot clearance {layout.foot_clearance:.2f} cm, "
+            f"squares {layout.square_gap:g} cm apart, seat height {height:g} cm, tilt on bump {layout.tilt:.1f}°."
+        )
 
 
 def assemble() -> None:
@@ -81,3 +311,4 @@ def assemble() -> None:
     box("Indoor worktable", (0, 0, -1), (80, 80, 2), desk, 0)
     light((-12, -9, 17), (0, 0, 1), 4200, 13)
     light((10, 4, 12), (0, 0, 1), 1250, 11)
+    _roll_stools(d, board, kraft)

@@ -12,6 +12,29 @@ The model checks the folded geometry in centimetres. A and B cover all six faces
 
 Use an indoor flat table. Three paper scraps cost an estimated CZK 0–10. A household ruler, pencil and round-tipped scissors should suffice. Estimates are planning figures, with no purchase recorded. An adult can show the cut and help with scissors. Stop if the paper tears and try with a clean sheet.
 
+## 🧊 Toothpick cube and pyramid
+
+The optional [toothpick sheet](drawings/craft.svg) turns the folded net into a frame the child can count. Clay balls join toothpicks into a skeleton cube and a square pyramid. The card keeps its paper route, supplies, steps and three challenges. The English wording of the second and third challenges is shorter, with the same tasks, so the longer adult box still fits the page. The card footer links to the sheet.
+
+- Picture 1 shows the combined supplies for both frames. Only an adult snips both points off each of the 20 toothpicks (65 mm before trimming). The child rolls 13 clay balls to match the 2 cm circle inside the 5 × 5 cm calibration square.
+- Picture 2 shows how to close folded cube A with seven 3 cm strips of tape, one per open seam. The dashed folds need no tape.
+- Picture 3 shows a 59 mm blunt toothpick at full size. Aim each end towards the centre of a ball and press it in 5 mm. Make three squares on the table.
+- Pictures 4 and 5 use two squares and four uprights for the cube. Join four sloping toothpicks from the third square in one ball above its centre to complete the pyramid.
+- Picture 6 highlights a face, an edge and a corner in blue. Each arrow leads to a row for recording those counts, including the openings as faces on the frames. Check the cube prediction before pulling the toothpicks out to rebuild.
+- The adult box adds one sentence: snip the points, supervise the toothpicks and keep them from toddlers. The sheet's text repeats the snipping at the step where it happens.
+- The third challenge stays because it is the card's only prompt to change one thing and test a new guess. The sheet adds a comparison rather than replacing a challenge's idea.
+
+Model results from `make model cube-nets`. The script builds both frames beside the paper sheets and hides them from renders, so the opening image is unchanged.
+
+- Paper cube A: 6 faces, 8 corners and 12 edges, made of 5 folds and 7 taped seams.
+- Toothpicks 6.5 cm long, snipped 0.3 cm at each end, are pushed 0.5 cm into 2 cm balls. The ball centres then sit 6.9 cm apart.
+- Cube: 8 balls, 12 toothpicks and 6 faces, with 3 sticks in every ball. It measures 8.9 cm outside. The narrowest gap between two sticks inside a ball is 0.507 cm.
+- Square pyramid with equal edges: 5 balls, 8 toothpicks and 5 faces. The top ball holds 4 sticks and each base ball 3. The top ball's centre sits 4.88 cm above the base centres, and the pyramid stands 6.88 cm tall. The narrowest gap is 0.300 cm, between two sticks 60° apart, in every pyramid ball.
+- The counts come from the convex hull of the ball centres. Every outside edge of each hull carries exactly one toothpick.
+- Snipped lengths from 5.5 to 6.5 cm give a cube 8.5 to 9.5 cm wide and a pyramid 6.6 to 7.3 cm tall. The sheet draws no toothpick at full size, so it holds for any length.
+
+This is a geometry check. Clay softness, how far a blunt end grips, how much the clay cube leans and how evenly an adult snips the points still need a physical build and a child trial. The sheet asks the child to count the cube standing on the table. Estimated material cost is CZK 50–100 for a pack of toothpicks, modelling clay and tape. No prices have been checked. A child who has built the toothpick cube in *Triangular braces* can count on that cube instead.
+
 ## 🔬 Checked science
 
 - A flat pattern of six squares can be folded into a cube; such a pattern is a net of the cube.[^1]
@@ -19,6 +42,7 @@ Use an indoor flat table. Three paper scraps cost an estimated CZK 0–10. A hou
 
 ## 📝 Changelog
 
+- **v2.0** — Add an optional household-parts build, *Toothpick cube and pyramid*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - Restore the canonical NRICH reference.
 - **v1.1** — Add checked-science sources and reword the net-copying step with dashed inner lines.

@@ -15,16 +15,19 @@ steps:
 rows: [Provázek, Můj tip, "Rozumím?"]
 variants: [Napnutý, Povolený, Znovu napnutý]
 reason: Vyšel tvůj tip? Hlas rozkmitá dno kelímku. Napnutý provázek přenese chvění na druhé dno, které rozechvěje vzduch u ucha. Povolený provázek ho přenese hůř.
-help: Zkoušejte doma v tichu mimo průchod. Provázek dál od krku, sponky od batolat. Povolí sponka? Skončete.
+help: Zkoušejte doma v tichu mimo průchod. Provázek dál od krku, sponky od batolat. Povolí sponka? Skončete. Hladký okraj plechovek zkontrolujte a olepte. Dna propíchněte hřebíkem.
 challenges:
   - Ukaž, kudy putuje chvění k uchu.
   - Ve které poloze rozumíš častěji? Zkus tři hesla v každé.
-  - Co udělá lehký dotyk provázku? Tipni si a přizvi pomocníka.
+  - Postav telefon z plechovek. Odhadni, který zní hlasitěji.
 how: 🛠️ Sestav telefon
 why: 💡 Pochop přenos zvuku
 test: 🧪 Vyzkoušej hesla
 improve: 🚀 Vylepši spojení
 gap: Délka provázku
+craft_link: Plechovky
+craft_title: Telefon z plechovek
+craft_hint: Krok 1 (obr. 1–4). Dospělý zkontroluje a olepí hladké okraje 2 plechovek. Dna propíchne uprostřed hřebíkem na prkénku a zevnitř olepí. Stříhá i zatlouká dospělý. Stůj stranou. Sponky jako u kelímků. Šeptejte totéž stejně tiše. Označ hlasitější telefon.
 construction:
   - [
       "Připrav obě dna",

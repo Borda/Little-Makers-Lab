@@ -15,7 +15,7 @@ Failure: Reject a lever that leaves its notch, touches the roof, stays up betwee
 Used by: The studio for the program drum card and the chapter preview.
 """
 
-from math import acos, atan2, cos, hypot, pi, radians, sin
+from math import acos, atan2, cos, hypot, pi, radians, sin, sqrt
 
 import bpy
 from geometry import beveled_cylinder, check_length, mesh_bounds
@@ -164,6 +164,96 @@ def _check_balance(d):
     print(f"Estimated {mass:.0f} g, centre of mass {x:.2f} cm across and {y:.2f} cm deep from the box centre")
 
 
+def _ball_rest(d, width, ball):
+    """Return the height of a paper ball's centre above the cup floor and whether the floor, wall or rim holds it."""
+    rim, depth, taper = width / 2, d["cup_depth"], d["cup_taper"]
+    floor, radius = rim - taper, ball / 2
+    slant = hypot(taper, depth)
+    # The ball touches the sloping wall at radius * depth / slant from the axis; beyond the rim it sits on the rim.
+    if radius * depth / slant > rim:
+        return depth + sqrt(radius**2 - rim**2), "rim"
+    wall = (radius * slant - depth * floor) / taper
+    return (wall, "wall") if wall > radius else (radius, "floor")
+
+
+def _tray_order(program):
+    """Read the egg-box rows from 1 to 4 and join the arms whose balls share a row."""
+    rows: dict[int, str] = {}
+    for lever, row in program:
+        rows[row] = rows.get(row, "") + lever
+    return " ".join("".join(sorted(rows[row])) for row in sorted(rows))
+
+
+def _check_tray(d):
+    """Check that the egg-box program reads in the drum's order and that the printed circle sizes the balls."""
+    columns, rows = d["tray_cells"]
+    if columns != len(SIDES):
+        raise ValueError("The egg box needs one column for each arm")
+    for program, expected in zip(d["programs"], d["expected"]):
+        if max(row for _, row in program) >= rows:
+            raise ValueError(f"Program {program} needs the last row of the egg box, which parks spare balls")
+        if _tray_order(program) != expected:
+            raise ValueError(f"The egg box reads {_tray_order(program)} for {program}, the drum lifts {expected}")
+    if d["balls"] - min(len(program) for program in d["programs"]) > columns:
+        raise ValueError("The parking row cannot hold the spare balls")
+    if not min(d["ball_range"]) <= d["ball_gauge"] <= max(d["ball_range"]):
+        raise ValueError(f"The {d['ball_gauge']:g} cm circle must lie inside the ball range {d['ball_range']}")
+    room = d["axle_height"] - max(d["roll_range"]) / 2 - d["wall"]
+    print(
+        f"Egg box reads {', '.join(map(_tray_order, d['programs']))} row by row with {d['ball_gauge']:g} cm balls; "
+        f"a cup on the drum would stand {d['cup_depth']:g} cm out with {room:.2f} cm below the roll"
+    )
+
+
+def _tray(d, width, ball, x0, finishes):
+    """Place one egg box with two balls in one row and a parked ball, and return its parts, ball rise and gap."""
+    pulp, paper = finishes
+    rows = d["tray_cells"][1]
+    pitch, depth = width + d["cup_gap"], d["cup_depth"]
+    rest, _ = _ball_rest(d, width, ball)
+    cups: dict[tuple[str, int], bpy.types.Object] = {}
+    balls: list[bpy.types.Object] = []
+    for row in range(1, rows + 1):
+        for lever, side in SIDES.items():
+            centre = (x0 + side * pitch / 2, ((rows + 1) / 2 - row) * pitch)
+            bpy.ops.mesh.primitive_cone_add(
+                vertices=48,
+                radius1=width / 2 - d["cup_taper"],
+                radius2=width / 2,
+                depth=depth,
+                location=(*centre, depth / 2),
+            )
+            cups[lever, row] = bpy.context.object
+            cups[lever, row].data.materials.append(pulp)
+    # The program with two balls in one row gives the smallest gap between neighbouring balls.
+    pair = next(program for program in d["programs"] if len({row for _, row in program}) < len(program))
+    for lever, row in [*pair, ("A", rows)]:
+        x, y, _ = cups[lever, row].location
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24, radius=ball / 2, location=(x, y, rest))
+        balls.append(bpy.context.object)
+        balls[-1].data.materials.append(paper)
+    parts = [*cups.values(), *balls]
+    lever, row = pair[0]
+    rise = mesh_bounds(balls[0])[2][1] - mesh_bounds(cups[lever, row])[2][1]
+    gap = mesh_bounds(balls[1])[0][0] - mesh_bounds(balls[0])[0][1]
+    return parts, rise, gap
+
+
+def _trays(d, finishes):
+    """Measure the egg box for the narrowest and widest cups and the smallest and largest balls, then hide it."""
+    for i, (width, ball) in enumerate((w, b) for w in d["cup_widths"] for b in d["ball_range"]):
+        parts, rise, gap = _tray(d, width, ball, d["tray_offset"] + 15 * i, finishes)
+        if rise < d["min_ball_show"] or gap < 0:
+            raise ValueError(f"Cups {width:g} cm, ball {ball:g} cm: rises {rise:.2f} cm, {gap:.2f} cm between balls")
+        print(
+            f"Cups {width:g} cm, ball {ball:g} cm: held by the {_ball_rest(d, width, ball)[1]}, "
+            f"{rise:.2f} cm above the rim, {gap:.2f} cm between neighbouring balls"
+        )
+        for part in parts:
+            part.hide_render = True
+            part.hide_set(True)
+
+
 def _frame(d, board):
     """Place the open box with its back, floor, roof and both sides."""
     width, depth, height = d["box"]
@@ -260,6 +350,7 @@ def assemble() -> None:
                 raise ValueError(f"Roll {diameter:g} cm, program {program}: order {found}, expected {expected}")
         print(f"Roll {diameter:g} cm: programs lift {', '.join(d['expected'])}")
     _check_balance(d)
+    _check_tray(d)
 
     board = material("Corrugated carton", (0.53, 0.30, 0.15), (16, 16, 26), 0.045)
     card = material("Grey card", (0.78, 0.80, 0.82), (14, 14, 14), 0.01)
@@ -280,3 +371,5 @@ def assemble() -> None:
     kitchen_table(40, 32, material("Pale blue mat", (0.54, 0.71, 0.75), (8, 8, 8), 0.009))
     light((-30, -45, 45), (0, -3, 7), 26000, 18)
     light((35, -20, 35), (0, -3, 7), 14000, 18)
+    pulp = material("Egg box pulp", (0.70, 0.68, 0.62), (12, 12, 12), 0.02)
+    _trays(d, (pulp, material("Paper ball", (0.96, 0.96, 0.94), (14, 14, 14), 0.01)))

@@ -10,16 +10,33 @@ Usage: Run make model solar-oven-box or make render solar-oven-box from the proj
 Outputs: Print measurements and leave the oven, the control and a garden table in the shared Blender studio.
 Failure: Reject a short lid overlap, paper that does not fit, film too small, reflected light missing the box,
     a shaded chocolate square or a control too close to the box.
+    Reject an optional bottle trough that leaves the floor, touches the middle square, the end wall or the film,
+    or catches too little extra sunlight on its square.
 Used by: The studio for the solar oven card and the chapter preview.
+
+The optional trough is half of a bottle's straight side, lined with foil and laid on the black paper beside the
+middle square, its length pointing at the lid. It is modelled for the narrowest and widest bottle and hidden from the
+render, so the opening image still shows the card build. Its light check is a straight-ray trace across the trough.
 """
 
-from math import atan2, cos, radians, sin, sqrt, tan
+from math import atan2, cos, pi, radians, sin, sqrt, tan
 
 import bpy
 from garden import picnic_table
-from geometry import mesh_bounds
+from geometry import check_length, mesh_bounds, mesh_object
 from mathutils import Vector
 from studio import box, dimensions, material
+
+#: Rays traced across the trough opening for each bottle.
+TRACE_SAMPLES = 2000
+#: Positions along the trough square where the trace checks the front wall and the cut end of the trough.
+TRACE_ROWS = 100
+#: Reflections followed inside the trough before a ray is dropped.
+MAX_BOUNCES = 4
+#: Smallest gap between the trough rim and the cling film.
+TROUGH_FILM_GAP = 1.0
+#: Smallest height of the side sight line above the trough rim, so the rim does not hide the trough square.
+SIGHT_CLEARANCE = 0.5
 
 
 def _close(label, measured, expected, tolerance=0.01):
@@ -150,6 +167,245 @@ def _sun(d):
     return atan2(-direction.z, sqrt(direction.x**2 + direction.y**2))
 
 
+def _half_bottle(name: str, d: dict, diameter: float, floor: float, surface: bpy.types.Material) -> bpy.types.Object:
+    """Lay half of the bottle's straight side open side up on the black paper, its length pointing at the lid.
+
+    Args:
+        name: Blender object name.
+        d: Lab dimensions in centimetres.
+        diameter: Outer bottle diameter.
+        floor: Height of the black paper top.
+        surface: Material for the foil-lined plastic.
+
+    Returns:
+        The open-ended half shell with its outer, inner and cut-edge faces.
+
+    Examples:
+        >>> trough = _half_bottle("Bottle trough", d, 8, 0.33, foil)  # doctest: +SKIP
+    """
+    radius, wall = diameter / 2, d["bottle_wall"]
+    back = d["box"][1] / 2 - d["wall"] - d["trough_back_gap"]
+    front = back - d["trough_length"]
+    axis, sides = floor + radius, 48
+    arc = [pi + pi * i / sides for i in range(sides + 1)]
+    profile = [(d["trough_x"] + radius * cos(a), axis + radius * sin(a)) for a in arc]
+    profile += [(d["trough_x"] + (radius - wall) * cos(a), axis + (radius - wall) * sin(a)) for a in reversed(arc)]
+    count = len(profile)
+    vertices = [(x, y, z) for y in (front, back) for x, z in profile]
+    faces = [(i, (i + 1) % count, count + (i + 1) % count, count + i) for i in range(count)]
+    return mesh_object(name, vertices, faces, surface)
+
+
+def _square_hits(point: tuple, ray: tuple, square: tuple) -> list[float]:
+    """Return the distances at which a ray meets the top or a side of the square in the trough cross-section.
+
+    Args:
+        point: Start of the ray, across and up from the trough axis.
+        ray: Unit direction of the ray.
+        square: Half width, bottom and top of the square.
+
+    Returns:
+        Positive distances to the square's top and side faces.
+
+    Examples:
+        >>> _square_hits((0.0, 0.0), (0.0, -1.0), (1.2, -3.8, -3.1))
+        [3.1]
+    """
+    half, bottom, top = square
+    hits = []
+    for side in (-half, half):
+        if abs(ray[0]) > 1e-12:
+            t = (side - point[0]) / ray[0]
+            if t > 1e-6 and bottom <= point[1] + t * ray[1] <= top:
+                hits.append(t)
+    if abs(ray[1]) > 1e-12:
+        t = (top - point[1]) / ray[1]
+        if t > 1e-6 and -half <= point[0] + t * ray[0] <= half:
+            hits.append(t)
+    return hits
+
+
+def _mirror_hit(point: tuple, ray: tuple, radius: float) -> float | None:
+    """Return the distance to the foil below the rim along a ray, or None if the ray leaves the trough.
+
+    Args:
+        point: Start of the ray, across and up from the trough axis.
+        ray: Unit direction of the ray.
+        radius: Inner radius of the foil.
+
+    Returns:
+        Distance to the next foil hit below the rim.
+
+    Examples:
+        >>> _mirror_hit((0.0, 0.0), (0.0, -1.0), 4.0)
+        4.0
+    """
+    b = point[0] * ray[0] + point[1] * ray[1]
+    disc = b * b - (point[0] ** 2 + point[1] ** 2 - radius**2)
+    if disc < 0:
+        return None
+    hits = [t for t in (-b - sqrt(disc), -b + sqrt(disc)) if t > 1e-6 and point[1] + t * ray[1] <= 1e-9]
+    return min(hits) if hits else None
+
+
+def _trace_trough(radius: float, square: tuple) -> list[tuple[float, float, float]]:
+    """Trace sunlight down the trough cross-section and keep the rays that end on the square.
+
+    With the trough pointing at the sun, each ray falls straight down in the cross-section and moves towards the lid
+    in proportion to its path, so one cross-section trace serves every sun elevation.
+
+    Args:
+        radius: Inner radius of the foil.
+        square: Half width, bottom and top of the square, measured from the trough axis.
+
+    Returns:
+        For each ray that reaches the square: its offset across the opening, the path from the rim to its first foil
+        hit (zero for direct light) and its whole path from the rim to the square.
+
+    Examples:
+        >>> len(_trace_trough(4.0, (1.2, -3.82, -3.12))) > 0  # doctest: +SKIP
+        True
+    """
+    landed = []
+    for i in range(TRACE_SAMPLES):
+        offset = -radius + (i + 0.5) * 2 * radius / TRACE_SAMPLES
+        point, ray, path, first = (offset, 0.0), (0.0, -1.0), 0.0, 0.0
+        for _ in range(MAX_BOUNCES + 1):
+            to_square = min(_square_hits(point, ray, square), default=None)
+            to_foil = _mirror_hit(point, ray, radius)
+            if to_square is not None and (to_foil is None or to_square < to_foil):
+                landed.append((offset, first, path + to_square))
+                break
+            if to_foil is None:
+                break
+            point = (point[0] + to_foil * ray[0], point[1] + to_foil * ray[1])
+            normal = (-point[0] / radius, -point[1] / radius)
+            dot = 2 * (ray[0] * normal[0] + ray[1] * normal[1])
+            ray = (ray[0] - dot * normal[0], ray[1] - dot * normal[1])
+            path += to_foil
+            first = first or path
+    return landed
+
+
+def _trough_gain(d: dict, rays: list, radius: float, elevation: float, ends: tuple) -> float:
+    """Return the width of sunlight landing on the trough square, averaged along the square.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        rays: Rays that reach the square, from the cross-section trace.
+        radius: Inner radius of the foil.
+        elevation: Sun elevation in degrees.
+        ends: Height of the trough rim above the table and the position of the trough's front end.
+
+    Returns:
+        Width in centimetres of the sunbeam that reaches the square.
+
+    Examples:
+        >>> round(_trough_gain(d, rays, 3.97, 55, (4.33, -6.1)), 2)  # doctest: +SKIP
+        5.5
+    """
+    rim, front_end = ends
+    slope = tan(radians(elevation))
+    inner_front = -(d["box"][1] / 2 - d["wall"])
+    rim_to_film = d["box"][2] - rim
+    near = d["chocolate_y"] - d["chocolate"][1] / 2
+    step = 2 * radius / TRACE_SAMPLES
+    lit = 0.0
+    for row in range(TRACE_ROWS):
+        y = near + (row + 0.5) * d["chocolate"][1] / TRACE_ROWS
+        for _, first, whole in rays:
+            entry = y - (whole + rim_to_film) / slope
+            foil = y - (whole - first) / slope
+            if entry >= inner_front and (first == 0 or foil >= front_end):
+                lit += step
+    return lit / TRACE_ROWS
+
+
+def _bottle_trough(d: dict, floor: float, middle: list, finishes: tuple) -> None:
+    """Check the optional bottle trough for the narrowest and widest bottle, then hide it from the render.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        floor: Height of the black paper top.
+        middle: Bounds of the middle square on the black paper.
+        finishes: Materials for the foil-lined trough and the chocolate.
+
+    Raises:
+        ValueError: If the trough leaves the floor, comes too close to the middle square, the end wall or the film,
+            or its square catches too little sunlight.
+
+    Examples:
+        >>> _bottle_trough(d, 0.33, chocolate, (foil, brown))  # doctest: +SKIP
+    """
+    foil, brown = finishes
+    length, depth, height = d["box"]
+    inside_x, inside_y = length / 2 - d["wall"], depth / 2 - d["wall"]
+    check_length("Marking strip", d["marking_strip"][0], d["trough_length"])
+    for diameter in d["bottle_diameters"]:
+        trough = _half_bottle("Bottle trough", d, diameter, floor, foil)
+        (x0, x1), (y0, y1), (z0, z1) = mesh_bounds(trough)
+        _close("Trough on the black paper", z0, floor, 1e-4)
+        gap, end = x0 - middle[0][1], inside_x - x1
+        if min(gap, end) < d["trough_gap_min"] or y0 < -inside_y or y1 > inside_y:
+            raise ValueError("Keep the trough on the floor, clear of the middle square and the end wall")
+        if height - z1 < TROUGH_FILM_GAP:
+            raise ValueError("Keep the trough rim below the film")
+        inner = diameter / 2 - d["bottle_wall"]
+        sx, sy, sz = d["chocolate"]
+        # The flat square rests on its two lower edges, where the foil is as wide as the square.
+        rest = sqrt(inner**2 - (sx / 2) ** 2)
+        piece = box(
+            "Trough chocolate", (d["trough_x"], d["chocolate_y"], z1 - rest + sz / 2), (sx, sy, sz), brown, 0.08
+        )
+        square = mesh_bounds(piece)
+        if square[2][1] >= z1 or square[1][0] < y0:
+            raise ValueError("The trough square must lie inside the trough, below its rim")
+        angle, over_rim = _side_view(d, square, (x1, z1))
+        rays = _trace_trough(inner, (sx / 2, -rest, -rest + sz))
+        gains = [_trough_gain(d, rays, inner, e, (z1, y0)) for e in d["sun_elevations"]]
+        for part in (trough, piece):
+            part.hide_render = True
+            part.hide_set(True)
+        print(
+            f"Bottle trough {diameter} cm: {x1 - x0:.2f} cm wide, {y1 - y0:.2f} cm long from {y0:.2f} to {y1:.2f} cm, "
+            f"rim {height - z1:.2f} cm below the film, {gap:.2f} cm from the middle square, {end:.2f} cm from the "
+            f"end wall; the square rests {z1 - rest - floor:.2f} cm above the paper on the foil and is seen from the "
+            f"side {angle:.1f}° below horizontal over the end wall, {over_rim:.2f} cm above the trough rim"
+        )
+        for elevation, width in zip(d["sun_elevations"], gains, strict=True):
+            ratio = width / d["chocolate"][0]
+            if ratio < d["trough_gain_min"]:
+                raise ValueError(f"At {elevation}° the trough square catches only {ratio:.2f} times the direct light")
+            print(f"  Sun {elevation}°: {width:.2f} cm of sunbeam lands on the trough square, {ratio:.2f} times 2.4 cm")
+
+
+def _side_view(d: dict, square: list, rim: tuple) -> tuple[float, float]:
+    """Check that the child can see the trough square from the side, looking down over the nearest end wall.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        square: Bounds of the trough square.
+        rim: Outer edge of the trough nearest that end wall, across and up.
+
+    Returns:
+        The sight line's angle below horizontal in degrees and its height above the trough rim in centimetres.
+
+    Raises:
+        ValueError: If the trough rim hides the square from the side.
+
+    Examples:
+        >>> _side_view(d, square, (12.5, 4.33))  # doctest: +SKIP
+        (58.4, 1.5)
+    """
+    length, _, height = d["box"]
+    wall_x = length / 2 - d["wall"]
+    near_x, top = square[0][1], square[2][1]
+    over_rim = top + (height - top) / (wall_x - near_x) * (rim[0] - near_x) - rim[1]
+    if over_rim < SIGHT_CLEARANCE:
+        raise ValueError("Seen from the side over the end wall, the trough rim hides its square")
+    return atan2(height - top, wall_x - near_x) * 180 / pi, over_rim
+
+
 def assemble() -> None:
     """Check the oven and the control at the start of a run, then set them on a sunny garden table."""
     d = dimensions()
@@ -174,6 +430,8 @@ def assemble() -> None:
     shares = _reflection(d, rise)
     front_edge, shadows = _sunlit(d, half_y, floor, chocolate)
     gap, control = _control(d, brown, black)
+    # The optional trough lies beside the middle square in the same oven, so it stays out of the opening render.
+    _bottle_trough(d, floor, chocolate, (foil, brown))
     picnic_table(0, d["table_rear"])
     scene_elevation = _sun(d)
     print(f"Lid rises {rise:g} cm above the rim, overlapping the back wall by {d['lid_overlap']:g} cm")

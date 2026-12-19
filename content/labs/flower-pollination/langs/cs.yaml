@@ -5,6 +5,7 @@ materials:
   - item: 🎨 Žlutá omyvatelná barva
 tools:
   - item: 🖌️ 1 malý štětec
+    alternative: vatová tyčinka
   - item: ✏️ 1 pastelka
 steps:
   - Na stole nakresli na každý proužek čtyři stejné květy s bílými středy. Tipni si počet stop.
@@ -14,16 +15,19 @@ steps:
 rows: [Proužek, Můj tip, Stopy]
 variants: [První, Druhý, Třetí]
 reason: Štětec nese barvu z květu na květ, jako včela nese pyl. Barvy zbývá na každém dalším květu méně. Květ s pylem pak může vytvořit semena a plody.
-help: Připravte omyvatelnou barvu pro děti v lahvičce. Pomozte s jednou malou kapkou na pokus.
+help: Připravte omyvatelnou barvu pro děti v lahvičce. Pomozte s jednou malou kapkou na pokus. Vystřihněte kalíšky a propíchněte krabici. Vatové tyčinky jsou malé díly, ne pro batolata.
 challenges:
   - Najdi střed, který má žlutou stopu.
   - Zanechal štětec pokaždé stejný počet stop?
-  - Tipni si počet po dvou ťuknutích do každého středu. Ověř ho.
+  - Tipni si, kolik květů z plata označí vatová tyčinka. Ověř to.
 how: 🛠️ Nakresli řadu květů
 why: 💡 Pochop přenos pylu
 test: 🧪 Spočítej označené květy
 improve: 🚀 Vylepši model
 gap: Na začátku naber barvu jen
+craft_link: Květy
+craft_title: Květy z plata od vajec
+craft_hint: Místo kroku 1. Dospělý vystřihne 4 kalíšky, 12 koleček a propíchne krabici. Nastřihne lístky. Přitlač pásku k brčku. Zasuň ho ke stolu. Vlož 4 nová kolečka. Dospělý kápne na první. Namoč 1×. Lehce ťukej. Pokaždé čistý konec. Tyčinky nedávej batolatům.
 construction:
   - [
       "Rozlož proužky",

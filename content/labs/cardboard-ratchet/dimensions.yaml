@@ -8,3 +8,17 @@ wheel_thickness: 0.15
 strip: [5, 0.8, 0.1]
 brad_diameter: 0.25
 hole_diameter: 0.32
+pin_head_diameter: 0.82
+pin_leg_length: 2
+# Optional cap ratchet. Two matching bottle caps turn on split pins, open side down, on the same base.
+# Toothpick halves taped on the wheel cap are the teeth. Each runs along a tangent to a small circle
+# round the pin, so all teeth lean the same way. A shortened toothpick taped on the second cap is the
+# pawl. A third split pin stands legs up as a stop, and an elastic holds the pawl against it.
+cap_diameter: 3
+cap_height: 1.1
+toothpick: [6.5, 0.2]
+tooth_circle: 0.9
+pawl_length: 5
+pawl_radius: 2.9
+pawl_cap_centre: [3.6, -2.7]
+stop_centre: [1.85, -1.875]

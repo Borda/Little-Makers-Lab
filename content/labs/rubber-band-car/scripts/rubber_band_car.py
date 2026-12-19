@@ -291,6 +291,235 @@ def _paper_body():
     print(f"Paper body: {y - 8:g} mm wrap, {width / 2 - half - foot:g} cm outer margin per side")
 
 
+MIN_GAP = 0.3  # Visible clearance a child can check by eye, in centimetres.
+MIN_COIL = 1.0  # Room above the rear axle for the band to wind two turns.
+MIN_WHEEL_GAP = 1.0  # Side clearance between a wheel and the round body.
+
+
+def _lathe(name: str, profile: list, z: float, m, segments: int = 64):
+    """Revolve a rear-to-front list of (x, radius) points about a lengthwise axis at height z.
+
+    Args:
+        name: Object name.
+        profile: Points along the body in centimetres, starting at the rear edge of the deck.
+        z: Height of the body axis.
+        m: Material.
+        segments: Vertices per ring. Keep it even so the widest points lie on the y and z axes.
+
+    Returns:
+        The closed body mesh.
+
+    Examples:
+        >>> _lathe("Can", [(0, 3.65), (11, 3.65)], 5.1, teal)  # doctest: +SKIP
+    """
+    turn = [(math.cos(2 * pi * k / segments), math.sin(2 * pi * k / segments)) for k in range(segments)]
+    verts = [(x, r * c, z + r * s) for x, r in profile for c, s in turn]
+    faces: list[tuple[int, ...]] = [
+        (
+            i * segments + k,
+            i * segments + (k + 1) % segments,
+            (i + 1) * segments + (k + 1) % segments,
+            (i + 1) * segments + k,
+        )
+        for i in range(len(profile) - 1)
+        for k in range(segments)
+    ]
+    faces += [tuple(range(segments))[::-1], tuple(range((len(profile) - 1) * segments, len(profile) * segments))]
+    mesh = b.data.meshes.new(name)
+    mesh.from_pydata(verts, [], faces)
+    o = b.data.objects.new(name, mesh)
+    b.context.collection.objects.link(o)
+    return finish(o, name, m)
+
+
+def _measured(graph, prefix: str) -> list:
+    """Return the world vertices of every evaluated part whose name starts with the prefix."""
+    points = []
+    for obj in scene.objects:
+        if obj.name.partition(".")[0] == prefix:
+            part = obj.evaluated_get(graph)
+            mesh = part.to_mesh()
+            points += [part.matrix_world @ v.co for v in mesh.vertices]
+            part.to_mesh_clear()
+    if not points:
+        raise ValueError(f"Missing {prefix} geometry for the bottle body checks")
+    return points
+
+
+def _spans(graph, prefix: str) -> list:
+    """Return the rear-to-front extent of each evaluated part whose name starts with the prefix."""
+    spans = []
+    for obj in scene.objects:
+        if obj.name.partition(".")[0] == prefix:
+            part = obj.evaluated_get(graph)
+            xs = [(part.matrix_world @ v.co).x for v in part.data.vertices]
+            spans.append((min(xs), max(xs)))
+    return spans
+
+
+def _band_side() -> float:
+    """Return how far the band reaches sideways from the centre line under the deck, including its thickness."""
+    band = scene.objects["Elastic loop"]
+    return (
+        max(abs((band.matrix_world @ Vector(p.co[:3])).y) for p in band.data.splines[0].points) + band.data.bevel_depth
+    )
+
+
+def _strap_length(radius: float, centre: float) -> float:
+    """Measure one open tape strap over the round body, round both deck edges and tucked under the deck.
+
+    Args:
+        radius: Body radius in centimetres.
+        centre: Height of the body axis.
+
+    Returns:
+        The strap length from one tucked end to the other.
+
+    Examples:
+        >>> round(_strap_length(3.25, 4.68), 1)  # doctest: +SKIP
+        23.1
+    """
+    corner = (width / 2, straw_radius + board - centre)
+    reach = math.hypot(*corner)
+    if reach <= radius:
+        raise ValueError("The deck corners must stay outside the round body for the strap to grip both")
+    touch = math.atan2(corner[1], corner[0]) + math.acos(radius / reach)
+    arc = radius * (pi - 2 * touch)
+    return arc + 2 * math.sqrt(reach**2 - radius**2) + 2 * board + 2 * d["strap_tuck"]
+
+
+def _cradle(graph) -> float:
+    """Check the two upturned caps against the notch, the stop pin and the deck.
+
+    Returns:
+        The smallest plan gap between a cap and the taped stop pin.
+
+    Raises:
+        ValueError: If a cap covers the notch or the pin, leaves the deck or overlaps the other cap.
+    """
+    r = d["cap_diameter"] / 2
+    rear, front = d["cap_rear"], d["cap_front"]
+    if front - rear < 2 * r:
+        raise ValueError("The two caps must not overlap")
+    if rear - r - notch_depth < MIN_GAP or front + r > length or r >= width / 2:
+        raise ValueError("Both caps must sit on the deck in front of the notch")
+    blockers = [p for name in ("Stop pin", "Retainer") for p in _measured(graph, name)]
+    pin_gap = min(math.hypot(p.x - x, p.y) - r for p in blockers for x in (rear, front))
+    if pin_gap < MIN_GAP:
+        raise ValueError(f"The caps must stay {MIN_GAP} cm clear of the taped stop pin")
+    return pin_gap
+
+
+def _check_round_body(graph, label: str, radius: float, wall: float) -> tuple[float, float]:
+    """Seat a bottle or can of the given radius in the caps and check the drive, wheels and straps.
+
+    Args:
+        graph: Evaluated dependency graph.
+        label: Body name for messages.
+        radius: Body radius in centimetres.
+        wall: End of the straight wall, measured from the rear edge.
+
+    Returns:
+        The height of the body axis and the strap length to cut.
+
+    Raises:
+        ValueError: If the body misses a cap or touches the pin, the band, a wheel or a straw tape.
+    """
+    r = d["cap_diameter"] / 2
+    rear, front = d["cap_rear"], d["cap_front"]
+    dip = radius - math.sqrt(radius**2 - r**2)
+    if dip > d["cap_height"] - d["cap_wall"] - MIN_GAP or rear - r < 0.5 or front + r > wall:
+        raise ValueError(f"The {label} must rest on both cap rims along its straight wall")
+    deck = straw_radius + board
+    bottom = deck + d["cap_height"] - dip
+    centre = bottom + radius
+    pin_top = max(p.z for name in ("Stop pin", "Retainer") for p in _measured(graph, name))
+    coil = bottom - axle_radius
+    if bottom - pin_top < MIN_GAP or coil < MIN_COIL:
+        raise ValueError(f"The {label} must stay clear of the pin and leave room for the band to wind")
+    half = math.sqrt(max(radius**2 - (centre - wheel_radius) ** 2, 0))
+    side = axle_length / 2 - 2 * board - half
+    if side < MIN_WHEEL_GAP:
+        raise ValueError(f"The {label} must stay {MIN_WHEEL_GAP} cm clear of the wheels")
+    strap = d["strap_width"] / 2
+    if width / 2 - d["strap_tuck"] - _band_side() < MIN_GAP:
+        raise ValueError(f"The {label} strap ends must stay clear of the band under the deck")
+    blocked = [(x - wheel_radius, x + wheel_radius) for x in (inset, length - inset)] + _spans(graph, "Tape")
+    for x in (d["cap_rear"], d["cap_front"]):
+        if any(a <= x + strap and x - strap <= c for a, c in blocked):
+            raise ValueError(f"The {label} strap at {x} cm must pass between the wheels and the straw tape")
+    print(
+        f"{label.capitalize()} body: {dip:.3f} cm in each cap, axis {centre - deck:.3f} cm above the deck, "
+        f"{bottom - pin_top:.3f} cm over the pin, {coil:.3f} cm above the rear axle, {side:.3f} cm to each wheel"
+    )
+    return centre, _strap_length(radius, centre)
+
+
+def _bottle_body() -> None:
+    """Seat the optional bottle body, or the can, in two upturned caps and hide it from the cover render.
+
+    The bottle replaces the paper body on the finished chassis. The pin, notch, straws and band stay as built.
+
+    Raises:
+        ValueError: If a measured part differs from its dimensions or any clearance check fails.
+
+    Examples:
+        >>> _bottle_body()  # doctest: +SKIP
+        Bottle body: 0.367 cm in each cap, ...
+    """
+    graph = b.context.evaluated_depsgraph_get()
+    pin_gap = _cradle(graph)
+    r, deck = d["cap_diameter"] / 2, straw_radius + board
+    plastic = material("Bottle", (0.82, 0.9, 0.93), (1, 1, 1), 0, 0.12)
+    parts = []
+    for x in (d["cap_rear"], d["cap_front"]):
+        cap = cyl("Cap", (x, 0, deck + d["cap_height"] / 2), r, d["cap_height"], teal, "z", 0)
+        hollow_height = d["cap_height"] - d["cap_wall"] + 0.1
+        minus(
+            cap,
+            cyl(
+                "cup", (x, 0, deck + d["cap_wall"] + hollow_height / 2), r - d["cap_wall"], hollow_height, teal, "z", 0
+            ),
+        )
+        parts.append(cap)
+    bottle_r, neck = d["bottle_diameter"] / 2, d["bottle_neck"] / 2
+    wall, end = d["bottle_shoulder"], d["bottle_length"]
+    centre, bottle_strap = _check_round_body(graph, "bottle", bottle_r, wall)
+    shoulder = [(wall + (end - 2.5 - wall) * t / 8, neck + (bottle_r - neck) * math.cos(t * pi / 16)) for t in range(9)]
+    profile = [(0, bottle_r - 0.5), (0.5, bottle_r), *shoulder, (end, neck)]
+    parts.append(_lathe("Bottle body", profile, centre, plastic))
+    can_r = d["can_diameter"] / 2
+    can_centre, can_strap = _check_round_body(graph, "can", can_r, d["can_length"])
+    parts.append(_lathe("Can body", [(0, can_r), (d["can_length"], can_r)], can_centre, plastic))
+    b.context.view_layer.update()
+    graph = b.context.evaluated_depsgraph_get()
+
+    def extent(points, axis):
+        values = [p[axis] for p in points]
+        return max(values) - min(values)
+
+    for name, size, across in (
+        ("Bottle body", end, 2 * bottle_r),
+        ("Can body", d["can_length"], 2 * can_r),
+        ("Cap", d["cap_front"] - d["cap_rear"] + 2 * r, 2 * r),
+    ):
+        points = _measured(graph, name)
+        for label, actual, expected in (("length", extent(points, 0), size), ("width", extent(points, 1), across)):
+            if not math.isclose(actual, expected, abs_tol=0.001):
+                raise ValueError(f"{name} {label}: measured {actual:g} cm, expected {expected:g} cm")
+    caps = _measured(graph, "Cap")
+    if not math.isclose(min(p.z for p in caps), deck, abs_tol=0.001):
+        raise ValueError("Both caps must stand on the deck")
+    for part in parts:
+        part.hide_render = True
+        part.hide_set(True)
+    print(
+        f"Bottle body: {end - length:g} cm overhang at the front, caps {pin_gap:.3f} cm from the taped pin, "
+        f"straps {bottle_strap:.1f} cm for the bottle and {can_strap:.1f} cm for the can, "
+        f"tucked ends {width / 2 - d['strap_tuck'] - _band_side():.3f} cm from the band"
+    )
+
+
 def assemble(stage=5, inv=1):
     """Build the complete car or one intermediate assembly for a study."""
     for o in list(b.context.scene.objects):
@@ -312,6 +541,7 @@ def assemble(stage=5, inv=1):
         _check_fit()
         if inv > 0:
             _paper_body()
+            _bottle_body()
     ground = -wheel_radius if inv > 0 else 2.6 if stage >= 3 else 1.25
     if stage == 5 and inv > 0:
         floorboards(ground, cool=True)

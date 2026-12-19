@@ -17,3 +17,21 @@ band_flat: 10
 body_profile: [[0, 0], [0, 1.5], [2.4, 1.5], [4.4, 3.6], [9.4, 3.6], [11.4, 1.5], [15, 1.5], [15, 0]]
 body_width: 6
 body_foot: 0.4
+# Optional bottle body. Design assumptions for a 0.5 l bottle lying on two upturned bottle caps.
+# Rear to front: straight wall up to the shoulder, then a taper to the neck and the screwed closure.
+bottle_diameter: 6.5
+bottle_length: 20
+bottle_shoulder: 13
+bottle_neck: 2.8
+# Second choice: a food can with one end opened smooth and its rim taped.
+can_diameter: 7.3
+can_length: 11
+cap_diameter: 3
+cap_height: 1.2
+cap_wall: 0.1
+# Cap centres on the deck centre line, measured from the rear edge.
+cap_rear: 6
+cap_front: 9
+# Open tape strap over the body above each cap, its ends tucked under the long deck edges, clear of the band.
+strap_width: 1.9
+strap_tuck: 2

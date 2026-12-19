@@ -14,6 +14,7 @@ from math import cos, isclose, sin, tau
 
 import bmesh
 import bpy
+from geometry import check_length, mesh_bounds
 from studio import box, dimensions, light, material
 
 
@@ -45,7 +46,7 @@ def _check_fit(glass, liquid, volume):
     rim = max(vertex.co.z for vertex in glass.data.vertices)
     capacity = floor.area * (rim - floor.center.z)
     if capacity < 200:
-        raise ValueError(f"Glass capacity must be at least 200 mL, measured {capacity:.2f} mL")
+        raise ValueError(f"Vessel capacity must be at least 200 mL, measured {capacity:.2f} mL")
     if liquid is None:
         print(f"Tap trial: 0 mL, {rim - floor.center.z:.2f} cm to rim")
         return
@@ -61,6 +62,51 @@ def _check_fit(glass, liquid, volume):
     if not isclose(lower, floor.center.z, abs_tol=0.00001) or upper >= rim or radial > wall + 0.00001:
         raise ValueError("The water must sit against the floor inside the open glass")
     print(f"Tap trial: {measured:.0f} mL, water depth {upper - lower:.2f} cm, {rim - upper:.2f} cm to rim")
+
+
+def _tin_row(d, water) -> None:
+    """Measure the four taped tins and their fills without changing the glass illustration."""
+    radius, base, height = d["tin_radius"], d["tin_base"], d["tin_height"]
+    outer = radius + d["tin_wall"]
+    tape, edge = d["tape_thickness"], height - d["tape_drop"]
+    volumes = d["tin_water_ml"]
+    if len(volumes) != 4 or volumes[:2] + volumes[3:] != d["water_ml"] or not volumes[1] < volumes[2] < volumes[3]:
+        raise ValueError("Keep the three glass fills and one intermediate tuning fill")
+    # Include the folded tape in the envelope on both sides of the rim.
+    profile = [
+        (outer, 0),
+        (outer, edge),
+        (outer + tape, edge),
+        (outer + tape, height + tape),
+        (radius - tape, height + tape),
+        (radius - tape, edge),
+        (radius, edge),
+        (radius, base),
+    ]
+    metal = material("Food tin", (0.68, 0.72, 0.76), (1, 1, 1), 0)
+    previous = None
+    print("Taped tin trials")
+    for index, volume in enumerate(volumes):
+        position = ((index - 1.5) * d["spacing"], 20, 0)
+        tin = _vessel("Taped tin", profile, position, metal)
+        tin.hide_render = True
+        (left, right), _, (bottom, top) = mesh_bounds(tin)
+        check_length("Tin bottom", bottom, 0)
+        check_length("Taped height", top, height + tape)
+        if previous is not None:
+            if left <= previous:
+                raise ValueError("Taped rims must have a gap")
+            print(f"Taped rim gap: {left - previous:.2f} cm")
+        previous = right
+        fill = None
+        if volume:
+            level = base + volume / tin.data.polygons[1].area
+            if level >= edge:
+                raise ValueError("Water must stay below the tape")
+            fill = _vessel("Tin water", [(radius, base), (radius, level)], position, water)
+            fill.hide_render = True
+            print(f"Water to tape: {edge - level:.2f} cm")
+        _check_fit(tin, fill, volume)
 
 
 def assemble() -> None:
@@ -95,6 +141,7 @@ def assemble() -> None:
             fill = _vessel("Water", [(radius, base), (radius, base + volume / area)], position, water)
         _check_fit(vessel, fill, volume)
     print(f"Glass-to-glass gap: {d['spacing'] - 2 * outer:.2f} cm")
+    _tin_row(d, water)
 
     # A shallow sculpted spoon bowl and rounded handle rest flat with the glasses behind them.
     wood = material("Oiled beech", (0.68, 0.32, 0.12), (0.12, 9.0, 7.0), 0.020, 0.42)

@@ -12,6 +12,24 @@ Start at the lower-left circle every time. Keep the map and cards one, three and
 
 The [model](scripts/paper_robot.py) reads [centimetres](dimensions.yaml). The 17 cm sheet holds a 3 × 3 grid with 5 cm spacing. The 4 × 4 cm robot card sits on the sheet and all six command cards clear the sheet and each other. In the static fit check, the robot cleared the nearest ink edge by at least 0.430 cm on every legal square visited. The first two routes stopped at command 2 at the same legal square. The third finished at the star after four commands. Family play and print proofs remain pending.
 
+## 🧻 Toilet-roll robot
+
+An optional printable page, *Robot z ruličky* (*Toilet-roll robot*), builds a standing robot that follows the same command cards. An adult cuts two joined cups out of an egg carton. The child turns them over, tapes a toilet roll on top across both domes and draws a face. The robot is too wide for the 5 cm squares, so the child tapes four A4 sheets two by two and draws the same map with 12 cm squares. The circle, cross and star sit in the same squares as on the card. The child lays out the same row of cards and lifts the robot one square per card. The last picture shows row 1 with its second card outlined, as on the card page, and the two spare cards below it, so only that card changes between rows. Both robots start each row on the circle. The robot is never turned, so its face always looks at the child and every arrow keeps its meaning on the map. The child then compares the end square on the large map with the end recorded for the paper robot. The page names no result. The adult box adds cutting the cups in both languages, and the footer link *Robot* leads to the page. The three challenges are unchanged, because the robot is a second build of the same test and replaces none of them.
+
+The [model](scripts/paper_robot.py) builds the large map and the robot for the narrowest and widest roll and cups. It walks every row with the same code as the card robot and hides both from the opening render.
+
+| Check                                           | 4 cm roll, 4 cm cups     | 4 cm roll, 5 cm cups     | 5 cm roll, 4 cm cups     | 5 cm roll, 5 cm cups     |
+| ----------------------------------------------- | ------------------------ | ------------------------ | ------------------------ | ------------------------ |
+| Height above the map (cm)                       | 13.000                   | 13.000                   | 13.000                   | 13.000                   |
+| Footprint, width × depth (cm)                   | 8.00 × 4.00              | 10.00 × 5.00             | 8.00 × 5.00              | 10.00 × 5.00             |
+| Roll rim inside the edge of each cup floor (cm) | 1.30                     | 1.30                     | 0.80                     | 1.80                     |
+| Smallest gap to a line on the large map (cm)    | 1.930                    | 0.930                    | 1.930                    | 0.930                    |
+| End square with second command R / L / U        | (0, 1) / (0, 1) / (2, 2) | (0, 1) / (0, 1) / (2, 2) | (0, 1) / (0, 1) / (2, 2) | (0, 1) / (0, 1) / (2, 2) |
+
+The two cups touch at the joined rim and the roll stands centred over that joint, so its rim lands on the flat floor of each cup. The cards are the same, so the robot ends on the same squares as the card robot by construction: rows 1 and 2 stop at command 2 on the middle-left square, and row 3 reaches the star. The model checks that the robot fits inside every square it enters on the way. Four A4 sheets give 42 × 59.4 cm, which holds the 36 cm grid. Even the narrowest pair of feet is 8 cm wide, more than the 4.86 cm between the lines of a 5 cm square, so the robot cannot share the card map.
+
+The 4–5 cm roll and cup widths, the 3 cm cup height and the 0.7 cm narrowing from rim to floor are design assumptions, not measurements of local rolls and cartons. The flat carton rim round the cups and the tape are not modelled. The robot is 13 cm tall on feet only 4–5 cm deep, so it can tip forwards or backwards if it is slid instead of lifted. The roll, carton and paper are reused, and a few strips of household tape are the only addition. Print, physical, picture-sequence and child trials of the page are pending.
+
 ## 🧰 Supplies and sources
 
 Estimated extra cost is CZK 0 with paper scraps, a borrowed ruler and a dark marker or pencil. The adult can help copy the map at an indoor table. Paper colours in the artwork make the pieces easy to spot, and the symbols carry their meaning.
@@ -26,6 +44,7 @@ Estimated extra cost is CZK 0 with paper scraps, a borrowed ruler and a dark mar
 
 ## 📝 Changelog
 
+- **v3.0** — Add an optional household-parts build, *Toilet-roll robot*, with numbered pictures, adult marks and a print-size check, and update the adult help.
 - **v2.0** — Replace the Improve idea with a path-counting challenge and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Lost paper robot* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -1,4 +1,4 @@
-version: v1.2
+version: v2.0
 model: rotating-crane
 views:
   preview: { position: [18, -48, 34], target: [6, 0, 5.5], scale: 34, size: [1440, 900] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 14 cm
 comparison: drawings/positions.svg
+craft: drawings/craft.svg

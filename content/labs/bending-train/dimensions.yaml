@@ -12,3 +12,13 @@ fixed_end: 2
 couplings: [2, 3, 6]
 string_radius: 0.045
 paper: [29.7, 21, 0.02]
+# Optional toilet-roll carriages lie on their sides along the track. The two diameters are design limits, not measured rolls.
+roll_length: 10
+roll_diameters: [4, 5]
+roll_wall: 0.08
+carriage_length: 5
+carriage_base: [5, 3, 0.04]
+roll_gap: 1
+roll_loop: 3
+marking_band: [16, 5]
+band_overlap: 0.25

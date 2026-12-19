@@ -10,3 +10,12 @@ spacing: 12
 scarf_layer: 0.6
 wraps: 2
 ice_edge: 3
+# Optional bottle-in-bottle flasks: each small bottle stands in the cut base of a large bottle.
+# The packing under it lifts its shoulder level with the cut edge.
+outer_diameters: [10, 11]
+outer_wall: 0.05
+outer_straight: 20
+cup_height: 10
+gauge: [2, 10]
+bubble_layer: 0.4
+flask_spacing: 14

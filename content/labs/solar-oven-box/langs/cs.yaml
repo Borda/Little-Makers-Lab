@@ -2,10 +2,10 @@ title: Sluneční pícka z krabice
 question: 🔮 Odhadni – Za kolik minut změkne čokoláda v pícce a vedle ní?
 materials:
   - item: 📦 1 krabice od bot s víkem
-    detail: asi 32 × 19 × 11 cm
+    detail: 32 × 19 × 11 cm
   - item: 🩶 Alobal, 📄 2 černé papíry a 🟨 páska
     detail: A4
-  - item: 🎞️ Potravinová fólie a 🍫 3 kostičky čokolády
+  - item: 🎞️ Fólie a 🍫 3 kostičky
     detail: z jedné tabulky
 tools:
   - item: 🪑 Stůl venku na slunci
@@ -19,16 +19,19 @@ steps:
 rows: [Kostička, Můj tip (min), Změkla za (min)]
 variants: [Vedle pícky, V pícce, Bez fólie]
 reason: Alobal na víku odrazí na černý papír víc světla a ten ho pohltí, takže se ohřeje. Fólie a karton drží teplý vzduch uvnitř. Vyšel ti tip? Tak se hřeje zavřené auto.
-help: Místo vyberte vy. Nehleďte do slunce ani odlesku. Uvnitř pálí, sahejte zvenku. Jezte jen čistou čokoládu.
+help: Místo vyberte vy. Nehleďte do slunce ani odlesku. Uvnitř pálí, sahejte zvenku. Jezte jen čistou čokoládu. Lahev řežte a hrany olepte vy. Žlábkem nemiřte na oči, obličej ani hořlaviny.
 challenges:
   - Ukaž zboku, kam v pícce svítí slunce.
   - O kolik minut dřív změkla jedna kostička?
-  - Zakryj alobal papírem. Ověř nový tip.
+  - Dej kostičku do žlábku z lahve. Ověř nový tip.
 how: 🛠️ Postav pícku
 why: 💡 Pochop sluneční pícku
 test: 🧪 Porovnej kostičky
 improve: 🚀 Vylepši pokus
 gap: Podívej se každých
+craft_link: Žlábek
+craft_title: Žlábek z lahve
+craft_hint: Popros dospělého, ať vystřihne proužek. Vyznač čáry na rovném boku lahve. Dospělý ji rozřízne a hrany přelepí. Půlku vylep alobalem. Ve stínu ji přilep do pícky. Nemiř žlábkem na oči, obličej ani nic hořlavého. Zapiš, kdy každá kostička změkne.
 construction:
   - [
       "Polep víko",

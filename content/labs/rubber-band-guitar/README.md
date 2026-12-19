@@ -22,6 +22,32 @@ The [model](scripts/rubber_band_guitar.py) uses the [same dimensions](dimensions
 
 All three bands passed the mesh fit and separation checks with `make model rubber-band-guitar`.
 
+## 🥫 Tin-can guitar
+
+The optional [tin-can guitar sheet](drawings/craft.svg) turns the box comparison into a second instrument. The box route still works on its own. Its last challenge now asks the child to build the can guitar and guess where the band sounds louder, the card footer links to the sheet, and the adult box adds the can rim rule. To keep that rule in full on page 1, the box supply now reads *1 pevná kartonová krabička bez víka* / *1 sturdy cardboard box without a lid*. The 12 cm length stays in the caption under the opening image.
+
+- An adult picks a clean can opened with a smooth-edge opener, checks the rim and tapes it, with the tape folded over the edge. The adult box adds *Jen hladce otevřená plechovka, okraj zkontrolujte a přelepte.* / *Use only a smooth-opened can. Check and tape its rim.* after the three existing precautions, which stay word for word. The sheet's text and picture 1 repeat the rule where the step happens.
+- Check the 5 × 5 cm square with a ruler. An adult cuts around the entire red outline of the 16 × 2 cm strip. Picture 2 shows the child where to start at zero on the table, bend the strip up the side and across the opening, and check the far rim. The illustrated 7 cm diameter and 7 cm height are an example. The coloured zone accepts a total of 13.5–14.5 cm, close to the box length plus height of 14.4 cm.
+- The yellow rolls in pictures 1 and 3 identify the tape. Lay a 10 cm toilet roll tube (4–5 cm across) on the table and bridge the joint to the can with two strips. The neck carries no load. Picture 4 shows the view from the open end of the tube alongside the assembly. The loop crosses the opening at right angles to the neck and returns under the base.
+- Wearing glasses, the adult fits a second band of the same kind as B. The box keeps all three bands. Picture 5 marks the middle of each free span with a finger and a blue ring. Alternate between the two B bands for three gentle, equal plucks each. The grid records a prediction about loudness, then the louder instrument and the lower note.
+- Only one band goes on the can. Three bands at the box spacing of 2.6 cm would cross chords of about 5.1 cm on a 7.3 cm can, a path of about 24.4 cm against the 26 cm loop, so the outer bands would hang slack. This is calculated, not modelled.
+
+The [model](scripts/rubber_band_guitar.py) builds the can guitar at both ends of the strip window beside the box and hides it from renders, so the opening image is unchanged. The box results above are unchanged.
+
+| Check                                            | Can 8.5 × 5 cm | Can 6.5 × 8 cm | Box   |
+| ------------------------------------------------ | -------------- | -------------- | ----- |
+| Diameter plus height, or length plus height (cm) | 13.5           | 14.5           | 14.4  |
+| Band stretch beyond the 26 cm loop (%)           | 4.2            | 11.9           | 10.8  |
+| Clear span across the opening (cm)               | 8.43           | 6.43           | 11.56 |
+| Depth below the band (cm)                        | 4.99           | 8.00           | 2.18  |
+| Neck diameter (cm)                               | 5.0            | 4.0            | —     |
+| Neck top / taped rim top (cm)                    | 4.91 / 5.01    | 3.91 / 8.02    | —     |
+| Gap from neck to band (cm)                       | 4.05           | 3.05           | —     |
+
+The rim tape is modelled as 0.15 mm thick and reaching 9 mm down each side, the can wall as 0.2 mm and the roll as 10 cm long with a 1 mm wall. The model checks that the band rests on the taped rim on both sides and passes under the base, that the loop is longer than its relaxed length on both cans and that the box falls inside the strip window.
+
+The comparison is between two whole instruments. Besides the body, the can's clear span is shorter than the box's and the stretch can be lower, so a change in pitch or loudness may come from either. The sheet asks what the child hears and names no winner. On the round rim, a band off the middle crosses a shorter chord and is pulled sideways. The model shows a static fit only, so slipping is left to the family trial and the existing stop rule applies. The can sizes are design values, not measurements of local cans, and a can outside the window either leaves the band slack or stretches it more than on the box. The neck is at right angles to the band, unlike a real guitar. A pair of bands of the same kind can still differ slightly. The can supply symbol is missing from the shared symbols, so the materials list is unchanged. The sheet's text and this section name the extra parts: a clean smooth-opened can, a toilet roll, tape, scissors and a fourth band like B. They are reused or already at home, so the extra cost stays within the estimate above. Print, physical, picture-sequence and child trials of the sheet are pending.
+
 ## 📚 Sources
 
 - The cardboard guitar is adapted from Questacon’s Box Guitar and Science Buddies’ Rubber Band Guitar. [Wesleyan University’s Making Guitars, activity 3](https://scienceoutreach.site.wesleyan.edu/files/2012/03/Guitar-Lesson-Plan.pdf) also stretches rubber bands across a box opening. The lidless tray lets all three loops cross the same opening without cutting an aperture or adding separate bridges.
@@ -37,6 +63,7 @@ All three bands passed the mesh fit and separation checks with `make model rubbe
 
 ## 📝 Changelog
 
+- **v2.0** — Add an optional household-parts build, *Tin-can guitar*, with numbered pictures, adult marks and a print-size check, and update the supply list, update the adult help, adapt the challenges to the new build.
 - **v1.2** — Update the sources for string vibration and pitch.
 - **v1.2** — Add checked-science sources behind each claim.
 - **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers.

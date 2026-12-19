@@ -1,20 +1,28 @@
 """Model a dry tabletop well with a pencil axle and a small suspended cup.
 
 Purpose: Check the frame holes, crank sweep and travel for all three start depths.
+    Also check the optional drum threaded on the same pencil for the narrowest roll and the widest can.
 Scope: Read centimetres from the well geometry and assemble the card walls, captured axle, crank,
     line and cup. Treat the first layer of string as adjacent turns and let the cup hang vertically.
+    The line leaves the front of the drum as it does on the pencil, so a wide drum lets the cup hang out of the open front.
     Geometry does not establish available torque, attachment strength, cord friction or run counts.
 Usage: Run make model well-winch or make lab well-winch from the repository root.
 Outputs: Add the rigid parts, winding line, tabletop and lighting to the studio.
+    Report the drum's gaps to the box, the cup clearances and the turns for every start depth.
 Failure: Raise ValueError if any of the three positions interferes with the frame or consumes the line.
+    Raise ValueError if a drum rubs the box, the cup touches the drum or a wall, or the printed parts misfit.
 Used by: The shared Blender studio for model checks and the lab and chapter opening views.
 """
 
-from math import ceil, cos, isclose, pi, sin, sqrt
+from math import ceil, cos, inf, isclose, pi, sin, sqrt
 
 import bpy
+from geometry import mesh_bounds
 from mathutils import Vector
 from studio import box, dimensions, light, material
+
+#: Line kept for the knot at the cup and the tape on the axle, as in the pencil check.
+LINE_SPARE = 4
 
 
 def _side(name, x, d, axle_y, finish):
@@ -141,6 +149,185 @@ def _check_fit(d, sides, axle, crank, bucket, barrel_y):
         print(f"Start {depth:g} cm below rim: floor clearance {lowest:.2f} cm, top cord clearance {space:.2f} cm")
 
 
+def _drum(d: dict, y: float, size: tuple[float, float], finishes: tuple) -> list[bpy.types.Object]:
+    """Cap a drum tube with two card discs threaded on the pencil.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        y: Axle position from the open front towards the back of the box.
+        size: Outer drum diameter and drum length along the pencil.
+        finishes: Materials for the drum and for the card discs.
+
+    Returns:
+        The tube followed by its two end discs.
+
+    Examples:
+        >>> parts = _drum(d, -1.5, (4, 10), (roll, card))  # doctest: +SKIP
+    """
+    diameter, length = size
+    tube_finish, disc_finish = finishes
+    z = d["axle_height"]
+    parts = [_tube("Drum tube", (0, y, z), diameter / 2, length, tube_finish)]
+    for sign in (-1, 1):
+        x = sign * (length + d["disc_card"]) / 2
+        parts.append(_tube("Drum end disc", (x, y, z), diameter / 2, d["disc_card"], disc_finish))
+    return parts
+
+
+def _drum_gaps(d: dict, parts: list[bpy.types.Object]) -> tuple[float, float, float, float]:
+    """Measure the gaps between the turning drum and the inner faces of the box.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        parts: The drum tube and its end discs.
+
+    Returns:
+        Side, top and back gaps, then how far the drum reaches past the open front, all in centimetres.
+
+    Raises:
+        ValueError: If the drum would rub a side wall, the top or the back of the box.
+
+    Examples:
+        >>> side, top, back, front = _drum_gaps(d, parts)  # doctest: +SKIP
+    """
+    bounds = [mesh_bounds(part) for part in parts]
+    inner_x = d["frame_width"] / 2 - d["card"]
+    left, right = min(b[0][0] for b in bounds), max(b[0][1] for b in bounds)
+    side = min(inner_x - right, left + inner_x)
+    # The line runs over the top of the drum, so it adds its thickness under the top of the box.
+    top = d["frame_height"] - d["card"] - max(b[2][1] for b in bounds) - d["line_diameter"]
+    back = d["frame_depth"] / 2 - d["card"] - max(b[1][1] for b in bounds)
+    if min(side, top, back) < d["drum_clearance"]:
+        raise ValueError("The drum must turn clear of the side walls, the top and the back of the box")
+    front = max(0.0, -d["frame_depth"] / 2 - min(b[1][0] for b in bounds))
+    return side, top, back, front
+
+
+def _drum_cup(d: dict, y: float, diameter: float) -> tuple[bpy.types.Object, tuple[float, float, float]]:
+    """Hang the cup from the front of the drum at the deepest start and measure its clearances.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        y: Axle position from the open front towards the back of the box.
+        diameter: Outer drum diameter.
+
+    Returns:
+        The cup, its gaps to the box floor and, once its rim reaches the line, to the drum, then how far it
+        hangs past the open front.
+
+    Raises:
+        ValueError: If the cup touches a side wall or the floor, or meets the drum once its rim reaches the line.
+
+    Examples:
+        >>> cup, (floor, drum, front) = _drum_cup(d, -1.5, 4)  # doctest: +SKIP
+    """
+    if not isclose(d["test_depth"], max(d["depths"]), abs_tol=1e-5):
+        raise ValueError("The drum test must start from the deepest marked start")
+    line_y = y - (diameter + d["line_diameter"]) / 2
+    cup = _bucket(d, line_y, d["rim_height"] - d["test_depth"])
+    (left, right), (outer, near), (bottom, _) = mesh_bounds(cup)
+    side = d["frame_width"] / 2 - d["card"] - max(right, -left)
+    floor = bottom - d["card"]
+    # At the finish the rim sits on the line. The drum is lowest above the cup edge nearest the axle.
+    offset, radius = near - y, diameter / 2
+    lowest = d["axle_height"] - sqrt(radius**2 - offset**2) if abs(offset) < radius else inf
+    drum = lowest - d["rim_height"]
+    if min(side, floor, drum) < d["drum_clearance"]:
+        raise ValueError("The cup must hang clear of the side walls, the floor and the drum")
+    return cup, (floor, drum, max(0.0, -d["frame_depth"] / 2 - outer))
+
+
+def _drum_turns(d: dict, diameter: float, length: float) -> list[float]:
+    """Count the turns from every start depth and check that the line stays in one layer.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        diameter: Outer drum diameter.
+        length: Drum length along the pencil.
+
+    Returns:
+        Turns of the crank for each marked start depth.
+
+    Raises:
+        ValueError: If the line is too short or its wraps would not lie side by side on the drum.
+
+    Examples:
+        >>> [round(turn, 2) for turn in _drum_turns(d, 4, 10)]  # doctest: +SKIP
+        [0.31, 0.62, 0.93]
+    """
+    lift = pi * (diameter + d["line_diameter"])
+    # The line is taped on top of the drum and runs over a quarter of it to the front.
+    over_top = pi * diameter / 4
+    hang = d["axle_height"] - (d["rim_height"] - d["test_depth"] + d["bail_height"])
+    if hang + over_top + LINE_SPARE > d["line_length"]:
+        raise ValueError("The line must reach the deepest start over the drum")
+    wraps = ceil((over_top + d["test_depth"]) / lift)
+    if wraps * d["line_diameter"] > length / 4:
+        raise ValueError("The wraps must lie side by side near the middle of the drum")
+    return [depth / lift for depth in d["depths"]]
+
+
+def _check_printed_parts(d: dict) -> int:
+    """Fit the printed dial inside the crank tab and match the centring rings to the drum range.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Returns:
+        The number of centring rings on the printed target.
+
+    Raises:
+        ValueError: If the dial would reach the tab foot or the rings miss a drum size.
+
+    Examples:
+        >>> _check_printed_parts({"dial_diameter": 3.4, "handle_offset": 2.45, "tab_foot": 1,
+        ...     "drum_clearance": 0.2, "finder_rings": [4, 7], "finder_step": 0.5, "drum_diameters": [4, 6.8]})
+        7
+    """
+    # The tab foot is centred handle_offset from the axle, so the dial may turn to any angle below it.
+    if d["dial_diameter"] / 2 + d["drum_clearance"] > d["handle_offset"] - d["tab_foot"] / 2:
+        raise ValueError("The printed dial must stay inside the foot of the crank tab")
+    low, high = d["finder_rings"]
+    count = (high - low) / d["finder_step"]
+    if low > min(d["drum_diameters"]) or high < max(d["drum_diameters"]) or not isclose(count, round(count)):
+        raise ValueError("The centring rings must span every drum in whole steps")
+    return round(count) + 1
+
+
+def _drum_variants(d: dict, finishes: tuple) -> None:
+    """Check the drum for the narrowest roll and the widest can at each hole position, then hide it.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        finishes: Materials for the drum and for the card discs.
+
+    Raises:
+        ValueError: If any drum, cup or printed part fails its fit check.
+
+    Examples:
+        >>> _drum_variants(d, (roll, card))  # doctest: +SKIP
+    """
+    rings = _check_printed_parts(d)
+    pencil = [depth / (pi * (d["axle_diameter"] + d["line_diameter"])) for depth in d["depths"]]
+    print(f"Pencil turns from {d['depths']} cm: " + ", ".join(f"{turn:.2f}" for turn in pencil))
+    for y in d["hole_offsets"]:
+        for size in zip(d["drum_diameters"], d["drum_lengths"], strict=True):
+            parts = _drum(d, y, size, finishes)
+            bpy.context.view_layer.update()
+            side, top, back, front = _drum_gaps(d, parts)
+            cup, (floor, rim, ahead) = _drum_cup(d, y, size[0])
+            turns = _drum_turns(d, *size)
+            for part in (*parts, cup):
+                part.hide_render = True
+                part.hide_set(True)
+            print(
+                f"Holes at {y:g} cm, drum {size[0]:g} × {size[1]:g} cm: gaps {side:.2f} side, {top:.2f} top, "
+                f"{back:.2f} back, {front:.2f} past the front; cup {floor:.2f} above the floor, {rim:.2f} below "
+                f"the drum, {ahead:.2f} past the front; turns " + ", ".join(f"{turn:.2f}" for turn in turns)
+            )
+    print(f"Printed dial {d['dial_diameter']:g} cm in {d['dial_marks']} parts, {rings} centring rings")
+
+
 def assemble() -> None:
     """Check a shoebox frame and leave the bucket at the middle start mark."""
     d = dimensions()
@@ -185,6 +372,8 @@ def assemble() -> None:
     _cord("Lifting line", [*helix, (0, line_y, top + bail)], cord_radius, string)
     bpy.context.view_layer.update()
     _check_fit(d, sides, axle, crank, bucket, y)
+    roll = material("Grey toilet-roll card", (0.58, 0.50, 0.40), (18, 18, 18), 0.012)
+    _drum_variants(d, (roll, stock))
     table = material("Cool grey table", (0.52, 0.68, 0.73), (11, 11, 11), 0.011)
     box("Table", (0, 0, -0.75), (150, 150, 1.5), table, 0.14)
     light((-20, -23, 35), (0, 0, 12), 16000, 14)

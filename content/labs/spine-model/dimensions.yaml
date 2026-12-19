@@ -11,3 +11,15 @@ insert_after:
   - []
   - [3]
   - [1, 2, 3, 4, 5]
+# Optional toilet-roll spine: six closed drums on a longer knotted cord, with the same foam inserts.
+ring_height: 2
+roll_length: 10
+roll_diameters: [4, 5]
+roll_wall: 0.1
+lid_thickness: 0.05
+marking_band: [16, 2]
+band_overlap: 0.25
+drum_cord: 30
+knot_reserve: 3
+clip_gap: 2
+min_foam_margin: 0.3

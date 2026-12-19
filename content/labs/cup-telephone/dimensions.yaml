@@ -10,3 +10,15 @@ hole_radius: 0.14
 cord_radius: 0.08
 clip_width: 0.8
 clip_length: 2.5
+# Optional can telephone: two smooth-opened food cans on a second cord of the same length.
+# Can sizes are design assumptions for a small and a common food can, not measured local cans.
+can_diameters: [6.5, 7.3]
+can_height: 10
+can_sheet: 0.02
+base_seam: 0.35
+base_recess: 0.4
+nail_radius: 0.15
+nail_length: 5
+burr: [0.08, 0.1]
+rim_tape: [1.9, 4]
+tape_overlap: 0.5

@@ -1,19 +1,35 @@
 """Build the rotating cardboard crane and verify the three landing positions.
 
 Purpose: Model a rotating arm with a folded cab, a freely hanging foam cube and a movable landing tray.
+    Also measure the optional tower stacked from a card base, a toilet roll, a card top and a bottle-cap hub.
 Scope: Read centimetres from the studio geometry. Check the holes, compare the square openings with the circular
     suspension path and check room for a slow vertical descent at the middle mark. Assume the load hangs straight,
     the arm is rigid and the adult holds the tower still. The scene does not simulate inertia or material strength.
+    The roll tower is checked for the narrowest and widest roll and hidden from the opening render.
 Usage: Run make model rotating-crane or make lab rotating-crane from the repository root.
 Outputs: Add the tested middle position, tabletop and lighting to the lab and chapter illustration scene.
+    Report the roll tower's deck height, clearances and the centring play of a can lid used as its top.
 Failure: Raise ValueError when a hole, the sweep or an intended landing position does not fit.
+    Raise ValueError when the roll tower moves the measuring edge, crowds a part or leaves too little room.
 Used by: tools/studio.py during model preparation and illustration of the rotating crane card.
 """
 
-from math import atan2, cos, hypot, pi, sin, sqrt
+from math import atan2, cos, hypot, isclose, pi, sin, sqrt
 
 import bpy
+from geometry import check_length, mesh_bounds, smooth_cylinder
 from studio import box, dimensions, light, material
+
+#: Smallest card rim round the widest roll on the top plate, so its tape has card to grip.
+MIN_PLATE_RIM = 0.5
+#: Smallest height under the cap's top face for the opened split-pin legs.
+MIN_LEG_ROOM = 0.3
+#: Smallest gap between the raised cube and the landing box rim on the shorter roll tower.
+MIN_RIM_GAP = 0.25
+#: String held above the arm and kept for tape at the cube, matching the card route's allowance.
+LINE_SPARE = 4
+#: Assumed vertical slack of a split pin closed by hand, used only to report how far the arm can tip.
+PIN_SLACK = 0.1
 
 
 def _panel(name, left, right, half, z, thickness, hole_x, radius, finish):
@@ -99,6 +115,171 @@ def _check_fit(d):
     print(f"Cab clearances: pin {pin_gap:.2f} cm, cord {cord_gap:.2f} cm, tape {tape_room:.2f} cm per side.")
 
 
+def _check_roll_footprint(d: dict) -> None:
+    """Keep the card's distances valid and every roll-tower part where it can be taped.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Raises:
+        ValueError: If the base edge moves from the box wall, the near box hits the base,
+            the top plate leaves too little rim or the base tape runs off the base.
+
+    Examples:
+        >>> _check_roll_footprint(dimensions())  # doctest: +SKIP
+    """
+    half = d["box_inside"] / 2
+    widest = max(d["roll_diameters"])
+    _, tape_length, tape_rise = d["roll_tape"]
+    if not isclose(d["base"], d["tower"], abs_tol=1e-6):
+        raise ValueError("The base must match the box so that 4, 8 and 12 cm from its edge stay 10, 14 and 18 cm")
+    if not d["targets"][0] - half - d["board"] > d["base"] / 2:
+        raise ValueError("The near landing box hits the roll tower's base")
+    if (d["top_plate"] - widest) / 2 < MIN_PLATE_RIM:
+        raise ValueError("The top plate must overlap the widest roll with card to spare for tape")
+    if (d["base"] - widest) / 2 < tape_length or tape_rise >= d["roll_length"]:
+        raise ValueError("Each tape strip must lie on the base and rise a little way up the roll")
+
+
+def _check_cap_hub(d: dict) -> float:
+    """Check that the card route's split pin holds the arm on the cap with room for its legs.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Returns:
+        Radial play of the pin in its hole in centimetres.
+
+    Raises:
+        ValueError: If the pin must pass more material than on the box lid, the legs have no room
+            inside the cap, the cap overhangs the top plate or the pin play exceeds the cube's margin.
+
+    Examples:
+        >>> round(_check_cap_hub(dimensions()), 2)  # doctest: +SKIP
+        0.05
+    """
+    play = d["pivot_hole_radius"] - d["pivot_radius"]
+    margin = d["box_inside"] / 2 - d["cube"] / sqrt(2)
+    if d["board"] + d["cap_wall"] > 2 * d["board"]:
+        raise ValueError("The split pin must pass no more than the arm and the box lid did")
+    if d["cap_height"] - d["cap_wall"] < MIN_LEG_ROOM:
+        raise ValueError("Leave room inside the cap to open the split-pin legs")
+    if d["cap_diameter"] >= d["top_plate"] or play >= margin:
+        raise ValueError("The cap must sit on the plate and the pin must hold the reach within the cube's margin")
+    return play
+
+
+def _roll_tower(d: dict, diameter: float, finishes: tuple) -> dict:
+    """Stack the base, roll, top plate and cap for one roll width and hide them from the render.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        diameter: Outer diameter of the roll.
+        finishes: Materials for the card, the roll and the cap.
+
+    Returns:
+        The base, roll, plate and cap objects by name.
+
+    Examples:
+        >>> parts = _roll_tower(dimensions(), 4, (card, roll, cap))  # doctest: +SKIP
+    """
+    card, roll, cap = finishes
+    board, length, plate = d["board"], d["roll_length"], d["top_plate"]
+    top = board + length
+    parts = {
+        "base": box("Roll tower base", (0, 0, board / 2), (d["base"], d["base"], board), card, 0),
+        "roll": smooth_cylinder("Toilet roll", (0, 0, board + length / 2), diameter / 2, length, roll, sides=64),
+        "plate": box("Roll tower top", (0, 0, top + board / 2), (plate, plate, board), card, 0),
+        "cap": smooth_cylinder(
+            "Bottle-cap hub",
+            (0, 0, top + board + d["cap_height"] / 2),
+            d["cap_diameter"] / 2,
+            d["cap_height"],
+            cap,
+            sides=48,
+        ),
+    }
+    for part in parts.values():
+        part.hide_render = True
+        part.hide_set(True)
+    return parts
+
+
+def _check_roll_tower(d: dict, parts: dict) -> tuple[float, float, float]:
+    """Measure the deck under the arm and the cube's room on one roll tower.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        parts: The roll tower parts by name.
+
+    Returns:
+        Deck height, raised cube gap above the box rim and descent to the box floor, all in centimetres.
+
+    Raises:
+        ValueError: If the stack misses its height, the base floats, the raised cube meets the rim
+            or the string is too short to land.
+
+    Examples:
+        >>> _check_roll_tower(dimensions(), parts)  # doctest: +SKIP
+        (11.72, 0.72, 3.42)
+    """
+    deck = mesh_bounds(parts["cap"])[2][1]
+    check_length("Roll tower deck", deck, 2 * d["board"] + d["roll_length"] + d["cap_height"])
+    if not isclose(mesh_bounds(parts["base"])[2][0], 0, abs_tol=1e-5):
+        raise ValueError("The roll tower's base must rest on the table")
+    bottom = deck - d["hanging_line"] - d["cube"]
+    rim_gap = bottom - d["box_height"]
+    descent = bottom - d["board"] - d["marker_height"]
+    if rim_gap < MIN_RIM_GAP or d["line_length"] <= d["hanging_line"] + descent + d["board"] + LINE_SPARE:
+        raise ValueError("Raise the cube above the rim and keep enough string to land on the roll tower")
+    return deck, rim_gap, descent
+
+
+def _check_roll_crane(d: dict, finishes: tuple) -> None:
+    """Check the optional roll tower for the narrowest and widest roll with the same arm and marks.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        finishes: Materials for the card, the roll and the cap.
+
+    Raises:
+        ValueError: If any roll-tower check fails.
+
+    Examples:
+        >>> _check_roll_crane(dimensions(), (card, roll, cap))  # doctest: +SKIP
+    """
+    _check_roll_footprint(d)
+    play = _check_cap_hub(d)
+    cube_reach = d["reach"] - d["cube"] / sqrt(2)
+    plate_corner = d["top_plate"] / sqrt(2)
+    base_corner = d["base"] / sqrt(2)
+    if cube_reach <= max(plate_corner, base_corner):
+        raise ValueError("The swinging cube must clear the roll tower's corners")
+    for diameter in d["roll_diameters"]:
+        deck, rim_gap, descent = _check_roll_tower(d, _roll_tower(d, diameter, finishes))
+        print(
+            f"Roll tower, {diameter} cm roll: deck {deck:.2f} cm, raised cube {rim_gap:.2f} cm above the rim, "
+            f"descent {descent:.2f} cm, top plate rim {(d['top_plate'] - diameter) / 2:.2f} cm."
+        )
+    widest, narrowest = max(d["roll_diameters"]), min(d["roll_diameters"])
+    margin = d["box_inside"] / 2 - d["cube"] / sqrt(2)
+    print(
+        f"Roll tower sweep: cube to plate corner {cube_reach - plate_corner:.2f} cm, to base corner "
+        f"{cube_reach - base_corner:.2f} cm. Pin play {play:.2f} cm; cap leg room {d['cap_height'] - d['cap_wall']:.2f} cm."
+    )
+    print(
+        f"Can lid as the top: rim play {(d['lid_inside'] - widest) / 2:.2f} to {(d['lid_inside'] - narrowest) / 2:.2f} cm "
+        f"against the {margin:.2f} cm diagonal cube margin."
+    )
+    # The arm tips about the edge it rests on, so a loose pin lowers the cord hole by slack × reach / seat radius.
+    cap_drop = PIN_SLACK * d["reach"] / (d["cap_diameter"] / 2)
+    lid_drop = PIN_SLACK * d["reach"] / (d["tower"] / 2)
+    print(
+        f"Arm tilt with {PIN_SLACK:g} cm of pin slack: cord hole drops {cap_drop:.2f} cm on the cap "
+        f"and {lid_drop:.2f} cm on the box lid."
+    )
+
+
 def assemble() -> None:
     """Leave the cube poised over the middle landing mark."""
     d = dimensions()
@@ -180,5 +361,9 @@ def assemble() -> None:
         box("Position mark", (x, 0, 0.03), (0.16, 1.35, 0.04), line_finish, 0.008)
     surface = material("Pale clay tabletop", (0.62, 0.60, 0.55), (12, 12, 12), 0.008)
     box("Table", (0, 0, -1), (250, 250, 2), surface, 0.18)
+    # The optional roll tower replaces the box under the same arm, so it stays out of the opening render.
+    roll = material("Grey toilet-roll card", (0.58, 0.50, 0.40), (18, 18, 18), 0.012)
+    cap = material("White bottle cap", (0.85, 0.85, 0.82), (20, 20, 20), 0.004, 0.4)
+    _check_roll_crane(d, (kraft, roll, cap))
     light((-20, -19, 34), (5, 0, 4), 13000, 21)
     light((25, 0, 27), (5, 0, 5), 5000, 22)

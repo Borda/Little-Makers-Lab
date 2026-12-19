@@ -22,6 +22,21 @@ control_gap_min: 3
 sun_elevations: [45, 55, 63]
 reflection_min: 0.9
 scene_sun: 55
+# Optional bottle trough: half of a clean bottle's straight side, lined with foil and taped beside the middle square.
+# Its length points at the lid. The diameters are assumptions for 1.5 l and 2 l bottles with straight sides.
+bottle_diameters: [8, 11]
+bottle_wall: 0.03
+trough_length: 15
+# Centre of the trough across the box, measured from the box centre towards the right end wall.
+trough_x: 8.5
+# Gap between the back end of the trough and the inside of the back wall.
+trough_back_gap: 0.4
+# Smallest gap to the middle square and to the end wall.
+trough_gap_min: 1.5
+# The trough square must catch at least this many times the sunlight that falls straight on a flat square.
+trough_gain_min: 1.5
+# The printed strip marks the trough length on the bottle: length and width.
+marking_strip: [15, 3]
 
 # Illustration only.
 table_rear: 30

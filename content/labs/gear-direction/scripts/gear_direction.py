@@ -3,15 +3,18 @@
 Purpose: Model the assembled workshop parts from the same cut profile used in the tracing sheet.
 Scope: Dimensions are centimetres. The independent movable bases hold paper axles upright. The model
     checks clearances and discrete positions of one repeating tooth pair. It does not model deformed
-    teeth, hole wear, cardboard stiffness, friction or hand-cut tolerances.
+    teeth, hole wear, cardboard stiffness, friction or hand-cut tolerances. The optional bottle-cap gears
+    are checked in plan as round toothpick teeth on matching caps, across the stated cap sizes and
+    placement tolerances. They are hidden from the render. Glue, tape, tooth bending and tip wedging
+    are not modelled.
 Usage: Run make model gear-direction or make lab gear-direction from the repository root.
 Outputs: Populate the Blender opening scene with the complete three-gear arrangement and report measured fit.
 Failure: Invalid dimensions, interference or a loose mesh stop model generation.
 Used by: The shared Blender studio and the local drawing generator, which imports the planar profile.
 """
 
-from itertools import pairwise
-from math import acos, cos, isclose, pi, radians, sin, sqrt, tan
+from itertools import pairwise, product
+from math import acos, cos, degrees, hypot, inf, isclose, pi, radians, sin, sqrt, tan
 
 
 def tooth_outline(d: dict, phase: float = 0.0) -> list[tuple[float, float]]:
@@ -78,6 +81,87 @@ def _check_mesh(d):
     )
 
 
+def _segment_gap(p1, p2, q1, q2) -> float:
+    """Measure the shortest distance between two straight tooth centre lines in plan."""
+
+    def cross(o, a, b):
+        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])
+
+    def to_segment(p, a, b):
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        t = max(0.0, min(1.0, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / (dx * dx + dy * dy)))
+        return hypot(a[0] + t * dx - p[0], a[1] + t * dy - p[1])
+
+    if cross(q1, q2, p1) * cross(q1, q2, p2) < 0 and cross(p1, p2, q1) * cross(p1, p2, q2) < 0:
+        return 0.0
+    return min(to_segment(p1, q1, q2), to_segment(p2, q1, q2), to_segment(q1, p1, p2), to_segment(q2, p1, p2))
+
+
+def _facing_teeth(count, angle, centre, ring, facing):
+    """List the radial tooth centre lines of one star gear on the side that faces its neighbour."""
+    inner, tip = ring
+    teeth = []
+    for tooth in range(count):
+        a = angle + 2 * pi * tooth / count
+        # A tooth more than 72° away from the line of centres cannot reach the neighbouring teeth.
+        if cos(a - facing) > 0.3:
+            teeth.append(((centre + inner * cos(a), inner * sin(a)), (centre + tip * cos(a), tip * sin(a))))
+    return teeth
+
+
+def _star_gap(count, spacing, ring, angles) -> float:
+    """Return the closest approach between the centre lines of two neighbouring star gears."""
+    left = _facing_teeth(count, angles[0], 0, ring, 0)
+    right = _facing_teeth(count, angles[1], spacing, ring, pi)
+    return min(_segment_gap(*a, *b) for a in left for b in right)
+
+
+def star_mesh(count: int, spacing: float, ring: tuple[float, float], width: float) -> dict:
+    """Turn one star gear through a tooth and find where its equal neighbour can sit at each pose.
+
+    The neighbour starts half a tooth out of phase and turns the other way. At each of 61 poses the
+    neighbour is rotated in 0.25° steps both ways until a round tooth of the given width touches.
+    The free play is the sum of both rotations. The driven position is the anticlockwise limit, where
+    the neighbour rests against the teeth of an anticlockwise driver.
+    """
+    sweep, step = 2 * pi / count, pi / 720
+    clearance, play, rests = inf, 0.0, []
+    for pose in range(61):
+        turn = sweep * pose / 60
+        mirror = pi - turn + sweep / 2
+        clearance = min(clearance, _star_gap(count, spacing, ring, (turn, mirror)) - width)
+        limits = []
+        for sign in (1, -1):
+            slack = 0.0
+            while slack < sweep and _star_gap(count, spacing, ring, (turn, mirror + sign * slack)) > width:
+                slack += step
+            limits.append(slack)
+        play = max(play, sum(limits))
+        rests.append(mirror + limits[0])
+    moves = [later - earlier for earlier, later in pairwise(rests)]
+    return {"clearance": clearance, "play": degrees(play), "engaged": play < sweep, "reverses": max(moves) < 0}
+
+
+def _check_star_mesh(d) -> float:
+    """Check the toothpick teeth at the nominal spacing and the corners of the placement tolerance."""
+    count, width = d["cap_teeth"], d["toothpick_diameter"]
+    tip, inner = d["cap_tip_radius"], d["cap_tip_radius"] - d["tooth_length"]
+    spread, shift = d["tip_tolerance"], d["spacing_tolerance"]
+    gap = d["centre_spacing"]
+    cases = [(tip, gap), *product((tip - spread, tip + spread), (gap - shift, gap + shift))]
+    worst = 0.0
+    for reach, spacing in cases:
+        mesh = star_mesh(count, spacing, (inner, reach), width)
+        if mesh["clearance"] <= 0 or not mesh["engaged"] or not mesh["reverses"]:
+            raise ValueError(f"Toothpick teeth reaching {reach:g} cm jam or slip at {spacing:g} cm spacing")
+        worst = max(worst, mesh["play"])
+        print(
+            f"  Tips {reach:g} cm, axles {spacing:g} cm apart: {mesh['clearance']:.2f} cm closest tooth gap, "
+            f"{mesh['play']:.1f}° free play, neighbour turns the opposite way at all 61 poses"
+        )
+    return worst
+
+
 def _ring(name, outline, centre, outer_z, thickness, bore, finish):
     """Build a flat board part with a hole concentric to its cut outer boundary."""
     import bpy
@@ -101,6 +185,120 @@ def _ring(name, outline, centre, outer_z, thickness, bore, finish):
     bpy.context.collection.objects.link(obj)
     obj.data.materials.append(finish)
     return obj
+
+
+def _cap_gear(d, cap, place, finishes) -> dict:
+    """Build one bottle-cap gear on its clay stand, card square and half cotton bud."""
+    from geometry import smooth_cylinder
+    from studio import box
+
+    (diameter, height), (x, y, phase) = cap, place
+    radius, wall, width = diameter / 2, d["cap_wall"], d["toothpick_diameter"]
+    stand, board = d["base_height"], d["board"]
+    box("Cap clay stand", (x, y, stand / 2), (d["base_size"], d["base_size"], stand), finishes["clay"], 0.23)
+    side = d["cap_support"]
+    box("Cap card square", (x, y, stand + board / 2), (side, side, board), finishes["kraft"], 0.02)
+    seat = stand + board
+    rim = [(radius * cos(a * pi / 32), radius * sin(a * pi / 32)) for a in range(64)]
+    skirt = _ring("Cap skirt", rim, x, seat + height - wall, height - wall, radius - wall, finishes["cap"])
+    face = _ring("Cap face", rim, x, seat + height, wall, d["cap_hole"] / 2, finishes["cap"])
+    skirt.location.y = face.location.y = y
+    teeth, middle = [], d["cap_tip_radius"] - d["tooth_length"] / 2
+    for tooth in range(d["cap_teeth"]):
+        a = phase + 2 * pi * tooth / d["cap_teeth"]
+        centre = (x + middle * cos(a), y + middle * sin(a), seat + height + width / 2)
+        finish = finishes["mark"] if tooth == 0 else finishes["wood"]
+        pick = smooth_cylinder("Toothpick tooth", centre, width / 2, d["tooth_length"], finish, sides=12)
+        pick.rotation_euler = (0, pi / 2, a)
+        teeth.append(pick)
+    (head_width, head_length), stick = d["bud_head"], d["bud_length"] - d["bud_head"][1]
+    head_low = seat + height + d["bud_gap"]
+    smooth_cylinder("Bud stick", (x, y, head_low - stick / 2), d["bud_diameter"] / 2, stick, finishes["bud"], sides=16)
+    smooth_cylinder(
+        "Cotton head", (x, y, head_low + head_length / 2), head_width / 2, head_length, finishes["cotton"], sides=24
+    )
+    return {"face": face, "teeth": teeth, "centre": (x, y), "stick_low": head_low - stick}
+
+
+def _check_cap_gear(d, cap, built) -> dict:
+    """Measure the tooth reach, the glued length, the bud axle and the clearance to the next cap."""
+    import bpy
+    from geometry import check_length, mesh_extent
+
+    radius, width = cap[0] / 2, d["toothpick_diameter"]
+    tip, inner = d["cap_tip_radius"], d["cap_tip_radius"] - d["tooth_length"]
+    x, y = built["centre"]
+    graph = bpy.context.evaluated_depsgraph_get()
+    reach = max(
+        hypot(point.x - x, point.y - y)
+        for tooth in built["teeth"]
+        for point in (tooth.matrix_world @ v.co for v in tooth.evaluated_get(graph).data.vertices)
+    )
+    check_length("Toothpick tip reach", round(reach, 6), round(hypot(tip, width / 2), 6))
+    hole, head = d["cap_hole"] / 2, d["bud_head"][0] / 2
+    tight = d["centre_spacing"] - d["spacing_tolerance"] - (tip + d["tip_tolerance"])
+    result = {
+        "on_face": radius - inner,
+        "hub": tight - radius - width / 2,
+        "embed": d["base_height"] - built["stick_low"],
+        "plane": mesh_extent(built["teeth"][0], 2),
+        "face_top": mesh_extent(built["face"], 2)[1],
+    }
+    if not (
+        result["on_face"] >= 0.6
+        and inner - width / 2 > head + 0.1
+        and 2 * pi * inner / d["cap_teeth"] - width >= 0.1
+        and d["bud_diameter"] / 2 < hole < head
+        and result["hub"] >= 0.1
+        and 0.8 <= result["embed"] <= d["base_height"]
+        and cap[0] <= d["cap_support"] < d["centre_spacing"] - d["spacing_tolerance"]
+        and isclose(result["plane"][0], result["face_top"], abs_tol=0.00001)
+    ):
+        raise ValueError(f"The {cap[0]:g} cm cap gear needs a longer glued tooth, a looser bore or more clearance")
+    return result
+
+
+def _cap_gears(d) -> None:
+    """Check the optional bottle-cap gears in four-gear rows behind the card gears and hide them from renders."""
+    import bpy
+    from geometry import mesh_extent
+    from studio import material
+
+    print(f"Cap gears: {d['cap_teeth']} toothpick teeth {d['tooth_length']:g} cm long, tips {d['cap_tip_radius']:g} cm")
+    worst = _check_star_mesh(d)
+    grain = (13, 15, 36)
+    finishes = {
+        "clay": material("Cap gear clay", (0.20, 0.16, 0.30), (8, 8, 8), 0.012),
+        "kraft": material("Cap gear card", (0.72, 0.48, 0.27), grain, 0.012),
+        "cap": material("Bottle cap plastic", (0.05, 0.32, 0.75), (30, 30, 30), 0.003, 0.4),
+        "wood": material("Toothpick wood", (0.86, 0.72, 0.48), (4, 4, 60), 0.004),
+        "mark": material("Marked tooth", (0.88, 0.24, 0.035), (4, 4, 60), 0.004),
+        "bud": material("Bud stick", (0.95, 0.95, 0.93), (8, 8, 8), 0.002),
+        "cotton": material("Cotton head", (0.98, 0.98, 0.97), (40, 40, 40), 0.02, 0.95),
+    }
+    before = set(bpy.data.objects)
+    gap, half = d["centre_spacing"], pi / d["cap_teeth"]
+    for row, cap in enumerate(d["caps"]):
+        places = [((i - 1.5) * gap, 14 + 10 * row, i % 2 * half) for i in range(4)]
+        built = [_cap_gear(d, cap, place, finishes) for place in places]
+        bpy.context.view_layer.update()
+        planes = {tuple(round(z, 5) for z in mesh_extent(tooth, 2)) for gear in built for tooth in gear["teeth"]}
+        if len(planes) != 1:
+            raise ValueError("All toothpick teeth in a row must lie in one plane")
+        fit = _check_cap_gear(d, cap, built[0])
+        print(
+            f"Cap {cap[0]:g} × {cap[1]:g} cm: {fit['on_face']:.2f} cm of each tooth on the cap, "
+            f"{d['cap_tip_radius'] - cap[0] / 2:.2f} cm beyond the rim, teeth {fit['plane'][0]:.2f}–{fit['plane'][1]:.2f} cm "
+            f"above the table, {fit['hub']:.2f} cm from a tip to the next cap at the tightest spacing, "
+            f"bud {fit['embed']:.2f} cm deep in the clay"
+        )
+    for part in set(bpy.data.objects) - before:
+        part.hide_render = True
+        part.hide_set(True)
+    print(
+        f"Cap train: at most {worst:.1f}° free play per contact, so a quarter turn of the first gear "
+        f"still turns the third by at least {90 - 2 * worst:.0f}°"
+    )
 
 
 def assemble() -> None:
@@ -152,6 +350,7 @@ def assemble() -> None:
         f"Mount fit: {2 * bore:g} cm holes, {2 * d['axle_radius']:g} cm axles, {end - board_top:g} cm above the wheel"
     )
 
+    _cap_gears(d)
     table = material("Deep blue work table", (0.10, 0.21, 0.26), (8, 8, 8), 0.008)
     box("Table", (0, 0, -1), (180, 160, 2), table, 0.2)
     light((-15, -12, 24), (0, 0, 1.5), 11000, 16)

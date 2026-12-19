@@ -17,7 +17,7 @@ steps:
 rows: [Řada, Můj tip, Konec]
 variants: ["1", "2", "3"]
 reason: Robot zastaví u povelu, který by ho poslal na křížek. Proto víš, kterou kartu vyměnit, a ostatní necháš. Opravě povelů se říká ladění.
-help: Pomozte přenést značky do správných políček. Při posunutí mapy ji srovnejte a začněte znovu.
+help: Pomozte přenést značky do správných políček. Při posunutí mapy ji srovnejte a začněte znovu. Pro robota z ruličky vystřihněte dva důlky z plata od vajec.
 challenges:
   - Ukaž, kam robot nesmí.
   - Spočítej zatáčky na opravené cestě. Má jiná cesta ke hvězdě méně?
@@ -27,6 +27,9 @@ why: 💡 Pochop ladění
 test: 🧪 Vyzkoušej opravu
 improve: 🚀 Vylepši program
 gap: Jedno políčko měří
+craft_link: Robot
+craft_title: Robot z ruličky
+craft_hint: Popros dospělého, ať z plata od vajec vystřihne dva důlky vcelku. Otoč je a přilep na ně páskou ruličku. Nakresli obličej. Slep 4 listy A4 a narýsuj mapu s políčky 12 cm. Robota přenášej z kolečka podle stejných karet, obličejem k sobě. Kde skončí každý robot?
 construction:
   - [
       "Devět políček",

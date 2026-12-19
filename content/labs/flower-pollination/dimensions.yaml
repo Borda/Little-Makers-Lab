@@ -4,3 +4,18 @@ flower_y: 1.65
 petal_offset: 1.26
 petal_radius: 0.94
 centre_radius: 0.76
+# Optional egg-carton flowers on the craft page. Cup sizes are design assumptions, not measured cartons.
+cup_rims: [4.4, 5.0]
+cup_bottom: 2.6
+cup_depth: 3.0
+cup_wall: 0.15
+petal_notch: 1.0
+petals: 6
+centre_disc: 2.0
+disc_thickness: 0.01
+trials: 3
+straw: [21, 0.6]
+shoe_box: [30, 18, 10]
+stem_tape: [6, 1.8]
+cotton_bud: [7.5, 0.55, 1.4]
+bud_grip: 3.0

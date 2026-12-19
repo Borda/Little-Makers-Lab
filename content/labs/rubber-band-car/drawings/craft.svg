@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170mm" height="215mm" viewBox="0 0 170 215" font-family="Noto Sans, sans-serif" font-weight="bold" fill="#153449">
   <defs>
+  <g id="adult" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M7 58Q8 37 32 37Q56 37 57 58Z" fill="#ff7c15"/>
+    <circle cx="32" cy="23" r="18" fill="#ffce91"/>
+    <path d="M14 23Q12 4 32 4Q51 4 50 22Q39 20 33 12Q26 20 14 23Z" fill="#a34e28"/>
+    <path d="M24 24V26M40 24V26M28 32Q32 36 36 32M19 56V51M45 56V51"/>
+  </g>
     <!-- Short strokes preserve fold gaps in PDF readers that ignore SVG dash arrays. -->
     <!-- From the rear bumper to the nose. The headlights face the same way on both panels. -->
     <g id="side">
@@ -24,6 +30,7 @@
       <path d="M0 0v2.376M0 3.96v2.376M0 7.92v2.376M0 11.88v2.376M0 15.84v2.376M0 19.8v2.376M0 23.76v2.376M0 27.72v2.376M0 31.68v2.376M0 35.64v2.376M0 39.6v2.376M0 43.56v2.376M0 47.52v2.376M0 51.48v2.376M0 55.44v2.376M0 59.4v2.376M0 63.36v2.376M0 67.32v2.376M0 71.28v2.376M0 75.24v2.376M0 79.2v2.376M0 83.16v2.376M0 87.12v2.376M0 91.08v2.376M0 95.04v2.376M0 99v2.376M0 102.96v2.376M0 106.92v2.376M0 110.88v2.376M0 114.84v2.376M0 118.8v2.376M0 122.76v2.376M0 126.72v2.376M0 130.68v2.376M0 134.64v2.376M0 138.6v2.376M0 142.56v2.376M0 146.52v2.376M0 150.48v2.376M0 154.44v2.376M0 158.4v2.376M0 162.36v2.376M0 166.32v2.376M0 170.28v2.376M0 174.24v2.376M0 178.2v2.376M0 182.16v2.376M0 186.12v2.376M0 190.08v2.376M0 194.04v2.376" stroke="#153449" stroke-width=".65" fill="none"/>
     </g>
   </defs>
+  <use href="#adult" transform="translate(122 4) scale(.31)"/>
   <g id="parts">
   <use href="#side" transform="translate(6 4) rotate(90)"/>
   <use href="#seven" transform="translate(16 74) rotate(90)"/>
@@ -54,17 +61,40 @@
   </g>
   </g>
   <rect x="1" y="161" width="50" height="50" fill="none" stroke="#1c62a4" stroke-width=".55"/>
-  <text x="26" y="189" text-anchor="middle" fill="#1c62a4" font-size="5">5 × 5 cm</text>
+  <text font-family="Noto Sans, sans-serif" font-weight="bold" x="26" y="189" text-anchor="middle" fill="#1c62a4" font-size="5">5 × 5 cm</text>
   <!-- First glue the roof to the two straight top edges, then wrap the glass and bonnet. -->
   <g font-size="5" text-anchor="middle">
     <g fill="#153449">
       <circle cx="40" cy="18" r="6"/><circle cx="139" cy="127" r="6"/><circle cx="132" cy="164" r="6"/>
     </g>
-    <g fill="white"><text x="40" y="20">1</text><text x="139" y="129">2</text><text x="132" y="166">3</text></g>
+    <g fill="white">
+      <text x="40" y="20" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5" text-anchor="middle">13</text>
+      <text x="139" y="129" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5" text-anchor="middle">14</text>
+      <text x="132" y="166" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5" text-anchor="middle">15</text>
+    </g>
     <path d="M32 11H26M26 11L30 8M26 11L30 14" stroke="#bc3028" stroke-width="1.1" fill="none"/>
     <path d="M50 89H44M124 89H128" stroke="#1c62a4" stroke-width="1.2"/>
     <path d="M43 89L48 86V92ZM129 89L124 86V92Z" fill="#1c62a4"/>
-    <path d="M126 136Q149 143 138 152" stroke="#1c62a4" stroke-width="1.1" fill="none"/>
-    <path d="M136 154L137 147L142 152Z" fill="#1c62a4"/>
+    <!-- The folded roof tab faces the inside of the side window. -->
+    <g stroke="#153449" stroke-width=".45" stroke-linejoin="round">
+      <path d="M124 138l5 -4h18l-5 4Z" fill="#e64236"/>
+      <path d="M128 138l5 -4h2l-5 4ZM136 138l5 -4h2l-5 4Z" fill="#fff4dd" stroke="none"/>
+      <path d="M124 138h18l-1 4h-16Z" fill="#ffdb64"/>
+      <path d="M126 141l2 -2m1 2l2 -2m1 2l2 -2m1 2l2 -2m1 2l2 -2" stroke="#167449" stroke-width=".85"/>
+      <path d="M124 152l4 -5h16l4 5v2h-24Z" fill="#e64236"/>
+      <path d="M127 152l3 -4h5v4ZM137 148h6l3 4h-9Z" fill="#78d3e2"/>
+      <path d="M134 146l3 -3h-2v-2h-2v2h-2Z" fill="#1c62a4" stroke="white" stroke-width=".3"/>
+    </g>
+    <!-- A strip bridges the outward foot and the exposed cardboard. -->
+    <g stroke="#153449" stroke-width=".45" stroke-linejoin="round">
+      <path d="M140 166h23l6 5h-23Z" fill="#ebc38d"/>
+      <path d="M146 171h23v2h-23Z" fill="#b97842"/>
+      <path d="M140 157h23v9h-23Z" fill="#e64236"/>
+      <path d="M141 163h21" stroke="#ffca42" stroke-width="1.5"/>
+      <path d="M145 166h12l3 2.5h-12Z" fill="#ffdf72"/>
+      <path d="M148 166.5h6l5 4h-6Z" fill="#FFE052" stroke="#9C6B0E"/>
+      <path d="M151 167l4 3" stroke="#FFFFC2" stroke-width="1"/>
+      <path d="M166 158q3 4 0 8m-1 -3l1 3 3 -1" stroke="#1c62a4" stroke-width=".9" fill="none"/>
+    </g>
   </g>
 </svg>

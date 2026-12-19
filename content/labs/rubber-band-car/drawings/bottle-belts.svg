@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="100mm" viewBox="0 0 160 100" fill="none" stroke="#153449" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Side view, nose to the right. The far wheels hide behind the near ones. -->
+  <path d="M2 86.0H118" stroke="#9AA9B4" stroke-width="1"/>
+  <rect x="5.0" y="69.3" width="86.4" height="1.6" fill="#B97842" stroke="#153449" stroke-width=".8"/>
+  <rect x="29.3" y="62.8" width="16.2" height="6.5" rx=".6" fill="#2F8FD0" stroke="#1B5F8F"/>
+  <rect x="45.5" y="62.8" width="16.2" height="6.5" rx=".6" fill="#2F8FD0" stroke="#1B5F8F"/>
+  <circle cx="69.8" cy="68.4" r="0.8" fill="#C88B47" stroke="none"/>
+  <path d="M7.7 29.7H75.2C86.1 29.7 89.8 39.7 99.5 39.7H113.0V54.8H99.5C89.8 54.8 86.1 64.8 75.2 64.8H7.7Q5.0 64.8 5.0 62.1V32.4Q5.0 29.7 7.7 29.7Z" fill="#D8EEF5" fill-opacity=".9" stroke="#5B8FA8" stroke-width="1.2"/>
+  <rect x="106.5" y="38.8" width="6.5" height="16.7" rx="1" fill="#2F8FD0" stroke="#1B5F8F"/>
+  <path d="M108.1 39.7V54.8M110.3 39.7V54.8" stroke="#1B5F8F" stroke-width=".6"/>
+  <path d="M13.1 31.7H64.4" stroke="white" stroke-width="2.2"/>
+  <rect x="32.3" y="29.1" width="10.3" height="42.4" fill="#FFE052" fill-opacity=".9" stroke="#9C6B0E" stroke-width=".6"/>
+  <rect x="48.5" y="29.1" width="10.3" height="42.4" fill="#FFE052" fill-opacity=".9" stroke="#9C6B0E" stroke-width=".6"/>
+  <circle cx="15.8" cy="72.5" r="13.5" fill="#EBC38D" stroke="#153449"/>
+  <circle cx="15.8" cy="72.5" r="1.2" fill="#FFC971" stroke="#B97842" stroke-width=".6"/>
+  <circle cx="80.6" cy="72.5" r="13.5" fill="#EBC38D" stroke="#153449"/>
+  <circle cx="80.6" cy="72.5" r="1.2" fill="#FFC971" stroke="#B97842" stroke-width=".6"/>
+  <path d="M44.6 26.7Q53.6 16.7 62.6 26.7m-4.5 -1.5l4.5 1.5 0.8 -4.6" stroke="#00736D" stroke-width="2"/>
+  <path d="M89.0 21.7h18m-5 -4l5 4 -5 4" stroke="#00736D" stroke-width="2.4"/>
+  <path d="M5.0 68.3V25.7" stroke="#1C62A4" stroke-width=".9" stroke-dasharray="2 2"/>
+  <!-- Inset, front view: one belt over the bottle, down both sides and under the deck. -->
+  <rect x="120.0" y="13.0" width="38" height="68" rx="4" fill="white" stroke="#9AA9B4" stroke-width=".8"/>
+  <rect x="127.4" y="58.0" width="23.2" height="0.9" fill="#B97842" stroke="#153449" stroke-width=".6"/>
+  <rect x="134.7" y="54.5" width="8.7" height="3.5" fill="#2F8FD0" stroke="#1B5F8F" stroke-width=".6"/>
+  <circle cx="139.0" cy="46.2" r="9.4" fill="#D8EEF5" stroke="#5B8FA8"/>
+  <circle cx="139.0" cy="46.2" r="4.1" fill="#2F8FD0" stroke="#1B5F8F" stroke-width=".6"/>
+  <path d="M133.2 59.7H126.6V58.0L129.0 46.2A10.2 10.2 0 0 1 149.0 46.2L151.4 58.0V59.7H144.8" stroke="#FFE052" stroke-width="2.2"/>
+  <!-- The band runs under the deck centre, untouched by the tucked strap ends. -->
+  <ellipse cx="139.0" cy="60.9" rx="1.6" ry="1.1" fill="#FF7937" stroke="#A63A16" stroke-width=".6"/>
+  <text x="139.0" y="78.0" text-anchor="middle" fill="#1C62A4" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.5">23 cm</text>
+</svg>

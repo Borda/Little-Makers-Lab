@@ -12,6 +12,30 @@ Press the clay stands to a level table before comparing. Keep the tape-free bear
 
 Reuse 2 mm smooth packaging card, one paper straw and a little modelling clay. Allow an estimated CZK 10–40 for household consumables and borrow scissors and a ruler. An adult helps cut teeth, opens the holes over a cutting mat and puts scissors away before testing. Keep fingers on the flat faces, keep loose pieces away from toddlers and stop if gears jam. [Health Canada toy safety tips](https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html)
 
+## 🧢 Bottle-cap gears
+
+The optional [bottle-cap sheet](drawings/craft.svg) builds three sturdier gears from matching drink caps with toothpick teeth. The cardboard route, its template and the opening render are unchanged. The card's last challenge asks whether the test comes out the same with the cap gears, and the footer links to the sheet.
+
+- The sheet prints a full-size star with twelve rays and a 7 cm circle, a 4 × 4 cm card square for under each cap, a 2.8 cm tooth, a strip with three dots 6 cm apart and the 5 × 5 cm check square. Seven numbered pictures follow.
+- 🧑 An adult snips both points off 18 toothpicks and cuts each in half, so every tooth has two blunt ends. The cutting inset shows a cotton bud cut at its midpoint and the three halves needed. Adult symbols mark all cuts, the optional glue gun and the awl.
+- The child lays twelve teeth flat on the paper star, each outer end on the 7 cm circle. More than half of each tooth hangs beyond the cap rim, so a tooth laid loose on the cap would tip off. Instead the child sticks a loop of tape, sticky side out, on the cap face, presses the cap face down onto the inner ends and turns it over. Two crossed strips of tape go over the inner ends. An adult may hot-glue the teeth instead. One tooth on each cap is coloured blue, green or orange, so the trial instructions still apply.
+- 🧑 An adult then pierces the centre of the taped cap and a card square together with an awl over a lump of clay, so the hole goes cleanly through the tape.
+- The child keeps the three clay stands from the card route and pulls out the straws. Picture 6 shows a loose half cotton bud above the axle hole and the fitted position. The stem goes through the cap and card square into the stand, cotton end up. The stands stand on the dots of the strip, so the axles are 6 cm apart, as on the card. The cap gear is turned by the side of the cap, because tape covers its face. Picture 7 pairs the two trains. Turn blue clockwise a quarter turn in each and compare orange.
+- The first gear is turned and the last gear watched, as in the card trial. The picture shows the turning arrow on the first gear and a question mark on the last.
+
+Model results from `make model gear-direction`. The script builds two rows of four cap gears behind the card gears and hides them from renders.
+
+- The tips reach 3.5 cm from the axle, the same 7 cm circle as the card gears. The inner tooth ends sit 0.7 cm from the axle, clear of the 0.35 cm hole and the cotton head.
+- In plan, round 0.2 cm teeth were turned through one tooth at 61 poses. At 6 cm the closest gap between teeth is 0.32 cm and a gear can rock 17.5° between its neighbour's teeth. With tips placed 0.2 cm short or long and axles 0.3 cm closer or further apart, the gap stays between 0.03 and 0.56 cm and the rocking stays below 22.8°. In every case the neighbour turns the opposite way at every pose.
+- A quarter turn of the first gear therefore turns the third by at least 44°.
+
+| Cap across × tall (cm) | Tooth on the cap (cm) | Tooth beyond the rim (cm) | Teeth above the table (cm) | Tip to the next cap, tightest (cm) | Bud in the clay (cm) |
+| ---------------------- | --------------------: | ------------------------: | -------------------------- | ---------------------------------: | -------------------: |
+| 3 × 1.2                |                  0.80 |                      2.00 | 2.90–3.10                  |                               0.40 |                 1.25 |
+| 3.5 × 1.5              |                  1.05 |                      1.75 | 3.20–3.40                  |                               0.15 |                 0.95 |
+
+This is a plan geometry check. It cannot show teeth wedging tip to tip, teeth bending, tape or glue letting go, a cap tilting on its bud or how hard a cap is to pierce. Long teeth with the axles 5.7 cm apart leave only 0.03 cm, so the strip keeps the spacing. Caps wider than 3.5 cm, sizes of half cotton bud other than 3.75 cm with a 1 cm head and toothpicks other than 6.5 × 0.2 cm are outside the checked range. A print trial of the sheet, a physical build and a child trial are pending. An estimated CZK 40–80 extra covers a pack of toothpicks and cotton buds. No prices have been checked. The full-size star, tooth and strip use the values in `dimensions.yaml` and must be redrawn if they change.
+
 ## 🔬 Checked science
 
 - Two meshed gears turn in opposite directions.[^1]
@@ -20,6 +44,7 @@ Reuse 2 mm smooth packaging card, one paper straw and a little modelling clay. A
 
 ## 📝 Changelog
 
+- **v2.0** — Add an optional household-parts build, *Bottle-cap gears*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.1** — Add checked-science sources and clarify the gear turning direction instructions.
 - **v1.0** — Introduce *Forwards and backwards* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

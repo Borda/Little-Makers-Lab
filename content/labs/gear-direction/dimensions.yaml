@@ -14,3 +14,18 @@ base_size: 2
 base_height: 1.5
 axle_embed: 1
 support_radius: 1
+# Optional bottle-cap gears. Twelve blunt half toothpicks lie on each cap with their tips on a printed circle.
+caps: [[3, 1.2], [3.5, 1.5]]
+cap_wall: 0.1
+cap_teeth: 12
+tooth_length: 2.8
+toothpick_diameter: 0.2
+cap_tip_radius: 3.5
+tip_tolerance: 0.2
+spacing_tolerance: 0.3
+cap_hole: 0.35
+cap_support: 4
+bud_length: 3.75
+bud_diameter: 0.25
+bud_head: [0.5, 1]
+bud_gap: 0.1

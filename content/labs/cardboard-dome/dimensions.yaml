@@ -4,3 +4,14 @@ card_thickness: 0.045
 block_width: 2.8
 block_height: 2.8
 tape_width: 1.2
+# Optional ring dome: taped tiers of toilet-roll rings, a card plate on the crown and a stack of matching blocks.
+ring_height: 3
+roll_length: 10
+roll_diameters: [4, 5]
+roll_wall: 0.1
+ring_tiers: [6, 3, 1]
+joint_tape: [2, 2]
+crown_plate: 6
+block_stack: 5
+marking_band: [16, 3]
+band_overlap: 0.25

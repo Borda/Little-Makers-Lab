@@ -5,3 +5,12 @@ base: 0.55
 rim: 7.9
 spacing: 8.8
 water_ml: [0, 75, 150]
+
+# Four matching food tins, with tape folded over each smooth rim.
+tin_radius: 3.6
+tin_wall: 0.03
+tin_base: 0.2
+tin_height: 10
+tape_thickness: 0.02
+tape_drop: 1
+tin_water_ml: [0, 75, 100, 150]

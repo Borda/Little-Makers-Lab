@@ -1,4 +1,4 @@
-version: v1.1
+version: v2.0
 model: water-xylophone
 views:
   preview: { position: [-9, -46, 26], target: [0, -0.5, 3.0], scale: 34, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 0–150 ml
 comparison: drawings/levels.svg
+craft: drawings/craft.svg

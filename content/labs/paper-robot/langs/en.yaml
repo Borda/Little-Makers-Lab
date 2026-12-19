@@ -17,7 +17,7 @@ steps:
 rows: [Row, My guess, End]
 variants: ["1", "2", "3"]
 reason: The robot stops at the command that would send it onto the cross. So you know which card to swap and can leave the rest. Fixing commands is called debugging.
-help: Help copy the marks into the right squares. If the map shifts, put it back and start again.
+help: Help copy the marks into the right squares. If the map shifts, realign it and restart. Cut the egg-carton cups for the roll robot.
 challenges:
   - Point to the square the robot must avoid.
   - Count the turns on your fixed path. Does another path to the star have fewer?
@@ -27,6 +27,9 @@ why: 💡 Understand debugging
 test: 🧪 Test the repair
 improve: 🚀 Improve the program
 gap: One square measures
+craft_link: Robot
+craft_title: Toilet-roll robot
+craft_hint: Ask an adult to cut two joined cups from an egg carton. Turn them over and tape the roll on top. Draw a face. Tape 4 A4 sheets and draw the map with 12 cm squares. Lift the robot from the circle along the same cards, face towards you. Where does each end?
 construction:
   - [
       "Nine squares",

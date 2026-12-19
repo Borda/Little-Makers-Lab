@@ -16,16 +16,19 @@ steps:
 rows: [Pokus, Tip, "Která víc?"]
 variants: [První, Druhý, Třetí]
 reason: Patky jedou s deskou. Vršek chce zůstat na místě, a tak se zpozdí a karton se prohne.
-help: Vystřihněte pruhy. Pomozte s posunem. Při odlepení patky zastavte.
+help: Vystřihněte pruhy, nebo díly věží z ruliček. Pomozte s posunem. Při odlepení patky zastavte.
 challenges:
   - Ukaž, která věž se víc hýbala.
   - Zkus počítat výkyvy po zastavení.
-  - Odhadni a zkus rychlejší pohyb desky.
+  - Odhadni, která věž z ruliček dřív ztratí patro.
 how: 🛠️ Postav dvě věže
 test: 🧪 Porovnej výkyvy
 why: 💡 Pochop, proč se věže hýbou
 improve: 🚀 Vylepši pokus
 gap: Výšky věží
+craft_link: Věže
+craft_title: Věže z ruliček
+craft_hint: Na kartě vynech kroky 1–2. Dospělý vystřihne z krabice proužek a 9 čtverců. Pozor na ostré hrany. Proužkem nakresli čáry, dospělý ruličky rozstříhá. Přilep jen dolní kroužky. Krok 3 z karty opakuj rychleji. Označ věž, která dřív ztratí patro. Stav jako na obr. 4.
 
 construction:
   - [

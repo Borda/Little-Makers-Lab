@@ -1,3 +1,4 @@
+version: v2.0
 model: solar-oven-box
 views:
   preview: { position: [24, -60, 80], target: [9, 3, 3], lens: 40, size: [1440, 880] }
@@ -10,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 5 min
 comparison: drawings/trap.svg
+craft: drawings/craft.svg

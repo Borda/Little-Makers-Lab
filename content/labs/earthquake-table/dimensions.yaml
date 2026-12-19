@@ -6,3 +6,13 @@ card_thickness: 0.045
 foot_length: 3
 stroke: 4
 mark_width: 0.5
+# Optional toilet-roll towers on the same board, feet positions and stroke.
+ring_height: 3
+roll_length: 10
+roll_diameters: [4, 5]
+roll_wall: 0.1
+storeys: [3, 6]
+floor_size: 6
+ring_tape: [2, 1.5, 1]
+marking_band: [16, 3]
+band_overlap: 0.25

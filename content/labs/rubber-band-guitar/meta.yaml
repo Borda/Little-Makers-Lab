@@ -1,4 +1,4 @@
-version: v1.2
+version: v2.0
 model: rubber-band-guitar
 views:
   preview: { position: [12, -30, 25], target: [0, 0, 1.15], scale: 17, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 12 cm
 comparison: drawings/bands.svg
+craft: drawings/craft.svg

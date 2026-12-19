@@ -10,12 +10,29 @@ Failure: Reject dimensions that cannot accommodate the full slider travel or the
 Used by: The local book builder via tools/studio.py.
 """
 
-from math import atan2, cos, dist, isclose, pi, sin, sqrt
+from math import asin, atan2, cos, dist, isclose, pi, sin, sqrt
 
 import bpy
-from geometry import mesh_bounds
+from geometry import flat_disc, mesh_bounds, mesh_object
 from mathutils import Vector
 from studio import box, dimensions, light, material
+
+#: Smallest sideways gap between the rod and the inside of the roll, in centimetres.
+MIN_BORE_GAP = 0.1
+#: Shortest length of piston that stays inside the roll, so the roll keeps it straight.
+MIN_ENGAGEMENT = 3.0
+#: Smallest gap between the lid and the rails or the roll.
+MIN_LID_GAP = 0.2
+#: Space under the roll piston for the folded pin legs and their tape.
+LEG_SPACE = 0.1
+#: Length of cotton bud above the rod, so a hand can hold it as a handle.
+MIN_HANDLE = 0.5
+#: Distance kept between the drawn eye and the closed end of the slot, so the eye stays in view.
+EYE_MARGIN = 0.3
+#: Distance kept between the drawn eye and the open end of the roll, so each mark lands on the roll.
+MOUTH_MARGIN = 0.2
+#: Shortest folded leg that still holds a split pin.
+MIN_LEG = 0.35
 
 
 def _round_part(name, x, y, z, radius, height, finish):
@@ -73,6 +90,323 @@ def _check(label, measured, expected):
     """Allow only Blender's coordinate rounding when comparing centimetres."""
     if not isclose(measured, expected, abs_tol=1e-5):
         raise ValueError(f"{label}: measured {measured} cm, expected {expected} cm")
+
+
+def _tube(name: str, centre: tuple, radius: float, wall: float, length: float, surface, *, along_x: bool):
+    """Model an open cardboard roll or a lid rim as a closed tube mesh.
+
+    Args:
+        name: Blender object name.
+        centre: Centre of the tube in centimetres.
+        radius: Outer radius.
+        wall: Wall thickness.
+        length: Length along the tube's axis.
+        surface: Material for the tube.
+        along_x: Lay the tube on its side along the base when true, stand it upright otherwise.
+
+    Returns:
+        The tube with outer, inner and both end faces.
+    """
+    sides = 64
+    cx, cy, cz = centre
+    vertices = []
+    for r, u in (
+        (radius, -length / 2),
+        (radius, length / 2),
+        (radius - wall, length / 2),
+        (radius - wall, -length / 2),
+    ):
+        for i in range(sides):
+            a, b = r * cos(2 * pi * i / sides), r * sin(2 * pi * i / sides)
+            vertices.append((cx + u, cy + a, cz + b) if along_x else (cx + a, cy + b, cz + u))
+    faces: list[tuple[int, int, int, int]] = []
+    for loop in range(4):
+        start, end = loop * sides, (loop + 1) % 4 * sides
+        faces.extend((start + i, start + (i + 1) % sides, end + (i + 1) % sides, end + i) for i in range(sides))
+    return mesh_object(name, vertices, faces, surface)
+
+
+def _open_channel(name: str, span: tuple, radius: float, wall: float, axis: float, slot: float, surface):
+    """Model the slotted part of a roll lying on its side, open along the top between two centred x positions.
+
+    Args:
+        name: Blender object name.
+        span: Start and end of the channel along the base.
+        radius: Outer radius of the roll.
+        wall: Wall thickness.
+        axis: Height of the roll's axis.
+        slot: Width of the opening along the top.
+        surface: Material for the card.
+
+    Returns:
+        A closed mesh with both cut edges, the outer and inner faces and both ends.
+    """
+    steps = 48
+    loops = []
+    for r in (radius, radius - wall):
+        gap = asin(slot / 2 / r)
+        loops.append([gap + (2 * pi - 2 * gap) * i / steps for i in range(steps + 1)])
+    rows = [
+        [
+            (x, r * sin(a), axis + r * cos(a))
+            for r, angles in zip((radius, radius - wall), loops, strict=True)
+            for a in angles
+        ]
+        for x in span
+    ]
+    vertices = rows[0] + rows[1]
+    count = steps + 1
+    shift = 2 * count
+    faces: list[tuple[int, ...]] = []
+    for i in range(steps):
+        for ring in (0, count):
+            faces.append((ring + i, ring + i + 1, shift + ring + i + 1, shift + ring + i))
+        for end in (0, shift):
+            faces.append((end + i, end + count + i, end + count + i + 1, end + i + 1))
+    for edge in (0, steps):
+        faces.append((edge, count + edge, shift + count + edge, shift + edge))
+    return mesh_object(name, vertices, faces, surface)
+
+
+def _bore_reach(part, axis: float) -> float:
+    """Measure the largest distance of a part's vertices from the roll's axis."""
+    shape = part.evaluated_get(bpy.context.evaluated_depsgraph_get())
+    points = [shape.matrix_world @ vertex.co for vertex in shape.data.vertices]
+    return max(sqrt(point.y**2 + (point.z - axis) ** 2) for point in points)
+
+
+def _rod_reach(crank: tuple, joint: tuple, d: dict, mouth: float) -> float:
+    """Find how far the rod outline reaches sideways to the right of the roll's mouth.
+
+    Args:
+        crank: Plan position of the crank pin from the left edge of the base.
+        joint: Plan position of the piston pin.
+        d: Lab dimensions in centimetres.
+        mouth: Distance of the roll's open end from the left edge of the base.
+
+    Returns:
+        The largest distance from the centre line of any part of the rod inside the roll, or 0.
+
+    Examples:
+        >>> _rod_reach((9, 0), (19, 0), {"rod_inset": 1, "rod": [12, 2]}, 14)
+        1.0
+    """
+    (cx, cy), (jx, jy) = crank, joint
+    length = dist(crank, joint)
+    ux, uy = (jx - cx) / length, (jy - cy) / length
+    half, inset = d["rod"][1] / 2, d["rod_inset"]
+    ends = ((cx - ux * inset, cy - uy * inset), (jx + ux * inset, jy + uy * inset))
+    near, far = ([(ex - side * half * uy, ey + side * half * ux) for side in (-1, 1)] for ex, ey in ends)
+    outline = [near[0], near[1], far[1], far[0]]
+    reach = [abs(y) for x, y in outline if x >= mouth]
+    for (x0, y0), (x1, y1) in zip(outline, outline[1:] + outline[:1], strict=True):
+        if (x0 - mouth) * (x1 - mouth) < 0:
+            reach.append(abs(y0 + (mouth - x0) * (y1 - y0) / (x1 - x0)))
+    return max(reach, default=0.0)
+
+
+def _check_lid(d: dict) -> tuple[float, float]:
+    """Keep each lid clear of the rails, the roll, the base edges and the squares at B.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Returns:
+        The distance from O to the nearest rail corner and the folded leg of the pivot pin.
+
+    Raises:
+        ValueError: If a lid catches a rail or the roll, overhangs the base or is too small for B.
+    """
+    width, depth = d["board"]
+    corner = dist((d["origin"], 0), (width - d["rail"][0], d["channel"] / 2))
+    mouth = width - d["fish_from_right"] - d["roll_length"]
+    for size in d["lid_diameters"]:
+        radius = size / 2
+        if radius + MIN_LID_GAP > min(corner, mouth - d["origin"]):
+            raise ValueError("The lid catches a rail or the roll")
+        if radius > min(d["origin"], depth / 2):
+            raise ValueError("The lid overhangs the base")
+        if max(d["offsets"]) + d["spacer"] / sqrt(2) > radius - d["lid_wall"]:
+            raise ValueError("A square at B overhangs the lid rim")
+    leg = d["pin_length"] - d["lid_wall"] - d["card"]
+    if leg <= MIN_LEG:
+        raise ValueError("The pivot pin is too short for the lid and the base")
+    return corner, leg
+
+
+def _roll_build(d: dict, outer: float, land: float, finishes: tuple) -> dict:
+    """Build one roll, its piston and the lid crank stack, then measure the heights that set the rod level.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        outer: Outer diameter of the roll.
+        land: Height of the top of the base.
+        finishes: Card, piston, lid and cotton materials.
+
+    Returns:
+        Measured heights and counts for the pose checks and the log.
+
+    Raises:
+        ValueError: If the piston does not fit the roll or the rod cannot lie level above the lid rim.
+    """
+    kraft, blue, plastic, cotton = finishes
+    width, t = d["board"][0], d["card"]
+    exit_ = width - d["fish_from_right"]
+    mouth = exit_ - d["roll_length"]
+    if sqrt(outer * t - t**2) >= d["channel"] / 2:
+        raise ValueError("The roll rests on the rails instead of the base")
+    axis, inner = land + outer / 2, outer / 2 - d["roll_wall"]
+    closed = exit_ - d["slot_stop"] - width / 2
+    channel = _open_channel(
+        "Toilet roll", (mouth - width / 2, closed), outer / 2, d["roll_wall"], axis, d["slot_width"], kraft
+    )
+    ring = _tube(
+        "Toilet roll end",
+        (closed + d["slot_stop"] / 2, 0, axis),
+        outer / 2,
+        d["roll_wall"],
+        d["slot_stop"],
+        kraft,
+        along_x=True,
+    )
+    (start, _), _, (low, top) = mesh_bounds(channel)
+    (_, end), _, (_, high) = mesh_bounds(ring)
+    _check("Roll length", end - start, d["roll_length"])
+    _check("Roll diameter", high - low, outer)
+    _check("Slot opening", high - top, outer / 2 - sqrt((outer / 2) ** 2 - (d["slot_width"] / 2) ** 2))
+    length, breadth = d["roll_piston"]
+    if breadth >= 2 * inner:
+        raise ValueError("The roll piston is wider than the roll")
+    chord = sqrt(inner**2 - (breadth / 2) ** 2)
+    joint = d["origin"] + d["offsets"][0] + d["rod"][0] - 2 * d["rod_inset"] - width / 2
+    piston = box(
+        "Roll piston",
+        (joint - d["piston_inset"] + length / 2, 0, axis - chord + t / 2),
+        (length, breadth, t),
+        blue,
+        0.012,
+    )
+    if _bore_reach(piston, axis) > inner + 1e-6 or inner - chord < LEG_SPACE:
+        raise ValueError("The roll piston catches the roll or leaves no room for the pin legs")
+    square = box("Roll spacer", (joint, 0, axis - chord + 1.5 * t), (d["spacer"], d["spacer"], t), kraft, 0.012)
+    target = mesh_bounds(square)[2][1]
+    if sqrt(d["spacer"] ** 2 / 2 + (target - axis) ** 2) > inner:
+        raise ValueError("The square on the roll piston catches the roll")
+    o = d["origin"] - width / 2
+    face = flat_disc("Lid face", (o, 0, land + d["lid_wall"] / 2), max(d["lid_diameters"]) / 2, d["lid_wall"], plastic)
+    rim = _tube(
+        "Lid rim",
+        (o, 0, land + d["lid_rim"] / 2),
+        max(d["lid_diameters"]) / 2,
+        d["lid_wall"],
+        d["lid_rim"],
+        plastic,
+        along_x=False,
+    )
+    base = mesh_bounds(face)[2][1]
+    count = round((target - base) / t)
+    for level in range(count):
+        top = box(
+            "Lid square",
+            (o + d["offsets"][0], 0, base + (level + 0.5) * t),
+            (d["spacer"], d["spacer"], t),
+            kraft,
+            0.012,
+        )
+    crank_end = mesh_bounds(top)[2][1]
+    bud = _round_part(
+        "Cotton bud", o + d["offsets"][0], 0, land + d["bud_length"] / 2, d["bud_width"] / 2, d["bud_length"], cotton
+    )
+    rim_gap = min(crank_end, target) - mesh_bounds(rim)[2][1]
+    handle = mesh_bounds(bud)[2][1] - max(crank_end, target) - t
+    if rim_gap < MIN_BORE_GAP or handle < MIN_HANDLE:
+        raise ValueError("The rod catches the lid rim or the cotton bud is too short to hold")
+    return {
+        "mouth": mouth,
+        "exit": exit_,
+        "axis": axis,
+        "inner": inner,
+        "floor": inner - chord,
+        "target": target,
+        "crank_end": crank_end,
+        "count": count,
+        "rim_gap": rim_gap,
+        "handle": handle,
+    }
+
+
+def _roll_poses(d: dict, built: dict) -> dict:
+    """Sample both pin holes in the roll and check grip, side gap, stroke and the eye in the slot.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        built: Measured heights from the roll build.
+
+    Returns:
+        For each crank radius, the piston edge limits, smallest side gap, smallest grip and eye limits.
+
+    Raises:
+        ValueError: If the piston slips out, the rod rubs the roll, the eye hides or the stroke differs.
+    """
+    t, span = d["card"], d["rod"][0] - 2 * d["rod_inset"]
+    low, high = min(built["crank_end"], built["target"]), max(built["crank_end"], built["target"]) + t
+    rise = max(abs(low - built["axis"]), abs(high - built["axis"]))
+    half = sqrt(built["inner"] ** 2 - rise**2)
+    window = built["exit"] - d["slot_stop"] - EYE_MARGIN
+    results = {}
+    for radius in d["offsets"]:
+        edges, gaps, grips, eyes = [], [], [], []
+        # Sample every 5 degrees, including both dead centres, to find the tightest side gap.
+        for index in range(72):
+            x, y = d["origin"] + radius * cos(index * pi / 36), radius * sin(index * pi / 36)
+            joint = x + sqrt(span**2 - y**2)
+            left = joint - d["piston_inset"]
+            edges.append(left + d["roll_piston"][0])
+            grips.append(min(edges[-1], built["exit"]) - max(left, built["mouth"]))
+            gaps.append(half - _rod_reach((x, y), (joint, 0), d, built["mouth"]))
+            eyes.append(joint + d["eye_from_pin"])
+        if min(grips) < MIN_ENGAGEMENT:
+            raise ValueError(f"The piston slips out of the roll: {min(grips):.2f} cm left inside")
+        if min(gaps) < MIN_BORE_GAP:
+            raise ValueError(f"The rod rubs the inside of the roll: gap {min(gaps):.2f} cm")
+        if max(eyes) > window:
+            raise ValueError("The eye hides under the closed end of the roll")
+        if min(eyes) < built["mouth"] + MOUTH_MARGIN:
+            raise ValueError("The eye leaves the open end of the roll, so its mark misses the roll")
+        _check("Roll stroke", max(edges) - min(edges), 2 * radius)
+        if (max(edges) > built["exit"]) != (radius == max(d["offsets"])):
+            raise ValueError("The snout must leave the roll only with the outer hole")
+        results[radius] = (min(edges), max(edges), min(gaps), min(grips), min(eyes), max(eyes))
+    return results
+
+
+def _roll_route(d: dict, board) -> None:
+    """Check the toilet-roll cylinder and lid crank for both roll sizes, then hide them from the render."""
+    finishes = (
+        material("Roll card", (0.72, 0.52, 0.31), (7, 22, 12), 0.02),
+        material("Roll piston card", (0.035, 0.27, 0.58), (15, 18, 18), 0.018),
+        material("Lid plastic", (0.92, 0.92, 0.88), (10, 10, 10), 0.004, 0.35),
+        material("Cotton", (0.98, 0.98, 0.96), (30, 30, 30), 0.01),
+    )
+    corner, leg = _check_lid(d)
+    print(f"Lid crank: rail corner {corner:.2f} cm from O, pivot pin legs {leg:.2f} cm under the base")
+    land = mesh_bounds(board)[2][1]
+    for outer in d["roll_diameters"]:
+        before = set(bpy.data.objects)
+        built = _roll_build(d, outer, land, finishes)
+        print(
+            f"Roll {outer:g} cm: piston {built['floor']:.2f} cm above the roll floor, {built['count']} squares on the lid, "
+            f"rod {built['crank_end'] - built['target']:+.2f} cm off level, {built['rim_gap']:.2f} cm above the rim, "
+            f"handle {built['handle']:.2f} cm"
+        )
+        for radius, (near, far, gap, grip, eye_near, eye_far) in _roll_poses(d, built).items():
+            print(
+                f"  Hole {radius:g} cm: piston edge {near:.2f} to {far:.2f} cm, roll end {built['exit']:.2f} cm, "
+                f"side gap {gap:.2f} cm, grip {grip:.2f} cm, eye {eye_near:.2f} to {eye_far:.2f} cm"
+            )
+        for part in set(bpy.data.objects) - before:
+            part.hide_render = True
+            part.hide_set(True)
 
 
 def assemble() -> None:
@@ -164,6 +498,7 @@ def assemble() -> None:
         _check("Spacer base", mesh_bounds(spacer)[2][0], height[1])
         _check("Spacer top", mesh_bounds(spacer)[2][1], mesh_bounds(rod)[2][0])
         _pin(px, py, bottom, mesh_bounds(rod)[2][1], d, metal, tape)
+    _roll_route(d, board)
 
     # The artwork sits on the original parts and travels with the right edge of the slider.
     green = material("Leaf green pencil", (0.29, 0.66, 0.10), (26, 24, 25), 0.004)

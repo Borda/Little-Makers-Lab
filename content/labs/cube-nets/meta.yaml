@@ -1,4 +1,4 @@
-version: v1.1
+version: v2.0
 model: cube-nets
 views:
   preview: { position: [18, -38, 58], target: [0, 0, 0], scale: 30, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 3 × 3 cm
 comparison: drawings/arrangements.svg
+craft: drawings/craft.svg

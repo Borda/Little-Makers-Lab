@@ -21,3 +21,15 @@ box_inside: 5
 box_height: 3
 targets: [10, 14, 18]
 marker_height: 0.04
+# Optional toilet-roll tower. The same arm, cab, cube, box and marks; the pivot stays above the base centre.
+base: 12
+roll_length: 10
+roll_diameters: [4, 5]
+top_plate: 7
+roll_tape: [2, 1.5, 1]
+# Bottle-cap hub glued open side down on the top plate. The split pin passes the arm and the cap's top face only.
+cap_diameter: 3
+cap_height: 1.2
+cap_wall: 0.12
+# Inside diameter of a smooth-edged can lid's rim, checked as an alternative top for the roll.
+lid_inside: 6.9

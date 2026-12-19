@@ -14,6 +14,34 @@ The paper-clip anchors and taut-versus-slack comparison come from the [Scientifi
 
 The [geometry](dimensions.yaml) represents a pair of matching cups and a 298 cm free span from an approximately 3 m cord. The opening shows the cord coiled on a tabletop for readability. The trial drawing shows the same cord stretched straight and allowed to sag. Blender measured a 298 cm free span across both taut trials. The sagging check used the same cord across a 285 cm span with a 38.0 cm drop. The 2.8 mm holes admit the 1.6 mm cord and the clips fit flat behind the bases.
 
+## 🥫 Can telephone
+
+The optional [can telephone sheet](drawings/craft.svg) adds a sturdier pair made from two clean food cans and compares it with the cup telephone. The cup route stays complete. Its last challenge now asks the child to build the can telephone and guess which one sounds louder, and the card footer links to the sheet. The light-touch idea from the old third challenge moves into the sheet, where the child tries it on both telephones.
+
+- Picture 1 shows the loose parts: two cans, tape, two paper clips and a new cotton string laid beside the cup telephone's string, so both are 3 m long. Beside the adult symbol it shows the adult's tools: a hammer, a nail, a clothes peg and a wooden board. The labels give the example can diameter, nail diameter and length, and tape width.
+- Picture 2: an adult checks that each rim is smooth and folds short pieces of tape over it all round. The enlargement shows the tape covering both sides of the cut edge. The adult cuts seven 4 cm strips per 7.3 cm can and overlaps them around the rim.
+- Picture 3: an adult stands each can upside down on its taped rim on a wooden board and taps a nail through the centre of the base with a hammer. A clothes peg grips the nail, so the adult's fingers hold the end of the peg, away from the nail and the hammer. An enlarged top view of the base marks the centre where two dashed lines cross. The nail goes in from outside, so the torn edge of the hole faces into the can, under the clip.
+- Picture 4: the child threads the string through each centre hole, ties a clip on the inside as in the cup guide and pulls gently until each clip lies flat. An enlarged view into one can shows the string coming through the hole and tied round the middle of the clip, which lies across the hole on the inside tape. The side view shows the loose end passing through the base and out of the open mouth to reach the clip.
+- Picture 5 is the record grid. The same two people say the same word just as quietly into each telephone, with the string tight, touched by a finger and loose. Both rows are marked with the same 3 m string. The child marks the louder telephone in each column.
+- The adult box adds the can rules in both languages. The hint and pictures 2 and 3 repeat them where the steps happen, with the hammer and the board. The English `why` heading was shortened to one line so that the longer adult box still fits on the card.
+
+Model results from `make model cup-telephone`. The script builds both can sizes beside the cups and hides them from renders, so the opening image is unchanged. Can sizes are design assumptions for a small and a common food can, not measured local cans.
+
+| Check                                      | 6.5 cm can | 7.3 cm can |
+| ------------------------------------------ | ---------- | ---------- |
+| Free cord between the bases (cm)           | 298        | 298        |
+| Nail hole for the 1.6 mm cord (mm)         | 3.0        | 3.0        |
+| Clip clearance inside the flat base (cm)   | 1.59       | 1.99       |
+| Rim tape on each side of the cut edge (cm) | 0.94       | 0.94       |
+| 4 cm tape pieces round the rim (count)     | 6          | 7          |
+| Nail left above the base seam (cm)         | 4.6        | 4.6        |
+
+- The free cord matches the cup telephone exactly, so string length is not a difference between the two telephones.
+- The clip wires lie 0.345 cm from the hole centre, outside the 0.23 cm burr, so each clip lies flat across the hole.
+- The upturned can stands on its taped rim on the board, and the nail head stays clear of the base seam for the hammer.
+
+This is a geometry check. Which telephone sounds louder, whether a base dents before the nail goes through and how well the tape holds still need a physical build and a child trial. The torn edge of each nail hole faces into the can. Whether a child's fingers reach it while seating the clip is unchecked. The model predicts no winner. Estimated cost is reused cans, a second 3 m of cotton string and two clips, within about CZK 50. No prices have been checked. The card lists only the cup supplies, because the supply symbols have no can, nail or hammer yet.
+
 ## 🔬 Checked science
 
 - Your voice shakes the air in the cup, which shakes the cup base.[^1]
@@ -23,6 +51,7 @@ The [geometry](dimensions.yaml) represents a pair of matching cups and a 298 cm 
 
 ## 📝 Changelog
 
+- **v2.0** — Add an optional household-parts build, *Tin-can telephone*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build, reword the explanation.
 - **v1.2** — Rewrite the test steps and safety wording, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cup telephone* with Czech and English instructions, printable illustrations and a 3D assembly model.

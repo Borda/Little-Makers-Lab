@@ -2,18 +2,23 @@
 
 Purpose: Show how wide paper strips cross in the base and bend up to support narrow woven rows.
 Scope: Make an example of each rim height from the same footprint and show the clay egg
-    before the tilt. Measurements use centimetres. Paper is static, with no simulation of bending,
-    adhesion or escape during the tilt trial.
+    before the tilt. Also check the optional egg-carton nest: a bare and a cotton-lined cup for
+    the drop test, for two assumed cup widths, with the smaller clay egg resting inside.
+    Measurements use centimetres. Paper, pulp and cotton are static, with no simulation of bending,
+    adhesion, the drop or escape during the tilt trial.
 Usage: Run make model bird-nest or make lab bird-nest from the project root.
 Outputs: Add woven paper, a clay egg and a cardboard back to each setup in the shared Blender
     studio. Print measured dimensions, egg clearance and backing margins in the Blender log.
-Failure: Raise ValueError if the bands have too little overlap or the baskets and eggs do not fit.
+    The carton cups stay hidden from renders.
+Failure: Raise ValueError if the bands have too little overlap, the baskets and eggs do not fit,
+    or the small egg cannot drop into a carton cup and rest below its rim.
 Used by: tools/studio.py prepares the two publication views of the basket comparison.
 """
 
-from math import isclose
+from math import cos, hypot, isclose, pi, sin
 
 import bpy
+from geometry import check_length, mesh_bounds, mesh_object
 from studio import box, dimensions, light, material
 
 
@@ -64,6 +69,131 @@ def _band(name, center_x, side, row, width, thickness, mat):
     return _ribbon(name, vertices + vertices[:2], thickness, mat)
 
 
+def _clay_egg(size, location, mat):
+    """Shape a smooth clay egg of the given length and width, lying along the x axis."""
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=32)
+    egg = bpy.context.object
+    egg.name = "Clay egg"
+    for point in egg.data.vertices:
+        # Taper one end to retain the shape when testing the long and short axes.
+        point.co.y *= 1 - 0.22 * point.co.x
+        point.co.z *= 1 - 0.22 * point.co.x
+    egg.dimensions = (size[0], size[1], size[1])
+    egg.location = location
+    egg.data.materials.append(mat)
+    for face in egg.data.polygons:
+        face.use_smooth = True
+    return egg
+
+
+def _inner_radius(z, d, mouth):
+    """Read the inside radius of a carton cup at a height above the table."""
+    wall, top = d["cup_wall"], max(d["cup_rims"])
+    floor = d["cup_floor"] / 2
+    return floor + (mouth / 2 - floor) * (z - wall) / (top - wall)
+
+
+def _carton_cup(name, center, rim, d, mouth, mat):
+    """Build a closed carton cup with a flat floor, tapered walls and a rim trimmed at the given height."""
+    wall, sides = d["cup_wall"], 64
+    rings = [
+        (0, _inner_radius(wall, d, mouth) + wall),
+        (rim, _inner_radius(rim, d, mouth) + wall),
+        (rim, _inner_radius(rim, d, mouth)),
+        (wall, _inner_radius(wall, d, mouth)),
+    ]
+    cx, cy, cz = center
+    vertices = [
+        (cx + r * cos(2 * pi * k / sides), cy + r * sin(2 * pi * k / sides), cz + z)
+        for z, r in rings
+        for k in range(sides)
+    ]
+    vertices += [(cx, cy, cz + wall), (cx, cy, cz)]
+    faces = [
+        (ring * sides + k, ring * sides + (k + 1) % sides, (ring + 1) * sides + (k + 1) % sides, (ring + 1) * sides + k)
+        for ring in range(3)
+        for k in range(sides)
+    ]
+    inner, outer = len(vertices) - 2, len(vertices) - 1
+    faces += [(3 * sides + k, 3 * sides + (k + 1) % sides, inner) for k in range(sides)]
+    faces += [((k + 1) % sides, k, outer) for k in range(sides)]
+    return mesh_object(name, vertices, faces, mat)
+
+
+def _wall_gap(egg, d, mouth, rim):
+    """Measure the smallest sideways gap between the egg and the cup wall below the rim."""
+    centre = egg.location
+    gaps = []
+    for vertex in egg.data.vertices:
+        point = egg.matrix_world @ vertex.co
+        if point.z <= rim:
+            radial = hypot(point.x - centre.x, point.y - centre.y)
+            gaps.append(_inner_radius(point.z, d, mouth) - radial)
+    return min(gaps)
+
+
+def _carton_nests(clay, d) -> None:
+    """Measure bare and lined carton cups for the drop test and the trimmed rims for the tilt test.
+
+    The cups stand beside the paper baskets and stay hidden, so the opening render is unchanged.
+    Raise ValueError when the egg cannot pass the mouth, wedges on the taper or sits above the rim.
+    """
+    pulp = material("Grey moulded pulp", (0.47, 0.45, 0.41), (14, 14, 14), 0.03)
+    cotton = material("Cotton wool", (0.93, 0.93, 0.90), (30, 30, 30), 0.05, 0.95)
+    length, width = d["small_egg"]
+    wall, layer, drop, top = d["cup_wall"], d["cotton_layer"], d["drop_height"], max(d["cup_rims"])
+    parts = []
+    for row, mouth in enumerate(d["cup_mouths"]):
+        y = 2 * d["board_side"] + row * d["cup_spacing"]
+        mouth_gap = mouth - length
+        if mouth_gap < 0.5:
+            raise ValueError(f"A lying egg needs room to drop into the cup, mouth gap {mouth_gap:.2f} cm")
+        readings = []
+        for column, lining in enumerate((0, layer)):
+            x = (column - 0.5) * d["cup_spacing"]
+            cup = _carton_cup("Carton cup", (x, y, 0), top, d, mouth, pulp)
+            parts.append(cup)
+            if lining:
+                bpy.ops.mesh.primitive_cone_add(
+                    vertices=64,
+                    radius1=_inner_radius(wall, d, mouth),
+                    radius2=_inner_radius(wall + lining, d, mouth),
+                    depth=lining,
+                    location=(x, y, wall + lining / 2),
+                )
+                bpy.context.object.name = "Cotton wool lining"
+                bpy.context.object.data.materials.append(cotton)
+                parts.append(bpy.context.object)
+            landing = wall + lining
+            egg = _clay_egg((length, width), (x, y, landing + width / 2), clay)
+            parts.append(egg)
+            bpy.context.view_layer.update()
+            (low, high), _, (bottom, rim) = mesh_bounds(cup)
+            check_length("Cup rim height", rim - bottom, top)
+            gap = _wall_gap(egg, d, mouth, top)
+            above_centre = top - (landing + width / 2)
+            if gap < 0 or above_centre <= 0:
+                raise ValueError(f"The egg must rest on the floor below the rim, wall gap {gap:.2f} cm")
+            if landing + drop <= top:
+                raise ValueError("Release the egg above the rim so it falls clear into the cup")
+            readings.append((gap, above_centre, landing + drop, high - low))
+        (bare_gap, bare_rim, bare_release, outside), (lined_gap, lined_rim, lined_release, _) = readings
+        rims = ", ".join(f"{rim:g} cm {rim - wall - width / 2:+.2f}" for rim in d["cup_rims"])
+        margin = (d["board_side"] - outside) / 2
+        if margin <= 0:
+            raise ValueError("The taped cup must fit on its card")
+        print(
+            f"Carton cup, {mouth:g} cm mouth: {outside:.2f} cm outside at the rim, {margin:.2f} cm card margin, "
+            f"{mouth_gap:.2f} cm wider than the {length:g} cm egg; bare {bare_gap:.2f} cm wall gap, rim "
+            f"{bare_rim:.2f} cm above the egg centre, release {bare_release:.2f} cm; lined {lined_gap:.2f} cm wall gap, "
+            f"rim {lined_rim:.2f} cm above the egg centre, release {lined_release:.2f} cm; "
+            f"trimmed rims against the bare egg centre: {rims}"
+        )
+    for part in parts:
+        part.hide_render = True
+        part.hide_set(True)
+
+
 def assemble() -> None:
     """Place the three rim heights and measure their fit with the same egg."""
     d = dimensions()
@@ -105,18 +235,9 @@ def assemble() -> None:
             _band(f"Wall row {row + 1}", center_x, side, row, band_width, thickness, palette[row])
             for row in range(rows)
         ]
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=32)
-        egg = bpy.context.object
-        egg.name = "Clay egg"
-        for point in egg.data.vertices:
-            # Taper one end to retain the shape when testing the long and short axes.
-            point.co.y *= 1 - 0.22 * point.co.x
-            point.co.z *= 1 - 0.22 * point.co.x
-        egg.dimensions = (d["egg_length"], d["egg_diameter"], d["egg_diameter"])
-        egg.location = (center_x, 0, d["egg_diameter"] / 2 + 2 * thickness)
-        egg.data.materials.append(clay)
-        for face in egg.data.polygons:
-            face.use_smooth = True
+        egg = _clay_egg(
+            (d["egg_length"], d["egg_diameter"]), (center_x, 0, d["egg_diameter"] / 2 + 2 * thickness), clay
+        )
 
         bpy.context.view_layer.update()
         backing_top = backing.location.z + backing.dimensions.z / 2
@@ -138,5 +259,6 @@ def assemble() -> None:
             f"{clearance:.2f} cm egg clearance; {overlap:.2f} cm estimated band overlap"
         )
 
+    _carton_nests(clay, d)
     light((-13, -16, 25), (0, 0, 0), 3900, 17)
     light((17, 15, 23), (0, 0, 0), 2650, 16)

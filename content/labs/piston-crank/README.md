@@ -29,6 +29,31 @@ The model assumes flat stock, 0.25 cm pins in 0.30 cm holes and low heads 0.12 c
 
 The six-page Czech guide was proofed in both editions. The PDF cutting sheet retains the original part outlines and 50 × 50 mm calibration square. The links to the sheet and back to the guide were checked.
 
+## 🧻 Toilet-roll cylinder
+
+The optional [toilet-roll sheet](drawings/craft.svg) turns the same linkage into a piston that slides inside a real cylinder. The guide gains a seventh page, linked from the footer of every instruction page. The cardboard route, its cutting sheet and its steps are unchanged. Only the last challenge changes: it asks what stroke the child expects in the roll with A and with B.
+
+- Tape the base to the table at the corners. The base keeps its rails, centre line and fish mark. The red crank and the card piston come off.
+- An adult shortens a toilet roll to 8.5 cm using the full-size strip. They cut a 2 cm slot along the top, open at one end and stopping 1.8 cm before the other. The roll lies on the centre line between the rails, its closed end level with the fish mark, and is taped to the base along both sides.
+- A plastic lid 9–10 cm across, rim up, turns on the split pin at O. An adult pierces it at O, A (1.5 cm) and B (3 cm), so the strokes stay 3 and 6 cm.
+- A narrower piston, 7 × 3.4 cm, joins the rod with a square and a split pin as in step 4 and slides into the open end of the roll. Its long edges ride on the inside of the roll.
+- Half a cotton bud, cotton end up, goes down through the rod, 4–6 squares and hole A. The squares lift the rod level with its piston end. The bud is the crank pin and the handle. With an adult present, move the bud, rod and stack from A to B and back to A. Start each clockwise turn with the holes pointing right.
+- The crocodile's eye sits 2.5 cm from the piston pin, at the dot on the full-size piston. The child marks the tape beside the slot at the eye at each turning point and measures between the two marks from zero on the ruler. The snout leaves the roll by the fish only when the bud is in B.
+
+Model results from `make model piston-crank`. The script builds the roll, lid, squares and bud beside the card model and hides them from renders, so the opening image is unchanged.
+
+| Roll across (cm) | Piston above roll floor (cm) | Squares on lid | Rod off level (cm) | Rod above lid rim (cm) | Handle above rod (cm) | Side gap A / B (cm) |
+| ---------------: | ---------------------------: | -------------: | -----------------: | ---------------------: | --------------------: | ------------------: |
+|                4 |                         1.05 |              6 |              +0.15 |                   0.75 |                  1.55 |         0.69 / 0.30 |
+|                5 |                         0.71 |              4 |              -0.11 |                   0.30 |                  2.04 |         0.89 / 0.49 |
+
+- The roll's open end sits 15.3 cm and its closed end 23.8 cm from the left edge of the base. The piston's right edge runs from 20.00 to 23.00 cm with A and from 18.50 to 24.50 cm with B, so the strokes measure 3.00 and 6.00 cm as on the rails. At least 4.70 cm (A) and 3.20 cm (B) of piston stay inside the roll.
+- The eye travels from 17.00 to 20.00 cm with A and from 15.50 to 21.50 cm with B. The slot ends at 22.0 cm, so the eye stays in view and every mark lands at least 0.2 cm inside the open end.
+- The side gap is the smallest space between the rod and the inside of the roll, sampled every 5° of a full turn. A 4 cm roll left at 10 cm long rubs the rod at B, which is why the strip shortens it.
+- The lid stays at least 0.42 cm from the rail corners, 5.42 cm from O. The pivot pin's legs fold 1.10 cm under the base. The squares at B stay inside a 9 cm lid.
+
+This is a geometry check with assumed household sizes: rolls 4–5 cm across with 0.1 cm walls, a lid rim 1 cm high, a cotton-bud stick 0.25 cm thick and 3.75 cm long. With the 5 cm roll, a rim higher than about 1.3 cm would touch the rod. Friction of the piston in the roll, whether it rocks round the roll, stiffness of a paper cotton-bud stick, wear of the holes and use by children remain untested. The roll route needs two split pins again, at O and at the piston joint. Estimated extra material cost is under CZK 50 for a cotton bud, two split pins, a reused roll and lid, and one more printed page. No prices have been checked. The full-size parts use the values in `dimensions.yaml` and must be redrawn if they change.
+
 ## 📚 Sources and adaptations
 
 - [NASA’s Bore and Stroke](https://www.grc.nasa.gov/www/K-12/airplane/stroke.html) describes the two extremes of piston travel half a revolution apart. The cardboard linkage isolates that geometry. Two pin holes let the child change the crank radius while keeping the connecting rod length fixed.
@@ -42,6 +67,7 @@ The six-page Czech guide was proofed in both editions. The PDF cutting sheet ret
 
 ## 📝 Changelog
 
+- **v2.0** — Add an optional household-parts build, *Piston in a toilet roll*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add a check-square step, correct the rail offset to 21 mm and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.

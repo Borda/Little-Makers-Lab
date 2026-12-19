@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215">
+  <defs>
+    <g id="scissors" fill="none" stroke="#BC3B25" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="-2.1" cy="-2.2" r="1.6"/>
+      <circle cx="-2.1" cy="2.2" r="1.6"/>
+      <path d="M-0.7-1.6 6 2.8M-0.7 1.6 6-2.8"/>
+    </g>
+    <!-- The adult action symbol from content/guide/actions/adult.svg, 64 units wide. -->
+    <g id="adult" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M7 58Q8 37 32 37Q56 37 57 58Z" fill="#ff7c15"/>
+      <circle cx="32" cy="23" r="18" fill="#ffce91"/>
+      <path d="M14 23Q12 4 32 4Q51 4 50 22Q39 20 33 12Q26 20 14 23Z" fill="#a34e28"/>
+      <path d="M24 24V26M40 24V26M28 32Q32 36 36 32M19 56V51M45 56V51"/>
+    </g>
+    <g id="pencil">
+      <path d="M0 0 3.2-1.4V1.4Z" fill="#E8BF90" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
+      <path d="M0 0 1.1-0.48V0.48Z" fill="#153449"/>
+      <path d="M3.2-1.4H17V1.4H3.2Z" fill="#F0AB31" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
+      <path d="M17-1.4H19.5V1.4H17Z" fill="#E57D8C" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- Full-size card square. Trace and cut four: two make the bump, two the packing. -->
+  <rect id="card-square" x="6" y="9" width="60" height="60" fill="#FFF6DD" stroke="#153449" stroke-width="0.7"/>
+  <text x="36" y="38" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="9" text-anchor="middle" fill="#153449">4×</text>
+  <text x="36" y="51" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">6 × 6 cm</text>
+  <use href="#scissors" transform="translate(6 6) rotate(90)"/>
+  <use href="#adult" transform="translate(11 0.6) scale(0.125)"/>
+  <!-- Calibration square. -->
+  <rect id="calibration-square" x="72" y="14" width="50" height="50" fill="none" stroke="#153449" stroke-width="0.6"/>
+  <text x="97" y="40.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5" text-anchor="middle" fill="#153449">5 × 5 cm</text>
+  <!-- Step 1: four whole rolls from one pack. A ruler laid across touches all four tops. -->
+  <rect x="125.4" y="2" width="44" height="68" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="132.3" cy="8.9" r="4.3" fill="#153449"/>
+  <text x="132.3" y="10.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">1</text>
+  <path d="M130.05 33.86 A4.36 1.19 -5.1 0 0 138.75 33.14 L138.75 51.64 A4.36 1.19 -5.1 0 1 130.05 52.36Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <ellipse cx="134.4" cy="33.5" rx="4.36" ry="1.19" transform="rotate(-5.1 134.4 33.5)" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="134.4" cy="33.5" rx="4.05" ry="1.11" transform="rotate(-5.1 134.4 33.5)" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <path d="M138.56 33.86 A4.36 1.19 -5.1 0 0 147.26 33.14 L147.26 51.64 A4.36 1.19 -5.1 0 1 138.56 52.36Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <ellipse cx="142.91" cy="33.5" rx="4.36" ry="1.19" transform="rotate(-5.1 142.91 33.5)" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="142.91" cy="33.5" rx="4.05" ry="1.11" transform="rotate(-5.1 142.91 33.5)" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <path d="M147.07 33.86 A4.36 1.19 -5.1 0 0 155.77 33.14 L155.77 51.64 A4.36 1.19 -5.1 0 1 147.07 52.36Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <ellipse cx="151.42" cy="33.5" rx="4.36" ry="1.19" transform="rotate(-5.1 151.42 33.5)" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="151.42" cy="33.5" rx="4.05" ry="1.11" transform="rotate(-5.1 151.42 33.5)" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <path d="M155.58 33.86 A4.36 1.19 -5.1 0 0 164.28 33.14 L164.28 51.64 A4.36 1.19 -5.1 0 1 155.58 52.36Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <ellipse cx="159.93" cy="33.5" rx="4.36" ry="1.19" transform="rotate(-5.1 159.93 33.5)" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="159.93" cy="33.5" rx="4.05" ry="1.11" transform="rotate(-5.1 159.93 33.5)" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <path d="M128.68 33.76 L164.2 33.76 L165.65 32.32 L130.13 32.32Z" fill="#F6D55C" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M128.68 34.22 L164.2 34.22 L164.2 33.76 L128.68 33.76Z" fill="#C9A43A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M164.2 34.22 L165.65 32.78 L165.65 32.32 L164.2 33.76Z" fill="#C9A43A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M129.98 33.76 L130.48 33.26" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M132.75 33.76 L133.03 33.48" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M135.53 33.76 L136.03 33.26" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M138.3 33.76 L138.58 33.48" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M141.08 33.76 L141.58 33.26" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M143.85 33.76 L144.13 33.48" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M146.63 33.76 L147.13 33.26" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M149.4 33.76 L149.68 33.48" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M152.18 33.76 L152.68 33.26" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M154.95 33.76 L155.23 33.48" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M157.73 33.76 L158.23 33.26" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M160.5 33.76 L160.78 33.48" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M163.28 33.76 L163.78 33.26" fill="none" stroke="#153449" stroke-width="0.3" stroke-linecap="round"/>
+  <text x="147.4" y="64" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">4×</text>
+  <text x="147" y="24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#153449">≈ 10 cm</text>
+  <path d="M127 33V52M126 33H128M126 52H128" stroke="#153449" stroke-width=".45"/>
+  <!-- Step 2: turn the seat upside down and tape each roll 1 cm from both edges. The enlarged corner shows the tape. -->
+  <rect x="0.6" y="73.5" width="84" height="68" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="7.5" cy="80.4" r="4.3" fill="#153449"/>
+  <text x="7.5" y="82.1" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">2</text>
+  <g transform="translate(0 -1.6)">
+    <g stroke="#153449" stroke-width=".45" fill="#C9A57A">
+      <rect x="15" y="77" width="28" height="28" fill="#F4D6AE"/>
+      <circle cx="21.5" cy="83.5" r="4.5"/>
+      <circle cx="36.5" cy="83.5" r="4.5"/>
+      <circle cx="21.5" cy="98.5" r="4.5"/>
+      <circle cx="36.5" cy="98.5" r="4.5"/>
+    </g>
+    <path d="M41 83.5H43L49 86M36.5 77V79L49 81" stroke="#1C62A4" stroke-width=".5" fill="none"/>
+    <text x="63" y="94" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#153449">14 × 14 cm</text>
+    <text x="57" y="86" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#153449">1 cm</text>
+  </g>
+  <g opacity="0.35">
+    <path d="M10.07 134.87 L40.16 134.87 L31.14 125.84 L1.04 125.84Z" fill="#F4D6AE" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+    <path d="M10.07 135.51 L40.16 135.51 L40.16 134.87 L10.07 134.87Z" fill="#D9B386" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+    <path d="M10.07 135.51 L1.04 126.48 L1.04 125.84 L10.07 134.87Z" fill="#D9B386" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+    <path d="M13.7 127.18 L11.33 126.64 L12.18 126.27 L14.55 126.82Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+    <path d="M5.07 106.02 A5.07 1.38 5.1 0 0 15.17 106.85 L15.17 128.35 A5.07 1.38 5.1 0 1 5.07 127.52Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+    <ellipse cx="10.12" cy="106.44" rx="5.07" ry="1.38" transform="rotate(5.1 10.12 106.44)" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+    <ellipse cx="10.12" cy="106.44" rx="4.71" ry="1.29" transform="rotate(5.1 10.12 106.44)" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+    <path d="M6.54 128.69 L8.91 129.24 L8.06 129.6 L5.69 129.05Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+    <path d="M6.54 128.69 L8.91 129.24 L8.91 126.66 L6.54 126.11Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+    <path d="M29.82 127.18 L27.45 126.64 L28.3 126.27 L30.68 126.82Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+    <path d="M21.19 106.02 A5.07 1.38 5.1 0 0 31.29 106.85 L31.29 128.35 A5.07 1.38 5.1 0 1 21.19 127.52Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+    <ellipse cx="26.24" cy="106.44" rx="5.07" ry="1.38" transform="rotate(5.1 26.24 106.44)" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+    <ellipse cx="26.24" cy="106.44" rx="4.71" ry="1.29" transform="rotate(5.1 26.24 106.44)" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+    <path d="M22.66 128.69 L25.04 129.24 L24.18 129.6 L21.81 129.05Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+    <path d="M22.66 128.69 L25.04 129.24 L25.04 126.66 L22.66 126.11Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+    <path d="M18.54 132.02 L16.16 131.47 L17.02 131.11 L19.39 131.66Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+    <path d="M9.91 110.86 A5.07 1.38 5.1 0 0 20.01 111.69 L20.01 133.19 A5.07 1.38 5.1 0 1 9.91 132.36Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+    <ellipse cx="14.96" cy="111.27" rx="5.07" ry="1.38" transform="rotate(5.1 14.96 111.27)" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+    <ellipse cx="14.96" cy="111.27" rx="4.71" ry="1.29" transform="rotate(5.1 14.96 111.27)" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+    <path d="M11.38 133.53 L13.75 134.07 L12.9 134.44 L10.52 133.89Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+    <path d="M11.38 133.53 L13.75 134.07 L13.75 131.49 L11.38 130.95Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+  </g>
+  <path d="M34.66 132.02 L32.29 131.47 L33.14 131.11 L35.51 131.66Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+  <path d="M26.03 110.86 A5.07 1.38 5.1 0 0 36.13 111.69 L36.13 133.19 A5.07 1.38 5.1 0 1 26.03 132.36Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <ellipse cx="31.08" cy="111.27" rx="5.07" ry="1.38" transform="rotate(5.1 31.08 111.27)" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="31.08" cy="111.27" rx="4.71" ry="1.29" transform="rotate(5.1 31.08 111.27)" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <path d="M27.5 133.53 L29.87 134.07 L29.02 134.44 L26.65 133.89Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+  <path d="M27.5 133.53 L29.87 134.07 L29.87 131.49 L27.5 130.95Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+  <circle cx="29.43" cy="132.62" r="3.6" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="29.43" cy="132.62" r="3.6" fill="none" stroke="#1C62A4" stroke-width="0.8"/>
+  <path d="M45.91 117.86 L73.39 117.86 L66.2 110.67 L63.91 110.22 L61.62 110.67 L59.33 111.12 L57.04 110.67 L54.75 110.22 L52.46 110.67 L50.17 111.12 L47.88 110.67 L45.59 110.22 L43.3 110.67 L41.01 111.12 L38.72 110.67 L39 111.59 L39.92 111.87 L40.84 112.15 L41.12 113.07 L41.4 113.99 L42.32 114.27 L43.23 114.55 L43.52 115.47 L43.8 116.38 L44.71 116.66 L45.63 116.94Z" fill="#F4D6AE" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M45.91 118.91 L73.39 118.91 L73.39 117.86 L45.91 117.86Z" fill="#D9B386" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M32.19 130.32 L45.91 118.91" fill="none" stroke="#1C62A4" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M32.74 131.23 L62.01 118.91" fill="none" stroke="#1C62A4" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M64.43 113.22 L60.57 112.33 L61.95 111.74 L65.81 112.63Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+  <path d="M50.38 98.37 L51.71 98.93 L53.12 98.6 L54.53 98.26 L55.86 98.82 L57.19 99.39 L58.6 99.05 L60.01 98.71 L61.34 99.28 L62.67 99.84 L64.08 99.5 L65.49 99.17 L66.82 99.73 L66.82 115.13 A8.25 2.25 5.1 0 1 50.38 113.77Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M52.77 115.68 L56.63 116.57 L55.25 117.16 L51.39 116.27Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+  <path d="M52.77 115.68 L56.63 116.57 L56.63 112.37 L52.77 111.48Z" fill="#83BDD9" stroke="#1C62A4" stroke-width="0.35" stroke-linejoin="round"/>
+  <path d="M66.47 114.45 L69.97 114.45" fill="none" stroke="#1C62A4" stroke-width="0.55" stroke-linecap="round"/>
+  <path d="M66.47 113.15 L66.47 115.75" fill="none" stroke="#1C62A4" stroke-width="0.45" stroke-linecap="round"/>
+  <text x="71.27" y="116.05" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="start" fill="#1C62A4">1 cm</text>
+  <!-- Step 3: turn the stool onto its feet on the floor card, mark the two dots and press each one. -->
+  <rect x="85.4" y="73.5" width="84" height="68" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="92.3" cy="80.4" r="4.3" fill="#153449"/>
+  <text x="92.3" y="82.1" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">3</text>
+  <path d="M122.52 137.02 L159.32 137.02 L148.28 125.98 L111.48 125.98Z" fill="#E8BF90" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M122.52 137.71 L159.32 137.71 L159.32 137.02 L122.52 137.02Z" fill="#B68D61" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M122.52 137.71 L111.48 126.67 L111.48 125.98 L122.52 137.02Z" fill="#9A7759" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M118.78 105.47 A5.42 1.48 5.1 0 0 129.59 106.36 L129.59 129.36 A5.42 1.48 5.1 0 1 118.78 128.47Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M136.03 105.47 A5.42 1.48 5.1 0 0 146.84 106.36 L146.84 129.36 A5.42 1.48 5.1 0 1 136.03 128.47Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M123.96 110.64 A5.42 1.48 5.1 0 0 134.77 111.53 L134.77 134.53 A5.42 1.48 5.1 0 1 123.96 133.64Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M141.21 110.64 A5.42 1.48 5.1 0 0 152.02 111.53 L152.02 134.53 A5.42 1.48 5.1 0 1 141.21 133.64Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M124.13 112.64 L156.33 112.64 L146.67 102.98 L114.47 102.98Z" fill="#F4D6AE" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M124.13 113.33 L156.33 113.33 L156.33 112.64 L124.13 112.64Z" fill="#D9B386" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M124.13 113.33 L114.47 103.67 L114.47 102.98 L124.13 112.64Z" fill="#D9B386" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <circle cx="134.27" cy="108.29" r="0.75" fill="#153449"/>
+  <circle cx="136.53" cy="107.33" r="0.75" fill="#153449"/>
+  <path d="M129.27 99.29 L132.71 105.83" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M133.52 107.39 L131.43 106.01 L133.57 104.88Z" fill="#1C62A4"/>
+  <path d="M141.53 98.33 L138.09 104.87" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M137.28 106.43 L137.23 103.92 L139.37 105.04Z" fill="#1C62A4"/>
+  <path d="M91 96H110V98H91Z M93 96V86H97V96Z M104 96V86H108V96Z" fill="#C9A57A" stroke="#153449" stroke-width=".5"/>
+  <path d="M112 92Q122 80 132 94" stroke="#1C62A4" stroke-width=".9" fill="none"/>
+  <path d="M133 96L129 93L133 91Z" fill="#1C62A4"/>
+  <!-- Step 4: lift the stool, slide the bump under the back left roll and set the stool down. -->
+  <rect x="0.6" y="145" width="55.5" height="69.5" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="7.5" cy="151.9" r="4.3" fill="#153449"/>
+  <text x="7.5" y="153.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">4</text>
+  <g transform="translate(16 149)" fill="#C9A57A" stroke="#153449" stroke-width=".45">
+    <rect width="25.6" height="25.6" rx="1" fill="#E8BF90"/>
+    <rect x="2.4" y="2.4" width="9.6" height="9.6" fill="#FFF6DD"/>
+    <circle cx="7.2" cy="7.2" r="3.6"/>
+    <circle cx="18.4" cy="7.2" r="3.6"/>
+    <circle cx="7.2" cy="18.4" r="3.6"/>
+    <circle cx="18.4" cy="18.4" r="3.6"/>
+  </g>
+  <path d="M19.12 210.92 L51.92 210.92 L42.08 201.08 L9.28 201.08Z" fill="#E8BF90" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M19.12 211.53 L51.92 211.53 L51.92 210.92 L19.12 210.92Z" fill="#B68D61" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M19.12 211.53 L9.28 201.69 L9.28 201.08 L19.12 210.92Z" fill="#9A7759" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M16.3 204.92 L28.6 204.92 L24.91 201.23 L12.61 201.23Z" fill="#FFF6DD" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M16.3 205.54 L28.6 205.54 L28.6 204.92 L16.3 204.92Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M16.3 205.54 L12.61 201.85 L12.61 201.23 L16.3 204.92Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M16.3 204.31 L28.6 204.31 L24.91 200.62 L12.61 200.62Z" fill="#FFF6DD" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M16.3 204.92 L28.6 204.92 L28.6 204.31 L16.3 204.31Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M16.3 204.92 L12.61 201.23 L12.61 200.62 L16.3 204.31Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M15.79 179.11 A4.83 1.32 5.1 0 0 25.42 179.9 L25.42 200.4 A4.83 1.32 5.1 0 1 15.79 199.61Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M31.17 179.11 A4.83 1.32 5.1 0 0 40.8 179.9 L40.8 200.4 A4.83 1.32 5.1 0 1 31.17 199.61Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M20.4 183.72 A4.83 1.32 5.1 0 0 30.03 184.51 L30.03 205.01 A4.83 1.32 5.1 0 1 20.4 204.22Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M35.78 183.72 A4.83 1.32 5.1 0 0 45.41 184.51 L45.41 205.01 A4.83 1.32 5.1 0 1 35.78 204.22Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M20.55 185.5 L49.25 185.5 L40.65 176.89 L11.95 176.89Z" fill="#F4D6AE" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M20.55 186.12 L49.25 186.12 L49.25 185.5 L20.55 185.5Z" fill="#D9B386" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M20.55 186.12 L11.95 177.5 L11.95 176.89 L20.55 185.5Z" fill="#D9B386" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <circle cx="29.6" cy="181.63" r="0.75" fill="#153449"/>
+  <circle cx="31.6" cy="180.76" r="0.75" fill="#153449"/>
+  <path d="M4.64 203.08 L11.88 203.08" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M13.64 203.08 L11.44 204.29 L11.44 201.87Z" fill="#1C62A4"/>
+  <text x="7.64" y="200.48" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">2×</text>
+  <path d="M52.25 176.5 L52.25 182.74" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M52.25 184.5 L51.04 182.3 L53.46 182.3Z" fill="#1C62A4"/>
+  <!-- Step 5: take off both front rolls and tape one in the middle of the front edge, 1 cm in. The bump stays. -->
+  <rect x="57.3" y="145" width="55.5" height="69.5" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="64.2" cy="151.9" r="4.3" fill="#153449"/>
+  <text x="64.2" y="153.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">5</text>
+  <g transform="translate(72.7 149)" fill="#C9A57A" stroke="#153449" stroke-width=".45">
+    <rect width="25.6" height="25.6" rx="1" fill="#E8BF90"/>
+    <rect x="2.4" y="2.4" width="9.6" height="9.6" fill="#FFF6DD"/>
+    <circle cx="7.2" cy="7.2" r="3.6"/>
+    <circle cx="18.4" cy="7.2" r="3.6"/>
+    <g fill="none" stroke="#1C62A4" stroke-dasharray="1 1">
+      <circle cx="7.2" cy="18.4" r="3.6"/>
+      <circle cx="18.4" cy="18.4" r="3.6"/>
+    </g>
+    <circle cx="12.8" cy="18.4" r="3.6"/>
+    <path d="M4 18.4H8M5.5 16.9L8 18.4L5.5 19.9M16 16L21 21M21 16L16 21" stroke="#1C62A4" stroke-width=".85" fill="none"/>
+  </g>
+  <path d="M75.82 210.92 L108.62 210.92 L98.78 201.08 L65.98 201.08Z" fill="#E8BF90" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M75.82 211.53 L108.62 211.53 L108.62 210.92 L75.82 210.92Z" fill="#B68D61" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M75.82 211.53 L65.98 201.69 L65.98 201.08 L75.82 210.92Z" fill="#9A7759" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M73 204.92 L85.3 204.92 L81.61 201.23 L69.31 201.23Z" fill="#FFF6DD" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M73 205.54 L85.3 205.54 L85.3 204.92 L73 204.92Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M73 205.54 L69.31 201.85 L69.31 201.23 L73 204.92Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M73 204.31 L85.3 204.31 L81.61 200.62 L69.31 200.62Z" fill="#FFF6DD" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M73 204.92 L85.3 204.92 L85.3 204.31 L73 204.31Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M73 204.92 L69.31 201.23 L69.31 200.62 L73 204.31Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M72.49 181.57 A4.83 1.32 5.1 0 0 82.12 182.36 L82.12 202.86 A4.83 1.32 5.1 0 1 72.49 202.07Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M87.87 182.8 A4.83 1.32 5.1 0 0 97.5 183.59 L97.5 204.09 A4.83 1.32 5.1 0 1 87.87 203.3Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M84.79 187.41 A4.83 1.32 5.1 0 0 94.42 188.2 L94.42 208.7 A4.83 1.32 5.1 0 1 84.79 207.91Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M77.25 188.31 L105.95 190.6 L97.34 180.85 L68.64 178.55Z" fill="#F4D6AE" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M77.25 188.92 L105.95 191.22 L105.95 190.6 L77.25 188.31Z" fill="#D9B386" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M77.25 188.92 L68.64 179.17 L68.64 178.55 L77.25 188.31Z" fill="#D9B386" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <circle cx="86.3" cy="184.95" r="0.75" fill="#153449"/>
+  <circle cx="88.3" cy="184.2" r="0.75" fill="#153449"/>
+  <!-- Step 6: four rolls again. Slide the packing square into the gap under the lifted roll and press again. -->
+  <rect x="114" y="145" width="55.5" height="69.5" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="120.9" cy="151.9" r="4.3" fill="#153449"/>
+  <text x="120.9" y="153.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">6</text>
+  <g transform="translate(129.4 149)" fill="#C9A57A" stroke="#153449" stroke-width=".45">
+    <rect width="25.6" height="25.6" rx="1" fill="#E8BF90"/>
+    <rect x="2.4" y="2.4" width="9.6" height="9.6" fill="#FFF6DD"/>
+    <circle cx="7.2" cy="7.2" r="3.6"/>
+    <circle cx="18.4" cy="7.2" r="3.6"/>
+    <rect x="2.4" y="13.6" width="9.6" height="9.6" fill="#FFF6DD"/>
+    <circle cx="7.2" cy="18.4" r="3.6"/>
+    <circle cx="18.4" cy="18.4" r="3.6"/>
+  </g>
+  <path d="M135.52 210.92 L168.32 210.92 L158.48 201.08 L125.68 201.08Z" fill="#E8BF90" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M135.52 211.53 L168.32 211.53 L168.32 210.92 L135.52 210.92Z" fill="#B68D61" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M135.52 211.53 L125.68 201.69 L125.68 201.08 L135.52 210.92Z" fill="#9A7759" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M132.7 204.92 L145 204.92 L141.31 201.23 L129.01 201.23Z" fill="#FFF6DD" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M132.7 205.54 L145 205.54 L145 204.92 L132.7 204.92Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M132.7 205.54 L129.01 201.85 L129.01 201.23 L132.7 204.92Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M132.7 204.31 L145 204.31 L141.31 200.62 L129.01 200.62Z" fill="#FFF6DD" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M132.7 204.92 L145 204.92 L145 204.31 L132.7 204.31Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M132.7 204.92 L129.01 201.23 L129.01 200.62 L132.7 204.31Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M132.19 181.57 A4.83 1.32 5.1 0 0 141.82 182.36 L141.82 202.86 A4.83 1.32 5.1 0 1 132.19 202.07Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M147.57 182.8 A4.83 1.32 5.1 0 0 157.2 183.59 L157.2 204.09 A4.83 1.32 5.1 0 1 147.57 203.3Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M136.8 186.18 A4.83 1.32 5.1 0 0 146.43 186.97 L146.43 207.47 A4.83 1.32 5.1 0 1 136.8 206.68Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M152.18 187.41 A4.83 1.32 5.1 0 0 161.81 188.2 L161.81 208.7 A4.83 1.32 5.1 0 1 152.18 207.91Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M136.96 187.43 L165.66 189.72 L157.04 181.11 L128.34 178.82Z" fill="#F4D6AE" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M136.96 188.04 L165.66 190.34 L165.66 189.72 L136.96 187.43Z" fill="#D9B386" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M136.96 188.04 L128.34 179.43 L128.34 178.82 L136.96 187.43Z" fill="#D9B386" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <circle cx="146" cy="184.59" r="0.75" fill="#153449"/>
+  <circle cx="148" cy="183.95" r="0.75" fill="#153449"/>
+  <path d="M120.09 211.38 L132.39 211.38 L128.7 207.69 L116.4 207.69Z" fill="#FFF6DD" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M120.09 212 L132.39 212 L132.39 211.38 L120.09 211.38Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M120.09 212 L116.4 208.31 L116.4 207.69 L120.09 211.38Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M120.09 210.77 L132.39 210.77 L128.7 207.08 L116.4 207.08Z" fill="#FFF6DD" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M120.09 211.38 L132.39 211.38 L132.39 210.77 L120.09 210.77Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M120.09 211.38 L116.4 207.69 L116.4 207.08 L120.09 210.77Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M128.39 210.19 L134.22 208.25" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M135.89 207.69 L134.19 209.53 L133.42 207.24Z" fill="#1C62A4"/>
+  <text x="119.9" y="204.88" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">2×</text>
+</svg>

@@ -1,19 +1,209 @@
 """Assemble the tilted Galton board and check room for a marble between the caps.
 
 Purpose: Reproduce the board, four staggered cap rows and five bins for the lab opening.
+    Check the optional standing board with toothpick pegs and egg-carton cups from the craft page.
 Scope: Use nominal dimensions in centimetres and treat the tray, book and cardboard as rigid for the fit check.
+    Egg-carton cups are modelled as smooth cone frustums at the narrowest and widest assumed spacing.
 Usage: Run make model galton-board or make render galton-board at the repository root.
 Outputs: Provide the Blender scene and report cap clearance, bin width and the nominal incline.
+    Report the lean, peg gap, fan channels, cup landing, cup height and footprint of the standing board.
 Failure: Raise an error if the assembled openings cannot admit the marble or if the support cannot prop up the board.
+    Raise an error if a bead could skip a toothpick row, miss an end cup or overflow the tray.
 Used by: The shared Blender studio when it prepares the proof and publication artwork; physical rolling and exit frequencies require a bench trial.
 """
 
 from itertools import pairwise
-from math import asin, degrees, dist, sin
+from math import asin, atan, atan2, cos, degrees, dist, pi, sin
 
 import bpy
+from geometry import mesh_bounds, mesh_object
 from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
+
+
+class _Face:
+    """Map positions on the front of the leaning standing board to world coordinates."""
+
+    def __init__(self, d: dict, origin: Vector) -> None:
+        run, rise = d["fin_legs"]
+        self.angle = atan2(rise, run)
+        self.up = Vector((0, -cos(self.angle), sin(self.angle)))
+        self.out = Vector((0, sin(self.angle), cos(self.angle)))
+        self.origin, self.length, self.thickness = origin, d["board_length"], d["board_thickness"]
+
+    def point(self, across: float, down: float, lift: float = 0.0) -> Vector:
+        """Return a point measured across from the centre line and down from the top edge."""
+        return (
+            self.origin + Vector((across, 0, 0)) + self.up * (self.length - down) + self.out * (self.thickness + lift)
+        )
+
+    def place(self, part: bpy.types.Object, centre: Vector, turn: float = 0.0) -> bpy.types.Object:
+        """Lay a part flat on the face, turned within the face plane."""
+        part.matrix_world = (
+            Matrix.Translation(centre) @ Matrix.Rotation(-self.angle, 4, "X") @ Matrix.Rotation(turn, 4, "Z")
+        )
+        return part
+
+
+def _standing_frame(d: dict, face: _Face, surface: bpy.types.Material) -> list:
+    """Build the face, the two right-triangle fins behind it and its two side rims."""
+    width, length, thickness = d["board_width"], d["board_length"], d["board_thickness"]
+    run, rise = d["fin_legs"]
+    parts = [
+        face.place(
+            box("Standing face", (0, 0, 0), (width, length, thickness), surface, 0),
+            face.point(0, length / 2, -thickness / 2),
+        )
+    ]
+    for side in (-1, 1):
+        x = face.origin.x + side * (width / 2 - thickness / 2)
+        y0 = face.origin.y
+        vertices = [
+            (x + dx, y, z)
+            for dx in (-thickness / 2, thickness / 2)
+            for y, z in ((y0, 0), (y0 - run, 0), (y0 - run, rise))
+        ]
+        faces = [(0, 1, 2), (5, 4, 3), (0, 3, 4, 1), (1, 4, 5, 2), (2, 5, 3, 0)]
+        parts.append(mesh_object("Standing fin", vertices, faces, surface))
+        rim = box("Standing side rim", (0, 0, 0), (d["rim_thickness"], d["cup_line"], d["rim_height"]), surface, 0)
+        across = side * (width / 2 - d["rim_thickness"] / 2)
+        parts.append(face.place(rim, face.point(across, d["cup_line"] / 2, d["rim_height"] / 2)))
+    return parts
+
+
+def _toothpicks(d: dict, face: _Face, surface: bpy.types.Material) -> list:
+    """Push the snipped toothpicks through the template dots so that each sticks out at the back."""
+    pitch, used = d["peg_pitch"], d["toothpick_length"] - 2 * d["toothpick_snip"]
+    front = used - d["board_thickness"] - d["toothpick_back"]
+    pegs = []
+    for row in range(d["rows"]):
+        for col in range(row + 1):
+            centre = face.point((col - row / 2) * pitch, d["peg_first_row"] + row * pitch, front - used / 2)
+            bpy.ops.mesh.primitive_cylinder_add(
+                vertices=12,
+                radius=d["toothpick_diameter"] / 2,
+                depth=used,
+                location=centre,
+                rotation=(-face.angle, 0, 0),
+            )
+            pegs.append(bpy.context.object)
+            pegs[-1].name = f"Toothpick {row + 1}.{col + 1}"
+            pegs[-1].data.materials.append(surface)
+    return pegs
+
+
+def _fan(d: dict, face: _Face, cup_pitch: float, surface: bpy.types.Material) -> list:
+    """Run four divider strips from under the bottom toothpicks to the walls between the cups."""
+    top = d["peg_first_row"] + (d["rows"] - 1) * d["peg_pitch"] + d["toothpick_diameter"] / 2
+    dividers = []
+    for col in range(d["rows"]):
+        start, end = (col - (d["rows"] - 1) / 2) * d["peg_pitch"], (col - (d["rows"] - 1) / 2) * cup_pitch
+        reach = Vector((end - start, d["cup_line"] - top))
+        if reach.length > d["divider_strip"]:
+            raise ValueError(
+                f"A fan divider needs {reach.length:.2f} cm, longer than the {d['divider_strip']} cm strip"
+            )
+        strip = box("Fan divider", (0, 0, 0), (d["divider_thickness"], reach.length, d["rim_height"]), surface, 0)
+        centre = face.point((start + end) / 2, (top + d["cup_line"]) / 2, d["rim_height"] / 2)
+        dividers.append(face.place(strip, centre, -atan2(reach.x, reach.y)))
+    return dividers
+
+
+def _cups(d: dict, face: _Face, cup_pitch: float, surface: bpy.types.Material) -> tuple[list, float]:
+    """Tape a row of five egg-carton cups below the fan with each back wall flat on the face."""
+    base, top, depth = d["cup_base_diameter"] / 2, (cup_pitch - d["cup_web"]) / 2, d["cup_depth"]
+    flare = atan((top - base) / depth)
+    axis = face.up * cos(flare) + face.out * sin(flare)
+    outward = face.out * cos(flare) - face.up * sin(flare)
+    cups = []
+    for col in range(d["rows"] + 1):
+        rim_back = face.point((col - d["rows"] / 2) * cup_pitch, d["cup_line"])
+        centre = rim_back - axis * (depth / 2) + outward * top
+        bpy.ops.mesh.primitive_cone_add(
+            vertices=32,
+            radius1=base,
+            radius2=top,
+            depth=depth,
+            location=centre,
+            rotation=(pi / 2 - face.angle - flare, 0, 0),
+        )
+        cups.append(bpy.context.object)
+        cups[-1].name = f"Egg-carton cup {col + 1}"
+        cups[-1].data.materials.append(surface)
+    return cups, top
+
+
+def _face_xy(face: _Face, part: bpy.types.Object) -> tuple[float, float]:
+    """Project a part's centre onto the face plane as across and up-the-face coordinates."""
+    offset = part.matrix_world.translation - face.origin
+    return offset.x, offset.dot(face.up)
+
+
+def _check_pegs(d: dict, face: _Face, pegs: list) -> float:
+    """Require room for a bead between toothpicks and a strike on the row below after every peg."""
+    gap = min(dist(_face_xy(face, a), _face_xy(face, b)) for i, a in enumerate(pegs) for b in pegs[i + 1 :])
+    gap -= d["toothpick_diameter"]
+    strike = 2 * (d["bead_diameter"] + d["toothpick_diameter"])
+    if gap <= d["bead_diameter"]:
+        raise ValueError(f"Toothpick gap {gap:.2f} cm cannot pass a {d['bead_diameter']:g} cm bead")
+    if d["peg_pitch"] >= strike:
+        raise ValueError(f"Toothpick pitch {d['peg_pitch']:g} cm lets a bead skip a row; keep it below {strike:g} cm")
+    used = d["toothpick_length"] - 2 * d["toothpick_snip"]
+    if used - d["board_thickness"] - d["toothpick_back"] <= 2 * d["bead_diameter"] or d["toothpick_back"] <= 0:
+        raise ValueError("Each toothpick must pass through the face and stand well above the bead")
+    if d["peg_start_lead"] - d["toothpick_diameter"] / 2 < d["bead_diameter"]:
+        raise ValueError("The start mark must leave room for the bead above the first toothpick")
+    return gap
+
+
+def _check_cups(d: dict, face: _Face, cup_pitch: float, parts: dict) -> dict:
+    """Measure fan channels, the end-cup landing, cup height, capacity and footprint for one cup spacing."""
+    width, pitch, bead = d["board_width"], d["peg_pitch"], d["bead_diameter"]
+    inside = width / 2 - d["rim_thickness"]
+    channel = min(pitch, cup_pitch) - d["divider_thickness"]
+    outer = inside - (d["rows"] - 1) / 2 * pitch - d["divider_thickness"] / 2
+    landing = abs(inside - bead / 2 - d["rows"] / 2 * cup_pitch)
+    lowest = min(mesh_bounds(cup)[2][0] for cup in parts["cups"]) - face.origin.z
+    base, top, depth = d["cup_base_diameter"] / 2, parts["top"], d["cup_depth"]
+    holds = pi * depth / 3 * (base**2 + base * top + top**2) * d["bead_packing"] / (pi * bead**3 / 6)
+    bounds = [mesh_bounds(part) for part in parts["all"]]
+    footprint = (
+        max(b[0][1] for b in bounds) - min(b[0][0] for b in bounds),
+        max(b[1][1] for b in bounds) - min(b[1][0] for b in bounds),
+    )
+    if min(channel, outer) <= bead or landing >= top or lowest < 0:
+        raise ValueError(
+            f"{cup_pitch:g} cm cups: a bead could stick in the fan, miss an end cup or the cups hit the tray"
+        )
+    if holds < d["beads"] / 2 or any(f > t for f, t in zip(footprint, d["tray_inside"], strict=True)):
+        raise ValueError(f"{cup_pitch:g} cm cups: a cup holds too few beads or the stand does not fit the tray")
+    return {"channel": channel, "margin": top - landing, "lowest": lowest, "holds": holds, "footprint": footprint}
+
+
+def _standing_boards(d: dict) -> None:
+    """Check the standing toothpick board for each cup spacing, then hide it from the render."""
+    surface = material("Standing board card", (0.78, 0.63, 0.42), (10, 8, 24), 0.016)
+    for index, cup_pitch in enumerate(d["cup_pitches"]):
+        face = _Face(d, Vector((70 + 40 * index, 0, 0)))
+        pegs = _toothpicks(d, face, surface)
+        cups, top = _cups(d, face, cup_pitch, surface)
+        parts = [*_standing_frame(d, face, surface), *pegs, *_fan(d, face, cup_pitch, surface), *cups]
+        bpy.context.view_layer.update()
+        gap = _check_pegs(d, face, pegs)
+        fin = Vector(d["fin_legs"]).length
+        if not 0 <= fin - d["board_length"] < 0.5:
+            raise ValueError(f"The {fin:.2f} cm fin edge must carry the whole {d['board_length']} cm face")
+        result = _check_cups(d, face, cup_pitch, {"cups": cups, "top": top, "all": parts})
+        print(
+            f"Standing fit ({cup_pitch:g} cm cups): {degrees(face.angle):.1f}° lean on {fin:.2f} cm fin edges, "
+            f"toothpick gap {gap:.2f} cm under the {2 * (d['bead_diameter'] + d['toothpick_diameter']):g} cm strike limit, "
+            f"narrowest channel {result['channel']:.2f} cm, end-cup landing margin {result['margin']:.2f} cm, "
+            f"cups {result['lowest']:.2f} cm above the tray, about {result['holds']:.0f} beads per cup, "
+            f"footprint {result['footprint'][0]:.1f} × {result['footprint'][1]:.1f} cm"
+        )
+        for part in parts:
+            part.hide_render = True
+            part.hide_set(True)
 
 
 def assemble() -> None:
@@ -127,3 +317,4 @@ def assemble() -> None:
     print(
         f"Galton fit: {len(caps)} caps, minimum cap gap {measured_gap:.2f} cm, 5 bins at least {min_bin:.2f} cm wide, {degrees(angle):.1f}° incline, rise {(length - book_depth / 2) * sin(angle):g} cm"
     )
+    _standing_boards(d)

@@ -18,6 +18,25 @@ The [model](scripts/homemade_thermos.py) uses [illustrative bottle dimensions](d
 
 The static geometry establishes fit only. Heat transfer, melting time, print quality and completion by a child remain untested.
 
+## 🧴 Bottle-in-bottle flasks
+
+An optional printable page, *Termosky z lahví* (*Bottle-in-bottle flasks*), adds three packed flasks to the scarf pair. It holds a full-size 10 × 2 cm marking strip, the 5 × 5 cm calibration square, a row of loose parts and five pictures. The child stands the strip, with its `0` end, beside each of three large bottles and dots 10 cm all round. An adult cuts on the dots and tapes over the cut edge; the adult symbol sits at the scissors. A layer of packing goes on each floor, then a small bottle matching the card pair, filled from the same jug with 6 cm of chilled water and closed. Picture 3 marks the 6 cm inside the small bottle, and picture 5 shows one ice cube for each of the five bottles when no thermometer is used. Its shoulder ends level with the cut edge. The gap round it is packed with cotton wool, crumpled kitchen foil or bubble wrap up to that edge. All five bottles then start together and are read as on the card at 0, 10 and 20 minutes, in a grid printed on the page. Restarting with fresh chilled water resets the test, and the flasks can be unpacked or kept.
+
+The three flasks share the inner bottle, the water, the cut height, the packing height under the base, the closed lids, the exposed neck and the timing, so only the packing differs between them. The scarf and bare bottles stand directly on the table and the scarf is about 1.2 cm thick, so comparing a flask with the scarf crosses two constructions. The water stays chilled, as on the card, and no heat source is added. The third challenge on the card now points to the page, and the adult box adds that an adult cuts the bottles and tapes the edge and that cotton wool stays away from toddlers. The extra-layer repeat above is no longer printed on the card. The model still checks it.
+
+The [model](scripts/homemade_thermos.py) builds the three flasks for the narrowest and widest large bottle and hides them from the opening render.
+
+| Check                                       | Large bottle 10 cm across | Large bottle 11 cm across |
+| ------------------------------------------- | ------------------------- | ------------------------- |
+| Gap round the small bottle (cm)             | 1.35                      | 1.85                      |
+| Packing under the small bottle (cm)         | 1.15                      | 1.15                      |
+| Shoulder of the small bottle (cm)           | 10.00, level with the cut | 10.00, level with the cut |
+| Cap above the cut edge (cm)                 | 1.10                      | 1.10                      |
+| Packing per flask (cm³)                     | 400                       | 560                       |
+| Turns of 0.4 cm bubble wrap filling the gap | 3                         | 4                         |
+
+The strip length matches the 10 cm cut, which lies below the assumed 20 cm straight wall of the large bottle. Each packing is modelled as a solid pad and band, so fibres, crumples and bubbles are idealised. The 10–11 cm width and the straight wall are design assumptions, not measurements of local bottles. A large bottle narrower than 9.3 cm leaves less than 1 cm of gap. The model makes no prediction about which packing keeps the water coldest. Cotton wool is the only item likely to be bought, foil comes from the kitchen and bubble wrap from a parcel, and current prices have not been checked. Print, physical, picture-sequence and child trials of the page are pending.
+
 ## 💡 Sources
 
 - Science Buddies’ thermal insulation activity inspired the comparison of wrapped and bare containers. Here cold water gains heat indoors, following the [direction of heat transfer described by OpenStax](https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry).
@@ -32,6 +51,7 @@ The static geometry establishes fit only. Heat transfer, melting time, print qua
 
 ## 📝 Changelog
 
+- **v2.0** — Add an optional household-parts build, *Bottle-in-bottle flasks*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.1** — Replace inaccessible sources for *Homemade insulated flask* and update the supporting notes.
 - **v1.1** — Add checked-science sources behind the heat, scarf and melting claims.
 - **v1.0** — Introduce *A homemade flask* with Czech and English instructions, printable illustrations and a 3D assembly model.

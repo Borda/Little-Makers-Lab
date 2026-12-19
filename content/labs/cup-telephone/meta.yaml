@@ -1,4 +1,4 @@
-version: v1.2
+version: v2.0
 model: cup-telephone
 views:
   preview: { position: [8, -56, 49], target: [0, -0.5, 2.5], scale: 45, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 3 m
 comparison: drawings/string-shapes.svg
+craft: drawings/craft.svg

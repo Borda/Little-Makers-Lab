@@ -18,16 +18,19 @@ steps:
 rows: [Total finishes, Leading bins, Tallies each]
 variants: ["10", "20", "30"]
 reason: At each row of caps the marble goes left or right. An edge bin needs the same way four times. Six paths lead to the middle bin, so it wins most often.
-help: Supervise at the tray. Store the marble away from young children.
+help: Supervise at the tray. Store the marble away from young children. Toothpicks and beads are small parts. Snip tips.
 challenges:
   - Trace a path to the first bin.
-  - How many finishes missed the two outer bins?
-  - Try 30 more finishes with the start 5 mm left.
+  - How many finishes missed bins 1 and 5?
+  - Guess the winner on the standing board.
 how: 🛠️ Build the board
 test: 🧪 Count the finishes
 why: 💡 Understand the paths
 improve: 🚀 Try more paths
 gap: Centre-to-centre spacing
+craft_link: Toothpicks
+craft_title: Standing toothpick board
+craft_hint: An adult cuts the parts and 5 egg-box cups, pokes toothpicks through the template and snips the points. Tape on triangles, cups and dividers. In the tray, drop 30 beads one by one from the mark. Compare both boards. Toothpicks and beads are small parts.
 construction:
   - [
       "Mark the centres",

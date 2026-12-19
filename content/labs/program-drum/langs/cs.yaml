@@ -8,6 +8,8 @@ materials:
 tools:
   - item: 📏 Pravítko, ✂️ nůžky, 🖊️ fix
   - item: 🧑 Šídlo pro dospělého
+  - item: 🍽️ Krabička od 10 vajec
+    detail: volitelně
 steps:
   - 🛠️ Postav robota podle obrázků. 🧑 Otvory dělá dospělý. Leží obě brčka na válečku?
   - ✂️ Ze třetího brčka ustřihni 3 kousky po 2 cm. To jsou výstupky.
@@ -16,7 +18,7 @@ steps:
 rows: [Program, Můj tip, Pořadí rukou]
 variants: ["1", "2", "3"]
 reason: Výstupek nadzvedne brčko, jen když pod ním projede. Ruce se proto zvednou v tom pořadí, v jakém výstupky stojí dokola válečku. Vyšel ti tip? Stejně váleček v hracím strojku drnká tóny.
-help: Šídlem dělejte otvory jen vy. Zastřihněte hrot špejle. Kousky brčka mimo batolata.
+help: Šídlem dělejte otvory jen vy. Zastřihněte hrot špejle. Kousky brčka mimo batolata. Použijte čistou, suchou krabičku od vajec.
 challenges:
   - Ukaž výstupek, který právě zvedá ruku.
   - Porovnej program 1 a 2. Který výstupek se přesunul?
@@ -26,6 +28,9 @@ why: 💡 Pochop program
 test: 🧪 Vyzkoušej tři programy
 improve: 🚀 Vylepši program
 gap: Kousek brčka měří
+craft_link: Krabička
+craft_title: Program v krabičce od vajec
+craft_hint: Použij robota ze strany 2. Dospělý zastřihne špejli a udělá otvory. Zmačkej měkký papír do 3 kuliček podle kruhu. Přidrž čistou krabičku od 10 vajec. Popiš ji. Vlož kuličky. Tipni pořadí rukou. Přelep výstupky na válečku podle řádků 1–4. Otoč od tečky.
 construction:
   - [
       "Postav programový váleček",

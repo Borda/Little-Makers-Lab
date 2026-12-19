@@ -14,3 +14,24 @@ start_lead: 3
 bin_start: 23
 ball_diameter: 1
 book_height: 4
+# Optional standing board. The face is another board_width × board_length card leaning on two fins.
+# Distances on the face are measured down from its top edge.
+fin_legs: [15, 26]
+toothpick_length: 6.5
+toothpick_diameter: 0.2
+toothpick_snip: 0.5
+toothpick_back: 1
+peg_pitch: 1.8
+peg_first_row: 6
+peg_start_lead: 2
+bead_diameter: 1
+beads: 30
+bead_packing: 0.55
+cup_line: 25
+# Egg cartons differ, so check the narrowest and widest cup spacing.
+cup_pitches: [4.5, 5]
+cup_web: 0.5
+cup_base_diameter: 3
+cup_depth: 3
+divider_strip: 15
+tray_inside: [28.8, 38.8]

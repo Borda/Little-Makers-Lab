@@ -16,3 +16,19 @@ cup_height: 4
 bail_height: 1.5
 line_diameter: 0.1
 line_length: 30
+# Optional drum on the same pencil: a toilet roll or a can open at both ends, capped by two card discs.
+# The diameters span the narrowest roll and the widest can that still turns below the top of the box.
+drum_diameters: [4, 6.8]
+drum_lengths: [10, 11]
+disc_card: 0.05
+drum_clearance: 0.2
+test_depth: 12
+# Axle hole positions from the middle of the side, negative towards the open front: as modelled and at the middle.
+hole_offsets: [-1.5, 0]
+# Full-size printed parts: a part-turn dial for the crank disc and centring rings for the drum discs.
+# The dial stays inside the 1 cm high foot of the crank tab, so it can be stuck on at any angle.
+tab_foot: 1
+dial_diameter: 3.4
+dial_marks: 8
+finder_rings: [4, 7]
+finder_step: 0.5

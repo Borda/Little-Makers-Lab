@@ -1,4 +1,4 @@
-version: v1.1
+version: v2.0
 model: flower-pollination
 views:
   preview: { position: [8, -20, 42], target: [0, 0, 0], scale: 30, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 1×
 comparison: drawings/transfer.svg
+craft: drawings/craft.svg

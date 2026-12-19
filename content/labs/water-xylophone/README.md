@@ -16,6 +16,17 @@ An adult checks for chipped or cracked glass, helps with pouring and handles any
 
 The [dimensions](dimensions.yaml) describe three straight-sided drinking glasses with 7.35 cm of usable depth. The fitted glasses have a 1.88 cm gap. The 75 and 150 mL water meshes measure 2.33 and 4.67 cm deep. They leave 5.02 and 2.68 cm below the rim. The Blender water is blue-tinted for visibility. Use plain water in the trial. A static model checks how the glasses and water fit. The pitch ranking remains a listening test.
 
+## 🥫 Optional tin xylophone
+
+The [picture sheet](drawings/craft.svg) uses four matching clean food tins. An adult accepts only smooth-opened tins, checks the entire rim of each and folds tape over it all the way round. Reject sharp edges even if tape is available. Stop if tape lifts. Use only water with adult help, away from the table edge. Stop and wipe spills immediately. Allow up to CZK 50 for tape and water with reused tins and borrowed tools (estimate, prices unchecked).
+
+- Picture 1. Save four tins of the same size and shape. Use 2 cm wide adhesive tape for one full turn around each rim, folded about 1 cm down each side. Allow about 1 m in total for the model tins.
+- Picture 2. Space the tins apart on a stable table. Measure 325 mL of water between them (0, 75, 100 and 150 mL). Blue shows the hidden water. Stop if a tin tips or water spills.
+- Picture 3. Compare the 75 mL tin with the original 75 mL glass. Tap each target equally gently with the wooden spoon at the same distance below the rim.
+- Picture 4. Add one spoonful at a time to the third tin and listen again beside the fourth. Stop at a match or 150 mL. Reset the third tin to 100 mL. If the taps sound too dull to rank, record that result.
+
+The model measures a separate row outside the opening render. Each tin is 7.26 cm across and 10 cm high before tape. A 0.02 cm tape layer extends 1 cm down each side of the rim. At 8.8 cm centre spacing the taped rims clear each other by 1.50 cm. Water depths are 0, 1.84, 2.46 and 3.69 cm. The fullest tin leaves 5.11 cm below the tape. These are sample dimensions. The model checks fit only. Rim safety, tape adhesion and audible pitch differences need a physical trial.
+
 ## 🔬 Checked science
 
 - A tap makes the glass shake, and the shaking passes to the air and then to your ear.[^1]
@@ -25,6 +36,7 @@ The [dimensions](dimensions.yaml) describe three straight-sided drinking glasses
 
 ## 📝 Changelog
 
+- **v2.0** — Add an optional household-parts build, *Tin xylophone*, with numbered pictures, adult marks and a print-size check, and update the adult help.
 - **v1.1** — Clarify the tapping steps and rewrite the water-pitch reason with checked-science sources.
 - **v1.0** — Introduce *Water xylophone* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

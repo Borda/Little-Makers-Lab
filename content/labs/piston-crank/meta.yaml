@@ -1,4 +1,4 @@
-version: v1.1
+version: v2.0
 model: piston-crank
 generator: crank-diagrams
 views:
@@ -34,3 +34,4 @@ sheet:
     - [150, 20, 2]
     - [15, 15, 2]
     - [50, 50, 1]
+craft: drawings/craft.svg

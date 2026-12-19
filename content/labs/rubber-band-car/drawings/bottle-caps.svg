@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="100mm" viewBox="0 0 160 100" fill="none" stroke="#153449" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Top of the finished car, wheels down, notch at the left. The pin stays clear in front of the caps. -->
+  <path d="M19.8 25.0V89.0" stroke="#FFC971" stroke-width="2.4"/>
+  <rect x="3.8" y="25.0" width="32.0" height="3.8" rx="1" fill="#EBC38D" stroke="#B97842"/>
+  <rect x="3.8" y="85.2" width="32.0" height="3.8" rx="1" fill="#EBC38D" stroke="#B97842"/>
+  <path d="M96.6 25.0V89.0" stroke="#FFC971" stroke-width="2.4"/>
+  <rect x="80.6" y="25.0" width="32.0" height="3.8" rx="1" fill="#EBC38D" stroke="#B97842"/>
+  <rect x="80.6" y="85.2" width="32.0" height="3.8" rx="1" fill="#EBC38D" stroke="#B97842"/>
+  <path d="M7.0 31.4H109.4V82.6H7.0V66.6H32.6V47.4H7.0Z" fill="#EBC38D" stroke="#153449"/>
+  <circle cx="83.8" cy="57.0" r="1.9" fill="#633C24" stroke="none"/>
+  <rect x="77.4" y="49.4" width="12.8" height="3.6" fill="#FFE052" fill-opacity=".85" stroke="#9C6B0E" stroke-width=".5"/>
+  <rect x="77.4" y="61.0" width="12.8" height="3.6" fill="#FFE052" fill-opacity=".85" stroke="#9C6B0E" stroke-width=".5"/>
+  <path d="M83.8 47.4V66.6" stroke="#C88B47" stroke-width="1.9"/>
+  <path d="M82.2 55.8q1.6 -2.6 3.2 0" stroke="#A63A16" stroke-width="2.2"/>
+  <path d="M82.2 55.8q1.6 -2.6 3.2 0" stroke="#FF7937" stroke-width="1.2"/>
+  <path d="M32.6 57.0H80.0" stroke="#153449" stroke-width=".8" stroke-dasharray="3 2"/>
+  <circle cx="45.4" cy="57.0" r="9.6" fill="#2F8FD0" stroke="#1B5F8F"/>
+  <circle cx="45.4" cy="57.0" r="8.3" fill="#BFE0F5" stroke="#1B5F8F" stroke-width=".7"/>
+  <circle cx="64.6" cy="57.0" r="9.6" fill="#2F8FD0" stroke="#1B5F8F"/>
+  <circle cx="64.6" cy="57.0" r="8.3" fill="#BFE0F5" stroke="#1B5F8F" stroke-width=".7"/>
+  <path d="M7.0 10.0V31.4M45.4 10.0V47.4M64.6 10.0V47.4M7.0 13.0H64.6" stroke="#1C62A4" stroke-width=".8"/>
+  <text x="26.2" y="11.0" text-anchor="middle" fill="#1C62A4" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.5">6 cm</text>
+  <text x="57.0" y="11.0" text-anchor="middle" fill="#1C62A4" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10.5">3 cm</text>
+  <!-- Press the open cap down onto the tape loop on top of the deck. -->
+  <rect x="114" y="12" width="44" height="80" rx="4" fill="white" stroke="#9AA9B4" stroke-width=".8"/>
+  <path d="M121 26V40A15 5 0 0 0 151 40V26Z" fill="#2F8FD0" stroke="#1B5F8F"/>
+  <ellipse cx="136" cy="26" rx="15" ry="5" fill="#BFE0F5" stroke="#1B5F8F" stroke-width="2"/>
+  <path d="M136 50V61m-5 -5l5 5 5 -5" stroke="#00736D" stroke-width="2.5"/>
+  <path d="M118 81H154V85H118Z" fill="#EBC38D" stroke="#B97842"/>
+  <rect x="124" y="68" width="24" height="12" rx="6" fill="#FFE052" stroke="#9C6B0E"/>
+  <rect x="128" y="72" width="16" height="4" rx="2" fill="white" stroke="#9C6B0E" stroke-width=".6"/>
+</svg>

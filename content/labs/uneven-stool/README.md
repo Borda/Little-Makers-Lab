@@ -16,6 +16,30 @@ The [Blender model](scripts/uneven_stool.py) reads [centimetres](dimensions.yaml
 
 Card stiffness, tape adhesion and the visibility of the rocking need a physical build and a child trial. Both Czech standalone editions need family print proof.
 
+## 🧻 Toilet-roll stool
+
+The optional [toilet-roll stool sheet](drawings/craft.svg) repeats the same three trials on a taller stool that looks like real furniture. Four empty, uncut toilet-roll tubes from one pack are the legs, so the legs start equal. The card keeps its cube route unchanged. Its last challenge now asks the child to build the roll stool and guess what packing the gap will do, and the card footer links to the sheet.
+
+- Picture 1 checks the legs: the four rolls (about 10 cm tall) stand side by side and a ruler laid across touches all four tops. The hint adds a second check: if the stool already rocks on the flat floor, swap a roll.
+- An adult cuts a 14 × 14 cm seat from stiff card and four 6 × 6 cm squares from the full-size outline. Two squares taped together make the bump and two make the packing. The hint says so, and pictures 4 and 6 mark each stack `2×`. The roll stool needs this wider bump because a hollow tube could drop over the card's 3 × 3 cm bump.
+- Picture 2 shows the underside of the 14 × 14 cm seat. Leave 1 cm between the outside of each tube and each neighbouring seat edge. The enlarged corner shows how to bend the tape from the tube onto the seat.
+- Picture 3 shows the whole stool turning feet down before the child presses the two dots on the same 16 × 16 cm floor. The footprint diagrams in pictures 4 and 5 keep the bump under the back left tube. Remove the front right tube and move the front left tube to the middle of the front edge.
+- Picture 6 restores four corner legs and keeps the bump in place. Slide the second stack under the raised front left tube and repeat the presses.
+- The drawings use the oblique view mirrored left to right, so the back left roll and its bump stay visible. The rolls are only taped, so they can be moved and the stool reset.
+
+Model results from `make model uneven-stool`. The script builds the level roll stool and its bump on the floor card and hides them from renders, so the opening image is unchanged.
+
+| Roll across (cm) | Roll centres from seat centre (cm) | Gap between rolls (cm) | Card rim round a roll on its square (cm) | Smallest gap from a square to a floor foot (cm) | Gap between bump and packing (cm) | Seat tilt on the bump (°) |
+| ---------------- | ---------------------------------- | ---------------------- | ---------------------------------------- | ----------------------------------------------- | --------------------------------- | ------------------------- |
+| 4                | 4                                  | 4                      | 1                                        | 3.00                                            | 2                                 | 4.3                       |
+| 5                | 3.5                                | 2                      | 0.5                                      | 1.50                                            | 1                                 | 4.9                       |
+
+- The measured gap between each roll and the nearest seat edges is 1 cm, every roll foot rests on the floor card and the seat top stands 10.3 cm above the floor for 10 cm rolls.
+- With the bump under the back left roll, the front left foot stays 0.6 cm off the plane through the other three. A packing square as thick as the bump brings all four feet back into one plane. Three rolls always define a plane, and both dots stay inside their footprint.
+- Both squares and all rolls stay on the 16 × 16 cm floor card.
+
+This is a geometry check. The roll length and diameter range are design assumptions, not measured local rolls, and only rolls from one pack are assumed equal. Tape strength on a 10 cm leg, seat sag and how visibly the taller stool rocks still need a physical build and a child trial. Bottle-cap legs were not pursued, and cap sizes were not measured. The reused rolls, card and existing tape keep the material within the card's estimate of under CZK 50. No prices have been checked.
+
 ## 📚 Sources
 
 - [University of Regina, Math Central, A three-legged stool](https://mathcentral.uregina.ca/qq/database/qq.09.00/teri1.html) explains the support plane and the need to keep weight above the support triangle. The model uses a reproducible bump and two press marks to isolate rocking.
@@ -29,6 +53,7 @@ Card stiffness, tape adhesion and the visibility of the rocking need a physical 
 
 ## 📝 Changelog
 
+- **v2.0** — Add an optional household-parts build, *Toilet-roll stool*, with numbered pictures, adult marks and a print-size check, and adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and correct the dot positions and the rocking challenge.
 - **v1.0** — Introduce *Stool on a bump* with Czech and English instructions, printable illustrations and a 3D assembly model.

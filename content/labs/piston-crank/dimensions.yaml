@@ -17,3 +17,16 @@ pin_width: 0.25
 head_height: 0.12
 head_radius: 0.4
 hole: 0.3
+# Optional toilet-roll cylinder. A slotted roll guides a narrower piston and a lid turns as the crank.
+roll_diameters: [4, 5]
+roll_length: 8.5
+roll_wall: 0.1
+slot_width: 2
+slot_stop: 1.8
+roll_piston: [7, 3.4]
+eye_from_pin: 2.5
+lid_diameters: [9, 10]
+lid_rim: 1
+lid_wall: 0.1
+bud_length: 3.75
+bud_width: 0.25

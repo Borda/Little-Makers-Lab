@@ -11,3 +11,14 @@ head_radius: 0.45
 pin_length: 1.5
 tape_length: 4
 angles_deg: [0, 45, 90]
+# Optional toilet-roll arm. Each half roll lies dome up with its cut edges on the long edges of its strip.
+roll_diameters: [4, 5]
+roll_length: 10
+roll_wall: 0.1
+# Upper arm flush with the free end of A, forearm centred between the pin and the wrist hole on B.
+shell_lengths: [6, 4]
+# Each tape band: length and width, its middle this far in from a shell end, and the least tape left
+# flat on the sheet beside A or overlapping itself under B.
+band_tape: [14, 1.5]
+band_inset: 0.9
+tape_tab: 1.5

@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215">
+  <defs>
+    <g id="scissors" fill="none" stroke="#BC3B25" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="-2.1" cy="-2.2" r="1.6"/>
+      <circle cx="-2.1" cy="2.2" r="1.6"/>
+      <path d="M-0.7-1.6 6 2.8M-0.7 1.6 6-2.8"/>
+    </g>
+    <!-- The adult action symbol from content/guide/actions/adult.svg, 64 units wide. -->
+    <g id="adult" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M7 58Q8 37 32 37Q56 37 57 58Z" fill="#ff7c15"/>
+      <circle cx="32" cy="23" r="18" fill="#ffce91"/>
+      <path d="M14 23Q12 4 32 4Q51 4 50 22Q39 20 33 12Q26 20 14 23Z" fill="#a34e28"/>
+      <path d="M24 24V26M40 24V26M28 32Q32 36 36 32M19 56V51M45 56V51"/>
+    </g>
+    <g id="pencil">
+      <path d="M0 0 3.2-1.4V1.4Z" fill="#E8BF90" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
+      <path d="M0 0 1.1-0.48V0.48Z" fill="#153449"/>
+      <path d="M3.2-1.4H17V1.4H3.2Z" fill="#F0AB31" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
+      <path d="M17-1.4H19.5V1.4H17Z" fill="#E57D8C" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- Full-size marking band, one carriage wide. Wrap it round the roll level with one end and draw along the other edge. -->
+  <rect x="9" y="4" width="160" height="50" fill="#FFF6DD" stroke="#153449" stroke-width="0.7" id="marking-band"/>
+  <path d="M17 6 L17 52" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M15.5 6 L18.5 6" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M15.5 52 L18.5 52" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="18.4" y="30.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="start" fill="#1C62A4">5 cm</text>
+  <use href="#scissors" transform="translate(5.5 4)"/>
+  <use href="#adult" transform="translate(0.5 9) scale(0.125)"/>
+  <path d="M9 56 L9 60" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M169 56 L169 60" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M9 58 L78 58" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M100 58 L169 58" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="89" y="59.7" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">16 cm</text>
+  <!-- Full-size base for one carriage. Trace it twice on card from a cereal box. -->
+  <rect x="20" y="72" width="50" height="30" fill="#FFF6DD" stroke="#153449" stroke-width="0.7" id="carriage-base"/>
+  <text x="45" y="88" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="9" text-anchor="middle" fill="#153449">2×</text>
+  <text x="45" y="97.5" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">5 × 3 cm</text>
+  <use href="#scissors" transform="translate(20 67) rotate(90)"/>
+  <!-- An adult cuts the two bases from card. -->
+  <use href="#adult" transform="translate(25 62.5) scale(0.125)"/>
+  <!-- Calibration square. -->
+  <rect x="100" y="63" width="50" height="50" fill="none" stroke="#153449" stroke-width="0.6" id="calibration-square"/>
+  <text x="125" y="89.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5" text-anchor="middle" fill="#153449">5 × 5 cm</text>
+  <!-- Step 1: wrap the band round the roll and draw along its edge. -->
+  <rect x="0.6" y="116" width="55.5" height="41" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="7.5" cy="122.9" r="4.3" fill="#153449"/>
+  <text x="7.5" y="124.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">1</text>
+  <path d="M19.85 122 A6.75 1.85 0 0 0 33.35 122 L33.35 152 A6.75 1.85 0 0 1 19.85 152Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <ellipse cx="26.6" cy="122" rx="6.75" ry="1.85" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="26.6" cy="122" rx="6.25" ry="1.72" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <path d="M19.55 137 A7.05 1.93 0 0 0 33.65 137 L33.65 152 A7.05 1.93 0 0 1 19.55 152Z" fill="#FFF6DD" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M19.85 136.4 A6.75 1.85 0 0 0 33.35 136.4" fill="none" stroke="#153449" stroke-width="0.45" stroke-linecap="round"/>
+  <use href="#pencil" transform="translate(30.1 137.95) rotate(-35)"/>
+  <path d="M17.25 137 L17.25 152" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M15.75 137 L18.75 137" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M15.75 152 L18.75 152" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="15.85" y="146.1" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="end" fill="#1C62A4">5 cm</text>
+  <!-- Step 2: an adult cuts the roll on the line. One roll gives two carriages. -->
+  <rect x="57.3" y="116" width="55.5" height="41" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="64.2" cy="122.9" r="4.3" fill="#153449"/>
+  <text x="64.2" y="124.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">2</text>
+  <path d="M68.55 122 A6.75 1.85 0 0 0 82.05 122 L82.05 152 A6.75 1.85 0 0 1 68.55 152Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <ellipse cx="75.3" cy="122" rx="6.75" ry="1.85" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="75.3" cy="122" rx="6.25" ry="1.72" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <path d="M68.55 137 A6.75 1.85 0 0 0 82.05 137" fill="none" stroke="#BC3B25" stroke-width="0.7" stroke-linecap="round"/>
+  <use href="#scissors" transform="translate(85.05 138.85) rotate(180)"/>
+  <path d="M88.05 137 L92.75 137" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M94.55 137 L92.35 138.21 L92.35 135.79Z" fill="#1C62A4" stroke="#1C62A4" stroke-width="0.1" stroke-linejoin="round"/>
+  <path d="M95.55 134 A6.75 1.85 0 0 0 109.05 134 L109.05 149 A6.75 1.85 0 0 1 95.55 149Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <ellipse cx="102.3" cy="134" rx="6.75" ry="1.85" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="102.3" cy="134" rx="6.25" ry="1.72" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <text x="102.3" y="155.4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">2×</text>
+  <use href="#adult" transform="translate(83 127) scale(0.125)"/>
+  <!-- Step 3: tape a card base under each half. Draw windows and wheels. Dot the bottom of both rims. -->
+  <rect x="114" y="116" width="55.5" height="41" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="120.9" cy="122.9" r="4.3" fill="#153449"/>
+  <text x="120.9" y="124.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="127.5" y="147" width="28.5" height="1.4" fill="#E8BF90" stroke="#153449" stroke-width="0.4"/>
+  <path d="M129 124.5 L156 124.5 A4.2 11.25 0 0 1 156 147 L129 147Z" fill="#C9A57A" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
+  <rect x="130" y="132.55" width="26" height="4" fill="#E3C9A2" stroke="#E3C9A2" stroke-width="0.1"/>
+  <ellipse cx="129" cy="135.75" rx="4.2" ry="11.25" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
+  <ellipse cx="129" cy="135.75" rx="3.6" ry="10.65" fill="#7E5F43" stroke="#153449" stroke-width="0.3"/>
+  <rect x="135" y="127.5" width="4.5" height="4.5" rx="0.6" fill="#83c4cd" stroke="#436981" stroke-width="0.35"/>
+  <rect x="142" y="127.5" width="4.5" height="4.5" rx="0.6" fill="#83c4cd" stroke="#436981" stroke-width="0.35"/>
+  <rect x="149" y="127.5" width="4.5" height="4.5" rx="0.6" fill="#83c4cd" stroke="#436981" stroke-width="0.35"/>
+  <circle cx="136.5" cy="143.4" r="3" fill="#1e3c45"/>
+  <circle cx="136.5" cy="143.4" r="1.2" fill="#edb669"/>
+  <circle cx="149.5" cy="143.4" r="3" fill="#1e3c45"/>
+  <circle cx="149.5" cy="143.4" r="1.2" fill="#edb669"/>
+  <rect x="141.6" y="140" width="2.8" height="8.4" fill="#ffe795" stroke="#875424" stroke-width="0.3"/>
+  <circle cx="129" cy="145.4" r="1.15" fill="#1C62A4" stroke="#FFFFFF" stroke-width="0.35"/>
+  <circle cx="157.2" cy="145.4" r="1.15" fill="#1C62A4" stroke="#FFFFFF" stroke-width="0.35"/>
+  <text x="163.5" y="126" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">2×</text>
+  <!-- Step 4: rear rim 1 cm from the bend. Slide the other roll in until the rims touch, then measure dot to dot. -->
+  <rect x="0.6" y="160" width="55.5" height="54" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="7.5" cy="166.9" r="4.3" fill="#153449"/>
+  <text x="7.5" y="168.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">4</text>
+  <path d="M2.6 196 L26.6 196 L26.6 164" fill="none" stroke="#37668b" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M23.6 196 L23.6 193 L26.6 193" fill="none" stroke="#37668b" stroke-width="0.4" stroke-linecap="round"/>
+  <rect x="6.2" y="188.35" width="17" height="15.3" rx="0.4" fill="#C9A57A" stroke="#153449" stroke-width="0.45"/>
+  <rect x="6.6" y="188.6" width="16.2" height="2.2" fill="#A9875F" stroke="#A9875F" stroke-width="0.1"/>
+  <rect x="6.6" y="201.2" width="16.2" height="2.2" fill="#A9875F" stroke="#A9875F" stroke-width="0.1"/>
+  <rect x="6.6" y="193.86" width="16.2" height="3.12" fill="#E3C9A2" stroke="#E3C9A2" stroke-width="0.1"/>
+  <rect x="6.2" y="188.35" width="17" height="15.3" rx="0.4" fill="none" stroke="#153449" stroke-width="0.45"/>
+  <rect x="18.95" y="171.35" width="15.3" height="17" rx="0.4" fill="#C9A57A" stroke="#153449" stroke-width="0.45"/>
+  <rect x="19.2" y="171.75" width="2.2" height="16.2" fill="#A9875F" stroke="#A9875F" stroke-width="0.1"/>
+  <rect x="31.8" y="171.75" width="2.2" height="16.2" fill="#A9875F" stroke="#A9875F" stroke-width="0.1"/>
+  <rect x="24.46" y="171.75" width="3.12" height="16.2" fill="#E3C9A2" stroke="#E3C9A2" stroke-width="0.1"/>
+  <rect x="18.95" y="171.35" width="15.3" height="17" rx="0.4" fill="none" stroke="#153449" stroke-width="0.45"/>
+  <path d="M37.25 174.07 L37.25 181.79" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M37.25 183.59 L36.04 181.39 L38.46 181.39Z" fill="#1C62A4" stroke="#1C62A4" stroke-width="0.1" stroke-linejoin="round"/>
+  <path d="M23.28 188.35 L21.91 188.69 L22.63 189.91 L21.42 189.18 L21.08 190.55 L20.73 189.18 L19.52 189.91 L20.24 188.69 L18.88 188.35 L20.24 188.01 L19.52 186.79 L20.73 187.52 L21.07 186.15 L21.42 187.52 L22.63 186.79 L21.91 188.01Z" fill="#F2B134" stroke="#BC3B25" stroke-width="0.3" stroke-linejoin="round"/>
+  <!-- A ruler laid across both carriages: its 0 mark over one dot, its edge over the other dot. One tick per half centimetre at this scale. -->
+  <g transform="translate(23.2 196) rotate(-66.04)">
+    <rect x="-2" y="0" width="14" height="2.6" fill="#FFFFFF" fill-opacity="0.9" stroke="#153449" stroke-width="0.35"/>
+    <path d="M0 0V1.3M1.7 0V0.7M3.4 0V1.3M5.1 0V0.7M6.8 0V1.3M8.5 0V0.7M10.2 0V1.3" fill="none" stroke="#153449" stroke-width="0.3"/>
+  </g>
+  <path d="M23.2 196 L26.6 188.35" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <circle cx="23.2" cy="196" r="0.95" fill="#1C62A4" stroke="#FFFFFF" stroke-width="0.3"/>
+  <circle cx="26.6" cy="188.35" r="0.95" fill="#1C62A4" stroke="#FFFFFF" stroke-width="0.3"/>
+  <path d="M23.2 206.85 L26.6 206.85" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M23.2 204.85 L23.2 208.85" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M26.6 204.85 L26.6 208.85" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="27" y="201.4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">0</text>
+  <text x="18.4" y="208.25" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="end" fill="#1C62A4">1 cm</text>
+  <path d="M18.9 206.85 L22.8 206.85" fill="none" stroke="#1C62A4" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M28.98 189.41 L35.1 202" fill="none" stroke="#1C62A4" stroke-width="0.35" stroke-linecap="round"/>
+  <rect x="34.6" y="201.5" width="13" height="9" rx="1" fill="#FFFFFF" stroke="#153449" stroke-width="0.4"/>
+  <use href="#pencil" transform="translate(44 202.5) rotate(-52) scale(0.8)"/>
+  <text x="48.8" y="207.9" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="start" fill="#153449">cm</text>
+  <!-- Step 5: repeat with the boxes at the same 1 cm. The far ends are cut off by wavy lines. -->
+  <rect x="57.3" y="160" width="55.5" height="54" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="64.2" cy="166.9" r="4.3" fill="#153449"/>
+  <text x="64.2" y="168.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">5</text>
+  <path d="M59.8 195 L85.8 195 L85.8 167" fill="none" stroke="#37668b" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M82.8 195 L82.8 192 L85.8 192" fill="none" stroke="#37668b" stroke-width="0.4" stroke-linecap="round"/>
+  <rect x="63.7" y="184.8" width="18.7" height="20.4" fill="#c89461" stroke="#69462d" stroke-width="0.45"/>
+  <path d="M63.7 184.8 q1.6 1.7 0 3.4 q-1.6 1.7 0 3.4 q1.6 1.7 0 3.4 q-1.6 1.7 0 3.4 q1.6 1.7 0 3.4 q-1.6 1.7 0 3.4" fill="none" stroke="#153449" stroke-width="0.4" stroke-linecap="round"/>
+  <circle cx="68.46" cy="195" r="2.11" fill="#32666a" stroke="#214c51" stroke-width="0.35"/>
+  <rect x="75.26" y="187.52" width="4.08" height="14.96" fill="#32666a" stroke="#214c51" stroke-width="0.35"/>
+  <rect x="75.6" y="166.1" width="20.4" height="18.7" fill="#da9b58" stroke="#895025" stroke-width="0.45"/>
+  <path d="M85.8 166.7 L85.8 184.2" fill="none" stroke="#ebc882" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M75.6 166.1 q1.7 1.6 3.4 0 q1.7 -1.6 3.4 0 q1.7 1.6 3.4 0 q1.7 -1.6 3.4 0 q1.7 1.6 3.4 0 q1.7 -1.6 3.4 0" fill="none" stroke="#153449" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M99 171.2 L99 178.92" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M99 180.72 L97.79 178.52 L100.21 178.52Z" fill="#1C62A4" stroke="#1C62A4" stroke-width="0.1" stroke-linejoin="round"/>
+  <path d="M81.2 184.8 L79.83 185.14 L80.56 186.36 L79.34 185.63 L79 187 L78.66 185.63 L77.44 186.36 L78.17 185.14 L76.8 184.8 L78.17 184.46 L77.44 183.24 L78.66 183.97 L79 182.6 L79.34 183.97 L80.56 183.24 L79.83 184.46Z" fill="#F2B134" stroke="#BC3B25" stroke-width="0.3" stroke-linejoin="round"/>
+  <!-- The same ruler placement on the boxes. -->
+  <g transform="translate(82.4 195) rotate(-71.57)">
+    <rect x="-2" y="0" width="16" height="2.6" fill="#FFFFFF" fill-opacity="0.9" stroke="#153449" stroke-width="0.35"/>
+    <path d="M0 0V1.3M1.7 0V0.7M3.4 0V1.3M5.1 0V0.7M6.8 0V1.3M8.5 0V0.7M10.2 0V1.3M11.9 0V0.7M13.6 0V1.3" fill="none" stroke="#153449" stroke-width="0.3"/>
+  </g>
+  <path d="M82.4 195 L85.8 184.8" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <circle cx="82.4" cy="195" r="0.95" fill="#1C62A4" stroke="#FFFFFF" stroke-width="0.3"/>
+  <circle cx="85.8" cy="184.8" r="0.95" fill="#1C62A4" stroke="#FFFFFF" stroke-width="0.3"/>
+  <path d="M82.4 208 L85.8 208" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M82.4 206 L82.4 210" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M85.8 206 L85.8 210" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
+  <text x="86.2" y="200.4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">0</text>
+  <text x="77.6" y="209.4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="end" fill="#1C62A4">1 cm</text>
+  <path d="M78.1 208 L82 208" fill="none" stroke="#1C62A4" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M88.27 185.62 L92.4 201.5" fill="none" stroke="#1C62A4" stroke-width="0.35" stroke-linecap="round"/>
+  <rect x="91.3" y="201.5" width="13" height="9" rx="1" fill="#FFFFFF" stroke="#153449" stroke-width="0.4"/>
+  <use href="#pencil" transform="translate(100.7 202.5) rotate(-52) scale(0.8)"/>
+  <text x="105.5" y="207.9" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="start" fill="#153449">cm</text>
+  <!-- Step 6: join the two rolls with the 3 cm loop. The rims stay apart on the bend. -->
+  <rect x="114" y="160" width="55.4" height="54" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
+  <circle cx="120.9" cy="166.9" r="4.3" fill="#153449"/>
+  <text x="120.9" y="168.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">6</text>
+  <path d="M116 196 L141 196 L141 164" fill="none" stroke="#37668b" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M138 196 L138 193 L141 193" fill="none" stroke="#37668b" stroke-width="0.4" stroke-linecap="round"/>
+  <rect x="120.6" y="188.35" width="17" height="15.3" rx="0.4" fill="#C9A57A" stroke="#153449" stroke-width="0.45"/>
+  <rect x="121" y="188.6" width="16.2" height="2.2" fill="#A9875F" stroke="#A9875F" stroke-width="0.1"/>
+  <rect x="121" y="201.2" width="16.2" height="2.2" fill="#A9875F" stroke="#A9875F" stroke-width="0.1"/>
+  <rect x="121" y="193.86" width="16.2" height="3.12" fill="#E3C9A2" stroke="#E3C9A2" stroke-width="0.1"/>
+  <rect x="120.6" y="188.35" width="17" height="15.3" rx="0.4" fill="none" stroke="#153449" stroke-width="0.45"/>
+  <rect x="133.35" y="169.38" width="15.3" height="17" rx="0.4" fill="#C9A57A" stroke="#153449" stroke-width="0.45"/>
+  <rect x="133.6" y="169.78" width="2.2" height="16.2" fill="#A9875F" stroke="#A9875F" stroke-width="0.1"/>
+  <rect x="146.2" y="169.78" width="2.2" height="16.2" fill="#A9875F" stroke="#A9875F" stroke-width="0.1"/>
+  <rect x="138.86" y="169.78" width="3.12" height="16.2" fill="#E3C9A2" stroke="#E3C9A2" stroke-width="0.1"/>
+  <rect x="133.35" y="169.38" width="15.3" height="17" rx="0.4" fill="none" stroke="#153449" stroke-width="0.45"/>
+  <path d="M137.6 196 Q140.81 191.73 141 186.38 Q137.79 190.66 137.6 196Z" fill="none" stroke="#a8353d" stroke-width="0.7" stroke-linejoin="round"/>
+  <rect x="137.2" y="194.4" width="1.6" height="3.2" fill="#ffe795" stroke="#875424" stroke-width="0.25"/>
+  <rect x="139.4" y="185.18" width="3.2" height="1.6" fill="#ffe795" stroke="#875424" stroke-width="0.25"/>
+  <text x="143" y="193.8" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="start" fill="#1C62A4">3 cm</text>
+  <path d="M124.85 185.15 l2.2 2.2 4-4.6" fill="none" stroke="#186458" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

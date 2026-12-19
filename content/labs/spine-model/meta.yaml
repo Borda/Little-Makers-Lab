@@ -1,4 +1,4 @@
-version: v1.1
+version: v2.0
 model: spine-model
 views:
   preview: { position: [10, -22, 15], target: [0, 0, 2.0], scale: 16, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 4 × 4 cm
 comparison: drawings/bend.svg
+craft: drawings/craft.svg

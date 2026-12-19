@@ -9,7 +9,7 @@ Work indoors at a clear table. Cut two 12 × 4 cm strips from a clean cereal box
 1. An adult uses a pencil over a lump of modelling clay to make the three card holes and one separate hole in the paper. Keep fingers clear. Only the free wrist hole in B needs to admit the pencil tip while drawing.
 2. The adult joins B over A over the sheet at its centre with a 1.5 cm split pin. Spread its legs under the paper, cover both with 4 cm of tape and check that B turns without tearing. Stop if the fastening loosens or a sharp edge appears. Keep the pin and model away from toddlers.
 3. Hold A pointing left. Aim B right, diagonally up to the right, then straight up. For each pose, predict and measure from the centre of the pin head to the centre of the wrist hole. Write centimetres in the table. Check whether the differences exceed the width of the marks.
-4. Return to the right. Keep the pencil upright through the wrist hole and sweep B upwards gently. Compare the trace with the prediction. For the last challenge continue towards the upper left.
+4. Return to the right. Keep the pencil upright through the wrist hole and sweep B upwards gently. Compare the trace with the prediction. For the last challenge build the [toilet-roll arm](#-toilet-roll-arm) and predict where the wrist stops.
 
 Allow about 25 minutes for ages 7–12 with an adult. Estimate under CZK 50 for the sheet, one fastener and tape with reclaimed card. Assume a shared pencil, ruler, round-tipped scissors and reusable clay. Prices, timing and suitability await a family trial.
 
@@ -18,6 +18,32 @@ Allow about 25 minutes for ages 7–12 with an adult. Estimate under CZK 50 for 
 The [Blender model](scripts/elbow_joint.py) uses the [dimensions in centimetres](dimensions.yaml). The 12 cm strip leaves 12 − 2 − 2 = 8 cm between hole centres. Rotating that rigid strip about a fixed pin puts the wrist on a circle of radius 8 cm. Measured wrist centres relative to the pin were (8, 0), (5.657, 5.657) and (0, 8) cm. All three radii measured 8.000 cm and both strips stayed within the sheet. The saved pose is diagonal.
 
 The model checked the aligned holes through a 0.152 cm stack. The ideal circular shank has 0.06 cm radial clearance, with tape reaching 0.652 cm past each flattened leg. These are illustrative hardware dimensions. Real pins, holes and pencil angles vary. The model captures bending in one plane and omits muscles and forearm rotation around its own length. It cannot verify friction, the drawn line or handling by children.
+
+## 🧻 Toilet-roll arm
+
+An optional printable page, *Ruka z ruliček* (*Toilet-roll arm*), turns the finished card elbow into a rounded arm. The pin, the holes, the sheet and the trace stay as they are, so the card route remains complete and the reach stays 8 cm. The page text opens by telling the child to start from the finished elbow, so the pin joint is made only on the card and the construction page. The page holds full-size 6 cm and 4 cm gauges, the 5 × 5 cm calibration square and five pictures.
+
+1. Use a 10 cm toilet roll, 4–5 cm across. An adult flattens it and cuts along both folds into two halves.
+2. The child lays each half dome up on its gauge and marks the end. The adult cuts it to 6 cm and 4 cm.
+3. Prepare four 14 cm strips of 15 mm wide tape. The 6 cm half sits flush with the free end of A. Press two strips over it and onto the sheet to hold A still.
+4. The top view shows the 4 cm half on B with a 2 cm gap from each end of the half to the centre of the pin or wrist hole. Wrap the other two strips of tape over the half and under B as shown in the end view.
+5. The blue arrows on the tape show where to press it flat. The question mark shows a guess on the arc. Return B to the right, put the pencil through the wrist hole at the dot and follow the old line on the same sheet. Keep turning until B stops.
+
+The third challenge on the card points to the page and replaces the open-ended "turn B further". The adult box adds cutting the roll. Taping the shells to the strips makes both strips stiffer, and the reset is to lift B back to the right.
+
+The [model](scripts/elbow_joint.py) presses each half onto the 4 cm strip as a circular arch with its cut edges on the strip edges. It checks the narrowest and widest roll and hides the parts from the opening render. It turns B a degree at a time and finds where any part of B first reaches the upper-arm shell or its tape.
+
+| Check                                                     | Roll 4 cm across | Roll 5 cm across |
+| --------------------------------------------------------- | ---------------- | ---------------- |
+| Arch top above the sheet (cm)                             | 2.07             | 2.81             |
+| Arch bulge past each strip edge (cm)                      | 0.00             | 0.10             |
+| Tape flat on the sheet each side of A (cm)                | 3.79             | 3.00             |
+| Tape overlap under B (cm)                                 | 3.54             | 1.77             |
+| Gap from the corner of B behind the pin to the shell (cm) | 1.17             | 1.17             |
+| Gap from the pencil to the forearm shell (cm)             | 1.62             | 1.62             |
+| B meets the upper arm (degrees from the right)            | 127              | 125              |
+
+Both sizes leave the three test positions and the whole trace from the right to straight up free. The shells cover neither the pin head nor the wrist hole. A 10 cm roll gives both halves. The roll diameter and length are design assumptions, not measurements of local rolls. A roll narrower than 4 cm leaves its halves short of the strip edges. The model treats each half as an ideal arch, each tape band as a thin layer and contact as overlap in the paper plane. Hot glue is left out, so the arm can be taken apart again. Where a forearm band crosses A near the pin, B rides one layer of tape higher. The dome on B keeps a ruler off the strip, so measure the three positions with the card arm before the shells go on. The model makes no claim about how far a real elbow bends. Rolls are reused, and about 56 cm of extra tape stays within the estimate above. Print, physical, picture-sequence and child trials of the page are pending.
 
 ## 📚 Sources
 
@@ -31,6 +57,7 @@ The model checked the aligned holes through a 0.152 cm stack. The ideal circular
 
 ## 📝 Changelog
 
+- **v2.0** — Add an optional household-parts build, *Toilet-roll arm*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.1** — Remove the split-pin source line and add checked-science sources on the hinge and circle geometry.
 - **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Elbow joint* with Czech and English instructions, printable illustrations and a 3D assembly model.

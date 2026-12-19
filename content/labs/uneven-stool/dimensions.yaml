@@ -6,3 +6,10 @@ foot_side: 2
 corner_offset: 3
 shim_side: 3
 shim_layers: 2
+# Optional toilet-roll stool on the same floor. Four whole rolls from one pack are the legs.
+roll_length: 10
+roll_diameters: [4, 5]
+roll_seat_side: 14
+roll_edge_gap: 1
+# One square size serves the bump under the back left roll and the packing under the front left roll.
+roll_square_side: 6

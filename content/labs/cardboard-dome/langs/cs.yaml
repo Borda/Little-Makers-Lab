@@ -17,16 +17,19 @@ steps:
 rows: [Pokus, Tip, "Udržela?"]
 variants: [První, Druhý, Třetí]
 reason: Šikmé stěny odvádějí tíhu kostky šikmo dolů ke stolu. Pohnula se některá pod kostkou?
-help: Vystřihněte díly a podržte je při lepení. Zkoušejte dál od okraje stolu.
+help: Vystřihněte díly nebo kroužky z ruliček. Podržte díly při lepení. Zkoušejte dál od okraje stolu.
 challenges:
   - Ukaž, kudy váha kostky míří ke stolu.
   - Ukaž výšku bez kostky a s ní. Co prozradí pravítko?
-  - Posuň stejnou kostku k okraji vršku. Změní se výsledek?
+  - Postav kopuli z ruliček. Odhadni, která unese víc kostek.
 how: 🛠️ Slep kopuli
 test: 🧪 Zkus nosnost kopule
 why: 💡 Pochop, co drží vršek
 improve: 🚀 Vylepši kopuli
 gap: Šířka u stolu
+craft_link: Ruličky
+craft_title: Kopule z ruliček
+craft_hint: Dospělý vystřihne oba díly. Oviň proužek kolem ruličky a nakresli podél něj 3 čáry. Tak označ 4 stejné ruličky. Dospělý je rozstříhá. Slep patra. Na střed obou kopulí stav po jedné až 5 stejných kostek, každou na 3 s. Skonči, když povolí spoj. Kolik unese každá?
 
 construction:
   - [
