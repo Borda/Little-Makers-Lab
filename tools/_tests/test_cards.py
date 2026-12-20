@@ -1,6 +1,7 @@
 """Exercise the real illustrated-step path, including the final size in a vector card."""
 
 import shutil
+from itertools import pairwise
 from pathlib import Path
 
 import pymupdf
@@ -183,6 +184,24 @@ def test_optional_cutout(tmp_path: Path) -> None:
             )
 
 
+@pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
+@pytest.mark.parametrize(
+    ("slug", "index", "word", "target"),
+    [
+        pytest.param("black-white-spinner", 0, "šablona", 1, id="disc-supply"),
+        pytest.param("black-white-spinner", 0, "šablonu", 1, id="disc-cutting"),
+        pytest.param("paper-flexagon", 0, "šablona", 2, id="strip-supply"),
+        pytest.param("paper-flexagon", 1, "šablony", 2, id="strip-construction"),
+    ],
+)
+def test_card_template_mentions(tmp_path: Path, slug: str, index: int, word: str, target: int) -> None:
+    """Make the supply and cutting instructions link directly to the full-size sheet."""
+    with pymupdf.open(render_card(build.LABS / slug, tmp_path / "work")) as guide:
+        page = guide[index]
+        (bounds,) = page.search_for(word)
+        assert any(link.get("page") == target and link["from"].intersects(bounds) for link in page.get_links())
+
+
 @pytest.mark.skipif(TEX_MISSING, reason="Rendering the full guide requires XeLaTeX")
 def test_car_keeps_both_print_routes(tmp_path: Path) -> None:
     """The cab must not redirect a child looking for the chassis and wheels."""
@@ -208,3 +227,18 @@ def test_car_keeps_both_print_routes(tmp_path: Path) -> None:
                 (r["rect"].width, r["rect"].height) == pytest.approx(tuple(v * 72 / 2.54 for v in expected), abs=0.1)
                 for r in sheets[offset].get_drawings()
             )
+
+
+@pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
+def test_flexagon_folds_print_with_gaps(tmp_path: Path) -> None:
+    """Distinguish every internal fold from the solid cutting outline on the printed strip."""
+    with pymupdf.open(render_card(build.LABS / "paper-flexagon", tmp_path / "out")) as guide:
+        # Sample along each 28 mm diagonal at 10 pixels per mm, away from the outer edges.
+        sheet = guide[-1].get_pixmap(dpi=254, colorspace=pymupdf.csGRAY)
+        for index in range(9):
+            start = 420 + 140 * index
+            ink = []
+            for offset in range(10, 131):
+                y = 767.5 + 242.5 * (offset / 140 if index % 2 == 0 else 1 - offset / 140)
+                ink.append(sheet.pixel(start + offset, round(y))[0] < 180)
+            assert sum(a != b for a, b in pairwise(ink)) >= 6, index

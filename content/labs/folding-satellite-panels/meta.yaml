@@ -1,0 +1,13 @@
+version: v1.0
+model: folding-satellite-panels
+views:
+  preview: { position: [18, -36, 34], target: [0, 0, 3], scale: 34, size: [1440, 792] }
+  lab: { position: [18, -36, 34], target: [0, 0, 3], scale: 34, size: [1440, 792] }
+minutes: 35
+age: 9–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B
+comparison: drawings/sockets.svg

@@ -1,0 +1,14 @@
+version: v1.0
+model: black-white-spinner
+views:
+  preview: { position: [4, -12, 16], target: [0, 0, 4], scale: 17, size: [1440, 880] }
+  lab: { position: [4, -12, 16], target: [0, 0, 4], scale: 17, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: Ø 8 cm
+comparison: drawings/compare.svg
+craft: drawings/craft.svg

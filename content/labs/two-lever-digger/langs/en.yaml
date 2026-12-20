@@ -1,0 +1,44 @@
+title: Two-lever digger
+question: 🔮 Predict – Which targets can the bucket reach when you can move only two levers?
+materials:
+  - item: 📦 Box 14 × 11 × 9 cm, card, tape
+  - item: 📎 2 split pins, drinking straw
+  - item: 📄 2 paper targets, card mat
+tools:
+  - item: ✂️ Scissors, 📏 ruler, 📐 protractor
+  - item: ✏️ Pencil
+steps:
+  - Reset both levers to 0. Hold B at 0 on the boom and raise the boom with A.
+  - Return A to 0 and hold it. Curl the bucket with B, then tip it.
+  - Reset. Try each lever and then both to bring the bucket centre over the side target.
+  - ✅ Record which lever you use to lift, curl and tip. When can you reach sideways?
+rows: [Levers, Move, Target]
+variants: [A, B, A + B]
+reason: The joint axes fix the direction of rotation, so the levers move the bucket in one plane. A door also turns around the axis of its hinges.
+help: Make the holes and tape over the pin legs. Stop if the base wobbles. Keep fingers clear of joints.
+challenges:
+  - Show which joint each lever turns.
+  - Keep A fixed. Measure mouth height at two B positions.
+  - Design a third joint to move the bucket sideways.
+how: 🛠️ Build the digger
+why: 💡 Understand the direction
+test: 🧪 Try four moves
+improve: 🚀 Improve the controls
+gap: Levers
+construction:
+  - [
+      Fix the base,
+      "On a dry table tape the box to a card mat. Tape the mat to the table. Cut two layers for a boom with 16 cm between holes. Round both ends 5 mm beyond each hole. 🧑 Pin the first hole to the front corner on the right side of the box. Add a short straw spacer. The pin turns freely and the boom cannot slide sideways.",
+    ]
+  - [
+      Hang the bucket,
+      "Join a 5 × 5 cm floor to the sides and a 1.5 cm back. Point the open mouth towards the box. 🧑 Pin the lower right corner of the back to the free end of the boom at floor height. Both pins point the same way. Add a second straw spacer between bucket and boom.",
+    ]
+  - [
+      Fit two levers,
+      "Tape the end of 6 cm lever A to the boom beside the upper pivot. Point it up at right angles to the boom. Tape the 5 cm lever B at right angles to the floor on the outside of the bucket back. On the box mark A0 at −25°, A1 at −11° and A2 at 3° from the table. On the boom mark B0 with the floor parallel to the boom, B− at a 20° curl and B+ at a 25° tip.",
+    ]
+  - [
+      Mark the targets,
+      "Put a dot at the centre of the bucket. At A0 and B0, tape a paper target beneath the dot. Tape the second target 6 cm to one side. Test over both targets. Read the marks from the side and the targets from above. Show a friend one move while the other lever stays put.",
+    ]

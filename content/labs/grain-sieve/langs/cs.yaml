@@ -1,23 +1,24 @@
 title: Síta na zrna
-question: 🔮 Odhadni – Kde skončí nejvíc zrn, až směs dvakrát proseješ?
+question: 🔮 Odhadni – Co zůstane v cedníku a v sítu? Co propadne až na tác?
 materials:
   - item: 🟤 6 oblázků a 6 suchých fazolí
   - item: 🍚 6 zrnek rýže
 tools:
   - item: 🥣 Cedník (asi 1 cm) a síto (asi 4 mm)
   - item: 🍽️ Tác a 3 misky
+  - item: ✏️ Tužka
 steps:
-  - 🧑 Nad tácem zkus propustnost. Oblázek má zůstat v cedníku, fazole v sítu, rýže projít.
-  - Připrav tajnou směs a zapiš součet. Spoluhráč tipne největší skupinu a směs proseje cedníkem.
-  - Zbytek z cedníku dej do A. Co propadlo, prosej sítem. Zbytek ze síta dej do B, z tácu do C.
-  - ✅ Zapiš počty. Stejnou směs znovu prosij. Sedí součet?
+  - 🧑 Zkus každý kus i na hraně. Oblázek zůstane v cedníku. Fazole jím projde, ale zůstane v sítu. Rýže projde oběma. Kus, který neprojde zkouškou, vyměň.
+  - Zapiš tip pro cedník, síto i tác. Smíchej všech 18 kusů. Prosej je cedníkem nad tácem.
+  - Cedník vysyp do A. Směs z tácu přesyp do síta. Prosij ji nad prázdným tácem. Síto vysyp do B, tác do C.
+  - ✅ Zapiš počty. Smíchej všechny tři skupiny a znovu je prosij ve stejném pořadí. Vyšlo 6 kusů v každé skupině a 18 dohromady?
 rows: [Kde zrna zbyla, Poprvé, Podruhé]
 variants: [A · Cedník, B · Síto, C · Tác]
-reason: Síta dělí směs podle velikosti zrn. Tak lze třídit říční usazeniny.
+reason: Otvorem projde zrno, které se do něj vejde. Větší zrno zůstane na sítu, takže můžeš směs roztřídit. Podobně se třídí zlomky kukuřice.
 help: Pomozte vybrat síta a zrna. Zrna nejezte a držte je mimo dosah batolat. Rozsypaná hned sesbírejte.
 challenges:
   - Ukaž nejmenší zrna ve směsi.
-  - O kolik víc zrn zůstalo v A než v C?
+  - Liší se počty v A a C? O kolik?
   - Tipni výsledek s obráceným pořadím sít. Vyzkoušej.
 how: 🛠️ Připrav síta
 why: 💡 Pochop síta

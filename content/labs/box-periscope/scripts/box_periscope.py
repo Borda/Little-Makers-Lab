@@ -35,6 +35,11 @@ def assemble() -> None:
     """Check the viewing path without the device, with both mirrors and with the upper mirror covered."""
     d = dimensions()
     height, depth, width = d["rail_height"], d["rail_depth"], d["mirror_width"]
+    # The foil turns over the back of the same flat panel on all four sides.
+    margin = (d["foil_side"] - max(width, d["mirror_length"])) / 2
+    if margin < 1:
+        raise ValueError("Leave at least 1 cm of foil on each edge for fastening")
+    print(f"Minimum foil wrap on each edge: {margin:.2f} cm")
     kraft = material("Brown box board", (0.65, 0.35, 0.133), (7, 42, 42), 0.035)
     tape = material("Ochre paper tape", (0.91, 0.53, 0.08), (19, 19, 19), 0.015)
     mirror_material = material("Acrylic mirror", (0.64, 0.8, 0.88), (14, 14, 14), 0, 0.18)
@@ -100,15 +105,16 @@ def assemble() -> None:
     print(f"Mirrors: {d['tilt']} degrees, {upper_point.z - lower_point.z:.2f} cm apart")
     print(f"Box blocks direct view by {top - direct.z:.2f} cm; upper mirror clears it by {upper_point.z - top:.2f} cm")
 
-    # Show the message mounted on a stand instead of modelling the test partner's hands.
+    # A small section of wall supports the target without hiding the optical path.
     cream = material("Message card", (0.94, 0.92, 0.81), (24, 24, 24), 0.008)
     ink = material("Turquoise ink", (0.016, 0.33, 0.42), (22, 22, 22), 0.003)
-    stand_height = upper_point.z - 2
-    box("Message stand", (message.x + 0.45, 0, stand_height / 2), (0.55, 11, stand_height), kraft, 0.025)
-    box("Foot of message stand", (message.x + 1.4, 0, 0.48), (6.2, 11, 0.96), kraft, 0.1)
-    box("Message", (message.x, 0, message.z), (0.12, 12, 5), cream, 0.03)
-    for y, z, line_width in ((-3.1, 0.85, 2.45), (-3.1, -0.2, 2.45), (1.9, 0.85, 3.8), (1.9, -0.2, 3.8)):
-        box("Ink mark", (message.x - 0.066, y, message.z + z), (0.008, line_width, 0.34), ink, 0.003)
+    box("Wall behind arrow", (message.x + 0.4, 0, 17), (0.6, 20, 34), kraft, 0.02)
+    box("Target card", (message.x, 0, message.z), (0.12, 12, 6), cream, 0.03)
+    face = message.x - 0.07
+    box("Arrow shaft", (face, 0, message.z), (0.02, 6, 0.65), ink, 0.003)
+    for side in (-1, 1):
+        wing = box("Arrow head", (face, 1.95, message.z + side), (0.02, 3.2, 0.65), ink, 0.003)
+        wing.rotation_euler.x = -side * radians(45)
     teal = material("Blue tabletop", (0.13, 0.31, 0.37), (5, 18, 8), 0.021)
     box("Table", (12, 0, -0.7), (250, 250, 1.4), teal, 0.14)
     light((-21, -32, 54), (12, 0, 11), 3600, 32)

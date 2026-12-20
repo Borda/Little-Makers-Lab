@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Place two outer contacts and mark their two alternatives</title>
+  <rect x="40" y="10" width="320" height="192" rx="3" fill="#fff8e6" stroke="#153449" stroke-width="2.5"/>
+  <path d="M72 90h64m128 0h64m-192 0v48m0-48V42m128 0v96" fill="none" stroke="#8497ab" stroke-width="2" stroke-dasharray="4 5"/>
+  <path d="M72 74h64m-64-5v10m64-10v10M152 42v48m-5-48h10m-10 48h10M152 90v48m-5 0h10" fill="none" stroke="#146db0" stroke-width="2"/>
+  <text x="103" y="65" text-anchor="middle" fill="#146db0" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">4 cm</text>
+  <text x="186" y="72" text-anchor="middle" fill="#146db0" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">3 cm</text>
+  <text x="186" y="122" text-anchor="middle" fill="#146db0" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">3 cm</text>
+  <circle cx="72" cy="90" r="4" fill="#153449"/>
+  <circle cx="328" cy="90" r="4" fill="#153449"/>
+  <circle cx="136" cy="42" r="4" fill="#146db0"/>
+  <circle cx="264" cy="42" r="4" fill="#146db0"/>
+  <circle cx="136" cy="138" r="4" fill="#ad4e31"/>
+  <circle cx="264" cy="138" r="4" fill="#ad4e31"/>
+</svg>

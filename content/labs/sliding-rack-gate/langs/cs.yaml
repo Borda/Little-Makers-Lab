@@ -1,0 +1,94 @@
+title: Posuvná brána na ozubnici
+subtitle: 🔮 Odhadni – Na stole máš posuvnou bránu a dvě ozubená kola. Kam brána dojede, když jedním kolem otočíš právě jednou? Co když kolo vyměníš?
+young_task: Je ti 4–6 let? Sleduj barevnou čárku. Dej znamení, až se vrátí na start.
+materials:
+  - item: 📦 Hladký tuhý karton
+    detail: 2 mm silný, asi 50 × 35 cm
+  - item: 📦 Silnější lepenka
+    detail: deska 50 × 12 cm, asi 6 mm silná
+  - item: 🍡 1 špejle
+    detail: Ø 3 mm, na osu dlouhou asi 14 mm
+  - item: 📄 Šablona
+    detail: vytiskni ve skutečné velikosti
+  - item: 🟡 Oboustranná páska
+tools:
+  - item: 📏 Pravítko
+    detail: alespoň 30 cm
+  - item: ✏️ Tužka a fix
+  - item: ✂️ Nůžky, řezák a podložka
+  - item: 🛠️ Šídlo
+help: Na podložce vyřízněte díly a udělejte otvory. Uřízněte 14 mm špejle a zarovnejte konce. Po práci odložte ostré nástroje.
+safe: Pracuj na rovném stole. Toč za plochu kola. Drž prsty mimo zuby. Malou osu drž mimo dosah batolat.
+pages:
+  - [🛠️ Připrav bránu a vedení, Ozubený pás se posouvá mezi dvěma lištami na desce.]
+  - [🛠️ Usaď osu a kolo, "Přenes obě polohy osy, aby každé kolo dosáhlo na stejný ozubený pás."]
+steps:
+  - [
+      ✂️ Přenes díly,
+      "Změř stranu čtverce na šabloně. Má 5 cm? Připevni šablonu na tenký karton. 🧑 Popros dospělého, ať vyřízne ozubený pás a dvě kola po červené a propíchne jejich středy. Přenes barevné čárky. Vystřihni papírovou měrku G.",
+    ]
+  - [
+      ⬇️ Přilep kluzák,
+      "Připrav z tenkého kartonu pruh 26 × 2 cm. Přilep ho naspod ozubeného pásu oboustrannou páskou. Srovnej jeho dlouhou hranu s hladkou hranou pásu. Zuby zůstanou volné.",
+    ]
+  - [
+      📏 Polož dvě lišty,
+      "Podložku pro kolo 50 × 6,3 cm polož podél dlouhé hrany desky. K ní otoč zuby pásu. Hladkou hranu pásu dej 10,6 cm od stejné hrany desky. Přilož lišty 50 × 0,8 cm ke kluzáku. Mezi horní lištu a kluzák vlož přeložený papír. Přilep lišty. Papír vytáhni.",
+    ]
+  - [
+      📏 Přenes středy kol,
+      "Přilep podložku z tenkého kartonu v připravené poloze. Polož měrku G doprostřed lišt. Její modrý spodní okraj přilož k hraně kluzáku. 🧑 Přidrž měrku. Popros dospělého, ať skrz každou červenou tečku udělá těsný otvor pro špejli až skrz desku. Ať špejli zkrátí na 14 mm.",
+    ]
+  - [
+      ✏️ Označ start,
+      "Přenes krátkou čárku z měrky G na obě lišty. Měrku zvedni. Posuň ozubený pás, až jeho čárka lícuje s čárkou na liště. Přilož pravítko pod lištu nulou k čárce.",
+    ]
+  - [
+      ⬇️ Nasaď malé kolo,
+      "Zasuň osu do bližšího otvoru, až dosedne na stůl. Zkontroluj, že stojí svisle a nekývá se. Polož malé kolo na osu čárkou k pásu. Označený zub zapadne do mezery.",
+    ]
+tips:
+  - Kluzák musí hladce projít mezi lištami. Přitlač lišty k desce až po ověření.
+  - Pootoč kolem o kousek a vrať ho na čárku. Začne se ozubený pás hýbat spolu s kolem?
+run: 🧪 Změř posun po jedné otáčce
+runsub: "Zapiš tip v centimetrech. U obou kol nech desku i pravítko na místě. Začni se stejnou čárkou na ozubeném pásu u nuly."
+trial_steps:
+  - [
+      🔄 Otoč malým kolem,
+      "Polož prst do plochy kola. Při pohledu shora pomalu toč proti směru hodin. Čárka na kole nejdřív míří doprava. Zastav, až znovu míří k pásu. Přečti na pravítku, o kolik se posunula čárka na pásu. Vrať čárky na start a pokus zopakuj.",
+    ]
+  - [
+      ⬇️ Vyměň kolo,
+      "Zvedni malé kolo a vytáhni osu. Usaď kluzák mezi lišty a vrať čárku na pásu k nule. Zasuň osu do vzdálenějšího otvoru až ke stolu. Nasaď velké kolo čárkou k pásu. Otoč stejně jako malým kolem. Změř posun. Vrať čárky na start a pokus zopakuj.",
+    ]
+log: O kolik se brána posunula?
+measure: K číslu v prvním sloupci patří počet zubů na kole. Zapiš posun v centimetrech.
+columns: [Zuby, Můj tip (cm), 1. pokus (cm), 2. pokus (cm)]
+stop: Při záseku nebo přeskočení zubu zastav. Zkontroluj, zda se kolo opírá o podložku a pás leží mezi lištami.
+science: 💡 Pochop posun brány
+explain: "Při otáčení tlačí zuby kola do zubů rovného pásu. Po jedné otáčce projdou záběrem všechny zuby kola, a proto větší počet zubů posune pás dál. Co v tabulce odpovídá tvému tipu?"
+fix: Když se pás zadrhává
+checks:
+  - [
+      Kluzák svírají lišty,
+      Zvedni kolo a zkus posunout pás rukou. Uprav přilepení lišty s přeloženým papírem jako měrkou.,
+    ]
+  - [Hroty zubů se potkají, Zvedni kolo. Srovnej čárku na pásu s nulou a nasaď kolo čárkou k pásu.]
+tasks: 🚀 Vylepši pokus
+improve: "Pozvi kamaráda. Nech ho ukázat místo, kam podle něj dojede čárka na pásu. Předveď jednu otáčku a vrať bránu na start."
+challenges:
+  - Sleduj jeden zub, jak zajíždí mezi zuby pásu.
+  - Odečti oba posuny. O kolik centimetrů se liší?
+  - Zkus půl otočky. Tipni si posun podle výsledku celé otočky a ověř ho.
+legend: Po červené vyřízni dvě kola a ozubený pás. Papírovou měrku G vystřihni. Kontrolní čtverec má strany 5 cm.
+everyday_title: Pod volantem
+everyday: V autě s ozubnicovým řízením otáčí volant ozubeným kolem. To posouvá ozubený pás, který přes táhla natáčí přední kola auta.
+checkpoints:
+  - Na každém kole najdi barevnou čárku a střed.
+  - Zkus položit bránu na stůl. Kluzák je vespod.
+  - Posuň pás zleva doprava. Pás se mezi lištami nezadrhává.
+  - Osa drží v obou otvorech svisle.
+  - Čárka na pásu ukazuje nulu.
+  - Kolem jde otočit, aniž vyskočí z osy.
+trial_hint: Otočku začni i ukonči se stejným zubem u pásu. Při měření nezvedej pás ani pravítko.
+principle_hint: Najdi bok zubu, kterým kolo tlačí do pásu. Šipky ukazují, kam se obě místa pohybují.

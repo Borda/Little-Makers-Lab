@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="63" viewBox="0 0 250 63">
+  <title>At a junction, a segment coming in pairs with a segment going out</title>
+  <g fill="none" stroke="#62717a" stroke-width="3.5" stroke-linecap="round">
+    <path d="M34 10l43 43m0-43L34 53"/>
+    <path d="M174 10l43 43m0-43-43 43"/>
+  </g>
+  <path d="M34 10l21.5 21.5L77 10" fill="none" stroke="#226b93" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174 53l21.5-21.5L217 53" fill="none" stroke="#ad513b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43 27l9 1-1-9m14 0 1-9-9 1 M182 36l9-1-1 9m15 0 9 1-1-9" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="55.5" cy="31.5" r="3" fill="#223b4a"/>
+  <circle cx="195.5" cy="31.5" r="3" fill="#223b4a"/>
+  <path d="M121 31h9m-4.5-4.5v9" stroke="#223b4a" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

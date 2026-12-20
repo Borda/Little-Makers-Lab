@@ -20,10 +20,21 @@ The opening shows the five strands before pressing. The side view shows a buried
 ## 🧑 Preparation and evidence
 
 - Use two clean, matching food tubs with a flat base, a measuring cup, a ruler and a teaspoon. Estimated consumables cost CZK 0–50 using leftover play sand, yarn scraps and tap water. Borrow or reuse the tools. No purchase prices or family expenses were measured.
-- An adult should help pour water throughout. Stop and dry spills immediately. Use clean, damp play sand and stop if it gives off dust. Wash hands together after handling the sand. Collect sand and yarn separately from the water and keep solids out of drains. See the [family water guidance](../../guide/langs/en.md) and [York Region Public Health’s advice on play sand and handwashing](https://www.york.ca/resource/outdoor-sandbox-safety-fact-sheet).
-- [University of Delaware Cooperative Extension](https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/preventing-erosion/) distinguishes roots binding soil from leaves shielding it. The yarn test models only the buried network. The tray dimensions, yarn pattern and pour schedule are design choices for this activity.
+- An adult should help pour water throughout. Stop and dry spills immediately. Use clean, damp play sand and stop if it gives off dust. Wash hands together after handling the sand. Collect sand and yarn separately from the water and keep solids out of drains. See the [family water guidance](../../guide/langs/en.md).
+
+Invite a friend to predict which collection area will catch more sand. Reset for a new comparison with two newly shaped slopes. The tray dimensions, yarn pattern and pour schedule are design choices for this activity.
+
+## 🔬 Checked science
+
+- Roots bind soil together. Moving water can carry the loose particles away. The buried yarn represents only the root network, and the test checks whether it catches grains.[^roots]
+- Wash hands after play sand contact.[^sand]
 
 ## 📝 Changelog
 
+- **v1.1** — Match the sand slopes and water pours and collect settled sand after equal waiting times.
 - **v1.0** — Replace inaccessible sources for *Model root network* and update the supporting notes.
 - **v1.0** — Introduce *Model root network* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^roots]: Preventing Erosion, University of Delaware Cooperative Extension. <https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/preventing-erosion/>. "Plant roots keep soil bound together, and leaves shield the ground from the eroding splash of raindrops." Fetched 2026-12-20.
+
+[^sand]: Outdoor Sandbox Safety, York Region Public Health. <https://www.york.ca/resource/outdoor-sandbox-safety-fact-sheet>. "Ensure children wash their hands thoroughly after playing in the sandbox." Fetched 2026-12-20.

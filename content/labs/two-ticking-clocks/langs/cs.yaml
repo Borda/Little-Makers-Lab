@@ -1,0 +1,26 @@
+title: Dvoje tikající hodiny
+question: 🔮 Předpověz – Za kolik sekund dvě různě rychlé hodiny tiknou současně?
+materials:
+  - item: 📄 1 list papíru A4
+tools:
+  - item: 📏 Pravítko
+  - item: ✏️ Tužka
+  - item: ✂️ Nůžky se zaoblenou špičkou
+steps:
+  - 🧑 Na stole nastříhej 3 proužky 26 × 2 cm. Rysky dělej po 1 cm. Začni nulou 0,5 cm od kraje.
+  - Po nule zvýrazni každou 4. rysku na A, 6. na B a každou 5. na C. Zapiš odhady.
+  - Srovnej nuly A a B. Najdi první další dvojici zvýrazněných rysek proti sobě. Odečti cm od nuly.
+  - ✅ Místo B přilož C. Znovu srovnej nuly a najdi dvojici. Zapiš časy v sekundách.
+rows: [Dvojice, Odhad (s), První shoda (s)]
+variants: [A + B, A + C, A + C (8 s)]
+reason: Každý proužek přidává pořád stejně dlouhý krok. Rysky se potkají, když celé kroky obou proužků dají stejnou vzdálenost. Tak najdeš i společný odjezd dvou pravidelných spojů.
+help: Pomoz narýsovat rovnoměrné rysky a přidrž proužky u nuly. Dohled při stříhání.
+challenges:
+  - Ukaž místo, kde tiknou jen jedny hodiny.
+  - Podruhé začni od nuly. Ukaž kamarádovi rozdíl časů v sekundách.
+  - Otoč C. Na rubu vyznač nulu a rysky po 8 cm. Srovnej nuly A a C. Kdy se tiky poprvé potkají?
+how: 🛠️ Připrav proužky
+why: 💡 Odhal společný čas
+test: 🧪 Porovnej tikání
+improve: 🚀 Zkus jiné tikání
+gap: Měřítko osy

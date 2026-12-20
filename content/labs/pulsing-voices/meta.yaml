@@ -1,0 +1,12 @@
+model: pulsing-voices
+views:
+  preview: { position: [110, -155, 190], target: [0, 40, 15], scale: 243, size: [1440, 880] }
+  lab: { position: [110, -155, 190], target: [0, 40, 15], scale: 243, size: [1440, 720] }
+minutes: 15
+age: 10–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 s
+comparison: drawings/compare.svg

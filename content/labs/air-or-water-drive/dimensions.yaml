@@ -1,0 +1,22 @@
+# Centimetres except the marked syringe volumes.
+tray: [31, 20]
+support: [18, 8, 16]
+barrel_bore: 1.5
+barrel_height: 6.4
+barrel_bottom: 9.9
+barrel_wall: 0.1
+tip_radius: 0.21
+tip_length: 0.9
+hose_inner_radius: 0.2
+hose_outer_radius: 0.3
+hose_length: 24
+tip_insertion: 0.6
+barrel_spacing: 12
+shaft_length: 6.6
+arm_length: 12
+arm_width: 3
+arm_thickness: 0.15
+hinge_to_contact: 5
+ballast: [3, 3, 1]
+air_start_ml: [6, 0.8]
+maximum_stroke_ml: 3

@@ -1,0 +1,12 @@
+model: chain-over-rim
+views:
+  preview: { position: [49, -105, 117], target: [0, 0, 55], scale: 100, size: [1440, 880] }
+  lab: { position: [51, -115, 122], target: [0, 0, 55], scale: 125, size: [1440, 740] }
+minutes: 20
+age: 9–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/compare.svg

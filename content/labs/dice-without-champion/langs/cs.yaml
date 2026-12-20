@@ -1,0 +1,28 @@
+title: Kostky bez vítěze
+question: 🔮 Předpověz – Jakou kostku si vybereš proti každé soupeřově kostce?
+materials:
+  - item: 🟨 Papírová páska
+  - item: 📄 Čtverečkovaný papír
+tools:
+  - item: 🧱 3 hrací kostky
+    alternative: 3 kostky ze stavebnice
+  - item: ✏️ Tužka
+  - item: ✂️ Nůžky se zaoblenou špičkou
+steps:
+  - 🧑 Na stole polep všech 6 stěn každé kostky. Opiš značky a čísla z obrázku.
+  - Nakresli tři sítě 6 × 6. První popiš čísly A vlevo a B nahoře. Stejná čísla piš zvlášť.
+  - Do políčka napiš písmeno kostky s vyšším číslem. Sečti výhry každé kostky.
+  - ✅ Stejně porovnej B s C a C s A. Zapiš výhry. Kterou kostku vybereš proti kamarádově?
+rows: [Dvojice, Výhry první, Výhry druhé]
+variants: [A proti B, B proti C, C proti A]
+reason: U dvou nezávislých hodů spravedlivými kostkami je všech 36 dvojic stejně možných. Více výher značí větší šanci. I u hry kámen, nůžky, papír záleží na soupeřově volbě.
+help: Pomoz nastříhat pásku a vyznačit tři sítě. Kostky drž mimo dosah malých dětí.
+challenges:
+  - Najdi nejvyšší číslo na všech kostkách.
+  - O kolik výher je odstup v každé dvojici?
+  - Změň jen jednu devítku na trojku. Předpověz a znovu spočítej A proti B.
+how: 🛠️ Označ kostky
+why: 💡 Odhal výhodu
+test: 🧪 Sečti výhry
+improve: 🚀 Zkus změnu
+gap: Kostky

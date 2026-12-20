@@ -1,0 +1,45 @@
+title: Zrcadlové rameno
+question: 🔮 Odhadni – Jak přesně druhé rameno zopakuje změnu úhlu prvního?
+materials:
+  - item: 📦 2 krabice 12 × 8 × 9 cm, karton, páska
+  - item: 📎 12 spojek s rozvíracími nožkami, brčko
+  - item: 💧 Studená voda
+tools:
+  - item: 🧴 4 stejné stříkačky 10 ml bez jehly
+  - item: 🌀 2 těsné hadičky po 45 cm, 🍽️ tác
+  - item: 📏 Pravítko, 📐 úhloměr, ✂️ nůžky
+steps:
+  - Nastav obě ramena na výchozí rysky. Rameno A vede, B kopíruje.
+  - Zvedni spodní díl A o 15°. Horní díl udrž ve stejném úhlu k němu. Změř změnu na B.
+  - Vrať na rysky. Pohni jen horním dílem A o 20°. Odečti změnu na B.
+  - ✅ Opakuj. Porovnej velikost změn bez ohledu na směr.
+rows: [Kloub, Změna A (°), Změna B (°)]
+variants: [Spodní, Horní, Rozdíl]
+reason: Při pohybu ramene se hne píst. Voda v hadičce přenese tlak na druhý píst. Stejnou cestou přenáší kapalina tlak z pedálu do brzdy auta.
+help: S vodou určitě pomozte. Udělejte otvory, naplňte a zapojte hadičky. Při odporu nebo úniku zastavte. Prsty mimo klouby.
+challenges:
+  - Ukaž, které písty spojuje první hadička.
+  - Vyzvi kamaráda k odhadu změny na B a ukaž měření.
+  - Zkus polovinu pohybu v tomtéž kloubu. Porovnej odchylku.
+how: 🛠️ Sestav dvojici
+why: 💡 Pochop přenos
+test: 🧪 Změř změnu úhlu
+improve: 🚀 Vylepši porovnání
+gap: Vedení a kopie
+construction:
+  - [
+      Postav stejná ramena,
+      "Přilep krabice na tác rovnoběžně se středy 16 cm od sebe. Na každý horní přední roh připni spodní kartonový díl s otvory 16 cm od sebe. K volnému konci připni horní díl dlouhý 7 cm. Na horním dílu nech ouško kolmé k dílu s dírou 2,5 cm od kloubu.",
+    ]
+  - [
+      Připni písty,
+      "🧑 Přilep boční ouška k tělům stříkaček 1,45 cm od špiček a k plochým koncům pístů. První tělo připni 1 cm za a 6,5 cm pod spodním kloubem, píst 7 cm od kloubu. Druhé tělo připni na opačnou stranu 7,5 cm od spodního kloubu a píst na ouško horního dílu. Totéž na B. Ouška se musí volně pohybovat v rozmezí 7,78–10,54 cm od sebe.",
+    ]
+  - [
+      Spoj odpovídající klouby,
+      "Spodní díly A a B nastav na −25° a +3° vůči stolu. Horní díly nastav na +25° a −20° vůči spodním dílům. 🧑 Vyzkoušejte nasucho úhly z kroku 4. Písty nesmějí drhnout ani dojet na doraz. Označte výchozí polohy pístů. Dospělý naplní stříkačky po rysky bez bublin. Nad tácem naplní každou hadičku, až vyteče voda bez bublin. Spojí mokré konce obou párů. Ověř rysky. Hadičky visí volně.",
+    ]
+  - [
+      Odečti úhly,
+      "Na A a B označ výchozí polohy. Střed úhloměru přilož ke středu kloubu. Pro spodní kloub dej nulu vodorovně, pro horní ji srovnej se spodním dílem. Vyznač na A −10° dole a +5° nahoře. Pro zkoušku nasucho na B použij −14° dole a +2° nahoře. Při pokusu měř změnu B od jeho výchozí rysky.",
+    ]

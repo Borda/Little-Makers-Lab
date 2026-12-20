@@ -1,0 +1,13 @@
+version: v1.0
+model: truss-tower
+views:
+  preview: { position: [26, -36, 27], target: [0, 0, 5], scale: 30, size: [1440, 900] }
+  lab: { position: [26, -36, 27], target: [0, 0, 5], scale: 33, size: [1440, 657] }
+minutes: 45
+age: 10–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 cm
+comparison: drawings/brace-settings.svg

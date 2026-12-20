@@ -1,0 +1,13 @@
+version: v1.0
+model: star-colours
+views:
+  preview: { position: [1, -28, 43], target: [0, 0, 0], scale: 24, size: [1440, 792] }
+  lab: { position: [1, -28, 43], target: [0, 0, 0], scale: 24, size: [1440, 792] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B · C
+comparison: drawings/swatches.svg

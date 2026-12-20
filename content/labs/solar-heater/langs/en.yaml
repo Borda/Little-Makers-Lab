@@ -10,14 +10,14 @@ tools:
   - item: 🌡️ Digital water thermometer
   - item: 🥣 Measuring jug and ⏳ timer
 steps:
-  - Wrap both alike in black paper. Measure 100 mL of water into each.
-  - 🧑 By a closed window, put one in sun and one in the card’s shade.
-  - 🧑 Take each temperature in the middle, probe off the bottom. Recap.
-  - ✅ Read both at 10 and 20 min. How many °C did each change from the start?
+  - Wrap both in black paper. Add 100 mL water to each.
+  - 🧑 Out of the sun, read and record both temperatures. Keep the probe off the bottle. Recap.
+  - 🧑 By a closed window, put one bottle in sun and the other in the card’s shade at the same time. Start the timer at once.
+  - ✅ ⏳ Read in the same order at 10 and 20 min. How much did they change in °C?
 rows: [Time, Sunlight (°C), Shade (°C)]
-variants: [Start, 10 min, 20 min]
-reason: Black paper absorbs sunlight and passes some of that energy to the water.
-help: Tape the cardboard to the book. Help with the probe. Stop if the shade shifts or water spills.
+variants: [Before start, 10 min, 20 min]
+reason: Sun warms black paper, which warms the water. A rooftop heater does the same.
+help: Secure the card to the book. Help with the probe. Stop if sunlight changes or water spills.
 challenges:
   - Point to the bottle in the shade.
   - Compare changes in °C.
@@ -41,6 +41,6 @@ construction:
       "🧑 With an adult, measure 100 mL of water from the same jug into each bottle. Set out the caps. An adult tapes the 20 × 20 cm card upright to a book.",
     ]
   - [
-      "Set up the shade",
-      "🧑 By a closed window, put one bottle in the card’s shade and one in sunshine. With an adult, dip the probe in the middle away from the base and sides. Recap both after reading.",
+      "Read and start the timer",
+      "🧑 Out of the sun, record both temperatures. Dip the probe in the middle away from the base and sides. Recap after each reading. By a closed window, place one bottle in the card’s shade and the other in the sun at the same time. Start the timer at once. Go to step 4 on page 1.",
     ]

@@ -1,0 +1,13 @@
+version: v1.0
+model: two-ticking-clocks
+views:
+  preview: { position: [4, -18, 30], target: [0, 0, 0], scale: 34, size: [1440, 880] }
+  lab: { position: [3, -18, 38], target: [0, 0, 0], scale: 30, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 cm = 1 s
+comparison: drawings/compare.svg

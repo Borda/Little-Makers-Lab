@@ -1,0 +1,42 @@
+title: Barvy hvězd
+question: 🔮 Odhadni – Která ze tří hvězd má nejteplejší povrch?
+materials:
+  - item: 📄 1 list papíru A4
+tools:
+  - item: ✂️ Nůžky a 📏 pravítko
+  - item: ✏️ Modrá, červená a oranžová pastelka
+steps:
+  - Vystřihni tři proužky 5 × 10 cm a přelož je napůl. Nakresli tři stejně velká kolečka podle vzorů A, B a C.
+  - 🧑 Popros dospělého, ať dovnitř napíše tajné údaje ze stavby. Zavřené kartičky rozlož na stůl pod stejné světlo.
+  - Seřaď odstíny od červené k modré. Zapiš svůj tip na pořadí od nejchladnější po nejteplejší.
+  - ✅ Otevři kartičky. Seřaď hvězdy podle hodnot v kelvinech (K). Zapiš pořadí a porovnej ho s tipem.
+rows: [Kartička, Tip pořadí, Pořadí podle K]
+variants: [A, B, C]
+reason: Teplejší povrch hvězdy vysílá větší podíl modrého světla. Tak můžeš podle odstínu odhadnout teplotu.
+help: Údaje zapište tajně. Když se odstíny slévají, pojmenujte je podle značek na kartičkách.
+how: 🛠️ Připrav hvězdné kartičky
+why: 💡 Pochop barvu hvězdy
+test: 🧪 Porovnej barvu a teplotu
+improve: 🚀 Vylepši porovnání
+gap: Hvězdné odstíny
+challenges:
+  - Ukaž nejchladnější hvězdu.
+  - O kolik K se liší A a B?
+  - Zamíchej kartičky a vyzkoušej kamaráda.
+construction:
+  - [
+      Vystřihni a přehni,
+      "Vystřihni tři proužky 5 × 10 cm. U každého spoj krátké strany a přehni. Vzniknou tři zavírací kartičky 5 × 5 cm.",
+    ]
+  - [
+      Rozliš kartičky,
+      "Na zavřených kartičkách narýsuj stejná kolečka asi 2,4 cm široká. Vybarvi A bledě modře, B červeně a C oranžově. Písmeno napiš pod kolečko.",
+    ]
+  - [
+      Schovej údaje,
+      "🧑 Dospělý píše dovnitř bez ukazování. A je Rigel, asi 10 000 K. B je Betelgeuse, asi 3 500 K. C je Arcturus, asi 4 500 K. Pak kartičky zavře.",
+    ]
+  - [
+      Ověř svůj tip,
+      "Rozlož zavřené kartičky pod jedno světlo. Tipni pořadí teplot bez koukání dovnitř. Po zapsání tipu je otevři. Po zkoušce je znovu zavři a zamíchej.",
+    ]

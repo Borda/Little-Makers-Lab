@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="160" viewBox="0 0 400 160">
+  <g fill="#e6f4f8" stroke="#9eb8c9" stroke-width="2">
+    <rect x="3" y="3" width="192" height="154" rx="10"/>
+    <rect x="205" y="3" width="192" height="154" rx="10"/>
+  </g>
+  <g font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold" fill="#17344a">
+    <text x="12" y="35">2</text>
+    <text x="214" y="35">3</text>
+    <text x="81" y="142">5 min</text>
+    <text x="299" y="142">5 s</text>
+  </g>
+  <g stroke="#203c51" stroke-width="3">
+    <path d="M46 35h110v79H46Z" fill="#9ecde0"/>
+    <path d="M52 43h97v59H52Z" fill="#d7eff8"/>
+    <path d="M54 82h93" fill="none"/>
+    <path d="M62 64h70l-7 14H69Z" fill="#436587"/>
+    <path d="M58 82h82" fill="none" stroke="#4e9782" stroke-width="5"/>
+    <path d="M160 52h15m-15 7h15m-15 7h15m-15 7h15" stroke="#47798e"/>
+  </g>
+  <g stroke="#203c51" stroke-width="3" stroke-linejoin="round">
+    <path d="M223 110h156" fill="none"/>
+    <path d="M229 108q14-26 35 0Z" fill="#a2d8e8"/>
+    <path d="M319 108q14-26 35 0Z" fill="#a2d8e8"/>
+    <path d="m278 45 29 7 11 25-18 17-22-17Z" fill="#d2edf6"/>
+    <path d="m278 45 16 21 24 11-11-25Z" fill="#f2fbff"/>
+    <path d="m297 82 15 13m-4-10 5 11-11 1" fill="none" stroke="#2360a4"/>
+  </g>
+</svg>

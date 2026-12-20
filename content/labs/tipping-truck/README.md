@@ -4,9 +4,13 @@ Lift the front of a hinged bed until one eraser begins to slide. Use the same st
 
 ## 🔎 Design and sources
 
-- [OpenStax Physics, §5.4](https://openstax.org/books/physics/pages/5-4-inclined-planes) explains how gravity pulls along a slope and static friction resists the start of sliding. The front-edge height tracks tilt for one fixed bed length. The slip height depends on the real eraser and cardboard. If the eraser rolls, choose a flatter one and restart all three trials.
+- The front-edge height tracks tilt for one fixed bed length. The slip height depends on the real eraser and cardboard. If the eraser rolls, choose a flatter one and restart all three trials.
 - Build indoors over a clear table so sliding cargo lands on the surface. The adult cuts the tray wall away, steadies the chassis and holds the ruler. Keep fingers out of the tape hinge and stop if it loosens. The remaining three tray walls keep the cargo aligned. The small carton cab and four glued cardboard wheels turn the stationary test rig into a recognisable truck. The box rests on the table and keeps the ruler zero consistent between trials.
 - Estimated consumables cost is CZK 5–20 with reused packaging boxes, scrap cardboard, glue and tape. Reuse the eraser, ruler, pencil, marker and scissors. No purchases recorded.
+
+## 🔬 Checked science
+
+- Steepening the bed increases the part of the eraser’s weight that acts along the bed. The eraser, like cargo on a tipper bed, starts sliding when the downslope pull exceeds what static friction can balance.[^1]
 
 ## 📐 Geometry
 
@@ -14,5 +18,8 @@ The 2.5 cm eraser fits the 7.70 cm open rear. The 3 cm wheels clear the tabletop
 
 ## 📝 Changelog
 
+- **v1.2** — Mark the eraser’s starting position and measure the bed at first slip or record no slip.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Tipper lorry* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Physics §5.4 Inclined Planes, OpenStax. <https://openstax.org/books/physics/pages/5-4-inclined-planes>. "When the surface is flat, you could say that one of the components of the gravitational force is zero" Fetched 2026-12-20.

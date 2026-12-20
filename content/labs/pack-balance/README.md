@@ -4,9 +4,9 @@
 
 Move one block inside the same model pack. Measure the first fixed-position counterweight stack that lifts the pack end. Mount matching light cartons symmetrically to offset their own weight, while keeping the stack low. Model geometry verifies the three placements and lever contact. Block counts depend on the parts, and the model does not measure posture or prescribe backpack fit. Estimated consumables CZK 0–30. Use borrowed blocks and a ruler.
 
-## 📚 Sources
+## 🔬 Checked science
 
-[OpenStax on torque](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque) describes the increase in turning effect when the same force acts farther from a pivot. The ruler balances this effect against a stack at a fixed distance.
+- The same force turns a lever more strongly when it pushes at a right angle farther from the pivot. This is the effect that makes a door easier to open when pushing away from its hinge. In the model the pencil is the pivot at the pack’s back plane, and the stack counters the turning effect at a fixed distance.[^1]
 
 ## 📐 Geometry
 
@@ -18,5 +18,8 @@ Checked the standalone illustrated and vector A4 pages in `build/labs/cs/pack-ba
 
 ## 📝 Changelog
 
+- **v1.1** — Balance the empty lever and count blocks at first lift while changing only the load position.
 - **v1.0** — Split drawing sources onto one element per line. Rendered artwork is unchanged.
 - **v1.0** — Introduce *Backpack lever* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: University Physics Volume 1, 10.6 Torque, OpenStax, Figure 10.31. <https://openstax.org/books/university-physics-volume-1/pages/10-6-torque>. "The same force as in (a) produces a smaller counterclockwise torque when applied at a smaller distance from the hinges." Fetched 2026-12-20.

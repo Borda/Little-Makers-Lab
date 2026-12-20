@@ -1,0 +1,12 @@
+model: glass-with-card
+views:
+  preview: { position: [25, -40, 48], target: [-3, 3, 7], scale: 24, size: [1440, 880] }
+  lab: { position: [25, -40, 48], target: [-3, 3, 7], scale: 26, size: [1440, 770] }
+minutes: 20
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 mm
+comparison: drawings/trials.svg

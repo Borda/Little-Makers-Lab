@@ -1,0 +1,47 @@
+title: Replaying excavator
+question: 🔮 Predict – What will the same punched strip do on its second run?
+materials:
+  - item: 📦 Box 14 × 11 × 9 cm, card, tape
+  - item: 📎 6 split pins over 2 cm long, straw
+  - item: 📄 2 cm paper ball, 💧 cold water
+  - item: 📄 3 strips of stiff paper, 🍽️ dish
+tools:
+  - item: 🧴 4 matching 10 ml needle-free syringes
+  - item: 🌀 2 snug 35 cm tubes, 🍽️ tray
+  - item: ✂️ Scissors, 📏 ruler, 📐 protractor
+  - item: ✂️ Hole punch, 🖍️ marker
+steps:
+  - Reset to A0 and B0 on the tray. Load the bucket. Slide strip I into the reader.
+  - Read each row. Set A, then B. A hole means 1. A blank means 0.
+  - Reset the excavator, ball and strip. Replay the same strip.
+  - ✅ Run strip II with hole B2 twice too. Record positions and hits for both strips.
+rows: [Strip, Positions by row, In dish out of 2]
+variants: [I, II, Difference]
+reason: The holes tell you how to move the excavator. Read them in order to repeat its moves. Punched cards also drove looms.
+help: Help with water. Make holes, fill and fit tubes. Stop on jams or leaks. Keep fingers away from joints.
+challenges:
+  - Show a friend one hole's move.
+  - Compare bucket positions after row two on each strip.
+  - Guess how a strip runs backwards.
+how: 🛠️ Build the excavator and reader
+why: 💡 Understand replay
+test: 🧪 Read two strips
+improve: 🚀 Improve the strip
+gap: Tracks
+construction:
+  - [
+      Build the boom,
+      "Tape the box to the tray. Pin a card boom loosely to the upper front corner with 16 cm between holes. Tape three 5 × 1.5 cm walls upright to a 5 × 5 cm bucket floor. Face the opening towards the box. 🧑 Pin the bottom rear corner to the second hole. Leave a tab with a hole 2.5 cm above the joint on the side of the bucket.",
+    ]
+  - [
+      Fit both pistons,
+      "🧑 Cut four card tabs. Pierce the free end of each for a split pin. Tape them to the sides of both barrels 1.45 cm from the tip and to the flat plunger ends. Slide straw spacers onto the pins. Keep the syringe axes 2 cm from the boom centre line on opposite sides, A on one side and B on the other. Pin barrel A 1 cm behind and 6.5 cm below the upper joint and the plunger 7 cm along the boom. Pin barrel B 7.5 cm from the upper joint and the plunger to the bucket tab. Keep pivots free.",
+    ]
+  - [
+      Connect the water,
+      "Lower the boom to −25°. Level the bucket floor. 🧑 Mark and fill the excavator cylinders to their starting marks. Push bubbles out through the tubes, leaving 7 ml in each control. Connect the tubes. Use A to set the boom at −11° and +3° from the table. Mark A0 and A1 on the control plunger at the barrel rim. In the same way mark B1 with the floor tipped 25° from the boom and B0 with the floor curled 20° from the boom. The B marks apply at both A settings.",
+    ]
+  - [
+      Prepare the reader,
+      "Mark four rows 2 cm apart on two 6 × 12 cm strips. Start 3 cm from the end. Mark A, B and the number in each row as shown. 🧑 Cut a 6 × 1.3 cm window in an 8 × 5 cm piece of paper. Tape it down as a bridge with guides along its sides. Punch A3, A4 and B3. Punch A3, A4 and B2 on the second. Mark the dish position under the mouth at A1 B1. Advance the strip one number at a time.",
+    ]

@@ -8,7 +8,7 @@ On a clear indoor table away from draughts, set the threads in a straight line t
 
 Use intact, unopened cans, blunt pencils and child-appropriate modelling clay. The adult prepares the card and threads. Use two broad, stable clay bases and stop if a stand or the can starts to tip. Clear materials from the table after use.
 
-Air can change direction behind a cylinder. The short threads adapt an airflow visualisation method used to detect changes in local flow direction. A single thread’s flutter can also come from its own motion or from the hand stroke, so it cannot identify individual vortices. Fan strength and thread weight affect repeatability. See [NASA Glenn’s overview of tuft visualisation](https://www.grc.nasa.gov/www/k-12/airplane/tunvsmoke.html) and [figure 3 in the Texas A&M cylinder-flow report](https://ntrs.nasa.gov/api/citations/19870019090/downloads/19870019090.pdf#page=9).
+Air can change direction behind a cylinder. The short threads adapt an airflow visualisation method used to detect changes in local flow direction. A single thread’s flutter can also come from its own motion or from the hand stroke, so it cannot identify individual vortices. Fan strength and thread weight affect repeatability.
 
 Estimated materials cost is CZK 5–30 for the used portion of tape, thread and clay. Reuse card and borrow the pencils, ruler and can. The drink stays sealed during the experiment. No purchases or current prices were recorded.
 
@@ -18,7 +18,17 @@ The [Blender model](scripts/air_wake.py) reads [centimetres](dimensions.yaml). R
 
 The render depicts the starting position. Thread response, repeatability, physical printing and completion by a child remain to be tested.
 
+## 🔬 Checked science
+
+- Air flowing past a cylinder can change direction in the wake. A pole is another cylinder-shaped obstacle.[^1]
+- A lightweight thread can show airflow direction and unsteadiness. A hand-fanned test alone cannot establish that the thread saw a particular vortex.[^2]
+
 ## 📝 Changelog
 
+- **v1.1** — Reset the fan between strokes and let the thread settle before comparing its direction with and without the can.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.0** — Introduce *Swirling air behind an obstacle* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Flow Separation, Princeton University. <https://www.princeton.edu/~asmits/Bicycle_web/separation.html>. "in the wake the flow is usually highly unsteady and large eddies or vortices are shed downstream." Fetched 2026-12-20.
+
+[^2]: Smoke and Tuft Flow Visualization, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/airplane/tunvsmoke.html>. "Tufts can also indicate regions of unsteady flow when recorded by film or video." Fetched 2026-12-20.

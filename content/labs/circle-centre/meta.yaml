@@ -1,0 +1,12 @@
+model: circle-centre
+views:
+  preview: { position: [1, -24, 50], target: [0, 0, 0], scale: 41, size: [1440, 880] }
+  lab: { position: [1, -25, 50], target: [0, 0, 0], scale: 41, size: [1440, 720] }
+minutes: 20
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 16 cm
+comparison: drawings/radius-check.svg

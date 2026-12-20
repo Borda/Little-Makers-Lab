@@ -1,6 +1,6 @@
 # 🛥️ Canal lock
 
-When will the two boats reach the same height? The [Canal & River Trust](https://canalrivertrust.org.uk/canals-and-rivers/how-does-a-canal-lock-work) explains how filling a lock raises a boat and when the upper gates can open. Here an adult pours water into the left cup instead of opening a sluice. The right cup represents the upper canal. The model stops before passage through the gates. The cups stay separate, unlike the [connected vessels](../connected-vessels/README.md). The [foil boat](../foil-boat/README.md) tests load capacity.
+When will the two boats reach the same height? The [Parks Canada](https://parks.canada.ca/lhn-nhs/qc/canallachine/culture/ingenierie-engineering/ecluse-fonction-lock) explains how filling a lock raises a boat and when the upper gates can open. Here an adult pours water into the left cup instead of opening a sluice. The right cup represents the upper canal. The model compares heights using two separate cups and has no gates or passage. The cups stay separate, unlike the [connected vessels](../connected-vessels/README.md). The [foil boat](../foil-boat/README.md) tests load capacity.
 
 ## 🧪 Family trial
 
@@ -19,6 +19,16 @@ The [model](scripts/water_lock.py) uses the [dimensions](dimensions.yaml) in cen
 
 These are static placements. The model leaves out threads and surface tension. Actual draft, drift, reading accuracy, printed legibility and child use await physical trials.
 
+## 🔬 Checked science
+
+- In a real lock, admitted water raises a floating boat along with the water level.[^1]
+- The upper gates can open for the boat to pass when the level in the chamber matches the upstream level.[^2]
+
 ## 📝 Changelog
 
+- **v1.1** — Set water levels with both caps afloat and wait for settling before each height comparison.
 - **v1.0** — Introduce *Canal lock* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: How locks work, Parks Canada. <https://parks.canada.ca/lhn-nhs/qc/canallachine/culture/ingenierie-engineering/ecluse-fonction-lock>. "allowing the water to enter the lock by gravity and raise the boat." Fetched 2026-12-20.
+
+[^2]: How locks work, Parks Canada. <https://parks.canada.ca/lhn-nhs/qc/canallachine/culture/ingenierie-engineering/ecluse-fonction-lock>. "the upper gates are opened and the boat continues its journey upstream." Fetched 2026-12-20.

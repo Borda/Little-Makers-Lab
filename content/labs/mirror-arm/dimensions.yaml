@@ -1,0 +1,14 @@
+# Lengths in centimetres and angles in degrees.
+base: [12, 8, 9]
+gap: 16
+boom: 16
+end_link: 7
+base_pin: [-1, 2.5]
+boom_pin: 7
+elbow_pin: 7.5
+crank: 2.5
+bore: 1.5
+collapsed_pins: 7
+master_start: [-25, 25]
+follower_start: [3, -20]
+master_trials: [-10, 5]

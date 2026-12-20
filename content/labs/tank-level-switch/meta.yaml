@@ -1,0 +1,12 @@
+model: tank-level-switch
+views:
+  preview: { position: [1, -14, 43], target: [0, 0, 0], lens: 46, size: [1440, 880] }
+  lab: { position: [1, -12, 49], target: [0, 0, 0], lens: 46, size: [1440, 760] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 cm
+comparison: drawings/trials.svg

@@ -1,0 +1,28 @@
+version: v1.0
+model: rack-gate
+generator: rack-drawings
+views:
+  preview: { position: [1, -24, 32], target: [0, 0, 0], scale: 53, size: [1440, 800] }
+  lab: { position: [2, -21, 29], target: [0, 0, 0], scale: 53, size: [1440, 760] }
+minutes: 65
+age: 10–12
+difficulty: challenging
+verification: geometry
+layout: guide
+image: drawings/generated/cover.svg
+illustrations:
+  - drawings/generated/cut.svg
+  - drawings/generated/spine.svg
+  - drawings/generated/rails.svg
+  - drawings/generated/gauge.svg
+  - drawings/generated/mark.svg
+  - drawings/generated/mount.svg
+  - drawings/generated/small.svg
+  - drawings/generated/large.svg
+troubleshooting:
+  - { image: drawings/generated/binding.svg, step: 3 }
+  - { image: drawings/generated/tips.svg, step: 6 }
+trial_values: [12, 16]
+sheet:
+  image: drawings/generated/template.svg
+  outlines_mm: [[40.3, 260, 1], [50, 50, 1]]

@@ -1,5 +1,5 @@
 title: Backpack lever
-question: 🔮 Predict – When will you need more blocks to tip the model backpack?
+question: 🔮 Predict – When do you need more blocks to tip the model backpack?
 materials:
   - item: 📦 2 identical light shallow boxes
     detail: about 12 cm long
@@ -9,20 +9,20 @@ tools:
   - item: 🧱 Identical lightweight blocks
     detail: about 2 cm, 6 blocks
 steps:
-  - 🧑 Tape the round pencil to the table. Lay the ruler across it at its centre. Tape the boxes to the ruler, edges by the centre.
-  - Place a block 3 cm from the pencil. Add blocks one by one opposite it, also 3 cm from the pencil.
-  - ✅ Record how many blocks first lift the pack. Move its load to 6 and 9 cm and measure again.
-  - Do 3 rounds. Leave the pencil and stack position fixed.
-rows: [Load from back, My guess, Block count]
+  - 🧑 Build the lever using the next page. Balance it empty.
+  - Guess the count. Put one block 3 cm from the pencil in the right box. Stack blocks one by one at 3 cm in the left box.
+  - ✅ Count blocks when the pack first lifts. Write it down. Remove the stack. Move the same right block to 6 cm, then 9 cm.
+  - Empty the left box before each trial. Keep the stack in the same spot.
+rows: [Distance, My guess, Block count]
 variants: [3 cm, 6 cm, 9 cm]
-reason: A load farther from the pencil turns the ruler more strongly. The pencil marks the back.
+reason: The same load farther from the pencil turns the ruler harder. A door turns more easily when you push farther from the hinge.
 help: Help with taping at a table. Stop if the light blocks slide.
 challenges:
   - Point to the load nearest the back.
-  - Compare the block counts across all rounds.
-  - Move the counterweight farther out. How many blocks will you need now?
+  - Repeat the test. Do the counts match?
+  - Move the counterweight farther out. How many blocks now?
 how: 🛠️ Build a model pack
-why: 💡 Understand the turning effect
+why: 💡 Understand the turn
 test: 🧪 Compare the counts
 improve: 🚀 Improve the lever
 gap: Distance from the back
@@ -40,6 +40,6 @@ construction:
       "Set two matching 12 cm boxes on the ruler. Their short walls should meet above the pencil. Tape the outer ends to the ruler.",
     ]
   - [
-      "Place the load",
-      "Check that either end can rise. Centre one block 3 cm to the right of the pencil. Find the matching spot on the left for the stack. The blocks must sit flat.",
+      "Balance the empty lever",
+      "Let go of the level, empty lever a few times. Does the same side always drop? Match the boxes and tape or add a little tape to the lighter side. Check again. Then mark 3, 6 and 9 cm from the pencil on the right and 3 cm on the left.",
     ]

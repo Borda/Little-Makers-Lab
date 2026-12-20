@@ -1,0 +1,36 @@
+model: vibration-walker
+verification: geometry
+layout: card
+image: drawings/cover.svg
+comparison: drawings/compare.svg
+views:
+  preview:
+    position:
+      - 24
+      - -23
+      - 18
+    target:
+      - 0
+      - 0
+      - 2.5
+    scale: 26
+    size:
+      - 1440
+      - 880
+  lab:
+    position:
+      - 24
+      - -23
+      - 18
+    target:
+      - 0
+      - 0
+      - 2.5
+    scale: 27
+    size:
+      - 1440
+      - 740
+age: 9–12
+minutes: 25
+difficulty: medium
+caption: 5 s

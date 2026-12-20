@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 254">
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto-start-reverse">
+      <path d="M0 0l6 3-6 3" fill="none" stroke="#21567d"/>
+    </marker>
+  </defs>
+  <g stroke-width="3" stroke-linejoin="round">
+    <circle cx="89" cy="122" r="52" fill="#eff3ed" stroke="#8ca392" stroke-dasharray="6 4"/>
+    <path d="M37 122l26-45h52l26 45-26 45H63z" fill="#ddae71" stroke="#744f37"/>
+    <path d="M89 122h52" stroke="#21567d"/>
+    <path d="M193 188h412" stroke="#62778a" stroke-width="6"/>
+    <path d="M186 150l23-38h46l23 38-23 38h-46z" fill="#ddae71" stroke="#744f37"/>
+    <path d="M214 181h36" stroke="#21567d" stroke-width="4"/>
+    <path d="M306 133l40-23 40 23v44l-40 23-40-23z" transform="translate(0 -12)" fill="#ddae71" stroke="#744f37"/>
+    <circle cx="346" cy="188" r="6" fill="#21567d"/>
+    <path d="M420 150l23-38h46l23 38-23 38h-46z" fill="#ddae71" stroke="#744f37"/>
+    <path d="M425 146l18-29" stroke="#21567d" stroke-width="4"/>
+    <path d="M208 210h369m-327-112q49-44 97-9m24 7q42-37 85-10" fill="none" stroke="#21567d" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#18374a" font-family="Noto Sans, sans-serif" font-weight="700" font-size="27">
+    <text x="44" y="215">4 cm</text>
+    <text x="351" y="242">24 cm</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+model: finger-pull-hand
+views:
+  preview: { position: [-7, -21, 33], target: [-7, 0, 0.6], scale: 34, size: [1440, 880] }
+  lab: { position: [-7, -21, 33], target: [-7, 0, 0.6], scale: 34, size: [1440, 450] }
+minutes: 35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B · C
+comparison: drawings/trials.svg

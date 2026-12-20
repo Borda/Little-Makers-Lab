@@ -1,0 +1,12 @@
+model: nut-in-balloon
+views:
+  preview: { position: [10, -33, 40], target: [0, 0, 3], scale: 37, size: [1440, 880] }
+  lab: { position: [10, -33, 40], target: [0, 0, 3], scale: 37, size: [1440, 760] }
+minutes: 20
+age: 10–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6
+comparison: drawings/compare.svg

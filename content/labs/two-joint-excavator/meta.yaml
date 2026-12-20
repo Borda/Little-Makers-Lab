@@ -1,0 +1,12 @@
+model: two-joint-excavator
+views:
+  preview: { position: [15, -45, 37], target: [0, 0, 5], scale: 37, size: [1160, 680] }
+  lab: { position: [15, -45, 37], target: [0, 0, 5], scale: 40, size: [1160, 580] }
+minutes: 75
+age: 10–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A + B
+comparison: drawings/trials.svg

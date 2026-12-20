@@ -1,5 +1,5 @@
 title: Závod na různých površích
-question: 🔮 Odhadni – Dojede autíčko dál na koberci, nebo na hladké podlaze?
+question: 🔮 Odhadni – Kde autíčko dojede dál?
 materials:
   - item: 🟨 Papírová páska na značky
 tools:
@@ -7,16 +7,16 @@ tools:
   - item: 🟫 Tenká pevná deska 30 × 15 cm
   - item: 📚 Kniha silná asi 3 cm
 steps:
-  - 🧑 Podlož desku knihou na rovné podlaze. Přilep dolní hranu a označ ji 0 cm.
+  - 🧑 Podlož desku knihou na rovné holé podlaze. Přilep dolní hranu a označ ji 0 cm.
   - Označ start přední nápravy. Pusť auto bez postrčení. Změř od 0 cm k zastavené přední nápravě.
-  - Upevni tutéž rampu na rovném koberci. Opakuj ze stejného startu.
-  - Na každém povrchu zkus ještě dvě jízdy. Náprava nedojela k hraně? Zapiš „na rampě“.
+  - Přesuň rampu na koberec až po jízdě na holé podlaze. Přilep dolní hranu. Zachovej výšku, start i nulu. Pusť auto stejně a změř dojezd.
+  - Zkus ještě dvě jízdy na každém povrchu. Zapiš, kde auto případně uvázlo.
 rows: [Jízda, Podlaha (cm), Koberec (cm)]
 variants: [První, Druhá, Třetí]
-reason: Vlákna koberce se pod koly ohýbají. To může autíčko brzdit.
+reason: Vyšel ti tip? Měkký povrch se pod koly stlačí a může jízdu brzdit. Zkus si představit vozík na trávě.
 help: Zajistěte volnou dráhu mimo chodbu. Stop, pokud se rampa či koberec hýbe.
 challenges:
-  - Ukaž, kde auto zastaví.
+  - Nech kamaráda tipnout dojezd. Pak mu ho ukaž.
   - Ukaž cíle prvních jízd. O kolik cm se liší? Čím to je?
   - Zkus odhadnout a ověřit dojezd z nižšího startu.
 how: 🛠️ Postav rampu
@@ -39,5 +39,5 @@ construction:
     ]
   - [
       "Zkontroluj start",
-      "Přilož nulu metru k dolní hraně. Přední kola vrať ke značce. Až přesuneš desku s knihou na rovný koberec, znovu přilep spodní hranu. Vše drží? 💡 Brzda z plsti · Použij stejnou rampu i auto. Sundej celý brzdový proužek.",
+      "Přilož nulu metru k dolní hraně. Přední kola vrať ke značce. Ověř výšku 3 cm. První jízdu připrav na holé podlaze. 💡 Máš auto z pokusu Brzda z plsti? Sundej celý brzdový proužek.",
     ]

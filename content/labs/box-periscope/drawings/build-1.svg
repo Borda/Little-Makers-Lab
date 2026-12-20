@@ -1,10 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
-<path d="M53 40v12m0 -6H347m0 -6v12" fill="none" stroke="#1173ba" stroke-width="3" />
-<text x="200.0" y="37" text-anchor="middle" font-family="Noto Sans" font-weight="bold" font-size="26" fill="#19384d">28 cm</text>
-<rect x="53" y="62" width="294" height="42" fill="#e7b577" stroke="#19384d"/>
-<g transform="translate(0 66) ">
-<rect x="53" y="62" width="294" height="42" fill="#e7b577" stroke="#19384d"/>
-</g>
-<text x="200" y="94" text-anchor="middle" font-family="Noto Sans" font-weight="bold" font-size="26" fill="#19384d">4 cm</text>
-<text x="200" y="160" text-anchor="middle" font-family="Noto Sans" font-weight="bold" font-size="26" fill="#19384d">4 cm</text>
+  <g fill="#e7b577" stroke="#19384d">
+    <rect x="51" y="12" width="294" height="42"/>
+    <rect x="51" y="62" width="294" height="42"/>
+  </g>
+  <g fill="#19384d" font-family="Noto Sans" font-weight="bold" font-size="26" text-anchor="middle">
+    <text x="198" y="42">28 × 4 cm</text>
+    <text x="198" y="92">28 × 4 cm</text>
+    <text x="30" y="175">2×</text>
+  </g>
+  <g stroke="#19384d">
+    <path d="M60 116h98v98H60z" fill="#b3d2e3"/>
+    <path d="M73 131h72v68H73z" fill="#e7b577"/>
+    <path d="M241 128h78v74h-78z" fill="#e7b577"/>
+    <path d="M241 128h78l-13 13h-52zM241 202h78l-13-13h-52zM241 128v74l13-13v-48zM319 128v74l-13-13v-48z" fill="#b3d2e3"/>
+    <path d="M271 131h18v23h-18zM271 176h18v23h-18z" fill="#ffcf58" stroke-width="1.5"/>
+  </g>
+  <g font-family="Noto Sans" font-size="26" font-weight="bold" text-anchor="middle" fill="#19384d">
+    <text x="99" y="158">6 ×</text>
+    <text x="99" y="187">5.6</text>
+    <text x="195" y="143">cm</text>
+  </g>
+  <path d="M73 131v68M241 128v74" stroke="#ffbf27" stroke-width="6"/>
+  <path d="M176 165h45m-12-10 12 10-12 10" fill="none" stroke="#1173ba" stroke-width="5"/>
 </svg>

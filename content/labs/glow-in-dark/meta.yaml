@@ -1,0 +1,13 @@
+version: v1.0
+model: glow-in-dark
+views:
+  preview: { position: [5, -17, 25], target: [0, 0, 5], scale: 31, size: [1440, 880] }
+  lab: { position: [5, -17, 25], target: [0, 0, 5], scale: 31, size: [1440, 760] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 60 s
+comparison: drawings/compare.svg

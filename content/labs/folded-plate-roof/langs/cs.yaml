@@ -1,0 +1,51 @@
+title: Skládaná střecha haly
+question: 🔮 Odhadni – Jak se pod stejnou kostkou prohne střecha s čely a bez nich?
+materials:
+  - item: 📦 Tenký karton
+    detail: 20 × 16 cm
+  - item: 📦 Pevný karton
+    detail: 2 × 12 × 5 cm
+  - item: 🟨 Papírová páska
+tools:
+  - item: 📚 Dvě stejně vysoké hromádky knih
+    detail: aspoň 5 cm
+  - item: 🧱 Lehká krabička
+    detail: 7 × 4 cm (dnem)
+  - item: 📏 Pravítko
+  - item: ✏️ Tužka
+  - item: ✂️ Nůžky
+steps:
+  - 🧑 Přehni střechu a připrav obě čela podle obrázků.
+  - Změř výšku značky. Polož krabičku na oba hřebeny. Změř znovu.
+  - Sundej krabičku. Přilep obě čela. Zkontroluj mezeru pod nimi.
+  - Na stejném místě změř výšku bez krabičky i s ní.
+rows: [Čela, Bez zátěže (mm), Se zátěží (mm)]
+variants: [Otevřená, Přidaná, Opakování]
+reason: Čela drží konce ohybů ve stejném tvaru. Tak pomáhají zpevnit i skládanou střechu skutečné haly.
+help: Dohlédněte na střih. Pravítko držte svisle vedle okraje. Pokud se karton začíná trhat, zátěž sundejte.
+challenges:
+  - Ukaž, kde se čelo dotýká ohybů.
+  - O kolik milimetrů klesla značka?
+  - Tipni si výsledek jen s jedním čelem. Zkus to.
+how: 🛠️ Slož střechu
+why: 💡 Pochop čela
+test: 🧪 Změř výšku
+improve: 🚀 Vylepši střechu
+gap: Šířka haly
+construction:
+  - [
+      "Čtyři skládané pásy",
+      "🧑 Vystřihni list 20 × 16 cm. Od jedné delší hrany odměř 4, 8 a 12 cm. V těch místech narýsuj čáry podél celé délky listu. Přehni je přes pravítko postupně nahoru, dolů, nahoru. Na bližším hřebeni označ bod 3 cm od jeho středu směrem k otevřenému konci.",
+    ]
+  - [
+      "Dvě stěny",
+      "Polož dva dlouhé okraje střechy na dvě stejně vysoké hromádky knih. Nastav mezi vnitřními hranami 12 cm. Nech střechu vpředu i vzadu alespoň o 1 cm přečnívat. Srovnej oba hřebeny do stejné výšky. Krajní ohyby přilep ke knihám. Začni bez čel.",
+    ]
+  - [
+      "Dvě čela",
+      "Přilož k otevřenému konci pevný karton široký 12 cm. Obkresli sled ohybů. Narýsuj dolní hranu 1 cm pod nejnižším ohybem. 🧑 Vystřihni čelo a podle něj udělej druhé. Po prvním pokusu přilep čela k okrajům střechy u všech čtyř pásů. Čela nesmí dosedat na stůl ani být přilepená ke knihám.",
+    ]
+  - [
+      "Stejné měření",
+      "Polož stejnou krabičku doprostřed střechy přes oba hřebeny. Dospělý drží pravítko svisle vedle knih ve stejné rovině jako značka, mimo střechu. Odečti výšku značky od stolu, když se na ni díváš z boku. Zopakuj měření bez zátěže i s ní pro obě polohy.",
+    ]

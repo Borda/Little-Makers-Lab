@@ -25,8 +25,18 @@ Each end of the 16 cm string lies under 2 cm of tape. The two free 6 cm lengths 
 
 The checks establish static fit. Adhesion, fan response, repeatability, print readability and completion by a child need a physical trial. No motion simulation or family results are recorded.
 
+## 🔬 Checked science
+
+- Moving air exerts a force on the suspended paper, and the first tail movement can indicate its direction. The result depends on keeping the hand still and the stroke clear of the tube.[^1]
+- An airport windsock can swivel to point downwind. The model instead hangs vertically at rest and indicates a short puff by its first swing.[^2]
+
 ## 📝 Changelog
 
+- **v1.1** — Show how to secure the hanging loop and compare the tail at rest and under opposite airflows.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Paper windsock* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Drag, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag/>. "It makes no difference whether the object moves through a static fluid or whether the fluid moves past a static solid object." Fetched 2026-12-20.
+
+[^2]: Wind Sock, National Weather Service. <https://forecast.weather.gov/glossary.php?word=WIND+SOCK>. "A tapered fabric shaped like a cone that indicates wind direction by pointing away from the wind." Fetched 2026-12-20.

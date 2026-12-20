@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" stroke-linecap="round" stroke-linejoin="round">
+  <title>Paper switch model with both strips parked</title>
+  <rect x="14" y="2" width="372" height="246" rx="14" fill="#acd1d5" data-map="hide"/>
+  <rect x="40" y="10" width="320" height="192" rx="3" fill="#fff8e6" stroke="#153449" stroke-width="2.5"/>
+  <path d="M136 42H264" fill="none" stroke="#146db0" stroke-width="4"/>
+  <path d="M136 138H264" fill="none" stroke="#ad4e31" stroke-width="4"/>
+  <path d="M72 90v80h53m10 0h84m26 0h83v-80" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M125 163v14m10-20v26" fill="none" stroke="#153449" stroke-width="3"/>
+  <circle cx="232" cy="170" r="13" fill="#ecf8ff" stroke="#153449" stroke-width="3"/>
+  <path d="M225 163l14 14m0-14-14 14" fill="none" stroke="#153449" stroke-width="3"/>
+  <text x="106" y="162" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">−</text>
+  <text x="151" y="162" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">+</text>
+  <text x="200" y="35" text-anchor="middle" fill="#146db0" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">A</text>
+  <text x="200" y="131" text-anchor="middle" fill="#ad4e31" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">B</text>
+  <circle cx="72" cy="90" r="4" fill="#153449"/>
+  <circle cx="328" cy="90" r="4" fill="#153449"/>
+  <circle cx="136" cy="42" r="4" fill="#146db0"/>
+  <circle cx="264" cy="42" r="4" fill="#146db0"/>
+  <circle cx="136" cy="138" r="4" fill="#ad4e31"/>
+  <circle cx="264" cy="138" r="4" fill="#ad4e31"/>
+  <rect x="72" y="218" width="96" height="16" rx="3" fill="#f7cf61" stroke="#153449" stroke-width="2.5"/>
+  <path d="M80 226h80" fill="none" stroke="#153449" stroke-width="3"/>
+  <circle cx="80" cy="226" r="3" fill="#153449"/>
+  <circle cx="160" cy="226" r="3" fill="#153449"/>
+  <rect x="232" y="218" width="96" height="16" rx="3" fill="#f7cf61" stroke="#153449" stroke-width="2.5"/>
+  <path d="M240 226h80" fill="none" stroke="#153449" stroke-width="3"/>
+  <circle cx="240" cy="226" r="3" fill="#153449"/>
+  <circle cx="320" cy="226" r="3" fill="#153449"/>
+</svg>

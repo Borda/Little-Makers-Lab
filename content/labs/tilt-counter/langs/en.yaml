@@ -9,12 +9,12 @@ tools:
   - item: ✏️ Pencil
 steps:
   - 🧑 Cut 5 cards, each 5 × 5 cm. Draw a level board on one side and a tilted board on the other.
-  - At the table, turn the cards to match the first row in the picture. Imagine the board was level before the first card. Guess the points.
-  - Read from the left. Add a point only when the position changes from level to tilted.
-  - ✅ Record the points. Repeat the procedure from zero for the other two rows.
+  - Set out row 1 on the table. Cut a strip from the spare paper. Draw both positions on it. Put your finger on level. Start at zero. Write your guess.
+  - Read from the left. Score a point only when your finger is on level and the card shows a tilted board. Move your finger to match the card. Record the running score.
+  - ✅ Compare the score with your guess. Try the other rows. Always reset to zero with your finger on level.
 rows: [Row, My guess, Points]
 variants: ["1", "2", "3"]
-reason: The counter remembers the last position. It scores when the tilt starts.
+reason: Your finger marks the last position, so a held tilt scores once. A counter can count a long button press as one press in the same way.
 help: Help with scissors as needed. Use a level table.
 challenges:
   - Find two tilted boards side by side.
@@ -40,5 +40,5 @@ construction:
     ]
   - [
       "Set up the first row",
-      "Lay all five cards side by side on a level table. Match the first row with all the sloping lines facing up. Flip one to show the level line, then turn it back.",
+      "Lay out five cards on the table and match row 1. Cut a 14 × 4 cm strip from the spare paper. Draw both positions on the left. Leave space for scores on the right.",
     ]

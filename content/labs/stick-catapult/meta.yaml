@@ -1,0 +1,12 @@
+model: stick-catapult
+views:
+  preview: { position: [16, -35, 29], target: [15, 0, 3.2], scale: 36, size: [1440, 880] }
+  lab: { position: [14, -48, 37], target: [16, 0, 3.2], scale: 41, size: [1440, 760] }
+minutes: 35
+age: 9–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A / B
+comparison: drawings/compare.svg

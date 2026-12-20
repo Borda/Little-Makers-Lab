@@ -1,0 +1,13 @@
+version: v1.0
+model: walk-through-card
+views:
+  preview: { position: [4, -26, 42], target: [0, 0, 0], scale: 48, size: [1440, 880] }
+  lab: { position: [3, -32, 41], target: [0, 0, 0], scale: 54, size: [1440, 760] }
+minutes: 35
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B
+comparison: drawings/compare.svg

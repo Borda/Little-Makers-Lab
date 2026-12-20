@@ -11,16 +11,16 @@ tools:
 steps:
   - Obtoč míček proužkem, odtrhni přesah a přelož ho na čtvrtiny. Na začátek a ohyby napiš Ekvádor, Gabon, Indonésie, Pacifik.
   - 🟨 Přilep proužek kolem rovníku zleva doprava. Označ póly, posaď míček do misky. Z pásky udělej šipku k misce.
-  - Dej Indonésii k šipce. Tipni místa. Veď papírek jako družici po straně u šipky od pólu k pólu. Zapiš místo pod ní na rovníku.
-  - ✅ 🧑 Mezi přelety otoč míček shora o 90° proti chodu hodin.
+  - Dej Indonésii k šipce. Tipni místa. Veď papírovou družici od horního pólu k dolnímu po straně u šipky. Zapiš značku pod družicí na rovníku.
+  - ✅ 🧑 Po přeletu otoč míček o 90° proti chodu hodin při pohledu shora. Zopakuj stejný přelet. Po třetím vrať Indonésii k šipce.
 rows: [Otočení od startu, Můj tip, Pod družicí]
 variants: [Žádné, Čtvrt kola, Půl kola]
-reason: Země se otáčí pod dráhou. Družice tak míjí jiná místa.
+reason: Země se otáčí pod dráhou přes póly, takže družice při dalších obletech může snímat jiné pruhy povrchu.
 help: Přidržte misku. Klouže míček? Zastavte pokus a usaďte ho.
 challenges:
   - Ukaž, kde družice přeletěla rovník.
   - O kolik stupňů se Země otočila celkem?
-  - Nech Zemi stát. Kudy poletíš příště?
+  - Nech Zemi stát. Tipni značku pro další přelet a ověř ji.
 how: 🛠️ Postav model Země a družice
 why: 💡 Pochop posun přeletu
 test: 🧪 Porovnej tři přelety
@@ -33,7 +33,7 @@ construction:
     ]
   - [
       "Najdi čtvrtiny",
-      "Sundej proužek. Přilož k sobě krátké konce a přehni papír napůl. Přelož ho ještě jednou napůl. Po rozložení najdi tři ohyby a čtyři stejná pole.",
+      "Sundej proužek. Přilož k sobě krátké konce a přehni papír napůl. Drž oba krátké konce u sebe a přilož je k prvnímu ohybu. Rozlož proužek a spočítej čtyři stejná pole.",
     ]
   - [
       "Připevni rovník",
@@ -41,5 +41,5 @@ construction:
     ]
   - [
       "Připrav přelet",
-      "Posaď míček do misky rovníkem vodorovně. Na stůl nalep šipku k misce a natoč k ní Indonésii. Odtrhni papírek na družici. Dosáhneš s ním nad horní pól?",
+      "Posaď míček do misky rovníkem vodorovně. Na stůl nalep šipku k misce a natoč k ní Indonésii. Odtrhni papírek na družici. Posuň družici kolem míčku od horního pólu k dolnímu. Míčkem při přeletu nehýbej.",
     ]

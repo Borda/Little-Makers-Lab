@@ -1,0 +1,13 @@
+version: v1.0
+model: folded-plate-roof
+views:
+  preview: { position: [24, -33, 22], target: [0, 0, 4], scale: 40, size: [1440, 920] }
+  lab: { position: [24, -33, 22], target: [0, 0, 4], scale: 42, size: [1440, 660] }
+minutes: 35
+age: 10–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/end-panels.svg

@@ -1,0 +1,47 @@
+title: Ucho přepravní krabice
+question: 🔮 Odhadni – Jak se při zvednutí nákladu změní otvory v obou krabicích?
+materials:
+  - item: 📦 2 stejné otevřené krabice
+    detail: 16 × 12 × 10 cm
+  - item: 📦 Lepenka ze stejné krabice
+  - item: 🟩 Lepidlo na lepenku
+  - item: 🍚 100 g rýže v uzavřeném sáčku
+tools:
+  - item: 🪵 Hladká tyčka, délka 26 cm, Ø 1 cm
+  - item: 📏 Pravítko, ✏️ tužka
+  - item: ✂️ Nůž na podložce, 🍽️ podnos
+steps:
+  - 🧑 Popros o 4 proužky délky 10 cm, dva široké 4 cm a dva 7 cm. Směr dutinek drž stejný.
+  - Vlep stejné dvojice do kratších stěn, středem 6 cm nad dnem. ⏳ Suš podle obalu.
+  - 🧑 Dospělý vyřízne středem proužků a stěn otvory Ø 2 cm. Změř výšku otvoru.
+  - 🧑 Dej sáček doprostřed. Dospělý zvedne krabici za konce tyčky. ✅ Změř týž otvor a zopakuj s druhou krabicí.
+rows: [Proužek, Tip (mm), Změna (mm)]
+variants: [4 cm, 7 cm, Rozdíl]
+reason: Okraj otvoru nese tah od nákladu. Proužek přidává lepenku, která část tahu přebírá. Podobně výztuha pomáhá u držadel papírové tašky.
+help: Řežte na podložce. Zvedněte na 5 s nejvýš 1 cm nad podnos. Při trhlině, odlepení či náklonu položte.
+challenges:
+  - Najdi oba proužky.
+  - Kde se otvor změnil víc?
+  - Zkus odhadnout a ověřit změnu u čerstvé krabice s proužkem 5 cm.
+how: 🛠️ Vyztuž krabice
+test: 🧪 Porovnej otvory
+why: 💡 Pochop výztuhu
+improve: 🚀 Zkus jinou šířku
+gap: Šířky proužků
+construction:
+  - [
+      "Proužky ze stejné lepenky",
+      "🧑 Dospělý vyřízne proužky délky 10 cm. U obou stejně širokých dvojic zachovej stejný směr dutinek vzhledem ke stěně.",
+    ]
+  - [
+      "Výztuhy uvnitř",
+      "Na obou kratších stěnách vyznač střed 6 cm nad vnějším dnem. Vlep 4 cm širokou dvojici do jedné krabice a 7 cm dvojici do druhé. ⏳ Nech lepidlo zaschnout podle obalu.",
+    ]
+  - [
+      "Otvory a první odečet",
+      "🧑 Dospělý na podložce vyřízne v každém středu kruh Ø 2 cm skrz obě vrstvy. Změř svislý rozměr jednoho otvoru na každé krabici. Na hraně si tužkou označ místo odečtu.",
+    ]
+  - [
+      "Zdvih a návrat",
+      "Dej sáček doprostřed. 🧑 Dospělý provlékne tyčku oběma otvory nad sáčkem. Za oba konce zvedne krabici o 1 cm. Zvenku u téhož otvoru odečti výšku vršku tyčky v místě dotyku. Odečti od ní výšku spodního okraje otvoru. Po 5 s krabici položte. Použij stejný sáček a tyčku u druhé krabice. Porovnej změny v milimetrech.",
+    ]

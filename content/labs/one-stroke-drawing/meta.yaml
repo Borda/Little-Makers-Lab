@@ -1,0 +1,12 @@
+model: one-stroke-drawing
+views:
+  preview: { position: [1, -8, 24], target: [0, 0, 0], scale: 18, size: [1440, 880] }
+  lab: { position: [1, -8, 24], target: [0, 0, 0], scale: 21.5, size: [1440, 700] }
+minutes: 20
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 × 5 cm
+comparison: drawings/starts.svg

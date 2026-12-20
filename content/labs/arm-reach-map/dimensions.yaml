@@ -1,0 +1,13 @@
+map: [29.7, 21, 0.2]
+origin_from_bottom: 3
+links: [9, 8]
+width: 2
+end_margin: 1
+thickness: 0.12
+pin_radius: 0.3
+targets:
+  A: [0, 6]
+  B: [8, 6]
+  C: [0, 14]
+spacer: [1, 1, 0.2]
+pin_legs: 0.08

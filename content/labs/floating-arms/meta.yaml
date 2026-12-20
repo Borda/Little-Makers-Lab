@@ -1,0 +1,12 @@
+model: floating-arms
+views:
+  preview: { position: [45, -250, 158], target: [0, 0, 100], scale: 430, size: [1440, 760] }
+  lab: { position: [38, -250, 140], target: [0, 0, 100], scale: 525, size: [1440, 600] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 s
+comparison: drawings/compare.svg

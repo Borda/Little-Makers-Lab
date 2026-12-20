@@ -1,0 +1,12 @@
+model: hanging-hammer
+views:
+  preview: { position: [15, -72, 39], target: [0, 0, 10], scale: 54, size: [1440, 880] }
+  lab: { position: [12, -85, 39], target: [0, 0, 11], scale: 59, size: [1440, 740] }
+minutes: 20
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 cm
+comparison: drawings/compare.svg

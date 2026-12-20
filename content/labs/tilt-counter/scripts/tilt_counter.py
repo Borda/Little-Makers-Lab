@@ -1,8 +1,8 @@
-"""Build the five double-sided position cards for the paper tilt counter.
+"""Build the position cards and score strip for the paper tilt counter.
 
 Purpose: Give the publication an editable view of the paper readings, including the drawings on both sides.
 Scope: Read centimetres from out/geometry.json and place the paper parts; the static model shows five sample positions
-    from the middle row of the card. The board drawings are symbols with a nominal angle, independent of any sensor.
+    from the middle row of the card and the strip used to track position and score. The board drawings are symbols with a nominal angle, independent of any sensor.
 Usage: Run make model tilt-counter or make render tilt-counter from the repository root.
 Outputs: Populate the shared Blender scene and report the spacing, fit and orientation of the marks on each card.
 Failure: Raise an error on misplaced marks or insufficient clearance before the scene is published.
@@ -83,6 +83,21 @@ def assemble() -> None:
         f"Tilt counter fit verified: five {side:g} × {side:g} cm two-sided cards, {d['card_gap']:g} cm gaps, "
         f"{d['board_mark']:g} cm horizontal and {d['tilt_degrees']:g}° slanted marks clear on both faces"
     )
+
+    # Keep the reference positions together on the left and leave the right side for running scores.
+    strip_x, strip_y = d["strip_length"], d["strip_width"]
+    y = -side / 2 - d["card_gap"] - strip_y / 2
+    strip = box("Score strip", (0, y, thickness / 2), (strip_x, strip_y, thickness), stock, 0.015)
+    (left, right), (near, far), (_, top) = _bounds(strip)
+    if far >= _bounds(cards[0])[1][0]:
+        raise ValueError("The score strip and sample row overlap")
+    for x, angle in ((left + 1.7, 0), (left + 4.7, radians(d["tilt_degrees"]))):
+        mark = box("Previous position", (x, y, top + depth / 2), (2, 0.3, depth), grey, 0)
+        mark.rotation_euler.z = angle
+        (west, east), (south, north), _ = _bounds(mark)
+        if not (left < west < east < right and near < south < north < far):
+            raise ValueError("The reference mark extends beyond the score strip")
+    print(f"Checked {strip_x:g} × {strip_y:g} cm score strip with distinct reference marks")
 
     surface = material("Pale blue work mat", (0.27, 0.49, 0.59), (13, 14, 9), 0.018)
     box("Table", (0, 0, -1), (130, 120, 2), surface, 0.1)

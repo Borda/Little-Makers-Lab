@@ -1,0 +1,44 @@
+title: Bagr na dvě páky
+question: 🔮 Odhadni – Na které značky dosáhne lopata, když smíš hýbat jen dvěma pákami?
+materials:
+  - item: 📦 Krabice 14 × 11 × 9 cm, karton, páska
+  - item: 📎 2 spojky s rozvíracími nožkami, brčko
+  - item: 📄 2 papírové terče, kartonová podložka
+tools:
+  - item: ✂️ Nůžky, 📏 pravítko, 📐 úhloměr
+  - item: ✏️ Tužka
+steps:
+  - Vrať obě páky na 0. Drž B u rysky 0 na rameni a zvedni rameno pákou A.
+  - Vrať A na 0 a drž ji. Pákou B lopatu přiklop a pak vyklop.
+  - Obnov start. Zkus každou pákou a pak oběma dostat střed lopaty nad terč stranou.
+  - ✅ Zapiš, kterou pákou zvedáš, přiklápíš a vyklápíš. Kdy dojedeš stranou?
+rows: [Páky, Pohyb, Terč]
+variants: [A, B, A + B]
+reason: Osy kloubů drží směr otáčení, takže páky mění polohu lopaty v jedné rovině. Dveře se také otáčejí kolem osy závěsů.
+help: Udělejte otvory a zakryjte nožky spojek páskou. Při viklání základny zastavte. Prsty mimo klouby.
+challenges:
+  - Ukaž, který kloub otáčí každá páka.
+  - Při stejném A změř výšku ústí při dvou polohách B.
+  - Zkus navrhnout třetí kloub pro pohyb do strany.
+how: 🛠️ Sestav bagr
+why: 💡 Pochop směr pohybu
+test: 🧪 Zkus čtyři pohyby
+improve: 🚀 Vylepši řízení
+gap: Páky
+construction:
+  - [
+      Upevni základnu,
+      "Na suchém stole přilep krabici ke kartonové podložce. Přilep podložku ke stolu. Vystřihni dvojité kartonové rameno s 16 cm mezi otvory. Zaobli oba konce 5 mm za otvory. 🧑 První otvor připněte k přednímu rohu na pravém boku krabice. Doplň kousek brčka jako distanci. Spojka se volně otáčí, rameno se nevysouvá do boku.",
+    ]
+  - [
+      Zavěs lopatu,
+      "Slep dno 5 × 5 cm, boky a zadní stěnu vysoké 1,5 cm. Ústí otoč ke krabici. 🧑 Připněte pravý dolní roh zadní stěny k volnému konci ramene v úrovni dna. Obě spojky míří stejně. Zasuň mezi lopatu a rameno druhou distanci z brčka.",
+    ]
+  - [
+      Přilep dvě páky,
+      "Přilep konec 6 cm dlouhé páky A k rameni těsně u horního kloubu. Páka míří vzhůru kolmo k rameni. Páku B 5 cm přilep kolmo ke dnu lopaty na vnější stranu zadní stěny. Na krabici vyznač A0 při −25°, A1 při −11° a A2 při 3° vůči stolu. Na rameni vyznač B0 pro dno rovnoběžné s ramenem, B− pro přiklopení o 20° a B+ pro vyklopení o 25°.",
+    ]
+  - [
+      Vyznač terče,
+      "Udělej tečku uprostřed lopaty. Při A0 a B0 nalep papírový terč pod tečku. Druhý nalep 6 cm stranou. Zkoušej nad nimi. Sleduj rysky z boku a terče shora. Zkus ukázat kamarádovi jeden pohyb bez pohnutí druhou pákou.",
+    ]

@@ -1,0 +1,45 @@
+title: Hydraulická sklápěčka
+question: 🔮 Odhadni – Změní každý centimetr stisku sklon korby o stejný úhel?
+materials:
+  - item: 📦 Krabice 20 × 8 × 12 cm, 🟫 karton
+  - item: 🟨 Páska, 💧 studená voda
+  - item: 🟫 Hladký plochý dílek, 📦 záchytná krabice
+tools:
+  - item: 🧴 2 stejné ústní stříkačky 10 ml bez jehly
+  - item: 🌀 Těsná hadička 35 cm, 🍽️ tác
+  - item: 📏 Pravítko, 📐 úhloměr, ✂️ nůžky
+steps:
+  - Postav sklápěčku na tác podle obrázků. Nech korbu prázdnou.
+  - Změř sklon při stisku A o 0, 1, 2 a 3 cm. Při čtení úhlu zastav.
+  - Vrať A na nulu. Měř znovu. Zakresli úhly.
+  - ✅ Kdy přibyl největší úhel? Připusť i shodu.
+rows: [Stisk A, První úhel, Druhý úhel]
+variants: [1 cm, 2 cm, 3 cm]
+reason: Stisk pístu A vytlačí vodu do B. Ta vysune píst B a zvedne korbu kolem zadního kloubu. Tlak v kapalině přenáší sílu i v brzdách auta.
+help: S vodou určitě pomozte. Plňte a spojujte hadičku. Prsty mimo korbu. Zastavte při odporu nebo úniku.
+challenges:
+  - Ukaž, co se hýbe a co drží na místě.
+  - Dej za korbu krabici. Kdy do ní dílek sklouzne? Zastav na 3 cm.
+  - Porovnej sklon při 2 cm cestou nahoru a dolů.
+how: 🛠️ Sestav sklápěčku
+why: 💡 Pochop zdvih
+test: 🧪 Změř sklon
+improve: 🚀 Vylepši zkoušku
+gap: Rozsah stisku
+construction:
+  - [
+      Přilep zadní kloub,
+      "Vystřihni z kartonu korbu 15 × 13 cm. Polož ji na krabici s přesahem 2,5 cm na obou bocích. Zadní hrany spoj proužkem pásky. Před korbu přilep malou kabinu mimo její dráhu. Zkus korbu zvednout za přední okraj.",
+    ]
+  - [
+      Připrav pohon,
+      "🧑 Dospělý naplní A a hadičku studenou vodou bez bublin. V A nechá 7 ml a připojí B se zasunutým pístem. Z kartonu ohni stříšku širokou 1,8 cm, vysokou 6 mm, s patou 12 mm. Přilep ji na plochý konec pístu B. Hřeben směřuje napříč korbou.",
+    ]
+  - [
+      Upevni pohon,
+      "Na boku krabice odměř 4 cm od zadního kloubu. Tělo B přilep svisle na značku, špičkou dolů. Hřeben se právě dotýká spodní strany vodorovné korby. Hadička vede volným obloukem k A na tácu. A přilep za tělo, oběma pístům nech volnou dráhu.",
+    ]
+  - [
+      Připrav měření,
+      "Přilož nulu pravítka k hraně pístu A a přilep pravítko k podkladu. Na opačném boku přilož střed úhloměru ke kloubu a nulu k vodorovné korbě. Úhel čti podle rovné hrany korby. Dospělý zkusí lehký stisk a vrátí písty do nuly.",
+    ]

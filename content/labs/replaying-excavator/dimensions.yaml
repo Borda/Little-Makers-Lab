@@ -1,0 +1,17 @@
+# Lengths in centimetres, angles in degrees, water volumes in millilitres.
+base: [14, 11, 9]
+boom: 16
+boom_pin: 7
+boom_fixed: [-1, 2.5]
+boom_angles: [-25, -11, 3]
+bucket: [5, 5, 1.5]
+bucket_fixed: 7.5
+bucket_crank: 2.5
+bucket_open: 25
+bucket_curl: -20
+pin_minimum: 7
+bore: 1.5
+control_water: 7
+ball_diameter: 2
+strip: [6, 12, 2, 0.5]
+reader: [6.2, 1.3]

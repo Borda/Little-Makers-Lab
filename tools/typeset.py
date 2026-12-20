@@ -634,6 +634,16 @@ def _guide_bookmarks(doc: pymupdf.Document, body: str, meta: dict, text: dict, l
     )
 
 
+def _link_sheet_terms(page: pymupdf.Page, labels: dict, target: int) -> None:
+    """Link whole template words, including inflected forms, to the printable page."""
+    for x0, y0, x1, y1, word, *_ in page.get_text("words"):
+        if word.strip(".,:;!?()").casefold() not in labels["sheet_terms"]:
+            continue
+        page.draw_line((x0, y1 - 1), (x1, y1 - 1), color=rgb("teal"), width=0.9)
+        bounds = pymupdf.Rect(x0, y0, x1, y1)
+        page.insert_link({"kind": pymupdf.LINK_GOTO, "from": bounds, "page": target})
+
+
 def _link_forward(doc: pymupdf.Document, meta: dict, text: dict, labels: dict, last_instruction: int) -> None:
     """Link the instruction pages to the printable sheet or extension and the last one back to the opening."""
     layout = meta["layout"]
@@ -644,14 +654,8 @@ def _link_forward(doc: pymupdf.Document, meta: dict, text: dict, labels: dict, l
         last = page.number == last_instruction
         target = 0 if last else last_instruction
         label = labels["back_to_lab" if last else forward]
-        # Link complete words before adding the footer, including inflected forms in the instructions.
         if layout == "guide" and not last:
-            for x0, y0, x1, y1, word, *_ in page.get_text("words"):
-                if word.strip(".,:;!?()").casefold() not in labels["sheet_terms"]:
-                    continue
-                page.draw_line((x0, y1 - 1), (x1, y1 - 1), color=rgb("teal"), width=0.9)
-                bounds = pymupdf.Rect(x0, y0, x1, y1)
-                page.insert_link({"kind": pymupdf.LINK_GOTO, "from": bounds, "page": target})
+            _link_sheet_terms(page, labels, target)
         shared_slot = "craft" in meta and not last
         if shared_slot:
             label = label.removesuffix(" →")
@@ -689,6 +693,9 @@ def _assemble_pdf(folder: Path, body: str, expected: int, meta: dict, text: dict
         if layout == "guide" or "extension" in meta:
             _link_forward(doc, meta, text, labels, last_instruction)
         if "craft" in meta:
+            if layout == "card":
+                for index in range(len(doc) - 1):
+                    _link_sheet_terms(doc[index], labels, len(doc) - 1)
             if layout == "card" and "extension" not in meta:
                 _footer_link(doc[0], 201, 288, text["craft_link"], len(doc) - 1)
             _footer_link(doc[-1], 201, 281, labels["back_to_lab"], 0)

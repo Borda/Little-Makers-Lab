@@ -1,14 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
-<g stroke-linecap="round" stroke-linejoin="round">
-<g transform="translate(20 10) rotate(0)"><rect x="0" y="45" width="204" height="205" rx="5" fill="#FFFFFF" stroke="#153449" stroke-width="4"/>
-<rect x="2" y="98" width="200" height="101" rx="0" fill="#D9EDE1" stroke="none" stroke-width="4"/>
-<path d="M0 96h204m-204 51h204m-204 51h204M98 45v205" fill="none" stroke="#94A9B2" stroke-width="3"/>
-<text x="48" y="34" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">m</text><text x="152" y="34" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">B</text><text x="46" y="81" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">300</text><text x="151" y="81" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">10°C</text><text x="46" y="132" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">200</text><text x="151" y="132" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">12°C</text><text x="46" y="183" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">100</text><text x="151" y="183" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">10°C</text><text x="46" y="234" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">0</text><text x="151" y="234" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">8°C</text><path d="M248 232L248.0 124.0" fill="none" stroke="#1C62A4" stroke-width="5"/>
-<path d="M248 112L254.0 124.0L242.0 124.0Z" fill="#1C62A4" stroke="none" stroke-width="4"/>
-<path d="M268 111h17v47h-17" fill="none" stroke="#066E69" stroke-width="4"/>
-<text x="333" y="145" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="31" font-weight="bold">+2°C</text><path d="M323 185L323.0 175.0" fill="none" stroke="#066E69" stroke-width="5"/>
-<path d="M323 163L329.0 175.0L317.0 175.0Z" fill="#066E69" stroke="none" stroke-width="4"/>
-</g>
-
-</g>
+  <title>Copy a practice temperature and height from a table to a plot</title>
+  <rect x="5" y="81" width="151" height="65" rx="4" fill="#ecf1f5" stroke="#688493" stroke-width="3"/>
+  <path d="M75 81v65" stroke="#688493" stroke-width="3"/>
+  <path d="M193 118h31m-12-8 12 8-12 8" fill="none" stroke="#1c62a4" stroke-width="4"/>
+  <path d="M245 243V35m-7 12 7-12 7 12m-7 196h140m-12-7 12 7-12 7" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M245 117h84v126" fill="none" stroke="#1c62a4" stroke-width="3" stroke-dasharray="7 6"/>
+  <circle cx="329" cy="117" r="8" fill="#1c62a4"/>
+  <g fill="#153449" text-anchor="middle" font-weight="bold" font-family="Noto Sans, sans-serif">
+    <text x="40" y="75" font-size="26">m</text>
+    <text x="115" y="75" font-size="26">°C</text>
+    <text x="40" y="125" font-size="34">100</text>
+    <text x="115" y="125" font-size="34">12</text>
+    <text x="242" y="24" font-size="28">m</text>
+    <text x="220" y="106" font-size="28">100</text>
+    <text x="329" y="274" font-size="28">12</text>
+    <text x="381" y="274" font-size="26">°C</text>
+  </g>
 </svg>

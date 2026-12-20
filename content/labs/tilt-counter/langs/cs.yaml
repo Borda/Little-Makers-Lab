@@ -9,12 +9,12 @@ tools:
   - item: ✏️ Tužka
 steps:
   - 🧑 Vystřihni 5 karet po 5 × 5 cm. Na líc nakresli vodorovnou desku, na rub nakloněnou.
-  - Na stole otoč karty podle první řady na obrázku. Před první kartou si představ vodorovnou desku. Tipni počet bodů.
-  - Čti zleva. Dej bod jen při změně z vodorovné polohy na nakloněnou.
-  - ✅ Zapiš body. U dalších dvou řad zopakuj postup od nuly.
+  - Na stole slož řadu 1. Ze zbytku vystřihni proužek. Nakresli na něj obě polohy. Polož prst na vodorovnou. Začni od nuly. Zapiš tip.
+  - Čti zleva. Přičti bod, jen když je pod prstem vodorovná deska a na kartě je šikmá deska. Pak přesuň prst na polohu z karty. Zapiš stav bodů.
+  - ✅ Porovnej body s tipem. Zkus další řady. Vždy začni od nuly s prstem na vodorovné desce.
 rows: [Řada, Můj tip, Body]
 variants: ["1", "2", "3"]
-reason: Počítadlo si pamatuje minulou polohu. Bod přidá, jen když náklon začne.
+reason: Prst drží minulou polohu, takže stejný náklon znovu neboduje. Dlouhé stisknutí tlačítka se dá stejně spočítat jako jeden stisk.
 help: Podle potřeby pomozte s nůžkami. Použijte rovný stůl.
 challenges:
   - Najdi dvě nakloněné desky vedle sebe.
@@ -40,5 +40,5 @@ construction:
     ]
   - [
       "Připrav první řadu",
-      "Rozlož všech pět karet vedle sebe na rovný stůl. Otoč je šikmou čárou nahoru podle první řady. Zkus jednu obrátit na vodorovnou a pak zase zpět.",
+      "Rozlož pět karet na stole a otoč je podle řady 1. Ze zbytku papíru vystřihni proužek 14 × 4 cm. Vlevo na něj nakresli obě polohy. Vpravo nech místo na body.",
     ]

@@ -1,0 +1,12 @@
+model: scent-detective
+views:
+  preview: { position: [8, -24, 27], target: [0, 0, 3.2], scale: 30, size: [1440, 760] }
+  lab: { position: [0, -26, 29], target: [0, 0, 3.2], scale: 31, size: [1440, 600] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/compare.svg

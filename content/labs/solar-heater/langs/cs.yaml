@@ -11,17 +11,17 @@ tools:
   - item: 🥣 Odměrka a ⏳ stopky
 steps:
   - Obě lahve stejně oviň černým papírem. Do každé odměř 100 mL vody.
-  - 🧑 U zavřeného okna dej jednu na slunce, druhou do stínu kartonu.
-  - 🧑 Změř obě teploty uprostřed vody, bez dotyku dna. Lahve vždy zavři.
-  - ✅ Změř obě lahve též po 10 a 20 min. O kolik °C se každá teplota změnila od startu?
+  - 🧑 Mimo slunce změř a zapiš obě teploty. Sondou se nedotýkej lahví. Zavři víčka.
+  - 🧑 U zavřeného okna dejte současně jednu lahev na slunce a druhou do stínu kartonu. Hned spusť stopky.
+  - ✅ ⏳ Zapiš teploty ve stejném pořadí po 10 a 20 min. O kolik °C se změnily?
 rows: [Čas, Slunce (°C), Stín (°C)]
-variants: [Start, 10 min, 20 min]
-reason: Černý papír pohlcuje sluneční záření. Část energie přejde z obalu do vody.
-help: Přilepte karton ke knize. Pomozte se sondou. Při posunu stínu nebo rozlití zastavte.
+variants: [Před startem, 10 min, 20 min]
+reason: Slunce ohřeje černý papír a ten předá teplo vodě. Podobně pracuje střešní ohřívač.
+help: Přilepte karton ke knize. Pomozte se sondou. Při změně oslunění nebo rozlití zastavte.
 challenges:
   - Ukaž, která láhev je ve stínu.
   - Porovnej změny teploty v °C.
-  - Zastiň druhou láhev. Zkus pokus s čerstvou vodou.
+  - Zastiň druhou lahev. Zkus pokus s čerstvou vodou.
 how: 🛠️ Připrav dvě stejné lahve
 why: 💡 Pochop ohřev sluncem
 test: 🧪 Změř teplotu vody
@@ -41,6 +41,6 @@ construction:
       "🧑 S dospělým odměř ze stejného džbánu do každé lahve 100 mL vody. Připrav víčka. Dospělý přilepí karton 20 × 20 cm nastojato ke knize.",
     ]
   - [
-      "Postav stínítko",
-      "🧑 U zavřeného okna dej jednu lahev do stínu kartonu a druhou na slunce. S dospělým vlož sondu doprostřed vody mimo dno i stěny. Po měření obě lahve zavři.",
+      "Změř a spusť stopky",
+      "🧑 Mimo slunce zapiš teplotu obou lahví. Sondu ponoř doprostřed vody mimo dno i stěny. Po odečtu lahev zavři. U zavřeného okna dejte současně jednu lahev do stínu kartonu a druhou na slunce. Hned spusť stopky. Pokračuj krokem 4 na první straně.",
     ]

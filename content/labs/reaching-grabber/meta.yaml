@@ -1,0 +1,28 @@
+version: v1.0
+model: grabber
+generator: grabber-drawings
+views:
+  preview: { position: [1, -22, 29], target: [-15, 0, 3], scale: 58, size: [1440, 800] }
+  lab: { position: [-7, -21, 28], target: [-15, 0, 3], scale: 58, size: [1440, 760] }
+minutes: 75
+age: 10–12
+difficulty: challenging
+verification: geometry
+layout: guide
+image: drawings/generated/cover.svg
+illustrations:
+  - drawings/generated/slot.svg
+  - drawings/generated/jaws.svg
+  - drawings/generated/links.svg
+  - drawings/generated/guide.svg
+  - drawings/generated/pull.svg
+  - drawings/generated/stops.svg
+  - drawings/generated/near.svg
+  - drawings/generated/far.svg
+troubleshooting:
+  - { image: drawings/generated/skew.svg, step: 4 }
+  - { image: drawings/generated/squash.svg, step: 6 }
+trial_values: [50–51, 56]
+sheet:
+  image: drawings/generated/template.svg
+  outlines_mm: [[50, 50, 1], [116, 75, 1], [132, 14, 2]]

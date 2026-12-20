@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="250" viewBox="0 0 680 250">
+  <defs>
+    <g id="drop" stroke="#3b5870" stroke-width="4">
+      <path d="M7 79h159v13H7zm133 13h13v147h-13z" fill="#c2946b"/>
+      <path d="M143 13h86v67" fill="#e7f2f6"/>
+      <path d="M157 15v55m14-55v55m14-55v55m14-55v55m14-55v55m-70-42h86m-86 14h86m-86 28h86" fill="none" stroke="#a8c4d2" stroke-width="2"/>
+      <path d="M142 56h91" fill="none" stroke="#407b9a" stroke-width="3"/>
+      <path d="M109 56h59l-5 22h-47z" fill="#c1e6eb"/>
+      <path d="M118 69q13 5 31-4t26-9v57" stroke="#384759" fill="none" stroke-linecap="round" stroke-width="4" stroke-dasharray="1 4"/>
+      <path d="M180 56h9m-4 0v58m-5 0h9" stroke="#4387a9" fill="none" stroke-width="2"/>
+      <text x="231" y="62" text-anchor="start" fill="#244766" stroke="none" font-family="Noto Sans,sans-serif" font-size="30" font-weight="bold">0</text>
+      <text x="201" y="100" text-anchor="start" fill="#244766" stroke="none" font-family="Noto Sans,sans-serif" font-size="26" font-weight="bold">20 cm</text>
+    </g>
+  </defs>
+  <g transform="translate(5 4)">
+    <use href="#drop"/>
+    <path d="M159 222h89l-8 17h-74z" fill="#7fb2ce" stroke="#3b5870" stroke-width="3"/>
+    <path d="M175 124v86m-7-78l7-8 7 8m-14 70l7 8 7-8" fill="none" stroke="#4387a9" stroke-width="3"/>
+  </g>
+  <g transform="translate(350 4)">
+    <use href="#drop"/>
+    <path d="M159 162h89l-8 17h-74z" fill="#7fb2ce" stroke="#3b5870" stroke-width="3"/>
+    <path d="M162 179h82v11h-82zm6 11h10v49h-10zm62 0h10v49h-10z" fill="#c2946b" stroke="#3b5870" stroke-width="3"/>
+    <path d="M175 124v27m-7-19l7-8 7 8m-14 11l7 8 7-8" fill="none" stroke="#4387a9" stroke-width="3"/>
+  </g>
+</svg>

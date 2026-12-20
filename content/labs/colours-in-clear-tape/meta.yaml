@@ -1,0 +1,13 @@
+version: v1.0
+model: colours-in-clear-tape
+views:
+  preview: { position: [8, -20, 15], target: [0, 0, 7], scale: 24, size: [1440, 880] }
+  lab: { position: [8, -20, 15], target: [0, 0, 7], scale: 24, size: [1440, 760] }
+minutes: 20
+age: 9–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 0 / 1 / 3
+comparison: drawings/compare.svg

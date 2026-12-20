@@ -1,0 +1,13 @@
+version: v1.0
+model: flapping-bird
+views:
+  preview: { position: [15, -39, 67], target: [0, 0, 0], scale: 32, size: [1440, 880] }
+  lab: { position: [15, -39, 67], target: [0, 0, 0], scale: 34, size: [1440, 590] }
+minutes: 45
+age: 10–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 cm
+comparison: drawings/trials.svg

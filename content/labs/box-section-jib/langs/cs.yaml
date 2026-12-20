@@ -1,0 +1,49 @@
+title: Výložník jeřábu
+question: 🔮 Odhadni – Jak se změní náklon špičky ramene, když slepíš jeho volné okraje?
+materials:
+  - item: 📦 Tenký karton
+    detail: 24 × 14 cm a ústřižek
+  - item: 🥤 Rovné brčko
+    detail: 12 cm
+  - item: 🟨 Papírová páska
+tools:
+  - item: 📚 Knihy
+  - item: 📏 Pravítko a úhloměr
+  - item: ✏️ Tužka
+  - item: ✂️ Nůžky
+  - item: 🧷 Lehký kolíček
+steps:
+  - 🧑 Přehni karton podle obrázků. Sevři rameno mezi knihy.
+  - 🧑 Odečti úhel brčka. Připni kolíček. Zapiš nový úhel.
+  - Sundej kolíček. Slep okraje ramene po celé vyčnívající délce.
+  - Odečti úhel znovu bez kolíčku a s ním na stejné značce.
+rows: [Spoj, Bez kolíčku (°), S kolíčkem (°)]
+variants: [Volný, Slepený, Opakování]
+reason: Ve slepeném rameni se při kroucení přenáší síla kolem celé stěny. Rameno se tak kroutí hůř. Podobný tvar mají ramena jeřábů.
+help: Dohlédněte na střih. Při odečtu držte úhloměr. Při posunu knih nebo lámání kartonu kolíček sundejte.
+challenges:
+  - Který konec brčka se sklání?
+  - Porovnej změny úhlů v obou zkouškách.
+  - Tipni si výsledek po posunu kolíčku blíž ke středu. Zkus to.
+how: 🛠️ Slož výložník
+why: 💡 Pochop spoj
+test: 🧪 Změř zkroucení
+improve: 🚀 Vylepši výložník
+gap: Vyčnívající délka
+construction:
+  - [
+      "Duté rameno",
+      "🧑 Vystřihni karton 24 × 14 cm. Na kratší straně odměř 2, 5, 9 a 12 cm. Podél každé značky narýsuj čáru rovnoběžnou s dlouhou hranou. Přehýbej přes pravítko do pravých úhlů. Dva krajní pásy vytvoří nahoře volný spoj. Jeden pás mírně zvedni, aby se okraje nedotýkaly.",
+    ]
+  - [
+      "Pevný konec",
+      "Namotej ústřižek do válečku dlouhého 5 cm. Zasuň jej do zadního konce a přimáčkni tak, aby vyplnil dutinu. Na stejném konci vyznač 5 cm. 🧑 Vsuň rameno mezi knihy až po značku. Knihy drž dál od kraje stolu.",
+    ]
+  - [
+      "Brčko s kolíčkem",
+      "Páskou připevni brčko napříč pod špičku ramene. Nech přečnívat stejně na obou stranách. Na jednom konci udělej značku 5 cm od středu. Při zátěži připni kolíček na značku. Mezi okraji ramene musí v prvním pokusu zůstat mezera. Pokud zmizí, sundej kolíček a použij lehčí.",
+    ]
+  - [
+      "Úhel od konce",
+      "Dívej se přímo od volného konce. Dospělý drží úhloměr proti brčku. Při každém odečtu srovná střed úhloměru se středem brčka a spodní hranu se stolem. Otoč stupnici dolů. Odečti úhel na straně kolíčku. Míří-li vzhůru, odečti druhý konec a připiš minus. V pokusu B spoj okraje páskou a odečti oba úhly znovu.",
+    ]
