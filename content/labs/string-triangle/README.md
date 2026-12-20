@@ -1,6 +1,6 @@
 # 📐 Right angle from a string
 
-Can a string with twelve equal sections make a corner that fits the corner of a sheet of paper? Rearrange the same loop and compare the angle where the first two sides meet. This activity uses the converse of Pythagoras: 3² + 4² = 5², so the angle between sides of 3 and 4 units is a right angle. The 2 cm unit gives a tabletop version with 6, 8 and 10 cm sides. [Euclid, Elements I.48](https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI48.html)
+Can a string with twelve equal sections make a corner that fits the corner of a sheet of paper? Rearrange the same loop and compare the angle where the first two sides meet. This activity uses the converse of Pythagoras: 3² + 4² = 5², so the angle between sides of 3 and 4 units is a right angle. The 2 cm unit gives a tabletop version with 6, 8 and 10 cm sides. [Converse of the Pythagorean Theorem](https://sites.math.rutgers.edu/~ctw/msgeom.pdf#page=213)
 
 ## 🧪 Family trial
 
@@ -24,18 +24,19 @@ The static model idealises each bend and represents the knot by a wider junction
 
 ## 🔬 Checked science
 
-- If the square on one side equals the sum of the squares on the other two sides, the angle between those two sides is a right angle.[^1] For sides of 3, 4 and 5 sections, 9 + 16 = 25, so the corner between 3 and 4 is square. Euclid proves the general rule, the numbers are simple arithmetic.
+- If the square on one side equals the sum of the squares on the other two sides, the angle between those two sides is a right angle.[^1] For sides of 3, 4 and 5 sections, 9 + 16 = 25, so the corner between 3 and 4 is square.
 - Surveyors set out a right angle in a field with the 3-4-5 method.[^2] The card first said builders, but the source speaks of surveyors, so the card now says surveyors.
 - A 12 m rope with marks at 3 m and 8 m forms the same triangle as the 12-section loop here, with the knot as one corner.[^3]
 - Cords can strangle young children, so the adult ties the loop and it is stored out of reach.[^4] The source stresses children under three.
 
 ## 📝 Changelog
 
+- **v1.2** — Cite the Rutgers explanation of the converse of the Pythagorean theorem.
 - **v1.2** — Shorten the Czech challenge about 1 cm sections to keep the card on one page.
 - **v1.1** — Add checked-science sources and reword the string-marking steps and right-angle reason.
 - **v1.0** — Introduce *Right angle from a string* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Euclid's Elements, Book I, Proposition 48, Clark University (D. Joyce). <https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI48.html>. "then the angle contained by the remaining two sides of the triangle is right." Fetched 2026-12-15.
+[^1]: Geometry and Measurement in Middle-School Mathematics, §8.3, Rutgers University, p. 212. <https://sites.math.rutgers.edu/~ctw/msgeom.pdf#page=213>. "then the sides with lengths a, b form a right angle." Fetched 2026-12-20.
 
 [^2]: Surveying: setting out right angles and perpendicular lines, Food and Agriculture Organization of the United Nations. <https://www.fao.org/4/r7021e/r7021e05.htm>. "the 3-4-5 method: used to set out a right angle from a certain point on the base line;" Fetched 2026-12-15.
 

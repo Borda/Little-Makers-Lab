@@ -15,13 +15,14 @@ Trace one hand on a centimetre grid, including the fingers, and close the outlin
 ## 🔬 Checked science
 
 - Area on a centimetre grid is found by counting squares, and edge pieces that are only part of a square have to be estimated.[^1] The card stays with whole squares, then estimates the partial pieces.
-- Counting only whole squares gives too little and counting every touched square gives too much, so the true area lies between the two counts.[^2] The source shows this lower and upper bound for a circle covered with square tiles, the same reasoning as for a hand. The exact area in the Geometry section comes from the lab model, not from a source.
+- Counting only whole squares gives too little and counting every touched square gives too much, so the true area lies between the two counts.[^2] The source shows this lower and upper bound for a leaf traced on graph paper, the same reasoning as for a hand. The exact area in the Geometry section comes from the lab model, not from a source.
 
 ## 📝 Changelog
 
+- **v1.1** — Cite the upper and lower area estimates behind the square count.
 - **v1.1** — Add checked-science sources and rewrite the counting step to use dots in whole squares.
 - **v1.0** — Introduce *Area of a handprint* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Mathematics guidance: year 5, Department for Education (England). <https://assets.publishing.service.gov.uk/media/6009a99be90e0747975b4ba8/Maths_guidance_year_5.pdf>. "find the area of shapes drawn on square-centimetre grids by counting squares" Fetched 2026-12-15.
 
-[^2]: Estimating Area of the Circle Using Excel, University of Georgia (EMAT 6680 course pages). <https://jwilson.coe.uga.edu/EMAT6680Fa05/Mercimek/AreaOfCircle/AreaPI.htm>. "Then we have a lower bound and upper bound for area of the circle." Fetched 2026-12-15.
+[^2]: Contemporary Calculus, §0.1, Preview of Calculus, University of British Columbia course materials. <https://personal.math.ubc.ca/~costanza/m110/Contemporary-Calculus-Chapters0to3.pdf>. "count the number of squares that touch the leaf to get an upper estimate of the area." Fetched 2026-12-20.

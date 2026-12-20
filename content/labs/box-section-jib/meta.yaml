@@ -1,0 +1,13 @@
+version: v1.0
+model: box-section-jib
+views:
+  preview: { position: [30, -32, 24], target: [0, 0, 5], scale: 31, size: [1440, 920] }
+  lab: { position: [30, -32, 24], target: [0, 0, 5], scale: 37, size: [1440, 660] }
+minutes: 35
+age: 10–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 19 cm
+comparison: drawings/seam-settings.svg

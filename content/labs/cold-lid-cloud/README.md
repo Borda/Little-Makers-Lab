@@ -64,6 +64,6 @@ The bowl is modelled as a cone frustum and the lid underside as a spherical cap 
 
 [^2]: How Do Clouds Form?, NASA Science for Kids. <https://science.nasa.gov/kids/earth/how-do-clouds-form/>. "These water droplets form on tiny particles, like dust, that are floating in the air." Fetched 2026-12-15.
 
-[^3]: Glossary: Coalescence, NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=COALESCENCE>. "The process by which water droplets in a cloud collide and come together to form raindrops." Fetched 2026-12-15.
+[^3]: Learning Lesson: Atmospheric Collisions, National Oceanic and Atmospheric Administration. <https://www.noaa.gov/jetstream/global/learning-lesson-atmospheric-collisions>. "Collision and coalescence are the processes by which cloud droplets grow large enough to fall as rain." Fetched 2026-12-20.
 
 [^4]: WOW at Home Lesson Plan: How to Make Frost, Ohio State University Wonders of Our World. <https://wow.osu.edu/sites/default/files/2021-03/wow_at_home_condensation_and_frost.pdf>. "Thus, when the water vapor around the can condenses and turns liquid, you can see the water drops." Fetched 2026-12-15.

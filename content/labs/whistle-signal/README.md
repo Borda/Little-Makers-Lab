@@ -42,6 +42,7 @@ The marks are drawn 40 cm wide so that they show in the opening view. Real pebbl
 
 ## 📝 Changelog
 
+- **v1.1** — Show how the adult relays separate counts around the corner and when the listener resets.
 - Replace the neck-cord source and cite the small-parts precaution.
 - **v1.0** — Introduce *Whistle round the corner* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

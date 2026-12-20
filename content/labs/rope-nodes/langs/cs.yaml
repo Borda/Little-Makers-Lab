@@ -11,12 +11,10 @@ materials:
 tools:
   - item: 🌳 Pevný sloupek
     detail: nebo noha lavičky
-  - item: 📏 Svinovací metr 3 m
-    alternative: krejčovský metr
 steps:
-  - 🧑 Dospělý uváže 🧶 švihadlo ke 🌳 sloupku v pase. 📏 Odměř od sloupku 3 m a nalep 🟨 pásku.
-  - Rukojeť přilož ke sloupku. 🧵 Do ohybu přivaž stužku. Vrať se k pásce.
-  - Špičky k pásce, rukojeť v pase, švihadlo napni. Kmitej rukou pomalu ze strany na stranu. Spočítej oblouky.
+  - 🧑 Dospělý uváže 🧶 švihadlo ke 🌳 sloupku ve výšce tvého pasu.
+  - Volný konec přilož ke sloupku. 🧵 Do ohybu přivaž stužku.
+  - Drž konec v pase. Ustup, až se švihadlo narovná. 🧑 Popros o 🟨 pásku ke špičkám. Kmitej pomalu do stran. Spočítej oblouky.
   - Kmitej rychleji, pak ještě rychleji. ✅ Zapiš oblouky. Kde se stužka skoro nehýbe?
 rows: [Ruka, Můj tip, Oblouky (počet)]
 variants: [Pomalu, Rychleji, Ještě rychleji]
@@ -30,21 +28,21 @@ how: 🛠️ Připrav švihadlo
 why: 💡 Pochop uzly a oblouky
 test: 🧪 Zkus tři tempa
 improve: 🚀 Vylepši pokus
-gap: Od sloupku k pásce
+gap: Délka švihadla před uvázáním
 construction:
   - [
       "Uvaž ke sloupku",
-      "🧑 Dospělý ve výšce tvého pasu jednou ovine sloupek švihadlem a pevně ho uváže. Zatáhni za rukojeť. Drží uzel?",
+      "🧑 Dospělý ve výšce tvého pasu jednou ovine sloupek švihadlem a pevně ho uváže. Zatáhni za volný konec. Drží uzel?",
     ]
   - [
       "Najdi střed",
-      "Přilož rukojeť ke sloupku. Švihadlo se přehne napůl. 🧵 Do ohybu přivaž stužku. Visí stužka volně dolů?",
+      "Přilož volný konec ke sloupku. Švihadlo se přehne napůl. 🧵 Do ohybu přivaž stužku. Visí stužka volně dolů?",
     ]
   - [
       "Vyznač místo",
-      "📏 Odměř od sloupku 3 m a udělej značku. 🟨 Nalep tam pásku napříč. Špičky bot budou po celý pokus na pásce.",
+      "Drž volný konec v pase před sebou. Ustup, až se švihadlo narovná. 🧑 Popros dospělého, ať nalepí pásku na zem ke špičkám bot.",
     ]
   - [
       "Napni a drž",
-      "Postav se špičkami k pásce. Rukojeť drž v pase. Napni švihadlo, ale netahej. Je stužka uprostřed mezi sloupkem a rukou?",
+      "Postav se špičkami k pásce. Volný konec drž v pase. Napni švihadlo, ale netahej. Je stužka uprostřed mezi sloupkem a rukou?",
     ]

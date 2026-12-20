@@ -26,15 +26,15 @@ These are approach poses before squeezing. The thumb hinges opposite the fingers
 
 - [InformedHealth, How do hands work?](https://www.ncbi.nlm.nih.gov/books/NBK279362/) describes opposing the thumb, muscle action and the paths of flexor and extensor tendons. A relaxed strip on the back assists reopening in this model. Human fingers use muscles and tendons for extension.
 - [South Dakota State University Extension’s Robo Hand, p. 4](https://extension.sdstate.edu/sites/default/files/2021-09/S-0016-10.pdf) uses strings threaded through straw segments to move paper fingers. This design folds a single piece of card, uses separate short guides and routes each string through the palm to enable the thumb comparison.
-- [American Academy of Ophthalmology, Children’s Eye Injuries](https://www.aao.org/eye-health/symptoms/injuries-children) identifies risks from sharp tools and rubber bands. The adult alone pierces the card on a thick board and cuts relaxed bands. Keep faces away and stop for fraying, tearing or loose tape. Lower the palm and ease off tension slowly.
+- [American Association for Pediatric Ophthalmology and Strabismus](https://aapos.org/glossary/eye-injury-and-safety) lists rubber bands among everyday eye hazards. The adult alone pierces the card on a thick board and cuts relaxed bands. Keep faces away and stop for fraying, tearing or loose tape. Lower the palm and ease off tension slowly.
 - [Health Canada, Safety tips for specific toy types](https://www.canada.ca/en/health-canada/services/toy-safety/safety-advice-specific-toy-types.html) covers small parts and cords. Keep scraps, strings and the model away from toddlers. Use loose ends without loops around fingers.
 
 ## 🔬 Checked science
 
 - Opposition is the thumb movement that touches the thumb tip to a fingertip, so the thumb can work against the fingers.[^1] The source defines the movement; that it helps hold a ball against the fingers is the standard reading of that movement and is not stated in these words. The model hinges the thumb opposite the fingers, a simplification.
 - Flexor tendons connect forearm muscles to the finger bones and bend the fingers, as strings do in the model.[^2] Other tendons straighten the fingers, which the elastic bands imitate on the back of the hand.[^3] Rubber bands only imitate the return; a real hand straightens with muscles.
-- Tongs act as levers, so a small movement of the fingertips makes the jaws move more.[^4] The source describes sugar tongs. The card's wording that kitchen tongs grip a potato from two sides is a plain description and needs no source.
-- Rubber bands can cause eye injuries, so the model is kept away from faces.[^5] The publisher is a medical society, outside the strict allowed list; a government source for the same statement was not found.
+- The manual illustrates tongs as a third-class lever.[^4] With the fingers between the joint and the tips, the tips travel farther because they are farther from the pivot. Gripping a potato from two sides is the card’s example.
+- Rubber bands can cause eye injuries, so the model is kept away from faces.[^5]
 - Long strings can wrap around a child's neck and cause strangulation, so strings are never wound around fingers or left near toddlers.[^6] (WebFetch only; curl cannot negotiate the page.)
 
 ## 📝 Changelog
@@ -49,8 +49,8 @@ These are approach poses before squeezing. The thumb hinges opposite the fingers
 
 [^3]: Extensor tendon injury, The British Society for Surgery of the Hand. <https://www.bssh.ac.uk/_userfiles/pages/files/Patients/Conditions/extensor_tendon_injury_2.pdf>. "The extensor tendons are strong smooth cords that straighten the fingers by connecting the muscles of the forearm and hand to the bones" Fetched 2026-12-15.
 
-[^4]: Levers, Ask a Physicist, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/295>. "(When you use sugar tongs, a small movement of the fingertips makes the jaws of the tongs move a lot.)" Fetched 2026-12-15.
+[^4]: Fire Fighting Equipment & Hand Tools, San Diego Fire-Rescue Department Drill Manual, Classification of Levers and examples, pp. 5-37–5-38. <https://www.sandiego.gov/sites/default/files/2025-03/fire-rescue-drill-manual-chapter-05.pdf#page=40>. "The force is applied between the load and the fulcrum." Fetched 2026-12-20.
 
-[^5]: Children’s Eye Injuries, American Academy of Ophthalmology. <https://www.aao.org/eye-health/symptoms/injuries-children>. "even things you think are safe can cause eye injury. These include paper clips, bungee cords, wire coat hangers, rubber bands and fishhooks" Fetched 2026-12-15.
+[^5]: Eye Injury and Safety, American Association for Pediatric Ophthalmology and Strabismus. <https://aapos.org/glossary/eye-injury-and-safety>. "Many common household items can injure the eyes. These include bungee cords, forks, coat hangers, rubber bands, gardening tools, and kitchen tools." Fetched 2026-12-20.
 
 [^6]: Safety tips for specific toy types, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/safety-advice-specific-toy-types.html>. "Long cords, strings or ribbons can wrap around a child’s neck and cause strangulation." Fetched 2026-12-15.

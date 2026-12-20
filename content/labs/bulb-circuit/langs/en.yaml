@@ -8,16 +8,16 @@ materials:
 tools:
   - item: ✏️ 1 pencil
   - item: 🔆 Optional borrowed kit
-    detail: AA holder, 2 insulated wires, 1.5 V bulb in a socket
+    detail: protected AA holder, 2 insulated wires, 1.5 V bulb in a socket
 steps:
-  - Copy the three circuits below. The circle with a cross is the bulb. Will it light?
-  - Write your guesses. Trace from plus through the bulb to minus. Skip no gaps.
-  - 🧑 With a kit, show an adult how to link each end of the holder to a different socket contact. Ask them to change the wiring as shown. Watch the bulb.
-  - ✅ Record yes or no for a full path on paper or light in the kit. Did you guess right?
-rows: [Wires, My guess, Result]
+  - Copy the three circuits. The crossed circle is the bulb. Write your guesses.
+  - Trace from plus through the bulb to minus. Stop at a gap.
+  - 🧑 An adult tests each circuit separately. You only watch the bulb.
+  - ✅ Record when you reach minus. With a kit, record when the bulb lights separately.
+rows: [Wires, My guess, Pencil path]
 variants: [Left only, Both, Right only]
-reason: Current can flow through the bulb only if it has a way back. Where could you break the path to turn the light off?
-help: Wire on a dry table. No mains. Never link poles directly. Check, fit the AA as marked + and −, then remove it at once. Stop if warm.
+reason: A gap breaks the path for current, so the bulb goes out. A torch switch breaks the circuit in the same way.
+help: Wire it yourself on a dry table. No mains or direct links between poles. Fit AA briefly as marked. Remove it before each change. Stop if warm.
 challenges:
   - Point to a gap in the picture.
   - Count the paths that reach minus.
@@ -42,5 +42,5 @@ construction:
     ]
   - [
       "Check the connections",
-      "🧑 Following the middle drawing, an adult connects each empty holder terminal to a different socket contact. Trace the path through the bulb. Never join the terminals directly. Keep the AA out.",
+      "🧑 In the middle drawing an adult connects each terminal of the empty holder to a different socket contact. Then they test all three drawings separately on page one. They remove the AA before each change. You only watch.",
     ]

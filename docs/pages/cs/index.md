@@ -6,6 +6,8 @@ find_hint: Zadejte název pokusu, kapitolu nebo třeba „papír“. Časový fi
 step_hint: Obrázkový postup, pomůcky a návod k tisku zdarma.
 responses: [Povedlo se, Upravili jsme postup, Nejasný krok, Nápad na vylepšení]
 discussion: Diskuse na GitHubu
+repo_stars: Počet hvězdiček
+repo_forks: Počet forků
 discuss: Najít související diskuse
 start_thread: Založit diskusi
 discussion_hint: Máte otázku nebo jiný nápad? Do příspěvku vložte odkaz na tuto stránku. Podle něj najdou diskusi i čtenáři druhé jazykové verze.

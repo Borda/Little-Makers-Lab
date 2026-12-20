@@ -20,7 +20,7 @@ The [model](scripts/electric_car.py) checks that the nose crosses the start and 
 ## 🔬 Checked science
 
 - A weaker battery has a lower output voltage.[^1][^2]
-- A brushed DC motor turns at a speed proportional to the voltage across it, so a lower voltage gives a slower car.[^3] Simplified model: the card says the weaker battery pushes less current into the motor; the sources show the lower voltage and the slower motor but do not state the current, and the proportional speed holds in steady state without load.
+- A brushed DC motor’s steady speed without a load is approximately proportional to its supply voltage. This suggests that a lower voltage can slow the same car.[^3] The card describes the change in terms of current. The motor’s current also depends on its load.
 - Average speed is distance divided by time, so over the same 1 m a longer time means a lower average speed.[^4]
 - Safety limits (a kit up to 3 V, a dry floor, no mains, stop for heat or damage) are design choices of this card, not science claims; the earlier safety page could not be opened (see report), so no source is cited for them.
 
@@ -34,6 +34,6 @@ The [model](scripts/electric_car.py) checks that the nose crosses the start and 
 
 [^2]: Battery With Internal Resistance, HyperPhysics, Georgia State University. <https://hyperphysics.gsu.edu/hbase/electric/dcex6.html>. "it has built up enough internal resistance that it can no longer supply a useful amount of power to an external load." Fetched 2026-12-15.
 
-[^3]: Brushed DC Motor Theory, Mechatronics Wiki, Northwestern University. <https://hades.mech.northwestern.edu/index.php/Brushed_DC_Motor_Theory>. "Applying a voltage across the terminals results in a proportional speed of the output shaft in steady state." Fetched 2026-12-15.
+[^3]: DC motors: speed and direction control, Physical Computing Makerspace, University of Massachusetts Amherst, “Speed, torque and back-EMF”. <https://make.cs.umass.edu/uc/dc-motors.html>. "the speed is approximately proportional to the voltage." Fetched 2026-12-20.
 
 [^4]: Physics, 2.2 Speed and Velocity, OpenStax. <https://openstax.org/books/physics/pages/2-2-speed-and-velocity>. "Average speed, vavg, is the distance traveled divided by the time during which the motion occurs." Fetched 2026-12-15.

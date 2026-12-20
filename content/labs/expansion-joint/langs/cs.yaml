@@ -10,8 +10,8 @@ tools:
   - item: 📚 2 malé knihy
 steps:
   - 🧑 S dospělým vystřihni 4 pruhy. Na stole přilep po jednom zespodu 2 cm pod kraj každé knihy. Dva schovej.
-  - Srovnej konce 2 cm od sebe. U pravítka označ, kde začíná pravá kniha.
-  - Drž levou knihu. Pravou posuň doleva nejvýš o 3 cm. Při vyboulení zastav.
+  - Srovnej konce 2 cm od sebe. Nulu pravítka srovnej s levým okrajem pravé knihy. Čísla rostou doleva.
+  - Drž levou knihu. Pravou posuň doleva nejvýš o 3 cm. Při vyboulení zastav. Přečti posun u levého okraje pravé knihy.
   - ✅ Zapiš posun při vyboulení nebo „bez vyboulení“. Zkus mezery 1 cm a 0 cm. Ohnuté pruhy vyměň za náhradní.
 rows: [Mezera, Můj tip (cm), Posun (cm)]
 variants: [2 cm, 1 cm, 0 cm]
@@ -41,5 +41,5 @@ construction:
     ]
   - [
       "Označ start",
-      "Polož pravítko vedle pravé knihy ve směru jízdy. Jeho nulu srovnej s levým okrajem knihy. Start označ páskou na stole. Kniha se musí dát posunout doleva.",
+      "Polož pravítko vedle pravé knihy ve směru jízdy. Srovnej nulu s levým okrajem knihy. Čísla rostou doleva. Označ start páskou na stole.",
     ]

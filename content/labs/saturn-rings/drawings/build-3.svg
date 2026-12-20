@@ -1,17 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <ellipse cx="196" cy="51" rx="149" ry="42" fill="#AB91C4" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="196" cy="51" rx="66" ry="19" fill="#FAFAFA" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="196" cy="148" rx="64" ry="64" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="172.96" cy="117.28" rx="14.08" ry="7.68" fill="#FFFDF0" stroke="none" stroke-width="3"/>
-  <path d="M94 103L94 152" fill="none" stroke="#1C62A4" stroke-width="5"/>
-  <g transform="translate(94 152) rotate(90.0) scale(1)">
-  <path d="M0 0L-13 7V-7Z" fill="#1C62A4" stroke="#1C62A4" stroke-width="2"/>
-  </g>
-  <path d="M298 103L298 152" fill="none" stroke="#1C62A4" stroke-width="5"/>
-  <g transform="translate(298 152) rotate(90.0) scale(1)">
-  <path d="M0 0L-13 7V-7Z" fill="#1C62A4" stroke="#1C62A4" stroke-width="2"/>
-  </g>
-  <path d="M130 53V148M262 53V148" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="6 5"/>
-  <path d="M132 148H260" fill="none" stroke="#06736C" stroke-width="2" stroke-dasharray="5 4"/>
-  <text x="349" y="157" font-family="Noto Sans, sans-serif" font-size="26" text-anchor="middle" font-weight="bold" fill="#153449">6 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+  <path d="M37 178H364" stroke="#925932"/>
+  <circle cx="200" cy="112" r="66" fill="#FAC151" stroke="#153449"/>
+  <ellipse cx="176" cy="82" rx="14" ry="8" fill="#FFFDF0"/>
+  <path d="M75 112H133M267 112H325" stroke="#153449" stroke-width="8"/>
+  <path d="M75 112H133M267 112H325" stroke="#AB91C4" stroke-width="4"/>
+  <path d="M33 140H67Q84 134 99 128Q105 126 102 121Q100 117 94 118L80 121L94 111Q99 107 95 103Q92 99 86 103L63 116L33 119Z" fill="#E8BF90" stroke="#153449"/>
+  <path d="M367 140H333Q316 134 301 128Q295 126 298 121Q300 117 306 118L320 121L306 111Q301 107 305 103Q308 99 314 103L337 116L367 119Z" fill="#E8BF90" stroke="#153449"/>
+  <path d="M75 28V87M68 79L75 87L82 79M325 28V87M318 79L325 87L332 79" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  <path d="M134 192V206M134 199H266M266 192V206" fill="none" stroke="#1C62A4"/>
+  <text x="200" y="215" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" fill="#153449">6 cm</text>
 </svg>

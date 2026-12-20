@@ -27,6 +27,7 @@ Estimated extra cost is CZK 0 with one used sheet and ordinary household tools. 
 
 ## 📝 Changelog
 
+- **v1.2** — Show the sequence of folds before counting the layers.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add a guessing step for one to three folds, reword the steps and add checked-science sources.
 - **v1.0** — Introduce *Doubling with folds* with Czech and English instructions, printable illustrations and a 3D assembly model.

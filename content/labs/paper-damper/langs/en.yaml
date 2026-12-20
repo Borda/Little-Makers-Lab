@@ -1,5 +1,5 @@
 title: Paper shock absorber
-question: 🔮 Predict – At which drop height will the block flatten the concertina most?
+question: 🔮 Predict – Which drop leaves the card lowest once the block stops moving?
 materials:
   - item: 📄 3 strips cut from A4 paper
     detail: each 6 × 16 cm
@@ -10,21 +10,21 @@ tools:
     detail: about 3 cm on a side
   - item: 📏 Ruler
 steps:
-  - 🧑 Fold the strips back and forth every 2 cm. Leave the first and last panels as feet.
-  - Tape the feet 6 cm apart. Put the card on top and measure its height from the table.
-  - Set the block down in the centre of the card. With fresh concertinas, drop it from 3 and 6 cm above the card.
-  - ✅ Leave the block in place. Measure the card height again and record the difference in mm. Stop if the block misses the card.
-rows: [Drop (cm), Guess (mm), Crush (mm)]
+  - 🧑 Fold 3 concertinas in 2 cm steps. Each has 3 peaks and 2 flat feet.
+  - Each time, tape down a fresh concertina with feet 6 cm apart. Set the card on top and measure its height.
+  - Guess the final heights. Set the block down or drop it from 3 or 6 cm between the card and the underside of the block.
+  - ✅ Once the block stops moving, record the card’s height above the table in mm. Remove the block, card and tape. Stop if the block misses.
+rows: [Drop (cm), Guess (mm), Final height (mm)]
 variants: ["0", "3", "6"]
-reason: Folds can flatten on impact. Paper packing inside a parcel can crush in a similar way.
+reason: On impact the block can squash the folds as it comes to a stop. Paper packing inside a parcel can crush in a similar way.
 help: Cut the pieces. Test in the middle of the table and keep fingers clear of the block's path.
 challenges:
   - Point to the folds that flattened.
-  - Compare the compression at 0 and 6 cm.
-  - Try thicker paper at the same height. Does it crush differently?
+  - Compare the card heights after the 0 and 6 cm trials.
+  - Try thicker paper at the same height. Does the final height change?
 how: 🛠️ Fold the concertina
 why: 💡 Look at the folds
-test: 🧪 Measure the compression
+test: 🧪 Measure the final height
 improve: 🚀 Improve the cushion
 gap: Width of one panel
 construction:

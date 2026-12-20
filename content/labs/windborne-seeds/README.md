@@ -39,7 +39,7 @@ Only geometry is verified. Airflow, landing distances, print readability and use
 - **v1.0** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.
 - **v1.0** — Introduce *Windborne seeds* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Drag Equation, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/>. "The drag depends directly on the size of the body." Fetched 2026-12-15.
+[^1]: 5.2 Drag Forces, College Physics 2e, OpenStax, equation 5.13. <https://openstax.org/books/college-physics-2e/pages/5-2-drag-forces>. "the area of the object facing the fluid" Fetched 2026-12-20.
 
 [^2]: Biology 2e, section 32.2 Pollination and Fertilization, OpenStax. <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>. "Wind-dispersed fruit are lightweight and may have wing-like appendages that allow them to be carried by the wind." Fetched 2026-12-15.
 

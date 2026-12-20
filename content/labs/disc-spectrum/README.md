@@ -30,6 +30,6 @@ The model uses a 12 cm disc, 1.5 cm centre opening, 1.2 mm thickness and three l
 
 [^2]: College Physics, Introduction to Wave Optics, Figure 27.1, OpenStax. <https://openstax.org/books/college-physics/pages/27-introduction-to-wave-optics>. "The colors reflected by this compact disc vary with angle and are not caused by pigments." Fetched 2026-12-15.
 
-[^3]: Laser Toys: How to Keep Kids Safe, US Food and Drug Administration. <https://www.fda.gov/consumers/consumer-updates/laser-toys-how-keep-kids-safe>. "will reflect off and still be hazardous to anyone in the room." Fetched 2026-12-15.
+[^3]: Laser products, Health Canada. <https://www.canada.ca/en/health-canada/services/health-risks-safety/radiation/everyday-things-emit-radiation/laser-products.html>. "hazardous when the eye is exposed to a direct or reflected beam" Fetched 2026-12-20.
 
 [^4]: White-Light Transmission “Rainbow” Holograms, Holographic Imaging, MIT OpenCourseWare, ch. 14, p. 1. <https://ocw.mit.edu/courses/mas-450-holographic-imaging-spring-2003/d8da840f0c0acd685106df4617eebf91_ch14rainbowholograms.pdf>. "The new process involved producing a surface-relief or undulating-surface grating" Fetched 2026-12-16.

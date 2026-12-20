@@ -6,7 +6,7 @@ Can you recognise a cloud above a roof after five minutes? This indoor observati
 
 Use a small, isolated cloud with room to move across the clear sheet. Choose a roof peak and a spot on the floor where the child can reach the sheet comfortably. Check that the marker writes on a corner of the plastic. Keep the sheet fixed. Use the same eye from the same spot and line up the roof mark before each tracing. Start the clock at the first trace, then repeat at two and five minutes. Record the position relative to the peak and sketch each outline. Ask which features helped identify the cloud. Mark a cross if it leaves the sheet or becomes hard to identify. Do not silently substitute a different cloud.
 
-Wind carries clouds, and cloud droplets form and evaporate. A moving boundary can reflect either process. Without cloud distance these sketches cannot give a speed in kilometres per hour. [Texas Parks and Wildlife](https://tpwd.texas.gov/publications/nonpwdpubs/young_naturalist/earth_sciences/clouds/index.phtml), [NOAA](https://www.noaa.gov/jetstream/clouds/how-clouds-form).
+Wind carries clouds, and cloud droplets form and evaporate. A moving boundary can reflect either process. Without cloud distance these sketches cannot give a speed in kilometres per hour. [Earth Sciences New Zealand](https://niwa.co.nz/climate-and-weather/clouds), [NOAA](https://www.noaa.gov/jetstream/clouds/how-clouds-form).
 
 ## 🪟 Site and supplies
 

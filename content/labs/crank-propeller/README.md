@@ -28,9 +28,9 @@ Use scrap paper and card, part of a tissue, a bendy straw and tape. Estimated ma
 - **v1.0** — Reuse shared 3D helpers for mesh construction.
 - **v1.0** — Introduce *Hand-cranked propeller* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Propeller Propulsion, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/propeller.html>. "the propeller acts like a rotating wing creating a lift force by moving through the air." Fetched 2026-12-15.
+[^1]: Propeller Analysis, NASA. <https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-analysis/>. "The propeller acts like a rotating wing." Fetched 2026-12-20.
 
-[^2]: Propeller Propulsion, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/propeller.html>. "the gas that is accelerated, or the working fluid, is the surrounding air that passes through the propeller." Fetched 2026-12-15.
+[^2]: Propeller Analysis, NASA. <https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-analysis/>. "the velocity is greater than free stream because the propeller does work on the airflow." Fetched 2026-12-20.
 
 [^3]: Axial Flow Fans, Fantech. <https://www.fantech.com.au/Content.aspx?ContentID=L1&category=axial-flow-fans>. "Air flow direction can be reversed on fans fitted with standard three-phase motors by simply reversing the direction of rotation." Fetched 2026-12-15.
 

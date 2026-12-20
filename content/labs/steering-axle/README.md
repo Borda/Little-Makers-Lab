@@ -36,7 +36,7 @@ The model checks rigid fit. It assumes concentric holes, even caps and centred s
 
 ## 🔬 Checked science
 
-- A wheel rolls forward far more easily than it slides sideways.[^1] The rolling coefficient of 0.01 is a typical value for objects that roll well, and the sliding value of 0.3 is for wood on wood. Cardboard and bottle caps on a floor give other numbers, so treat both as examples of the size of the gap.[^2]
+- A wheel usually rolls forward more easily than it slides sideways.[^1] The rolling coefficient of about 0.01 for a new car tyre and the sliding coefficient of 0.3 measured for wood on wood[^2] illustrate different materials. Neither value measures the friction of bottle caps on this floor.
 - In a turn the outer wheel travels further than the inner wheel, so the two must turn at different speeds.[^3]
 - Equal wheels fixed to a common axle turn together. On a curve their paths have different lengths, so a wheel can slip.[^3] The skewer models the rigid axle. Whether the toy slips visibly depends on the wheel and floor contact.
 - Moving the pole sideways steers a historic pull wagon by pivoting the entire front axle.[^6] The picture models the same linkage with a hand-held handle.
@@ -44,12 +44,13 @@ The model checks rigid fit. It assumes concentric holes, even caps and centred s
 
 ## 📝 Changelog
 
+- **v1.1** — Cite UC San Diego for rolling and sliding friction.
 - Source rigid-axle slip and steering by pivoting the front axle.
 - **v1.1** — Cite Sesame Workshop for the wheel and axle construction.
 - **v1.1** — Add checked-science sources on rolling friction, turning wheels and small-part safety.
 - **v1.0** — Introduce *Steering with the front axle* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Coefficient of Rolling Friction, C. E. Mungan, United States Naval Academy. <https://www.usna.edu/Users/physics/mungan/_files/documents/Scholarship/CoeffRollingFriction.pdf>. "the coefficient for objects that roll well is typically on the order of 0.01 or less" Fetched 2026-12-15.
+[^1]: Funky Mechanics Concepts, Eric L. Michelsen, University of California San Diego, Rolling Friction, p. 32. <https://emichels.physics.ucsd.edu/FunkyMechanicsConcepts.pdf#page=32>. "The coefficient of rolling friction is typically much less than μₖ, the coefficient of kinetic (sliding) friction." Fetched 2026-12-20.
 
 [^2]: Static Friction, HyperPhysics (R. Nave), Georgia State University. <http://hyperphysics.phy-astr.gsu.edu/hbase/frict2.html>. "Typical results for the woods I have used are 0.4 for the static coefficient and 0.3 for the kinetic coefficient." Fetched 2026-12-15.
 

@@ -9,7 +9,7 @@ tools:
     detail: ostrá pro dospělého
 steps:
   - 🧑 Dospělý propíchne obě dna uprostřed. Provlékni konce a přivaž je ke sponkám.
-  - Zapiš tipy. Napni provázek. Dej kelímek k uchu. Parťák řekne heslo do svého.
+  - Zapiš tipy. Napni provázek. Nech ho volně mezi kelímky. Dej kelímek k uchu. Parťák řekne heslo do svého.
   - Zopakuj slovo a zapiš, jestli bylo správné.
   - Udělej krok k parťákovi, až provázek visí, a zkus nové heslo stejně tiše. Couvni, až je zase napnutý, a zkus další. Druhé ucho si zakryj dlaní.
 rows: [Provázek, Můj tip, "Rozumím?"]
@@ -27,7 +27,7 @@ improve: 🚀 Vylepši spojení
 gap: Délka provázku
 craft_link: Plechovky
 craft_title: Telefon z plechovek
-craft_hint: Krok 1 (obr. 1–4). Dospělý zkontroluje a olepí hladké okraje 2 plechovek. Dna propíchne uprostřed hřebíkem na prkénku a zevnitř olepí. Stříhá i zatlouká dospělý. Stůj stranou. Sponky jako u kelímků. Šeptejte totéž stejně tiše. Označ hlasitější telefon.
+craft_hint: Dospělý nastříhá pásku a olepí hladké okraje 2 plechovek. Na prkénku propíchne středy den hřebíkem v kolíčku. Dírky zevnitř olepí. Stůj stranou. Sponky přivaž jako u kelímků. Šeptejte totéž stejně tiše. V každém sloupci označ hlasitější telefon.
 construction:
   - [
       "Připrav obě dna",
@@ -35,7 +35,7 @@ construction:
     ]
   - [
       "Protáhni provázek",
-      "Otoč kelímky dny k sobě. Každý konec provázku protáhni zvenčí dírkou do jednoho kelímku. Vytáhni ho ven širokým otvorem, aby se ti dobře vázal.",
+      "Otoč kelímky dny k sobě. Obrázek ukazuje řez oběma kelímky. Každý konec provázku protáhni zvenčí dírkou do jednoho kelímku. Vytáhni ho ven širokým otvorem, aby se ti dobře vázal.",
     ]
   - [
       "Přivaž sponky",
@@ -43,5 +43,5 @@ construction:
     ]
   - [
       "Usaď sponky",
-      "Jemně táhni za provázek mezi kelímky. Sponky uvnitř přilehnou naplocho ke dnu přes dírku. Provázek drž dál od krku. Povolí sponka? Skonči.",
+      "Chyť oba kelímky za boky a pomalu je odtáhni od sebe. Sponky uvnitř přilehnou naplocho ke dnu přes dírku. Provázek drž dál od krku. Povolí sponka? Skonči.",
     ]

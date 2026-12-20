@@ -1,6 +1,6 @@
 # 🔥 Sheltered campfire
 
-Ages 7–12 with an adult, about 30 minutes. What does a tealight flame do when a hair dryer blows cold air at it from 60, 40 and 20 cm, and what changes inside a ring of stones? The child watches the flame lean or go out in the moving air, then builds the stone ring that surrounds every safe fireplace and repeats the same three distances. The [windbreak with gaps](../windbreak-gap/README.md) compares a solid fence with a slatted one and counts how often a paper strip lifts behind it. Here the shelter protects a real flame, and the lab carries the fire-safety routine: the adult lights and puts out the flame, the fire stands on a non-flammable surface inside a ring and the test stops when wind rises.
+Ages 7–12 with an adult, about 30 minutes. What does a tealight flame do when a hair dryer blows cold air at it from 60, 40 and 20 cm, and what changes inside a ring of stones? The child watches the flame lean or go out in the moving air, then watches the adult add a stone ring and repeats the same three distances only if the unlit wick is still visible. The [windbreak with gaps](../windbreak-gap/README.md) compares a solid fence with a slatted one and counts how often a paper strip lifts behind it. Here the shelter protects a real flame, and the lab carries the fire-safety routine: the adult lights and puts out the flame, the fire stands on a non-flammable surface inside a ring and the test stops when wind rises.
 
 ## 🧪 Family trial
 
@@ -10,9 +10,9 @@ Choose concrete or stone paving on a terrace or in a yard on a dry day with no w
 2. Lay the switched-off dryer on its side with the nozzle on the 60 cm line, pointing at the wick. The adult plugs it in, using an outdoor-rated extension lead outdoors, and runs the lead over dry ground away from any water.
 3. The adult ties back long hair, lights the tealight and puts the matches away from the dryer. If the flame flickers before the dryer is on, there is a draught: find a calmer spot or stop.
 4. The adult switches the dryer on at its cold setting and lowest speed. The child counts to ten and records whether the flame stands, flickers or goes out. The adult switches the dryer off, moves it to 40 cm, relights the tealight if needed and repeats; then the same at 20 cm.
-5. The adult puts the flame out with the lid. After a minute the child places the eight stones close together round the dish, about 3 cm from it. The adult relights the tealight and the three distances are repeated in the same order.
+5. The adult puts the flame out with the lid. The adult waits at least a minute and lets the dish cool before placing eight stones close together around it, about 3 cm away. From the same spot off to one side the child checks that the unlit wick is visible without leaning over the ring. If it is hidden, stop. Otherwise the adult relights the tealight and repeats the three distances in the same order.
 
-Keep the same tealight, dish, dryer setting, ten-second count and order of distances. Only the stones change. Repeat each row once more before drawing conclusions, because the flame can behave differently from one run to the next. For the hardest challenge, put out the flame first, then take out the stone facing the dryer; the model leaves a 7.6 cm opening, wider than the 5 cm nozzle.
+Keep the same tealight, dish, dryer setting, ten-second count and order of distances. Only the stones change. Repeat each row once more before drawing conclusions, because the flame can behave differently from one run to the next. For the hardest challenge, predict what a gap would change. Leave the stones in place.
 
 **Flame-free option.** Instead of the tealight, push a pencil into a lump of modelling clay in the dish and tape a 1 × 3 cm napkin strip to its top. The strip swings in moving air and hangs still in sheltered air, so the child can run the same test without a flame.
 
@@ -44,6 +44,7 @@ The flame height of 2.5 cm and its width are estimates for the illustration and 
 
 ## 📝 Changelog
 
+- **v1.1** — Give the adult the cooled stone setup and check the child's view of the unlit wick before repeating.
 - **v1.0** — Introduce *Sheltered campfire* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: The Chemical History of a Candle, Michael Faraday (1860), Internet History Sourcebooks, Fordham University. <http://www.fordham.edu/halsall/mod/1860Faraday-candle.asp>. "that is the vaporous condition of the fuel" Fetched 2026-12-15.

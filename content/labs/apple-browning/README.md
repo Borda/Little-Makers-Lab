@@ -18,7 +18,7 @@ The [model](scripts/apple_browning.py) shows the instant before spreading the ju
 ## 💡 Sources
 
 - The Institute of Food Science and Technology explains [how oxygen and acidity affect browning](https://www.ifst.org/lovefoodlovescience/resources/fruit-and-vegetables-enzymic-browning). Its experiment compares untreated fruit with pieces placed in water, sugar solution or lemon juice. This card uses a single divided slice and an adult-only cut. Three drops and the observation schedule are design choices. Comparing lemon juice with a dry surface cannot isolate the effect of acidity alone.
-- The FDA covers [washing hands and rinsing fruit](https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables) and [clean kitchen equipment](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
+- The CDC's [food safety guidance](https://www.cdc.gov/food-safety/prevention/) covers washing hands, rinsing fruit and cleaning kitchen equipment.
 
 ## 🔬 Checked science
 
@@ -40,6 +40,6 @@ The [model](scripts/apple_browning.py) shows the instant before spreading the ju
 
 [^3]: Fruit and vegetables: enzymic browning, Institute of Food Science and Technology. <https://www.ifst.org/lovefoodlovescience/resources/fruit-and-vegetables-enzymic-browning>. "Water and sugar, in jam for example, stops oxygen in the air getting to the enzymes and prevents the browning." Fetched 2026-12-15.
 
-[^4]: 7 Tips for Cleaning Fruits, Vegetables, U.S. Food and Drug Administration. <https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables>. "Wash your hands for 20 seconds with warm water and soap before and after preparing fresh produce" Fetched 2026-12-15.
+[^4]: Preventing Food Poisoning, Centers for Disease Control and Prevention. <https://www.cdc.gov/food-safety/prevention/>. "Wash for at least 20 seconds with soap and warm or cold water." Fetched 2026-12-20.
 
-[^5]: 7 Tips for Cleaning Fruits, Vegetables, U.S. Food and Drug Administration. <https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables>. "Gently rub produce while holding under plain running water" Fetched 2026-12-15.
+[^5]: Developing Confidence in the Kitchen, Figure 1.4, University of Maryland Extension. <https://extension.umd.edu/resource/developing-confidence-kitchen-how-adults-and-older-siblings-can-assist-youth-2-years-and-washing>. "rub with your hands under running tap water." Fetched 2026-12-20.

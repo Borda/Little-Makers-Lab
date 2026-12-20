@@ -19,7 +19,7 @@ Reuse a small open box, an empty spool and a blunt pencil. Allow an estimated CZ
 
 ## 💡 Background
 
-The fixed end in B stops one end from paying out. As the spool rises, each vertical leg shortens by the amount that the box rises. The moving hand takes up both lengths. The result concerns distance and assumes a taut line. The family activity does not measure effort. [Northwest Territories basic machines module](https://www.ece.gov.nt.ca/sites/ece/files/resources/asm_-_science_module_1.pdf) · [RMIT pulley constraints](https://learninglab.rmit.edu.au/physics/advanced-dynamics-statics/blocks-pulleys/)
+The fixed end in B stops one end from paying out. As the spool rises, each vertical leg shortens by the amount that the box rises. The moving hand takes up both lengths. The result concerns distance and assumes a taut line. The family activity does not measure effort. [University of Wisconsin–Madison pulley demonstration](https://www.physics.wisc.edu/ingersollmuseum/exhibits/mechanics/pulleys/) · [RMIT pulley constraints](https://learninglab.rmit.edu.au/physics/advanced-dynamics-statics/blocks-pulleys/)
 
 ## 🔬 Checked science
 

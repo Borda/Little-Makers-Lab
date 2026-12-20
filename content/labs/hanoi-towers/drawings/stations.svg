@@ -1,16 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 126">
-  <rect x="7" y="12" width="466" height="109" rx="9" fill="#fff3d4" stroke="#ad946b" stroke-width="3"/>
-  <g stroke="#526778" stroke-width="3">
-    <circle cx="87" cy="55" r="36" fill="#308677"/>
-    <circle cx="87" cy="55" r="27" fill="#e57960"/>
-    <circle cx="87" cy="55" r="18" fill="#f4b745"/>
-    <circle cx="253" cy="55" r="36" fill="#f3e5c4"/>
-    <circle cx="406" cy="55" r="36" fill="#f3e5c4"/>
-  </g>
-  <path d="M141 50h58v-10l20 15-20 15V60h-58Z" fill="#305b7d"/>
-  <g fill="#253b52">
-    <text x="87" y="115" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">A</text>
-    <text x="253" y="115" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">B</text>
-    <text x="406" y="115" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">C</text>
-  </g>
+  <title>Place a smaller disc on a larger disc</title>
+  <rect x="7" y="12" width="226" height="109" rx="9" fill="#FFF3D4" stroke="#ad946b" stroke-width="3"/>
+  <rect x="247" y="12" width="226" height="109" rx="9" fill="#FFF3D4" stroke="#ad946b" stroke-width="3"/>
+  <path d="M37 78v15q50 29 100 0V78Z" fill="#066E69" stroke="#153449" stroke-width="3"/>
+  <ellipse cx="87" cy="78" rx="50" ry="15" fill="#066E69" stroke="#153449" stroke-width="3"/>
+  <path d="M62 57v10q25 18 50 0V57Z" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  <ellipse cx="87" cy="57" rx="25" ry="10" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  <path d="M171 67l12 12 23-25" fill="none" stroke="#286795" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M302 85v10q25 18 50 0V85Z" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  <ellipse cx="327" cy="85" rx="25" ry="10" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+  <path d="M277 62v15q50 29 100 0V62Z" fill="#066E69" stroke="#153449" stroke-width="3"/>
+  <ellipse cx="327" cy="62" rx="50" ry="15" fill="#066E69" stroke="#153449" stroke-width="3"/>
+  <path d="M413 54l28 28m0-28-28 28" stroke="#BC3B25" stroke-width="7" stroke-linecap="round"/>
 </svg>

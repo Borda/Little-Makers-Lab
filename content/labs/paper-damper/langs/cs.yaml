@@ -1,5 +1,5 @@
 title: Papírový tlumič nárazů
-question: 🔮 Odhadni – Z jaké výšky kostka nejvíc stlačí harmoniku?
+question: 🔮 Odhadni – Po kterém pádu zůstane karton nejníž, až se kostka zastaví?
 materials:
   - item: 📄 3 proužky z listu A4
     detail: po 6 × 16 cm
@@ -10,21 +10,21 @@ tools:
     detail: hrana asi 3 cm
   - item: 📏 Pravítko
 steps:
-  - 🧑 Slož proužky střídavě po 2 cm. První a poslední díl nech jako patky.
-  - Přilep patky 6 cm od sebe. Nahoru dej karton a změř výšku od stolu.
-  - Polož kostku doprostřed kartonu. Na nové harmoniky ji pusť z 3 a 6 cm nad kartonem.
-  - ✅ Nech kostku ležet. Změř výšku kartonu znovu a zapiš rozdíl v mm. Při pádu mimo karton zastav.
-rows: [Pád (cm), Tip (mm), Stlačení (mm)]
+  - 🧑 Slož 3 harmoniky po 2 cm. Každá má 3 vrcholky a 2 ploché patky.
+  - Pokaždé přilep patky nové harmoniky 6 cm od sebe. Usaď karton. Změř jeho výšku od stolu.
+  - Tipni konečné výšky. Kostku polož na karton nebo ji pusť z 3 či 6 cm od kartonu ke spodku kostky.
+  - ✅ Až se kostka zastaví, zapiš výšku kartonu od stolu v mm. Sundej kostku, karton i pásku. Při pádu mimo zastav.
+rows: [Pád (cm), Tip (mm), Konečná výška (mm)]
 variants: ["0", "3", "6"]
-reason: Záhyby se při nárazu mohou zploštit. Podobně se může zmáčknout papírová výplň v balíku.
+reason: Při nárazu může kostka zmáčknout záhyby, než se zastaví. Podobně se může zmáčknout papírová výplň v balíku.
 help: Nastříhejte díly. Zkoušejte uprostřed stolu a držte prsty mimo dráhu kostky.
 challenges:
   - Ukaž, které záhyby se zploštily.
-  - Porovnej stlačení při pádu z 0 a 6 cm.
-  - Zkus silnější papír ze stejné výšky. Změní se stlačení?
+  - Porovnej výšku kartonu po pokusech z 0 a 6 cm.
+  - Zkus silnější papír ze stejné výšky. Změní se konečná výška?
 how: 🛠️ Slož harmoniku
 why: 💡 Prohlédni si záhyby
-test: 🧪 Změř stlačení
+test: 🧪 Změř konečnou výšku
 improve: 🚀 Vylepši tlumič
 gap: Šířka jednoho dílu
 construction:

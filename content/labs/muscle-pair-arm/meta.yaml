@@ -1,0 +1,12 @@
+model: muscle-pair-arm
+views:
+  preview: { position: [0, -34, 17], target: [0, 0, 0], scale: 28, size: [1440, 880] }
+  lab: { position: [0, -34, 17], target: [0, 0, 0], scale: 40, size: [1440, 418] }
+minutes: 35
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A · B
+comparison: drawings/trials.svg

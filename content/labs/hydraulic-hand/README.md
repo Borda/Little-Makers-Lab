@@ -28,6 +28,6 @@ The model checks a 24.00 cm hose with 0.60 cm of overlap at each tip. With the 2
 
 [^2]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "It consists of an incompressible fluid in a U-tube fitted with a movable piston on each side." Fetched 2026-12-15.
 
-[^3]: Optimal motion generation for hydraulic robots (PhD thesis proposal), Murali Krishna, Carnegie Mellon University Robotics Institute. <https://www.ri.cmu.edu/pub_files/pub2/krishna_murali_1998_1/krishna_murali_1998_1.pdf>. "β is the bulk modulus of the oil". Fetched 2026-12-15.
+[^3]: Constructing Hydraulic Robot Models Using Memory-Based Learning, Murali Krishna and John Bares, Journal of Aerospace Engineering, authors’ copy, p. 7. <https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12033689/file.pdf#page=7>. "bulk modulus of the oil". Fetched 2026-12-20.
 
-[^4]: Optimal motion generation for hydraulic robots (PhD thesis proposal), Murali Krishna, Carnegie Mellon University Robotics Institute. <https://www.ri.cmu.edu/pub_files/pub2/krishna_murali_1998_1/krishna_murali_1998_1.pdf>. "The hydraulic pumps take low-pressure hydraulic oil and output it at high pressure which is then used to drive the hydraulic actuators." Fetched 2026-12-15.
+[^4]: Constructing Hydraulic Robot Models Using Memory-Based Learning, Murali Krishna and John Bares, Journal of Aerospace Engineering, authors’ copy, p. 4. <https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12033689/file.pdf#page=4>. "drive the hydraulic cylinders". Fetched 2026-12-20.

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="96" viewBox="0 0 360 96">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="172" viewBox="0 0 360 172">
   <rect x="7" y="4" width="110" height="88" rx="8" fill="#ecf1f7"/>
   <rect x="125" y="4" width="110" height="88" rx="8" fill="#f3ebdd"/>
   <rect x="243" y="4" width="110" height="88" rx="8" fill="#e8f2ed"/>
@@ -14,4 +14,23 @@
   <text x="62" y="86" text-anchor="middle" fill="#263844" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">A</text>
   <text x="180" y="86" text-anchor="middle" fill="#263844" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">B</text>
   <text x="298" y="86" text-anchor="middle" fill="#263844" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">C</text>
+  <circle cx="83" cy="39" r="3.5" fill="#ad4529"/>
+  <circle cx="142" cy="51" r="3.5" fill="#ad4529"/>
+  <circle cx="260" cy="22" r="3.5" fill="#ad4529"/>
+  <rect x="7" y="98" width="110" height="70" rx="8" fill="#f3f5f6"/>
+  <rect x="125" y="98" width="110" height="70" rx="8" fill="#f3f5f6"/>
+  <rect x="243" y="98" width="110" height="70" rx="8" fill="#f3f5f6"/>
+  <g fill="none" stroke="#30455b" stroke-width="2.5" stroke-linecap="round">
+    <path d="M92 124H53q-24 0-24 9t24 9h39m0-24H53q-31 0-31 15t31 15h39m0-36H53q-38 0-38 21t38 21h39"/>
+    <ellipse cx="176" cy="128" rx="16" ry="7" transform="rotate(-18 176 128)"/>
+    <ellipse cx="176" cy="128" rx="26" ry="12" transform="rotate(-18 176 128)"/>
+    <ellipse cx="176" cy="128" rx="37" ry="17" transform="rotate(-18 176 128)"/>
+    <path d="M258 125q27 3 39-12 8-8 15 0 12 16 28 14m-82 5q27 3 39-12 8-8 15 0 12 16 28 14m-82 5q27 3 39-12 8-8 15 0 12 16 28 14"/>
+  </g>
+  <circle cx="92" cy="118" r="3.5" fill="#ad4529"/>
+  <circle cx="176" cy="115.43" r="3.5" fill="#ad4529"/>
+  <circle cx="258" cy="132" r="3.5" fill="#ad4529"/>
+  <text x="104" y="160" text-anchor="middle" fill="#263844" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">D</text>
+  <text x="221" y="160" text-anchor="middle" fill="#263844" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">E</text>
+  <text x="340" y="160" text-anchor="middle" fill="#263844" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">F</text>
 </svg>

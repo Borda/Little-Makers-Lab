@@ -1,0 +1,47 @@
+title: Sklenice s kartičkou
+question: 🔮 Odhadni – Jak dlouho vydrží kartička na otočeném kelímku?
+materials:
+  - item: 💧 Voda po okraj kelímku
+  - item: 📄 Hladká pevná kartička
+    detail: 10 × 10 cm, z rovného plastového víka
+tools:
+  - item: 🥛 Čirý pevný kelímek
+    detail: plast, hladký okraj do 8 cm
+  - item: 📏 Pravítko, utěrka a dřez
+  - item: 🧑 Vrtačka, vrták 3 mm, svěrka, brýle
+    detail: jen pro dospělého
+steps:
+  - 🧑 Dospělý připraví a zakryje dírku ve dně. Naplň kelímek po okraj.
+  - Přikryj hrdlo kartičkou. 🧑 Dospělý ji přidrží při otočení nad dřezem.
+  - Po 2 s dospělý pustí kartičku. Dírku dál drží zavřenou. Počítej do 5 s.
+  - Naplň kelímek znovu stejně. Při puštění dospělý odkryje i dírku. Zapisuj časy (5+, když kartička drží).
+rows: [Dírka, Můj tip, Vydržela (s)]
+variants: [Zakrytá, Otevřená, Znovu zakrytá]
+reason: Vzduch zvenčí tlačí kartičku nahoru. Dírkou vnikne dovnitř a voda kartičku shodí. Rozdíl tlaku drží i přísavku.
+help: Použijte plast. Dírku vrtejte v brýlích a se svěrkou mimo dosah dítěte. Kelímek držte nad dřezem. Při úniku před puštěním zastavte.
+challenges:
+  - Ukaž, odkud může do kelímku vzduch.
+  - Zopakuj pokus se zakrytou dírkou a srovnej časy.
+  - S dospělým zkus poloviční náplň. Změní se čas?
+how: 🛠️ Připrav kelímek s kartičkou
+why: 💡 Pochop tlak vzduchu
+test: 🧪 Porovnej časy
+improve: 🚀 Vylepši zkoušku
+gap: Dírka ve dně
+construction:
+  - [
+      Připrav dírku,
+      "🧑 Dospělý vyvrtá doprostřed dna dírku 3 mm a začistí okraj. Nad dřezem nalij trochu vody. Protéká dírkou?",
+    ]
+  - [
+      Naplň kelímek,
+      "🧑 Dospělý zakryje dírku ukazovákem a drží kelímek ostatními prsty. Nalij vodu až po okraj. Polož kartičku naplocho přes celý okraj.",
+    ]
+  - [
+      Otoč kelímek,
+      "🧑 Dospělý druhou rukou přitiskne kartičku. Nad dřezem kelímek otočí. Počkej dvě vteřiny a řekni teď. Pokud voda už teče, začněte znovu.",
+    ]
+  - [
+      Pusť kartičku,
+      "🧑 Dospělý sundá ruku z kartičky. Co vidíš do pěti vteřin? Při druhém pokusu dospělý ve stejný okamžik zvedne i prst z dírky. Nakonec kelímek ve dřezu vylijte.",
+    ]

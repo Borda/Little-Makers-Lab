@@ -74,11 +74,12 @@ Science Buddies’ *Build a Rubber Band-Powered Car* inspired the split straw an
 - Winding a rubber band stores energy in it, and letting go turns that energy into motion.[^1]
 - The more turns you wind, the more energy is stored, so the car should go further (the card says this for two turns against one).[^2] A real rubber band is not a perfect spring, so the energy does not grow in exact proportion to the turns.
 - The wheels push the floor back and the floor pushes the car forward, an equal and opposite pair of forces.[^3] The simplified model leaves out that the push comes from friction at the wheel edge and fails when the wheels slip.
-- A rubber band can drive a model aeroplane's propeller as it unwinds. The course model uses the band to turn a wire hooked to the propeller.[^5]
+- A rubber band can drive a model aeroplane's propeller as it unwinds.[^5]
 - Small parts are a choking risk for children under 3, so the card keeps them away from toddlers.[^4]
 
 ## 📝 Changelog
 
+- **v3.1** — Show how to reuse the single wheel pattern for all eight discs.
 - **v3.0** — Build the car body from a plastic bottle on two upturned bottle caps, with three new step drawings, and update the materials, adult help, tips and checkpoints.
 - Source the rubber-band propeller comparison.
 - **v2.0** — Cite Carnegie Mellon and Sesame Workshop on elastic energy and car construction.
@@ -86,12 +87,12 @@ Science Buddies’ *Build a Rubber Band-Powered Car* inspired the split straw an
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rubber band car* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Rubber Band Dragster, Carnegie Mellon University student design. <https://www.cs.cmu.edu/~rapidproto/students.06/aseibert/project1/concept2_aseibert.html>. "it will spin the rear axle and move the car." Fetched 2026-12-15.
+[^1]: Rubber Band Car, spectrUM, University of Montana, p. 2. <https://www.umt.edu/spectrum/education/resources/resources-images/monte-booklets---rubber-band-car-enbridge-logo.pdf>. "This stores potential energy. When they twist back to return to their original, circular shape the energy is released as kinetic energy." Fetched 2026-12-20.
 
-[^2]: Propeller-driven Vehicles, Southern Methodist University. <https://s2.smu.edu/propulsion/Pages/proplab.htm>. "The more times you wind the propeller, the more energy you store and therefore, the further the car should go." Fetched 2026-12-15.
+[^2]: The Car with a Lot of Potential, Polytechnic Institute of New York University via TeachEngineering, Procedure, step 3. <https://www.teachengineering.org/activities/view/nyu_carpotential_activity1>. "with a rubber band tightly twisted (elastic potential energy), the LEGO car can go farther" Fetched 2026-12-20.
 
-[^3]: Newton's Laws of Motion, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "Whenever one object exerts a force on a second object, the second object exerts an equal and opposite force on the first." Fetched 2026-12-15.
+[^3]: 4.4 Newton’s Third Law of Motion: Symmetry in Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces>. "the first also experiences a force (equal in magnitude and opposite in direction)." Fetched 2026-12-20.
 
-[^5]: Airplane with Launcher, Ruixin Li, course 15-294 project gallery, Carnegie Mellon University. <https://www.cs.cmu.edu/afs/cs/academic/class/15294-s15/gallery3/ruixinl/>. "when the rubber band causes the wire to rotate, the hook causes the propeller blade to spin." Fetched 2026-12-16.
+[^5]: Grade 8 Intermediate-Level Science Test, Spring 2009, New York State Education Department, p. 21. <https://www.nysedregents.org/grade8/science/Archive/609/2009exam.pdf>. "the rubber band unwinds and the propeller turns at a high speed, enabling the airplane to fly." Fetched 2026-12-20.
 
 [^4]: Toy safety tips, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html>. "Don't give toys with small parts or accessories to children under 3 years old." (WebFetch only) Fetched 2026-12-15.

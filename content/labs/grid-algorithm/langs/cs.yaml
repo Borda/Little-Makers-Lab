@@ -12,14 +12,14 @@ tools:
   - item: 🧱 1 kostka
     detail: se stranou 4 cm
 steps:
-  - 🧑 U stolu narýsuj síť 3 × 3 políčka. Vpravo nahoře označ poklad křížkem.
+  - Narýsuj síť 3 × 3 políčka po 5 × 5 cm. Vpravo nahoře označ poklad křížkem.
   - Na dvě kartičky nakresli šipku doprava, na dvě nahoru. Slož řadu 1 podle obrázku.
-  - Zapiš tip. Kamarád začne s kostkou vlevo dole. Čte šipky zleva. Podle každé posune kostku o jedno políčko.
-  - ✅ Zapiš počet změn směru. Vrať kostku na start. Zkus i řady 2 a 3.
-rows: [Řada, Můj tip, Zatáčky]
+  - Zapiš tip. Začni s kostkou vlevo dole. Čti šipky zleva. Podle každé posuň kostku o políčko.
+  - ✅ Zapiš cíl a počet zatáček. První krok je bez zatáčky. Vrať kostku na start. Zkus řady 2 a 3.
+rows: [Řada, Můj tip, Konec a zatáčky]
 variants: ["1", "2", "3"]
-reason: Řada šipek je tvůj algoritmus. Dvě různé šipky za sebou značí zatáčku.
-help: Sedněte si vedle sebe. Pokud se kartičky posunou, zastavte hru a obnovte řadu podle obrázku.
+reason: Sousední různé šipky změní směr. Pořadí šipek tak určí zatáčky. Podlahový robot také čte postup krok za krokem.
+help: S kamarádem seďte vedle sebe. Jeden posouvá kostku, druhý počítá zatáčky.
 challenges:
   - Ukaž prstem první zatáčku.
   - O kolik zatáček se liší první a třetí cesta?

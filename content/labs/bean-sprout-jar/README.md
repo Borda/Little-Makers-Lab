@@ -48,11 +48,12 @@ The checks establish static fit. Water uptake, the rise at each time, the effect
 
 ## 📝 Changelog
 
+- **v1.1** — Update the sources for raw bean safety and swelling during soaking.
 - **v1.1** — Add a bean symbol and cite water uptake and swelling.
 - **v1.0** — Introduce *Sprouting bean jar* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^3]: How to Store and Cook Dried Beans, Step 3, University of Maine Cooperative Extension. <https://extension.umaine.edu/food-health/2021/09/02/how-to-store-and-cook-dried-beans/>. "dry beans will absorb water while they soak, so make sure to use a large pot with extra room to allow them to expand." Fetched 2026-12-16.
+[^3]: How to Cook Dry Beans from Scratch, University of Nebraska–Lincoln. <https://food.unl.edu/article/how-cook-dry-beans-scratch/>. "While beans are soaking, they are also doubling to tripling in their size." Fetched 2026-12-20.
 
 [^1]: Biology 2e, section 32.2 Pollination and Fertilization, OpenStax. <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>. "As it grows downward to form the tap root, lateral roots branch off to all sides" Fetched 2026-12-15.
 
-[^2]: Bad Bug Book: Handbook of Foodborne Pathogenic Microorganisms and Natural Toxins, Second Edition, U.S. Food and Drug Administration. <https://www.fda.gov/media/83271/download>. "As few as four or five raw beans can trigger symptoms." Fetched 2026-12-15.
+[^2]: Natural toxins in food, Lectins, World Health Organization. <https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food>. "As few as 4 or 5 raw beans can cause severe stomachache, vomiting and diarrhoea." Fetched 2026-12-20.

@@ -4,7 +4,7 @@ A child resting a ball on a cardboard tube can let go to sketch each view. [NASA
 
 ## 🧪 Family trial
 
-Use a dim room and a clear, stable table. An adult positions a shaded, warm white desk lamp to the left, directing the light across the table and away from faces. Keep the cord clear and switch off if anyone experiences glare. [ANSES guidance on LED lighting](https://www.anses.fr/fr/system/files/ANSES-Ft-LEDsRecos.pdf) informs the choice of a low-intensity warm light and precautions against direct glare.
+Use a dim room and a clear, stable table. An adult positions a shaded, warm white desk lamp to the left, directing the light across the table and away from faces. Keep the cord clear and switch off if anyone experiences glare. The low-intensity warm light is a design choice. For an LED lamp, follow the Swiss Federal Office of Public Health’s advice to keep the LED chip out of direct view.[^4]
 
 Sketch the predictions first. Keep the same ball, stand, seat, eye height, lamp setting and room light. Move the stand in an arc within reach. Look diagonally left, straight ahead and diagonally right in turn. Draw the lit shape from each position, then compare it with the prediction. Try the intermediate view between the first two positions. If the dark side looks bright too, check for stray light or a translucent ball before repeating the whole sequence.
 
@@ -26,8 +26,11 @@ The nearby lamp gives diverging rays, so the middle view need not show exactly h
 
 ## 📝 Changelog
 
+- **v1.1** — Update the LED lighting reference to Swiss public health guidance.
 - **v1.1** — Add checked-science sources on lit halves and LED lamp distance.
 - **v1.0** — Introduce *Phases of the Moon* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^4]: LED lamps and LED lighting systems, Swiss Federal Office of Public Health, Fact sheet - LED lamps, p. 2. <https://www.bag.admin.ch/en/light-lighting-and-screens>. "If possible, arrange light fixtures, table lamps, reading lamps and bedside lamps with a visible LED chip, such that the chip is not seen directly." Fetched 2026-12-20.
 
 [^1]: Moon Phases, NASA Science. <https://science.nasa.gov/moon/moon-phases/>. "The Sun always illuminates half of the Moon while the other half remains dark…" Fetched 2026-12-15.
 

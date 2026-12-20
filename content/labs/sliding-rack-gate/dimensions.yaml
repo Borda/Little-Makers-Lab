@@ -1,0 +1,24 @@
+# Centimetres except tooth counts and pressure angle.
+pitch: 1.3
+wheels: [12, 16]
+pressure_degrees: 25
+pitch_tooth_width: 0.52
+rack_teeth: 20
+rack_tip: 0.43
+rack_root: -0.58
+wheel_tip: 0.32
+wheel_root: -0.55
+rack_back: -3.60
+spine_width: 2
+guide_slack: 0.04
+rail_width: 0.8
+start_tooth_gap: 19
+board: 0.2
+base_thickness: 0.6
+base_size: [50, 12]
+base_centre_y: 1
+platform_front: 0.7
+shaft_radius: 0.15
+bore_radius: 0.16
+shaft_length: 1.4
+profile_tolerance: 0.025

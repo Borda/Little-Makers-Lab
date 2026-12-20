@@ -29,7 +29,7 @@ The read-off is an angle, so any print scale or a copy traced against a window w
 
 ## 🔬 Checked science
 
-- Wind is one of the two major controls on where ash from an eruption goes.[^1]
+- Wind direction and speed affect where ash from an eruption falls.[^1]
 - Light, small ash fragments are blown farther by the wind than heavy ones.[^2]
 - After the 1980 Mount St. Helens eruption the heaviest ash fell in a swath downwind of the volcano.[^3] The same page reports a second thick area about 195 miles away, so one straight trail is a simplified model.
 - Smoke drift shows which way the wind blows, as the card says of chimney smoke.[^4]
@@ -56,7 +56,7 @@ The checks establish that the map reads off correctly. Whether a seven-year-old 
 
 - **v1.0** — Introduce *Volcanic ash trail* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Impacts and Mitigation: Wind Dispersal, USGS Volcano Hazards Program. <https://volcanoes.usgs.gov/volcanic_ash/wind_dispersal.html>. "Wind and eruption style are the two major controls on the dispersal of ash from an erupting volcano." Fetched 2026-12-15.
+[^1]: Preliminary Volcano-Hazard Assessment for Augustine Volcano, Alaska, U.S. Geological Survey, section "Volcanic Ash Fallout and Volcanic Bombs". <https://pubs.usgs.gov/of/1998/0106/report.pdf#page=20>. "wind direction and speed will control the movement of the ash plume" Fetched 2026-12-20.
 
 [^2]: Impacts and Mitigation: Ash Particle Size, USGS Volcano Hazards Program. <https://volcanoes.usgs.gov/volcanic_ash/ash_particle_size.html>. "progressively lighter, smaller fragments are blown farther from the volcano by wind". Fetched 2026-12-15.
 
@@ -64,4 +64,4 @@ The checks establish that the map reads off correctly. Whether a seven-year-old 
 
 [^4]: Beaufort Wind Scale, National Weather Service Miami. <https://www.weather.gov/mfl/beaufort>. "Direction of wind shown by smoke drift, but not by wind vanes." Fetched 2026-12-15.
 
-[^5]: Impacts and Mitigation: Wind Dispersal, USGS Volcano Hazards Program. <https://volcanoes.usgs.gov/volcanic_ash/wind_dispersal.html>. "Both direction and speed typically varies with increasing altitude above the ground and distance from an erupting volcano." Fetched 2026-12-15.
+[^5]: Aviation Weather Handbook (FAA-H-8083-28A), Federal Aviation Administration, section 27.3.2.9.4. <https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28A_FAA_Web.pdf#page=430>. "a rapid change in horizontal wind speed and/or direction, with distance and/or a change in vertical wind speed and/or direction with height." Fetched 2026-12-20.

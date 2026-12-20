@@ -1,6 +1,6 @@
 # 🧭 Drawing compass made from string
 
-Make three concentric circles with one length of string, one centre and two pencils. Change the working length at the drawing pencil and measure each diameter through the marked centre. Predict the result before drawing, then compare the 4 and 8 cm settings. With a fixed centre the point travels at a constant radius, and a diameter contains two radii. [Euclid's Elements, Book I, definitions 15–18](https://math.clarku.edu/~djoyce/java/elements/bookI/defI15.html)
+Make three concentric circles with one length of string, one centre and two pencils. Change the working length at the drawing pencil and measure each diameter through the marked centre. Predict the result before drawing, then compare the 4 and 8 cm settings. With a fixed centre the point travels at a constant radius, and a diameter contains two radii. [Circles, Fullerton College](https://math.libretexts.org/Courses/Fullerton_College/Math_100%3A_Liberal_Arts_Math_%28Claassen_and_Ikeda%29/02%3A_Geometry/2.07%3A_Circles)
 
 ## 🧪 Family trial
 
@@ -22,18 +22,19 @@ The model represents ideal traces and a stationary pivot. The family trial still
 
 ## 🔬 Checked science
 
-- A circle is the set of points that lie at the same distance from one point, its centre, so a taut string with a fixed end draws one.[^1] Euclid describes a flat circle. In our model the string meets the pencil above the tip, so the drawn radius is slightly longer than the marked string length (table above).
+- A circle is the set of points that lie at the same distance from one point, its centre, so a taut string with a fixed end draws one.[^1] The definition describes a flat circle. In our model the string meets the pencil above the tip, so the drawn radius is slightly longer than the marked string length (table above).
 - A diameter is twice a radius.[^2]
 - Cords can strangle young children, so the cord is kept short and put away from toddlers.[^3] The source stresses children under three.
 
 ## 📝 Changelog
 
+- **v1.2** — Source the fixed radius and diameter relationship from Fullerton College.
 - **v1.2** — Rename to String drawing compass, add checked-science sources, and shorten the reason text.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Drawing compass made from string* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Euclid's Elements, Book I, Definitions 15–18, Clark University (D. Joyce). <https://math.clarku.edu/~djoyce/java/elements/bookI/defI15.html>. "all the straight lines falling upon it from one point among those lying within the figure equal one another." Fetched 2026-12-15.
+[^1]: §2.7 Circles, Fullerton College, Mathematics LibreTexts. <https://math.libretexts.org/Courses/Fullerton_College/Math_100%3A_Liberal_Arts_Math_%28Claassen_and_Ikeda%29/02%3A_Geometry/2.07%3A_Circles>. "the same distance away from a fixed, middle point." Fetched 2026-12-20.
 
-[^2]: Euclid's Elements, Book I, Definitions 15–18, Clark University (D. Joyce). <https://math.clarku.edu/~djoyce/java/elements/bookI/defI15.html>. "Of course, a diameter is twice a radius" Fetched 2026-12-15.
+[^2]: §2.7 Circles, Fullerton College, Mathematics LibreTexts. <https://math.libretexts.org/Courses/Fullerton_College/Math_100%3A_Liberal_Arts_Math_%28Claassen_and_Ikeda%29/02%3A_Geometry/2.07%3A_Circles>. "The diameter of any circle is two times the length of that circle’s radius." Fetched 2026-12-20.
 
 [^3]: Strings and Straps on Toys Can Strangle Young Children, US Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5100.pdf>. "CPSC also knows of strangulation deaths that resulted from necklaces, cords, or ribbons being wrapped around a child's neck." Fetched 2026-12-15.

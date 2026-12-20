@@ -18,6 +18,7 @@ The assembled meshes give a 6 × 6 cm door, two 4 × 3 cm windows, 2 cm fringes 
 
 ## 📝 Changelog
 
+- **v1.3** — Show the roof off while fitting the window covers from inside.
 - **v1.2** — Add checked-science sources on ventilation and reword the cover-moving trial sequence.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Ventilating a model house* with Czech and English instructions, printable illustrations and a 3D assembly model.

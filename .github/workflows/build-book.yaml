@@ -248,6 +248,8 @@ jobs:
           merge-multiple: false
       - name: Build the site from the verified PDFs
         env:
+          REPO_STARS: ${{ github.event.repository.stargazers_count }}
+          REPO_FORKS: ${{ github.event.repository.forks_count }}
           GOATCOUNTER_SITE: ${{ github.repository == 'Borda/Little-Makers-Lab' && 'little-makers-lab' || '' }}
           GA_MEASUREMENT_ID: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Borda/Little-Makers-Lab' && 'G-1QHDSDZCSK' || '' }}
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}

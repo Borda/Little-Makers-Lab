@@ -20,8 +20,8 @@ Compare shelter behind two equally sized fences at the same point. Use a solid c
 - **v2.0** — Add checked-science sources, rebuild the fence parts list, and swap the improve challenge for a tube test.
 - **v1.0** — Introduce *Windbreak with gaps* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Windbreak Benefits and Design, Utah State University Extension. <https://extension.usu.edu/forestry/publications/utah-forest-facts/005-windbreak-benefits-and-design>. "Windbreaks reduce wind speeds up to 30 times their height (H) downwind." Fetched 2026-12-15.
+[^1]: Farmstead Windbreaks: Planning, Iowa State University Extension, p. 1, table 1. <https://naturalresources.extension.iastate.edu/files/inline-files/farmstead_windbreaks_planning.pdf#page=1>. "Wind speed reductions on the downwind side" Fetched 2026-12-20.
 
 [^2]: How Windbreaks Work, Nebraska Forest Service. <https://nfs.unl.edu/how-windbreaks-work/>. "As density decreases, the amount of air passing through the windbreak increases, moderating the low pressure and turbulence" Fetched 2026-12-15.
 
-[^3]: Windbreak Benefits and Design, Utah State University Extension. <https://extension.usu.edu/forestry/publications/utah-forest-facts/005-windbreak-benefits-and-design>. "Dense windbreaks stop more wind" Fetched 2026-12-15.
+[^3]: Farmstead Windbreaks: Planning, Iowa State University Extension, p. 1. <https://naturalresources.extension.iastate.edu/files/inline-files/farmstead_windbreaks_planning.pdf#page=1>. "Very dense windbreaks reduce wind speed in the zero to 10H zone more than do less dense windbreaks." Fetched 2026-12-20.

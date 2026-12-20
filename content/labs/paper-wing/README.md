@@ -4,7 +4,7 @@ Clip the middle of one short edge of a paper rectangle. An adult holds the clip 
 
 ## 🔎 Design and sources
 
-- [NASA Glenn's lift equation background](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation-of-the-1900s/) identifies inclination and speed as factors in lift. The [NASA Glenn Let It Glide facilitator guide](https://www.nasa.gov/wp-content/uploads/2024/01/edc-02-let-it-glide-facilitation-guide-glenn-edc-508.pdf) describes the direction of airflow turning and the angle of attack. This demonstration uses a simple flat wing and visible tip motion with a hand fan. It measures direction of deflection. A variable hand fan and paper springiness affect what you see.
+- [NASA's lift equation background](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation/) identifies inclination and speed as factors in lift. The [NASA Glenn Let It Glide facilitator guide](https://www.nasa.gov/wp-content/uploads/2024/01/edc-02-let-it-glide-facilitation-guide-glenn-edc-508.pdf) describes the direction of airflow turning and the angle of attack. This demonstration uses a simple flat wing and visible tip motion with a hand fan. It measures direction of deflection. A variable hand fan and paper springiness affect what you see.
 - Estimated consumables cost is CZK 0–10 using a paper offcut and a reused piece of cardboard. A household clip, ruler and scissors are reusable. No purchases recorded.
 
 ## 📐 Geometry
@@ -22,8 +22,8 @@ Blender measured a 16 × 6 cm paper wing clamped in the middle of the short edge
 - **v1.1** — Add checked-science sources and specify adult tilting for the wing-angle test.
 - **v1.0** — Introduce *Wing in an air stream* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Newton's Third Law - Action and Reaction, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-third-law-action-reaction/>. "The wing exerts a force, or action, on the air and in re-action the wing is pushed upward by the air." Fetched 2026-12-15.
+[^1]: What is Lift?, NASA. <https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift/>. "The flow is turned in one direction, and the lift is generated in the opposite direction" Fetched 2026-12-20.
 
-[^2]: What is Lift?, NASA Glenn Research Center. <https://www.grc.nasa.gov/WWW/K-12/VirtualAero/BottleRocket/airplane/lift1.html>. "Because air is a gas and the molecules are free to move about, any solid surface can deflect a flow." Fetched 2026-12-15.
+[^2]: What is Lift?, NASA. <https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift/>. "any solid surface can deflect a flow." Fetched 2026-12-20.
 
-[^3]: Kites, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/airplane/kite1.html>. "to generate the lift necessary to overcome the kite's weight." Fetched 2026-12-15.
+[^3]: Guide to Kites, NASA. <https://www.nasa.gov/aeronautics/aeronautics-stem/beginners-guide-to-aeronautics/guide-to-kites/>. "relies on the motion of the wind past the kite to generate the aerodynamic lift" Fetched 2026-12-20.

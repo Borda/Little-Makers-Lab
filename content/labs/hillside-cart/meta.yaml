@@ -1,8 +1,8 @@
-version: v1.1
+version: v1.2
 model: hillside-cart
 views:
-  preview: { position: [23, -35, 24], target: [0, -3, 2], scale: 34, size: [1440, 790] }
-  lab: { position: [23, -35, 24], target: [0, -2, 3.8], scale: 32, size: [1440, 680] }
+  preview: { position: [19, -40, 18], target: [0, -3, 1.5], scale: 35, size: [1440, 790] }
+  lab: { position: [19, -40, 18], target: [0, -3, 1.5], scale: 33, size: [1440, 680] }
 minutes: 25
 age: 7–12
 difficulty: medium

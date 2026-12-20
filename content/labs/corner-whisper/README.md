@@ -4,10 +4,14 @@ Compare how many words a partner can repeat with a hose routed around a large ca
 
 ## 🔎 Evidence and safety
 
-- An open tube guides part of a sound wave along its air column. This adapts the speaking-tube exhibits at [Science Center Spectrum](https://old.technikmuseum.berlin/en/spectrum/world-of-experiments/music-and-sound/) and [The Lancaster Science Factory](https://lancastersciencefactory.org/plan-your-visit/exhibits/acoustics/). Airborne sound can travel around the carton without the hose too. Speech clarity depends on the hose, the room and the speakers.
-- Use six different two-syllable words to prevent the listener recognizing a repeat. Alternate the order in each of three pairs. Keep the two people and carton in place with unchanged speaking direction and whisper level. Put a 1 in the relevant column for each exact word and a 0 for each miss.
+- Airborne sound can travel around the carton without the hose too. Speech clarity depends on the hose, the room and the speakers.
+- Use six different two-syllable words to prevent the listener recognizing a repeat. Alternate the order in each of three pairs. An adult can be the listener. Both participants start a palm’s width from an opening and return to the same spots after the adult removes the hose. Keep the carton, speaking direction and whisper level unchanged. Put a 1 in the relevant column for each exact word and a 0 for each miss.
 - Set up on a stable low table in a quiet indoor nook with an adult. Use clean, dry hose with smooth ends and keep the path off the floor and out of traffic. Keep mouths and ears back, use only a whisper and pause if the room gets noisy. The [WHO safe listening advice](https://www.who.int/activities/making-listening-safe) supports keeping sound levels low. Borrow a clean hose or use a clean, disconnected vacuum hose without fittings that block the opening.
 - Estimated materials CZK 0–10 for reused paper and tools CZK 0 if borrowed or owned.
+
+## 🔬 Checked science
+
+- The walls of a curved tube reflect and guide sound along the bend.[^1]
 
 ## 📐 Proof
 
@@ -17,6 +21,9 @@ Compare how many words a partner can repeat with a hose routed around a large ca
 
 ## 📝 Changelog
 
+- **v1.3** — Alternate which listening condition comes first and score matching words across three pairs.
 - **v1.2** — Shorten the steps and reason, and clarify when an adult removes the hose.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Whispers round a corner* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Source Book for Teaching, Learning and Enjoying Physics, Mzumbe Book Project, section 6.3.4 Reflection in a Hose Pipe. <https://ftpmirror.your.org/pub/misc/cd3wd/1005/_ed_sc_gtz_Physics_Sourcebook_en_129370_.pdf#page=131>. "reflected on the walls of the hose pipe. These waves are directed to the other end of the hose pipe where they can be heard." Fetched 2026-12-20.

@@ -1,10 +1,9 @@
 """Build the open bowl used for the bicarbonate and vinegar observation.
 
-Purpose: Give the illustrated opening a dimensioned view of the bowl, small dose and reaction site.
-Scope: Describe one of the identical bowls on a tray. The white powder and edge bubbles show
-    what to look for. The geometry does not estimate reaction rate, bubble count or splashing.
+Purpose: Give the illustrated opening a dimensioned view of the bowl and its small reference dose.
+Scope: Describe one of the identical bowls on a tray. The opening shows the powder before adding liquid. The geometry does not estimate reaction rate, bubble count or splashing.
 Usage: Run make model fizzing-bowl or make lab fizzing-bowl from the repository root.
-Outputs: Add the bowl, dose reference, reaction detail, tray and lights to the current scene.
+Outputs: Add the bowl, dose reference, tray and lights to the current scene.
 Failure: Raise ValueError if the open bowl or the reference dose does not fit the tested setup.
 Used by: tools/studio.py during model preparation and the illustrated Czech lab build.
 """
@@ -98,18 +97,8 @@ def assemble() -> None:
         f"Flat floor {2 * inside:.2f} cm across, dose mesh {volume:.2f} ml, {bowl.dimensions.z - top:.2f} cm below open rim"
     )
 
-    for index in range(20):
-        angle = index * 2.39996
-        radial = 0.93 * (index / 20) ** 0.5
-        size = 0.08 + 0.17 * (index % 7) / 6
-        bpy.ops.mesh.primitive_uv_sphere_add(
-            segments=20, ring_count=10, radius=size, location=(dose_x + radial * cos(angle), radial * sin(angle), top)
-        )
-        bubble = bpy.context.object
-        bubble.name = "Illustrative bubble"
-        bubble.data.materials.append(sheen)
-        for face in bubble.data.polygons:
-            face.use_smooth = True
+    # Keep the measured dose in the model and show the untested bowl in the opening.
+    dose.hide_render = True
 
     box("Tray bottom", (0, 0, -0.22), (15, 13, 0.44), violet, 0.18)
     for x in (-7.35, 7.35):

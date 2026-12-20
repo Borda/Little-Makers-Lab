@@ -23,7 +23,7 @@ The [model](scripts/toy_parachute.py) checks two bare balls 5 cm high at the sam
 ## 🔬 Checked science
 
 - Air pushes back against an object moving through it, and that push is drag, which slows the fall.[^1]
-- A parachute's large cross-sectional area lowers its steady falling speed.[^2] The source describes a rocket parachute reaching a steady speed; a waist-height drop is too short for that, so the card compares finishing order only and the README says a close finish may be a tie.
+- A parachute's large cross-sectional area lowers its steady falling speed.[^2] The source describes a skydiver at steady speed. A waist-height drop may end before the canopy settles, so the card compares finishing order only and the README says a close finish may be a tie.
 - Strings and cords on toys can strangle a young child, so the threads stay away from babies and toddlers.[^3]
 - Crawling babies climb onto sofas and other furniture, which raises the risk of falling, so the card keeps everyone standing on the floor.[^4]
 
@@ -35,7 +35,7 @@ The [model](scripts/toy_parachute.py) checks two bare balls 5 cm high at the sam
 
 [^1]: Two Main Types of Parachutes and Their Parts, City College of New York. <https://ditc.ccny.cuny.edu/designTasks/parachute/howParaWork/howParWork3.html>. "a vertical drag force that opposes the direction of travel." Fetched 2026-12-15.
 
-[^2]: Velocity During Recovery, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rktvrecv.html>. "The terminal velocity depends on the weight, the drag coefficient, the air density and the reference area." Fetched 2026-12-15.
+[^2]: 6.4 Drag Force and Terminal Speed, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed>. "This terminal velocity becomes much smaller after the parachute opens." Fetched 2026-12-20.
 
 [^3]: Strings and Straps on Toys Can Strangle Young Children, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5100.pdf>. "Parents should never give young children toys with cords, strings, or straps that fit around the neck." Fetched 2026-12-15.
 

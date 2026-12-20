@@ -1,0 +1,36 @@
+title: Stair light
+question: 🔮 Predict – How can you turn the light off upstairs or downstairs?
+materials:
+  - item: 📄 1 A4 sheet of paper
+    alternative: back of a leaflet
+tools:
+  - item: 📏 Ruler
+  - item: ✏️ Pencil
+  - item: ✂️ Scissors
+steps:
+  - Draw the circuit on paper using the pictures. Make two paper switch strips.
+  - Guess which pairs would light the bulb. Put the outer end of each strip on its outer dot. Put the inner end on A or B as shown in the table.
+  - Trace from + through the bulb and both strips to −. Stop at a gap. Write yes only if you reach −.
+  - ✅ Try all rows. Return to each and move only the left strip. Reset it and move only the right strip. What happens to the path each time?
+rows: [Left–right, My guess, Path]
+variants: [A, B, A–B]
+reason: Each strip selects one of two paths. The loop is complete when both strips select the same line. Moving one strip opens or closes the loop. That is how one bulb can be controlled from either end of the stairs.
+help: Work on a flat table. Help with measuring as needed. This is a paper model. Attach no batteries or wires.
+challenges:
+  - Point to the dot the strip turns around.
+  - How many rows give a complete path?
+  - Draw the lines crossing without a joint. Guess which pairs work now.
+how: 🛠️ Make the paper switches
+test: 🧪 Try all four pairs
+why: 💡 Understand the bulb paths
+improve: 🚀 Improve the drawing
+gap: Switch strip length
+construction:
+  - - Mark the contacts
+    - Draw a 20 × 12 cm rectangle. Mark the two outer dots 2 cm from the side edges and 5 cm from the top. Measure horizontally 4 cm inwards from each dot. There, make a dot 3 cm above and 3 cm below that height.
+  - - Join the paths
+    - Join the top pair with line A. Join the bottom pair with line B. Draw down from the outer dots and then across 2 cm from the lower edge. Leave room for the cell symbol on the left and the bulb circle on the right. Draw them as shown.
+  - - Cut the strips
+    - Cut two 6 × 1 cm strips from the spare paper. On each, mark a dot 0.5 cm from both ends, halfway across. Join the dots with a line. Each strip has a 5 cm line.
+  - - Move a strip
+    - Place one dot of a strip on an outer dot of the drawing. The other dot can reach A or B. Try on both sides. Move the inner end and always return the outer end to its dot.

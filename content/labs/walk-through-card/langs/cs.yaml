@@ -1,0 +1,44 @@
+title: Průchod pohlednicí
+question: 🔮 Předpověz – Jak široká kartička se protáhne otvorem A a jak široká otvorem B?
+materials:
+  - item: 📄 1 list papíru A4
+  - item: 📄 Tenký karton na 3 kartičky
+tools:
+  - item: ✂️ Nůžky se zaoblenou špičkou
+  - item: ✏️ Tužka
+  - item: 📏 Pravítko
+steps:
+  - 🧑 U stolu připrav dva listy 18 × 8 cm. Přelož je na 18 × 4 cm. Vyznač řezy podle obrázků.
+  - 🧑 Prostříhej A i B podle další strany. Na B vynech jen prostřední řez od přehybu.
+  - 🧑 Připrav kartičky 14 cm vysoké a 12, 20 a 28 cm široké. Zapiš odhady.
+  - ✅ Rozevři každé oko. Zkoušej kartičky od nejmenší, naplocho a bez tahu. Zapiš největší, která projde, nebo nulu.
+rows: [Oko, Odhad (cm), Výsledek (cm)]
+variants: [A, B, Vlastní pokus]
+reason: Střihy prodlouží okraj otvoru. Při rozevření delší okraj obepne větší kartičku. Dlouhý okraj je podobně složený i v záhybu papírové tašky.
+help: Dohlížej na nůžky. Přidrž rozevřené oko na stole. Při trhání přestaňte. Oko zkoušejte jen s kartičkami.
+challenges:
+  - Najdi oba konce, které zůstaly vcelku.
+  - Vyndej kartičky. Ukaž kamarádovi rozdíl šířek.
+  - Zkus třetí pruh s méně střihy. Co projde?
+how: 🛠️ Nastříhej papír
+why: 💡 Odhal delší okraj
+test: 🧪 Změř průchod
+improve: 🚀 Zkus další střih
+gap: Papírová oka
+construction:
+  - [
+      "Přelož a vyznač řezy",
+      "Přehni list podél delší strany. Přehyb měj dole. Na konce napiš A a B, každé na jiný list. První značku udělej 1 cm od boku. Další dělej po 2 cm. Střídej dolní a horní okraj podle obrázku.",
+    ]
+  - [
+      "Stříhej od obou okrajů",
+      "🧑 U pěti řezů zdola nech 1 cm nahoře. U řezů shora nech 1 cm dole. Na B vynech jen prostřední řez zdola. Všechny ostatní řezy jsou stejné.",
+    ]
+  - [
+      "Prořízni jen prostředek přehybu",
+      "🧑 Rozevři papír jako knihu, ať vidíš přehyb. Stříhej podél přehybu od prvního do posledního řezu zdola. Oba konce ponech vcelku. Na A i B opatrně rozevři oko.",
+    ]
+  - [
+      "Protáhni každou kartičku",
+      "Popros dospělého, ať přidrží oko. Protahuj kartičku celou plochou k otvoru. Hrany drž rovně a při odporu povol. Vyndej kartičku a zkoušej další.",
+    ]

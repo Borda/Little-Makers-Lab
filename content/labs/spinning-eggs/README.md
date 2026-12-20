@@ -62,6 +62,6 @@ The egg is a Hügelschäffer egg lying on its side. Both eggs carry their dots o
 
 [^3]: Seismic Shadow Zones: S wave shadow zone, IRIS (Incorporated Research Institutions for Seismology). <https://www.iris.edu/hq/inclass/animation/206>. "S waves are stopped by the liquid outer core." Fetched 2026-12-15.
 
-[^4]: What You Need to Know About Egg Safety, U.S. Food and Drug Administration. <https://www.fda.gov/food/resourcesforyou/Consumers/ucm077342.htm>. "Fresh eggs, even those with clean, uncracked shells, may contain bacteria called Salmonella that can cause foodborne illness." Fetched 2026-12-15.
+[^4]: Egg safety, Health Canada. <https://www.canada.ca/en/health-canada/services/meat-poultry-fish-seafood-safety/eggs.html>. "Salmonella can sometimes get inside an egg or it can already be inside an egg when it is laid." Fetched 2026-12-20.
 
-[^5]: What You Need to Know About Egg Safety, U.S. Food and Drug Administration. <https://www.fda.gov/food/resourcesforyou/Consumers/ucm077342.htm>. "Wash hands, utensils, equipment, and work surfaces with hot, soapy water before and after they come in contact with raw eggs." Fetched 2026-12-15.
+[^5]: Eggs and Egg Products, University of Connecticut. <https://foodsafety.uconn.edu/eggs-and-egg-products/>. "Wash your hands and all utensils, counters and cutting boards with hot water and soap before and after preparing eggs." Fetched 2026-12-20.

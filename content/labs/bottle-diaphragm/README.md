@@ -50,6 +50,7 @@ The checks establish static fit only. The widths the balloon reaches, the stretc
 
 ## 📝 Changelog
 
+- **v1.1** — Lift the bottle off its stand and align the scale with the knot before measuring the balloon.
 - **v1.0** — Introduce *Diaphragm in a bottle* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 22.3 The Process of Breathing, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing>. "When the diaphragm contracts, it moves inferiorly toward the abdominal cavity, creating a larger thoracic cavity and more space for the lungs." Fetched 2026-12-15.

@@ -1,0 +1,36 @@
+model: crawler-tractor
+verification: geometry
+layout: card
+image: drawings/cover.svg
+comparison: drawings/compare.svg
+views:
+  preview:
+    position:
+      - 24
+      - -23
+      - 14
+    target:
+      - 0
+      - 0
+      - 3
+    scale: 24
+    size:
+      - 1440
+      - 880
+  lab:
+    position:
+      - 24
+      - -23
+      - 14
+    target:
+      - 0
+      - 0
+      - 3
+    scale: 25
+    size:
+      - 1440
+      - 740
+age: 9–12
+minutes: 40
+difficulty: medium
+caption: 2 cm

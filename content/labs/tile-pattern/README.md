@@ -31,6 +31,7 @@ Estimated additional cost is CZK 0 with coloured paper offcuts and a borrowed ru
 
 ## 📝 Changelog
 
+- **v1.2** — Show the adult cutting the tiles and the child marking and counting both sets.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources on repeating patterns and reword the reason and scissors safety.
 - **v1.0** — Introduce *Tile pattern* with Czech and English instructions, printable illustrations and a 3D assembly model.

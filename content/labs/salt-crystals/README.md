@@ -15,7 +15,7 @@ The [model](scripts/salt_crystals.py) measured three 4 cm circles on a 16 cm fla
 ## 📚 Sources
 
 - Room-temperature evaporation leaves the dissolved salt as crystals. Cubic faces can be visible under magnification. This card adapts the dish observation to equal small samples with a plain-water control and no heater. [Royal Society of Chemistry, Investigating evaporation](https://edu.rsc.org/download?ac=514059#page=2)
-- [Indiana University’s Growing Crystals activity](https://igws.indiana.edu/outreach/lesson_plans/growing.html) leaves a salt solution undisturbed in a shallow dish for several days. Here the samples are smaller. Check that all three are dry before comparing them.
+- [Indiana University’s Growing Crystals activity](https://igws.iu.edu/outreach/lesson_plans/growing.html) leaves a salt solution undisturbed in a shallow dish for several days. Here the samples are smaller. Check that all three are dry before comparing them.
 
 ## 🔬 Checked science
 

@@ -17,10 +17,11 @@ The model checks the lens fit in one example flashlight, the contact of its barr
 - In international Morse code a dash is three dots long, the gap inside a letter is one dot and the gap between letters is three dots.[^1][^2][^3]
 - A is a dot and a dash, T is a dash and E is a dot.[^4][^5]
 - Flashing lights can trigger seizures in some people, so the card keeps the room lit and offers a yellow card instead.[^6] The source lists flashing lights among possible triggers and does not say how common this is.
-- Ships have used flashes of light to send Morse code, the same short and long signals used in the lab.[^7] The museum describes historical use and its role as a backup on merchant vessels.
+- Ships have used flashes of light to send Morse code, the same short and long signals used in the lab.[^7]
 
 ## 📝 Changelog
 
+- **v1.2** — Cite a naval example of Morse signals sent by light.
 - Source Morse signals sent by light.
 - **v1.2** — Replace inaccessible sources for *Light alphabet* and update the supporting notes.
 - **v1.2** — Add checked-science sources, dim-torch wording and clearer Morse timing for the child.
@@ -39,4 +40,4 @@ The model checks the lens fit in one example flashlight, the contact of its barr
 
 [^6]: Epilepsy, National Health Service. <https://www.nhs.uk/conditions/epilepsy/>. "things that might trigger a seizure, such as tiredness, stress, your period, flashing lights, food or drink" Fetched 2026-12-15.
 
-[^7]: Blinker Lights: Flashing Morse Code, U.S. National Park Service, San Francisco Maritime National Historical Park. <https://www.nps.gov/features/safr/feat0001/virtualships/vrmovies/muvr2hs6.htm>. "The use of lights for spelling out messages in Morse code dates back to 1867." Fetched 2026-12-16.
+[^7]: Independence: Stories of the Royal Australian Navy, Flag semaphore, Australian War Memorial. <https://www.awm.gov.au/sites/default/files/Independence.pdf#page=47>. "Signal lamps were also used to flash messages, generally using Morse code" Fetched 2026-12-20.

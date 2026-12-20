@@ -16,6 +16,7 @@ The model checks spacing and seating for 4, 6 and 8 cm discs at three stations o
 
 ## 📝 Changelog
 
+- **v1.2** — Show disc preparation, a single legal move and the tally for each turn.
 - **v1.1** — Add checked-science sources and specify disc sizes, tally-mark counting and the start spot.
 - **v1.0** — Introduce *Towers of Hanoi* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

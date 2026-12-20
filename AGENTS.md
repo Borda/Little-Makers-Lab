@@ -113,6 +113,8 @@ Start at the smallest affected level. After a shared change, proof the matching 
 
 5. Keep separate outcomes for reconstruction, fair test, geometry, layout and navigation. Record the [handoff evidence](docs/authoring.md#reconstruction-record) for each changed lab. Treat unreviewed pages as pending. Neither page fit nor an attractive finished render establishes buildability.
 
+6. Apply the [first build and visibility checks](docs/authoring.md#first-build-and-visibility) even to simple setups. Require separate results for a novice following the printed actions and for visibility from the illustrated and actual observation positions. Block either failure. Repeat the affected check after illustration-only changes too.
+
 ### Authoring assignments and constraints
 
 - Use GPT-6.2 Sol at medium effort for ordinary lab work. For demanding mechanisms, evidence checks or unresolved issues, increase effort or use GPT-6.3 Astra. Reserve GPT-6.1 Terra for very simple, bounded tasks such as checking an existing page for clipping. Use only these models for authoring. Reserve the low-effort exception above for blind diagnostics. Give each worker a concise brief and preserve the same quality checks.

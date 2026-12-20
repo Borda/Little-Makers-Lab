@@ -1,0 +1,13 @@
+version: v1.0
+model: dimming-display
+views:
+  preview: { position: [0, -13, 32], target: [0, 0, 3], scale: 24, size: [1440, 880] }
+  lab: { position: [0, -13, 32], target: [0, 0, 3], scale: 24, size: [1440, 760] }
+minutes: 15
+age: 7–12
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 45°
+comparison: drawings/compare.svg

@@ -21,18 +21,20 @@ The slight weight difference among cardboard bases remains in this comparison. S
 ## 💡 Sources
 
 - [Pressure under footings, OhioLINK thesis, section 2.1, PDF page 19](https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=ohiou1179259867) defines contact pressure as force per unit area. This trial changes the contact area at approximately constant load.
-- [The influence of foundation stiffness on surface strip foundations on sand](https://www.scielo.org.za/scielo.php?pid=S1021-20192017000200003&script=sci_arttext) shows that the local pressure in sand can also depend on the footing's stiffness. Use card stiff enough to remain flat under the pot.
+- [Jill Meranda’s analysis of spread footings, section 4.2](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ohiou1132692323&disposition=inline) discusses how pressure varies across the base. Use card stiff enough to remain flat under the pot.
 - [CDC, How to Safely Visit Oceans, Lakes, and Rivers](https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html) recommends keeping sand away from mouths and washing hands after playing in sand.
 
 ## 🔬 Checked science
 
 - Pressure is force divided by area, and for a footing it is the contact force per unit area along its base.[^1][^2]
+- The pressure near the edge of a footing on sand can depend on how stiff the footing is.[^6]
 - A larger contact area gives less pressure for the same weight, which is why snowshoes keep a walker from sinking.[^3] The source treats snow loosely; the card measures sand, where a stiff base and the sand's packing also matter.
 - Keep sand away from mouths and wash hands after playing in sand.[^4]
 - Airborne dust can be inhaled.[^5] The activity uses visible dust as a practical cue to stop and avoid exposure. The source gives general inhalation guidance.
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify how footing stiffness affects pressure on sand.
 - Source the dust inhalation precaution.
 - **v1.1** — Link to the OhioLINK thesis record and identify the contact pressure definition on PDF page 19.
 - **v1.1** — Add checked-science sources and replace the sand-safety link with CDC handwashing guidance.
@@ -41,9 +43,11 @@ The slight weight difference among cardboard bases remains in this comparison. S
 
 [^1]: Pressure under Footings (section 2.1, PDF page 19), Ohio University thesis via OhioLINK. <https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=ohiou1179259867>. "This is the contact force per unit area along the bottom of the footing." Fetched 2026-12-15.
 
-[^2]: Snow Shoes, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/99>. "Pressure is defined as force/unit area." Fetched 2026-12-15.
+[^2]: AstrOlympics, Pressure, Chandra X-ray Center. <https://chandra.cfa.harvard.edu/astrolympics/summer/pressure.html>. “pressure is defined as the amount of force over a given area” Fetched 2026-12-20.
 
-[^3]: Snow Shoes, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/99>. "Their area is much larger than yours, so the pressure that you exert on the snow is much less" Fetched 2026-12-15.
+[^6]: Analysis of Spread Footing Foundations as a Highway Bridge Alternative, Jill L. Meranda, Ohio University, section 4.2, p. 54. <https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ohiou1132692323&disposition=inline>. “Contact pressure beneath the footing’s edge is theoretically equal to zero if the footing is very flexible” Fetched 2026-12-20.
+
+[^3]: AstrOlympics, Pressure, Chandra X-ray Center. <https://chandra.cfa.harvard.edu/astrolympics/summer/pressure.html>. “has decreased the amount of pressure on the snow” Fetched 2026-12-20.
 
 [^4]: How to Safely Visit Oceans, Lakes, and Rivers, Centers for Disease Control and Prevention. <https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html>. "Wash your hands for 20 seconds before eating food, especially if you have been playing in or touching sand." Fetched 2026-12-15.
 

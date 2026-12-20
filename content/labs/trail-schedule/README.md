@@ -6,7 +6,7 @@ Represent walking, rests and a fixed deadline with equal-width cells. For the fi
 
 ## 📚 Sources
 
-The [National Park Service hiking guidance](https://home.nps.gov/articles/hiking-safety.htm) motivates planning in advance and agreeing on a turnaround time. The activity models an arrival deadline on paper with invented timings.
+The [National Park Service hiking guidance](https://www.nps.gov/articles/hiking-safety.htm) motivates planning in advance and agreeing on a turnaround time. The activity models an arrival deadline on paper with invented timings.
 
 ## 📐 Geometry
 
@@ -23,10 +23,11 @@ Checked the standalone illustrated and vector A4 pages in `build/labs/cs/trail-s
 
 ## 📝 Changelog
 
+- **v1.2** — Show both walking sections before counting the spare time.
 - **v1.1** — Add checked hiking-turnaround sources behind each claim.
 - **v1.0** — Split drawing sources onto one element per line. Rendered artwork is unchanged.
 - **v1.0** — Introduce *Time for a hike* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Hike Smart, U.S. National Park Service. <https://home.nps.gov/articles/hiking-safety.htm>. "Set a turn around time if your trip is taking longer than planned and make sure you stick to it." Fetched 2026-12-15.
+[^1]: Hike Smart, U.S. National Park Service. <https://www.nps.gov/articles/hiking-safety.htm>. "Set a turn around time if your trip is taking longer than planned". Fetched 2026-12-20.
 
-[^2]: Hike Smart, U.S. National Park Service. <https://home.nps.gov/articles/hiking-safety.htm>. "Be aware of the time you set out and turn around so you don’t get stuck outside in the dark." Fetched 2026-12-15.
+[^2]: Hike Smart, U.S. National Park Service. <https://www.nps.gov/articles/hiking-safety.htm>. "so you don’t get stuck outside in the dark." Fetched 2026-12-20.

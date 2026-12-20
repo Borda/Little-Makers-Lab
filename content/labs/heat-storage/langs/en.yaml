@@ -9,8 +9,8 @@ tools:
   - item: 📏 Kitchen scale, 🌡️ probe thermometer
   - item: 🥣 Bowl, 🍽️ tray, 🧾 cloth and ⏳ timer
 steps:
-  - Zero the scale with a cup on it. Weigh in 100 g of water, then 100 g of sand in the other. Put on the lids.
-  - 🧑 Set both cups in the bowl. An adult pours in 3 cm of 38 °C water. Measure every 2 min. Lift them out when both match and are above 30 °C.
+  - Zero the scale with an empty cup. Weigh 100 g of water. Do the same for 100 g of sand. Cover both cups and set them in the bowl.
+  - 🧑 An adult pours in 3 cm of 38 °C water. Lift the lids to measure every 2 min. Take the cups out when both match above 30 °C.
   - Dry the cups, set them on the tray and start the timer. Measure at each sample’s centre and replace the lids.
   - ✅ Record steady readings at 0, 5 and 10 min. Wipe the probe after each reading.
 rows: [Time, Water (°C), Sand (°C)]
@@ -30,11 +30,11 @@ construction:
   - ["Zero the scale", "Set an empty cup on the scale. Press the zero button. The scale shows 0."]
   - [
       "Weigh the samples",
-      "Pour in water until the scale shows 100 g. Pour 100 g of sand into the other cup. Put a lid on each.",
+      "Pour in water until the scale shows 100 g. Zero the scale with the second empty cup. Pour in 100 g of sand. Put a lid on each cup.",
     ]
   - [
       "Warm in the bath",
-      "🧑 Set both cups in the bowl. An adult pours in 3 cm of 38 °C water. Measure every 2 min. Lift them out when both match and show over 30 °C.",
+      "🧑 Set both cups in the bowl. An adult pours in 3 cm of 38 °C water. Every 2 min, lift one lid and take the temperature at the centre. Replace the lid, wipe the probe and measure the other cup. Take both cups out when the readings match above 30 °C.",
     ]
   - [
       "Start the timer",

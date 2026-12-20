@@ -14,7 +14,7 @@ Use a clear room or hallway indoors with at least 4 m of free floor. Provide one
 
 The repeat at 15 cm shows how much two runs of the same setting differ. Repeat each size before drawing conclusions. A sagging string, a bent straw or tape catching the string changes the result.
 
-**Why it moves.** The stretched rubber squeezes the air out of the neck backwards, and the air pushes the balloon forwards. NASA describes the same pair of forces for a [jet engine](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/), where exhaust flows out of the back and the thrust acts in the opposite direction. A bigger balloon holds more air, so it pushes for longer. It also meets more air resistance, so the distance is for the child to measure. The card states the cause, not the result.
+**Why it moves.** The stretched rubber squeezes the air out of the neck backwards, and the air pushes the balloon forwards. NASA describes the same pair of forces for a [jet engine](https://www.nasa.gov/aeronautics/aeronautics-stem/beginners-guide-to-aeronautics/newtons-laws-of-motion/), where exhaust flows out of the back and the thrust acts in the opposite direction. A bigger balloon holds more air, so it pushes for longer. It also meets more air resistance, so the distance is for the child to measure. The card states the cause, not the result.
 
 **Safety.** Following the [CPSC balloon warning](https://www.cpsc.gov/s3fs-public/5087.pdf), children under eight can choke on uninflated or broken balloons, so only the adult inflates the balloon and collects any burst pieces at once. Use a latex-free balloon if anyone has a latex allergy. Run the string away from walkways at chair-back height and take it down after play. Keep string away from babies and toddlers following the [CPSC string warning](https://www.cpsc.gov/safety-education/safety-guides/toys/strings-and-straps-toys-can-strangle-young-children).
 
@@ -43,13 +43,14 @@ The checks establish static fit. Thrust, friction on the string, string sag, the
 
 ## 📝 Changelog
 
+- **v1.0** — Cite Vanderbilt’s comparison of balloon travel with different amounts of air.
 - **v1.0** — Introduce *Balloon rocket* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Propulsion Activity, NASA Glenn Research Center. <https://www.grc.nasa.gov/WWW/K-12/rocket/BottleRocket/Shari/propulsion_act.htm>. "The air trapped inside the balloon pushes out the open end, causing the balloon to move forward." Fetched 2026-12-15.
+[^1]: Rocket Principles, Massachusetts Institute of Technology. <https://web.mit.edu/16.00/www/aec/rocket.html>. "air escapes through it and the balloon is propelled in the opposite direction." Fetched 2026-12-20.
 
-[^2]: Rocket Principles, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/rocket/TRCRocket/rocket_principles.html>. "The rocket pushes on the gas, and the gas in turn pushes on the rocket." Fetched 2026-12-15.
+[^2]: 5.5 Newton’s Third Law, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/5-5-newtons-third-law>. "the gas exerts a large reaction force forward on the rocket." Fetched 2026-12-20.
 
-[^3]: Propulsion Activity, NASA Glenn Research Center. <https://www.grc.nasa.gov/WWW/K-12/rocket/BottleRocket/Shari/propulsion_act.htm>. "The distance that a balloon will travel when restricted to a straight line is related to the amount of air trapped inside the balloon" Fetched 2026-12-15.
+[^3]: Bottle Rockets, slide 6, Vanderbilt Student Volunteers for Science, Vanderbilt University. <https://studentorg.vanderbilt.edu/vsvs/wp-content/uploads/sites/25/2016/01/Bottle-Rockets-Training-Manual-Fall-2008.pdf>. "Repeat the experiment with more air. The balloon should travel farther." Fetched 2026-12-20.
 
 [^4]: CPSC Warns Consumers of Suffocation Danger Associated with Children's Balloons, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5087.pdf>. "Balloons mold to the throat and lungs and can completely block breathing." Fetched 2026-12-15.
 

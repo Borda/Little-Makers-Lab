@@ -23,6 +23,6 @@ The model shows the paper blades, shaft and eraser at working scale. The model m
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Paper pinwheel* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: What is Lift?, NASA Glenn Research Center. <https://www.grc.nasa.gov/WWW/K-12/VirtualAero/BottleRocket/airplane/lift1.html>. "The flow is turned in one direction, and the lift is generated in the opposite direction, according to Newton's Third Law of action and reaction." Fetched 2026-12-15.
+[^1]: Bernoulli and Newton, NASA. <https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bernoulli-and-newton/>. "a turning action of the flow will result in a re-action (aerodynamic force) on the object." Fetched 2026-12-20.
 
 [^2]: How Do Wind Turbines Work?, US Department of Energy. <https://www.energy.gov/eere/wind/how-do-wind-turbines-work>. "the aerodynamic force from the rotor blades, which work like an airplane wing or helicopter rotor blade." Fetched 2026-12-15.

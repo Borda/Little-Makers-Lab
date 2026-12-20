@@ -11,7 +11,7 @@ The fit check measured two 8.10 cm single-wall mugs with 4.80 cm ice depth in ea
 ## 🔬 Checked science
 
 - Dissolved salt lowers the freezing point of water.[^1]
-- Salt on ice lets it melt below 0 °C: a 10 % salt solution freezes at -6 °C and a 20 % one at -16 °C.[^2] The mix on the card falls to somewhere in this range, not to one fixed number.
+- Salt on ice lets it melt below 0 °C. By weight, a 10 % salt solution freezes at -6.6 °C and a 20 % solution at -16.4 °C.[^2] These are examples. The card does not fix the concentration of the brine or measure its temperature.
 - Melting ice takes in heat.[^3] The source gives the heat for pure ice at 0 °C. The card links the two facts, salt melting ice and melting taking heat, to explain the colder mix.
 - Water vapour can go straight to ice on a cold surface and make white frost, including on cars.[^4][^5] Frost can also form from dew drops that freeze, so a white speck does not prove which way it formed.
 - Salt pressed with ice on skin can cause burns.[^6] This supports keeping the mix off skin.
@@ -24,7 +24,7 @@ The fit check measured two 8.10 cm single-wall mugs with 4.80 cm ice depth in ea
 
 [^1]: 14.8: Colligative Properties of Solutions, Chemistry LibreTexts (Anoka-Ramsey Community College). <https://chem.libretexts.org/Courses/Anoka-Ramsey_Community_College/Introduction_to_Chemistry/14:_Solutions/14.08:_Colligative_Properties_of_Solutions>. "the addition of a solute lowers the freezing point of a liquid, a phenomenon called freezing point depression." Fetched 2026-12-15.
 
-[^2]: Lowering of Melting Point, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/1580>. "A 10-percent salt solution freezes at 20 °F (-6 °C), and a 20-percent solution freezes at 2 °F (-16 °C)." Fetched 2026-12-15.
+[^2]: Tuna Handling and Refrigeration on Purse Seiners, Frank D. Burns, NOAA National Marine Fisheries Service, Table 4-1. <https://agsci.oregonstate.edu/sites/agscid7/files/snic/tuna-handling-and-refrigeration-on-purse-seiners1985.pdf#page=66>. "Sodium Chloride Brine Characteristics" Fetched 2026-12-20.
 
 [^3]: 14.3 Phase Change and Latent Heat, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/14-3-phase-change-and-latent-heat>. "the ice begins to melt until all the ice has melted, absorbing 79.8 cal/g of heat." Fetched 2026-12-15.
 

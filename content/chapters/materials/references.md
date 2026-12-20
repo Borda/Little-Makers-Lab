@@ -9,7 +9,7 @@
 
 ## 🔬 elasticity
 
-- principle: Pulling a rubber band makes its polymer chains uncoil.[^4] The chains prefer to be coiled and get tangled together, so they coil up again when you let go.[^5] Below its elastic limit a material restores its shape, and beyond it the material cannot recover, which is the line between a springy bend and a lasting one.[^6][^7] Simplified: the sources describe rubber and ordinary materials. A paper fold staying is the plastic case, and no source about paper folds was opened.
+- principle: Pulling a rubber band makes its polymer chains uncoil.[^4] When you let go, the chains return to their random, twisted shapes.[^5] Below its elastic limit a material restores its shape, and beyond it the material cannot recover, which is the line between a springy bend and a lasting one.[^6][^7] Simplified: the sources describe rubber and ordinary materials. A paper fold staying is the plastic case, and no source about paper folds was opened.
 - case elastic-strips: Elastic material restores its shape once the stress is removed.[^6] Simplified: no allowed source about sock elastic was opened, so the case rests on the general elastic rule.
 - case cushion: Elastic material restores its shape once the stress is removed.[^6] Simplified: no allowed source about foam cells was opened. The card now says only that springy foam returns to its shape.
 - case paper-fatigue: Beyond the elastic limit a material cannot recover its original shape.[^7] Paper can break after repeated folding in the same place.[^35] The card models this with a hand-folded map. The standard test holds a strip of paper under tension.
@@ -37,17 +37,17 @@
 
 ## 🔬 notch
 
-- principle: A cut makes a material weaker than its smaller intact area explains.[^20] At the tip of a sharp crack the stress is much greater than elsewhere.[^21] Simplified: the sources treat cracks and notches in paper and elastic plates.
-- case foil-tear: A cut in paper reduces the breaking strength by more than the lost area, and the stress is greatest at the crack tip.[^20][^21] Simplified: no allowed source about sweet packets was opened.
-- case paper-composite: A crack in a fibre composite is repeatedly deflected at the fibre and matrix interfaces.[^22] Simplified: the source treats composites in general, and no source about reinforced tape was opened.
+- principle: A cut weakens a strip of paper.[^20] At the tip of a sharp crack the stress is much greater than elsewhere.[^21] Simplified: the sources cover notched copy paper and the local stress around a crack in a plate under tension.
+- case foil-tear: A notch reduced the strength of the tested copy paper (Figure 5.1). Stress concentrates at the crack tip.[^20][^21] Simplified: no allowed source about sweet packets was opened.
+- case paper-composite: A crack in a fibre composite can change direction where a fibre meets the surrounding material.[^22] Simplified: the source treats composites in general, and no source about reinforced tape was opened.
 - case hardness-test: A harder material scratches a softer one.[^23][^24] The scratch acts as a crack, where the stress is greatest.[^21] Simplified: no allowed source about a glazier's wheel was opened, so the break along the scratch follows from the crack-tip rule.
 
 ## 🔬 reinforcement
 
-- principle: A beam is stiffer when most of its section is far from the neutral axis, which is why sandwich panels are used.[^17][^18] A bent pole is under compression on the inside and tension on the outside.[^16] Simplified: the sources describe solid and hollow beams and panels, and no source describing the corrugated flute of a cardboard box was opened.
+- principle: A beam is stiffer when most of its section is far from the neutral axis, which is why sandwich panels are used.[^17][^18] A sagging beam is under compression on the inside and tension on the outside.[^16] Simplified: the sources describe solid and hollow beams and panels, and no source describing the corrugated flute of a cardboard box was opened.
 - case glued-joints: Stress is force per unit area, so a larger glued area gives a lower stress for the same pull.[^25] Simplified: the source defines stress and does not mention glue.
 - case layered-cardboard: Materials with structural anisotropy have different stiffness in different directions.[^28] Simplified: the source names wood, and no source about layered cardboard was opened.
-- case door: Sandwich panels are used in many places, for example in surf-boards, aircraft and skis.[^18] Simplified: no allowed source about honeycomb doors was opened.
+- case door: A paper honeycomb between two thin door skins helps stiffen a hollow door.[^18]
 
 [^1]: Fasteners Made Easy, Figure 10, New Mexico State University. <https://pubs.nmsu.edu/_c/C232/index.html>. "Hook and loop fasteners have tiny, firm polyester hooks on one piece and soft nylon loops on the other." Fetched 2026-12-15.
 
@@ -55,13 +55,13 @@
 
 [^3]: Third Saturday Online: Rug Weaving, Utah Museum of Fine Arts. <https://umfa.utah.edu/third-saturday-online/rug-weaving/>. "should have “locked” in the first row because it is going over and under the opposite threads on the warp" Fetched 2026-12-15.
 
-[^4]: Theory of rubber conformation, Stiffness of Rubber, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/stiffness-of-rubber/rubber-conformation.php>. "Pulling on the chains makes the polymers uncoil." Fetched 2026-12-15.
+[^4]: Entropy in Polymers, The Fine Art of Materials Science Demonstrations, ed. Ainissa G. Ramirez, Southern Connecticut State University, p. 50. <https://crisp.southernct.edu/wp-content/uploads/2016/08/demoworks_final.pdf>. "When you stretch them, these molecular chains uncoil and align." Fetched 2026-12-20.
 
-[^5]: Theory of rubber conformation, Stiffness of Rubber, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/stiffness-of-rubber/rubber-conformation.php>. "As the molecules prefer to be coiled to a certain degree, rather than stretched out, the polymer molecules easily get tangled together." Fetched 2026-12-15.
+[^5]: Entropy in Polymers, The Fine Art of Materials Science Demonstrations, ed. Ainissa G. Ramirez, Southern Connecticut State University, p. 50. <https://crisp.southernct.edu/wp-content/uploads/2016/08/demoworks_final.pdf>. "Upon release of the stress, chains spring back into their random original shape." Fetched 2026-12-20.
 
-[^6]: Elastic deformation: Hooke's law and stiffness, Mechanical Properties of Materials, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/mechanical_properties/elastic.php>. "Below the yield strength, a material can restore its original shape once the stress is removed." Fetched 2026-12-15.
+[^6]: 12.4 Elasticity and Plasticity, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity>. "return to their original shape after the external forces (load) causing a deformation are removed." Fetched 2026-12-20.
 
-[^7]: Plastic deformation: strength and ductility, Mechanical Properties of Materials, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/mechanical_properties/plastic.php>. "where the material cannot recover to its original shape." Fetched 2026-12-15.
+[^7]: 12.4 Elasticity and Plasticity, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity>. "no longer behaves elastically but becomes permanently deformed." Fetched 2026-12-20.
 
 [^35]: Folding endurance of paper (MIT tester), TAPPI T 511 ballot draft, §4.3, PDF p. 2. <https://www.tappi.org/contentassets/58af997fbe9b4f40a7545ee183554082/2025/t511-b-2-d-1-sarg.pdf#page=2>. "Counter, for registering the number of double folds required to break the specimen" Fetched 2026-12-16.
 
@@ -79,9 +79,9 @@
 
 [^37]: Let it rain! New coatings make natural fabrics waterproof, MIT News, Massachusetts Institute of Technology. <https://news.mit.edu/2018/coatings-make-natural-fabrics-waterproof-0629>. "Fabrics that resist water are essential for everything from rainwear to military tents" Fetched 2026-12-15.
 
-[^15]: Bending moments and beam curvatures, Bending and Torsion of Beams, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/beam_bending/bend_moments.php>. "the axial strain, ε , is given by the ratio y / R" Fetched 2026-12-15.
+[^15]: 7.3: Bending moments and beam curvatures, DoITPoMS, Engineering LibreTexts. <https://eng.libretexts.org/Bookshelves/Materials_Science/TLP_Library_I/07%3A_Bending_and_Torsion_of_Beams/7.03%3A_Section_3->. "the axial strain, ε, is given by the ratio y / R" Fetched 2026-12-20.
 
-[^16]: Pole-vaulting, Bending and Torsion of Beams, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/beam_bending/pole_vaulting.php>. "This strain is compressive on the "inside" surface of the pole (coloured blue) and tensile on the "outside" surface (coloured red)." Fetched 2026-12-15.
+[^16]: 12.3 Stress, Strain, and Elastic Modulus, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus>. "The top surface of the shelf is in compressive stress and the bottom surface of the shelf is in tensile stress." Fetched 2026-12-20.
 
 [^12]: Sharing chemistry with the community: "Walking on Oobleck", Centre for Advanced Science Education, University of Waterloo. <https://uwaterloo.ca/centre-advanced-science-education/news/sharing-chemistry-community-walking-oobleck>. "Each particle of cornstarch is surrounded by water allowing the particles to move relatively easily past one another." Fetched 2026-12-15.
 
@@ -89,7 +89,7 @@
 
 [^14]: Oobleck Experiment, Department of Physics, University of Wisconsin–Madison. <https://www.physics.wisc.edu/outreach/oobleck-experiment/>. "if you apply pressure, it becomes a hard, solid-like object." Fetched 2026-12-15.
 
-[^19]: The bi-material strip, Thermal Expansion, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/thermal-expansion/bimaterial-strip.php>. "the difference in unconstrained lengths gives rise to internal stresses within the strip, causing it to bend." Fetched 2026-12-15.
+[^19]: 1.3 Thermal Expansion, University Physics Volume 2, OpenStax, Figure 1.6. <https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion>. "this strip bends to the right, because the metal on the left has expanded more than the metal on the right." Fetched 2026-12-20.
 
 [^33]: Lifting Weights with Paper, Figure 3, Physics Undergraduate Labs, University of Colorado Boulder. <https://physicslabs.colorado.edu/demos/mechanics/applications-of-newtons-laws/friction/lifting-weights-with-paper/>. "Hundreds of interleaved pages create thousands of friction interfaces, making them virtually impossible to pull apart." Fetched 2026-12-16.
 
@@ -109,20 +109,20 @@
 
 [^40]: Ring Spun Yarns, FAQ 4, NPTEL. <https://archive.nptel.ac.in/content/storage2/courses/116102038/download/faqmod4.pdf#page=1>. "Also low twist is required because of greater interfibre friction." Fetched 2026-12-16.
 
-[^20]: Why do cracks weaken a material?, Brittle Fracture, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/brittle_fracture/weaken.php>. "So the breaking strength falls by a greater factor than the reduction in cross-sectional area." Fetched 2026-12-15.
+[^20]: Using Strain Field Mining to Reveal the Spatial Distributions of Tensile, Fatigue, and Fracture Damage Accumulation in Paper, Yoon Joo Na, Georgia Institute of Technology, Figure 5.1, p. 77. <https://repository.gatech.edu/server/api/core/bitstreams/8b586aca-7b39-4c0f-80a0-6e5c11d6462b/content>. "The addition of a notch reduced the stiffness and strength of the paper" Fetched 2026-12-20.
 
-[^21]: Inglis and the crack tip stress idea, Brittle Fracture, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/brittle_fracture/crack_tip_stress.php>. "For a sharp crack, i.e. c >> b , the stress would be much greater at the crack tip" Fetched 2026-12-15.
+[^21]: Chapter 8: Mechanical Failure, Colorado State University, slides 9–10. <https://www.engr.colostate.edu/laboratories/ceramics/wp-content/uploads/sites/29/2017/10/Callister_ch08_ZC.pdf#page=9>. "Stress concentration at the tip of a micro-crack" Fetched 2026-12-20.
 
-[^22]: Toughness of composites and fibre pull–out, Fibre Composites, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/fibre_composites/toughness.php>. "A composite made from brittle constituents can have a surprisingly high toughness if a crack is repeatedly deflected at fibre/matrix interfaces." Fetched 2026-12-15.
+[^22]: Effect of Fiber Volume Fraction on Fracture Mechanics in Continuously Reinforced Fiber Composite Materials, Thomas Wasik, University of South Florida. <https://digitalcommons.usf.edu/etd/905/>. "a weak fiber-matrix interface that would blunt crack tips by crack deflection into the interface" Fetched 2026-12-20.
 
-[^23]: Hardness and work hardening, Mechanical Properties of Materials, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/mechanical_properties/hardness.php>. "Mohs scale for hardness is based on the ability of one natural sample of material to scratch another material visibly." Fetched 2026-12-15.
+[^23]: Mohs Hardness Scale, U.S. National Park Service. <https://www.nps.gov/articles/mohs-hardness-scale.htm>. "A mineral's hardness is a measure of its relative resistance to scratching" Fetched 2026-12-20.
 
-[^24]: Hardness and work hardening, Mechanical Properties of Materials, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/mechanical_properties/hardness.php>. "The harder the material is, the easier it is to leave a mark when scratching other softer materials" Fetched 2026-12-15.
+[^24]: Minerals Lesson #11, Volcano World, Oregon State University. <https://volcano.oregonstate.edu/minerals-lesson-11-link-works>. "the mineral is said to be less hard than the mineral that scratched it." Fetched 2026-12-20.
 
-[^17]: Maximising the beam stiffness, Bending and Torsion of Beams, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/beam_bending/beam_stiffness.php>. "This is done by using sectional shapes for which most of the sectional area is remote from the neutral axis." Fetched 2026-12-15.
+[^17]: The Future is Advanced Plastics and Composites, University of Tennessee, Knoxville. <https://fcmf.utk.edu/future-advanced-plastics-composites/>. "as much as possible of the material is placed in the flanges situated farthest from the center of bending or neutral axis." Fetched 2026-12-20.
 
-[^18]: Maximising the beam stiffness, Bending and Torsion of Beams, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/beam_bending/beam_stiffness.php>. "Sandwich panels are also in extensive use, for example in surf-boards, aircraft, skis etc" Fetched 2026-12-15.
+[^18]: A Technological Approach to Building Security, California Crime Prevention Officers Association, U.S. Department of Justice archive, PDF p. 126. <https://www.ojp.gov/pdffiles1/Digitization/52166NCJRS.pdf#page=126>. "paper honeycomb cores can increase the strength and stiffness greatly over that of the hollow core type." Fetched 2026-12-20.
 
 [^25]: 12.3 Stress, Strain, and Elastic Modulus, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus>. "Stress is generally defined as force per unit area." Fetched 2026-12-15.
 
-[^28]: Elastic deformation: Hooke's law and stiffness, Mechanical Properties of Materials, DoITPoMS, University of Cambridge. <https://www.doitpoms.ac.uk/tlplib/mechanical_properties/elastic.php>. "Materials possessing structural anisotropy may have different Young’s moduli in different directions." Fetched 2026-12-15.
+[^28]: Wood Handbook: Wood as an Engineering Material, USDA Forest Products Laboratory, chapter 5, pp. 5–1 to 5–2, hosted by Iowa State University. <https://www.intrans.iastate.edu/wp-content/uploads/2018/08/fpl_gtr190.pdf#page=100>. "it has unique and independent mechanical properties in the directions of three mutually perpendicular axes" Fetched 2026-12-20.

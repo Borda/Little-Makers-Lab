@@ -1,0 +1,47 @@
+title: Křeslo pro plyšáka
+question: 🔮 Odhadni – Jak hluboko klesne sedák se stejným plyšákem po vysunutí mřížky?
+materials:
+  - item: 📦 Pevný a tenký karton
+    alternative: krabice
+  - item: 🟨 Papírová páska
+tools:
+  - item: 🧸 Malý plyšák
+    detail: sed do 9 × 9 cm
+  - item: 📏 Pravítko
+  - item: ✏️ Tužka
+  - item: ✂️ Nůžky
+steps:
+  - 🧑 Postav křeslo a mřížku podle obrázků.
+  - S mřížkou změř výšku rysky. Posaď plyšáka na obrys. Změř znovu.
+  - Sundej plyšáka a vysuň mřížku. Změř prázdný sedák.
+  - Posaď stejného plyšáka stejně jako předtím a změř výšku.
+rows: [Mřížka, Prázdný (mm), Zátěž (mm)]
+variants: [Vsunuta, Vytažena, Opakování]
+reason: Mřížka tlačí zespodu na sedák a nese část váhy do boků. Podobně drží příčky pod sedákem skutečné židle.
+help: Dohlédněte na střih. Zkoušejte na stole jen s hračkou. Sundejte ji, když se karton začne lámat.
+challenges:
+  - Ukaž, kde se mřížka opírá.
+  - O kolik milimetrů klesl sedák?
+  - Tipni si výsledek po posunutí hračky ke straně. Zkus to.
+how: 🛠️ Sestav křeslo
+why: 💡 Pochop mřížku
+test: 🧪 Změř výšku
+improve: 🚀 Vylepši křeslo
+gap: Vnitřní šířka křesla
+construction:
+  - [
+      "Díly křesla",
+      "🧑 Z pevného kartonu vystřihni dno a opěradlo, obojí 12 × 12 cm. Připrav dva boky 10 × 6 cm a dvě lišty 10 × 2 cm. Z tenkého kartonu vystřihni sedák 12 × 10 cm. Uprostřed jeho přední hrany udělej rysku.",
+    ]
+  - [
+      "Boky a vodicí lišty",
+      "Na bocích ohni spodní 1 cm ven. Přilep patky shora ke dnu s vnitřní mezerou 10 cm. Přilep zezadu opěradlo. Přehni lišty podélně napůl do L. Přilep je k vnitřním stěnám, aby vodorovné hrany byly 3 cm nad dnem. Sedák přilep shora jen k bokům.",
+    ]
+  - [
+      "Mřížka ze tří žeber",
+      "🧑 Z pevného kartonu vystřihni dvě příčky 9,8 × 2 cm a středové žebro 9,5 × 2 cm. Do příček udělej zářez shora uprostřed, hluboký 1 cm. Do žebra udělej dva zářezy hluboké 1 cm zespodu, 2,75 a 6,75 cm od stejného konce. Šířka zářezů odpovídá tloušťce kartonu. Zasuň žebro do příček.",
+    ]
+  - [
+      "Zkus oba stavy",
+      "Zasuň konce příček na lišty ze směru od rysky k opěradlu. Mřížka se dotýká sedáku. Pod mřížkou musí zůstat mezera. Obkresli sed plyšáka uprostřed a při měření u okraje sleduj rysku. Sundej plyšáka. Vysuň mřížku a ukaž kamarádovi druhý pokus se stejným obrysem.",
+    ]

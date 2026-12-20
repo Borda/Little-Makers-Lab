@@ -4,11 +4,11 @@ The original local samples use US Letter. The current card uses A4. If the span 
 
 ## 🧪 Family trial
 
-Set two books of equal height 15 cm apart. Use three A4 sheets, one per trial. Leave the first flat. Fold both long edges up at right angles on the other sheets, 2 cm high on one and 4 cm on the other. Add identical light blocks to the centre one at a time. Record the largest number each bridge holds for three seconds.
+Set two books of equal height 15 cm apart. Use three A4 sheets, one per trial. Leave the first flat. Fold both long edges up at right angles on the other sheets, 2 cm high on one and 4 cm on the other. Add identical light blocks to the centre one at a time. Stop if the paper touches the table or a block falls. Record the last number the sheet held for three seconds. Remove the blocks and swap the sheet, leaving both books in place.
 
 ## 🧱 Middle support trial
 
-Allow another 10 minutes at an indoor table. Tape reused cardboard scraps into a stable, level stack as high as the books. Test the same intact 2 cm fold at a 15 cm gap. Keep the end books and load position fixed. In each trial read the height of the top of the same light load after 3 seconds. A higher reading means the middle bent less. Record equal readings if the ruler cannot resolve a difference. If the paper stays bent after unloading, start both trials again with a fresh sheet and a lighter load. The [drawing](drawings/extension.svg) shows the starting geometry and the ruler position.
+Allow another 10 minutes at an indoor table. Tape reused cardboard scraps into a stable, level stack as high as the books. Test the same intact 2 cm fold at a 15 cm gap. Keep the end books and load position fixed. In each trial read the height of the top of the same light block after 3 seconds. Have an adult hold the ruler upright beside the block with zero at the table. Read from the side with your eyes level with the top of the block. A higher reading means the middle bent less. Record equal readings if the ruler cannot resolve a difference. If the paper stays bent after unloading, start both trials again with a fresh sheet and a lighter load. The [drawing](drawings/extension.svg) shows the starting geometry and the ruler position.
 
 ## 📐 Model
 
@@ -35,6 +35,7 @@ The extension borrows the idea of measuring how far a structure deflects under a
 
 ## 📝 Changelog
 
+- **v1.2** — Keep the span open for all three folds and show unloading, reset and the separate support comparison.
 - Source folded edges, extra supports and the shelf analogy.
 - **v1.1** — Replace inaccessible sources for *One-sheet bridge* and update the supporting notes.
 - **v1.1** — Add checked-science sources, reword the folded-edge steps and clarify the adult measuring.

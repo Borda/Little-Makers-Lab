@@ -1,0 +1,13 @@
+version: v1.0
+model: tied-arch-bridge
+views:
+  preview: { position: [15, -33, 18], target: [0, 0, 1.6], scale: 30, size: [1440, 900] }
+  lab: { position: [15, -33, 18], target: [0, 0, 1.6], scale: 34, size: [1440, 660] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 19 cm
+comparison: drawings/with-and-without.svg

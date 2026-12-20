@@ -4,7 +4,9 @@ Compare two similarly sized, dry, open cones from the same pine. Follow the same
 
 ## 🔬 Evidence and scope
 
-Reyssat and Mahadevan measured how unequal swelling in the tissues bends pine scales. Their wetting and drying times varied among scales and species. The 30-minute endpoint comes from a classroom soaking activity. The card uses room-temperature water, one dry comparison and three observations instead of heating a cone. Complete closure by that time depends on the sample. This compares direct wetting and a dry bowl. Air humidity alone would require a separate test. [Scale study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2838359/) · [Nature Alberta activity](https://naturealberta.ca/pinecone-investigation/)
+Reyssat and Mahadevan measured how unequal swelling in the tissues bends pine scales. Their wetting and drying times varied among scales and species. The 30-minute observation point comes from the cold-water test in Nature Alberta’s *Investigating Pinecones: Nature’s Weather Detectives* (step 5, checked 2026-12-20). The card uses room-temperature water, one dry comparison and three observations instead of heating a cone. Complete closure by that time depends on the sample. This compares direct wetting and a dry bowl. Air humidity alone would require a separate test. [Scale study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2838359/)
+
+Washington State University’s overnight experiment also pairs a soaked cone with a dry one.[^5] The card uses a shorter observation period.
 
 ## 🧺 Site and supplies
 
@@ -24,8 +26,11 @@ The model shows the two cones and the saucer lifted at observation time. Scale a
 
 ## 📝 Changelog
 
+- **v1.1** — Distinguish the short observation from Washington State University’s overnight pinecone test.
 - **v1.1** — Add checked-science sources, wool tie-on setup and new walkthrough and scale drawings.
 - **v1.0** — Introduce *Wet and dry pine cones* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^5]: Pinecones Are NOT Fruit, but They Are Prehistoric!, Washington State University and Master Gardener Foundation of King County, “Experimenting with Pinecones”, p. 7. <https://s3.wp.wsu.edu/uploads/sites/2058/2021/03/Pineconesnotfruitbutprehistoric.pdf>. "Take the other cone and place it in the empty jar about 1 foot away from the other jar." Fetched 2026-12-20.
 
 [^1]: Hygromorphs: from pine cones to biomimetic bilayers, Reyssat and Mahadevan, Harvard University, J R Soc Interface 2009;6:951-957, hosted by PubMed Central. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2838359/>. "Using the pine cone as an example that opens when dried and closes when wet" Fetched 2026-12-15.
 

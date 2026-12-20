@@ -14,7 +14,7 @@ The miniature [model](scripts/landmark_map.py) uses a 20 × 15 cm ground tile an
 
 ## 📚 Sources
 
-- Aligning a map with what the observer sees is an explicit fieldwork skill in the [Ordnance Survey geography curriculum guide](https://www.ordnancesurvey.co.uk/documents/resources/designing-a-geography-curriculum-secondary-greyscale.pdf). This activity adapts it to a fixed station and a third check target.
+- The [East Bay Regional Park District guidebook](https://www.ebparks.org/sites/default/files/2013-trails-challenge-guidebook.pdf#page=5) teaches map orientation by matching visible landmarks. This activity adapts the method to a fixed station and a third check target.
 - The weather and permitted-site checks follow the [project's outdoor instructions](../../guide/langs/en.md#-taking-the-workshop-outside).
 
 ## 🔬 Checked science
@@ -28,6 +28,6 @@ The miniature [model](scripts/landmark_map.py) uses a 20 × 15 cm ground tile an
 - **v1.1** — Rewrite the prediction question and turn test steps, and add checked-science sources.
 - **v1.0** — Introduce *Map by landmarks* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Designing a coherent geography curriculum for 11-16 year olds, Ordnance Survey. <https://www.ordnancesurvey.co.uk/documents/resources/designing-a-geography-curriculum-secondary-greyscale.pdf>. "An important map skill is orientating the map to match the location and direction of view of the map user, either whilst conducting fieldwork" Fetched 2026-12-15.
+[^1]: 2013 Trails Challenge Guidebook, Orienting Your Map by Your Surroundings, East Bay Regional Park District. <https://www.ebparks.org/sites/default/files/2013-trails-challenge-guidebook.pdf#page=5>. "Simply turn the map so the position of your surroundings matches the position on the map." Fetched 2026-12-20.
 
 [^2]: Basic Land Navigation, National Wildfire Coordinating Group, p. 111, Table 6-1. <https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo249583/pdf/GOVPUB-A13-PURL-gpo249583.pdf#page=112>. "Select two prominent topographical features or landmarks that are visible to you and shown on the map." Fetched 2026-12-16.

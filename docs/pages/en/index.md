@@ -6,6 +6,8 @@ find_hint: Search for a project, a chapter or a material such as paper. Time fil
 step_hint: Illustrated instructions, materials and free printable guide.
 responses: [It worked, We adapted the guide, Unclear step, Improvement idea]
 discussion: GitHub Discussions
+repo_stars: Stars
+repo_forks: Forks
 discuss: Find related discussions
 start_thread: Start a discussion
 discussion_hint: Have a question or a new idea? Include this page’s link in your post so readers of either language can find the conversation.

@@ -18,7 +18,7 @@
 
 - principle: A ramp reduces the force by increasing the distance over which the force acts, so a longer path to the same height needs less force.[^7][^8]
 - case loading-ramp: A longer ramp to the same height needs a smaller pull and a longer path.[^7][^8]
-- case path: A switchback trail keeps a moderate grade by going one way, reversing, and climbing again.[^9]
+- case path: Switchbacks can keep a trail at a gentle grade as it winds across a hillside.[^9]
 - case cardboard-wedge: A wedge is two inclined planes back to back.[^10] Friction grows with the force pressing surfaces together, which is why a pressed wedge grips.[^11] Simplified: the "pressing" part is the general friction rule. No source describes a door wedge specifically.
 
 ## 🔬 screw
@@ -60,7 +60,7 @@
 
 - principle: If the belt does not slip, the belt speed equals the edge speed of both pulleys.[^28] So the smaller reel, with the shorter circumference, turns more times. The second sentence follows from the first (rim speed = radius × turning rate). Real belts slip somewhat.
 - case reel-drive: Same rim speed on both reels, so the small reel completes more turns.[^28]
-- case turntable: A belt-drive turntable has a motor and a belt connected to the platter.[^31] Simplified: the source does not state that the platter is slower than the motor pulley. That follows from the belt relation in the principle.
+- case turntable: A belt-drive turntable uses a belt to transmit motion from the motor to the platter.[^31] For a larger driven pulley, the lower turning rate follows from the belt relation in the principle.
 - case dryer: The belt and motor rotate the dryer drum.[^32] Simplified: the source is a student project report.
 
 ## 🔬 meshing-gears
@@ -86,7 +86,7 @@
 
 [^8]: Physics, §9.3 Simple Machines, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "The down side is that you must exert the force over a greater distance" Fetched 2026-12-15.
 
-[^9]: Ice Age National Scenic Trail Handbook, National Park Service. <https://home.nps.gov/iatr/getinvolved/upload/2021-508_Ice-Age-National-Scenic-Trail-Handbook.pdf>. "they continue the trail on a moderate grade in one direction, then reverse direction, and continue to climb at a moderate grade" Fetched 2026-12-15.
+[^9]: Old Growth Ridge National Recreation Trail, Bureau of Land Management. <https://www.blm.gov/visit/old-growth-ridge-national-recreation-trail>. "This 1.4-mile alternative has eight switchbacks to maintain a gentle grade on your way back to the trailhead." Fetched 2026-12-20.
 
 [^10]: Physics, §9.3 Simple Machines, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "A wedge is simply two inclined planes back to back." Fetched 2026-12-15.
 
@@ -112,7 +112,7 @@
 
 [^21]: The Mechanics of Friction in Rope Rescue, S. W. Attaway, International Technical Rescue Symposium paper hosted by MIT. <https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf>. "the number of wraps will dramatically increase the frictional force" Fetched 2026-12-15.
 
-[^22]: Introduction to Mechanisms, ch. 5 Planar Linkages, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt5.html>. "This configuration translates a rotational motion into a translational one" Fetched 2026-12-15.
+[^22]: Design and Analysis of an Oscillating Mechanism for Applications in a Bone Saw, Sara DeVore, Tufts University, p. 12 and Fig. 11. <https://dl.tufts.edu/concern/pdfs/w9505b77k>. "converts rotary motion to linear oscillating motion" Fetched 2026-12-20.
 
 [^23]: How The Stiching Mechanism of A Sewing Machine Works, 2.972 course report, MIT. <https://web.mit.edu/2.972/www/reports/sewing_machine/sewing_machine.htm-1>. "depends on the radius of the lever" Fetched 2026-12-15.
 
@@ -126,7 +126,7 @@
 
 [^28]: 11.2 Belt- and Gear-Driven Systems, Mechanics Map, Engineering LibreTexts. <https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_Map_(Moore_et_al.)/11:_Rigid_Body_Kinematics/11.2:_Belt-_and_Gear-Driven_Systems>. "the speed of the belt will be the same as the speed of the edge of each of the two pulleys" Fetched 2026-12-15.
 
-[^31]: Physics of the Turntable: Drive System, Physics 211, University of Alaska Fairbanks. <http://ffden-2.phys.uaf.edu/211_fall2004.web.dir/Michael_Wright/driveSystem.html>. "Belt drive systems consist of a motor and a belt that is connected to the platter on which the record sits" Fetched 2026-12-15.
+[^31]: W.A.R.P. the Wirelessly Accessible Record Player, University of Central Florida senior design report, §3.1.1.1 Belt Drive, p. 6. <https://www.ece.ucf.edu/seniordesign/fa2017sp2018/g15/documentation/Senior%20Design%202%20Final%20Report.pdf>. "turns the belt, which turns the bearing, and in turn rotates the platter." Fetched 2026-12-20.
 
 [^32]: Dryer Fires: Improving Clothes Dryer Safety, Interactive Qualifying Project report, Worcester Polytechnic Institute. <https://digital.wpi.edu/downloads/f4752h21b>. "The belt and motor rotate the drum" Fetched 2026-12-15.
 
@@ -134,4 +134,4 @@
 
 [^30]: 11.2 Belt- and Gear-Driven Systems, Mechanics Map, Engineering LibreTexts. <https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_Map_(Moore_et_al.)/11:_Rigid_Body_Kinematics/11.2:_Belt-_and_Gear-Driven_Systems>. "the speed of the teeth at the point of contact will be the same" Fetched 2026-12-15.
 
-[^33]: Introduction to Mechanisms, §7.6.1 Velocity Ratio, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt7.html>. "the velocity ratio of a pair of gears is the inverse ratio of their number of teeth" Fetched 2026-12-16.
+[^33]: Gears for Motors, Physical Computing Makerspace, University of Massachusetts Amherst, Gear ratio and Speed and torque. <https://make.cs.umass.edu/uc/gears.html>. "Ratio = driven teeth ÷ driver teeth." Fetched 2026-12-20.

@@ -37,6 +37,8 @@ Never look into the light or aim it at eyes. An adult checks that the battery co
 
 ## 📝 Changelog
 
+- **v1.2** — Show the audience on the opposite side of the screen from the torch.
+
 - **v1.1** — Refresh the sources and supporting notes for *Shadow theatre*.
 
 - **v1.1** — Add checked-science sources behind each shadow claim.

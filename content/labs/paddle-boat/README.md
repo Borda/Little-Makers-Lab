@@ -14,7 +14,7 @@ Build at a table, test in a bathtub with nobody in it or in a long plastic basin
 
 The repeat shows whether the same winding always gives the same direction. A friend can predict a direction, then the child winds, releases and points to the lower blade to explain what they saw. The boat dries on a shelf with the paddle left in the band.
 
-**Why it moves.** When the child lets go, the twisted band turns the wheel back the opposite way. Only the lower blade reaches the water. It pushes the water one way and the water pushes the blade, and with it the boat, the other way. This is the same pair of forces NASA Glenn Research Center describes in its *Beginner's Guide to Aeronautics: Newton's Laws of Motion*, where an engine pushes exhaust backwards and is pushed forwards. A canoe paddle or a duck's foot does the same in water. The card states the cause, not which winding wins, so the child finds the answer by testing.
+**Why it moves.** When the child lets go, the twisted band turns the wheel back the opposite way. Only the lower blade reaches the water. It pushes the water one way and the water pushes the blade, and with it the boat, the other way. OpenStax illustrates the same pair of forces with a swimmer pushing off a pool wall. A canoe paddle or a duck's foot does the same in water. The card states the cause, not which winding wins, so the child finds the answer by testing.
 
 **Safety.** Strongly recommend adult help with water even indoors. Stay close throughout, keep the basin on the floor and run only a few centimetres of water. For supervision around water at home, follow the American Academy of Pediatrics policy statement *Prevention of Drowning*. Empty the tub or basin straight after play and wipe up spills. Never take this boat to a pond, river or pool. Only the adult cuts the carton and the skewer points. Keep the rubber band and cut-off skewer points away from children under three.
 
@@ -42,12 +42,14 @@ The checks establish static fit. Trim from the overhanging stern, the grip of th
 
 ## 🔬 Checked science
 
-- When something pushes water backwards, the water pushes it forwards, so a paddle blade pushing water one way pushes the boat the other way.[^1][^2] The seamanship guide describes boat propellers and NASA Glenn states the law. A paddle in a basin uses the same pair of forces. The card claims the cause, not which winding direction wins.
+- When something pushes water backwards, the water pushes it forwards, so a paddle blade pushing water one way pushes the boat the other way.[^1][^2] The seamanship guide describes boat propellers and OpenStax states the law. A paddle in a basin uses the same pair of forces. The card claims the cause, not which winding direction wins.
 - A twisted rubber band stores energy and gives it back when it untwists, which turns the wheel back.[^3] The source names twisting as a way to store elastic energy; how many turns this band holds is for the physical trial.
 - Young children must never be left alone near water, even for a moment, and an adult with swimming skills stays within arm's length.[^4] This is why the card asks for an adult at the water and allows only a bathtub or basin.
 - Small objects are a choking risk for young children, so the rubber band, tape and cut-off skewer points stay out of their reach.[^5]
 
 ## 📝 Changelog
+
+- **v1.0** — Explain the paddle’s reaction force using Newton’s third law.
 
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 
@@ -57,7 +59,7 @@ The checks establish static fit. Trim from the overhanging stern, the grip of th
 
 - **v1.0** — Introduce *Paddle boat* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Newton's Laws of Motion, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "Whenever one object exerts a force on a second object, the second object exerts an equal and opposite force on the first." Fetched 2026-12-15.
+[^1]: 4.4 Newton’s Third Law of Motion: Symmetry in Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces>. "the first body experiences a force that is equal in magnitude and opposite in direction" Fetched 2026-12-20.
 
 [^2]: Understanding Propellers and Rudders, The Art of Seamanship, chapter 9, California State Parks. <https://www.parks.ca.gov/pages/28702/files/Section%203%20-%20The%20Art%20of%20Seamanship%20-%20Chapter%209.pdf>. "creates an opposite forward thrust at the propellers" Fetched 2026-12-15.
 

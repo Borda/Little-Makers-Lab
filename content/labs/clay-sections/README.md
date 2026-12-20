@@ -1,6 +1,6 @@
 # 🟤 Clay cross-sections
 
-A cut across a round cylinder gives a circle. An oblique plane that clears both ends gives an ellipse. Compare three fresh faces by measuring their widest points. The clay, roll dimensions and cut position stay fixed. Only the angle changes. [Didax Visual Math Dictionary, Conic Sections](https://www.didax.com/media/pdf/visual-math-dictionary/2-5278_Conic_Sections.pdf#page=1)
+A cut across a round cylinder gives a circle. An oblique plane that clears both ends gives an ellipse. Compare three fresh faces by measuring their widest points. The clay, roll dimensions and cut position stay fixed. Only the angle changes.
 
 ## 🧪 Family trial
 
@@ -16,19 +16,16 @@ Physical deformation, repeatability, printed proof and child testing are pending
 
 ## 🔬 Checked science
 
-- A cut across a cylinder gives a circle and a slanted (oblique) cut gives an oval, an ellipse.[^1][^2][^3] The first source is a commercial educational publisher, so it is a weaker kind of source; the second source (NASA) states the same circle and ellipse rule for a cone, not a cylinder.
-- Cords and strings are a strangulation hazard for small children, so the floss is kept away from toddlers.[^4] The source speaks about blind and curtain cords; the same hazard applies to a loose floss strand.
+- A cut perpendicular to a round cylinder's axis gives a circle. A slanted cut that clears both ends gives an ellipse.[^1]
+- Cords and strings are a strangulation hazard for small children, so the floss is kept away from toddlers.[^2] The source speaks about blind and curtain cords; the same hazard applies to a loose floss strand.
 
 ## 📝 Changelog
 
+- **v1.2** — Cite Colorado State University for oblique cuts through a cylinder.
 - **v1.2** — Add checked-science sources, rename variant C to Steeper and clarify the floss cut steps.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Clay cross-sections* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Visual Math Dictionary: Cross-Sections and Conic Sections, Didax Educational Resources. <https://www.didax.com/media/pdf/visual-math-dictionary/2-5278_Conic_Sections.pdf>. "Cutting a cylinder horizontally produces a circular" Fetched 2026-12-15.
+[^1]: Math 474, Day 23, Example: A Cylinder, p. 1, Colorado State University. <https://www.math.colostate.edu/~clayton/teaching/m474f17/lectures/day23.pdf>. "Cutting a cylinder at an angle θ gives an ellipse." Fetched 2026-12-20.
 
-[^2]: Visual Math Dictionary: Cross-Sections and Conic Sections, Didax Educational Resources. <https://www.didax.com/media/pdf/visual-math-dictionary/2-5278_Conic_Sections.pdf>. "Cutting a cylinder obliquely produces an elliptical (oval)" Fetched 2026-12-15.
-
-[^3]: Comet Kohoutek: A Teachers' Guide With Student Activities (NASA TM X-70210), NASA. <https://ntrs.nasa.gov/api/citations/19740020208/downloads/19740020208.pdf>. "When the plane is tipped at an angle to the axis, one obtains an ellipse" Fetched 2026-12-15.
-
-[^4]: Play time, Health Canada. <https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/consumer-education/your-child-safe/play-time.html>. "can pose strangulation or entanglement hazards for babies and young children" Fetched 2026-12-15. (read through the page-fetch tool only; a script could not open the page)
+[^2]: Play time, Health Canada. <https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/consumer-education/your-child-safe/play-time.html>. "can pose strangulation or entanglement hazards for babies and young children" Fetched 2026-12-15. (read through the page-fetch tool only; a script could not open the page)

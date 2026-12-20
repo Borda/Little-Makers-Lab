@@ -1,8 +1,8 @@
 # Link checker settings shared by the pre-commit hook (adds --offline) and the CI job.
-# Check every Markdown and HTML file for broken local links and anchors and, in CI, for dead web links.
+# CI checks local links on every change and all web links on scheduled and manual runs.
 no_progress = true
-# Pull request runs keep the cache, so a link that answered is not requested again for a day.
-# Errors are never cached; a push to main and the weekly run restore no cache.
+# CI starts cold. Only the retry within a job reuses successful responses.
+# Do not carry HTTP errors into the retry.
 max_cache_age = "1d"
 cache_exclude_status = "..200, 300.."
 max_retries = 2

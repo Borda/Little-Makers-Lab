@@ -1,5 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<g stroke-linecap="round" stroke-linejoin="round">
-<g opacity=".45"><g transform="translate(13 111) scale(0.93)"><circle cx="24" cy="62" r="15" fill="#203744" stroke="#203744" stroke-width="3"/><circle cx="110" cy="62" r="15" fill="#203744" stroke="#203744" stroke-width="3"/><circle cx="24" cy="62" r="6" fill="#d4dbd9" stroke="#203744" stroke-width="3"/><circle cx="110" cy="62" r="6" fill="#d4dbd9" stroke="#203744" stroke-width="3"/><path d="M2 32H27L42 11H79L95 32H134V57H2Z" fill="#6db9a8" stroke="#203744" stroke-width="3"/><path d="M35 32L46 16H76L87 32Z" fill="#497181" stroke="#203744" stroke-width="3"/><rect x="124" y="37" width="8" height="7" rx="2" fill="#ffe795" stroke="#203744" stroke-width="1"/></g><rect x="116" y="155" width="64" height="7" rx="2" fill="#e7c296" stroke="#203744" stroke-width="3"/><rect x="157" y="144" width="38" height="7" rx="2" fill="#e7c296" stroke="#203744" stroke-width="3"/></g><rect x="154" y="154" width="29" height="7" rx="2" fill="#e7c296" stroke="#203744" stroke-width="3"/><circle cx="169" cy="146" r="5" fill="#b57332" stroke="#203744" stroke-width="3"/><circle cx="169" cy="152" r="17" fill="none" stroke="white" stroke-width="8"/><circle cx="169" cy="152" r="17" fill="none" stroke="#1766a5" stroke-width="4"/><path d="M179 136L217 76M182 164L214 177" fill="none" stroke="#1766a5" stroke-width="2.4"/><path d="M215 133h83l8 3 8 -3 8 3 8 -3v14l-8 3 -8 -3 -8 3 -8 -3h-83Z" fill="#e7c296" stroke="#203744" stroke-width="3"/><path d="M250 112h117v14h-117Z" fill="#e7c296" stroke="#203744" stroke-width="3"/><path d="M278 85v73m6 -73v73m-13 -74h20" fill="none" stroke="#b57332" stroke-width="4"/><path d="M267 163h28" fill="none" stroke="#ffe795" stroke-width="9"/><path d="M271 160l9 -3 11 3" fill="none" stroke="#203744" stroke-width="2"/><path d="M250 70v10M281 70v10M250 75H281" fill="none" stroke="#1766a5" stroke-width="2.2"/><text x="265.5" y="68" text-anchor="middle" fill="#203744" font-family="sans-serif" font-weight="bold" font-size="26">6 mm</text><path d="M305 77L305 108" fill="none" stroke="#1766a5" stroke-width="3.5"/><path d="M305 108L310.0 97.0L300.0 97.0Z" fill="#1766a5" stroke="#1766a5" stroke-width="1"/>
-</g>
+  <title>Tape the short card to the rear deck and turn the longer card around the split pin</title>
+  <g stroke="#203744" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity=".45">
+      <path d="M13 136h18l16-20h40l15 20h22v20H13Z" fill="#6db9a8"/>
+      <path d="M38 136l12-16h33l12 16Z" fill="#497181"/>
+      <circle cx="39" cy="160" r="13" fill="#203744"/>
+      <circle cx="104" cy="160" r="13" fill="#203744"/>
+      <circle cx="39" cy="160" r="5" fill="#d4dbd9"/>
+      <circle cx="104" cy="160" r="5" fill="#d4dbd9"/>
+      <path d="M106 131h49v7h-49Z" fill="#e7c296"/>
+      <path d="M107 129h17" stroke="#ffe795" stroke-width="6"/>
+      <path d="M140 123h68v7h-68Z" fill="#e7c296"/>
+      <circle cx="194" cy="157" r="16" fill="#203744"/>
+      <circle cx="194" cy="157" r="7" fill="#f7b75d"/>
+    </g>
+    <path d="M134 131h21v7h-21Zm6-8h20v7h-20Z" fill="#e7c296"/>
+    <path d="M147 119v21" stroke="#b57332" stroke-width="4"/>
+    <circle cx="147" cy="130" r="18" fill="none" stroke="white" stroke-width="8"/>
+    <circle cx="147" cy="130" r="18" fill="none" stroke="#1766a5" stroke-width="3.6"/>
+    <path d="M161 117 221 74m-60 68 60 41" fill="none" stroke="#1766a5" stroke-width="2"/>
+    <path d="M270 103h95q-7 2 0 5t0 5l-2 2h-93Z" fill="#e7c296"/>
+    <path d="M228 122q7 2 0 5t0 5l2 2h98v-12Z" fill="#e7c296"/>
+    <path d="M290 88h18m-9 0v48m0 0-13 6m13-6 13 6" fill="none" stroke="#b57332" stroke-width="4"/>
+    <path d="M282 144h35" stroke="#ffe795" stroke-width="7"/>
+    <path d="M270 93V71m29 9v-9m-29 4h29m0 63v21m29-21v21m-29-4h29" fill="none" stroke="#1766a5" stroke-width="2"/>
+    <path d="M337 166q18 5 22-20m0 0-7 6m7-6 4 9" fill="none" stroke="#1766a5" stroke-width="2.5"/>
+  </g>
+  <g fill="#203744" font-family="sans-serif" font-weight="bold" font-size="26" text-anchor="middle">
+    <text x="284" y="65">6 mm</text>
+    <text x="313" y="185">6 mm</text>
+  </g>
 </svg>

@@ -1,7 +1,7 @@
-"""Build the common ramp and show two illustrative fronts at different distances.
+"""Build the common ramp and show two equal starting portions.
 
 Purpose: Let readers match the smooth board, the support, the lanes and the village mark to a tabletop setup.
-Scope: Read centimetres from the isolated geometry record. Each smooth patch is an illustrative stopped flow on the
+Scope: Read centimetres from the isolated geometry record. Each smooth patch represents a starting portion on the
     same surface. It supplies neither a predicted travel distance nor a physical comparison of the liquids.
 Usage: Run make model lava-flows or make render lava-flows from the repository root.
 Outputs: Populate the shared Blender studio with a ramp, spill tray, book, two flowing shapes and two tape marks.
@@ -110,9 +110,12 @@ def assemble() -> None:
             sticker = box("Position marker", surface_pose @ Vector((x, y, 0.02)), (0.31, 1.0, 0.04), colour, 0.01)
             sticker.rotation_euler.y = slope
 
-    # Place differently shaped example fronts in equal lanes without treating them as measurements.
+    # Show equal starting portions in separate lanes before either flow advances.
     offset = d["lane_offset"]
-    for name, lane, reach, colour in (("Honey example", -offset, 14, honey), ("Ketchup example", offset, 6, ketchup)):
+    for name, lane, reach, colour in (
+        ("Honey portion", -offset, 3.2, honey),
+        ("Ketchup portion", offset, 3.2, ketchup),
+    ):
         shape = _trace(name, start, lane, reach, surface_pose, colour)
         back_to_board = surface_pose.inverted()
         positions = [back_to_board @ v.co for v in shape.data.vertices]

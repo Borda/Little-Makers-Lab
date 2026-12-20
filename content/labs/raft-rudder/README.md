@@ -21,12 +21,13 @@ The draft and balance in the opening view are modeled. Flotation, stability, tap
 
 ## 🔬 Checked science
 
-- The water flowing past the hull is what turns the boat once the rudder is angled.[^1] The card's picture of water hitting the blade and pushing the stern aside is a simplified model. The source says the rudder sets the hull at an angle to the flow.
+- Water flowing past an angled rudder pushes the stern sideways, opposite to the direction the blade deflects the water.[^1] The source describes flow from a propeller. Here the boat glides through the water after a push.
 - A rudder deflected to one side produces a sideways force at the tail that turns the vehicle about its centre.[^2] The source is for an aircraft, and the boat rudder works in the same way in water.
 - Keep the basin under adult supervision even with a little water in it and empty it immediately after use.[^3] The 4 cm depth and keeping the child out of the water are design choices.
 
 ## 📝 Changelog
 
+- **v1.2** — Cite the New York vessel guide for the sideways push on the stern.
 - **v1.2** — Replace inaccessible sources for *Boat with a rudder* and update the supporting notes.
 - **v1.2** — Rewrite the rudder reason and steps, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
@@ -34,6 +35,6 @@ The draft and balance in the opening view are modeled. Flotation, stability, tap
 
 [^3]: Water Safety Tips, U.S. Consumer Product Safety Commission, publication 210, p. 2. <https://www.cpsc.gov/s3fs-public/210.pdf#page=2>. "Never leave a container such as a bucket with even a small amount of liquid unattended. When finished using a container, empty it immediately." Fetched 2026-12-15.
 
-[^1]: Ship Maneuverability, Chapter 9, United States Naval Academy. <https://www.usna.edu/NAOE/_files/documents/Courses/EN400/02.09%20Chapter%209.pdf>. "It is a common misconception that the rudder turns a ship. In fact, the rudder is analogous to the flaps on an aircraft wing." Fetched 2026-12-15.
+[^1]: Public Vessel Operator’s Study Guide, Rudders, New York State Parks, Recreation and Historic Preservation. <https://parks.ny.gov/sites/default/files/VesselOperatorsLicenseGuide2024.pdf#page=14>. "Moving the rudder to the right deflects the discharge current to the right, thus forcing the stern to the left." Fetched 2026-12-20.
 
-[^2]: Rudder - Yaw, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rud.html>. "With greater rudder deflection to the left as viewed from the back of the aircraft, the force increases to the right." Fetched 2026-12-15.
+[^2]: Pilot’s Handbook of Aeronautical Knowledge, Federal Aviation Administration, chapter 6, Rudder, figure 6-15. <https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf>. "When the rudder is deflected into the airflow, a horizontal force is exerted in the opposite direction." Fetched 2026-12-20.

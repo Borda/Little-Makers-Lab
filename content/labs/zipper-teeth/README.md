@@ -1,6 +1,6 @@
 # 🔍 Zip under a magnifying glass
 
-Watch a single household zip close and compare tooth alignment behind the slider, at its mouth and ahead of it. Advance the same slide by a little and see whether the pattern moves with it. [YKK's explanation of the slider and elements](https://www.ykk.com/english/ykk/tech/01.html) grounds the explanation. The one-centimetre observations are an adaptation for a child using a ruler at the table. Use large, visible moulded teeth. A coil zip can look different.
+Watch a single household zip close and compare tooth alignment behind the slider, at its mouth and ahead of it. Open the zip halfway to reset and repeat. The one-centimetre observations are an adaptation for a child using a ruler at the table. Use large, visible moulded teeth. A coil zip can look different.
 
 ## 📐 Geometry
 
@@ -10,6 +10,13 @@ The studio stages a 14 cm zip with a tooth pitch of 0.34 cm. The two rows are of
 
 Use a zip already attached to a bag or jacket. Estimated consumables cost is CZK 0 with household supplies. Borrow a magnifier or use an available camera's zoom. Test indoors with the bag flat. Stop if the slider jams. Keep magnifiers away from direct sun. Family use and print trials are pending.
 
+## 🔬 Checked science
+
+- A slider brings the two facing rows of teeth together on a jacket or bag, so the teeth interlock.[^1] The slider casing hides some of the path. Record what you can actually see at its ends.
+
 ## 📝 Changelog
 
+- **v1.1** — Pause at the slider mouth and compare the same three points again after resetting the zip.
 - **v1.0** — Introduce *Zip under a magnifying glass* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Cliff: the automatized zipper, Global Fashion Conference 2016, The Zipper Mechanism, hosted by Eindhoven University of Technology. <https://pure.tue.nl/ws/files/52484647/Cliff_The_automatized_zipper.pdf#page=4>. "pushed the elements towards each other and latched into a gap on the opposite side." Fetched 2026-12-20.

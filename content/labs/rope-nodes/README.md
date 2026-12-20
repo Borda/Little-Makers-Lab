@@ -4,11 +4,11 @@ Ages 6–12 with an adult, about 25 minutes, outdoors or in a hall. Does the sam
 
 ## 🧪 Family trial
 
-No family trial has been run. Use a flat, smooth surface that is dry and free of walkers, such as a school hall or a quiet paved yard. Provide a skipping rope or 3 m of rope, a 25 cm ribbon or strip of cloth, a 40 cm strip of tape, a post or bench leg that does not move, and a 3 m tape measure.
+No family trial has been run. Use a flat, smooth surface that is dry and free of walkers, such as a school hall or a quiet paved yard. Provide a skipping rope or 3 m of rope, a 25 cm ribbon or strip of cloth, a 40 cm strip of tape, and a post or bench leg that does not move.
 
 1. An adult wraps the rope once round the post at the child's waist height and ties it firmly. About 40 cm of rope goes into the turn and knot, leaving about 260 cm free.
 2. The child brings the handle to the post. The rope folds in half and the ribbon is tied at the fold, which is the middle of the free rope.
-3. The child measures 3 m from the post and sticks the tape across. Toes touch the tape, the handle is held at waist height and the rope is pulled straight but not tugged.
+3. The child holds the free end in front at waist height and steps back until the rope is straight. The adult sticks tape at the child's toes to mark the standing position for every run.
 4. Predict, then wiggle the hand side to side slowly and count the arcs. Repeat from the same place faster, and faster still. Note whether the ribbon swings widely or hardly at all.
 5. Challenge: tie the ribbon a third of the way from the post and try again.
 
@@ -20,7 +20,7 @@ Keep the post, rope, ribbon, standing place and height of the hand the same in e
 
 **Safety.** Only a post that cannot topple is used. An adult ties the knot. Never wrap the rope round a hand, wrist or neck. Keep a 2 m strip around the rope free of walkers and keep toddlers away from cords, following the Consumer Product Safety Commission guidance on strings and straps. Stop in wet weather or on a slippery surface. No fire, no water.
 
-**Estimated budget.** Allow about CZK 0–50 for a ribbon and tape. Borrow the skipping rope, the post or bench, and the tape measure. These are planning estimates with no purchases or price survey.
+**Estimated budget.** Allow about CZK 0–50 for a ribbon and tape. Borrow the skipping rope and use an existing fixed post or bench. These are planning estimates with no purchases or price survey.
 
 ## 📐 Geometry
 
@@ -59,6 +59,7 @@ So the middle ribbon should stay at a node for two arcs only, and a ribbon tied 
 
 ## 📝 Changelog
 
+- **v1.1** — Mark the standing position after tying and straightening the rope.
 - **v1.0** — Introduce *Waves on a rope* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 16.6 Standing Waves and Resonance, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance>. "When two identical waves are moving in opposite directions, the resultant wave is a standing wave." Fetched 2026-12-15.

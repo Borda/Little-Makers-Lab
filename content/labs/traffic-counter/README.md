@@ -54,6 +54,7 @@ No physical trial has been recorded. Open questions for the trial are whether th
 
 ## 📝 Changelog
 
+- **v1.2** — Specify wheel, lever, strip and wedge dimensions and show how the counting mechanism fits.
 - **v1.1** — Show digits on the rendered wheel and list the paper circle and numbering in both languages.
 - **v1.0** — Introduce *Traffic counter* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

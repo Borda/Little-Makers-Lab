@@ -39,15 +39,16 @@ Only geometry has been checked. Kinking, tape adhesion, visibility, settling, th
 
 ## 📝 Changelog
 
+- **v1.1** — Cite Stony Brook’s demonstration of equal water levels and pressure at depth.
 - Drop shop and craft supervision links and keep the practical notes.
 - Source liquid levels and explain the open watering-can analogy.
 - **v1.1** — Cite LSU’s rules on spills and pipetting.
 - **v1.1** — Add checked-science sources, reword the question and steps, and flag the unverified watering-can example.
 - **v1.0** — Introduce *Connected vessels* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Equilibrium Tubes, UC Santa Cruz Physics Demonstration Room. <https://ucscphysicsdemo.sites.ucsc.edu/physics-5b6b-demos/equilibrium-tubes/>. "the fluid level in all the connected tubes is the same regardless of the shape." Fetched 2026-12-15.
+[^1]: F1-06 Water Seeks Its Own Level, Stony Brook University Physics Lab Demo. <https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level>. "The water level in the four different tubes is the same" Fetched 2026-12-20.
 
-[^2]: F1-06 Water Seeks Its Own Level, Stony Brook University Physics Lab Demo. <https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level>. "To show that pressure is dependent only on depth, not the shape of the container." Fetched 2026-12-15.
+[^2]: F1-06 Water Seeks Its Own Level, Stony Brook University Physics Lab Demo. <https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level>. "pressure is dependent only on depth, not the shape of the container." Fetched 2026-12-20.
 
 [^3]: 14.1 Fluids, Density, and Pressure, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure>. "the pressure of the atmosphere plus the pressure due to the weight of the fluid" Fetched 2026-12-15.
 

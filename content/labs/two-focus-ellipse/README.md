@@ -4,7 +4,7 @@ Predict which spacing makes the oval most like a circle. Use the same non-stretc
 
 ## 📐 Evidence
 
-[Drawing an ellipse with string, NASA](https://ntrs.nasa.gov/api/citations/19740020208/downloads/19740020208.pdf#page=39) demonstrates how a loop makes the two distances from the pencil to ideal fixed points add to a constant. For each trace, the third side of the loop spans the two points. Moving them closer changes both the focus spacing and the total length available for the other two sides. This card uses caps-up markers held by an adult in place of pins.
+[APEX Calculus, Figure 9.1.13](https://spot.pcc.edu/math/APEXCalculus/sec_conic_sections.html) pins the ends of a string to keep the sum of the two distances from the pencil to the pins constant. The card closes the string into a loop. For each trace, the third side of the loop spans the two points. Moving them closer changes both the focus spacing and the total length available for the other two sides. This card uses caps-up markers held by an adult in place of pins.
 
 The model accounts for equal round shaft radii at the height of the string. The outside loop adds one combined full turn of contact around the shafts to the perimeter between their centres. The 8, 5 and 2 cm gaps yield respective widths of 11.47 × 8.23 cm, 14.47 × 13.58 cm and 17.47 × 17.36 cm. The model measured 22.000, 22.000 and 21.999 cm around the loops, and all traces fit inside A4. Marker diameter, tapered pencil points, knot bulk, string stretch and slipping will affect actual widths. Physical tracing and family printing remain to be tried.
 
@@ -15,23 +15,24 @@ Use an indoor flat table. Reused paper and a scrap of string cost an estimated C
 ## 🔬 Checked science
 
 - With a loop of string around two pins, the pencil keeps the sum of its distances to the two pins constant, and the pins sit at the foci of the ellipse.[^1][^2] The card uses capped markers in place of pins.
-- The farther apart the pins, the longer and thinner the oval; with a 24 inch loop an extreme oval needs pins almost 12 inches apart, so pins close together give a rounder oval.[^3] The source gives the extreme case in numbers and does not state the whole 8, 5 and 2 cm series; those widths come from the lab model.
-- Planets move on ellipses, though close to circles.[^4][^5] The card says planets orbit on ovals like these; the source adds that planetary orbits are nearly circular, much rounder than the 8 cm oval.
+- With a fixed loop, moving the pins apart makes the oval less circular.[^3] In the ideal model, the eccentricity equals the pin spacing divided by the remaining string length.[^4] With a 24 inch loop, that ratio approaches one as the spacing approaches 12 inches. The widths for the 8, 5 and 2 cm spacings come from the lab model.
+- Planets move on ellipses, most of which look nearly circular.[^4][^5] The card says planets orbit on ovals like these; the source adds that planetary orbits are nearly circular, much rounder than the 8 cm oval.
 - A loop of string is a strangulation hazard for small children, so it is kept from toddlers.[^6] The source speaks about blind and curtain cords; the same hazard applies to a string loop.
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify how pin spacing affects the ellipse and cite the shape of planetary orbits.
 - **v1.1** — Reword the prediction, loop steps and construction, and add checked-science sources.
 - **v1.0** — Introduce *Two-focus ellipse* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Comet Kohoutek: A Teachers' Guide With Student Activities (NASA TM X-70210), NASA. <https://ntrs.nasa.gov/api/citations/19740020208/downloads/19740020208.pdf>. "the sum of the distance at any point on the perimeter of the ellipse to the two pins is the same at every point" Fetched 2026-12-15.
+[^1]: APEX Calculus, Conic Sections, Portland Community College. <https://spot.pcc.edu/math/APEXCalculus/sec_conic_sections.html>. "the sum of distances from the pencil to the pins is constant" Fetched 2026-12-20.
 
-[^2]: Comet Kohoutek: A Teachers' Guide With Student Activities (NASA TM X-70210), NASA. <https://ntrs.nasa.gov/api/citations/19740020208/downloads/19740020208.pdf>. "The pins are located at the foci of the ellipse." Fetched 2026-12-15.
+[^2]: APEX Calculus, Conic Sections, Portland Community College. <https://spot.pcc.edu/math/APEXCalculus/sec_conic_sections.html>. "The pins become the foci." Fetched 2026-12-20.
 
-[^3]: Comet Kohoutek: A Teachers' Guide With Student Activities (NASA TM X-70210), NASA. <https://ntrs.nasa.gov/api/citations/19740020208/downloads/19740020208.pdf>. "the pins would have to be seven ten-thousandths of an inch less than 12 inches apart" Fetched 2026-12-15.
+[^3]: APEX Calculus, Conic Sections, Portland Community College. <https://spot.pcc.edu/math/APEXCalculus/sec_conic_sections.html>. "the resulting ellipses look less and less circular." Fetched 2026-12-20.
 
-[^4]: Comet Kohoutek: A Teachers' Guide With Student Activities (NASA TM X-70210), NASA. <https://ntrs.nasa.gov/api/citations/19740020208/downloads/19740020208.pdf>. "Like the planets, the comet moves in an elliptical orbit." Fetched 2026-12-15.
+[^4]: Johannes Kepler: The Laws of Planetary Motion, University of Rochester. <https://www.pas.rochester.edu/~blackman/ast104/kepler11.html>. "the distance between foci divided by the major axis length." Fetched 2026-12-20.
 
-[^5]: Comet Kohoutek: A Teachers' Guide With Student Activities (NASA TM X-70210), NASA. <https://ntrs.nasa.gov/api/citations/19740020208/downloads/19740020208.pdf>. "While planetary orbits are nearly circular" Fetched 2026-12-15.
+[^5]: Kepler's Laws of Planetary Motion, University of Oregon. <https://pages.uoregon.edu/imamura/121/lecture-3/kepler.html>. "The orbits are nearly circular, however." Fetched 2026-12-20.
 
 [^6]: Play time, Health Canada. <https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/consumer-education/your-child-safe/play-time.html>. "can pose strangulation or entanglement hazards for babies and young children" Fetched 2026-12-15. (read through the page-fetch tool only; a script could not open the page)

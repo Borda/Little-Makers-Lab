@@ -14,7 +14,7 @@ The [model](scripts/mandarin_sections.py) uses the [illustrative dimensions](dim
 
 - [Primary metabolism in citrus fruit and its structure](https://pmc.ncbi.nlm.nih.gov/articles/PMC6775482/) shows the relationship between the segment membrane and juice sacs.
 - [Anatomical aspects of juice sacs of Satsuma mandarin](https://www.jstage.jst.go.jp/article/jjshs1925/56/4/56_4_375/_article) describes a sac's shape and its connection to the segment. This lab uses a paper wet spot to make the released juice visible.
-- [FDA produce handling](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) covers washing hands, rinsing before peeling and using a clean work surface.
+- Health Canada's [safe recipe style guide](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/education/safe-recipe-style-guide.html) covers washing hands, rinsing before peeling and using a clean work surface.
 
 ## 🔬 Checked science
 
@@ -31,6 +31,6 @@ The [model](scripts/mandarin_sections.py) uses the [illustrative dimensions](dim
 
 [^2]: Primary Metabolism in Citrus Fruit as Affected by Its Unique Structure, Frontiers in Plant Science via PubMed Central (NIH). <https://pmc.ncbi.nlm.nih.gov/articles/PMC6775482/>. "the vacuole of the juice sac cell becomes greatly enlarged, occupying over 90% of the total cell volume." Fetched 2026-12-15.
 
-[^3]: Selecting and Serving Produce Safely, U.S. Food and Drug Administration. <https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely>. "Wash your hands for at least 20 seconds with soap and warm water before and after preparation." Fetched 2026-12-15.
+[^3]: Safe recipe style guide, Health Canada. <https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/education/safe-recipe-style-guide.html>. "Wash hands with soap and warm water" Fetched 2026-12-20.
 
-[^4]: Selecting and Serving Produce Safely, U.S. Food and Drug Administration. <https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely>. "Wash all produce thoroughly under running water before preparing and/or eating." Fetched 2026-12-15.
+[^4]: Safe recipe style guide, Health Canada. <https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/education/safe-recipe-style-guide.html>. "under cool running water just before eating, even if you plan to peel them." Fetched 2026-12-20.

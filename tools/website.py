@@ -341,6 +341,15 @@ def release_links(language: str) -> dict[str, str]:
     return book_urls(language)
 
 
+def repository_counts() -> tuple[int, int] | None:
+    """Show the upstream GitHub snapshot only when both counters are available."""
+    stars = os.getenv("REPO_STARS", "")
+    forks = os.getenv("REPO_FORKS", "")
+    if os.getenv("GITHUB_REPOSITORY") != REPOSITORY or not stars.isdecimal() or not forks.isdecimal():
+        return None
+    return int(stars), int(forks)
+
+
 def on_env(env, *, config, files):
     """Populate localized cards after MkDocs has cleaned its output directory."""
     env.globals["analytics_id"], env.globals["goatcounter"] = ("", "") if _preview_dir else analytics_settings()
@@ -381,6 +390,7 @@ def on_env(env, *, config, files):
     if _preview_dir:
         shutil.copytree(site, config.site_dir, dirs_exist_ok=True)
     env.globals.update(
+        repo_counts=repository_counts(),
         editions=editions,
         total=len({lab for _, data in chapters for lab in data["labs"]}),
         project=read(CONTENT / "project.yaml"),

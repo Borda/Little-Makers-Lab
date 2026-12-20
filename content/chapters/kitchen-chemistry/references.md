@@ -66,7 +66,7 @@
 
 [^12]: Fruit and vegetables: enzymic browning, Institute of Food Science and Technology. <https://www.ifst.org/lovefoodlovescience/resources/fruit-and-vegetables-enzymic-browning>. "Lemon juice contains an acid which can stop enzymes working properly as enzymes often work best at a certain pH." Fetched 2026-12-15.
 
-[^49]: Fruit Science, The Brown Apple Project (Middle and High School), University of Maine Cooperative Extension. <https://extension.umaine.edu/4h/stem-toolkits/fruit-science/>. "The acid in lemon juice inactivates PPO to prevent browning." Fetched 2026-12-16.
+[^49]: A Fresh Approach to Non-browning Apples, University of Missouri. <https://ipm.missouri.edu/meg/2009/11/A-Fresh-Approach-to-Non-browning-Apples/>. "At a low pH (less than 2) polyphenol oxidase is deactivated." Fetched 2026-12-20.
 
 [^50]: Quantitative Studies of Chemical Reactions, p. 2, University of Massachusetts Amherst. <https://genchem.chem.umass.edu/Remote_Labs/chem111/111_Experiment_3_Procedure.pdf#page=2>. "Water dissolves these two substances and allows them to react and form carbon dioxide gas as shown below." Fetched 2026-12-16.
 
@@ -96,9 +96,9 @@
 
 [^24]: 1.11: Yogurt, Chemistry LibreTexts. <https://chem.libretexts.org/Bookshelves/Biological_Chemistry/Fermentation_in_Food_Chemistry/01:_Modules/1.11:_Yogurt>. "lactic acid bacteria are responsible for the conversion of the lactose present in milk into lactic acid, which results in a pH decrease" Fetched 2026-12-15.
 
-[^53]: The Whys and Hows of Cooking Vegetables, p. 1, University of Illinois Extension. <https://extension.illinois.edu/sites/default/files/the_whys_and_hows_of_cooking_vegetables.pdf#page=1>. "It can also be helpful to add some acid to the cooking water if you want to preserve red color." Fetched 2026-12-16.
+[^53]: What's on Your Plate? Exploring Food Science, Activity 3.2, Anthocyanins, National 4-H Council via Washington State University. <https://s3.wp.wsu.edu/uploads/sites/2100/2018/07/Whats-On-Your-Plate-Exploring-Food-Science-Craig.pdf#page=352>. "vinegar turns anthocyanins bright red." Fetched 2026-12-20.
 
-[^54]: What's on Your Plate? Exploring Food Science, Activity 3.2, Anthocyanins, National 4-H Council via Washington State University. <https://s3.wp.wsu.edu/uploads/sites/2100/2018/07/Whats-On-Your-Plate-Exploring-Food-Science-Craig.pdf#page=352>. "without the addition of acid ingredients, it makes an undesirable texture and color, i.e. blue/purple." Fetched 2026-12-16.
+[^54]: What's on Your Plate? Exploring Food Science, Activity 3.2, Anthocyanins, National 4-H Council via Washington State University. <https://s3.wp.wsu.edu/uploads/sites/2100/2018/07/Whats-On-Your-Plate-Exploring-Food-Science-Craig.pdf#page=352>. "it makes an undesirable texture and color, i.e. blue/purple." Fetched 2026-12-20.
 
 [^13]: 4.2 Classifying Chemical Reactions, Chemistry 2e, OpenStax (Rice University). <https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions>. "one or more acid salts that react when the two chemicals come in contact with water in the batter" Fetched 2026-12-15.
 
@@ -118,9 +118,9 @@
 
 [^32]: 11.3 Solubility, Chemistry 2e, OpenStax (Rice University). <https://openstax.org/books/chemistry-2e/pages/11-3-solubility>. "Solutions may be prepared in which a solute concentration exceeds its solubility." Fetched 2026-12-15.
 
-[^57]: Beekeeping Basics, p. 126, Penn State Extension. <https://extension.psu.edu/downloadable/download/sample/sample_id/113401/#page=11>. "Honey is a supersaturated solution (containing more dissolved sugar than can normally remain in solution)" Fetched 2026-12-16.
+[^57]: Beekeeping Basics, p. 71, Penn State Cooperative Extension, hosted by Virginia Cooperative Extension. <https://carroll.ext.vt.edu/content/dam/carroll_ext_vt_edu/beg_beekeeping_penn_state_2004.pdf#page=72>. "Honey is a supersaturated solution" Fetched 2026-12-20.
 
-[^58]: Beekeeping Basics, p. 126, Figure 6.35, Penn State Extension. <https://extension.psu.edu/downloadable/download/sample/sample_id/113401/#page=11>. "glucose molecules link up to form sugar crystals in honey." Fetched 2026-12-16.
+[^58]: Beekeeping Basics, p. 71, Penn State Cooperative Extension, hosted by Virginia Cooperative Extension. <https://carroll.ext.vt.edu/content/dam/carroll_ext_vt_edu/beg_beekeeping_penn_state_2004.pdf#page=72>. "glucose separates from the liquid phase as crystals" Fetched 2026-12-20.
 
 [^33]: Bio-plastics, John Innes Centre. <https://jic.ac.uk/app/uploads/2020/03/Bioplastics-potato-final.pdf>. "Leave the cup to stand for 10 minutes, the starch should sink to the bottom" Fetched 2026-12-15.
 
@@ -156,6 +156,6 @@
 
 [^61]: Applied Dairy Chemistry and Technology, Summary of factors that influence creaming of milk, University of Minnesota Extension Service via University of Wisconsin–Madison. <https://dairyfoods.wisc.edu/wp-content/uploads/sites/1917/2023/02/Dairy-Chem-Manual-V-Packard.pdf#page=47>. "Clusters of fat globules rise faster than individual globules." Fetched 2026-12-16.
 
-[^47]: Coffee Filter Colors, American Chemical Society Chicago Section. <https://chicagoacs.net/statefair/CD-2006/experiments/coffee_filter_chromatography.html>. "The water solvent carries the marker ink along the filter paper as the water is sucked through the paper by capillary action." Fetched 2026-12-15.
+[^47]: Chromatography Caper, Science World. <https://www.scienceworld.ca/resource/chromatography-caper/>. "water by capillary action." Fetched 2026-12-20.
 
 [^48]: Exploring Colored Pens, p. 1, Grand Valley State University. <https://www.gvsu.edu/cms4/asset/AF5F8044-C1CA-D385-2E8007C14930B056/exploring_colored_pens_activity_description%282%29.pdf>. "How fast each pigment travels depends on the size of the pigment molecule and on how strongly the pigment is attracted to the paper." Fetched 2026-12-15.

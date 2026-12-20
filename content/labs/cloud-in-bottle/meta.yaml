@@ -1,0 +1,12 @@
+model: cloud-in-bottle
+views:
+  preview: { position: [8, -49, 26], target: [0, 0, 10], scale: 30, size: [1440, 880] }
+  lab: { position: [10, -53, 26], target: [0, 1, 10.5], scale: 55, size: [1440, 686] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 s
+comparison: drawings/window.svg

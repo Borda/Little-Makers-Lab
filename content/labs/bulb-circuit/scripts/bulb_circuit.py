@@ -64,10 +64,7 @@ def _lamp(d, nickel, gold):
     y = d["socket_y"]
     base = material("Orange enamel", (0.94, 0.22, 0.025), (12, 12, 12), 0.002, 0.32)
     porcelain = material("Ceramic", (0.92, 0.86, 0.71), (8, 8, 8), 0.001, 0.26)
-    glass = material("Frosted glass", (1, 0.87, 0.55), (20, 20, 20), 0.001, 0.19)
-    shader = glass.node_tree.nodes["Principled BSDF"]
-    shader.inputs["Emission Color"].default_value = (1, 0.64, 0.12, 1)
-    shader.inputs["Emission Strength"].default_value = 1.9
+    glass = material("Frosted glass", (0.75, 0.78, 0.82), (20, 20, 20), 0.001, 0.19)
     box("Lamp base", (0, y, 0.21), (d["contact_spacing"] + 0.6, 2.45, 0.42), base, 0.15)
     for z, radius, height, finish in [
         (0.53, 1.06, 0.22, porcelain),

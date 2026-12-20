@@ -1,0 +1,36 @@
+model: cornering-wheels
+verification: geometry
+layout: card
+image: drawings/cover.svg
+comparison: drawings/compare.svg
+views:
+  preview:
+    position:
+      - 24
+      - -23
+      - 16
+    target:
+      - 0
+      - 0
+      - 2.5
+    scale: 24
+    size:
+      - 1440
+      - 880
+  lab:
+    position:
+      - 24
+      - -23
+      - 16
+    target:
+      - 0
+      - 0
+      - 2.5
+    scale: 25
+    size:
+      - 1440
+      - 740
+age: 9–12
+minutes: 35
+difficulty: medium
+caption: 30 cm

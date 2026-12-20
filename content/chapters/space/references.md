@@ -53,7 +53,7 @@
 
 [^8]: Day and Night, ASTRO 801, Penn State College of Earth and Mineral Sciences. <https://courses.ems.psu.edu/astro801/node/1672>. "as the Earth rotates it is the Sun that appears to move" Fetched 2026-12-15.
 
-[^9]: Why does the Sun rise in the east and set in the west?, NASA StarChild. <https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question14.html>. "Earth rotates or spins toward the east, and that's why the Sun, Moon, planets, and stars all rise in the east" Fetched 2026-12-15.
+[^9]: Sunshine and Shadows, UCAR Center for Science Education. <https://scied.ucar.edu/activity/sunshine-shadows>. "The Earth spins to the east, which is why the Sun appears in the eastern sky at dawn." Fetched 2026-12-20.
 
 [^10]: Two similar sundials, Queens’ College History Archive, University of Cambridge. <https://history.queens.cam.ac.uk/college/buildings/two-similar-sundials>. "whose shadow indicates time by the sun." Fetched 2026-12-15.
 

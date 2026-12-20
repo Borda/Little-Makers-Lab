@@ -50,6 +50,6 @@ This is a plan geometry check. It cannot show teeth wedging tip to tip, teeth be
 
 [^1]: 11.2 Belt- and Gear-Driven Systems, Engineering LibreTexts (Mechanics Map). <https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_Map_(Moore_et_al.)/11:_Rigid_Body_Kinematics/11.2:_Belt-_and_Gear-Driven_Systems>. "meshed gears rotate in opposite directions (if one gear rotates clockwise, the other will rotate counterclockwise)" Fetched 2026-12-15.
 
-[^2]: Chapter 7 Gears, Mechanisms course material, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt7.html>. "Tooth profile 1 drives tooth profile 2 by acting at the instantaneous contact point K." Fetched 2026-12-15.
+[^2]: Electric Motors and Drives, EML 2322L Design and Manufacturing Laboratory, University of Florida, Gearing, PDF p. 11. <https://web.mae.ufl.edu/designlab/Lab%20Assignments/EML2322L-Electric%20Motors%20and%20Drives.pdf>. "the forces transmitted between the teeth in contact must be equal (and opposite)" Fetched 2026-12-20.
 
-[^3]: Chapter 7 Gears, Mechanisms course material, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt7.html>. "mth power of "-1" to the general velocity ratio. Where m is the number of pairs of external contact gears" Fetched 2026-12-15.
+[^3]: Gears for Motors, Physical Computing Makerspace, University of Massachusetts Amherst, Direction and idler gears. <https://make.cs.umass.edu/uc/gears.html>. "An idler gear between them makes the output turn in the same direction as the input." Fetched 2026-12-20.

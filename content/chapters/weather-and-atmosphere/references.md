@@ -67,9 +67,9 @@
 
 [^2]: What is frost and ice?, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/frost-and-ice>. "the temperature of the ground, or perhaps your car, can often drop a few degrees below this on a clear night" Fetched 2026-12-15.
 
-[^3]: Glossary entry "Dew", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=dew>. "Moisture that has condensed on objects near the ground, whose temperatures have fallen below the dewpoint temperature." Fetched 2026-12-15.
+[^3]: Dew, Met Office. <https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/temperature/dew>. "Dew forms when the temperature of a surface cools down to a temperature that is cooler than the dew point" Fetched 2026-12-20.
 
-[^4]: Glossary entry "Radiational Cooling", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=radiational+cooling>. "At night, the Earth suffers a net heat loss to space due to terrestrial cooling. This is more pronounced when you have a clear sky." Fetched 2026-12-15.
+[^4]: Air Temperature Inversions Causes, Characteristics and Potential Effects on Pesticide Spray Drift, North Dakota State University Extension. <https://www.ndsu.edu/agriculture/extension/publications/air-temperature-inversions-causes-characteristics-and-potential-effects>. "cloud radiation is a huge additional energy source causing the Earth’s surface to cool far more slowly, compared with a clear sky condition" Fetched 2026-12-20.
 
 [^5]: What is frost and ice?, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/frost-and-ice>. "The presence of fog tends to prevent the formation of hoar frost as it reduces the potential for radiational cooling of surfaces." Fetched 2026-12-15.
 
@@ -103,11 +103,11 @@
 
 [^17]: Foehn effect, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/wind/foehn-effect>. "becomes warmer and drier on the leeside after it is compressed with descent due to the increase in pressure towards the surface" Fetched 2026-12-15.
 
-[^18]: Glossary entry "Rain Shadow", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=rain+shadow>. "caused by warming of air and dissipation of cloudiness as air descends the barrier" Fetched 2026-12-15.
+[^18]: Climatology, Idaho State University. <https://www.isu.edu/digitalatlas/climatology/>. "air parcels can be forced back down on the lee side of mountains (warming and drying as they sink and compress)" Fetched 2026-12-20.
 
 [^19]: Make your own wind vane, Met Office. <https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/weather-station/wind-vane>. "The arrow always shows the direction the wind is blowing from." Fetched 2026-12-16.
 
-[^20]: Glossary entry "Rain Gauge", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=rain+gauge>. "An instrument for measuring the quantity of rain that has fallen." Fetched 2026-12-15.
+[^20]: Make your own rain gauge, Met Office. <https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/weather-station/rain-gauge>. "Check the rain gauge every day at the same time, measure the amount of rain collected, and empty the bottle." Fetched 2026-12-20.
 
 [^21]: Windbreaks, USDA Forest Service National Agroforestry Center. <https://www.fs.usda.gov/nac/practices/windbreaks.php>. "The primary purpose of most windbreaks is to slow the wind" Fetched 2026-12-15.
 
@@ -117,9 +117,9 @@
 
 [^24]: Windbreaks: An Agroforestry Practice, Agroforestry Notes 25 (April 2022), USDA Forest Service National Agroforestry Center, USDA Forest Service. <https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an25w01.pdf>. "Gaps create a funnel effect that concentrates wind flow, increasing the wind speed in excess of that in the open field" Fetched 2026-12-15.
 
-[^25]: Glossary entry "Anemometer", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=anemometer>. "An instrument used for measuring the speed of the wind." Fetched 2026-12-15.
+[^25]: How we measure wind, Met Office. <https://weather.metoffice.gov.uk/guides/observations/how-we-measure-wind>. "Wind speed is normally measured by a cup anemometer" Fetched 2026-12-20.
 
-[^26]: Glossary entry "Gust", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=gust>. "A rapid fluctuation of wind speed with variations of 10 knots or more between peaks and lulls." Fetched 2026-12-15.
+[^26]: Surface Weather Observing (Order JO 7900.5C), Federal Aviation Administration, section 7.2.b. <https://uni.edu/storm/FAA%20Surface%20Weather%20Observations%20Manual.pdf#page=61>. "A gust is a rapid fluctuation in wind speed with a variation of 10 knots or more between peaks and lulls." Fetched 2026-12-20.
 
 [^54]: Anemometer, National Weather Service, p. 1. <https://www.weather.gov/media/ohx/PDF/Anemometer.pdf>. "the faster an anemometer spins, the faster the wind is." Fetched 2026-12-16.
 
@@ -139,7 +139,7 @@
 
 [^33]: Clouds, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/clouds>. "The warm air rises up and over the cold air (warm air rises). This produces nimbostratus clouds, amongst others." Fetched 2026-12-15.
 
-[^34]: Glossary entry "Warm Front", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=warm+front>. "A transition zone between a mass of warm air and the colder air it is replacing." Fetched 2026-12-15.
+[^34]: Modeling a Weather Front, UCAR Center for Science Education. <https://scied.ucar.edu/activity/modeling-weather-front>. "A warm front is the boundary between warm and cool (or cold) air when the warm air is replacing the cold air." Fetched 2026-12-20.
 
 [^35]: High and low pressure, Met Office. <https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure>. "lines connecting points of equal sea-level pressure" Fetched 2026-12-15.
 
@@ -149,17 +149,17 @@
 
 [^38]: High and low pressure, Met Office. <https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure>. "measured in hectoPascals (hPa) or millibars" Fetched 2026-12-15.
 
-[^39]: Glossary entry "Barometer", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=barometer>. "An instrument that measures atmospheric pressure." Fetched 2026-12-15.
+[^39]: How we measure atmospheric pressure, Met Office. <https://weather.metoffice.gov.uk/guides/observations/how-we-measure-atmospheric-pressure>. "Atmospheric pressure is measured by a barometer" Fetched 2026-12-20.
 
-[^40]: Glossary entry "Pressure Tendency", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=pressure+tendency>. "The character and amount of atmospheric pressure change during a specified period of time" Fetched 2026-12-15.
+[^40]: Federal Standard Definitions for Meteorological Services and Supporting Research, NOAA, section 1.9.10. <https://repository.library.noaa.gov/view/noaa/56579/noaa_56579_DS1.pdf#page=13>. "The character and amount of atmospheric pressure change during a specified period of time." Fetched 2026-12-20.
 
-[^56]: Meteorology: An Educator’s Resource for Inquiry-Based Learning for Grades 5–9, NASA, p. 80. <https://gpm.nasa.gov/education/node/61>. "A declining barometer pressure indicates an approach of a low-pressure system" Fetched 2026-12-16.
+[^56]: Observing Handbook No. 1, Marine Surface Weather Observations, National Weather Service, p. 4-1. <https://www.weather.gov/media/marine/ObservingHandbook1_2010_508_compliant.pdf#page=129>. "The approach of a low pressure or frontal system, tropical depression, storm, or hurricane is heralded by falling pressure." Fetched 2026-12-20.
 
 [^41]: High and low pressure, Met Office. <https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure>. "Generally, low pressure brings unsettled weather, while high pressure leads to settled conditions." Fetched 2026-12-15.
 
 [^42]: Glossary entry "Probability of Precipitation", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=probability+of+precipitation>. "The probability that precipitation will be reported at a certain location during a specified period of time." Fetched 2026-12-15.
 
-[^43]: Glossary entry "Shower", NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=shower>. "characterized by the suddenness with which they start and stop, by the rapid changes of intensity" Fetched 2026-12-15.
+[^43]: Falling particles (precipitation), International Cloud Atlas, World Meteorological Organization. <https://cloudatlas.wmo.int/en/hydrometeors-falling-particles.html>. "Showers are characterized by their abrupt beginning and end, and by rapid and sometimes strong variation in the precipitation intensity." Fetched 2026-12-20.
 
 [^44]: Thunder and lightning, Met Office. <https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/thunder-and-lightning>. "Both the lightning and thunder clap are generated simultaneously" Fetched 2026-12-15.
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cut two strips and mark dots 5 centimetres apart</title>
+  <g transform="translate(-47 20) scale(2.45)">
+  <rect x="52" y="16" width="96" height="16" rx="3" fill="#f7cf61" stroke="#153449" stroke-width="2.5"/>
+  <path d="M60 24h80" fill="none" stroke="#153449" stroke-width="3"/>
+  <circle cx="60" cy="24" r="3" fill="#153449"/>
+  <circle cx="140" cy="24" r="3" fill="#153449"/>
+  <rect x="52" y="46" width="96" height="16" rx="3" fill="#f7cf61" stroke="#153449" stroke-width="2.5"/>
+  <path d="M60 54h80" fill="none" stroke="#153449" stroke-width="3"/>
+  <circle cx="60" cy="54" r="3" fill="#153449"/>
+  <circle cx="140" cy="54" r="3" fill="#153449"/>
+  </g>
+  <path d="M100 178h196m-196-6v12m196-12v12" fill="none" stroke="#146db0" stroke-width="2"/>
+  <text x="198" y="208" text-anchor="middle" fill="#146db0" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">5 cm</text>
+</svg>

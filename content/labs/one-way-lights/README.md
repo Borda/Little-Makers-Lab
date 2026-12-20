@@ -30,6 +30,6 @@ The [Blender assembly](scripts/one_way_lights.py) uses the [dimensions in centim
 - **v1.0** — Reuse shared 3D helpers for printed circuit lines.
 - **v1.0** — Introduce *One-way light* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Current direction and the light emitting diode (LED), Department of Physics and Astronomy, University of Kentucky. <https://www.pa.uky.edu/sciworks/em/preview/volt3.htm>. "The triangle is meant to indicate that current flows only one way" Fetched 2026-12-15.
+[^1]: Current direction and the light emitting diode (LED), Department of Physics and Astronomy, University of Kentucky. <https://www.pa.uky.edu/sciworks/em/preview/volt3.htm>. "The triangle is meant to indicate that current flows only one way". Fetched 2026-12-20.
 
-[^2]: 2.1.11 Exercise: LED with current limiter, IDeATe, Carnegie Mellon University. <https://courses.ideate.cmu.edu/16-223/f2016/text/ex/electronics/led-current-limiter/led-current-limiter.html>. "will not light up if connected backward" Fetched 2026-12-15.
+[^2]: Current direction and the light emitting diode (LED), Department of Physics and Astronomy, University of Kentucky. <https://www.pa.uky.edu/sciworks/em/preview/volt3.htm>. "the wrong way, no current flows and nothing happens at all." Fetched 2026-12-20.

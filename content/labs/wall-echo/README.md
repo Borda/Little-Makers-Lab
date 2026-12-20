@@ -16,7 +16,7 @@ Use the same child, wall, direction and clap at 10, 20 and 40 m. Listen for 2 s 
 
 - An echo is sound that reflects off a hard surface such as a cliff, mountain or wall and comes back later.[^1]
 - A delay of about 0.1 s is a rule of thumb for hearing a separate echo.[^2]
-- With sound at 340 m/s, 0.1 s means the wall must be at least 17 m away, so the 10 m spot is expected to give no separate echo, the 20 m spot is just above the limit and the 40 m spot is well above it.[^3] The speed of sound changes a little with temperature, and the 17 m limit is not sharp.
+- At 340 m/s the sound travels 34 m in 0.1 s. The outward and return trips are equal, giving a wall distance of 17 m, so the 10 m spot is expected to give no separate echo, the 20 m spot is just above the limit and the 40 m spot is well above it.[^3] The speed of sound changes a little with temperature, and the 17 m limit is not sharp.
 - A nearby wall returns the clap sooner. When the delay is short, the clap and its reflection can blend together.[^1][^2]
 - A smooth, flat wall reflects sound at the angle at which it arrives.[^4] A broad wall is a practical choice for this test.
 
@@ -29,8 +29,8 @@ Use the same child, wall, direction and clap at 10, 20 and 40 m. Listen for 2 s 
 
 [^1]: The Physics of Sound: How We Produce Sounds, Yale-New Haven Teachers Institute. <https://teachersinstitute.yale.edu/curriculum/units/2003/4/03.04.04/7>. "Echoes can be heard from almost any large surface such as a large wall, building, or cliff." Fetched 2026-12-15.
 
-[^2]: ECHO, The Echo Phenomenon, University of California, Santa Barbara. <https://www.mat.ucsb.edu/~g.legrady/academic/courses/07fst/echo/html/simulation.htm>. "any sound that takes longer than 0.1 seconds to return to the listener is perceived as an echo." Fetched 2026-12-15.
+[^2]: Nature, Behavior, and Properties of Sound, Georgia Tech Physics Book, Reflection. <https://www.physicsbook.gatech.edu/Nature%2C_Behavior%2C_and_Properties_of_Sound>. "If a reflected sound wave reaches the ear within 0.1 seconds of the initial sound" and "the sound is prolonged." Fetched 2026-12-20.
 
-[^3]: ECHO, The Echo Phenomenon, University of California, Santa Barbara. <https://www.mat.ucsb.edu/~g.legrady/academic/courses/07fst/echo/html/simulation.htm>. "17 meters away from the source" Fetched 2026-12-15.
+[^3]: 1.2 Waves, UC San Diego, pp. 1 and 5. <https://courses.physics.ucsd.edu/2010/Spring/physics1ca/documents/1.2Waves_001.pdf#page=1>. "Sound waves in air (speed = 340 m/s)" Fetched 2026-12-20.
 
 [^4]: Sound – An Interactive eBook, §6.2.1 Reflection, Physics LibreTexts. <https://phys.libretexts.org/Bookshelves/Waves_and_Acoustics/Sound_-_An_Interactive_eBook_%28Forinash_and_Christian%29/06%3A_Wave_Behavior/6.02%3A_Mirrors_and_Reflection/6.2.01%3A_Reflection>. "reflecting off of objects and surfaces at the same angle that they strike the surface." Fetched 2026-12-15.

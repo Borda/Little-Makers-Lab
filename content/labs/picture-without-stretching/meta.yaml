@@ -1,0 +1,13 @@
+version: v1.0
+model: picture-without-stretching
+views:
+  preview: { position: [1, -8, 34], target: [0, 0, 0], scale: 12, size: [1440, 800] }
+  lab: { position: [1, -6, 34], target: [0, -0.3, 0], scale: 14.3, size: [1440, 590] }
+minutes: 25
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 × 4 cm
+comparison: drawings/measure.svg

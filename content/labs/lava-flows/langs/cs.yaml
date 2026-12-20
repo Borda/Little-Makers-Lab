@@ -6,16 +6,16 @@ materials:
 tools:
   - item: 🍽️ Plech a hladké prkénko (asi 30 × 20 cm)
   - item: 📚 Kniha silná asi 5 cm a 2 stejné lžičky
-  - item: 📏 Pravítko a ⏳ stopky
+  - item: 📏 Pravítko, ⏳ stopky a ✏️ 2 tužky
 steps:
-  - Dej prkénko do plechu. Na okraji označ start 3 cm od konce a vesnici o 10 cm dál.
+  - Dej prkénko do plechu. Oba dlouhé okraje oblep páskou. Vyznač start 3 cm od konce a vesnici o 10 cm dál.
   - Na start dej vedle sebe po lžičce medu a kečupu, obojí pokojové teploty.
-  - 🧑 Podlož start knihou. Po 30 s změř od startu vzdálenost k čelu obou proudů.
-  - ✅ Zapiš délky v cm. Zasáhl proud vesnici? Omyj a osuš prkénko. Zkus ještě dvakrát a střídej strany.
+  - 🧑 Dospělý podloží start knihou. Spusť stopky. Po 30 s každý tužkou označte na pásce polohu jednoho čela. Proudů se nedotýkejte.
+  - ✅ Změř od startu ke značkám. Proud u kraje? Zkus delší prkénko. Zapiš cm a zásah vesnice. Vyměň pásku, prkénko omyj a osuš. Zkus ještě dvakrát, vždy vyměň strany.
 rows: [Pokus, Med (cm), Kečup (cm)]
 variants: [První, Druhý, Třetí]
-reason: Tekutější láva může na stejném svahu za stejný čas urazit delší cestu. Skutečná láva přitom chladne a tuhne.
-help: Na stole zajistěte svah. Nic neohřívejte. Rozlití hned utřete.
+reason: Tekutější proud může na stejném svahu urazit delší cestu. Podobně teče láva po svahu sopky. Láva ale také chladne a tuhne.
+help: Zajistěte svah. Každý si vezměte tužku. Nic neohřívejte. Při rozlití zastavte a utřete ho.
 challenges:
   - Ukaž čelo každého proudu.
   - O kolik cm byl delší proud v druhém pokusu?
@@ -32,7 +32,7 @@ construction:
     ]
   - [
       "Vyznač start a vesnici",
-      "Od levého konce odměř na obou dlouhých okrajích 3 cm a nalep malé značky startu. O 10 cm dál vpravo vyznač vesnici. Mezi okraji nech volnou cestu.",
+      "Na oba dlouhé okraje nalep pruh pásky. Na pásce označ start 3 cm od levého konce a vesnici o 10 cm dál. Mezi pruhy nech volnou cestu.",
     ]
   - [
       "Připrav dva proudy",
@@ -40,5 +40,5 @@ construction:
     ]
   - [
       "Zvedni start",
-      "🧑 S dospělým zvedni levý konec. Dospělý pod něj zasune knihu asi 4 cm a přidrží svah. Pravý konec zůstane na plechu. Při zvednutí spusť stopky na 30 s.",
+      "🧑 S dospělým zvedni levý konec. Dospělý zasune knihu asi 4 cm pod prkénko. Svah musí stát pevně s pravým koncem na plechu. Při zvednutí spusť stopky. Po 30 s označte každý jedno čelo na svém okraji.",
     ]

@@ -1,0 +1,12 @@
+model: hydraulic-dump-truck
+views:
+  preview: { position: [30, -42, 34], target: [0, -2, 7], scale: 42, size: [1160, 680] }
+  lab: { position: [30, -42, 34], target: [0, -2, 7], scale: 46, size: [1160, 580] }
+minutes: 45
+age: 10–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 0–3 cm
+comparison: drawings/curve.svg

@@ -4,11 +4,11 @@
 
 Use one cucumber at one temperature on a level kitchen table. Each of three pairs is two adjacent, equal-thickness slices, one salted and one unsalted. Pairing controls some of the variation in size and seed distribution. Give each slice its own dry saucer and compare after 15 minutes. Six matching saucers avoid differences in how the liquid spreads. Lift the unsalted slice first in each pair and wipe the fork clean and dry between slices. The visual categories distinguish small droplets from a pooled patch. When both slices form a puddle, compare their visible spread on the matched saucers and report ties. Spread can differ even at equal volume, so it is a qualitative observation.
 
-Use a clean board, have an adult cut the slices and skip the activity if cucumber is unsuitable for anyone handling it. Keep the samples out of snacks and stop to clean spills. Estimate for reused utensils and the portion of a cucumber and salt used is CZK 10–30. See [food allergy guidance](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know).
+Use a clean board, have an adult cut the slices and skip the activity if cucumber is unsuitable for anyone handling it. Keep the samples out of snacks and stop to clean spills. Estimate for reused utensils and the portion of a cucumber and salt used is CZK 10–30. See [Health Canada's food allergy guidance](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/food-allergies-intolerances/food-allergies.html).
 
 ## 💧 Evidence
 
-The [Washington State University Extension activity](https://s3.wp.wsu.edu/uploads/sites/2100/2018/07/Whats-On-Your-Plate-Exploring-Food-Science-Craig.pdf#page=132) uses salt on cut cucumber and looks for moisture. [University of Illinois Extension](https://extension.illinois.edu/gardening/preparing-cucumbers) describes soaking cucumbers in salt water to draw out moisture. This card uses dry salting and a visual comparison instead. The slice thickness, salt dose and wait are practical choices for a family trial. Puddle size and detectability still need testing with real cucumber.
+The [Washington State University Extension activity](https://s3.wp.wsu.edu/uploads/sites/2100/2018/07/Whats-On-Your-Plate-Exploring-Food-Science-Craig.pdf#page=132) uses salt on cut cucumber and looks for moisture. [Oregon State University Extension](https://extension.oregonstate.edu/food/preservation/pickle-fact-sheet-sp-50-466) describes how concentrated brine draws liquid out of cucumbers. This card uses dry salting and a visual comparison instead. The slice thickness, salt dose and wait are practical choices for a family trial. Puddle size and detectability still need testing with real cucumber.
 
 ## 📐 Model
 

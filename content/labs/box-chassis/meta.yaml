@@ -1,0 +1,36 @@
+model: box-chassis
+verification: geometry
+layout: card
+image: drawings/cover.svg
+comparison: drawings/compare.svg
+views:
+  preview:
+    position:
+      - 24
+      - -28
+      - 17
+    target:
+      - 0
+      - 0
+      - 3
+    scale: 24
+    size:
+      - 1440
+      - 880
+  lab:
+    position:
+      - 24
+      - -28
+      - 17
+    target:
+      - 0
+      - 0
+      - 3
+    scale: 27
+    size:
+      - 1440
+      - 740
+age: 10–12
+minutes: 45
+difficulty: advanced
+caption: 30 cm

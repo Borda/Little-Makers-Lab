@@ -39,7 +39,7 @@ The 10 cm roll length and the 4–5 cm diameter are design assumptions, not meas
 ## 📚 Sources
 
 - [TeachEngineering, Testing the Effects of an Earthquake on the Structural Integrity of a Building](https://www.teachengineering.org/activities/nds-2787-earthquake-effects-structural-integrity-building) demonstrates a moving platform and different structural responses. This setup substitutes a hand-slid cardboard board and two strips of different lengths.
-- [Seismological Society of America, EduQuakes](https://www.seismosoc.org/Publications/SRL/SRL_78/srl_78-3_eq.html) describes classroom shake tables and calibrated reproduction of earthquake ground motion. The hand-driven activity allows a qualitative comparison of two towers.
+- [UC San Diego’s shake table](https://today.ucsd.edu/story/we-are-safer-during-and-after-earthquakes-thanks-to-uc-san-diegos-shake-table) reproduces ground motion from past earthquakes.[^3] The hand-driven board allows only a qualitative comparison of two towers.
 - An adult does the cutting in this activity.
 
 ## 🔬 Checked science
@@ -49,11 +49,14 @@ The 10 cm roll length and the 4–5 cm diameter are design assumptions, not meas
 
 ## 📝 Changelog
 
+- **v2.0** — Cite UC San Diego’s shake table as the full-scale example.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll towers*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources on inertia and building sway; clarify the reason sentence.
 - **v1.0** — Introduce *Earthquake shake table* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Newton's Laws of Motion, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "This tendency to resist changes in a state of motion is inertia" Fetched 2026-12-15.
+[^3]: We Are Safer During and After Earthquakes Thanks to UC San Diego’s Shake Table, UC San Diego. <https://today.ucsd.edu/story/we-are-safer-during-and-after-earthquakes-thanks-to-uc-san-diegos-shake-table>. “Researchers program the table to move in ways that recreate actual ground motions that have occurred during past earthquakes” Fetched 2026-12-20.
+
+[^1]: University Physics Volume 1, §5.2 Newton’s First Law, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law>. “inertia, the ability of an object to resist changes in its motion” Fetched 2026-12-20.
 
 [^2]: Shaking in an Irregular Structure, Fact Sheet 068-03, U.S. Geological Survey. <https://pubs.usgs.gov/fs/2003/fs068-03/irr.html>. "the horizontal displacement on the 49th floor of the building was five times" Fetched 2026-12-15.

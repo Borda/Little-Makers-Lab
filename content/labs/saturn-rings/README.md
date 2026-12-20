@@ -16,6 +16,7 @@ The model measured a 14.00 cm outer diameter, a 6.20 cm hole around the 6.00 cm 
 
 ## 📝 Changelog
 
+- **v1.2** — Hold the ring at the ball’s equator until both tape joins are secure.
 - **v1.1** — Add checked-science sources and clarify the edge-on reason.
 - **v1.0** — Introduce *Saturn’s rings* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

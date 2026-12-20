@@ -1,6 +1,6 @@
 # 🧰 Swing-out shelf
 
-Make a little shelf that swings out and down. Its two arms connect a fixed carton to the shelf back. The two arms have matching lengths and their hinges are 6 cm apart on both faces. Together the four hinge axes form a parallelogram that changes its angles while keeping opposite sides parallel. The shelf back stays upright and the folded deck stays level. [Carnegie Mellon mechanism examples](https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html)
+Make a little shelf that swings out and down. Its two arms connect a fixed carton to the shelf back. The two arms have matching lengths and their hinges are 6 cm apart on both faces. Together the four hinge axes form a parallelogram that changes its angles while keeping opposite sides parallel. The shelf back stays upright and the folded deck stays level. [Rice University, quadrilateral proofs](https://rusmp.rice.edu/sites/g/files/bxs3761/files/inline-files/Geometry_Module.pdf#page=208)
 
 ## 🧪 Compare three positions
 
@@ -18,7 +18,7 @@ Reuse packaging card and a rigid box. Allow an estimated CZK 10–30 for cloth t
 
 ## 🔬 Checked science
 
-- In a parallelogram four-bar linkage the shelf back, which is the coupler, keeps its orientation while the arms swing, so it stays upright.[^1] The source describes an ideal linkage with rigid bars and exact hinges. A taped cardboard version only approximates it, so a small tilt is possible.
+- In a parallelogram four-bar linkage the shelf back, which is the coupler, keeps its orientation while the arms swing, so it stays upright.[^1] We apply the geometry theorem to the four hinge centres, assuming rigid bars, exact hinges and uncrossed arms. A taped cardboard version only approximates it, so a small tilt is possible.
 
 ## 📝 Changelog
 
@@ -26,4 +26,4 @@ Reuse packaging card and a rigid box. Allow an estimated CZK 10–30 for cloth t
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Swing-out shelf* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Examples of Mechanisms, section 1.1.3 Parallelogram mechanism, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html>. "In a parallelogram four-bar linkage, the orientation of the coupler does not change during the motion." Fetched 2026-12-15.
+[^1]: Geometry Module, Quadrilateral Proofs, p. 4-26, Rice University. <https://rusmp.rice.edu/sites/g/files/bxs3761/files/inline-files/Geometry_Module.pdf#page=208>. "If the opposite sides of a quadrilateral are congruent, then the quadrilateral is a parallelogram." Fetched 2026-12-20.

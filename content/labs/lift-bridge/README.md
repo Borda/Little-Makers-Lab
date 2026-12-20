@@ -59,6 +59,7 @@ The estimated deck is 10.5 g, each 2 cm ball 7.1 g, and the string acts 13.7 cm 
 
 ## 📝 Changelog
 
+- **v1.1** — Specify the roll centres, far support edge, straw guides and reset between plasticine loads.
 - **v1.0** — Use Tower Bridge and OpenStax to explain counterweights and torque.
 - **v1.0** — Introduce *Lifting bridge* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

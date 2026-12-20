@@ -1,0 +1,12 @@
+model: bottle-whistle
+views:
+  preview: { position: [18, -30, 34], target: [0, 0, 10], scale: 40, size: [1440, 880] }
+  lab: { position: [18, -30, 34], target: [0, 0, 10], scale: 50, size: [1440, 720] }
+minutes: 20
+age: 7–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: A / B / A
+comparison: drawings/compare.svg

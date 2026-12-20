@@ -8,16 +8,16 @@ materials:
 tools:
   - item: ✏️ 1 tužka
   - item: 🔆 Půjčená stavebnice (volitelně)
-    detail: držák AA, 2 izolované vodiče, žárovka 1,5 V v objímce
+    detail: jištěný držák AA, 2 izolované vodiče, žárovka 1,5 V v objímce
 steps:
-  - Překresli tři obvody dole. Kroužek s křížkem je žárovka. Kdy se rozsvítí?
-  - Zapiš tipy. Veď tužku od plusu přes žárovku k minusu. Nepřeskakuj mezery.
-  - 🧑 Se stavebnicí ukaž dospělému, jak spojit každý pól držáku s jiným kontaktem objímky. Ať zapojení mění podle obrázků. Ty sleduj žárovku.
-  - ✅ Zapiš ano či ne. Došla tužka k minusu? V pokusu svítí žárovka? Vyšel tip?
-rows: [Vodiče, Můj tip, Výsledek]
+  - Překresli tři obvody. Křížek v kruhu je žárovka. Zapiš tipy.
+  - Veď tužku od plusu přes žárovku k minusu. U mezery zastav.
+  - 🧑 Dospělý zkusí každý obvod zvlášť. Ty jen sleduj žárovku.
+  - ✅ Zapiš, kdy dojdeš k minusu. Se stavebnicí zvlášť zapiš, kdy žárovka svítí.
+rows: [Vodiče, Můj tip, Cesta tužky]
 variants: [Jen levý, Oba, Jen pravý]
-reason: Proud projde žárovkou, jen když má cestu tam i zpět. Kde můžeš cestu přerušit, aby světlo zhaslo?
-help: Zapojte sami na suchém stole. Nikdy do zásuvky. Nespojujte póly přímo. Po kontrole vložte AA podle + a −, hned ji vyjměte. Při zahřátí skončete.
+reason: Mezera přeruší cestu proudu, takže žárovka zhasne. Stejně vypínač rozpojí obvod v baterce.
+help: Zapojte sami na suchu. Žádná zásuvka ani přímý spoj pólů. AA podle značek jen krátce. Vyndejte ji před každou změnou. Při zahřátí stop.
 challenges:
   - Najdi mezeru na obrázku.
   - Kolik cest vede až k minusu?
@@ -42,5 +42,5 @@ construction:
     ]
   - [
       "Zkontroluj spoje",
-      "🧑 Podle prostřední kresby dospělý zapojí každý pól prázdného držáku do jiného kontaktu objímky. Sleduj cestu přes žárovku. Nikdy nespoj póly přímo. AA zatím zůstává venku.",
+      "🧑 Podle prostřední kresby dospělý spojí každý pól prázdného držáku s jiným kontaktem objímky. Na první straně pak vyzkouší všechny tři kresby zvlášť. Před každou změnou vyjme AA. Ty jen pozoruj.",
     ]

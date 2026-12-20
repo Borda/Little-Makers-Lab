@@ -9,18 +9,18 @@ tools:
     detail: průměr 8 cm, výška 9 cm
   - item: 📏 Pravítko 15 cm
 steps:
-  - Doma na rovný stůl dej vedle sebe kelímky. Vlevo je komora, vpravo horní kanál.
-  - 🧑 Dospělý nalévá. 📏 Měř od stolu. Řekni stop vlevo u 2 cm, vpravo u 6 cm.
-  - Do každého kelímku polož víčko otvorem nahoru. ⏳ Až se voda uklidní, změř od stolu výšku horního okraje každého víčka. Zapiš ji.
-  - 🧑 Dospělý dolévá po stěně jen vlevo. Zastav ho u 4 cm a pak u 6 cm. Vždy měř znovu.
+  - Na rovný stůl dej vlevo kelímek pro komoru a vpravo pro horní kanál.
+  - 🧑 Dospělý nalévá. 📏 Měř od stolu. Řekni stop pár mm pod 2 cm vlevo a pár mm pod 6 cm vpravo.
+  - Polož víčka otvorem nahoru na vodu. 🧑 S plovoucími víčky dorovnej hladiny na 2 cm a 6 cm. ⏳ Počkej, až se voda uklidní. Změř a zapiš výšky okrajů víček.
+  - 🧑 Dospělý dolévá po stěně jen vlevo. Řekni stop u 4 cm a pak u 6 cm. ⏳ Po každém dolití přeměř obě víčka, až se voda uklidní.
 rows: [Komora, Levé víčko (cm), Pravé víčko (cm)]
 variants: [2 cm, 4 cm, 6 cm]
-reason: Vyšel ti tip? Voda zvedá loďku. Až se hladiny vyrovnají, mohou se otevřít vrata do horního kanálu.
+reason: Voda loďku nadnáší, a tak ji zvedá. Model ukazuje jen výšky. Ve skutečné komoře se vrata otevřou, až se hladiny srovnají.
 help: Lijte pomalu mimo víčka. Při rozlití zastavte a vodu utřete. Pak kelímky vylijte. Víčka držte mimo dosah dětí do tří let.
 challenges:
   - Ukaž, která loďka stoupá.
   - Ukaž, o kolik cm stoupla levá loďka. Proč pravá čeká?
-  - Zkus to znovu s 5 cm vpravo. Kdy se loďky srovnají? Tip ověř.
+  - Vylij vodu. Zkus 5 cm vpravo. Kdy se loďky srovnají? Tip ověř.
 how: 🛠️ Postav komoru
 why: 💡 Pochop, jak loď stoupá
 test: 🧪 Vyzkoušej tři hladiny
@@ -29,17 +29,17 @@ gap: Hladina horního kanálu
 construction:
   - [
       "Dva kelímky vedle sebe",
-      "Postav stejné kelímky na rovný stůl tak, abys viděl do obou z boku. Levý bude komora, pravý horní kanál. Vedle každého připrav jedno víčko.",
+      "Postav stejné kelímky vedle sebe na rovném stole tak, abys viděl do obou z boku. Levý bude komora, pravý horní kanál. Vedle každého připrav jedno víčko.",
     ]
   - [
       "Dvě různé hladiny",
-      "🧑 Postav pravítko vedle kelímku nulou na stůl. Dospělý pomalu nalévá vodu. Vlevo ho zastav u 2 cm. Přesuň pravítko doprava a řekni stop u 6 cm.",
+      "🧑 Postav pravítko vedle kelímku nulou na stůl. Dospělý pomalu nalévá vodu. Zastav ho pár mm pod 2 cm vlevo a pár mm pod 6 cm vpravo.",
     ]
   - [
       "Spusť loďky na vodu",
-      "Otoč obě víčka otvorem nahoru. Každé vezmi za okraj, spusť doprostřed svého kelímku a pusť až na hladině. Zůstala obě víčka uvnitř suchá?",
+      "Otoč obě víčka otvorem nahoru. Každé vezmi za okraj, spusť doprostřed svého kelímku a pusť až na hladině. Zůstala obě víčka uvnitř suchá? 🧑 Dospělý teď po stěně dorovná hladiny na 2 cm vlevo a 6 cm vpravo.",
     ]
   - [
       "Najdi horní okraj",
-      "Počkej, až se loďky přestanou houpat. Přilož pravítko zvenku od stolu. Podívej se z boku ve výšce horního okraje víčka. Pak přesuň pravítko ke druhé loďce.",
+      "Počkej, až se loďky přestanou houpat. Přilož pravítko zvenku nulou na stůl. Podívej se z boku ve výšce horního okraje víčka. Pak přesuň pravítko ke druhé loďce.",
     ]

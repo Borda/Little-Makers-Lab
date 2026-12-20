@@ -1,6 +1,6 @@
 # 🪴 Leaves on a stem
 
-Compare three consecutive leaf pairs on mint with three on basil. A child learns to find a pair from the side, then draw its direction as seen from above. The three observations are levels of a single shoot on each plant. They do not measure variation across a species.
+Compare three consecutive leaf pairs on spearmint with three on sweet basil. A child learns to find a pair from the side, then draw its direction as seen from above. The three observations are levels of a single shoot on each plant. They do not measure variation across a species.
 
 ## 🧪 Family trial
 
@@ -11,11 +11,13 @@ Borrow two labelled kitchen herbs with straight shoots. Use a stable indoor tabl
 3. Draw each observed pair as a line in the matching cell, working downwards. Follow the direction where each leaf joins the stem. A bent tip can give a misleading direction.
 4. Compare the sketches with the prediction. Keep slanted lines as observed. If a fourth pair is visible below the third, predict and check its direction.
 
-Allow about 20 minutes for ages 7–12 with an adult. Estimated extra cost is CZK 0 with borrowed pots and pencil and a reused paper scrap. No purchase price, physical trial, printed proof or child trial is recorded. In a family trial, check whether a child can follow the same shoot through all three levels.
+Allow about 20 minutes for ages 7–12 with an adult. Estimated extra cost is CZK 0 with borrowed pots and pencil and a reused paper scrap. No purchase price, physical trial, printed proof or child trial is recorded. In a family trial, check whether a child can follow the same shoot through all three levels. Invite a friend to sketch before revealing the table. Return the pots to their places after the demonstration and realign for a fresh trial.
 
-## 🌱 Evidence
+## 🔬 Checked science
 
-[New South Wales Flora Online](https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=fm&name=Lamiaceae&page=nswfl) describes leaves in the mint family as opposite and mostly decussate. Its [glossary](https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?glossary=yes&ill=Fig.+2+D&page=nswfl&term=decussate) explains that successive pairs then sit at right angles to one another. The NC State Extension profiles of [spearmint](https://plants.ces.ncsu.edu/plants/mentha-spicata/common-name/mint/) and [sweet basil](https://plants.ces.ncsu.edu/plants/ocimum-basilicum/) support the choice of herbs. The card turns the botanical description into a quarter turn and a drawing task. Following [Poison Control guidance on plants](https://www.poison.org/articles/plant), an adult identifies the herbs and the activity excludes tasting.
+- In the mint family many plants have opposite leaf pairs. Spearmint and sweet basil are suitable examples.[^family][^mint][^basil]
+- When consecutive pairs are at right angles, the first and third pair have the same direction. Observe the actual angle on each shoot.[^angle]
+- Use plants the adult can identify, and leave the leaves in place. The activity excludes tasting.[^plant]
 
 ## 📐 Geometry
 
@@ -25,5 +27,16 @@ Running `make model leaf-arrangement` checked all twelve leaf attachments and th
 
 ## 📝 Changelog
 
+- **v1.1** — Align the top leaf pairs and keep the pots fixed while recording each pair’s direction.
 - **v1.0** — Replace inaccessible sources for *Leaves on a stem* and update the supporting notes.
 - **v1.0** — Introduce *Leaves on a stem* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^family]: Family Lamiaceae, New South Wales Flora Online, Royal Botanic Gardens Sydney. <https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=fm&name=Lamiaceae&page=nswfl>. "Leaves opposite, mostly decussate or sometimes whorled, usually simple" Fetched 2026-12-20.
+
+[^mint]: Mint – Mentha spicata, NC State Extension Gardener Plant Toolbox. <https://plants.ces.ncsu.edu/plants/mentha-spicata/common-name/mint/>. "Leaf Arrangement: Opposite" Fetched 2026-12-20.
+
+[^basil]: Ocimum basilicum, NC State Extension Gardener Plant Toolbox. <https://plants.ces.ncsu.edu/plants/ocimum-basilicum/>. "Simple leaves and opposite in arrangement at right angles to each other." Fetched 2026-12-20.
+
+[^angle]: Decussate, New South Wales Flora Online glossary, Royal Botanic Gardens Sydney. <https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?glossary=yes&ill=Fig.+2+D&page=nswfl&term=decussate>. "in pairs, with successive pairs borne at right angles to each other." Fetched 2026-12-20.
+
+[^plant]: True stories for springtime: Avoiding poisons and outdoor hazards, National Capital Poison Center. <https://www.poison.org/articles/true-stories-for-springtime>. "Do NOT eat plants that you cannot positively identify." Fetched 2026-12-20.

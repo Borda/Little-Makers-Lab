@@ -13,7 +13,7 @@ The [scene](scripts/sand_separation.py) models a lined funnel with retained sand
 ## 📚 Sources
 
 - [Royal Society of Chemistry, Separating sand and salt by filtering and evaporation](https://edu.rsc.org/experiments/separating-sand-and-salt-by-filtering-and-evaporation/386.article) explains how filtration and evaporation separate the two materials. This card uses small samples, a coffee filter and unheated drying, with plain water and salt solution controls.
-- [Indiana University’s Growing Crystals activity](https://igws.indiana.edu/outreach/lesson_plans/growing.html) describes how to grow salt crystals in a shallow dish. The drops in this activity may dry sooner. Check the next day and wait longer if needed.
+- [Indiana University’s Growing Crystals activity](https://igws.iu.edu/outreach/lesson_plans/growing.html) describes how to grow salt crystals in a shallow dish. The drops in this activity may dry sooner. Check the next day and wait longer if needed.
 - [Carnegie Mellon University’s laboratory safety rules](https://www.cmu.edu/gelfand/k12-educational-resources/super-sleuths/laboratory-safety.html) require eye protection, prohibit eating and drinking and call for immediate spill cleanup. Do not taste the samples. Follow the [family water guidance](../../guide/langs/en.md) for adult supervision.
 
 ## 🔬 Checked science

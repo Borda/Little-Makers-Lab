@@ -1,0 +1,12 @@
+model: bending-water-stream
+views:
+  preview: { position: [30, -55, 33], target: [0, 0, 5], scale: 46, size: [1440, 900] }
+  lab: { position: [25, -58, 31], target: [0, 0, 4], scale: 47, size: [1440, 800] }
+minutes: 20
+age: 9–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 2 cm
+comparison: drawings/trials.svg

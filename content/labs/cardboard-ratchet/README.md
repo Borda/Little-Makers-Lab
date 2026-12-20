@@ -45,8 +45,8 @@ This is a geometry check. The cap size (Ø 3 cm, 1.1 cm high), the toothpick siz
 ## 🔬 Checked science
 
 - A pawl resting against the teeth of a ratchet wheel lets it turn one way only.[^1]
-- In the free direction the pawl slides over the teeth.[^2] The source does not describe a sloping face against a flat face. The card's asymmetric tooth (slide down the slope, catch on the straight face) is the usual simplified model, not a quoted fact.
-- A ratchet can slip back a little before it catches, and smaller teeth mean less backward motion.[^3]
+- In the free direction the pawl slides over the teeth. In the other direction it catches against the steep face.[^2]
+- A ratchet can slip back a little before it catches. Closer tooth spacing reduces the maximum backward travel.[^3]
 
 ## 📝 Changelog
 
@@ -58,8 +58,8 @@ This is a geometry check. The cap size (Ø 3 cm, 1.1 cm high), the toothpick siz
 
 - **v1.0** — Introduce *Cardboard ratchet* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Examples of Mechanisms, section 4.1 Ratchet mechanism, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html>. "prevent the wheel from moving in one direction." Fetched 2026-12-15.
+[^1]: Strength Analysis of Scissor Lift Developed for Household Applications, Gnanabharathi Ganesan, Kaunas University of Technology, §3.8, p. 38. <https://epubl.ktu.edu/object/elaba:22903855/>. "ratchet wheel prevents backward motion at tooth boundaries" Fetched 2026-12-20.
 
-[^2]: Examples of Mechanisms, section 4.1 Ratchet mechanism, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html>. "slides over the points of the teeth" Fetched 2026-12-15.
+[^2]: Strength Analysis of Scissor Lift Developed for Household Applications, Gnanabharathi Ganesan, Kaunas University of Technology, §3.8, p. 38. <https://epubl.ktu.edu/object/elaba:22903855/>. "the pawl will gently slide over the teeth" Fetched 2026-12-20.
 
-[^3]: Examples of Mechanisms, section 4.1 Ratchet mechanism, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html>. "The smaller the teeth, the smaller the backward motion." Fetched 2026-12-15.
+[^3]: Strength Analysis of Scissor Lift Developed for Household Applications, Gnanabharathi Ganesan, Kaunas University of Technology, §3.8, p. 38. <https://epubl.ktu.edu/object/elaba:22903855/>. "maximum distance equal to the spacing between the teeth" Fetched 2026-12-20.

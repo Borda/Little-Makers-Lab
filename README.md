@@ -8,7 +8,7 @@
 
 [Find an activity](https://borda.github.io/Little-Makers-Lab/en/labs/) by chapter, age, time, difficulty or supplies. The catalogue includes tips for families, teachers, clubs and home educators.
 
-A family workshop book for children who want to build and test their own ideas. Adults lend a hand with specific tasks. Predict what will happen, build something from everyday materials, then measure the result indoors or outside. Read the [field, water and fire guidance](content/guide/langs/en.md) before choosing a site. The [Czech outline](content/langs/outline.cs.md) and its [English translation](OUTLINE.md) contain 513 ideas across 20 chapters. Run `make list` to see the available guides. The expanded selection has 406 projects, with at least 20 in each of the first 19 chapters and 22 in Outdoor survival skills; four chapters hold 21. The other 107 ideas remain available for future editions. The 406 activities include 243 cards with a large illustrated assembly page, 155 compact cards, one bridge card with an extra challenge and seven longer construction guides. The chapters also include 152 illustrated readings.
+A family workshop book for children who want to build and test their own ideas. Adults lend a hand with specific tasks. Predict what will happen, build something from everyday materials, then measure the result indoors or outside. Read the [field, water and fire guidance](content/guide/langs/en.md) before choosing a site. The [Czech outline](content/langs/outline.cs.md) and its [English translation](OUTLINE.md) contain 513 ideas across 20 chapters. Run `make list` to see the available guides. All 513 ideas now have guides. The selection target is at least 20 guides per chapter and at least 22 for Outdoor survival skills. The book includes 311 cards with a large illustrated assembly page, 192 compact cards, one bridge card with an extra challenge and 9 longer construction guides. The chapters also include 152 illustrated readings.
 
 > [!NOTE]
 > The guides are awaiting family trials. Every picture on a book or chapter cover opens a guide in that edition.
@@ -165,13 +165,22 @@ Run `make test` for the [local tool tests](tools/_tests/) and [GitHub Actions sc
 
 Run `make lint` to run `pre-commit run --all-files` on tracked files and check any new, non-ignored sources separately. Run `.venv/bin/pre-commit install` once per checkout to enable the same rules on staged changes. The first run may download hook environments. Formatters can update files in place. Inspect the changes and rerun the checks.
 
-The pre-commit link check runs offline. To check public links too, run the following command from a clean checkout.
+The pre-commit link check runs offline. Before committing, check the web links introduced by your working tree against `HEAD`. Use the pull request base instead of `HEAD` to include committed changes. Run from the repository root with Lychee installed.
+
+```bash
+set -o pipefail
+bash .github/scripts/changed_links.sh HEAD . content/project.yaml mkdocs.yml .github/ISSUE_TEMPLATE/config.yml | lychee --config lychee.toml --cache=false -
+```
+
+Pull requests and pushes to `main` check all local links. For web links, Lychee compares the proposed merge with the pull request base or the push with the previous tip. It checks each new destination and any destination used more often, including links in the three YAML inputs. Moving a citation without changing the total number of uses does not trigger a new request. After a history rewrite, the push job requests the previous tip by its exact commit ID if checkout did not include it. If that commit is still unavailable, the job checks all web links.
+
+Monday and manual runs check the entire project. Run the same check locally with an empty cache as follows.
 
 ```bash
 lychee --config lychee.toml --no-progress --cache=false --hidden . content/project.yaml mkdocs.yml .github/ISSUE_TEMPLATE/config.yml
 ```
 
-Lychee starts fresh in each CI job. A successful first check completes the job immediately. After a failure it retries two minutes later, reusing only successful responses from that job for up to 15 minutes. Persistent timeouts and access denials fail the job. Verify the cited content and PDF page numbers separately.
+Each job starts with an empty cache. If the online check fails, CI waits two minutes and retries the same inputs with cached successes. This second pass allows one attempt per uncached URL with a 40-second timeout. Persistent errors, including timeouts and access denials, fail the job. A local success only confirms access from your network at that time. Verify the cited content and PDF page numbers separately.
 
 For [parallel authoring](docs/authoring.md#parallel-authoring), assign distinct lab directories. Reserve repository-wide lint and combined builds for the person integrating the finished labs.
 
@@ -201,7 +210,7 @@ Open `build/illustrated/cs/book.pdf` or `build/illustrated/en/book.pdf`. Run onl
 
 Local build and website utilities live in [tools](tools/). Scripts used only by GitHub Actions live in [.github/scripts](.github/scripts/).
 
-The [Build book workflow](.github/workflows/build-book.yaml) runs pytest on pull requests and pushes to `main`. After tests and catalogue checks pass, it builds the vector books. Illustrated chapters start once every vector book has built and uploaded successfully. Download the artifacts from the workflow run within one day. The [Check health workflow](.github/workflows/check-health.yaml) runs `make lint` and a separate [Lychee](https://github.com/lycheeverse/lychee) check for local and public links on pull requests and pushes to `main`. It repeats the link check every Monday, because a page can disappear later. A failure there never blocks a PDF build or upload.
+The [Build book workflow](.github/workflows/build-book.yaml) runs pytest on pull requests and pushes to `main`. After tests and catalogue checks pass, it builds the vector books. Illustrated chapters start once every vector book has built and uploaded successfully. Download the artifacts from the workflow run within one day. The [Check health workflow](.github/workflows/check-health.yaml) runs `make lint` and a separate [Lychee](https://github.com/lycheeverse/lychee) check for all local links and newly introduced web links on pull requests and pushes to `main`. Scheduled and manual runs check all links. A failure there never blocks a PDF build or upload.
 
 | Edition     | One job per                    | Download                          | Reproduce locally                    |
 | ----------- | ------------------------------ | --------------------------------- | ------------------------------------ |
@@ -218,6 +227,8 @@ Each build checks page size, artwork, lab bookmarks and links from the chapter m
 For a focused run, open **Actions → Build book → Run workflow**. Enter a language code such as `en` for one vector book or a chapter slug such as `vehicles` for one illustrated chapter in all enabled languages without building the vector books. Leave both fields empty to build everything. Use `make list` to see valid chapter names.
 
 ### Bilingual download site
+
+The header links to the GitHub repository. Each build on the upstream repository takes the star and fork counts from the GitHub event. Visitors make no extra requests to GitHub. Local builds and forks keep the link without displaying unverified counts.
 
 The [MkDocs site](mkdocs.yml) serves Czech at `/cs/` and English at `/en/`. At the root, a saved manual choice takes priority over the browser’s ordered language preferences. English is the fallback, including without JavaScript. No location lookup is used. A language-specific link always wins. The switcher keeps the current guide or chapter and selects the corresponding PDF. Older unprefixed Czech guide links redirect to `/cs/`. Edit the short introductions and interface text in [docs/pages](docs/pages/) and the shared layout in [docs/theme](docs/theme/). The [site builder](tools/website.py) reads the book palette, translated chapter titles and questions, then generates a cover, chapter map and first experiment preview for every chapter. Full workflow builds publish both languages, with a choice of illustrated or vector books and separate illustrated chapter PDFs. A local preview also works with just the vector books and Czech chapters. In that case English previews open the corresponding pages of the English book.
 

@@ -4,7 +4,7 @@ Can equal pours make evenly spaced marks? A floating cap shows the height of the
 
 ## 🧪 Family trial
 
-Set a clear, straight-sided plastic container of at least 400 ml on a rimmed plastic tray on a level indoor table. Fix masking tape vertically to the dry outside. Predict whether the gaps will match. Pour in 100 ml, set a clean plastic bottle cap open side up, and wait for still water. Look straight across the upper edge of the cap and mark that height on the tape. Measure from the tray floor. Pour a further 100 ml beside the cap, wait and repeat at 200 and 300 ml. Record each mark height. Leave the first gap blank, then subtract the previous height to find each later gap. Keep the vessel, cap and reading point the same.
+Set a clear, straight-sided plastic container of at least 400 ml on a rimmed plastic tray on a level indoor table. Fix masking tape vertically to the dry outside. Predict whether the gaps will match. Pour in 100 ml, set a clean plastic bottle cap open side up, and wait for still water. Look straight across the upper edge of the cap and mark that height on the tape. Measure from the tray floor. Pour a further 100 ml beside the cap, wait and repeat at 200 and 300 ml. Record each mark height. Leave the first gap blank, then subtract the previous height to find each later gap. Keep the vessel, cap and reading point the same. Empty the container and add two further 100 ml pours to see whether the second mark can be read again.
 
 An adult stays close around water. Stop and wipe up spills, then start with a fresh fill if water was lost. If the cap takes on water, empty it and start again. Free the cap if it catches against the wall, then wait for the level to settle. Empty the container after the activity. Keep caps away from children under three. [CPSC guidance on containers of water](https://www.cpsc.gov/s3fs-public/210.pdf#page=2) and [small parts](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Toys).
 
@@ -22,12 +22,17 @@ The [Blender assembly](scripts/floating_gauge.py) uses a 7.2 cm internal diamete
 
 Both measured gaps are 2.456 cm. The water mesh approximates a cylinder with a recessed pocket for the cap, a curved meniscus and a small wall clearance for rendering. The design has passed geometry checks. Actual draft, reading accuracy, timing, suitability for children and print usability await family trials.
 
-## 📚 Sources
+## 🔬 Checked science
 
-- A freely floating cap in equilibrium displaces its own weight of water. Its upper edge should track the surface at a constant offset if the cap remains upright and dry inside. [OpenStax on Archimedes’ principle](https://openstax.org/books/college-physics/pages/11-7-archimedes-principle).
-- In a cylinder of constant cross-sectional area, equal additions of water give equal rises. A wider cylinder should give smaller rises for the same pours. [OpenStax on cylinder volume](https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area).
+- Water supports a floating cap with a force equal to the weight of the displaced water. If the cap stays upright and dry inside, its rim keeps the same offset from the surface.[^1]
+- In a container of constant cross-sectional area, the height added per pour is the volume added divided by that area. This lets equal pours make a scale, as in a straight-sided measuring jug.[^2]
 
 ## 📝 Changelog
 
+- **v1.2** — Mark the floating cap after equal pours and compare gaps only between measured heights.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Float gauge* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Archimedes’ Principle, OpenStax. <https://openstax.org/books/college-physics/pages/11-7-archimedes-principle>. "the weight of the fluid displaced by the object." Fetched 2026-12-20.
+
+[^2]: Solve Geometry Applications: Volume and Surface Area, OpenStax. <https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area>. "Earlier in this section, we saw that the volume of a cylinder is". Fetched 2026-12-20.

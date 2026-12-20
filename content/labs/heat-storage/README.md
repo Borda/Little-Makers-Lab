@@ -22,6 +22,7 @@ Sand packing, moisture, temperature gradients and differences in heat loss can a
 
 ## 📝 Changelog
 
+- **v1.3** — Tare each cup and lift each lid in turn to measure with one probe.
 - **v1.2** — Add checked-science sources, numbered construction steps and a 2-minute measuring rhythm.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Heat stores* with Czech and English instructions, printable illustrations and a 3D assembly model.

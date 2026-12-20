@@ -13,13 +13,13 @@ tools:
   - item: 🍲 Hrnec s vodou
     detail: jen dospělý
 steps:
-  - 📄 Obkresli polštářek na papír. Najdi uvnitř plíšek a nakresli ho do obrysu.
+  - 📄 Obkresli polštářek na papír. Posuň ho vedle obrysu bez otočení. Překresli plíšek.
   - 📏 Zapiš tip. Ohni plíšek, až cvakne, a ⏳ spusť stopky.
-  - 👀 Po 10 s a 60 s obtáhni okraj bílé. Dlaň přilož na 🧦 ponožku přes polštářek.
+  - 👀 Po 10 s a 60 s překresli okraj bílé do obrysu. Dlaň přilož na 🧦 ponožku přes polštářek.
   - 🧑 Dospělý ho vrátí do vroucí vody. Vezmi ho, až vychladne.
 rows: [Kdy, Můj tip, Vidím a cítím]
 variants: [Před klikem, 10 s po kliku, 60 s po kliku]
-reason: Cvaknutí spustí u plíšku růst krystalků. Kapalina se na ně nabaluje, tuhnutí se šíří od plíšku a uvolňuje teplo. Vyšel ti tip? Teplo uvolní i louže, když zamrzá.
+reason: Cvaknutí spustí růst krystalků u plíšku. Krystalky rostou a uvolňují teplo jako při zamrzání louže. Šířila se bílá jako v ukázce?
 help: "Neprobodávejte. Do vroucí vody ho vrací jen dospělý: pálí! Sáhne první. Plíšek: ne dětem do 3 let."
 challenges:
   - Ukaž, odkud se bílá rozběhla.
@@ -33,7 +33,7 @@ gap: Čas od kliknutí
 construction:
   - [
       "Obkresli polštářek",
-      "Polož polštářek na papír A4 a obtáhni ho tužkou. Najdi uvnitř kovový plíšek. Nakresli ho do obrysu. Je blíž ke kraji, nebo ke středu?",
+      "Polož polštářek na papír A4 a obtáhni ho tužkou. Posuň polštářek vedle obrysu bez otočení. Překresli do obrysu kovový plíšek. Je blíž ke kraji, nebo ke středu?",
     ]
   - [
       "Připrav měření",
@@ -41,9 +41,9 @@ construction:
     ]
   - [
       "Ohni plíšek",
-      "Vezmi polštářek do obou rukou. Palci ohni plíšek, až uslyšíš cvak. Hned spusť stopky a polož polštářek do obrysu. Stojí polštářek v obrysu?",
+      "Vezmi polštářek do obou rukou. Palci ohni plíšek, až uslyšíš cvak. Hned spusť stopky a polož polštářek vedle obrysu. Je plíšek na stejné straně jako na papíře?",
     ]
   - [
-      "Obtáhni bílou",
-      "Po 10 s obtáhni tužkou, kam se bílá dostala. Po 60 s obtáhni druhou čarou. Pak přilož dlaň na 🧦 ponožku přes polštářek. Je teplo?",
+      "Překresli bílou",
+      "Dívej se shora. Po 10 s překresli okraj bílé do obrysu. Po 60 s přidej druhou čáru. Pak přilož dlaň na 🧦 ponožku přes polštářek. Je teplo?",
     ]

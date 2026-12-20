@@ -2,7 +2,7 @@
 
 ## 🧪 Family trial
 
-Drop the same bouncy ball without a push beside a vertical scale fixed to a wall above a level, hard indoor floor. Keep the floor, starting height, ball and viewpoint fixed. Compare the three peak heights using the bottom of the ball each time. Slow-motion footage from the side lets the child follow all three peaks in one drop. Without a camera, take each reading on a fresh drop and have a helper watch one numbered bounce. Estimates can vary with parallax and timing, so repeat if two peaks look alike. [The University of Illinois bouncing ball lab](https://courses.physics.illinois.edu/phys211/sp2010/labs/lab4/index.html) tracks energy loss over successive bounces of a basketball. Here the child compares peak heights as a measure of the energy remaining.
+Drop the same bouncy ball without a push beside a vertical scale fixed to a wall above a level, hard indoor floor. Keep the floor, starting height, ball and viewpoint fixed. Compare the three peak heights using the bottom of the ball each time. Slow-motion footage from the side lets the child follow all three peaks in one drop. Without a camera, take each reading on a fresh drop and have a helper watch one numbered bounce. Estimates can vary with parallax and timing, so repeat if two peaks look alike. [Millersville University’s bouncing ball experiment](https://www.millersville.edu/mathphysics/experiment-of-the-month/045/) models the energy lost over successive bounces of a ball. Here the child compares peak heights as a measure of the energy remaining.
 
 ## 🏠 Supplies and site
 

@@ -7,22 +7,21 @@ materials:
 tools:
   - item: 📚 2 stejně vysoké knihy
     alternative: pevné krabice
-  - item: 📏 Pravítko
-    alternative: metr
+  - item: 📏 Pravítko a ✏️ tužka
   - item: 🧱 Stejné lehké kostky
     alternative: pěnové kostky
 steps:
-  - 🧑 S dospělým dej knihy 15 cm od sebe. Rovný list polož přes mezeru, na obě knihy stejně.
-  - 🧑 Dospělý narýsuje čáry 2 cm od dlouhých okrajů druhého listu a 4 cm u třetího. ↪️ Oba okraje ohni nahoru.
-  - Tipni si počet. Přidávej kostky doprostřed po jedné. ⏳ Po každé počkej 3 s.
-  - ✅ Dotkne se most stolu? Zapiš poslední počet, který unesl. Knihy neposouvej a zkus další list.
+  - 🧑 S dospělým dej knihy na stůl 15 cm od sebe. Polož rovný list stejně na obě knihy.
+  - 🧑 Dospělý vyznačí čáry 2 cm od dlouhých okrajů druhého listu a 4 cm u třetího. ↪️ Ohni oba okraje nahoru.
+  - Zapiš svůj tip. Přidávej kostky doprostřed po jedné. ⏳ Po každé počkej 3 s.
+  - ✅ List se dotkl stolu nebo kostka spadla? Zapiš poslední počet, který list udržel. Sundej kostky. Vyměň list.
 rows: [Tvar mostu, Můj tip, Výsledek]
 variants: [Rovný list, Okraje 2 cm, Okraje 4 cm]
 reason: Rovný list se snadno prohne. Ohnutý okraj stojí na výšku, a tak se ohýbá hůř a drží celý list. Proto mají kovové police ohnuté kraje.
-help: Malým dětem změřte mezeru a narýsujte čáry. Nabídněte velké kostky. 🟨 Klouže papír? Přilepte listy stejně.
+help: Dejte malým dětem velké kostky. Pomozte s měřením a zápisem. 🟨 Klouže papír? Přilepte listy stejně.
 challenges:
   - Ukaž, který most se nejvíc prohnul.
-  - Nech kamaráda tipnout nosnost. O kolik kostek se lišil tvůj nejlepší tip?
+  - Nech kamaráda tipnout. O kolik kostek se liší tip a výsledek?
   - Pomůže podpěra uprostřed? Zkus to na další straně.
 how: 🛠️ Postav most
 why: 💡 Pochop, proč most drží
@@ -32,9 +31,9 @@ gap: Mezera mezi knihami
 extension_title: Most se střední podpěrou
 extension_question: 🔮 Odhadni – Prohne se stejný most pod stejnou zátěží méně s podpěrou uprostřed?
 extension_supplies: Asi 10 min navíc · kousky kartonu, páska, pravítko a lehké kostky
-extension_skill: Změříš průhyb v mm. 🧑 Popros dospělého, ať drží pravítko svisle vedle mostu.
-extension_step1: A · Na stole postav most s ohyby 2 cm a mezerou 15 cm. Doprostřed dej 1–2 lehké kostky.
-extension_step2: Po 3 s odečti výšku v mm od stolu po vršek zátěže. Pak kostky sundej.
+extension_skill: Změříš průhyb v mm. 🧑 Dospělý drží pravítko svisle u kostky. Nula je u stolu.
+extension_step1: A · Na stole postav most s ohyby 2 cm a mezerou 15 cm. Doprostřed dej jednu lehkou kostku.
+extension_step2: Po 3 s se dívej z boku v úrovni vršku kostky. Odečti jeho výšku v mm. Pak kostku sundej.
 extension_step3: B · Slep karton na výšku knih. Vsuň ho pod střed. Změř výšku se stejnou zátěží.
 extension_test: I v B počkej 3 s. Když se list trvale ohne, oba pokusy zopakuj s novým listem a lehčí zátěží.
 extension_reason: Podpěra přenese část zatížení ze středu mostu přímo na stůl.

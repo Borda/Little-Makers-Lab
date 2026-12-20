@@ -1,0 +1,12 @@
+model: animal-tracks
+views:
+  preview: { position: [1, -24, 49], target: [0, 0, 0], scale: 36, size: [1440, 800] }
+  lab: { position: [1, -21, 49], target: [0, 0, 0], scale: 39, size: [1440, 710] }
+minutes: 25
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 24 cm
+comparison: drawings/trail-quiz.svg

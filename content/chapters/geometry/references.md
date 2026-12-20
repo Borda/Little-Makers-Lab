@@ -74,7 +74,7 @@
 
 [^8]: 1.5.1: Rotate and Tessellate, Mathematics LibreTexts (Illustrative Mathematics Grade 8). <https://math.libretexts.org/Bookshelves/PreAlgebra/Pre-Algebra_II_(Illustrative_Mathematics_-_Grade_8)/01:_Rigid_Transformations_and_Congruence/1.05:_Let's_Put_It_to_Work/1.5.00:_Rotate_and_Tessellate>. "A tessellation is a repeating pattern of one or more shapes. The sides of the shapes fit together perfectly and do not overlap." Fetched 2026-12-15.
 
-[^25]: ISO 8601:2004, §§2.2.8 and 3.2.2, International Organization for Standardization. <https://projects.csail.mit.edu/workbench/update/guides/03%20-%20Timex%20ISO%208601%20Standard.pdf#page=15>. "Each calendar week has seven calendar days as indicated in Table 2." Fetched 2026-12-16.
+[^25]: ISO 8601:2004, §2.2.8, International Organization for Standardization (iTeh preview). <https://standards.iteh.ai/catalog/standards/iso/5acf157a-5944-41b9-abd7-31b276723d04/iso-8601-2004>. "time interval of seven calendar days starting with a Monday" Fetched 2026-12-20.
 
 [^9]: 8.2 Non-right Triangles: Law of Cosines, Precalculus 2e, OpenStax. <https://openstax.org/books/precalculus-2e/pages/8-2-non-right-triangles-law-of-cosines>. "sum of the squares of the other two sides minus twice the product of the other two sides and the cosine of the included angle" Fetched 2026-12-15.
 

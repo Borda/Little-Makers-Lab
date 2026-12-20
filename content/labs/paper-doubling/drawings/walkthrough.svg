@@ -1,25 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <rect x="23" y="28" width="285" height="45" rx="4" fill="#FAC151" stroke="#153449" stroke-width="4"/>
-    <path d="M165.5 31v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <text x="355" y="62" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">2</text>
-    <path d="M164 77 L164 106" fill="none" stroke="#1C62A4" stroke-width="5"/>
-    <path d="M164 106 L157.9 94.5 170.1 94.5Z" fill="#1C62A4" stroke="#1C62A4" stroke-width="3"/>
-    <rect x="23" y="112" width="285" height="45" rx="4" fill="#FAC151" stroke="#153449" stroke-width="4"/>
-    <path d="M94.2 115v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M165.5 115v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M236.8 115v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <text x="355" y="146" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">4</text>
-    <path d="M164 161 L164 190" fill="none" stroke="#1C62A4" stroke-width="5"/>
-    <path d="M164 190 L157.9 178.5 170.1 178.5Z" fill="#1C62A4" stroke="#1C62A4" stroke-width="3"/>
-    <rect x="23" y="196" width="285" height="45" rx="4" fill="#FAC151" stroke="#153449" stroke-width="4"/>
-    <path d="M58.6 199v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M94.2 199v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M129.9 199v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M165.5 199v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M201.1 199v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M236.8 199v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <path d="M272.4 199v39" fill="none" stroke="#1C62A4" stroke-width="3" stroke-dasharray="7 7"/>
-    <text x="355" y="230" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">8</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" stroke-linecap="round" stroke-linejoin="round">
+  <title>Fold three strips one, two and three times</title>
+  <defs>
+    <g id="first-fold">
+      <path d="M8 41h93l11 12H19Z" fill="#FFDA91" stroke="#674B26" stroke-width="2.5"/>
+      <path d="M55 41l11 12" stroke="#674B26" stroke-width="2" stroke-dasharray="4 3"/>
+      <path d="M102 32Q62 -4 23 31m0-9v9l9-1" fill="none" stroke="#1C62A4" stroke-width="3"/>
+      <path d="M121 47h18m-6-5 6 5-6 5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    </g>
+    <g id="once">
+      <path d="M151 44h47l11 12h-47Z" fill="#EFB55B" stroke="#674B26" stroke-width="2.5"/>
+      <path d="M151 39h47l11 12h-47Z" fill="#FFDA91" stroke="#674B26" stroke-width="2.5"/>
+    </g>
+    <g id="second-fold">
+      <path d="M174 39l11 12" stroke="#674B26" stroke-width="2" stroke-dasharray="4 3"/>
+      <path d="M197 31q-17-23-37 0m0-9v9l9-1" fill="none" stroke="#1C62A4" stroke-width="3"/>
+      <path d="M219 47h18m-6-5 6 5-6 5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    </g>
+    <g id="twice">
+      <path d="M251 50h24l11 12h-24Z" fill="#EFB55B" stroke="#674B26" stroke-width="2.5"/>
+      <path d="M251 44h24l11 12h-24Z" fill="#EFB55B" stroke="#674B26" stroke-width="2.5"/>
+      <path d="M251 38h24l11 12h-24Z" fill="#FFDA91" stroke="#674B26" stroke-width="2.5"/>
+    </g>
+  </defs>
+  <g transform="scale(1 .8)">
+  <rect x="4" y="5" width="392" height="82" rx="8" fill="#EFF6F9"/>
+  <rect x="4" y="99" width="392" height="82" rx="8" fill="#EFF6F9"/>
+  <rect x="4" y="193" width="392" height="82" rx="8" fill="#EFF6F9"/>
+  <g transform="translate(0 13)">
+    <use href="#first-fold"/>
+    <use href="#once"/>
+  </g>
+  <g transform="translate(0 107)">
+    <use href="#first-fold"/>
+    <use href="#once"/>
+    <use href="#second-fold"/>
+    <use href="#twice"/>
+  </g>
+  <g transform="translate(0 201)">
+    <use href="#first-fold"/>
+    <use href="#once"/>
+    <use href="#second-fold"/>
+    <use href="#twice"/>
+    <path d="M263 38l11 12" stroke="#674B26" stroke-width="2" stroke-dasharray="4 3"/>
+    <path d="M277 31q-9-17-22 0m0-8v8l8-1" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <path d="M297 47h18m-6-5 6 5-6 5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <path d="M331 52h12l11 12h-12Z" fill="#EFB55B" stroke="#674B26" stroke-width="2.5"/>
+    <path d="M331 44h12l11 12h-12Z" fill="#EFB55B" stroke="#674B26" stroke-width="2.5"/>
+    <path d="M331 36h12l11 12h-12Z" fill="#FFDA91" stroke="#674B26" stroke-width="2.5"/>
+  </g>
+  <rect x="4" y="286" width="392" height="59" rx="8" fill="#EFF6F9"/>
+  <path d="M75 320h52l12 12H87Z" fill="#FFDA91" stroke="#674B26" stroke-width="2.5"/>
+  <path d="M127 320l30-23 12 12-30 23Z" fill="#EFB55B" stroke="#674B26" stroke-width="2.5"/>
+  <path d="M163 296q14 1 17 20m-7-6 7 6 3-8M197 321h21m-7-5 7 5-7 5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <path d="M234 315h104l12 12H246Z" fill="#FFDA91" stroke="#674B26" stroke-width="2.5"/>
+  <path d="M286 315l12 12" stroke="#674B26" stroke-width="2.5"/>
+  <g fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle">
+    <text x="378" y="57">1</text>
+    <text x="378" y="151">2</text>
+    <text x="378" y="245">3</text>
+  </g>
   </g>
 </svg>

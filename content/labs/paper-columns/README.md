@@ -20,18 +20,19 @@ The seam colour represents tape. The static model checks fit only. Load capacity
 ## 📚 Sources and choices
 
 - [Judy Liu’s Purdue paper column demonstration](https://engineering.purdue.edu/~strsteel/PaperColumn_Liu.pdf) informed the centred load, taped joint and observation of local buckling. Here the child rolls circular tubes and adds only light cubes.
-- [NASA’s guide to thin cylindrical shells](https://ntrs.nasa.gov/citations/20205011530) describes buckling and sensitivity to imperfections. A crease may affect the result, so the card leaves the ranking open.
+- [Xin Ning’s Caltech thesis on thin shells](https://thesis.caltech.edu/8877/) describes how small imperfections can affect buckling. A crease may affect the result, so the card leaves the ranking open.
 - [CPSC toy guidance](https://www.cpsc.gov/Safety-Education/Toys) supports choosing age-appropriate blocks and keeping small parts away from children under three. The four-cube limit and three-second interval are workshop choices.
 
 ## 🔬 Checked science
 
 - A thin paper wall under a squeezing load can buckle locally, and a paper column is a standard low-tech demonstration of it.[^1]
 - Buckling is a sudden sideways deflection once the compressive load reaches a critical point.[^2]
-- Thin-walled cylinders are a buckling-critical case, and imperfections such as a crease change the result, so the card leaves the ranking of the three widths open. The abstract names imperfection sensitivity as a design topic, and the card's crease remark is a simplified reading of it.[^3]
+- Small changes in the shape of a thin cylindrical shell can affect how it buckles when compressed along its axis.[^3] A crease is one possible imperfection in the paper model.
 - Small parts and balls are not for children under 3, so offer only age-appropriate blocks. The cubes here are 4 cm, so the sheet's small-parts label is a caution, not a rule that they break.[^4]
 
 ## 📝 Changelog
 
+- **v1.1** — Cite Caltech research on how shell imperfections affect buckling.
 - **v1.1** — Add checked-science sources on paper buckling and the choking-hazard safety wording.
 - **v1.0** — Introduce *Paper columns* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
@@ -39,6 +40,6 @@ The seam colour represents tape. The static model checks fit only. Load capacity
 
 [^2]: Chapter 15: Columns, Engineering LibreTexts (Strength of Materials). <https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Strength_of_Materials/15:_Columns>. "When the compressive load reaches a critical point, columns may undergo sudden sideways deflection, a phenomenon known as buckling." Fetched 2026-12-15.
 
-[^3]: Buckling of Thin-Walled Circular Cylinders, NASA Technical Reports Server. <https://ntrs.nasa.gov/citations/20205011530>. "for use in the design of buckling-critical thin-walled circular cylinders." Fetched 2026-12-15.
+[^3]: Imperfection Insensitive Thin Shells, Xin Ning, Caltech, abstract. <https://thesis.caltech.edu/8877/>. “The buckling of axially compressed cylindrical shells and externally pressurized spherical shells is extremely sensitive to even very small geometric imperfections.” Fetched 2026-12-20.
 
 [^4]: Child Safety Protection Act Fact Sheet, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/282.pdf>. "CHOKING HAZARD - Small parts. Not for children under 3 yrs." Fetched 2026-12-15.

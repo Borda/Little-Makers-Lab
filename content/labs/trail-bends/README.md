@@ -26,4 +26,4 @@ The [model](scripts/trail_bends.py) checks matching endpoints, available thread 
 
 [^2]: 2.1 Displacement, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/2-1-displacement>. "Distance traveled is the total length of the path traveled between two positions" Fetched 2026-12-15.
 
-[^3]: Designing a coherent geography curriculum for 11-16 year olds, Ordnance Survey. <https://www.ordnancesurvey.co.uk/documents/resources/designing-a-geography-curriculum-secondary-greyscale.pdf>. "Maps are drawn to scale, reducing the size of objects on the ground so that the object can be represented" Fetched 2026-12-15.
+[^3]: Grade 7 Lesson 8: Scale Drawings and Maps, Illustrative Mathematics (Kendall Hunt). <https://im.kendallhunt.com/MS/students/2/1/8/index.html>. "A scale tells how the measurements in a scale drawing represent the actual measurements of the object." Fetched 2026-12-20.

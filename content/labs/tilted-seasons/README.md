@@ -5,7 +5,7 @@ Move a ball around a cool LED torch while keeping the north pole tipped towards 
 ## 🔬 Sources and design
 
 - Earth's rotation axis keeps nearly the same direction as it orbits the Sun. One hemisphere has longer days and receives more direct sunlight during its summer. The model compares the poles with an exaggerated tilt of 45° to make it easy to repeat. It does not measure sunlight intensity, day length or temperature. [NASA Space Place on the seasons](https://spaceplace.nasa.gov/seasons/en/)
-- The point source in the model is much closer to the ball than the Sun is to Earth. At B the pictured beam points perpendicular to the horizontal component of the tilt, putting the centres of both tape marks just on the dark side of the geometric boundary. The edge of a mark can catch light, and the room and torch optics affect how sharply the boundary appears. [US Naval Observatory on the tilt and orbit](https://aa.usno.navy.mil/faq/seasons_orbit)
+- The point source in the model is much closer to the ball than the Sun is to Earth. At B the pictured beam points perpendicular to the horizontal component of the tilt, putting the centres of both tape marks just on the dark side of the geometric boundary. The edge of a mark can catch light, and the room and torch optics affect how sharply the boundary appears. [NASA on Earth's tilt and orbit](https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/)
 - Use a weak, cool LED torch with the cover secure and a broad beam. Keep the beam away from eyes and switch off if anyone is dazzled. [NASA afterschool activities, “How Does Light Travel?”, p. 16](https://science.nasa.gov/wp-content/uploads/2023/09/Sun_as_a_Star-_Afterschool_Learning_Activities.pdf#page=16)
 - Estimated material use CZK 5–20 for tape and clay. Borrow a small ball, torch, books, ruler and marker. No purchases or physical trials recorded.
 
@@ -31,7 +31,7 @@ The Blender check measured an 8.00 cm sphere seated 0.43 cm into the clay ring, 
 
 [^2]: What Causes the Seasons?, NASA Space Place. <https://spaceplace.nasa.gov/seasons/en/>. "in the Northern Hemisphere, we are having winter when Earth is closest to the Sun and summer when it is farthest away…" Fetched 2026-12-15.
 
-[^3]: The Seasons and the Earth's Orbit, U.S. Naval Observatory. <https://aa.usno.navy.mil/faq/seasons_orbit>. "the seasons are caused by the 23.4° angular offset…" Fetched 2026-12-15.
+[^3]: Milankovitch (Orbital) Cycles and Their Role in Earth's Climate, NASA Science. <https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/>. "Earth’s axis is currently tilted 23.4 degrees" Fetched 2026-12-20.
 
 [^4]: What causes the earth to experience different seasons? Answer, NOAA National Data Buoy Center. <https://www.ndbc.noaa.gov/education/seasons_ans.shtml>. "In Winter when the rays are more dispersed, the land and water surfaces will not get as warm." Fetched 2026-12-15.
 

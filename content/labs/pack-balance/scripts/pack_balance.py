@@ -81,16 +81,8 @@ def assemble() -> None:
         box("Ruler tick", (x, -1.32, deck + 0.006), (0.05, 0.52, 0.012), graphite, 0.001)
     for p in positions:
         box("Load position tick", (p, -1.55, deck + wall + 0.006), (0.05, 0.47, 0.012), graphite, 0.001)
-    x = positions[len(positions) // 2]
+    x = positions[0]
     base = deck + wall
-    for index in range(2):
-        box(
-            "Counterweight block",
-            (d["counterweight_position"], 0, base + (index + 0.5) * side),
-            (side, side, side),
-            orange,
-            0.08,
-        )
     box("Backpack load", (x, 0, base + side / 2), (side, side, side), orange, 0.08)
 
     worktop = material("Pale clay worktop", (0.71, 0.62, 0.47), (15, 15, 10), 0.007)

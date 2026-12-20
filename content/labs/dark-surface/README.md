@@ -1,6 +1,6 @@
 # ☀️ Comparing dark and light surfaces
 
-Which paper warms the thermometer underneath more when the same sunlight reaches both? The child measures matched black and white paper squares and compares paired readings. The [University of Alaska Museum of the North’s Warm Up Experiment](https://www.uaf.edu/museum/education/kids-families/hands-on-programs/virtualearlyexplorers/sun/index.php) compares black and white paper or fabric in sunlight. The [UCAR surface-albedo activity](https://scied.ucar.edu/activity/looking-surface-albedo) describes matching underside sensor positions and avoiding measurement shadows.
+Which paper warms the thermometer underneath more when the same sunlight reaches both? The UCAR surface-albedo activity places thermometers under light and dark areas of a photograph and asks readers to avoid casting shadows.[^3] Our adaptation uses matched black and white paper squares in sunlight. The child compares paired readings.
 
 ## 🧪 Family trial
 
@@ -25,10 +25,13 @@ The [geometry check](scripts/dark_surface.py) measured two 10 cm squares spaced 
 
 ## 📝 Changelog
 
+- **v1.2** — Explain how the paper test adapts UCAR’s surface temperature activity.
 - **v1.2** — Cite the University of Alaska Museum of the North for comparing black and white surfaces.
 - **v1.2** — Add checked-science sources for dark and light surface absorption.
 - **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Comparing dark and light surfaces* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^3]: Looking Into Surface Albedo, UCAR Center for Science Education, steps 5 and 9. <https://scied.ucar.edu/activity/looking-surface-albedo>. "One thermometer bulb should be under a section of light-colored ice and the other thermometer bulb under a section of dark red land." Fetched 2026-12-20.
 
 [^1]: Looking Into Surface Albedo, UCAR Center for Science Education. <https://scied.ucar.edu/activity/looking-surface-albedo>. "Dark-colored land surfaces, are strongly absorptive and contribute to warming, reflecting only 10-20% of the incoming solar energy." Fetched 2026-12-15.
 

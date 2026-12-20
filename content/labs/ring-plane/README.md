@@ -16,7 +16,7 @@ The local Blender model measured both hoops flush with the straw ends and each s
 ## 🔬 Checked science
 
 - A larger hoop meets more air resistance than a smaller one, because drag grows with the area of the object.[^1] NASA states the area rule for a whole object; the hoop pair also changes balance, so the trial compares complete orientations and cannot isolate drag alone.
-- Fins at the back of a model rocket make it fly straighter, so a rear surface can hold a flying object on course.[^2] NASA describes stability for a model rocket through the centre of pressure; full-size rockets do not rely on fins. The card's earlier arrow example had no allowed source and was replaced by this one.
+- Fins at the back of a model rocket make it fly straighter, so a rear surface can hold a flying object on course.[^2] The source describes model rockets and notes that some rely on other surfaces for stability.
 
 ## 📝 Changelog
 
@@ -26,4 +26,4 @@ The local Blender model measured both hoops flush with the straw ends and each s
 
 [^1]: Size Effects on Drag, NASA Glenn Research Center Beginner's Guide to Aeronautics. <https://www.nasa.gov/aeronautics/aeronautics-stem/bga/size-effects-on-drag/>. "Doubling the area doubles the drag." Fetched 2026-12-15.
 
-[^2]: Rocket Stability Condition, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/conditions-for-rocket-stability/>. "To increase the stability of your rocket, add weight to the nose, or increase the area of the fins." Fetched 2026-12-15.
+[^2]: Model Rocket Parts, University of New Mexico. <https://www.unm.edu/~tbeach/IT145/week05/parts.html>. "The fins of the rocket provide aerodynamic stability in flight so that the rocket will fly straight" Fetched 2026-12-20.

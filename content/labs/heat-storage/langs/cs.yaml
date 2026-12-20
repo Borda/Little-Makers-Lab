@@ -9,8 +9,8 @@ tools:
   - item: 📏 Kuchyňská váha a 🌡️ vpichový teploměr
   - item: 🥣 Miska, 🍽️ tác, 🧾 utěrka a ⏳ stopky
 steps:
-  - Vynuluj váhu s kelímkem. Odvaž 100 g vody, do druhého 100 g písku. Zakryj je.
-  - 🧑 Dej je do misky. Dospělý přileje 3 cm vody o 38 °C. Měř každé 2 min. Vyndej je při shodě nad 30 °C.
+  - Vynuluj váhu s prázdným kelímkem. Odvaž 100 g vody. Stejně odvaž 100 g písku. Oba kelímky zakryj a dej do misky.
+  - 🧑 Dospělý přileje do misky 3 cm vody o 38 °C. Každé 2 min odklop víčka a změř teplotu. Vyndej kelímky při shodě nad 30 °C.
   - Osuš kelímky, dej je na tác a spusť stopky. Měř uprostřed vzorků a zakryj je.
   - ✅ Zapiš ustálené údaje hned, pak po 5 a 10 min od startu. Sondu vždy otři.
 rows: [Čas, Voda (°C), Písek (°C)]
@@ -28,10 +28,13 @@ improve: 🚀 Vylepši porovnání
 gap: Hmotnost každého vzorku
 construction:
   - ["Vynuluj váhu", "Postav prázdný kelímek na váhu. Stiskni nulování. Váha ukáže 0."]
-  - ["Odvaž vzorky", "Nalévej vodu, až váha ukáže 100 g. Do druhého kelímku nasyp 100 g písku. Oba zakryj víčkem."]
+  - [
+      "Odvaž vzorky",
+      "Nalévej vodu, až váha ukáže 100 g. Vynuluj váhu s druhým prázdným kelímkem. Nasyp do něj 100 g písku. Oba zakryj víčkem.",
+    ]
   - [
       "Ohřej v lázni",
-      "🧑 Postav oba kelímky do misky. Dospělý přileje 3 cm vody o 38 °C. Měř každé 2 min. Vyndej je, až oba ukážou stejně a víc než 30 °C.",
+      "🧑 Postav oba kelímky do misky. Dospělý přileje 3 cm vody o 38 °C. Každé 2 min odklop jeden kelímek a změř teplotu uprostřed. Zakryj ho, otři sondu a změř druhý. Vyndej oba, až se údaje shodnou nad 30 °C.",
     ]
   - [
       "Spusť stopky",

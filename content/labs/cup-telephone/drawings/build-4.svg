@@ -1,29 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<path d="M44 50L148 69Q176 111 148 151L44 170Z" fill="#f58a49" stroke="#183950" stroke-width="3"/>
-<path d="M55 60L146 77 150 88 60 81Z" fill="#ffdebe" stroke="none" stroke-width="3"/>
-<ellipse cx="44" cy="110" rx="30" ry="60" fill="#fff9eb" stroke="#183950" stroke-width="3"/>
-<ellipse cx="44" cy="110" rx="25" ry="54" fill="#c85931" stroke="#183950" stroke-width="3"/>
-<g transform="translate(400 0) scale(-1 1)">
-<path d="M44 50L148 69Q176 111 148 151L44 170Z" fill="#4aa2c1" stroke="#183950" stroke-width="3"/>
-<path d="M55 60L146 77 150 88 60 81Z" fill="#ffdebe" stroke="none" stroke-width="3"/>
-<ellipse cx="44" cy="110" rx="30" ry="60" fill="#fff9eb" stroke="#183950" stroke-width="3"/>
-<ellipse cx="44" cy="110" rx="25" ry="54" fill="#2c7595" stroke="#183950" stroke-width="3"/>
-</g>
-<path d="M164 110H236" fill="none" stroke="#5c4080" stroke-width="6"/>
-<path d="M53 125L38 102C32 91 44 87 49 95L64 119C71 133 55 139 49 129L30 100" fill="none" stroke="#183950" stroke-width="6"/>
-<path d="M53 125L38 102C32 91 44 87 49 95L64 119C71 133 55 139 49 129L30 100" fill="none" stroke="#cfdee4" stroke-width="3"/>
-<g transform="translate(400 0) scale(-1 1)">
-<path d="M53 125L38 102C32 91 44 87 49 95L64 119C71 133 55 139 49 129L30 100" fill="none" stroke="#183950" stroke-width="6"/>
-<path d="M53 125L38 102C32 91 44 87 49 95L64 119C71 133 55 139 49 129L30 100" fill="none" stroke="#cfdee4" stroke-width="3"/>
-</g>
-<ellipse cx="47" cy="111" rx="6" ry="6" fill="#5c4080" stroke="#183950" stroke-width="3"/>
-<ellipse cx="353" cy="111" rx="6" ry="6" fill="#5c4080" stroke="#183950" stroke-width="3"/>
-<path d="M198 55L120 55" fill="none" stroke="#1863b2" stroke-width="5"/>
-<g transform="translate(120 55) rotate(180.0)">
-<path d="M-12 -8L0 0 -12 8" fill="none" stroke="#1863b2" stroke-width="5"/>
-</g>
-<path d="M202 55L280 55" fill="none" stroke="#1863b2" stroke-width="5"/>
-<g transform="translate(280 55) rotate(0.0)">
-<path d="M-12 -8L0 0 -12 8" fill="none" stroke="#1863b2" stroke-width="5"/>
-</g>
+<!-- Finished sections show the clips flush against the inside of both bases. -->
+<path d="M37 69L155 85V135L37 151Z" fill="#fff1df"/>
+<path d="M37 61L163 79V106H155V87L37 70ZM37 150L155 133V114H163V141L37 159Z" fill="#f58a49" stroke="#183950" stroke-width="3"/>
+<path d="M363 69L245 85V135L363 151Z" fill="#e1f3f8"/>
+<path d="M363 61L237 79V106H245V87L363 70ZM363 150L245 133V114H237V141L363 159Z" fill="#4aa2c1" stroke="#183950" stroke-width="3"/>
+<path d="M152 95V125M248 95V125" fill="none" stroke="#183950" stroke-width="7"/>
+<path d="M152 95V125M248 95V125" fill="none" stroke="#cfdee4" stroke-width="3"/>
+<path d="M152 110H248" fill="none" stroke="#5c4080" stroke-width="6"/>
+<circle cx="152" cy="110" r="4" fill="#5c4080"/>
+<circle cx="248" cy="110" r="4" fill="#5c4080"/>
+<path d="M190 46H101M101 46l12 -7m-12 7l12 7M210 46H299M299 46l-12 -7m12 7l-12 7" fill="none" stroke="#1863b2" stroke-width="5"/>
 </svg>

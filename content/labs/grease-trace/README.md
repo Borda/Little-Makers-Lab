@@ -4,7 +4,7 @@
 
 Compare one unroasted shelled sunflower seed, a piece of apple about 1 cm across and one drop of water on the same plain, uncoated A5 sheet. Mark three separated positions in pencil. Press the two solid samples through the folded paper with the back of a spoon, then remove them. Dab the water at the third position and use it as the drying control. After 20 minutes, wait longer if the control still looks wet. Compare each area with adjacent clean paper against the same indirect window light. A dark front-lit fruit stain does not establish translucency. If the paper tears, stop and compare a fresh sheet using less pressure.
 
-An adult cuts the apple and checks both ingredients and possible cross-contact before starting. Keep the samples out of snacks and use a clean, flat kitchen table. Estimate for the portions and paper used is CZK 5–20 with reused tools. See [food allergy guidance](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know).
+An adult cuts the apple and checks both ingredients and possible cross-contact before starting. Keep the samples out of snacks and use a clean, flat kitchen table. Estimate for the portions and paper used is CZK 5–20 with reused tools. See [Health Canada's food allergy guidance](https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/food-allergies-intolerances/food-allergies.html).
 
 ## 💡 Evidence
 

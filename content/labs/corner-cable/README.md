@@ -14,8 +14,8 @@ The 19.12 cm guide fits the 35 cm cord with 0.13 cm radial clearance. The 8 cm g
 
 ## 🔬 Checked science
 
-- A cord sliding inside a flexible sheath carries a pull round a bend, as in a Bowden cable.[^1] The source is an engineering paper, not a textbook, and it describes a sheath and wire, not a bendy straw.
-- Friction acts along the cable, so a real pull lifts the gate less than the ideal heights of 1.60, 2.94 and 4.20 cm in the geometry section.[^2]
+- A cord sliding inside a flexible sheath carries a pull round a bend, as in a Bowden cable.[^1] The engineering paper describes a sheath and wire. The model uses a bendy straw and cord.
+- Friction along the cable can make the gate harder to lift.[^2] The ideal heights of 1.60, 2.94 and 4.20 cm assume that the cord is taut and inextensible.
 - A cord can strangle a young child if it twists round the neck.[^3]
 
 ## 📝 Changelog
@@ -23,8 +23,8 @@ The 19.12 cm guide fits the 35 cm cord with 0.13 cm radial clearance. The 8 cm g
 - **v1.1** — Add checked Bowden-cable and strangulation sources and clarify the friction caveat.
 - **v1.0** — Introduce *Cable round a corner* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Feedforward Friction Compensation of Bowden-Cable Transmission Via Loop Routing, Useok Jeong and Kyu-Jin Cho, IEEE/RSJ IROS 2015 paper hosted by Carnegie Mellon University. <http://www.cs.cmu.edu/~cga/c/0273.pdf>. "force is transmitted though the continuum and the flexible component (that is, sheath and wire)" Fetched 2026-12-15.
+[^1]: Reliability analysis of a tendon-driven actuation for soft robots, Useok Jeong et al., The International Journal of Robotics Research, sec. 2.2.1, Seoul National University Biorobotics Lab copy. <https://www.biorobotics.snu.ac.kr/_files/ugd/f10924_52262ae3275b40eeb9125c1ff737c014.pdf#page=6>. "an outer sheath to support the inner wire’s tension and to guide the inner wire". Fetched 2026-12-20.
 
-[^2]: Feedforward Friction Compensation of Bowden-Cable Transmission Via Loop Routing, Useok Jeong and Kyu-Jin Cho, IEEE/RSJ IROS 2015 paper hosted by Carnegie Mellon University. <http://www.cs.cmu.edu/~cga/c/0273.pdf>. "The Bowden-cable system is, though, subject to friction along the cable." Fetched 2026-12-15.
+[^2]: Reliability analysis of a tendon-driven actuation for soft robots, Useok Jeong et al., The International Journal of Robotics Research, sec. 2.2.1, Seoul National University Biorobotics Lab copy. <https://www.biorobotics.snu.ac.kr/_files/ugd/f10924_52262ae3275b40eeb9125c1ff737c014.pdf#page=6>. "abrasive friction between the inner wire and the outer sheath". Fetched 2026-12-20.
 
 [^3]: Strings and Straps on Toys Can Strangle Young Children, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5100.pdf>. "strings and straps on toys, such as toy guitar straps, can strangle a young child" Fetched 2026-12-15.

@@ -154,6 +154,16 @@ Run the [demonstration](#design-for-an-audience) from the printed page. Can the 
 
 For a failure, isolate the smallest responsible page, lab or section. Fix the source, verify the local output and repeat the affected integration check. Use `PAGES=2-3` for selected lab pages. Keep logs and page images local and report only results and actionable exceptions. Avoid sending entire PDFs or repeated successful logs for review.
 
+### First build and visibility
+
+Run these checks on every changed guide, including a one-page observation or a familiar craft. Use the youngest reader's allowed cues in the [blind feasibility check](../AGENTS.md#blind-feasibility-check). Ask the questions after recording the unprompted reading. Keep the diagnosis and suggested fixes out of the reader's brief.
+
+1. **Stop before each action.** Cover later pictures. Starting with loose supplies, ask “What do you have now? What do you do next? How will you know it worked?” Unpack words such as *fit*, *attach*, *align* and *reset*. Point to the face, edge or mark that tells you where to start. Try a second plausible interpretation. If it would spoil the test, find the printed cue that rules it out.
+2. **Try the join in order.** After each cut or fold, point to the material that remains on both sides of the join. Show which faces touch, what holds them, where fingers or tools can reach and what must stay free. Check the fit before covering it. For example, after removing a box side, show exactly where the tape grips each cap and the remaining card. A wheel spacing alone cannot show this.
+3. **Check each view.** Follow the [visibility check](brand/README.md#visibility-check) for the overview, construction, trial, comparisons and remedies. Match the same parts across pictures. Check both the illustrated and vector pages at print size.
+4. **Take the child's place.** With the stated adult help, show who holds what, where the child looks and when to stop. Can the child see the change and read the scale without moving the setup or letting go? If the views differ, show when to pause, who holds the position and where to look next. Reset and repeat for each setting. Ask the reviewer to point to the difference they would show a friend.
+5. **Compare the routes.** Match each numbered thumbnail to its instruction and the detailed guide. Check the same starting state, order, direction, parts and measurement points. Block an overview that silently adds a support from an optional extension, skips a required flip or changes what the child compares.
+
 ### Reconstruction record
 
 Keep a local record for each changed guide. Record the exact edition, source revision or digest, page, youngest age, reviewer and unprompted picture interpretation. Then give the reviewer the printed supplies, adult directions and procedure, keeping the finished answer hidden. Require a trace from parts to a working trial.
@@ -162,6 +172,8 @@ Keep a local record for each changed guide. Record the exact edition, source rev
 2. Point to the printed step for every attachment, its location, orientation and method. Name the fixed and moving parts, identify front and rear from a visible landmark and demonstrate the unlocked and locked states. Repeat for every reuse route. Identify the free axis or flow path, clearances and an observable check. For a simple setup, reconstruct both the starting and changed positions.
 3. Describe what changes, what stays fixed, what to read, how to reset and what to show a friend. Record the first unsupported action verbatim and the page that needs repair.
 4. Record independent outcomes for the picture sequence, reconstruction, trial, model and PDF. Mark each as pass, blocked or pending. A hint that supplies a missing step is a blocker. A child who names a mechanism may still be unable to assemble it. A reviewer who knows the design cannot fill a gap from memory. Record the correction, fresh reviewer and result before closing a blocker. A desk review never earns a prototype or child stamp.
+
+Record [first build and visibility](#first-build-and-visibility) separately. For each, give the page and step, what the reader tried or could see, the printed cue and a verdict. Block a missing operation, an impossible view or a result the reader cannot observe. A labelled cutaway can explain a hidden joint. It cannot prove the child can see a moving part during the trial. After a fix, repeat the affected check with a fresh reader. Reopen visibility after a change of viewpoint, cropping, layering or arrow placement, even if the build is unchanged.
 
 ### Parallel authoring
 

@@ -28,4 +28,4 @@ Trace a route and draw six symbols. Compare the same sheet in two matching sleev
 
 [^3]: 25.2 The Law of Reflection, College Physics 2e, OpenStax, Figure 25.4. <https://openstax.org/books/college-physics-2e/pages/25-2-the-law-of-reflection>. "The angles are measured relative to the perpendicular to the surface at the point where the ray strikes the surface." Fetched 2026-12-16.
 
-[^4]: Foundations of Computer Vision, MIT, §3.10 Looking at Raindrops and Figure 3.12. <https://visionbook.mit.edu/visionscience.html>. "Every raindrop refracts a panorama of the scene around it" Fetched 2026-12-16.
+[^4]: Roser, Kurz and Geiger, Realistic Modeling of Water Droplets for Monocular Adherent Raindrop Recognition using Bézier Curves, §3 and Fig. 1, Karlsruhe Institute of Technology. <https://www.mrt.kit.edu/z/publ/download/Roser_al2010accv.pdf#page=3>. "the droplet acts as a convex lens with a small focal length." Fetched 2026-12-20.

@@ -16,7 +16,8 @@ env:
   PYTHON_VERSION: "3.11"
 
 concurrency:
-  group: check-health-${{ github.event_name }}-${{ github.ref }}
+  # A newer push checks only its own changes. Let previous pushes finish.
+  group: check-health-${{ github.event_name }}-${{ github.event_name == 'push' && github.run_id || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -27,7 +28,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      # The links job below checks every link; the local-only hook needs a lychee binary this job lacks.
+      # The links job below checks local links too; the local-only hook needs a lychee binary this job lacks.
       SKIP: lychee-system
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
@@ -56,28 +57,45 @@ jobs:
           git diff --exit-code
 
   links:
-    name: Check every link
+    name: Check links
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      LINK_INPUTS: . content/project.yaml mkdocs.yml .github/ISSUE_TEMPLATE/config.yml
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
         with:
           persist-credentials: false
-      - name: Restore recent link results
-        # Only pull requests reuse results; a push to main and the weekly run ask every site again.
-        if: github.event_name == 'pull_request'
-        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
-        with:
-          path: .lycheecache
-          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: lychee-
-      - name: Check local and web links
-        id: first_check
-        continue-on-error: true
+          # Pushes can span multiple commits. Pull requests compare the merge result with its base.
+          fetch-depth: 0
+      - name: Check all local links and install Lychee
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
         uses: &lychee lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
-        with: &lychee_options
-          args: --config lychee.toml --no-progress --cache --hidden . content/project.yaml mkdocs.yml .github/ISSUE_TEMPLATE/config.yml
-          # Keep the generated report outside the retry's inputs.
+        with:
+          args: --config lychee.toml --offline --hidden ${{ env.LINK_INPUTS }}
+          output: .reports/local-links.md
+          fail: true
+      - name: Test web link selection with the installed Lychee
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        run: python3 .github/scripts/_tests/test_changed_links.py
+      - name: Select added and changed web links
+        id: select
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        shell: bash
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          bash .github/scripts/changed_links.sh "$BASE" $LINK_INPUTS > "$RUNNER_TEMP/links.txt"
+          if [[ -s "$RUNNER_TEMP/links.txt" ]]; then
+            echo "inputs=$RUNNER_TEMP/links.txt" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Check web links (all links for scheduled and manual runs)
+        id: first_check
+        if: steps.select.outputs.inputs || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        uses: *lychee
+        with:
+          args: --config lychee.toml --cache --hidden ${{ steps.select.outputs.inputs || env.LINK_INPUTS }}
           output: .reports/lychee.md
           fail: true
           jobSummary: true
@@ -88,11 +106,9 @@ jobs:
       - name: Retry link check with cached successes
         if: steps.first_check.outcome == 'failure'
         uses: *lychee
-        with: *lychee_options
-      - name: Save link results
-        # Save after a failure too, so the next pull request run only asks for the links that failed.
-        if: always() && github.event_name == 'pull_request'
-        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
         with:
-          path: .lycheecache
-          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}
+          args: --timeout 40 --max-retries 0 --config lychee.toml --cache --hidden ${{ steps.select.outputs.inputs || env.LINK_INPUTS }}
+          output: .reports/lychee.md
+          fail: true
+          jobSummary: true
+          token: ${{ secrets.GITHUB_TOKEN }}

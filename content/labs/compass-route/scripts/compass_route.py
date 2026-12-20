@@ -1,10 +1,10 @@
-"""Build a grid and a fixed paper compass rose for the three route trials.
+"""Build a grid and a fixed paper compass rose for the tabletop route trials.
 
 Purpose: Let the illustrator verify where a fixed route ends on the grid as the grid turns.
 Scope: Dimensions are centimetres. The card defines north as a fixed direction across the table, with a separate
     compass rose beside the grid. Only the paper grid is rotated between the trial models.
 Usage: Run make model compass-route or make render compass-route from the repository root.
-Outputs: Provide the shared Blender studio with the grid, rose and wooden game piece, and report the three landings.
+Outputs: Provide the shared Blender studio with the grid, rose and wooden game piece, and report all four landings.
 Failure: Incorrectly placed compass arrows, a route beyond the grid or a pawn outside its cell stop the build.
 Used by: The workspace model and PDF builders.
 """
@@ -85,7 +85,7 @@ def _walk(board, coords, turns, expected, route, step):
 
 
 def assemble() -> None:
-    """Place the reference rose and check the route through all three grid rotations."""
+    """Place the reference rose and check the route through all four grid orientations."""
     d = dimensions()
     paper = material("Warm white drawing paper", (0.91, 0.85, 0.70), (18, 18, 18), 0.007)
     light_cell = material("Light blue pencil squares", (0.52, 0.70, 0.76), (16, 16, 16), 0.004)

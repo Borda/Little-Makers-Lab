@@ -1,6 +1,6 @@
 # 💃 Cam-driven dancer
 
-A plate cam turns against a small flat square and makes the dancer rise and fall. A centred circle, an offset circle and a centred oval each turn on the same axle. Change the rotating profile while keeping the follower, hand-turn direction and number of turns fixed. Count complete rises in one slow turn. The piston and crank has a pinned joint and compares stroke lengths. This lab uses a cam edge and a resting follower to compare rises per turn. [Carnegie Mellon’s chapter on cams](https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt6.html) explains how the rotating cam moves the follower.
+A plate cam turns against a small flat square and makes the dancer rise and fall. A centred circle, an offset circle and a centred oval each turn on the same axle. Change the rotating profile while keeping the follower, hand-turn direction and number of turns fixed. Count complete rises in one slow turn. The piston and crank has a pinned joint and compares stroke lengths. This lab uses a cam edge and a resting follower to compare rises per turn. [Union College’s lecture on cams](https://rbb.union.edu/courses/MER312/content/data/Lectures/MER312%20L21%20CAM%20Introduction.pdf) explains how the rotating cam moves the follower.
 
 ## 🧰 Setup
 
@@ -28,8 +28,8 @@ The model swept each cam through one revolution in 5° steps. The centred circle
 
 - **v1.0** — Introduce *Cam-driven dancer* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Chapter 6 Cam Mechanisms, Mechanisms course notes, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt6.html>. "By rotating the cams in the figure below, the bars will have either translational or oscillatory motion." Fetched 2026-12-15.
+[^1]: CAMs, MER312 Dynamics of Mechanisms, Union College, slides 3 and 10. <https://rbb.union.edu/courses/MER312/content/data/Lectures/MER312%20L21%20CAM%20Introduction.pdf>. "Used to transmit motion to the FOLLOWER component through a prescribed motion" Fetched 2026-12-20.
 
-[^2]: Chapter 6 Cam Mechanisms, Mechanisms course notes, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt6.html>. "The translational or rotational displacement of the follower is a function of the rotary angle of the cam." Fetched 2026-12-15.
+[^2]: CAMs, MER312 Dynamics of Mechanisms, Union College, slide 30. <https://rbb.union.edu/courses/MER312/content/data/Lectures/MER312%20L21%20CAM%20Introduction.pdf>. "y = y(θ) ≡ follower motion" Fetched 2026-12-20.
 
 [^3]: 8.3 Basic Cam Motion Curves, Mechanisms, Middle East Technical University. <https://blog.metu.edu.tr/eresmech/?p=2311>. "simple harmonic motion curve results with a circular cam eccentrically pivoted" Fetched 2026-12-15.

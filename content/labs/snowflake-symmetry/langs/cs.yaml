@@ -4,14 +4,13 @@ materials:
   - item: 📄 2 listy tenkého papíru A4
     alternative: odřezky
 tools:
-  - item: 🥣 Miska, tužka a zrcátko
-    detail: miska široká asi 12 cm
+  - item: 🥣 Miska (asi 12 cm), tužka a zrcátko
   - item: ✂️ Nůžky pro dospělého
 steps:
   - 🧑 U stolu obkresli 3 kruhy podle misky. Popros dospělého, ať je vystřihne.
-  - Kruhy přelož napůl. První ještě napůl (90°), druhý na třetiny (60°), třetí na třetiny a napůl (30°). Řiď se obrázkem.
+  - Kruhy přelož napůl. Podle obrázků slož z půlkruhů výseče 90°, 60° a 30°.
   - 🧑 Vyznač stejné V uprostřed každého oblouku, asi 2 cm hluboké. Dospělý ho vystřihne všemi vrstvami.
-  - ✅ Zapiš tipy. Rozlož vločky. Spočítej přehyby, kde zrcátko doplní celou vločku.
+  - 🧑 Zapiš tipy a rozlož vločky. Dospělý podrží zrcátko na přehybu. Kde odraz doplní vločku? Takové přehyby spočítej.
 rows: [Přeložení, Můj tip, Zrcadlové osy]
 variants: [90° · čtvrtina, 60° · šestina, 30° · dvanáctina]
 reason: Obě strany přehybu dostanou stejný zářez, protože leží na sobě. Přehyb je proto zrcadlová osa. Šestina kruhu se zopakuje šestkrát, jako u mnoha vloček.
@@ -25,3 +24,20 @@ why: 💡 Pochop zrcadlení
 test: 🧪 Najdi zrcadlové osy
 improve: 🚀 Vylepši vločku
 gap: Průměr kruhu asi
+construction:
+  - [
+      "Připrav tři půlkruhy",
+      "🧑 Obkresli třikrát okraj misky. Dospělý vystřihne tři kruhy. Každý přelož napůl. Srovnej obloukové okraje obou vrstev.",
+    ]
+  - [
+      "Slož tři různé výseče",
+      "První půlkruh přelož napůl. U druhého přidrž střed rovné hrany. Od něj ohni levý roh šikmo doprava, pravý přes něj doleva. Než přehyby přitlačíš, srovnej tři vrstvy přesně na sebe. Třetí půlkruh slož stejně a přehni ještě napůl.",
+    ]
+  - [
+      "Vystřihni tři stejné zářezy",
+      "🧑 Na oblouk každé výseče nakresli jedno V, asi 2 cm hluboké. Nech V uprostřed oblouku. Dospělý je vystřihne všemi vrstvami. Na každé složené výseči zbude jeden zářez.",
+    ]
+  - [
+      "Postav zrcátko na přehyb",
+      "🧑 Vločku rozlož a polož naplocho. Dospělý postaví zrcátko hranou na přehyb přes střed. Hrana má sahat od kraje ke kraji. Podívej se šikmo shora ze strany, kam míří zrcadlová plocha. Zkus tak všechny přehyby.",
+    ]

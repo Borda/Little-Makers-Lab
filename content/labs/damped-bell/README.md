@@ -23,18 +23,19 @@ The pencil length, grip shape and fingertip size illustrate one possible setup. 
 
 ## 💡 Sources
 
-[Handbell Ringers of Great Britain](https://handbells.org.uk/ringing-techniques) describe damping a bell with fingers near its rim. [Curriculum Visions, Changing Sounds](https://www.curriculumvisions.com/newhome/literacyWorksheets/science/yr5/5F/5FTG.pdf#page=12) explain how touching a cymbal damps its vibration. This activity adapts those ideas to a suspended lid and compares two finger positions with the same gentle tap.
+The Handbell Ringers of Great Britain's technique for damping a bell with fingers near its rim inspired the finger placement. [Purdue University’s cymbal guide](https://www.purdue.edu/bands/wp-content/uploads/2025/07/CymbalAuditionPacket2025_July1.pdf#page=18) explains how resting fingers on a cymbal damps its sound. This activity adapts those ideas to a suspended lid and compares two finger positions with the same gentle tap.
 
 ## 🔬 Checked science
 
 - A ringing bell vibrates and makes the air vibrate.[^1] This model uses a metal lid in place of the bell.
 - A damping force removes energy from a vibrating object, so the vibration fades.[^2] The source treats a mass on a spring, so a ringing lid is a simplified picture.
-- Touching a ringing cymbal with the fingers damps it, and the sound fades very quickly.[^3] The same page is a school textbook publisher, not a listed source kind. Handbell ringers also damp a ringing bell by touch.[^4] That club is not a listed source kind either.
+- Resting fingers on a cymbal damps its sound.[^3] Handbell ringers also damp a ringing bell by touch.[^4] These musical examples come from a university drumline guide and a handbell teaching guide. The physics of damping is covered above.[^2]
 - Toys with long cords are dangerous for very young children, so the adult holds the cord and puts it away afterwards.[^5]
 - Move away from a loud noise to protect hearing, so the lid is held away from the ears.[^6]
 
 ## 📝 Changelog
 
+- **v1.1** — Cite Purdue’s cymbal guide for damping by touch.
 - **v1.1** — Document how a vibrating bell moves air using the Cal Poly Pomona lesson.
 - **v1.1** — Add checked-science sources and specify that the string fits through the handle.
 - **v1.0** — Introduce *Bell with a damper* with Czech and English instructions, printable illustrations and a 3D assembly model.
@@ -43,9 +44,9 @@ The pencil length, grip shape and fingertip size illustrate one possible setup. 
 
 [^2]: University Physics Volume 1, section 15.5 Damped Oscillations, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations>. "the non-conservative damping force removes energy from the system, usually in the form of thermal energy". Fetched 2026-12-15.
 
-[^3]: Science@School: Changing sounds (5F), teacher's guide, Curriculum Visions. <https://www.curriculumvisions.com/newhome/literacyWorksheets/science/yr5/5F/5FTG.pdf>. "damp the vibration and the sound fades very quickly". Fetched 2026-12-15.
+[^3]: PUDL Audition Packet 2025–2026, Cymbal Sounds, Purdue University. <https://www.purdue.edu/bands/wp-content/uploads/2025/07/CymbalAuditionPacket2025_July1.pdf#page=18>. "make sure your fingers are not resting on the cymbal. This WILL dampen the cymbals and produce a less-effective sound." Fetched 2026-12-20.
 
-[^4]: Ringing techniques, Handbell Ringers of Great Britain. <https://handbells.org.uk/ringing-techniques>. "the sound made by the bell will go on until it fades or is stopped (damped)". Fetched 2026-12-15.
+[^4]: Guide for Getting Started with Handbells in Schools, p. 7, Handbell Musicians of America. <https://handbellmusicians.org/wp-content/uploads/2023/07/Getting-Started-with-Handbells-in-Schools-Guide.pdf#page=7>. "The sound of the bells are stopped by damping the bell on the shoulder, with the hand or fingers" Fetched 2026-12-20.
 
 [^5]: Think Toy Safety (publication 281), US Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_281.pdf>. "Toys with long strings or cords are dangerous for infants and very young children." Fetched 2026-12-15.
 

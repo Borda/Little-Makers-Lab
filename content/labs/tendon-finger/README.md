@@ -47,7 +47,7 @@ The model assumes rigatoni 4.5 cm long and 1.4 cm across with a 0.15 cm wall. It
 
 ## 🔎 Sources
 
-- [The University of Illinois robotic gripper](https://wyse.grainger.illinois.edu/partnerships-resources/stem-activity-library/bioengineering/robot-gripper) uses cardstock, tape, straws and string. This activity uses one finger and compares the positions of its tip.
+- [Robo Hand, South Dakota State University Extension](https://extension.sdstate.edu/sites/default/files/2021-09/S-0016-10.pdf#page=1) uses a paper hand, tape or glue, straws and string. This activity uses one finger and compares the positions of its tip.
 - The British Society for Surgery of the Hand describes how finger tendons connect muscle to bone, pass through tunnels and bend the fingers. [Flexor tendons](https://www.bssh.ac.uk/patients/conditions/26/flexor_tendon_injury)
 
 ## 🔬 Checked science

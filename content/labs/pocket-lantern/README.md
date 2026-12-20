@@ -26,6 +26,6 @@ Make a model tent from a shoebox. Count the crosses visible on its side walls an
 
 [^2]: 1.2 The Law of Reflection, University Physics Volume 3, OpenStax. <https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection>. "it is reflected in many different directions, or diffused." Fetched 2026-12-15.
 
-[^3]: Investigating Special Properties of Light, Molecular Expressions, Florida State University, Learning Center 2. <https://micro.magnet.fsu.edu/optics/activities/teachers/properties.html>. "Translucent materials, such as wax paper, allow some light to pass through, but most of the light is scattered." Fetched 2026-12-16.
+[^3]: Science Careers Activity Manual, “Light and Seeing”, p. 138, Cincinnati Public Schools, archived by the U.S. Department of Education's ERIC. <https://files.eric.ed.gov/fulltext/ED106573.pdf#page=144>. "Light will pass through, but it will be dispersed by the translucent material" Fetched 2026-12-20.
 
 [^4]: Press release No. 59 B, The Museum of Modern Art, p. 1. <https://www.moma.org/documents/moma_press-release_333126.pdf#page=1>. "At night, illuminated from within, it will look like a giant glowing strange bird hovering over the Terrace." Fetched 2026-12-16.

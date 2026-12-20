@@ -1,0 +1,38 @@
+title: Spínač hladiny nádrže
+question: 🔮 Odhadni – Čerpadlo doplňuje nádrž. Kolikrát se zapne s jednou značkou a kolikrát se dvěma?
+materials:
+  - item: 📄 2 listy čtvrtky A4
+    detail: světlý a modrý
+    alternative: pevný papír
+tools:
+  - item: 📏 Pravítko
+  - item: ✂️ Nůžky
+  - item: 🖊️ Fix
+    alternative: tužka
+steps:
+  - Sestav model podle obrázků. Přilož proužek A k pravé stěně až ke dnu. Otoč žeton na 0.
+  - Zapiš tip pro oba proužky. Čti modrou řadu zleva (8, 6, 4, 6…). Horní hranu hladiny posuň vždy rovnou k dalšímu číslu v řadě.
+  - S A ukazuje žeton pod 5 stav I, jinak 0. Dělej čárku na odstřižek jen při změně z 0 na I. ✅ Zapiš počet čárek.
+  - Vyměň A za B. Vrať hladinu na 8 a žeton na 0. Zopakuj řadu. Nastav I pod 3 a 0 od 7 výš. Při 3 až 6 žeton nech. Počítej znovu od nuly.
+rows: [Proužek, Můj tip, Zapnutí]
+variants: [A, B, Rozdíl]
+reason: Jak vyšel tip? Mezi dvěma značkami žeton drží poslední stav, takže malé výkyvy čerpadlo znovu nespustí. Podobně může termostat doma ovládat topení.
+help: U stolu dítěti pomozte s měřením a stříháním podle potřeby. Model používá jen papír, hladinu posouvá dítě.
+challenges:
+  - Ukaž, kdy se žeton poprvé otočí.
+  - O kolik zapnutí se obě zkoušky liší?
+  - Změň poslední 8 na 2. Tipni počty a zkus obě pravidla.
+how: 🛠️ Sestav papírovou nádrž
+why: 💡 Pochop spínání
+test: 🧪 Porovnej zapnutí
+improve: 🚀 Změň zkoušku
+gap: Rozestup dílků
+construction:
+  - - Nakresli nádrž
+    - Vystřihni čtverec 14 × 14 cm. Narýsuj nádrž 8 cm širokou a 9 cm vysokou podle obrázku. Na levé stěně vyznač dílky po 1 cm. Začni nulou u dna.
+  - - Připrav dva proužky
+    - Vystřihni dva světlé proužky 2 × 9 cm. Označ je A a B. Na proužek A nakresli čárku 5 cm odspodu. Na B nakresli čárky 3 a 7 cm odspodu.
+  - - Připrav hladinu a žeton
+    - Vystřihni modrou hladinu 7 × 1 cm. Vystřihni světlý žeton 2 × 2 cm. Na jednu stranu napiš 0 (vypnuto), na druhou I (zapnuto).
+  - - Nastav začátek
+    - Přilož A k pravé stěně. Zarovnej jeho spodní okraj se dnem. Polož hladinu do nádrže horní hranou k 8. Otoč žeton 0 nahoru.

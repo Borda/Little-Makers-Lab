@@ -53,11 +53,11 @@
 
 [^2]: 14.1 Fluids, Density, and Pressure, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure>. "since pressure increases linearly with depth" Fetched 2026-12-15.
 
-[^3]: Equilibrium Tubes, UC Santa Cruz Physics Demonstration Room. <https://ucscphysicsdemo.sites.ucsc.edu/physics-5b6b-demos/equilibrium-tubes/>. "the fluid level in all the connected tubes is the same regardless of the shape." Fetched 2026-12-15.
+[^3]: Statics of Fluids, Fluid Level Tubes, University of Colorado Boulder Physics Undergraduate Labs. <https://physicslabs.colorado.edu/demos/fluid-mechanics/statics-of-fluids/>. "Connected tubes of different shapes (straight, zigzag, spiral, S-curve) all equilibrate to the same water level" Fetched 2026-12-20.
 
-[^4]: F1-06 Water Seeks Its Own Level, Stony Brook University Physics Lab Demo. <https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level>. "To show that pressure is dependent only on depth, not the shape of the container." Fetched 2026-12-15.
+[^4]: F1-06 Water Seeks Its Own Level, Stony Brook University Physics Lab Demo. <https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level>. "pressure is dependent only on depth, not the shape of the container." Fetched 2026-12-20.
 
-[^5]: How a lock works, Parks Canada. <https://parks.canada.ca/lhn-nhs/qc/canallachine/culture/ingenierie-engineering/ecluse-fonction-lock>. "When the water level in the lock is the same as that in the upstream portion of the canal, the upper gates are opened" Fetched 2026-12-15.
+[^5]: The Power of Water: Transportation, National Park Service. <https://www.nps.gov/articles/000/the-power-of-water-transportation.htm>. "the water levels, and therefore the water pressure, are equal on either side of the gates, the doors can open." Fetched 2026-12-20.
 
 [^6]: 14.4 Archimedes' Principle and Buoyancy, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy>. "The buoyant force on an object equals the weight of the fluid it displaces." Fetched 2026-12-15.
 
@@ -99,19 +99,19 @@
 
 [^25]: 30.5 Transport of Water and Solutes in Plants, Biology 2e, OpenStax. <https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants>. "This is called the cohesion–tension theory of sap ascent." Fetched 2026-12-15.
 
-[^26]: Pascal's Principle and Hydraulics, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/WindTunnel/Activities/Pascals_principle.html>. "Hydraulic systems use a incompressible fluid, such as oil or water, to transmit forces from one location to another within the fluid." Fetched 2026-12-15.
+[^26]: CSC 297 Robot Construction: Actuators, University of Rochester. <https://www.cs.rochester.edu/u/nelson/courses/csc_robocon/robot_manual/actuators.html>. "hydraulics use effectively incompressible liquids, while pneumatics use compressible gasses." Fetched 2026-12-20.
 
 [^27]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "it is transmitted undiminished to all portions of the fluid and to the walls of its container." Fetched 2026-12-15.
 
-[^28]: Pascal's Principle and Hydraulics, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/WindTunnel/Activities/Pascals_principle.html>. "Pneumatic systems use compressible fluid, such as air, in their operation." Fetched 2026-12-15.
+[^28]: CSC 297 Robot Construction: Actuators, University of Rochester. <https://www.cs.rochester.edu/u/nelson/courses/csc_robocon/robot_manual/actuators.html>. "Because compressed air acts as a spring, pneumatic actuators often have built-in compliance." Fetched 2026-12-20.
 
 [^29]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "A hydraulic jack is used to lift heavy loads, such as the ones used by auto mechanics to raise an automobile." Fetched 2026-12-15.
 
 [^30]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "It consists of an incompressible fluid in a U-tube fitted with a movable piston on each side." Fetched 2026-12-15.
 
-[^31]: Optimal motion generation for hydraulic robots (PhD thesis proposal), Murali Krishna, Carnegie Mellon University Robotics Institute. <https://www.ri.cmu.edu/pub_files/pub2/krishna_murali_1998_1/krishna_murali_1998_1.pdf>. "The hydraulic pumps take low-pressure hydraulic oil and output it at high pressure which is then used to drive the hydraulic actuators." Fetched 2026-12-15.
+[^31]: Constructing Hydraulic Robot Models Using Memory-Based Learning, Murali Krishna and John Bares, Journal of Aerospace Engineering, authors’ copy, p. 4. <https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12033689/file.pdf#page=4>. "output it at high pressure". Fetched 2026-12-20.
 
-[^32]: Optimal motion generation for hydraulic robots (PhD thesis proposal), Murali Krishna, Carnegie Mellon University Robotics Institute. <https://www.ri.cmu.edu/pub_files/pub2/krishna_murali_1998_1/krishna_murali_1998_1.pdf>. "A hydraulic excavator (HEX for short) shown in Fig 1, is a typical excavating machine which uses hydraulic actuators." Fetched 2026-12-15.
+[^32]: Constructing Hydraulic Robot Models Using Memory-Based Learning, Murali Krishna and John Bares, Journal of Aerospace Engineering, authors’ copy, p. 4. <https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12033689/file.pdf#page=4>. "actuated by hydraulic cylinders". Fetched 2026-12-20.
 
 [^33]: The Cartesian Diver, Chemistry LibreTexts. <https://chem.libretexts.org/Ancillary_Materials/Demos_Techniques_and_Experiments/Lecture_Demonstrations/Additional_Demos/The_Cartesian_Diver>. "This added pressure decreases the volume of the gas in the bottle, including the gas in the medicine dropper." Fetched 2026-12-15.
 

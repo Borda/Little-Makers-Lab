@@ -23,7 +23,7 @@
 
 ## 🔬 place-value
 
-- principle: A digit in one place is worth 10 times what it is worth in the place to its right,[^21] so the ten digits 0 to 9 are enough.[^20] Ten ones are exchanged for one ten, and ten tens for one hundred.[^19]
+- principle: Decimal places are successive powers of ten.[^20] Moving a digit one place to the left therefore multiplies its value by ten. The same ten digits serve in every place. Ten ones are exchanged for one ten, and ten tens for one hundred.[^19]
 - case bead-abacus: Adding 1 to 99 makes a bundle of 10 ones and then a bundle of 10 tens, so a bead is exchanged on two cords.[^22]
 - case binary-card: In base 2 the place values are powers of 2, which are 1, 2, 4 and 8, and each card is double the previous one.[^23][^24] A card is either visible or covered.[^25]
 - case money: Ten of a lower unit make one of the next unit, as 10 ones make a ten and 10 tens make a hundred, so ten 10-crown coins match 100 crowns by arithmetic.[^19] Simplified: the sources do not mention crowns, and the 100-crown note is a note, not a coin.
@@ -44,10 +44,10 @@
 
 ## 🔬 equal-parts
 
-- principle: A fraction represents parts of a whole,[^32] and 4 of 8 equal slices is one half.[^34] A half is always a half of some whole: comparing fractions is valid only when they refer to the same whole, so half of a bigger pizza is more.[^33]
+- principle: A fraction represents parts of a whole,[^32] and 4 of 8 equal slices cover half a pizza.[^36] The diagram compares pizzas of the same size. If one pizza is larger, its half covers more area even though both shares are one half.
 - case equal-strength-juice: One spoon in 4 of water and 2 in 8 are equal fractions, so they have the same value.[^35] Simplified: that equal shares of syrup taste the same follows from the equal fraction, and no source about taste was opened.
 - case envelope-unknown: 14 − 2 = 12 cards are in the envelopes, and 12 ÷ 3 = 4 each. This is plain arithmetic on the numbers in the card.
-- case paper-pizza: Two quarters and four eighths of the same pizza have the same value.[^35][^36] More pieces of a smaller size can cover the same part.[^34]
+- case paper-pizza: Two quarters and four eighths of the same pizza have the same value.[^35][^36] Cutting each quarter in two doubles the number of pieces without changing the amount of pizza.
 
 [^1]: 3.1 Terminology, Introductory Statistics 2e, OpenStax (Rice University). <https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology>. "Equally likely means that each outcome of an experiment occurs with equal probability." Fetched 2026-12-15.
 
@@ -85,8 +85,6 @@
 
 [^18]: 9.5 Counting Principles, College Algebra 2e, OpenStax (Rice University). <https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles>. "ways after the first event has occurred" Fetched 2026-12-15.
 
-[^21]: Common Core State Standards for Mathematics, grade 5 (5.NBT.1), Council of Chief State School Officers and National Governors Association. <https://learning.ccsso.org/wp-content/uploads/2022/11/Math_Standards1.pdf>. "a digit in one place represents 10 times as much as it represents in the place to its right" Fetched 2026-12-15.
-
 [^20]: 4.1 Hindu-Arabic Positional System, Contemporary Mathematics, OpenStax (Rice University). <https://openstax.org/books/contemporary-mathematics/pages/4-1-hindu-arabic-positional-system>. "uses the digits 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9, and also employs place value based on powers of 10" Fetched 2026-12-15.
 
 [^19]: Using Pictures to Explain Number Comparisons, Illustrative Mathematics. <https://tasks.illustrativemathematics.org/content-standards/tasks/1237>. "whenever we have 10 ones, we bundle to make 1 ten, and whenever we have 10 tens, we bundle to make 1 hundred." Fetched 2026-12-15.
@@ -113,10 +111,6 @@
 
 [^32]: 4.1 Visualize Fractions, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions>. "A fraction is a way to represent parts of a whole." Fetched 2026-12-15.
 
-[^34]: Common Core State Standards for Mathematics, grade 3 (3.NF.A.1), Council of Chief State School Officers and National Governors Association. <https://learning.ccsso.org/wp-content/uploads/2022/11/Math_Standards1.pdf>. "Understand a fraction 1/b as the quantity formed by 1 part when a whole is partitioned into b equal parts" Fetched 2026-12-15.
-
-[^33]: Common Core State Standards for Mathematics, grade 3 (3.NF.A.3d), Council of Chief State School Officers and National Governors Association. <https://learning.ccsso.org/wp-content/uploads/2022/11/Math_Standards1.pdf>. "Recognize that comparisons are valid only when the two fractions refer to the same whole." Fetched 2026-12-15.
+[^36]: 4.1 Visualize Fractions, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions>. "shows a second pizza of the same size, cut into eight pieces" Fetched 2026-12-15.
 
 [^35]: 4.1 Visualize Fractions, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions>. "Equivalent fractions are fractions that have the same value." Fetched 2026-12-15.
-
-[^36]: 4.1 Visualize Fractions, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions>. "shows a second pizza of the same size, cut into eight pieces" Fetched 2026-12-15.

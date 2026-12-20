@@ -3,14 +3,14 @@
 ## 🔬 drag
 
 - principle: Drag is the force of the air that opposes the motion of a body through it.[^1] A body with a large area falls slower than one with a small area, and a parachute makes the falling speed much smaller.[^2][^3] Simplified: the card's picture of a canopy that "pushes air aside" is a way to see drag; the sources state the force and its dependence on area.
-- case toy-parachute: A flat sheet has a large area, so it falls slower than the same sheet crumpled into a ball.[^2] Simplified: the page compares a large flat plate with a small ball of the same weight, not paper.
+- case toy-parachute: A flat sheet has a large area, so it falls slower than the same sheet crumpled into a ball.[^2] The source compares two identical sheets, one crumpled and one flat.
 - case ring-plane: The shuttlecock's centre of gravity is near the cork and differs from the centre of pressure, and the drag torque stabilises the cork end.[^4][^5] Simplified: the paper shows the flip happening right after the racket hit, with damped turning until the axis lines up with the flight direction.
 - case paper-helicopter: Air drag slows the fall.[^1][^2] Air pushes sideways on each slanted blade. The pushes act in opposite directions on opposite sides of the paper helicopter, so it spins.[^23][^24]
 
 ## 🔬 wake
 
-- principle: Air flowing past a body can lift off its surface ("separate") and leave a turbulent wake with vortices.[^6][^7] Simplified: the sources describe wings, spheres and cylinders, not the corner of a house, so the corner is the same effect on a simple shape.
-- case ribbons: A ribbon in front of the post shows which way the wind blows, which is what the child sees. Behind the post the air breaks away and swirls in a turbulent wake, so a ribbon can flutter sideways.[^6][^7] Simplified: the sources describe wings, spheres and cylinders; the post and ribbon are the card's picture of the same effect. The card no longer says the air "changes direction".
+- principle: Air flowing past a body can lift off its surface ("separate") and leave a turbulent wake with vortices.[^6][^7] Simplified: the sources describe flow around a cylinder, not the corner of a house, so the corner is the same effect on a simple shape.
+- case ribbons: A ribbon in front of the post shows which way the wind blows, which is what the child sees. Behind the post the air breaks away and swirls in a turbulent wake, so a ribbon can flutter sideways.[^6][^7] Simplified: the sources describe flow around a cylinder; the post and ribbon are the card's picture of the same effect. The card no longer says the air "changes direction".
 - case wall: Behind a wall the air breaks away from it and swirls.[^6][^7] Simplified: no opened source describes gusts at a wall's edge, which is what the child may feel. The card no longer says the wind drops behind a wall, because no opened source supports it.
 - case street-corner: Leaves circle just behind the corner because the air breaks away there and swirls.[^6][^7] Simplified: this is the rule above applied to a house corner with leaves as markers; no opened source describes leaves.
 
@@ -25,7 +25,7 @@
 
 - principle: A force pushes a second body and the second body pushes back with an equal and opposite force.[^10] An engine gets thrust by accelerating gas in one direction and being pushed in the other.[^14] Simplified: a balloon is not an engine, but the same pair of forces acts while air streams out.
 - case balloon-rocket: Water leaving the hose backwards pushes the hose the other way, the same action and reaction.[^10] Simplified: no opened source mentions a garden hose.
-- case crank-propeller: The propeller does work on the air, so the air leaves faster than it arrived.[^15] Simplified: the pages call a propeller a rotating wing; "like an oar in water" is the card's picture.
+- case crank-propeller: The propeller does work on the air, so the air leaves faster than it arrived.[^15] Simplified: the page calls a propeller a rotating wing; "like an oar in water" is the card's picture.
 - case folded-fan: A fan pushes air away and the air pushes back on the fan.[^10] Simplified: no opened source compares stiff and floppy fans.
 
 ## 🔬 trapped-air
@@ -49,9 +49,9 @@
 - case windsock: The sock droops when there is not enough wind to keep it extended.[^19]
 - case one-way-flap: Moving air presses with force against whatever it touches,[^33] and the force of the wind works many devices.[^34] Simplified: no opened source describes a vent flap; that the frame stops the flap shutting from outside is the card's design, derived from this rule.
 
-[^1]: What is Drag?, Beginners Guide to Aeronautics, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-drag/>. "Drag acts in a direction that is opposite to the motion of the aircraft." Fetched 2026-12-15.
+[^1]: Air resistance, p. 1, New York City College of Technology, CUNY. <https://openlab.citytech.cuny.edu/ferrogliaphys3100fa2021/files/2020/08/m7-air_drag.pdf>. "the drag force points opposite to the velocity of the projectile." Fetched 2026-12-20.
 
-[^2]: Terminal Velocity, Beginner's Guide to Aerodynamics, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/termv.html>. "an object with a large cross-sectional area or a high drag coefficient will fall slower than an object with a small area" Fetched 2026-12-15.
+[^2]: Paper Race, This Is What Happens, CPU2AL, University of Alabama in Huntsville. <https://www.uah.edu/images/research/cspar/cpu2al/outreach/at_home_science/paper_race.pdf>. "The flat paper has more surface area and the air pushes against this and slows the paper down." Fetched 2026-12-20.
 
 [^3]: 6.4 Drag Force and Terminal Speed, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed>. "This terminal velocity becomes much smaller after the parachute opens." Fetched 2026-12-15.
 
@@ -63,27 +63,27 @@
 
 [^24]: Making Paper Helicopters, CuriOdyssey. <https://curiodyssey.org/learn-explore/science-experiments-for-kids/making-paper-helicopters/>. "The two opposing thrusts work together to cause the toy to spin." Fetched 2026-12-15.
 
-[^6]: Boundary Layer, Beginner's Guide to Aerodynamics, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/boundlay.html>. "the boundary layer may lift off or "separate" from the body and create an effective shape much different from the physical shape" Fetched 2026-12-15.
+[^6]: Essential Theoretical Foundations: Flow Over a Cylinder, Separation Point, University of Texas at Austin. <https://utw11237.utweb.utexas.edu/flow-over-a-cylinder-stationary-and-spinning/>. "The flow separates from the surface of the cylinder at a specific point" Fetched 2026-12-20.
 
-[^7]: Shape Effects on Drag, Beginner's Guide to Aerodynamics, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/shaped.html>. "vortices of many different scales being shed in a turbulent wake from the body" Fetched 2026-12-15.
+[^7]: AAE 520 Wake Lab: Background Information and Lab Procedures, p. 4, Purdue University. <https://engineering.purdue.edu/~aae520/wakehandout.pdf>. "transition to turbulence occurs at a location in the wake" Fetched 2026-12-20.
 
-[^8]: What is Lift?, Beginner's Guide to Aerodynamics, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/lift1.html>. "The flow is turned in one direction, and the lift is generated in the opposite direction" Fetched 2026-12-15.
+[^8]: What is Lift?, NASA. <https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift/>. "The flow is turned in one direction, and the lift is generated in the opposite direction" Fetched 2026-12-20.
 
-[^9]: Newton's Laws of Motion, Beginners Guide to Aeronautics, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "in reaction, the wing is pushed upward" Fetched 2026-12-15.
+[^9]: Glider Flying Handbook, chapter 3, Newton’s Third Law, Federal Aviation Administration. <https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf>. "the wing experiences an upward (lifting) reaction." Fetched 2026-12-20.
 
-[^12]: Three Forces on a Glider, Beginners Guide to Aeronautics, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/three-forces-on-a-glider/>. "In flight, a glider rotates about the center of gravity." Fetched 2026-12-15.
+[^12]: Glider Flying Handbook, chapter 3, Aerodynamics of Flight, Federal Aviation Administration. <https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf>. "all three axes intersect at one central point called the center of gravity (CG)" Fetched 2026-12-20.
 
-[^11]: What is Lift?, Beginner's Guide to Aerodynamics, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/lift1.html>. "generated by the interaction and contact of a solid body with a fluid (liquid or gas)" Fetched 2026-12-15.
+[^11]: Marine Hydrodynamics, Lecture 24A – Lifting Surfaces, p. 1, Massachusetts Institute of Technology. <https://web.mit.edu/13.021/13021_2003/Lifting%20surfaces/lectureA.pdf>. "moves in a fluid at a small angle of attack with a resultant lift force normal to the direction of flow." Fetched 2026-12-20.
 
-[^13]: Aerodynamics of a Kite, Beginner's Guide to Kites, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/K-12/airplane/kiteaero.html>. "depend on geometric properties of the kite and the angle between the kite surfaces and the wind" Fetched 2026-12-15.
+[^13]: Kite Flying - Fun Art and Science, Arshad Saleem Bhatti, MIT BLOSSOMS lesson transcript, bridle demonstration. <https://web.mit.edu/blossoms/sites/default/files/video/transcript/Physics-of-Kite-Transcript.pdf>. "there is no lift available, because the kite does not make any angle with the wind." Fetched 2026-12-20.
 
-[^10]: Newton's Laws of Motion, Beginners Guide to Aeronautics, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "Whenever one object exerts a force on a second object, the second object exerts an equal and opposite force on the first." Fetched 2026-12-15.
+[^10]: 4.4 Newton’s Third Law of Motion: Symmetry in Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces>. "the first body experiences a force that is equal in magnitude and opposite in direction" Fetched 2026-12-20.
 
-[^14]: What is Thrust?, Beginners Guide to Aeronautics, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-thrust/>. "The engine does work on the gas and accelerates the gas to the rear of the engine" Fetched 2026-12-15.
+[^14]: What Is a Rocket?, NASA. <https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket/>. "Pushing the gas out of the back of the engine makes the rocket move forward." Fetched 2026-12-20.
 
-[^15]: Propeller Thrust, Beginner's Guide to Aerodynamics, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/propth.html>. "at the exit, the velocity is greater than free stream because the propeller does work on the airflow" Fetched 2026-12-15.
+[^15]: Propeller Thrust, NASA. <https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-thrust/>. "at the exit, the velocity is greater than free stream because the propeller does work on the airflow." Fetched 2026-12-20.
 
-[^16]: Boyle's Law, Beginners Guide to Aeronautics, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boyles-law/>. "Boyle observed that the product of the pressure and volume are observed to be nearly constant." Fetched 2026-12-15.
+[^16]: Boyle's Law, Purdue University. <https://www.chem.purdue.edu/gchelp/gloss/boyleslaw.html>. "the volume of a given mass of gas held at constant temperature is inversely proportional to the pressure under which it is measured." Fetched 2026-12-20.
 
 [^25]: Aviation Science Activities for Elementary Grades (GA-20-30-30), Federal Aviation Administration, activity "air takes up room" (no. 3). <https://www.faa.gov/sites/faa.gov/files/education/educators/curriculum/k12/Elem_Aviation_Science_Activities.pdf>. "Air in the glass keeps the water out." Fetched 2026-12-15.
 
@@ -105,7 +105,7 @@
 
 [^18]: Aviation Science Activities for Elementary Grades (GA-20-30-30), Federal Aviation Administration, activity "a windsock". <https://www.faa.gov/sites/faa.gov/files/education/educators/curriculum/k12/Elem_Aviation_Science_Activities.pdf>. "The large end of the sock will catch the wind, so that the small end will point away" Fetched 2026-12-15.
 
-[^20]: Glossary, Wind Sock, NOAA's National Weather Service. <https://forecast.weather.gov/glossary.php?word=WIND+SOCK>. "indicates wind direction by pointing away from the wind" Fetched 2026-12-15.
+[^20]: Wind in Your Socks, Background, NASA. <https://www.nasa.gov/wp-content/uploads/2009/07/205715main_wind_in_your_socks.pdf>. "Wind is directed down the tube, causing the narrow end to point in the same direction the wind is blowing." Fetched 2026-12-20.
 
 [^21]: How Do Wind Turbines Work?, Wind Energy Technologies Office, U.S. Department of Energy. <https://www.energy.gov/eere/wind/how-do-wind-turbines-work>. "The difference in air pressure across the two sides of the blade creates both lift and drag." Fetched 2026-12-15.
 

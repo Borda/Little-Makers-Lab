@@ -16,9 +16,10 @@
       <path d="M174 131V134M174 137V140M198 131V134M198 137V140" stroke="#153449" stroke-width="1.5"/>
     </g>
     <g id="ruler" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linejoin="round">
-      <path d="M156 120H173" stroke-dasharray="3 3"/>
+      <path d="M156 120H174" stroke-dasharray="3 3"/>
       <rect x="140" y="112" width="16" height="64" rx="2" fill="#FFFFFF"/>
-      <path d="M146 120H156M150 128H156M146 136H156M150 144H156M146 152H156M150 160H156M146 168H156"/>
+      <path d="M146 120H156M150 128H156M146 136H156M150 144H156M146 152H156M150 160H156M146 168H156M140 176H156"/>
+      <text x="135" y="175" fill="#1C62A4" stroke="none" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">0</text>
       <circle cx="155" cy="120" r="3" fill="#1C62A4"/>
     </g>
     <g id="stack" stroke="#153449" stroke-width="2.5" stroke-linejoin="round">
@@ -35,7 +36,7 @@
   </g>
   <text x="38" y="50" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold">A</text>
   <text x="436" y="50" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold">B</text>
-  <path d="M28 178H344M426 178H742" stroke="#153449" stroke-width="2" stroke-linecap="round"/>
+  <path d="M28 176H344M426 176H742" stroke="#153449" stroke-width="2" stroke-linecap="round"/>
   <use xlink:href="#bridge"/>
   <g fill="none" stroke="#1C62A4" stroke-linecap="round" stroke-linejoin="round">
     <path d="M126 184V240M246 184V240" stroke-width="1.5"/>
@@ -48,8 +49,8 @@
     <use xlink:href="#ruler"/>
     <use xlink:href="#stack" x="166" y="144"/>
     <path d="M159 170L129 224M213 170L243 224" fill="none" stroke="#1C62A4" stroke-width="2"/>
-    <circle cx="186" cy="156" r="30" fill="none" stroke="#FFFFFF" stroke-width="7"/>
-    <circle cx="186" cy="156" r="30" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <circle cx="186" cy="160" r="27" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+    <circle cx="186" cy="160" r="27" fill="none" stroke="#1C62A4" stroke-width="3"/>
     <rect x="124" y="222" width="124" height="62" rx="9" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2.5"/>
     <use xlink:href="#stack" transform="translate(151 235) scale(1.75 1.28)"/>
     <!-- Short breaks mark that the paper continues past the enlarged contact. -->

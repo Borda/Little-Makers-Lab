@@ -23,10 +23,16 @@ Reuse a sock, peg, plastic cup, ruler and pencil. Budget an estimated CZK 0–10
 
 [Health Canada’s guidance on toy cords](https://www.canada.ca/en/health-canada/services/toy-safety/safety-advice-specific-toy-types.html) identifies the strangulation risk. An adult stays at the table, keeps the line away from necks and toddlers and puts it away after use. Leave the ends loose and never wrap them around fingers or tie them together.
 
-## 💡 Background
+## 🔬 Checked science
 
-[TeachEngineering’s pulley lesson](https://www.teachengineering.org/lessons/cub_simple_lesson05) describes a wheel that redirects a pull. In this model the line slides around the cup where a clothesline pulley would turn. The question concerns the direction of travel. The experiment does not compare the effort required to move a load.
+- Routing the string around a guide redirects the pull. The two straight sections travel in opposite directions in this U-shaped setup. A rotating clothesline pulley serves as the guide in the everyday example.[^1]
+- Cords can wrap around a child's neck, so the adult keeps the string away from necks and puts it away after use.[^2]
 
 ## 📝 Changelog
 
+- **v1.1** — Fit the string snugly round the cup, align its ends and reset the sock before reversing the pull.
 - **v1.0** — Introduce *Laundry pulley* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Powerful Pulleys, TeachEngineering. <https://www.teachengineering.org/lessons/cub_simple_lesson05>. "A simple machine that changes the direction of a force, often to lift a load." Fetched 2026-12-20.
+
+[^2]: Safety tips for specific toy types, Health Canada. <https://www.canada.ca/en/health-canada/services/toy-safety/safety-advice-specific-toy-types.html>. "Long cords, strings or ribbons can wrap around a child’s neck and cause strangulation." Fetched 2026-12-20.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
   <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
-  <!-- The ground and the toe mark 3 m from the post. -->
+  <!-- The ground and the marked standing position. -->
   <path d="M18 270H582" fill="none" stroke="#153449" stroke-width="3"/>
   <path d="M492 267H500V273H492Z" fill="#FAC151" stroke="#925932" stroke-width="2"/>
   <!-- The post carries the rope at waist height. -->
@@ -18,8 +18,4 @@
   <circle cx="511" cy="108" r="13" fill="#E9B79C" stroke="#153449" stroke-width="3.5"/>
   <path d="M508 142L504 206L482 191" fill="none" stroke="#F28A3B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
   <ellipse cx="480" cy="191" rx="6" ry="5" fill="#E9B79C" stroke="#153449" stroke-width="2.5"/>
-  <!-- The dimension from the post to the toes. -->
-  <path d="M90 74V176M497 74V256" fill="none" stroke="#153449" stroke-width="2.5" stroke-dasharray="6 6"/>
-  <path d="M90 84H497M90 84l10 -6m-10 6l10 6M497 84l-10 -6m10 6l-10 6" fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round"/>
-  <text x="293" y="70" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">3 m</text>
 </svg>

@@ -11,7 +11,7 @@ Use a clear table indoors away from draughts. Provide an A5 sheet of light paper
 3. Repeat from the right. Keep the fan, height, distance, stroke length and pace as alike as possible. Stop after any contact. Reset before trying again. If the tube moves before a stroke, check for a draught or a moving hand.
 4. For the distance challenge use the same side and stroke at 20 cm and 30 cm. Compare the size of the first swing. Hand strokes vary, so repeat before drawing conclusions.
 
-The [US National Weather Service definition](https://forecast.weather.gov/glossary.php?word=WIND+SOCK) describes a tapered fabric windsock pointing downwind. This straight paper model uses sideways air pressure to demonstrate the direction of a short puff. It cannot measure wind speed. The arrows show the intended comparison. The actual first swing is for the child to check.
+The [Federal Aviation Administration activity](https://www.faa.gov/sites/faa.gov/files/education/educators/curriculum/k12/Elem_Aviation_Science_Activities.pdf) shows how the small end of a windsock points downwind. This straight paper model uses sideways air pressure to demonstrate the direction of a short puff. It cannot measure wind speed. The arrows show the intended comparison. The actual first swing is for the child to check.
 
 Supervise the child and choose child-appropriate materials. Keep string away from babies and toddlers during and after the activity following the [CPSC string warning](https://www.cpsc.gov/safety-education/safety-guides/toys/strings-and-straps-toys-can-strangle-young-children).
 
@@ -25,8 +25,18 @@ Each end of the 16 cm string lies under 2 cm of tape. The two free 6 cm lengths 
 
 The checks establish static fit. Adhesion, fan response, repeatability, print readability and completion by a child need a physical trial. No motion simulation or family results are recorded.
 
+## 🔬 Checked science
+
+- Moving air exerts a force on a hanging flag.[^1] The paper model uses the same effect. The child checks the direction of the first swing while keeping the hand still and the stroke clear of the tube.
+- An airport windsock can swivel to point downwind. The model instead hangs vertically at rest and indicates a short puff by its first swing.[^2]
+
 ## 📝 Changelog
 
+- **v1.1** — Show how to secure the hanging loop and compare the tail at rest and under opposite airflows. Cite the FAA wind activity.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Paper windsock* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^1]: Aviation Science Activities for Elementary Grades, Federal Aviation Administration, activity 72, Wind May Vary in Force. <https://www.faa.gov/sites/faa.gov/files/education/educators/curriculum/k12/Elem_Aviation_Science_Activities.pdf>. "It may hang limp when wind of little force is present or be blown about by winds of greater force." Fetched 2026-12-20.
+
+[^2]: Aviation Science Activities for Elementary Grades, Federal Aviation Administration, activity 76, p. 23. <https://www.faa.gov/sites/faa.gov/files/education/educators/curriculum/k12/Elem_Aviation_Science_Activities.pdf>. "the small end will point away from the direction from which the wind is blowing" Fetched 2026-12-20.

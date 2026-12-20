@@ -16,11 +16,11 @@ The model assumes straight strips and coincident rail axes at either end of each
 
 ## 🧰 Supplies and safety
 
-Reuse stiff packaging card and paper straws. Allow an estimated CZK 5–20 for a split pin, straws and tape from household supplies and CZK 0 for borrowed scissors and a ruler. Use foldable split pins with short legs. An adult pierces the card, folds and covers the metal legs and puts the parts away after the test. Stop if the strips snag or a join peels. Keep fingers and objects away from the pivot and the space below the deck. Use an empty deck and keep small parts away from toddlers. The full-size hazard informed the choice to grip outside the linkage. [Oregon OSHA pinch-point guidance](https://osha.oregon.gov/pubs/newsletters/resource/print/2850-2013-12.pdf#page=17) · [Health Canada toy safety tips](https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html)
+Reuse stiff packaging card and paper straws. Allow an estimated CZK 5–20 for a split pin, straws and tape from household supplies and CZK 0 for borrowed scissors and a ruler. Use foldable split pins with short legs. An adult pierces the card, folds and covers the metal legs and puts the parts away after the test. Stop if the strips snag or a join peels. Keep fingers and objects away from the pivot and the space below the deck. Use an empty deck and keep small parts away from toddlers. The full-size hazard informed the choice to grip outside the linkage. [JLG 260MRT operation and safety manual, crushing and collision hazards](https://csapps.jlg.com/OnlineManuals/Manuals/JLG/JLG%20Scissor%20Lifts/260MRT/Operation%20Manual/SN%200200000100%20to%200200269760/3121219_J_260MRT_JLG_Operation_English.pdf#page=19) · [Health Canada toy safety tips](https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html)
 
 ## 💡 Background
 
-The cross pin joins the two strips halfway up. The horizontal distance and the height are two perpendicular sides of a triangle whose diagonal stays the same length. When the bottom rails come closer, the strips stand steeper and the top rails push the platform up. The open-top mechanism here uses one crossed pair and a lightweight deck so a child can see both motions. [Oregon Military Department description of scissor lifts, attachment 1](https://www.oregon.gov/omd/employeeresources/SiteAssets/Pages/Safety2/99.200.11%20Aerial%20Lift%20Policy%20Rev%2010.2.2025%20signed.pdf) · [OpenStax on the Pythagorean theorem](https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem) · [Height calculation for this lift](scripts/scissor_lift.py)
+The cross pin joins the two strips halfway up. The horizontal distance and the height are two perpendicular sides of a triangle whose diagonal stays the same length. When the bottom rails come closer, the strips stand steeper and the top rails push the platform up. The open-top mechanism here uses one crossed pair and a lightweight deck so a child can see both motions. [University of Wyoming description of scissor lifts, p. 4](https://www.uwyo.edu/safety/_files/docs/plans/aerialscissorlifts.pdf#page=4) · [OpenStax on the Pythagorean theorem](https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem) · [Height calculation for this lift](scripts/scissor_lift.py)
 
 ## 🔬 Checked science
 
@@ -30,11 +30,12 @@ The cross pin joins the two strips halfway up. The horizontal distance and the h
 
 ## 📝 Changelog
 
+- **v1.2** — Replace the unavailable scissor lift definition with university safety guidance.
 - **v1.2** — Replace inaccessible sources for *Cardboard scissor lift* and update the supporting notes.
 - **v1.2** — Add checked-science sources and reword the height-reading steps.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Cardboard scissor lift* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Aerial Lift Policy, attachment 1, p. 8, Oregon Military Department. <https://www.oregon.gov/omd/employeeresources/SiteAssets/Pages/Safety2/99.200.11%20Aerial%20Lift%20Policy%20Rev%2010.2.2025%20signed.pdf>. "the lifting mechanism moves the work platform straight up and down using crossed beams functioning in a scissor-like fashion." Fetched 2026-12-15.
+[^1]: Aerial Work Platforms and Scissor Lifts, University of Wyoming Safety Office, p. 4. <https://www.uwyo.edu/safety/_files/docs/plans/aerialscissorlifts.pdf#page=4>. "the lifting mechanism moves the work platform straight up and down using crossed beams functioning in a scissor-like fashion." Fetched 2026-12-20.
 
 [^2]: 9.3 Simple Machines, Physics, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "The screw shown here is used to lift very heavy objects, like the corner of a car or a house a short distance." Fetched 2026-12-15.

@@ -52,7 +52,7 @@ The comparison is between two whole instruments. Besides the body, the can's cle
 
 - The cardboard guitar is adapted from Questacon’s Box Guitar and Science Buddies’ Rubber Band Guitar. [Wesleyan University’s Making Guitars, activity 3](https://scienceoutreach.site.wesleyan.edu/files/2012/03/Guitar-Lesson-Plan.pdf) also stretches rubber bands across a box opening. The lidless tray lets all three loops cross the same opening without cutting an aperture or adding separate bridges.
 - [OpenStax on standing waves](https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance) relates frequency on an ideal string to the vibrating length, tension and linear density. The model establishes static fit. Pitch order, audibility and handling remain for the family trial.
-- The [American Academy of Ophthalmology's children's eye injury guidance](https://www.aao.org/eye-health/symptoms/injuries-children) identifies rubber bands as an eye hazard. The card adds adult fitting, slight stretch, eye protection and clear stop conditions.
+- The [American Association for Pediatric Ophthalmology and Strabismus](https://aapos.org/glossary/eye-injury-and-safety) lists rubber bands among everyday eye hazards. The card adds adult fitting, slight stretch, eye protection and clear stop conditions.
 
 ## 🔬 Checked science
 
@@ -76,4 +76,4 @@ The comparison is between two whole instruments. Besides the body, the can's cle
 
 [^3]: University Physics Volume 1, section 16.6 Standing Waves and Resonance, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance>. "the speed of the waves on the string is proportional to the square root of the tension divided by the linear mass density". Fetched 2026-12-15.
 
-[^4]: Eye injuries in children, American Academy of Ophthalmology (a medical society, not a listed source kind). <https://www.aao.org/eye-health/symptoms/injuries-children>. "even things you think are safe can cause eye injury. These include paper clips, bungee cords, wire coat hangers, rubber bands and fishhooks." Fetched 2026-12-15.
+[^4]: Eye Injury and Safety, American Association for Pediatric Ophthalmology and Strabismus. <https://aapos.org/glossary/eye-injury-and-safety>. "Many common household items can injure the eyes. These include bungee cords, forks, coat hangers, rubber bands, gardening tools, and kitchen tools." Fetched 2026-12-20.

@@ -1,0 +1,40 @@
+title: Kde je střed kruhu
+question: 🔮 Odhadni – Jak přesně najdeš střed papírové kopie víčka?
+materials:
+  - item: 📄 1 list papíru a karton jako podložka
+tools:
+  - item: 🥣 Kulaté víčko (asi 16 cm)
+  - item: ✏️ Tužka, 📏 pravítko a školní kružítko
+  - item: ✂️ Nůžky
+steps:
+  - 🧑 Obkresli víčko. Tipni, kde je střed. Dospělý kruh vystřihne.
+  - Srovnej oblouky přesně na sebe. Přehni papír napůl a rozlož ho.
+  - Přehni kruh napůl jiným směrem, přibližně napříč. Rozlož ho a označ průsečík přehybů.
+  - ✅ Na kartonu rozevři kružítko od průsečíku k bodu A. Stejným rozevřením ověř B, C a D. Zapiš mezery.
+rows: [Bod, Poloha tuhy, Mezera (mm)]
+variants: ["B", "C", "D"]
+reason: Když oba oblouky lícují, přehyb prochází středem. Dva takové přehyby se tam protínají. Stejně najdeš střed papírového tácku.
+help: Vystřihněte kruh. Ukažte použití hrotu na podložce. Pak kružítko zavřete.
+challenges:
+  - Jak blízko byl tvůj tip?
+  - U kterého bodu je největší mezera?
+  - Zkus vychýlený přehyb. Jak se změní mezery?
+how: 🛠️ Obkresli a přelož
+why: 💡 Pochop průsečík
+test: 🧪 Zkontroluj okraj
+improve: 🚀 Zpřesni střed
+gap: "Průměr víčka asi"
+construction:
+  - [
+      "Přenes obrys",
+      "Na stole obkresli kulaté víčko. Malou tečkou označ svůj tip na střed. 🧑 Dospělý vystřihne papír přesně po čáře.",
+    ]
+  - ["Srovnej oblouky", "Přehni kruh napůl. Oba zakřivené okraje srovnej přesně na sebe. Přitlač přehyb a kruh rozlož."]
+  - [
+      "Přelož napříč",
+      "Přehni kruh napůl podruhé, napříč prvnímu přehybu. Oblouky zase přesně srovnej. Kruh rozlož. Označ průsečík a čtyři konce přehybů A, B, C a D podle obrázku.",
+    ]
+  - [
+      "Přenes vzdálenost",
+      "Polož kruh na karton. Hrot kružítka dej na průsečík a tuhu k bodu A. Kružítko otáčej k dalším třem bodům, rozevření neměň. Zapiš, jestli tuha končí na okraji, uvnitř nebo venku. Změř mezeru. Pro nový pokus obkresli další kruh.",
+    ]

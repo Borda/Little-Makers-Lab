@@ -26,4 +26,4 @@ For ages 10 and up, a borrowed micro:bit can show state numbers 1–4 on its LED
 
 [^1]: Metodika jednotné výuky na dopravním hřišti, IV. ročník, díl 14, PDF page 68, Centrum dopravního výzkumu. <https://www.detivdoprave.cz/files/zs-iv-rocnik-mlady-cyklista-priprava-zaku-pro-ziskani-prukazu-cyklisty-2017.pdf>. "Tento signál se současně svítícím červeným světlem „Stůj!“ značí povinnost připravit se k jízdě." Fetched 2026-12-16.
 
-[^2]: Models of Computation, Lecture 3: Finite-State Machines, University of Illinois Urbana-Champaign CS 374. <https://courses.grainger.illinois.edu/CS374AL1/fa2024/lec/notes/models/03-automata.pdf>. "At all times, the machine has a current state q." Fetched 2026-12-15.
+[^2]: Computation Structures, 6.1 Annotated Slides, MIT OpenCourseWare. <https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s1/>. "With these rules there will be exactly one transition selected for every combination of current state and input value." Fetched 2026-12-20.

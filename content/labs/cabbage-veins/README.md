@@ -14,7 +14,7 @@ The [model](scripts/cabbage_veins.py) uses the [illustrative dimensions](dimensi
 
 - [Science World’s Capillary Action activity](https://www.scienceworld.ca/resource/capillary-action/) uses red and blue food colouring to show how water moves through celery. This version uses napa cabbage, compares blue water with plain water and records changes at three times.
 - Science World explains dye movement in xylem and the role of water loss from leaves. It describes observations from about 30 minutes to overnight for a flower or celery. Actual napa cabbage timing will vary.
-- [FDA produce handling](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely) covers clean work surfaces and utensils. Keep the demonstration away from food being prepared to eat.
+- The CDC's [food safety guidance](https://www.cdc.gov/food-safety/prevention/) covers clean work surfaces and utensils. Keep the demonstration away from food being prepared to eat.
 
 ## 🔬 Checked science
 

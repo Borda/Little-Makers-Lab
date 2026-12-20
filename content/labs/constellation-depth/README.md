@@ -48,11 +48,11 @@ The checks establish static geometry only. Card sag, thread swing, how a child h
 - Source star distances and the scale of stellar parallax.
 - **v1.0** — Introduce *Stars at different distances* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Experiencing Parallax With Your Thumb, NASA Sun-Earth Day. <https://science.gsfc.nasa.gov/attic/sunearthday.nasa.gov/2007/materials/parallax_thumb.pdf>. "The closer your thumb (the object you look at), the more it seems to shift when you switch eyes." Fetched 2026-12-15.
+[^1]: Angles and Parallax: Scientific Measurements, Data, & Error Analysis, section V, University of Texas at Austin. <https://www.as.utexas.edu/astronomy/education/fall01/ast103l/labpdfs/angles.pdf#page=6>. "the more distant an object is, the smaller is its shift, or parallax, when viewed from two different positions." Fetched 2026-12-20.
 
 [^2]: Galactic conjunction, European Space Agency. <https://www.esa.int/media/galactic-conjunction>. "the stars in constellations are at vastly different distances from Earth, and only appear to form patterns" Fetched 2026-12-16.
 
-[^3]: What are constellations?, NASA StarChild. <https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question9.html>. "The individual stars in a constellation may appear to be very close to each other, but in fact they can be separated by huge distances" Fetched 2026-12-16.
+[^3]: Discovering the Universe Through the Constellation Orion, NASA Science. <https://science.nasa.gov/universe/stories/quick-reads/discovering-the-universe-through-the-constellation-orion/>. "may look close to each other from our point of view here on Earth, but in space they might be really far apart." Fetched 2026-12-20.
 
 [^4]: Strings and Straps on Toys Can Strangle Young Children, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5100.pdf>. "Parents should never give young children toys with cords, strings, or straps that fit around the neck." Fetched 2026-12-15.
 

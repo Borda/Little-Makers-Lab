@@ -9,7 +9,7 @@
 
 ## 🔬 dispersal
 
-- principle: A dandelion seed has a pappus, a feathery parachute that makes it easily carried by the wind.[^9] A parachute-like structure keeps a fruit afloat in the air.[^10] Simplified: "more time to be carried" is the card's reading of "keep afloat".
+- principle: A dandelion fruit has a pappus, a feathery parachute that helps the wind carry it.[^9] A parachute-like structure keeps a fruit afloat in the air.[^10] Simplified: "more time to be carried" is the card's reading of "keep afloat".
 - case windborne-seeds: Wind-dispersed fruit are lightweight and may have wing-like appendages that let the wind carry them.[^11] Simplified: the source does not describe the spinning of a maple fruit. The spin is what the child sees when dropping it.
 - case cherry: Animals and birds eat fruit, and the seeds they do not digest are left some distance away.[^12] Simplified: the source describes seeds that pass through the animal. A stone dropped near a feeding spot is the card's variant of the same dispersal.
 - case floating-seeds: Seeds dispersed by water sit in light, buoyant fruit that floats.[^13]
@@ -72,7 +72,7 @@
 
 [^8]: 8.2 The Light-Dependent Reactions of Photosynthesis - Biology 2e, OpenStax. <https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis>. "releases two electrons, two hydrogen atoms, and one atom of oxygen". Fetched 2026-12-15.
 
-[^9]: Dandelion, Taraxacum officinale - Yard & Garden, University of Wisconsin-Madison Division of Extension. <https://hort.extension.wisc.edu/articles/dandelion-taraxacum-officinale/>. "Each seed has a pappus, a feathery parachute of soft, white hairs that makes it easily carried by the wind." Fetched 2026-12-15.
+[^9]: Pappus, Purdue University Arboretum. <https://www.arboretum.purdue.edu/explorer/definitions/pappus/>. "The fluffy pappus on a dandelion cypsela acts like a parachute and can carry the fruit long distances on wind." Fetched 2026-12-20.
 
 [^10]: 32.2 Pollination and Fertilization - Biology 2e, OpenStax. <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>. "Some have a parachute-like structure to keep them afloat." Fetched 2026-12-15.
 

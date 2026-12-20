@@ -1,0 +1,24 @@
+# 🌳 Window into the canopy
+
+## 🧪 Trial design
+
+Make a 4 × 4 thread grid across a 12 cm opening in recycled cardboard. The opening is a narrow view through leaves and branches. The child counts squares with any sky in them, including tiny gaps, from two stationary positions and repeats from the same positions. Use the same viewer, adult-checked distance, level orientation and facing direction each time. There is no percent canopy cover conversion, because a small gap can count as much as a large one. The closest existing idea is the light comparison in *Sunlit leaf discs*. Here the child estimates the distribution of canopy gaps, with no plant sampling or manipulation.
+
+Use a designated path after the adult checks access, footing, overhead branches and weather. Look only with the sun obscured on an overcast day. Stop if sunshine breaks through, wind moves the frame or the path becomes unsafe. The adult cuts the opening, checks the viewing distance from the side and helps the child choose locations. Indoors, the two printed canopy examples give a repeatable comparison. Two similarly framed upward foliage photos also work. Mark locations mentally from features on the path and take all materials home. Reused cardboard, thread and tape are estimated at CZK 5–30.
+
+## 🔬 Checked science
+
+- Openings between leaves and branches show up in an overhead view as gaps in the canopy. Foresters use a grid to sample openings. The activity counts boxes with visible sky as a clue to where sky openings occur in one narrow view. It differs from the measured dot-count method and does not measure canopy coverage.[^1]
+- This viewfinder only frames the view. Choose safe viewing directions away from the Sun and stop outdoors when sunlight makes the route unsuitable.[^2]
+
+## 📐 Model and evidence
+
+The model checks that six 15 cm threads cross a 12 × 12 cm aperture in 3 cm increments and extend beneath tape on both sides. The 16 cells constrain the tally. The modelled leaves give context to the finished viewer. Field conditions, grip, repeatability, printing and child trials still require real checks.
+
+## 📝 Changelog
+
+- **v1.0** — Introduce *Window into the canopy* as a Czech and English activity card with illustrations, a checked 3D model.
+
+[^1]: Handbook for Monitoring Ecological Effects, Ecological Restoration Institute at Northern Arizona University, §2.6 Extent of canopy cover, p. 33. <https://openknowledge.nau.edu/id/eprint/2506/1/Derr_T_etal_2005_MonitoringHandbook4MonitoringEcological.pdf#page=37>. "If there is a bit of sky at the dot in one corner of the imaged box, mark a tally for sky." Fetched 2026-12-20.
+
+[^2]: Eclipse Viewing Safety, NASA Science, Eclipse Eye Safety. <https://science.nasa.gov/eclipses/safety/>. "it is not safe to look directly at the Sun without specialized eye protection for solar viewing." Fetched 2026-12-20.

@@ -54,6 +54,7 @@ The checks establish static fit only. Voltage, current, LED brightness and how l
 
 ## 📝 Changelog
 
+- **v1.1** — Start the LED test on one lemon and move only the long leg’s clip through the series.
 - **v1.0** — Replace inaccessible sources for *Lemon battery* and update the supporting notes.
 - **v1.0** — Introduce *Lemon battery* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

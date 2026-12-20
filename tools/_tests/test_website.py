@@ -215,6 +215,21 @@ def test_native_art_uses_construction_and_trial_sequences(tmp_path: Path) -> Non
     assert not list(tmp_path.rglob("*.py"))
 
 
+def test_repository_counts(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Keep zero counts visible and never attach missing or fork data to the upstream link."""
+    monkeypatch.setenv("GITHUB_REPOSITORY", book_downloads.REPOSITORY)
+    monkeypatch.setenv("REPO_STARS", "12")
+    monkeypatch.delenv("REPO_FORKS", raising=False)
+    assert website.repository_counts() is None
+    monkeypatch.setenv("REPO_FORKS", "0")
+    assert website.repository_counts() == (12, 0)
+    monkeypatch.setenv("REPO_STARS", "0")
+    monkeypatch.setenv("REPO_FORKS", "5")
+    assert website.repository_counts() == (0, 5)
+    monkeypatch.setenv("GITHUB_REPOSITORY", "another/fork")
+    assert website.repository_counts() is None
+
+
 def test_book_destinations(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     """Use release assets only for the production deployment, keeping previews self-contained."""
     monkeypatch.setenv("ARTIFACTS", "run")

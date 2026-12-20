@@ -56,6 +56,7 @@ The checks establish static fit. Heat flow, evaporation, dripping, the wrinkling
 
 ## 📝 Changelog
 
+- **v1.1** — Match the two starting levels and allow a touch comparison without a thermometer.
 - **v1.0** — Introduce *Wet sock warmth* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 14.5 Conduction, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/14-5-conduction>. "taking advantage of air’s poor thermal conductivity" Fetched 2026-12-15.

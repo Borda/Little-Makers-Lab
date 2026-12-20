@@ -1,0 +1,13 @@
+version: v1.0
+model: teddys-chair
+views:
+  preview: { position: [20, -35, 18], target: [0, 0, 6], scale: 23, size: [1440, 900] }
+  lab: { position: [20, -35, 18], target: [0, 0, 6], scale: 30, size: [1440, 660] }
+minutes: 45
+age: 10–12
+difficulty: advanced
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 cm
+comparison: drawings/with-and-without.svg

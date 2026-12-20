@@ -32,6 +32,6 @@ The studio stages a clear 20 × 3 cm ruler, two rests, a paper hood and a remova
 
 [^3]: POPtics Light Pipes, University of Arizona Wyant College of Optical Sciences. <https://wp.optics.arizona.edu/oscoutreach/poptics-light-pipes/>. "This is a demonstration of how optical fibers work!" Fetched 2026-12-15.
 
-[^5]: Waveguide Activities and Demonstrations, Marilyn Garza, University of California, Santa Barbara and National Nanotechnology Infrastructure Network, "Gelatin Waveguide", p. 10. <https://nnci.net/sites/default/files/2021-08/Waveguide%20stations%20Addendum.pdf#page=10>. "the grooves produced by the plastic knife serve to provide surfaces from which light escapes." Fetched 2026-12-16.
+[^5]: Lesson 2: Gelatin Waveguides, Marilyn Garza, University of California, Santa Barbara and National Nanotechnology Infrastructure Network, p. 6, hosted by the National Informal STEM Education Network. <https://www.nisenet.org/sites/default/files/catalog/uploads/Lesson2_GelatinWaveguide_TPG_final-3_0.pdf#page=6>. "Side of gelatin glows brighter showing that light is leaving the waveguide." Fetched 2026-12-20.
 
 [^4]: Light, lighting and screens, Federal Office of Public Health FOPH (Switzerland). <https://www.bag.admin.ch/en/light-lighting-and-screens>. "Since blue light poses a risk to the retina of the eye above a certain intensity and irradiation time" Fetched 2026-12-15.

@@ -1,20 +1,19 @@
 """Build the stationary trolley and check both cargo positions.
 
-Purpose: Give the lab a measured model of a cardboard delivery van with an open side and fixed cap wheels.
-Scope: Read centimetres from out/geometry.json. Check the flat setup before posing the board on a display
-    riser. Both marked positions accept the same eraser. The opening model depicts the high load placement
-    and an illustrative slope angle, independently of the tipping threshold.
+Purpose: Give the lab a measured model of a cardboard delivery van with a loading door and fixed cap wheels.
+Scope: Read centimetres from out/geometry.json. Check the complete flat setup before any tilt, including
+    the cap-to-card tape interfaces, the loading aperture and both marked eraser positions. The opening
+    depicts the same low load placement as the first trial.
 Usage: Run make model hillside-cart or make render hillside-cart from the repository root.
 Outputs: Build the van, position marks, eraser, board, pencil and towel, and report their measured fit.
-Failure: Raise ValueError if the cap wheels or pencil do not touch the board or the cargo does not fit.
+Failure: Raise ValueError if the tape, caps, pencil or eraser do not fit their mating parts.
 Used by: tools/studio.py during local model generation and illustrated publication builds.
 """
 
-from math import isclose, pi, radians
+from math import hypot, isclose, pi
 
 import bpy
-from geometry import box_bounds
-from mathutils import Matrix, Vector
+from geometry import box_bounds, cardboard_ring, flat_disc, mesh_bounds
 from studio import box, dimensions, light, material
 
 
@@ -25,7 +24,7 @@ def _check_fit(d, floor, roof, wheels, load, board, stop):
     if not isclose(board_y[1] - board_y[0], d["board"][1], abs_tol=0.0001):
         raise ValueError("Board width differs from the stated size")
     for wheel in wheels:
-        x, y, (bottom, _) = box_bounds(wheel)
+        x, y, (bottom, _) = mesh_bounds(wheel)
         if not (board_x[0] <= x[0] < x[1] <= board_x[1] and board_y[0] <= y[0] < y[1] <= board_y[1]):
             raise ValueError("Both pairs of tires must fit within the board")
         if not isclose(bottom, deck, abs_tol=0.0001):
@@ -53,8 +52,11 @@ def _check_fit(d, floor, roof, wheels, load, board, stop):
             and isclose(bottom, top, abs_tol=0.0001)
         ):
             raise ValueError("Keep the eraser centred on the chosen surface")
-        if name == "Floor" and highest >= box_bounds(roof)[2][0]:
-            raise ValueError("The eraser must slide into the open side of the cart")
+        if name == "Floor":
+            opening_width = d["cart"][0] - 2 * d["door_post"]
+            opening_height = d["cart"][2] - 2 * d["door_rim"]
+            if x1 - x0 >= opening_width or highest - bottom >= opening_height:
+                raise ValueError("The eraser must fit through the door before it is lowered to the floor mark")
         print(f"{name} load contact {bottom:.2f} cm above the board")
     print(
         f"Board {board_y[1] - board_y[0]:g} cm across; 4 wheels touch; {stop_x[1] - stop_x[0]:g} cm stop spans both downhill wheels"
@@ -94,28 +96,28 @@ def _paint_van(d, cream, navy):
                 )
 
 
-def _pose_ramp(d, floor_material):
-    """Raise the back of the ramp around the lower underside edge for the opening image."""
-    _, width, thickness = d["board"]
-    pivot = Vector((0, -width / 2, -thickness))
-    slope = Matrix.Rotation(radians(9), 4, "X")
-    transform = Matrix.Translation(pivot) @ slope @ Matrix.Translation(-pivot)
+def _check_wheel_bond(side, wall, patch, face, radius):
+    """Confirm that both sides of the full tape square actually meet solid, flat surfaces."""
     bpy.context.view_layer.update()
-    for part in bpy.context.scene.objects:
-        part.matrix_world = transform @ part.matrix_world
-    rear_edge = transform @ Vector((0, width / 2, -thickness))
-    support_height = rear_edge.z + thickness
-    box(
-        "Display riser beneath the lifted edge",
-        (0, rear_edge.y + 2.98, -thickness + support_height / 2),
-        (17, 6, support_height),
-        floor_material,
-        0.018,
-    )
+    (x0, x1), patch_y, (z0, z1) = box_bounds(patch)
+    (left, right), wall_y, (bottom, top) = box_bounds(wall)
+    (face_left, face_right), face_y, (face_bottom, face_top) = box_bounds(face)
+    outer = int(side > 0)
+    if not (
+        left < x0 < x1 < right
+        and bottom < z0 < z1 < top
+        and isclose(wall_y[outer], patch_y[1 - outer], abs_tol=0.0001)
+        and isclose(patch_y[outer], face_y[1 - outer], abs_tol=0.0001)
+    ):
+        raise ValueError("The entire tape square must be sandwiched between the solid side and cap")
+    face_x = (face_left + face_right) / 2
+    face_z = (face_bottom + face_top) / 2
+    if max(hypot(x - face_x, z - face_z) for x in (x0, x1) for z in (z0, z1)) >= radius:
+        raise ValueError("The tape must fit fully within the flat, closed face")
 
 
 def assemble() -> None:
-    """Set up the completed trolley with the same eraser ready for the high trial."""
+    """Set up the completed trolley with the eraser visible through the loading door."""
     d = dimensions()
     card = material("Mint delivery carton", (0.055, 0.51, 0.36), (11, 12, 26), 0.017)
     cream = material("Cream marker", (0.98, 0.83, 0.46), (14, 14, 14), 0.002)
@@ -132,48 +134,57 @@ def assemble() -> None:
     wall, base = d["wall"], d["cart_bottom"]
     floor = box("Cardboard floor", (0, 0, base + wall / 2), (length, width, wall), card, 0.025)
     roof = box("Cardboard roof", (0, 0, base + height - wall / 2), (length, width, wall), card, 0.025)
-    box("Back wall", (0, (width - wall) / 2, base + height / 2), (length, wall, height - 2 * wall), card, 0.025)
+    back = box("Back wall", (0, (width - wall) / 2, base + height / 2), (length, wall, height - 2 * wall), card, 0)
     for side in (-1, 1):
         box(
             "End wall",
-            (side * (length - wall) / 2, -wall / 2, base + height / 2),
-            (wall, width - wall, height - 2 * wall),
+            (side * (length - wall) / 2, 0, base + height / 2),
+            (wall, width - 2 * wall, height - 2 * wall),
             card,
             0.025,
         )
     _paint_van(d, cream, navy)
+    post, rim = d["door_post"], d["door_rim"]
+    door_y = -(width - wall) / 2
+    posts = [
+        box(
+            "Solid door post",
+            (end * (length - post) / 2, door_y, base + height / 2),
+            (post, wall, height - 2 * wall),
+            card,
+            0,
+        )
+        for end in (-1, 1)
+    ]
+    for z in (base + (rim + wall) / 2, base + height - (rim + wall) / 2):
+        box("Door rim", (0, door_y, z), (length - 2 * post, wall, rim - wall), card, 0)
     wheels = []
     radius, depth = d["wheel_radius"], d["wheel_depth"]
+    tape_size, tape_depth = d["wheel_tape"]
+    shell = 0.10
     for side in (-1, 1):
-        for x in (-d["wheelbase"] / 2, d["wheelbase"] / 2):
-            bpy.ops.mesh.primitive_cylinder_add(
-                vertices=96,
-                radius=radius,
-                depth=depth,
-                rotation=(pi / 2, 0, 0),
-                location=(x, side * (width + depth) / 2, radius),
+        for index, x in enumerate((-d["wheelbase"] / 2, d["wheelbase"] / 2)):
+            patch = box(
+                "Double-sided wheel tape",
+                (x, side * (width / 2 + tape_depth / 2), radius),
+                (tape_size, tape_depth, tape_size),
+                tape,
+                0,
             )
-            wheel = bpy.context.object
-            wheel.name = "Upright cap wheel"
-            wheel.data.materials.append(polymer)
-            bevel = wheel.modifiers.new("Rounded cap rim", "BEVEL")
-            bevel.width = 0.075
-            bevel.segments = 4
+            cap_y = side * (width / 2 + tape_depth)
+            face = flat_disc("Closed cap face against tape", (x, cap_y + side * shell / 2, radius), radius, shell, hub)
+            face.rotation_euler.x = -side * pi / 2
+            wheel = cardboard_ring("Outward-facing open cap rim", (0, 0, 0), radius, shell, depth - shell, polymer)
+            wheel.rotation_euler.x = -side * pi / 2
+            wheel.location = (x, cap_y + side * shell, radius)
             wheels.append(wheel)
-            bpy.ops.mesh.primitive_cylinder_add(
-                vertices=64,
-                radius=radius * 0.70,
-                depth=0.08,
-                rotation=(pi / 2, 0, 0),
-                location=(x, side * (width / 2 + depth), radius),
-            )
-            cap_centre = bpy.context.object
-            cap_centre.name = "Moulded cap face"
-            cap_centre.data.materials.append(hub)
+            _check_wheel_bond(side, posts[index] if side < 0 else back, patch, face, radius)
+    print(f"Four flat cap faces contact {tape_size:g} × {tape_size:g} cm tape squares on solid cardboard")
+    print(f"Clear loading opening: {length - 2 * post:g} × {height - 2 * rim:g} cm")
     board = box("Board", (0, 0, -d["board"][2] / 2), d["board"], wood, 0)
     load = box("Eraser cargo", (0, 0, base + height + d["load"][2] / 2), d["load"], rubber, 0.10)
     pencil_length, pencil_radius = d["pencil"]
-    pencil_y = -width / 2 - depth - pencil_radius
+    pencil_y = -width / 2 - tape_depth - depth - pencil_radius
     bpy.ops.mesh.primitive_cylinder_add(
         vertices=96,
         radius=pencil_radius,
@@ -185,10 +196,10 @@ def assemble() -> None:
     stop.name = "Pencil stop"
     stop.data.materials.append(gold)
     _check_fit(d, floor, roof, wheels, load, board, stop)
+    load.location.z = base + wall + d["load"][2] / 2
     for x in (-7.1, 7.1):
         box("Pencil tape foot", (x, pencil_y, 0.021), (1.05, 2.4, 0.04), tape, 0.015)
         box("Pencil tape on barrel", (x, pencil_y, 2 * pencil_radius + 0.02), (1.05, 0.48, 0.04), tape, 0.018)
-    _pose_ramp(d, wood)
     tw, td, th = d["towel"]
     low_y = -d["board"][1] / 2 - td / 2 - 0.20
     for layer in range(3):

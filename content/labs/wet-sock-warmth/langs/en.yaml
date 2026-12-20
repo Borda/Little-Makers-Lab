@@ -13,17 +13,17 @@ tools:
     alternative: your hand
   - item: 🕒 Clock or timer
 steps:
-  - 🧑 An adult pours the same amount of warm 💧 water from one 🥛 jug into both 🍼 bottles and closes them.
-  - 🧑 An adult dips one 🧦 sock in a 🥣 bowl of warm water from the same jug and wrings it out. The other stays dry.
-  - Dress each bottle in one sock. Stand them on the table 20 cm apart.
-  - ⏳ After 20 minutes take the bottles out and dry them. Hold them in your hands. Which is colder?
-rows: [Sock, My guess, After 20 min (°C)]
-variants: [Dry, Wet, Difference]
-reason: Air in a dry sock conducts heat badly. In a wet sock water has replaced it and carries heat away faster. Was your guess right? That is why wet socks feel cold.
+  - 🧑 An adult pours equal amounts of warm 💧 water from one 🥛 jug into both 🍼 bottles and caps them.
+  - 🧑 In a 🥣 bowl of water from that jug, the adult wets one 🧦 sock and wrings it out. Keep one dry.
+  - Put a sock on each bottle. Stand them 20 cm apart on a table.
+  - ⏳ After 20 min take off the socks. Dry the bottles. Feel both. Record which is colder or if they feel alike.
+rows: [Comparison, My guess, After 20 min]
+variants: [Colder bottle, Dry (°C), Wet (°C)]
+reason: Air in a dry sock slows heat loss. Water takes its place in a wet sock and carries heat away faster. Did you guess why wet socks feel cold?
 help: Stay with an adult near water. The adult pours warm tap water, not hot. Stop when your hand feels cold.
 challenges:
   - Point to the colder bottle.
-  - 🌡️ Measure the water in both bottles. How many °C apart?
+  - 🌡️ Measure both water temperatures. How many °C apart?
   - Stand the bottles on cardboard. Does the gap change? Predict and try.
 how: 🛠️ Dress the bottles
 why: 💡 Understand heat loss
@@ -45,5 +45,5 @@ construction:
     ]
   - [
       "Stand and wait",
-      "Stand the bottles 20 cm apart, away from a radiator and a window. Put the wet one on the right. ⏳ Wait 20 minutes. Then take the bottles out of the socks and dry them.",
+      "Stand the bottles 20 cm apart, away from a radiator and a window. Put the wet one on the right. ⏳ Wait 20 minutes. Then take the bottles out of the socks and dry them. Compare them in your hands.",
     ]

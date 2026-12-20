@@ -16,7 +16,7 @@ steps:
   - 🍋 Polož citrony na tác. 🧑 Dospělý do každého ⬇️ zapíchne hřebík a drát, 3 cm hluboko a 3 cm od sebe.
   - Spoj vodičem drát 1. citronu s hřebíkem 2. Stejně 2. s 3. a 3. se 4.
   - Krátkou nožku LED připni k hřebíku 1. citronu, dlouhou k jeho drátu. Zhasni, ⏳ 1 min.
-  - Přepínej dlouhou nožku na drát 2., 3. a 4. citronu. Dívej se z boku. Zapiš každou záři, i slabou. Umyj si ruce.
+  - Přepínej jen svorku od dlouhé nožky na měděný drát 2., 3. a 4. citronu. Dívej se z boku. Zapiš každou záři, i slabou. Umyj si ruce.
 rows: [Citrony, Můj tip, Záře LED]
 variants: [2 citrony, 3 citrony, 4 citrony]
 reason: Zinek z hřebíku se v kyselé šťávě rozpouští a žene proud přes LED. Citrony za sebou svá postrčení sčítají. Vyšel ti tip? Tak se sčítají i články v baterce.
@@ -45,5 +45,5 @@ construction:
     ]
   - [
       "Připoj LED",
-      "Najdi delší nožku LED. Krátkou nožku připni vodičem k hřebíku 1. citronu. Dlouhou připni k drátu 4. citronu. V šeru LED svítí, nebo slabě září. Nic? Otoč LED.",
+      "Krátkou nožku LED spoj vodičem s hřebíkem 1. citronu. Dlouhou spoj dalším vodičem s drátem téhož citronu. Ostatní spoje nech. Přepínej jen tuto svorku na dráty 2., 3. a 4. citronu.",
     ]

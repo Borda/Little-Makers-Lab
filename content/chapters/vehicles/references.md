@@ -3,7 +3,7 @@
 ## 🔬 energy
 
 - principle: Winding up a rubber band stores energy in it as spring potential energy, and letting go releases that energy as motion.[^1]
-- case rubber-band-car: The band under the car stores the energy that you put in by winding, and releasing it moves the car.[^1] The source describes a stretched band driving the rear axle. Winding the axle stretches the band in this model. Whether two turns send the car twice as far is a question for the child's trial, not a claim.
+- case rubber-band-car: The band under the car stores the energy that you put in by winding, and releasing it moves the car.[^1] Winding the axle stretches the band in both model cars. The child tests whether two turns send the car twice as far.
 - case cable-car: Lifting an object is work done against gravity,[^2] and gravitational potential energy can be converted to kinetic energy on the way down.[^3]
 - case sail-car: Wind flows across a blade and turns it, and the wind is used to generate mechanical power.[^4][^5][^6] Simplified: the sources are about turbine blades, not sails. The card keeps to "wind pushes the sail and moves the car".
 
@@ -33,7 +33,7 @@
 - principle: An object keeps its straight motion unless an unbalanced force acts on it,[^8] and the centripetal force that turns a car comes from friction between the tires and the road.[^26]
 - case steering-axle: The ground pushes sideways on tilted wheels through friction between tires and road.[^26] Simplified: a wagon's tilted wheels act the same way, but the page is about car tires.
 - case cardboard-snowplough: Snow moves along an angled blade and leaves at its far end,[^27] which is why plough blades are angled and discharge to one side.[^28]
-- case raft-rudder: The rudder acts like the flap of a wing: it sets the hull at an angle to the flow, and the flow turns the ship.[^29] A rudder deflected to one side creates a sideways force at the tail.[^30] Simplified: the second source is for an aircraft, and the card's picture of water pushing the stern is a simple model.
+- case raft-rudder: An angled rudder deflects water to one side and pushes the stern the other way.[^29] A rudder deflected to one side creates a sideways force at the tail.[^30] Simplified: the second source is for an aircraft, and the card's picture of water pushing the stern is a simple model.
 
 ## 🔬 reversing
 
@@ -63,7 +63,7 @@
 - case rocking-axle: A suspension with pivots maintains a relatively constant weight on each wheel for stability on uneven ground.[^45] Simplified: the rover has six wheels and several pivots, while the card has one pivot.
 - case hillside-cart: If the centre of mass is high above the road, the gravitational torque may be large enough to turn a truck over.[^46] Lowering the centre of gravity increases stability.[^47]
 
-[^1]: Rubber Band Dragster, Carnegie Mellon University student design. <https://www.cs.cmu.edu/~rapidproto/students.06/aseibert/project1/concept2_aseibert.html>. "The car stores potential energy in a stretched rubber band." Fetched 2026-12-15.
+[^1]: Rubber Band Car, spectrUM, University of Montana, p. 2. <https://www.umt.edu/spectrum/education/resources/resources-images/monte-booklets---rubber-band-car-enbridge-logo.pdf>. "This stores potential energy. When they twist back to return to their original, circular shape the energy is released as kinetic energy." Fetched 2026-12-20.
 
 [^2]: 7.3 Gravitational Potential Energy, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/7-3-gravitational-potential-energy>. "Climbing stairs and lifting objects is work in both the scientific and everyday sense" Fetched 2026-12-15.
 
@@ -75,13 +75,13 @@
 
 [^6]: How Do Wind Turbines Work?, U.S. Department of Energy. <https://www.energy.gov/eere/wind/how-do-wind-turbines-work>. "When wind flows across the blade, the air pressure on one side of the blade decreases." Fetched 2026-12-15.
 
-[^7]: Newton's Laws of Motion, Beginners Guide to Aeronautics, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "This tendency to resist changes in a state of motion is inertia" Fetched 2026-12-15.
+[^7]: 4.2 Newton’s First Law of Motion: Inertia, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-2-newtons-first-law-of-motion-inertia>. "The property of a body to remain at rest or to remain in motion with constant velocity is called inertia." Fetched 2026-12-20.
 
 [^8]: Chapter 3: Gravity & Mechanics (page two), Basics of Space Flight, NASA Science. <https://science.nasa.gov/learn/basics-of-space-flight/chapter3-2/>. "Every body continues in a state of rest, or of uniform motion in a straight line, unless it is compelled to change that state" Fetched 2026-12-15.
 
 [^9]: 4.2 Newton's First Law of Motion: Inertia, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-2-newtons-first-law-of-motion-inertia>. "An object sliding across a table or floor slows down due to the net force of friction acting on the object." Fetched 2026-12-15.
 
-[^10]: Drag Equation, Beginners Guide to Aeronautics, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/>. "Drag depends on the density of the air, the square of the velocity" Fetched 2026-12-15.
+[^10]: 5.2 Drag Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/5-2-drag-forces>. "proportional to the square of the speed" Fetched 2026-12-20.
 
 [^11]: 7.2 Kinetic Energy and the Work-Energy Theorem, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/7-2-kinetic-energy-and-the-work-energy-theorem>. "a car traveling at 100 km/h has four times the kinetic energy it has at 50 km/h" Fetched 2026-12-15.
 
@@ -105,13 +105,13 @@
 
 [^21]: 11.1 Rolling Motion, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion>. "its outer surface maps onto the ground by exactly the distance travelled" Fetched 2026-12-15.
 
-[^22]: Newton's Laws of Motion, Beginners Guide to Aeronautics, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "Whenever one object exerts a force on a second object, the second object exerts an equal and opposite force on the first." Fetched 2026-12-15.
+[^22]: 4.4 Newton’s Third Law of Motion: Symmetry in Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces>. "the first also experiences a force (equal in magnitude and opposite in direction)." Fetched 2026-12-20.
 
 [^23]: Understanding Propellers and Rudders, The Art of Seamanship, chapter 9, California State Parks. <https://www.parks.ca.gov/pages/28702/files/Section%203%20-%20The%20Art%20of%20Seamanship%20-%20Chapter%209.pdf>. "Moving these streams of water aft creates an opposite forward thrust at the propellers" Fetched 2026-12-15.
 
 [^24]: 4.4 Newton's Third Law of Motion: Symmetry in Forces, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces>. "she exerts a force backward on the floor. The floor exerts a reaction force forward on the professor" Fetched 2026-12-15.
 
-[^25]: Drag Equation, Beginners Guide to Aeronautics, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/>. "The drag depends directly on the size of the body." Fetched 2026-12-15.
+[^25]: 5.2 Drag Forces, College Physics 2e, OpenStax, equation 5.13. <https://openstax.org/books/college-physics-2e/pages/5-2-drag-forces>. "the area of the object facing the fluid" Fetched 2026-12-20.
 
 [^26]: 6.3 Centripetal Force, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force>. "The centripetal force causing the car to turn in a circular path is due to friction between the tires and the road." Fetched 2026-12-15.
 
@@ -119,9 +119,9 @@
 
 [^28]: Why was snow piled up in my driveway by the snow plow?, Village of Rye Brook, New York. <https://ryebrookny.gov/question/why-was-snow-piled-up-in-my-driveway-by-the-snow-plow/>. "plow blades are angled to the right and discharge as a result to the right." Fetched 2026-12-15.
 
-[^29]: Ship Maneuverability, Chapter 9, United States Naval Academy. <https://www.usna.edu/NAOE/_files/documents/Courses/EN400/02.09%20Chapter%209.pdf>. "In fact, the rudder is analogous to the flaps on an aircraft wing." Fetched 2026-12-15.
+[^29]: Public Vessel Operator’s Study Guide, Rudders, New York State Parks, Recreation and Historic Preservation. <https://parks.ny.gov/sites/default/files/VesselOperatorsLicenseGuide2024.pdf#page=14>. "Moving the rudder to the right deflects the discharge current to the right, thus forcing the stern to the left." Fetched 2026-12-20.
 
-[^30]: Rudder - Yaw, Beginner's Guide to Aerodynamics, NASA Glenn Research Center. <https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rud.html>. "With greater rudder deflection to the left as viewed from the back of the aircraft, the force increases to the right." Fetched 2026-12-15.
+[^30]: Pilot’s Handbook of Aeronautical Knowledge, Federal Aviation Administration, chapter 6, Rudder, figure 6-15. <https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf>. "When the rudder is deflected into the airflow, a horizontal force is exerted in the opposite direction." Fetched 2026-12-20.
 
 [^31]: The Effect of Sideslip on Jackknife Limits During Low Speed Trailer Operation, Zhe Leng and Mark A. Minor, University of Utah, arXiv preprint, p. 1. <https://arxiv.org/abs/2207.07198>. "hitch angle magnitude will keep increasing" Fetched 2026-12-15.
 

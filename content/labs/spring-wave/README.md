@@ -4,7 +4,7 @@ Send a small squeeze along a toy spring. Compare a launch from the left with one
 
 ## 🔎 Evidence and safety
 
-- The [University of California, Santa Cruz demonstration](https://ucscphysicsdemo.sites.ucsc.edu/physics-5b6b-demos/oscillations-and-waves/slinky/) explains compression as motion along the spring. [Idaho State University's demonstration](https://www.isu.edu/physics/outreach/physics-class-demos/oscillation-and-wave-demonstrations/wave-pulse-on-a-slinky/) uses a bench or floor. The single-coil marker adapts the [University of Washington wave demonstrations](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx), which use paper to make coil motion easier to see.
+- The [University of Colorado Boulder wave lesson](https://atoc.colorado.edu/~fasullo/1060/resources/waves.html) explains compression as motion along the spring. [Idaho State University's demonstration](https://www.isu.edu/physics/outreach/physics-class-demos/oscillation-and-wave-demonstrations/wave-pulse-on-a-slinky/) uses a bench or floor. The single-coil marker adapts the [University of Washington wave demonstrations](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx), which use paper to make coil motion easier to see.
 - Use an undamaged plastic toy spring, with a second person holding the other end. Clear the smooth indoor floor and stop if a grip slips or the toy needs force to reach the marks. Keep fingertips outside the coils and release the tension slowly at the end. See the [ASNT Foundation's activity setup and precautions](https://foundation.asnt.org/resources/education/ndt-classroom-experiments/slinky-experiment) for tabletop spring handling.
 - Borrow the toy and reuse a little paper tape. Estimated materials CZK 0–10 and tools CZK 0 if borrowed or owned. The sequence drawing is an equipment-free fallback for the observation of a travelling bunch. It is an explanatory sketch without timing measurements.
 
@@ -24,11 +24,12 @@ Send a small squeeze along a toy spring. Compare a launch from the left with one
 
 ## 📝 Changelog
 
+- **v1.2** — Update the source for compression along the spring.
 - **v1.2** — Rewrite the travelling-bunch wording and add checked-science sources and safety notes.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Sound wave in a spring* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Slinky (oscillations and waves demonstration), University of California Santa Cruz, Physics Demonstrations. <https://ucscphysicsdemo.sites.ucsc.edu/physics-5b6b-demos/oscillations-and-waves/slinky/>. "Give the slinky a push along its axis; the spring will compress and dilate as the longitudinal wave travels through it." Fetched 2026-12-15.
+[^1]: Unit V – An Introduction to Waves, Longitudinal and Transverse Waves, University of Colorado Boulder. <https://atoc.colorado.edu/~fasullo/1060/resources/waves.html>. "a compressed section of slinky will effectively travel down to his end." Fetched 2026-12-20.
 
 [^2]: 17.1 Sound Waves, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves>. "These compressions (high-pressure regions) and rarefactions (low-pressure regions) move out as longitudinal pressure waves having the same frequency as the speaker" Fetched 2026-12-15.
 

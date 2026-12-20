@@ -12,7 +12,7 @@
 - principle: A sagging shelf shortens along the top and stretches along the bottom.[^19] Moving material farther from the neutral axis increases bending stiffness.[^25] A folded paper beam uses the same principle.[^26]
 - case triangle-brace: A diagonal divides a hinged rectangular frame into two triangles. In the pin-jointed model, the large change of shape that makes the rectangle sag requires a change in member length after bracing.[^27]
 - case ruler: Turning a rectangular beam on its edge makes it stiffer against a downward load because more material lies farther from the neutral axis.[^25] The ruler is the same rectangular-beam model.
-- case box: A shallow telescoping lid overlaps the sides of a box.[^28] Still unable to verify that this keeps the corners the same distance apart or reduces sideways wobble in a shoebox.
+- case box: A telescoping lid fits over the box base.[^28] The model uses a shallow lid. Still unable to verify that this keeps the corners the same distance apart or reduces sideways wobble in a shoebox.
 
 ## 🔬 shape
 
@@ -65,9 +65,9 @@
 
 [^27]: Daniel L. Schodek, Structures, §4.2.1 Triangulation, p. 135, Prentice Hall, excerpt in California College of the Arts course reader. <https://fluxus.cca.edu/~bbeazley/structures/reader/Schodek-Ch4A.pdf#page=2>. "Any deformations that occur in it are relatively minor and are associated with small changes in the lengths of members" Fetched 2026-12-16.
 
-[^28]: Course on Packaging Technology with Special Accent on Paper and Board Transport Packages, Styles of Rigid Boxes, p. 28, United Nations Industrial Development Organization. <https://downloads.unido.org/ot/48/12/4812827/15001-20000_15855.pdf#page=30>. "Partial Telescope or Shallow Lid" Fetched 2026-12-16.
+[^28]: Vocabulary, Telescope Box, New York City College of Technology, CUNY. <https://openlab.citytech.cuny.edu/comd3412packagingdesignfall2021mariapaularennis/vocabulary/>. “the lid fits over the base” Fetched 2026-12-20.
 
-[^29]: The Preservation and Repair of Historic Clay Tile Roofs, Preservation Brief 30, Flat Tiles, U.S. National Park Service. <https://home.nps.gov/orgs/1739/upload/preservation-brief-30-clay-tile-roofs.pdf#page=9>. "They are laid in a pattern overlapping one another in order to provide the degree of impermeability necessary for the roof covering." Fetched 2026-12-16.
+[^29]: The Preservation and Repair of Historic Clay Tile Roofs, Preservation Brief 30, Flat Tiles, U.S. National Park Service. <https://www.nps.gov/orgs/1739/upload/preservation-brief-30-clay-tile-roofs.pdf#page=9>. "They are laid in a pattern overlapping one another in order to provide the degree of impermeability necessary for the roof covering." Fetched 2026-12-20.
 
 [^30]: How to care for a rain garden or other stormwater facility on your property, City of Portland Bureau of Environmental Services, "Gutters and Downspouts". <https://www.portland.gov/bes/stormwater/maintenance>. "Check that gutters are tilted to direct water to downspouts." Fetched 2026-12-16.
 

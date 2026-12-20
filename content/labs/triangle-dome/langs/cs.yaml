@@ -1,0 +1,43 @@
+title: Kopule z trojúhelníků
+question: 🔮 Odhadni – Jak se změní výška, když mezi pět dílů přidáš šestý?
+materials:
+  - item: 📦 Tenký karton a papírová páska
+  - item: 📄 1 proužek kartonu na měření
+tools:
+  - item: ✏️ Tužka, 📏 pravítko a školní kružítko
+  - item: ✂️ Nůžky
+steps:
+  - 🧑 Narýsuj 6 stejných trojúhelníků se stranami 6 cm. Dospělý je vystřihne.
+  - Slep pět dílů podél hran do vějíře. Všechny špičky se setkají. Spoj krajní hrany páskou.
+  - Postav tvar na stůl. Přenes výšku vrcholu na proužek kartonu a změř ji podle obrázku.
+  - ✅ Rozlep poslední spoj. Přidej šestý díl a zavři tvar. Změř výšku stejným způsobem.
+rows: [Dílů, Odhad (mm), Výška (mm)]
+variants: ["5", "6", "Rozdíl"]
+reason: Pět úhlů po 60° kolem špičky nechá mezeru. Po spojení hran se díly zvednou. Šest úhlů vyplní celý kruh jako vzor na dlaždici.
+help: Vystřihněte díly. Ukažte práci s kružítkem na podložce. Podržte proužek při měření.
+challenges:
+  - Ukaž, které hrany leží na stole.
+  - O kolik milimetrů se liší výšky?
+  - Zkus zavřít jen čtyři díly. Jak vysoký bude vrchol?
+how: 🛠️ Slep díly kolem špičky
+why: 💡 Pochop výšku
+test: 🧪 Změř dva tvary
+improve: 🚀 Změň počet dílů
+gap: "Strana každého dílu"
+construction:
+  - [
+      "Nakresli stejné díly",
+      "Narýsuj úsečku 6 cm. Rozevři kružítko na 6 cm a udělej oblouk z každého konce úsečky. Průsečík oblouků spoj s oběma konci. 🧑 Dospělý první díl vystřihne. Pětkrát ho obkresli. Dospělý vystřihne kopie.",
+    ]
+  - [
+      "Polož hrany k sobě",
+      "Na rovném stole srovnej pět trojúhelníků špičkami k jednomu bodu. Hrany vedle sebe spoj shora krátkými kousky pásky. Hrany se dotýkají a nepřekrývají. Šestý díl odlož.",
+    ]
+  - [
+      "Zavři poslední spoj",
+      "Přitáhni obě volné hrany, aby se dotkly po celé délce. Slep je shora. Polož tvar otevřeným spodkem na stůl. Zkontroluj, že se všechny spodní hrany dotýkají stolu.",
+    ]
+  - [
+      "Přenes výšku",
+      "Postav proužek kartonu vedle tvaru kolmo ke stolu. Drž pravítko vodorovně v úrovni vrcholu. Na proužek udělej značku u spodní hrany pravítka. Polož proužek a změř od dolního okraje ke značce. Přidej šestý díl místo posledního spoje a zopakuj měření.",
+    ]

@@ -1,20 +1,20 @@
 title: Temperature inversion
-question: 🔮 Predict – In which profile does it get warmer as you go up?
+question: 🔮 Predict – Which profile shows warmer air above cooler air?
 materials:
-  - item: 📄 Paper for notes
+  - item: 📄 Squared paper
 tools:
   - item: ✏️ Pencil
   - item: 📏 Ruler
     alternative: card edge
 steps:
-  - Find three made-up profiles A, B and C in the picture. At the bottom the height is 0 m.
-  - Read A from the bottom up. At each pair of neighbouring readings, decide if the air higher up is warmer.
-  - ✅ Record the range of heights where temperature rises and the difference in °C. Write a dash if it never rises.
-  - Read B and C the same way. Join neighbouring rises into one range.
+  - Mark height up the side from 0 to 300 m in equal 100 m steps. Along the base, mark 8 to 14 °C in equal 1 °C steps.
+  - Plot A’s four points. Join them from the bottom up. Which line slopes up to the right?
+  - ✅ Note the start and end heights and the rise in °C. Write a dash if there is no rise.
+  - Plot B and C on separate graphs. Count two rises in a row as one.
 rows: [Profile, Range (m), Rise (°C)]
 variants: [A, B, C]
-reason: Within an inversion, the air higher up is warmer than the air just below.
-help: At a table, show how to follow a column with a ruler.
+reason: Air higher up can be warmer when air near the ground cools. In an inversion, valleys can be colder than slopes.
+help: Help with axes at a table. These numbers are for practice.
 challenges:
   - Point to the coldest point in B.
   - Compare the temperature rises in B and C.

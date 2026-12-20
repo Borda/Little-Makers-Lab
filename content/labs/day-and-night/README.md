@@ -36,7 +36,7 @@ The [Swiss Federal Office of Public Health](https://www.bag.admin.ch/en/light-li
 - **v2.0** — Add a satellite pole-to-pole challenge and add checked-science sources.
 - **v1.0** — Introduce *Day and night* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Why is there day and night?, NASA StarChild. <https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question31.html>. "When where you are is pointed toward the Sun, it is day. Then the Earth rotates you away from the Sun, and it is night." Fetched 2026-12-15.
+[^1]: The sun in the sky, Space Weather Explorers, University of California, Berkeley. <https://spaceweather.ssl.berkeley.edu/monday/the-sun-in-the-sky/>. "The Earth always has a day and night side, and as the Earth spins once per day we move in and out of the sunlight." Fetched 2026-12-20.
 
 [^2]: Sunshine and Shadows, UCAR Center for Science Education. <https://scied.ucar.edu/activity/sunshine-shadows>. "The Earth spins to the east, which is why the Sun appears in the eastern sky at dawn." Fetched 2026-12-15.
 

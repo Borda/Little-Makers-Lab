@@ -13,9 +13,9 @@ tools:
   - item: Fén se studeným vzduchem
 steps:
   - 🖍️ Na dlažbě bez větru postav misku se svíčkou. 📏 Označ 20, 40 a 60 cm od knotu.
-  - 🧑 Dospělý zapálí svíčku, fén položí na bok ústím na 60 cm a zapne studený vzduch.
-  - Počítej do deseti. Plamen stojí, kývá se, nebo zhasl? Zapiš. 🧑 Dospělý fén vypne, posune, případně svíčku zapálí, fén zapne. Totéž na 40 a 20 cm.
-  - 🧑 Dospělý svíčku zhasne pokličkou. ⏳ Po minutě postav kolem misky kameny. Zopakuj.
+  - 🧑 Dospělý zapálí svíčku, fén položí na bok ústím na 60 cm a zapne nejslabší studený proud.
+  - Počítej do deseti. Plamen stojí, kývá se, nebo zhasl? Zapiš. 🧑 Dospělý fén vypne a pokus zopakuje ze 40 a 20 cm.
+  - 🧑 Dospělý zhasne pokličkou. ⏳ Po vychladnutí přidá kruh. Vidíš knot? Pak opakujte.
 rows: [Fén, Bez kamenů, S kameny]
 variants: [60 cm, 40 cm, 20 cm]
 reason: Proud vzduchu strhává plamen z knotu a chladí ho. Kameny proud zastaví, vzduch přeletí nad nimi. Vyšel ti tip? Proto se zápalka kryje dlaní.
@@ -23,7 +23,7 @@ help: Buďte stále u plamene. Jen vy zapalujete a hasíte pokličkou. Dlažba, 
 challenges:
   - Ukaž, kam se plamen nakloní.
   - Porovnej sloupce. Kde plamen vydržel?
-  - Vyndej kámen u fénu. 🧑 Zapálí dospělý. Co udělá plamen?
+  - Co čekáš u mezery mezi kameny?
 how: 🛠️ Postav ohniště
 why: 💡 Pochop závětří
 test: 🧪 Vyzkoušej vítr z fénu
@@ -44,5 +44,5 @@ construction:
     ]
   - [
       "Postav kruh",
-      "🧑 Po první řadě měření dospělý svíčku zhasne pokličkou, ne vodou. ⏳ Počkej minutu. Postav kolem misky 8 kamenů těsně k sobě, asi 3 cm od misky. Jsou kameny vyšší než knot?",
+      "🧑 Dospělý zhasne svíčku pokličkou, nikdy vodou. ⏳ Počká aspoň minutu a nechá misku vychladnout. Kolem ní postaví 8 kamenů těsně k sobě, 3 cm od misky. Vidíš z místa stranou knot bez naklánění? Pokud ne, dál nezapalujte.",
     ]

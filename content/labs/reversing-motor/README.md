@@ -21,7 +21,7 @@ The [Blender assembly](scripts/reversing_motor.py) uses the [dimensions in centi
 
 - Switching the positive and negative connections of a permanent-magnet DC motor reverses the direction it turns.[^1][^2]
 - Which way the motor turns depends on how the power supply is connected to its brushes, which is why the swapped leads on card B give the opposite arrow.[^1]
-- A motor should slow down before its direction is reversed, which is why the adult waits for it to stop between changes.[^3] Simplified model: the source describes a reversal switch that gives time for gentle deceleration, not a battery kit.
+- A motor should slow down before its direction is reversed, which is why the adult waits for it to stop between changes.[^3] The source stops a laboratory motor before reversing it. Waiting for a full stop on the battery kit is the card’s precaution.
 - The example on the card that a battery car reverses this way: unable to verify (no allowed source found); it is kept and listed for the family.
 - Safety limits (a guarded kit, a dry table, no outlets, stop for heat, damage or a jam) are design choices of this card, not science claims; the earlier safety page could not be opened (see report), so no source is cited for them.
 
@@ -35,4 +35,4 @@ The [Blender assembly](scripts/reversing_motor.py) uses the [dimensions in centi
 
 [^2]: Current direction and the light emitting diode (LED), Department of Physics and Astronomy, University of Kentucky. <https://www.pa.uky.edu/sciworks/em/preview/volt3.htm>. "when you reverse the current, it turns the other way" Fetched 2026-12-15.
 
-[^3]: Preventing Motor Damage Due to Rapid Reversal, NASA Technical Reports Server. <https://ntrs.nasa.gov/api/citations/19830000676>. "Reversal switch takes more time to operate, allows gentler deceleration before reversal." Fetched 2026-12-15.
+[^3]: Characterization of Mechanical and Electromechanical Properties of Single Tape High Temperature Superconductors for Applications in High Field Fusion Magnets, Mario Delgado, Tufts University, text following Fig. 3.7. <https://dl.tufts.edu/downloads/7w62fn64n?filename=hq37w1679.pdf#page=33>. "At this point, the motor is stopped, and then reversed at the same rate as the loading." Fetched 2026-12-20.

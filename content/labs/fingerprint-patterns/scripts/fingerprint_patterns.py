@@ -1,6 +1,6 @@
 """Model a paper worksheet with three invented ridge shapes.
 
-Purpose: Give the illustrator an editable tabletop model of the three drawings children copy.
+Purpose: Show the three invented ridge patterns and removable tracing paper on the table.
 Scope: Read centimetres from out/geometry.json and place five synthetic ridges per sample.
     The line families are teaching shapes with no source in fingerprints from any person.
 Usage: Run make model fingerprint-patterns or make render fingerprint-patterns from the repository root.
@@ -23,6 +23,10 @@ def assemble() -> None:
     spacing, count = d["spacing"], d["ridge_count"]
     if not sample_width < spacing < (length - sample_width) / 2 or sample_height >= width:
         raise ValueError("The three drawing areas must fit on the paper without overlapping")
+
+    overlay_width, overlay_height, overlay_thickness = d["overlay"]
+    if not sample_width < overlay_width < 2 * spacing - sample_width or not sample_height < overlay_height < width:
+        raise ValueError("The tracing paper must cover one sample and leave its neighbour visible")
 
     paper = material("Cream drawing paper", (0.92, 0.85, 0.72), (16, 16, 18), 0.004)
     ink = material("Blue pencil", (0.015, 0.04, 0.084), (19, 19, 19), 0.002)
@@ -75,6 +79,19 @@ def assemble() -> None:
         bpy.context.collection.objects.link(letter)
         letter.location = (center, -3.4, thickness + 0.004)
 
+    # The overlaid paper leaves the ridge beneath visible in the opening view.
+    tracing_paper = material("Tracing paper", (0.9, 0.95, 1.0), (15, 15, 15), 0.002)
+    tracing_paper.node_tree.nodes.get("Principled BSDF").inputs["Alpha"].default_value = 0.17
+    box(
+        "Removable tracing paper",
+        (-spacing, 0.9, thickness + line_radius + overlay_thickness / 2 + 0.01),
+        (overlay_width, overlay_height, overlay_thickness),
+        tracing_paper,
+        0,
+    )
+    print(
+        f"Tracing paper: {overlay_width:g} × {overlay_height:g} cm over one {sample_width:g} × {sample_height:g} cm sample"
+    )
     print(
         f"Ridge card verified: {length:g} × {width:g} cm paper, three {sample_width:g} × {sample_height:g} cm samples, "
         f"{spacing - sample_width:g} cm between adjacent areas and {count} paths in each"

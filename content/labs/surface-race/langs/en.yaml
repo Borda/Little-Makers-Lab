@@ -1,5 +1,5 @@
 title: Race on different surfaces
-question: 🔮 Predict – Will the car roll farther on carpet or on a smooth floor?
+question: 🔮 Predict – Where will it roll farther?
 materials:
   - item: 🟨 Masking tape for marks
 tools:
@@ -7,18 +7,18 @@ tools:
   - item: 🟫 Thin stiff board 30 × 15 cm
   - item: 📚 Book about 3 cm thick
 steps:
-  - 🧑 Prop the board on the book on a level floor. Tape down the low edge and mark 0 cm.
-  - Mark the front axle’s start. Release without pushing. Measure from 0 cm to the stopped front axle.
-  - Secure the same ramp on level carpet. Repeat from the same start.
-  - Try two more runs per surface. Did the axle stop short of the edge? Write “on the ramp”.
+  - 🧑 Prop the board on the book on a flat bare floor. Tape the low edge and mark it 0 cm.
+  - Mark where the front axle starts. Let go without a push. Measure from zero to where the front axle stops.
+  - After the bare-floor run, move the ramp to carpet. Tape the low edge. Keep the height, start and zero. Release and measure as before.
+  - Do two more runs per surface. Note where it sticks.
 rows: [Run, Smooth floor (cm), Carpet (cm)]
 variants: [First, Second, Third]
-reason: Carpet fibres bend under the wheels. This can slow the car down.
-help: Keep the lane clear and away from corridors. Stop if the ramp or carpet shifts.
+reason: Did your guess hold? A soft surface gives under the wheels, so it can slow the car. Think of a trolley on grass.
+help: Clear a lane away from corridors. Stop if the ramp or carpet shifts.
 challenges:
-  - Point to where the car stops.
-  - Show where the first runs ended. How many cm apart? Why?
-  - Predict and test how far the car rolls from a lower start.
+  - Ask a friend to guess how far. Show them.
+  - Show where each first run ends. How many cm apart? Why?
+  - Start lower. Guess how far the car will roll. Test it.
 how: 🛠️ Build the ramp
 why: 💡 Understand rolling
 test: 🧪 Measure the rollout
@@ -39,5 +39,5 @@ construction:
     ]
   - [
       "Check the start",
-      "Set the zero of the tape measure at the bottom edge. Align the front wheels with the mark. When you move the ramp and book to flat carpet, tape the edge down again. Is it steady? 💡 Felt brake · Reuse the ramp and car. Remove the entire brake strip.",
+      "Set the zero of the tape measure at the bottom edge. Align the front wheels with the mark. Check the 3 cm rise. Set up the first run on the bare floor. 💡 If you use the car from Felt brake, remove the entire brake strip.",
     ]

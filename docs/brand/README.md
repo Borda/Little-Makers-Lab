@@ -185,6 +185,14 @@ Draw the assembly as it looks **at this step**. Keep previously joined parts tog
 
 Use dashed lines and curved arrows for folds, green hatching for glue and a yellow strip for tape. Keep shapes, line patterns and words distinct in monochrome.
 
+#### Visibility check
+
+1. Pick a viewing direction and name the nearest face. Trace a line from the eye to each important mark, joint, load and moving part. Stop at the first opaque surface. Hide the covered portion, including the far side of a wheel or the middle of a path behind a wall.
+2. Trace the arrows too. A leader may point to a visible edge. A motion arrow must follow a possible route and end at the intended position. A dotted line through an opaque panel does not explain where a hidden part goes. Show the approach and exit, turn the object or add a clearly marked cutaway with a matching whole view. Preserve a landmark across the turn. Keep dashed folds distinct from paths and measurement guides.
+3. Compare the picture with the model at that step from that direction. Cover the words. Ask which parts are attached, loose, behind something or shown in a separate trial. If two positions look like two objects, split the frames. Check at A4 size in colour and greyscale.
+
+For example, a front view of a van can show a wheel lifting off a board. Its solid front panel hides a parcel on the floor. Show the load placement through the open side first, then use the front view to show the gap under the wheel.
+
 #### Reference for enlarged details
 
 ![A blue ring isolates the pin on the faded car. Two lines lead to the enlarged pin passing through the elastic loop.](../../content/labs/rubber-band-car/drawings/elastic-loop.svg)

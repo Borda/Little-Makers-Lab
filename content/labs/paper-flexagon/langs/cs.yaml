@@ -1,0 +1,47 @@
+title: Papírový flexagon
+question: 🔮 Předpověz – Jak se změní stejný šestiúhelník, když ho zmáčkneš na různých místech?
+materials:
+  - item: 📄 1 šablona na tenkém papíru
+  - item: 🟩 Lepicí tyčinka
+tools:
+  - item: ✂️ Nůžky se zaoblenou špičkou
+  - item: ✏️ Tužka
+  - item: 📏 Pravítko
+steps:
+  - 🧑 U stolu vystřihni pás. Opiš čísla i na rub. Předem ohni přerušované čáry.
+  - Slož a slep pás podle další strany. Natoč 1 vlevo nahoru. Všimni si rubu pod ní.
+  - Které sevření otevře střed? Zkus A. Při odporu povol.
+  - ✅ Vrať přehyb zpět. Srovnej 1 i rub jako předtím a zkus B. Zapiš, kdy se střed otevřel. Označ nové plochy.
+rows: [Sevření, Odhad, Co udělal střed]
+variants: [A, B, Další přehnutí]
+reason: Když vrstvy uprostřed rozevřeš, uvidíš plochy dřív obrácené dovnitř. Tak objevíš skryté plochy i při rozložení mapy.
+help: Pomoz se střihem a prvním přehybem. Při odporu přestaňte tlačit. Slepte pouze dvě vyznačené plochy.
+challenges:
+  - Po otevření ukaž plochu, která se objevila.
+  - Kolik různých ploch najdeš opakováním?
+  - Zkus začít z jiné plochy. Předem odhadni, kam se dostaneš po dvou otevřeních.
+how: 🛠️ Slož pásek
+why: 💡 Odhal skryté vrstvy
+test: 🧪 Zkus sevření
+improve: 🚀 Vrať se na začátek
+gap: Strana trojúhelníku
+craft_title: Pás pro flexagon
+craft_link: Šablona
+craft_hint: Vytiskni šablonu na 100 %. Změř čtverec. Vystřihni jeden pás po plné čáře. Přerušované čáry ohýbej.
+construction:
+  - [
+      "Připrav pás",
+      "🧑 Vystřihni pás z šablony. Opiš čísla na rub ke stejným trojúhelníkům. Přehni a narovnej všechny přerušované čáry.",
+    ]
+  - [
+      "Přehni čtyřku a sedmičku",
+      "Měj 1 vlevo a hroty jako na obrázku. Překlop konec pásu, až 4 leží na 3. Překlop zbytek, až 7 leží na 6.",
+    ]
+  - [
+      "Zasuň konec a slep",
+      "Nadzvedni 1. Zasuň 9 pod 1. Přehni 10 kolem vnější hrany. Slep jen dotýkající se plochy 10 a 1. Každý jiný přehyb se hýbe volně.",
+    ]
+  - [
+      "Zvedni hřbet",
+      "Natoč 1 vlevo nahoru. Začni u značky na boku. Sevři tam dvě plochy do hřbetu nad stolem. Přisuň druhý roh. Třetí přisuň zespodu. Pokud se střed otevírá, rozevři ho. Při odporu povol. Před B projdi pohyb pozpátku až k plochému začátku.",
+    ]

@@ -11,7 +11,7 @@ Use clean scraps from worn-out T-shirts or leggings. Choose three different knit
 3. Ease the ends back until the pull disappears. Let the strip rest flat for 10 s. Align the ruler with the left mark without pulling the cloth and record the distance to the other mark.
 4. Repeat with the other two strips. Record ties when the ruler cannot distinguish the results. For the longer wait, take a second reading 60 s after easing off, without stretching again.
 
-The [ASTM D2594/D2594M public scope](https://store.astm.org/d2594_d2594m-21.html) describes measuring fabric growth after removing a known extension. This household comparison uses that distinction. The dimensions and timing are our own choices. The results describe these samples at the reading time. They cannot establish permanent deformation, identify the fibre responsible or show which fabric takes the most force to stretch.
+ASTM D2594/D2594M-21 distinguishes how far fabric stretches from how much longer it stays after release. [Fouda and Eldeeb](https://mej.researchcommons.org/home/vol51/iss2/4/) use the same distinction when testing knitted fabrics. This household comparison uses its own dimensions and timing. The results describe these samples at the reading time. They cannot establish permanent deformation, identify the fibre responsible or show which fabric takes the most force to stretch.
 
 ## ✂️ Preparation
 
@@ -37,6 +37,6 @@ The extended pose keeps the grip lengths and strip width fixed for illustration.
 - **v1.1** — Add checked-science sources and measure the extra millimetres past 10 cm instead of the gap.
 - **v1.0** — Introduce *Elasticity of strips* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: ASTM D2594/D2594M Standard Test Method for Stretch Properties of Knitted Fabrics Having Low Power, ASTM International. <https://store.astm.org/d2594_d2594m-21.html>. "Fabric growth is evaluated after a known extension is applied and subsequently removed." Fetched 2026-12-15.
+[^1]: Fouda and Eldeeb, The Effect of Polyester and Lycra Loop lengths on the Recovery Properties of Single Jersey Knitted Fabrics, abstract, Mansoura Engineering Journal. <https://mej.researchcommons.org/home/vol51/iss2/4/>. "the fabric does not fully return to its original shape" Fetched 2026-12-20. The next sentence identifies fixed elongation as the method for measuring growth.
 
-[^2]: ASTM D2594/D2594M Standard Test Method for Stretch Properties of Knitted Fabrics Having Low Power, ASTM International. <https://store.astm.org/d2594_d2594m-21.html>. "Fabric stretch and fabric growth are useful in selection of fabrics that are required to stretch, but also recover to their original shape." Fetched 2026-12-15.
+[^2]: Jovanović, Penava and Vrljičak, Impact of the Elastane Percentage on the Elastic Properties of Knitted Fabrics under Cyclic Loading, §1, Materials (PubMed Central). <https://pmc.ncbi.nlm.nih.gov/articles/PMC9570736/>. "The purpose of the knitted fabric is to follow this elongation and to recover after relaxation." Fetched 2026-12-20.

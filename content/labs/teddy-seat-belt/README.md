@@ -16,7 +16,7 @@ Hand pushes vary. Repeat the series if the results are close. If the wagon rolls
 
 ## 💡 Evidence and limits
 
-[NASA Glenn on inertia](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/) explains why the toy can keep moving as the wagon slows. The cloth can exert a force once it contacts the bear. These trials cannot establish how well a passenger restraint protects a person.
+[OpenStax on inertia](https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law) explains why the toy can keep moving as the wagon slows. The cloth can exert a force once it contacts the bear. These trials cannot establish how well a passenger restraint protects a person.
 
 [Health Canada’s toy safety guidance](https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html) informs the checks for loose parts, long cords and supervision. An adult checks the wheels, helps attach the short strip and removes it afterwards. Use it only across the toy’s tummy. Stop for loose parts or an obstructed path. Keep the trial on the floor, away from stairs.
 
@@ -38,7 +38,7 @@ With the [example dimensions](dimensions.yaml), the [Blender model](scripts/tedd
 - **v1.0** — Reuse shared 3D helpers for length checks and bounding-box measurements after modifiers.
 - **v1.0** — Introduce *A seat belt for Teddy* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Newton's Laws of Motion, NASA Glenn Research Center. <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/>. "This tendency to resist changes in a state of motion is inertia" Fetched 2026-12-15.
+[^1]: University Physics Volume 1, §5.2 Newton’s First Law, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law>. “inertia, the ability of an object to resist changes in its motion” Fetched 2026-12-20.
 
 [^2]: Road traffic injuries, World Health Organization. <https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries>. "Wearing a seat-belt can reduce the risk of death among vehicle occupants by up to 50%." Fetched 2026-12-15.
 

@@ -1,0 +1,14 @@
+# Centimetres except water volume, in millilitres.
+base: [20, 8, 12]
+bed: [15, 13, 0.25]
+axle: [-10, 0, 12]
+lift_offset: 4
+barrel_y: -5
+tip_to_pad: 8.45
+barrel_length: 6.2
+barrel_radius: 0.85
+pad_radius: 1.08
+bore: 1.5
+water_ml: 7
+cap: [1.2, 1.8, 0.6]
+strokes: [0, 1, 2, 3]

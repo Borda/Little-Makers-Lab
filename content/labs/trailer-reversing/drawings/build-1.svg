@@ -1,5 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<g stroke-linecap="round" stroke-linejoin="round">
-<circle cx="53" cy="139" r="27" fill="#203744" stroke="#203744" stroke-width="3"/><circle cx="53" cy="139" r="15.659999999999998" fill="#f7b75d" stroke="#203744" stroke-width="2"/><circle cx="53" cy="139" r="4.05" fill="#b57332" stroke="#203744" stroke-width="1"/><circle cx="347" cy="139" r="27" fill="#203744" stroke="#203744" stroke-width="3"/><circle cx="347" cy="139" r="15.659999999999998" fill="#f7b75d" stroke="#203744" stroke-width="2"/><circle cx="347" cy="139" r="4.05" fill="#b57332" stroke="#203744" stroke-width="1"/><rect x="117" y="125" width="166" height="28" rx="2" fill="#7ec2e5" stroke="#203744" stroke-width="3"/><circle cx="123" cy="139" r="7" fill="#f6fcff" stroke="#203744" stroke-width="3"/><path d="M78 83h244" fill="none" stroke="#b57332" stroke-width="7"/><path d="M78 62v10M322 62v10M78 67H322" fill="none" stroke="#1766a5" stroke-width="2.2"/><text x="200.0" y="60" text-anchor="middle" fill="#203744" font-family="sans-serif" font-weight="bold" font-size="26">6 cm</text><path d="M127 99L127 119" fill="none" stroke="#1766a5" stroke-width="3.5"/><path d="M127 119L132.0 108.0L122.0 108.0Z" fill="#1766a5" stroke="#1766a5" stroke-width="1"/><path d="M274 99L274 119" fill="none" stroke="#1766a5" stroke-width="3.5"/><path d="M274 119L279.0 108.0L269.0 108.0Z" fill="#1766a5" stroke="#1766a5" stroke-width="1"/><path d="M80 139L111 139" fill="none" stroke="#1766a5" stroke-width="3.5"/><path d="M111 139L100.0 134.0L100.0 144.0Z" fill="#1766a5" stroke="#1766a5" stroke-width="1"/><path d="M320 139L289 139" fill="none" stroke="#1766a5" stroke-width="3.5"/><path d="M289 139L300.0 144.0L300.0 134.0Z" fill="#1766a5" stroke="#1766a5" stroke-width="1"/><path d="M117 173v10M283 173v10M117 178H283" fill="none" stroke="#1766a5" stroke-width="2.2"/><text x="200.0" y="209" text-anchor="middle" fill="#203744" font-family="sans-serif" font-weight="bold" font-size="26">4 cm</text>
-</g>
+  <title>Slide the skewer through the straw, then press two caps onto the ends</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#e79a54" stroke="#203744" stroke-width="3">
+      <path d="M37 69h20v71H37q-8 0-8-7V76q0-7 8-7Z"/>
+      <ellipse cx="57" cy="104.5" rx="12" ry="35.5" fill="#ffc971"/>
+      <path d="M343 69h20q8 0 8 7v57q0 7-8 7h-20Z"/>
+      <ellipse cx="343" cy="104.5" rx="12" ry="35.5" fill="#ffc971"/>
+      <ellipse cx="57" cy="104.5" rx="3.5" ry="6" fill="#203744"/>
+      <ellipse cx="343" cy="104.5" rx="3.5" ry="6" fill="#203744"/>
+    </g>
+    <path d="M84 104.5h31m0 0-8-5m8 5-8 5m208-5h-31m0 0 8-5m-8 5 8 5" fill="none" stroke="#1766a5" stroke-width="3"/>
+    <path d="M112 52h176" fill="none" stroke="#b57332" stroke-width="8"/>
+    <path d="M112 36v8m176-8v8m-176-4h176" fill="none" stroke="#1766a5" stroke-width="2"/>
+    <path d="M183 65v19m0 0-5-7m5 7 5-7" fill="none" stroke="#1766a5" stroke-width="3"/>
+    <rect x="142" y="94" width="116" height="21" rx="5" fill="#7ec2e5" stroke="#203744" stroke-width="3"/>
+    <ellipse cx="142" cy="104.5" rx="4" ry="10.5" fill="white" stroke="#203744" stroke-width="2"/>
+    <path d="M142 122v9m116-9v9m-116-4h116" fill="none" stroke="#1766a5" stroke-width="2"/>
+    <path d="M200 156v14m0 0-5-7m5 7 5-7" fill="none" stroke="#1766a5" stroke-width="3"/>
+    <path d="M126 190h148" fill="none" stroke="#b57332" stroke-width="6"/>
+    <rect x="152" y="182" width="96" height="16" rx="4" fill="#7ec2e5" stroke="#203744" stroke-width="3"/>
+    <rect x="118" y="161" width="17" height="56" rx="4" fill="#e79a54" stroke="#203744" stroke-width="3"/>
+    <rect x="265" y="161" width="17" height="56" rx="4" fill="#e79a54" stroke="#203744" stroke-width="3"/>
+    <path d="M290 174q16-3 16 15m0 0-5-7m5 7 5-7" fill="none" stroke="#1766a5" stroke-width="2.5"/>
+  </g>
+  <g fill="#203744" font-family="sans-serif" font-weight="bold" font-size="26" text-anchor="middle">
+    <text x="200" y="32">6 cm</text>
+    <text x="200" y="151">4 cm</text>
+  </g>
 </svg>

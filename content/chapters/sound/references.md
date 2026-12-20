@@ -37,7 +37,7 @@
 
 [^1]: 17.1 Sound, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/17-1-sound>. "move out as longitudinal pressure waves having the same frequency as the string" Fetched 2026-12-15.
 
-[^2]: Waves on a Guitar String Caught on Camera, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/43486>. "The strings also transfer their vibration to the body of the guitar and the air inside the guitar, which is important for making an audible sound." Fetched 2026-12-15.
+[^2]: How a guitar works, UNSW Music Acoustics. <https://www.phys.unsw.edu.au/music/guitar/guitarintro.html>. "an acoustic guitar would be much quieter without the vibrations of its bridge and body" Fetched 2026-12-20.
 
 [^3]: 17.6 Hearing, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/17-6-hearing>. "The perception of frequency is called pitch" Fetched 2026-12-15.
 
@@ -47,11 +47,11 @@
 
 [^6]: Vibrating Ruler, Grade 4 Wave Packet, version 2, p. 53, LIGO Laboratory. <https://dcc.ligo-wa.caltech.edu/public/0114/T1400443/002/grade4_wave_packet_version_2_0914.pdf#page=53>. "The end of the ruler moves up and down faster – it gets very blurry". Fetched 2026-12-16.
 
-[^7]: Waves on a Guitar String Caught on Camera, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/43486>. "Longer strings can vibrate at lower frequencies than shorter strings." Fetched 2026-12-15.
+[^7]: Strings, standing waves and harmonics, UNSW Music Acoustics. <https://www.phys.unsw.edu.au/jw/strings.html>. "you shorten the effective length and so raise the pitch" Fetched 2026-12-20.
 
-[^8]: Waves on a Guitar String Caught on Camera, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/43486>. "Heavier strings vibrate at lower frequencies than lighter strings." Fetched 2026-12-15.
+[^8]: Strings, standing waves and harmonics, UNSW Music Acoustics. <https://www.phys.unsw.edu.au/jw/strings.html>. "the ratio of tension to mass per unit length that determines speed" Fetched 2026-12-20.
 
-[^9]: Waves on a Guitar String Caught on Camera, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/43486>. "tighter strings produce higher frequencies than looser strings" Fetched 2026-12-15.
+[^9]: How a guitar works, UNSW Music Acoustics. <https://www.phys.unsw.edu.au/music/guitar/guitarintro.html>. "tighter gives higher pitch" Fetched 2026-12-20.
 
 [^10]: Infrared light sensors permit rapid recording of wingbeat frequency and bioacoustic species identification of mosquitoes, Scientific Reports via PubMed Central (US National Institutes of Health). <https://pmc.ncbi.nlm.nih.gov/articles/PMC8113239>. "with the lowest frequency observed in Culex restuans (341.87 Hz) and the highest observed in Ur. lowii (736.87 Hz)" Fetched 2026-12-15.
 
@@ -69,7 +69,7 @@
 
 [^17]: Do-It-Yourself Crystallophone, Ontario Science Centre. <https://www.ontariosciencecentre.ca/science-at-home/diy-science-fun/do-it-yourself-crystallophone>. "Adding water makes the container heavier and harder to vibrate, so the pitch gets lower." Fetched 2026-12-15.
 
-[^18]: Musical Glasses, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/2051>. "The water adds mass without changing the "stiffness" so the glass can’t vibrate as quickly, producing a lower pitch." Fetched 2026-12-15.
+[^18]: Water Xylophone, Michigan Science Center, p. 1. <https://www.mi-sci.org/wp-content/uploads/2020/07/Water-Xylophone.pdf#page=1>. "the glass vibrates and in turn vibrates the water inside." Fetched 2026-12-20.
 
 [^19]: 17.2 Speed of Sound, Frequency, and Wavelength, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength>. "The time for the echo to return is directly proportional to the distance." Fetched 2026-12-15.
 
@@ -87,7 +87,7 @@
 
 [^26]: 16.8 Forced Oscillations and Resonance, College Physics 2e, OpenStax. <https://openstax.org/books/college-physics-2e/pages/16-8-forced-oscillations-and-resonance>. "if you want small-amplitude oscillations, such as in a car’s suspension system, then you want heavy damping" Fetched 2026-12-15.
 
-[^28]: The Kazoo, Hamaad Ahmad, Physics 406 course project, University of Illinois Urbana-Champaign, p. 1. <https://courses.physics.illinois.edu/phys406/sp2017/Student_Projects/Spring15/Hamaad_Ahmad_Physics_406_Final_Report_Sp15.pdf#page=1>. "The noise is activated when the player hums into the kazoo, which vibrates the membrane." Fetched 2026-12-16.
+[^28]: Cardboard Tube Kazoo, Oregon Museum of Science and Industry, p. 1. <https://omsi.edu/wp-content/uploads/2022/11/DIY-Design_Kazoo_OneSheet.pdf#page=1>. "the vibrations from your voice wiggle the wax paper of the kazoo, creating a buzzing sound!" Fetched 2026-12-20.
 
 [^27]: Percussion Music, Special Symbols, p. 22, Eastman School of Music archive, University of Rochester. <https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=185479&itemId=34356#page=23>. "Cymbal, Triangle, and Gongs should be damped with the hand". Fetched 2026-12-16.
 
@@ -105,6 +105,6 @@
 
 [^35]: Ear Guitar, Exploratorium Science Explorer. <https://annex.exploratorium.edu/science-explorer/ear_guitar.html>. "If the string is loose, the sound vibrations die out before they reach the other cup." Fetched 2026-12-16.
 
-[^36]: Would a Tin-can Phone Work in Space?, Physics Van, University of Illinois Urbana-Champaign. <https://van.physics.illinois.edu/ask/listing/84976>. "The sound waves in a tin-can phone don't travel in air" Fetched 2026-12-15.
+[^36]: Build a String Telephone, The Wonders of Physics, University of Wisconsin–Madison. <https://wonders.physics.wisc.edu/build-a-string-telephone/>. "Usually they travel through air, but they can travel much faster and farther through a string." Fetched 2026-12-20.
 
-[^37]: Slinky (oscillations and waves demonstration), University of California Santa Cruz, Physics Demonstrations. <https://ucscphysicsdemo.sites.ucsc.edu/physics-5b6b-demos/oscillations-and-waves/slinky/>. "Give the slinky a push along its axis; the spring will compress and dilate as the longitudinal wave travels through it." Fetched 2026-12-15.
+[^37]: Unit V – An Introduction to Waves, Longitudinal and Transverse Waves, University of Colorado Boulder. <https://atoc.colorado.edu/~fasullo/1060/resources/waves.html>. "a compressed section of slinky will effectively travel down to his end." Fetched 2026-12-20.

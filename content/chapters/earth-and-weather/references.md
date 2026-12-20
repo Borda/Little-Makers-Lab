@@ -136,7 +136,7 @@
 
 [^27]: 5.3: Sedimentary Rocks, An Introduction to Geology, Geosciences LibreTexts. <https://geo.libretexts.org/Bookshelves/Geology/Book%3A_An_Introduction_to_Geology_(Johnson_Affolter_Inkenbrandt_and_Mosher)/05%3A_Weathering_Erosion_and_Sedimentary_Rocks/5.03%3A_Sedimentary_Rocks>. "nearer to the source of sediment, while fine sediments are carried farther away" Fetched 2026-12-15.
 
-[^48]: Beaches and Sand, Exploring Our Fluid Earth, University of Hawaiʻi at Mānoa. <https://manoa.hawaii.edu/exploringourfluidearth/physical/coastal-interactions/beaches-and-sand>. "is formed when shards of manufactured glass are rounded and frosted by wave action." Fetched 2026-12-16.
+[^48]: Sea Glass Sign, U.S. National Park Service. <https://www.nps.gov/places/sea-glass-sign.htm>. "become cloudy and worn smooth as they are tumbled by waves and exposed to the abrasive ocean floor." Fetched 2026-12-20.
 
 [^43]: Eolian Processes, Geology of Deserts, U.S. Geological Survey. <https://pubs.usgs.gov/gip/deserts/eolian/>. "Typical winds near the Earth's surface suspend particles less than 0.2 millimeters in diameter and scatter them aloft as dust or haze." Fetched 2026-12-15.
 

@@ -25,8 +25,8 @@ All four settings passed the static mesh checks. Both opening views show the 10 
 
 ## 📚 Sources
 
-- The [National Science Teaching Association’s Sound All Around guide, p. 27](https://static.nsta.org/pdfs/EbookTeachersGuideSample-SoundAllAround.pdf#page=27) links a shorter projecting length to faster vibration and higher pitch and calls for eye protection.
-- [Sensational Science, Good Vibrations, p. 26](https://www.scdi.org.uk/wp-content/uploads/Sensational-Science.pdf#page=26) warns about slipping and snapping. Here an adult holds the ruler directly, following the hand placement in [Cal Poly Pomona’s sound lesson, p. 10](https://www.cpp.edu/respect/resources/documents_1st/sound/gr1.sound_lesson1a.pdf#page=10). The selected marks and small fingertip movement are design choices.
+- The [National Science Teaching Association’s Sound All Around guide, printed p. 27](https://static.nsta.org/pdfs/EbookTeachersGuideSample-SoundAllAround.pdf#page=7) links a shorter projecting length to faster vibration and higher pitch and calls for eye protection.
+- Young Engineers & Science Clubs Scotland’s *Sensational Science*, Good Vibrations, p. 26, warns to hold the ruler tightly and take care that it does not snap. Here an adult holds the ruler directly, following the hand placement in [Cal Poly Pomona’s sound lesson, p. 10](https://www.cpp.edu/respect/resources/documents_1st/sound/gr1.sound_lesson1a.pdf#page=10). The selected marks and small fingertip movement are design choices.
 
 ## 🔬 Checked science
 

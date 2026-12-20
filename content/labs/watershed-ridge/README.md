@@ -27,8 +27,8 @@ A drainage divide separates land that drains to different outlets. The foil repr
 
 [^1]: A Hydrologic Primer for New Jersey Watershed Management (Water-Resources Investigations Report 00-4140), U.S. Geological Survey. <https://pubs.usgs.gov/wri/2000/4140/report.pdf>. "Ridges and hills that separate two watersheds are called the drainage divide." Fetched 2026-12-15.
 
-[^2]: Glossary, NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=DIVIDE>. "In hydrologic terms, the boundary line, along a topographic ridge or along a subsurface formation, separating two adjacent drainage basins." Fetched 2026-12-15.
+[^2]: What is a watershed?, Minnesota River Basin Data Center, Minnesota State University, Mankato. <https://mrbdc.mnsu.edu/what-watershed>. "the highest elevations between two areas on a map, often a ridge." Fetched 2026-12-20.
 
-[^3]: Glossary, NOAA National Weather Service. <https://forecast.weather.gov/glossary.php?word=WATERSHED>. "Land area from which water drains toward a common watercourse in a natural basin." Fetched 2026-12-15.
+[^3]: What is a watershed?, Minnesota River Basin Data Center, Minnesota State University, Mankato. <https://mrbdc.mnsu.edu/what-watershed>. "land area that drains water to a particular stream, river, or lake." Fetched 2026-12-20.
 
 [^4]: A Hydrologic Primer for New Jersey Watershed Management (Water-Resources Investigations Report 00-4140), U.S. Geological Survey. <https://pubs.usgs.gov/wri/2000/4140/report.pdf>. "The word watershed is sometimes used interchangeably with drainage basin or catchment." Fetched 2026-12-15.

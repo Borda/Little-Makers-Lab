@@ -2,7 +2,7 @@ title: Měření výšky pomocí stínu
 question: 🔮 Odhadni – Jak vysoký je strom podle délky stínu?
 materials:
   - item: 📄 Papír na zápis
-  - item: 🧶 Provázek 2 m
+  - item: 🧶 Provázek delší než stín tyče
 tools:
   - item: 📏 Pásmo
     alternative: delší metr
@@ -10,10 +10,10 @@ tools:
     detail: 1 m
   - item: ✏️ Tužka
 steps:
-  - 🧑 Na rovné zahradě vyber s dospělým rovný strom s ostrým stínem. Tipni výšku.
-  - 🧑 Popros dospělého, ať drží tyč svisle na zemi vedle stínu stromu.
-  - 📏 Hned změř oba stíny od paty po špičku. Zapiš v metrech tyč, pak strom. Uzlem označ na provázku stín tyče.
-  - Kolikrát se provázek vejde do stínu stromu? ✅ Tolik metrů strom měří. Zopakuj 2×.
+  - 🧑 Vyber s dospělým rovný strom na rovině. Najdi špičku stínu. Tipni výšku.
+  - 🧑 Dospělý drží tyč svisle na zemi u stínu stromu.
+  - 📏 Hned změř oba stíny od paty po špičku. Zapiš je. Na provázku označ uzlem délku stínu tyče od konce.
+  - Přilož konec k patě stromu. Posouvej ho vždy na místo uzlu až ke špičce stínu. ✅ Počítej 1 m výšky za celý úsek. Odhadni zbytek. Oba stíny změř znovu 2×.
 rows: [Pokus, Stíny (m), Výška (m)]
 variants: [První, Druhý, Třetí]
 reason: Slunce svítí stejně šikmo. Strom je tolikrát vyšší než tyč, kolikrát je delší jeho stín.

@@ -1,0 +1,12 @@
+model: canopy-window
+views:
+  preview: { position: [1, -7, -25], target: [0, 0, 0], lens: 31, size: [1440, 900] }
+  lab: { position: [0, -6, -25], target: [0, 0, 0], lens: 31, size: [1440, 840] }
+minutes: 25
+age: 8–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/gaps.svg

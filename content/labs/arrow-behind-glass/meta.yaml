@@ -1,0 +1,13 @@
+version: v1.0
+model: arrow-behind-glass
+views:
+  preview: { position: [24, -23, 24], target: [0, -6, 2], scale: 66, size: [1440, 880] }
+  lab: { position: [24, -23, 24], target: [0, -6, 2], scale: 66, size: [1440, 760] }
+minutes: 20
+age: 9–12
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 4 cm
+comparison: drawings/compare.svg

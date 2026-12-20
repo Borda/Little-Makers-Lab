@@ -1,46 +1,46 @@
 title: Periskop z krabice
-question: 🔮 Odhadni – Přečteš vzkaz za krabicí, aniž zvedneš hlavu?
+question: 🔮 Odhadni – Co rozeznáš za krabicí, když necháš hlavu dole?
 materials:
-  - item: 📦 Karton z krabice
-  - item: 🪞 2 plochá zrcátka asi 6 cm
-    detail: nepoškozená
-  - item: 🟨 Páska a 📄 papír na vzkaz
+  - item: 📦 Hladký karton, 🟨 páska
+  - item: 🩶 2 kusy alobalu 8 × 8 cm
+    alternative: 2 plochá zrcátka asi 6 cm
+  - item: 📄 Bílý papír na vzkaz a zakrytí
 tools:
-  - item: 📦 1 krabice vysoká asi 20 cm
-  - item: 📏 Pravítko a ✏️ tužka
+  - item: 📦 Krabice vysoká asi 20 cm
+  - item: 📏 Pravítko, ✏️ tužka, tmavý fix
   - item: ✂️ Nůžky pro dospělého
 steps:
-  - 🧑 Označ dva pruhy 28 × 4 cm. Dospělý je vystřihne. Na koncích narýsuj šikmé čáry podle obrázku.
-  - 🟨 Páskou přichyť zrcátka mezi pruhy k čarám. Lesklé plochy míří k sobě.
-  - Dej krabici na stůl před sebe. Postav periskop svisle těsně před ni. Horní zrcátko míří přes krabici dozadu, dolní k tvému oku. Kamarád drží vzkaz za krabicí ve výšce horního zrcátka.
-  - ✅ Tipni si a zkus řádky v tabulce. Oko nech ve výšce dolního zrcátka. Zapiš, kdy čteš.
-rows: [Pohled, Můj tip, "Přečtu?"]
-variants: [Bez periskopu, Obě zrcátka, Papír na horním]
-reason: Světlo od vzkazu se odrazí napřed dolů, pak do oka. Zakryté zrcátko cestu přeruší.
-help: Použijte celá zrcátka, nejlépe plastová. Ověřte uchycení. Při uvolnění pokus zastavte.
+  - 🧑 Podle obrázků sestav periskop z kartonu a alobalu. Místo alobalových destiček můžeš použít dvě zrcátka.
+  - Na bílý papír nakresli velkou tmavou šipku. Za krabicí ji přilep na stěnu 26 cm nad stolem.
+  - Oko nech 2 cm nad stolem. Skryj šipku za krabicí. Před ni postav periskop. Nahoře miř k šipce, dole k oku.
+  - ✅ Tipni si pro každý řádek. Horní plochu zakryj papírem a zase odkryj. Zapiš směr šipky, skvrnu nebo nic.
+rows: [Pohled, Můj tip, Co vidím]
+variants: [Bez periskopu, Periskopem, Nahoře zakryto]
+reason: Světlo od šipky se odráží dolů a pak k oku. Záhyby ho odrážejí různými směry. Podobně se obraz vlní na hladině.
+help: Vystřihněte díly. Zrcátka jen celá, nejlépe plastová. Ověřte spoje. Při uvolnění zastavte.
 challenges:
-  - Ukaž, odkud přichází světlo.
-  - Nech někoho hádat, co zmizí, když zakryješ dolní zrcátko. Ověř to.
-  - Nakloň celý periskop. Kdy vzkaz zmizí?
+  - Ukaž, co se po odkrytí vrátí.
+  - Kolikrát ze tří pokusů poznáš směr šipky? Nech ji někoho otáčet.
+  - Zkus místo šipky krátký vzkaz. Jak velká písmena přečteš?
 how: 🛠️ Sestav periskop
-test: 🧪 Zkus přečíst vzkaz
+test: 🧪 Hledej šipku
 why: 💡 Sleduj dva odrazy
-improve: 🚀 Změň cestu světla
-gap: Sklon zrcátek
+improve: 🚀 Vyzkoušej vzkaz
+gap: Sklon ploch
 construction:
   - [
-      "Dvě stejné bočnice",
-      "🧑 Narýsuj na karton dva pruhy 28 × 4 cm. Dospělý je vystřihne. Polož je na sebe a ověř, že se všechny rohy i dlouhé hrany kryjí.",
+      "Připrav dvě lesklé plochy",
+      "🧑 Dospělý vystřihne dvě bočnice 28 × 4 cm. Pro alobal přidá dvě destičky 6 × 5,6 cm. Na každou destičku napni jeden kus alobalu lesklejší stranou ven. Okraje zahni a přilep vzadu. Vepředu nemají být vrásky.",
     ]
   - [
-      "Vodítka pro zrcátka",
-      "Na obou koncích jednoho pruhu vyznač čtverec 4 × 4 cm. V každém spoj levý dolní roh s pravým horním. Obě čáry musí stoupat stejně.",
+      "Nakresli vodítka",
+      "Na oba konce jedné bočnice narýsuj čtverce 4 × 4 cm. V každém spoj levý dolní roh s pravým horním. Obě čáry stoupají stejně. Nestříhej je. Polož bočnici čarami nahoru.",
     ]
   - [
       "Leskem k sobě",
-      "Postav zrcátka hranou na šikmé čáry, leskem proti sobě. Pásku veď ze zadní strany zrcátka kolem hrany kartonu. Přes lesklou plochu ji nelepuj.",
+      "Kratší hranu destičky (5,6 cm) postav přesně na šikmou čáru. Lesk míří ke druhé čáře. Přilep záda destičky páskou přes okraj bočnice. Druhou upevni leskem k první. Zrcátka upevníš stejně.",
     ]
   - [
-      "Uzavři druhou stranu",
-      "Přilož druhý pruh na volné hrany zrcátek. Srovnej konce s první bočnicí a přelep spoje. 🧑 Dospělý ověří, že zrcátka pevně drží. Pokud se uvolní, přestaň. 💥 Vidíš za překážku, i když se nevykloníš!",
+      "Přilož druhou bočnici",
+      "Přilož druhou bočnici na volné hrany obou destiček. Srovnej konce bočnic a přelep oba spoje zezadu. 🧑 Dospělý ověří, že obě plochy drží. Vidíš jen skvrnu? Zkontroluj sklon a zkus hladší alobal.",
     ]

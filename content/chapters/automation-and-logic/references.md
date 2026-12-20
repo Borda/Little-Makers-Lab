@@ -62,13 +62,13 @@
 
 [^17]: Light signals controlling traffic, The Highway Code, GOV.UK. <https://www.gov.uk/guidance/the-highway-code/light-signals-controlling-traffic>. "AMBER means ‘Stop’ at the stop line." Fetched 2026-12-15.
 
-[^3]: Introduction to Mechanisms, ch. 8 Other Mechanisms, Carnegie Mellon University. <https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt8.html>. "A supplementary pawl at D prevents backward motion of the wheel." Fetched 2026-12-15.
+[^3]: Strength Analysis of Scissor Lift Developed for Household Applications, Gnanabharathi Ganesan, Kaunas University of Technology, §3.8, p. 38. <https://epubl.ktu.edu/object/elaba:22903855/>. "ratchet wheel prevents backward motion at tooth boundaries" Fetched 2026-12-20.
 
 [^5]: 4.1 Undirected Graphs, Algorithms 4th edition, Princeton University. <https://algs4.cs.princeton.edu/41graph/>. "Mark it as having been visited. Visit (recursively) all the vertices that are adjacent to it and that have not yet been marked." Fetched 2026-12-15.
 
 [^4]: 1.1 Programming Model, Algorithms 4th edition, Princeton University. <https://algs4.cs.princeton.edu/11model/>. "the method cuts the interval size about in half, looking at the left half if the key is less than a[mid]" Fetched 2026-12-15.
 
-[^22]: Sampling Surface and Subsurface Particle-Size Distributions in Wadable Gravel- and Cobble-Bed Streams, Particle sieve-diameter, USDA Forest Service. <https://qanr.usu.edu/wats/files/programs/course-materials/2022_sed_files/rmrs-gtr.pdf#page=38>. "various sizes into particle size-classes that correspond to the size of sieve openings." Fetched 2026-12-16.
+[^22]: Glass Spheres for the Measurement of the Effective Opening of Testing Sieves, National Bureau of Standards, §§2.1–2.2. <https://nvlpubs.nist.gov/nistpubs/jres/47/jresv47n3p139_A1b.pdf#page=2>. "If the openings are rectangular rather than square, then the “effective” size for irregularly shaped particles will be increased" Fetched 2026-12-20.
 
 [^6]: Train derailment at Grayrigg, Cumbria, 23 February 2007, interim report, Rail Accident Investigation Branch. <https://assets.publishing.service.gov.uk/media/547c903840f0b60244000197/IR12007_070226_Grayrigg.pdf>. "Points are used to enable trains to divert or join between two routes." Fetched 2026-12-15.
 
