@@ -14,7 +14,7 @@ tools:
     detail: držák AA, žárovka 1,5 V v objímce, 3 izolované vodiče s krokosvorkami
 steps:
   - Přelož alobaly na 2 × 3 cm. 🟨 Přilep je dovnitř čelistí jako na obrázku. Konce nech vyčnívat na opačné strany a místa dotyku odkrytá.
-  - Tipni si, kdy žárovka svítí. Bez stavebnice tipni a sleduj dotyk alobalů.
+  - "Vyber polohu pro znamení „vstup“. Tipni světlo. Bez sady sleduj dotyk alobalů."
   - 🧑 Ukaž cestu od + přes alobaly a žárovku k −. Dospělý zapojí obvod. Ty stiskni držadla a pusť je.
   - ✅ Dospělý hned vyjme AA. Zapiš ano či ne v každé poloze. Vyšel tip?
 rows: [Kolíček, Můj tip, Výsledek]
@@ -22,9 +22,9 @@ variants: [V klidu, Stisk držadel, Po puštění]
 reason: Pružina uzavře cestu po alobalu od + k −. Stisk otevře mezeru a cestu přeruší. Tak pracuje i vypínač.
 help: Zapojte bez AA na suchém stole. Nikdy do zásuvky. Nespojte póly přímo. Při zahřátí skončete.
 challenges:
-  - Ukaž rozevřené čelisti.
-  - Shoduje se první a třetí zápis?
-  - 🧑 Dospělý odepne jeden vodič. Svítí dál? Tipni si.
+  - "Dej znamení při stisku a puštění."
+  - "Shoduje se první a třetí zápis?"
+  - "Bez AA tipni šířku mezery. Změř ji při 3 stiscích."
 how: 🛠️ Postav vypínač
 why: 💡 Pochop vypínač
 test: 🧪 Zkus tři polohy

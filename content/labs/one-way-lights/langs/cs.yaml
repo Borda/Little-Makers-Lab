@@ -9,7 +9,7 @@ tools:
     detail: přepólování LED, omezení proudu
 steps:
   - Obkresli obvod s mezerou 4 cm. Vystřihni kartu 4 × 4 cm se značkou LED jako na obrázku.
-  - Polož kartu do mezery jako v A, v B ji otoč o půl otáčky a v C ji vrať. Kdy bude LED svítit?
+  - "Polož kartu do mezery jako v A, v B ji otoč o půl otáčky a v C ji vrať. Kdy bude LED svítit? Vyber si první tip pro světlo."
   - Veď tužku od + k −. Značkou projdi po směru špičky. 🧑 Sadu zkouší dospělý.
   - ✅ Zapiš, kdy dojdeš k −. Zvlášť zapiš, kdy LED svítila v sadě.
 rows: [Karta LED, Tip, Dojdu k −]
@@ -17,9 +17,9 @@ variants: [A · Poprvé, B · Otočená, C · Jako v A]
 reason: LED pustí proud jedním směrem. Otočená LED cestu zavře, proud neteče a nesvítí. Proto baterie do LED svítilny vkládáš podle značek + a −.
 help: Zapojenou sadu obsluhujte sami na suchu. Bez zásuvky. Při vadě či zahřátí vypněte.
 challenges:
-  - Ukaž špičku značky LED.
-  - Vyšlo v A a C totéž?
-  - Prohoď póly na papíře. Projdeš?
+  - "Pusť tužku jako vlak. Ohlas „volno“ nebo „stůj“ u LED."
+  - "Má tužka v A a C stejný cíl?"
+  - "Tipni počet průjezdů po prohození + a − na papíře. Polohy karty opakuj ve stejném pořadí."
 how: 🛠️ Sestav obvod na papíře
 why: 💡 Pochop směr LED
 test: 🧪 Zkus natočení LED

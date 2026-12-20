@@ -27,6 +27,8 @@ The [model](scripts/clip_chain.py) checks three 3 cm finished wire meshes tangen
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper clip chain* and revise the trial instructions.
+
 - **v1.1** — Cite Kentucky’s paper clip test for magnetic attraction over distance.
 
 - **v1.1** — Add checked-science sources, a ruler zero point, and clarify the magnet and clip reason.

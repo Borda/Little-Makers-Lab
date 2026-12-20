@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="99mm" viewBox="0 0 160 99" fill="none" stroke="#153449" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Bench check seen end-on. Wheel is square to the skewer and the patch clears the straw. -->
+  <path d="M15 14H61V34H15Q20 29 15 24T15 14Z" fill="#00736D"/>
+  <path d="M15 21H61M15 27H61" stroke="#BCE5EC"/>
+  <path d="M61 21H107V27H61Z" fill="#FFC971"/>
+  <path d="M95 3H107V44H95Z" fill="#EBC492"/>
+  <path d="M101 3V44" stroke="#CB8945"/>
+  <path d="M92 16H95V32H92" fill="#F9DDA8"/>
+  <path d="M61 37V44M92 37V44M61 41H92M66 38L61 41L66 44M87 38L92 41L87 44" stroke="#1C62A4"/>
+  <path d="M122 22L128 28L141 13" stroke="#167449" stroke-width="3"/>
+  <!-- Top view, shell in place, to compare the direction of three starts. -->
+  <g transform="translate(0 56)">
+    <path d="M1 4H59V30H1V22H15V12H1Z" fill="#EBC38D"/>
+    <path d="M3 0H13V4H3ZM47 0H57V4H47ZM3 30H13V34H3ZM47 30H57V34H47Z" fill="#CB8945"/>
+    <path d="M3 8H56V26H3Z" fill="#E64236"/>
+    <path d="M15 8V26M38 8V26" stroke="#FFF4DD"/>
+    <path d="M16 9H22V25H16ZM39 9H46V25H39Z" fill="#BCE5EC"/>
+    <path d="M54 10V13M54 21V24" stroke="#FFDB64" stroke-width="2"/>
+    <path d="M65 1V36" stroke="#1C62A4" stroke-width="2"/>
+    <path d="M70 10H135M130 7L135 10L130 13M70 18H129M124 15L129 18L124 21M70 26H142M137 23L142 26L137 29" stroke="#00736D" stroke-width="1.6"/>
+    <text x="106" y="41" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="9" fill="#1C62A4" stroke="none" text-anchor="middle">3 × 1</text>
+  </g>
+</svg>

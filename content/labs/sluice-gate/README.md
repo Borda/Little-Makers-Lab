@@ -21,6 +21,7 @@ The model uses a molded plastic reservoir with a cutout in its short wall and a 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Dam with a sluice gate* and revise the construction steps.
 - **v1.1** — Add a marker to the items, an adult-called timer and checked-science sources.
 - **v1.0** — Introduce *Dam with a sluice gate* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -15,16 +15,16 @@ tools:
 steps:
   - 🧑 Find a sunlit table at home with an adult. Watch the paper. Never look at the Sun!
   - Press the clay near one edge of the paper. Stand the pencil in it, point down. Turn the sheet so the whole shadow fits. 🟨 Tape the paper to the table.
-  - Write three guesses. Trace the shadow. Dot its tip and label it 0. Keep it still.
-  - At 10, 20 and 30 min, dot the tip. 📏 Measure the shift from zero. Count the 1 mm ticks. Write it down.
+  - Pick a target and write your guesses. Trace the shadow. Mark its tip 0. Keep everything still.
+  - At 10, 20 and 30 min, dot the tip. 📏 Measure the shift from zero. Count 1 mm ticks and record. For 10 min shifts, measure between successive dots.
 rows: [Elapsed, Guess (mm), Shift (mm)]
 variants: [10 min, 20 min, 30 min]
 reason: Earth turns and carries the pencil with it. So sunlight reaches the pencil from a new direction all the time, and the shadow moves like the hand of a clock. A tree’s shadow moves through the day in the same way.
 help: Keep the window closed. Stop if dazzled or if the shadow fades.
 challenges:
-  - Point to where the shadow moved.
-  - How far off was your last guess?
-  - Where next? Check in 10 minutes.
+  - Show the shadow’s first and last stops.
+  - How many mm off your target?
+  - Guess longest 10 min shift. Measure.
 how: 🛠️ Build a pencil sundial
 why: 💡 Understand the shadow
 test: 🧪 Test your sundial

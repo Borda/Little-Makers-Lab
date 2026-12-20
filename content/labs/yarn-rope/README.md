@@ -18,6 +18,7 @@ The model uses 20 cm strand centre lines and checks fit at both tape tabs. It re
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Three-strand yarn rope* and revise the trial instructions.
 - Replace the neck-cord safety citation.
 - **v1.1** — Add checked-science sources, a 30 cm ruler size and a clearer spiral reason.
 - **v1.0** — Introduce *Three-strand yarn rope* with Czech and English instructions, printable illustrations and a 3D assembly model.

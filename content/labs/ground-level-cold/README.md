@@ -53,6 +53,7 @@ The checks establish static fit. Cooling of the grass, the size of the temperatu
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Temperature at two heights* and revise the trial instructions.
 - **v1.0** — Introduce *Temperature at two heights* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Dew and Frost Development, NOAA National Weather Service (weather.gov). <https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm>. "The radiation of heat away from the ground is the cause of this drop." Fetched 2026-12-15.

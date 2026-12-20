@@ -13,16 +13,16 @@ tools:
 steps:
   - 🧑 U stolu popros dospělého, ať vystřihne 4 stejné čtverce o straně 6 cm.
   - Na dva nakresli modrý kruh, na dva červený trojúhelník. Až uschnou, dej je do sáčku.
-  - Před každým tahem kartičky dobře promíchej. Vytáhni naslepo jednu kartičku, udělej čárku u její barvy a kartičku vrať.
+  - Vyber svůj tým podle barvy. Před každým tahem kartičky dobře promíchej. Vytáhni naslepo jednu kartičku, udělej čárku u její barvy a kartičku vrať.
   - ✅ Po 10 čárkách v řádku porovnej výsledek s tipem. Zkus ještě dvě stejná kola.
 rows: [Kolo, Modrá, Červená]
 variants: ["1.", "2.", "3."]
 reason: Kartičku vždy vrátíš, takže v sáčku jsou zase dvě a dvě. Obě barvy mají proto stejnou šanci. Sáček si ale nepamatuje minulé tahy, a tak pět a pět vyjde jen někdy.
 help: Vystřihněte kartičky a odložte nůžky. Pomozte počítat čárky. Ohnutou kartičku před dalším tahem vyměňte.
 challenges:
-  - Padla někdy stejná barva dvakrát za sebou?
+  - Po desátém tahu ohlas čárky obou týmů.
   - Hoď 10× mincí. Je rozdíl stran větší, nebo menší než u barev?
-  - Vyřaď jeden trojúhelník. Kdo povede? Zkus 10 tahů.
+  - Tipni nové vedení. Vyřaď trojúhelník. Zopakuj tři kola po 10 tazích s vracením.
 how: 🛠️ Postav losovačku
 why: 💡 Pochop šance
 test: 🧪 Vyzkoušej tři kola

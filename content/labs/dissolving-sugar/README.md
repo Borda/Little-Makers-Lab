@@ -29,6 +29,8 @@ The [scene](scripts/dissolving_sugar.py) shows the dry portions before timing. T
 
 ## 📝 Changelog
 
+- **v2.0** — Compare timed pairs of whole and crushed sugar and reverse the order for the last pair.
+
 - **v1.1** — Refresh the sources and supporting notes for *Dissolving sugar*.
 
 - **v1.1** — Add checked-science sources and explain why granulated sugar dissolves faster than a cube.

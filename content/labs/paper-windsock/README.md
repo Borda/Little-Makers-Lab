@@ -32,6 +32,7 @@ The checks establish static fit. Adhesion, fan response, repeatability, print re
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper windsock* and revise the trial heading.
 - **v1.1** — Show how to secure the hanging loop and compare the tail at rest and under opposite airflows. Cite the FAA wind activity.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.0** — Reuse shared 3D helpers for length checks.

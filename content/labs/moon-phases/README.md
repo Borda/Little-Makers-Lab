@@ -26,6 +26,7 @@ The nearby lamp gives diverging rays, so the middle view need not show exactly h
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Phases of the Moon* and revise the trial instructions.
 - **v1.1** — Update the LED lighting reference to Swiss public health guidance.
 - **v1.1** — Add checked-science sources on lit halves and LED lamp distance.
 - **v1.0** — Introduce *Phases of the Moon* with Czech and English instructions, printable illustrations and a 3D assembly model.

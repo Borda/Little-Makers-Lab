@@ -23,6 +23,8 @@ The model shows the paper at the start. `make model marker-chromatography` measu
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Felt-tip pen chromatography* and revise the trial instructions.
+
 - **v1.2** — Update the sources for pigment separation and laboratory safety.
 
 - **v1.2** — Add checked-science sources, change the timer item, reword steps and raise difficulty to medium.

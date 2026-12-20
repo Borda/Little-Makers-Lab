@@ -11,16 +11,16 @@ tools:
 steps:
   - Zero the scale with an empty cup. Weigh 100 g of water. Do the same for 100 g of sand. Cover both cups and set them in the bowl.
   - 🧑 An adult pours in 3 cm of 38 °C water. Lift the lids to measure every 2 min. Take the cups out when both match above 30 °C.
-  - Dry the cups, set them on the tray and start the timer. Measure at each sample’s centre and replace the lids.
+  - Pick a heat store. Dry the cups and time on the tray. Measure the centres and cover.
   - ✅ Record steady readings at 0, 5 and 10 min. Wipe the probe after each reading.
 rows: [Time, Water (°C), Sand (°C)]
 variants: [Start, 5 min, 10 min]
-reason: Water needs more heat than sand to warm up, so it holds more heat and cools more slowly.
+reason: Water needs more heat than sand to warm by the same amount. It holds more heat and cools more slowly.
 help: Help with the lukewarm bath and the probe. Set up away from draughts. Stop and dry the tray if water spills.
 challenges:
-  - Point to a number that went down.
-  - Compare both drops in °C.
-  - Predict, then swap the cups and test.
+  - Call the warmer cup.
+  - How many °C did each lose?
+  - Guess the drop after a swap. Try page 2.
 how: 🛠️ Set up cups
 why: 💡 How water stores heat
 test: 🧪 Measure the cooling
@@ -38,5 +38,5 @@ construction:
     ]
   - [
       "Start the timer",
-      "Dry the cups and set them on the tray. Start the timer. Measure at the sample’s centre and cover it at once. Wipe the probe each time.",
+      "Dry the cups. Set them on the tray and start the timer. Measure at the centre, cover and wipe the probe. For the challenge, use the bath to restore the starting temperature. Swap places on the tray. Measure the 10 min drop again.",
     ]

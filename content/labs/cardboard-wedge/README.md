@@ -23,6 +23,7 @@ Ideal folds and rigid surfaces determine the model gaps. Actual card stiffness, 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Wedge under a book* and revise the trial instructions.
 - **v1.2** — Add checked-science source and shorten the step text and card cut instructions.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Wedge under a book* with Czech and English instructions, printable illustrations and a 3D assembly model.

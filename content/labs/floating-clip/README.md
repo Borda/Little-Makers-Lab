@@ -22,6 +22,7 @@ The fitted model measured 8 cm bowl diameters, 1.6 cm of water, 0.65 cm of headr
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper clip on water* and revise the construction steps.
 - **v1.1** — Replace inaccessible sources for *Paper clip on water* and update the supporting notes.
 - **v1.1** — Replace the placement record with a draw-and-compare step and add checked-science sources.
 - **v1.0** — Introduce *Paper clip on water* with Czech and English instructions, printable illustrations and a 3D assembly model.

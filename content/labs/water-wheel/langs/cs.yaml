@@ -20,12 +20,12 @@ variants: [Vlevo, Nad osu, Vpravo]
 reason: Proud tlačí lopatku dolů. Na opačné straně osy tím tlačí kolo do opačného směru.
 help: S vodou pomozte. Pracujte na suchém stole. Začistěte řezy, zatupte osu. Při úniku vody či pohybu dózy zastavte.
 challenges:
-  - Dokresli domku dveře a okna.
-  - Kamarád tipne směr. Ukaž první pohyb značky a vysvětli ho.
-  - Lij na obou stranách pomaleji. Změní se směr?
+  - Ohlas směr značky.
+  - Ukaž oba směry pohybu.
+  - Vrať značku. Tipni šipku při pomalejším lití.
 how: 🛠️ Sestav kolo
 why: 💡 Pochop směr otáčení
-test: 🧪 Změň místo proudu
+test: 🧪 Roztoč mlýn
 improve: 🚀 Vylepši mlýnek
 gap: Šířka lopatky
 construction:
@@ -43,5 +43,5 @@ construction:
     ]
   - [
       "Upevni mlýnek a přidej střechu",
-      "Vsuň misku mezi dózy a přilep je páskou k prkénku. 🧑 Dospělý vystřihne plast 7,2 × 6 cm. Přehni ho napůl podél 6cm strany. Na jednu dózu nalep oba okraje střechy. Hřeben veď nad osou. Roztoč kolo nasucho. Při drhnutí posuň díl, který vadí.",
+      "Vsuň misku mezi dózy a přilep je páskou k prkénku. 🧑 Dospělý vystřihne plast 7,2 × 6 cm. Přehni ho napůl podél 6cm strany. Na jednu dózu nalep oba okraje střechy. Hřeben veď nad osou. Roztoč kolo nasucho. Při drhnutí posuň díl, který vadí. Před dalším litím ověř, že lopatky drží a osa se točí volně.",
     ]

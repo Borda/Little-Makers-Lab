@@ -30,6 +30,8 @@ All three trials share the same six positions. Only their colours change. The [B
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Sweet colour wheel* and revise the trial instructions.
+
 - Drop shop and craft supervision links and keep the practical notes.
 
 - **v1.1** — Cite a 38 g pack of Lentilky and distinguish the budget estimate from the retail price.

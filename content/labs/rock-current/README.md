@@ -22,6 +22,7 @@ The 32 × 20 cm molded plastic tray leaves at least 6.76 cm open on each side of
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Current behind a rock* and revise the trial heading.
 - **v1.3** — Place the B marker beside the same leaf in the overview and detailed setup.
 - **v1.2** — Reword the prediction and steps, add a reset step and checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.

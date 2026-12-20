@@ -11,16 +11,16 @@ tools:
 steps:
   - Draw a 5 × 5 grid. Label A–E from the left, 1–5 from the top. Dot the top left corner. Centre the counter.
   - Draw the compass rose on the scrap. Label its arrows N, E, S, W clockwise from the top. Keep the rose still.
-  - Point the grid’s top north. Guess your landing. Move 2 squares east, 1 north and 1 west.
+  - "Put the top edge of the grid north. Choose what the figure is looking for and guess the target. Call the route: 2 squares east, 1 north and 1 west."
   - ✅ Note the landing. Turn only the grid a quarter turn clockwise. Guess, start at the centre and note the landing. Do it again.
 rows: [Grid turn, My guess, Landing]
 variants: [No turn, Quarter turn, Half turn]
 reason: The arrows stay fixed, so turning the grid shifts the square labels. On a walk you can turn your map to line it up with north.
 help: Use a level table. Help label the arrows. Keep the compass rose still.
 challenges:
-  - Point to the arrow opposite north.
-  - How did the landing square change?
-  - Follow the route after three quarter turns.
+  - Call out what the figure found.
+  - Which coordinates came up?
+  - Guess and test at three quarter turns. Keep the compass fixed.
 how: 🛠️ Prepare the map
 why: 💡 Understand direction
 test: 🧪 Compare landing squares

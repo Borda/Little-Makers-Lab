@@ -30,6 +30,8 @@ These positions illustrate how to measure. The scene uses a single directional l
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Pencil sundial* and revise the trial instructions.
+
 - **v1.1** — Link to the MIT paper on sundial shadow direction.
 
 - **v1.1** — Replace the NASA reference with UCAR, clarify the shift measurement, and rewrite the Earth rotation reason.

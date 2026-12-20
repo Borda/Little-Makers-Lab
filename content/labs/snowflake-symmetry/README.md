@@ -22,6 +22,7 @@ Estimated additional cost is CZK 0 with thin paper scraps and borrowed scissors,
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Snowflake geometry* and revise the trial instructions.
 - **v2.1** — Show the three wedge folds, shared cut and mirror position in a linked picture guide.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v2.0** — Replace the fold-count test with 90°, 60° and 30° wedges, and add checked-science sources.

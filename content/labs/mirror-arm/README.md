@@ -17,6 +17,7 @@ The digital model uses the same 16 cm first link, 7 cm second link, 2.5 cm crank
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Mirror arm* and revise the construction steps.
 - **v1.0** — Introduce *Mirror arm* with distinct syringe mounts and matched hydraulic circuits.
 
 [^pressure]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "Hydraulic brakes use Pascal’s principle." Fetched 2026-12-20.

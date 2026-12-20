@@ -27,6 +27,7 @@ Signals from areas including the muscles and skin provide information about the 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Mirror Hands* and revise the trial instructions.
 - **v1.1** — Replace the proprioception references with checked sources and add science notes.
 - **v1.0** — Introduce *Mirror Hands* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

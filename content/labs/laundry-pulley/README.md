@@ -30,6 +30,7 @@ Reuse a sock, peg, plastic cup, ruler and pencil. Budget an estimated CZK 0–10
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Laundry pulley* and revise the trial instructions.
 - **v1.1** — Fit the string snugly round the cup, align its ends and reset the sock before reversing the pull.
 - **v1.0** — Introduce *Laundry pulley* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

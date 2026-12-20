@@ -11,7 +11,7 @@ tools:
   - item: ✂️ Scissors, 📏 ruler, 📐 protractor
   - item: ✂️ Hole punch, 🖍️ marker
 steps:
-  - Reset to A0 and B0 on the tray. Load the bucket. Slide strip I into the reader.
+  - "Name the yard. Reset A0 B0 on the tray. Load the ball and strip I."
   - Read each row. Set A, then B. A hole means 1. A blank means 0.
   - Reset the excavator, ball and strip. Replay the same strip.
   - ✅ Run strip II with hole B2 twice too. Record positions and hits for both strips.
@@ -20,9 +20,9 @@ variants: [I, II, Difference]
 reason: The holes tell you how to move the excavator. Read them in order to repeat its moves. Punched cards also drove looms.
 help: Help with water. Make holes, fill and fit tubes. Stop on jams or leaks. Keep fingers away from joints.
 challenges:
-  - Show a friend one hole's move.
-  - Compare bucket positions after row two on each strip.
-  - Guess how a strip runs backwards.
+  - "Call a hit."
+  - "Which row first differs?"
+  - "Predict hits with a hole at B2. Same bowl and start."
 how: 🛠️ Build the excavator and reader
 why: 💡 Understand replay
 test: 🧪 Read two strips

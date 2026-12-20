@@ -26,6 +26,7 @@ The [Blender model](scripts/cloud_tracing.py) uses [centimetres](dimensions.yaml
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cloud tracker* and revise the trial instructions.
 - **v1.1** — Add checked-science sources, clarify the cloud explanation and place the sheet at eye level.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Cloud tracker* with Czech and English instructions, printable illustrations and a 3D assembly model.

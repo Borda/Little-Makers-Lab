@@ -13,6 +13,7 @@ The model checks a 78 cm wide opening, a 30 cm step clear of the 14 cm deep wall
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Floating arms* and revise the trial instructions.
 - **v1.0** — Introduce *Floating arms* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Experimental investigations of control principles of involuntary movement: a comprehensive review of the Kohnstamm phenomenon, Experimental Brain Research, Aftercontraction. <https://link.springer.com/article/10.1007/s00221-017-4950-3>. "causes a movement of the limb in the direction of the induction force." Fetched 2026-12-20.

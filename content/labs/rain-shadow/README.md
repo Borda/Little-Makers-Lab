@@ -20,6 +20,7 @@ Moist air pushed over a mountain can cool enough for clouds and precipitation to
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Rain behind a mountain* and revise the trial instructions.
 - **v1.1** — Add checked-science sources, rewrite the flat-route step and explain why the leeward side stays dry.
 - **v1.0** — Introduce *Rain behind a mountain* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

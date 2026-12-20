@@ -28,6 +28,7 @@ Estimated extra cost is CZK 0 with a reused sheet, a card offcut and household t
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Missing bead puzzle* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources, an adult cutting step and a clearer odd-count reason.
 - **v1.0** — Introduce *Missing bead puzzle* with Czech and English instructions, printable illustrations and a 3D assembly model.

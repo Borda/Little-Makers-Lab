@@ -21,6 +21,7 @@ The [model](scripts/punched_card.py) traced clear and blocked paths through the 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Punched card* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources and make the adult cutting of holes explicit.
 - **v1.0** — Introduce *Punched card* with Czech and English instructions, printable illustrations and a 3D assembly model.

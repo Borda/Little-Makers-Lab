@@ -19,6 +19,7 @@ The modeled 9 cm straw seats on the flat cabin roof. The 8 × 6 cm sail clears t
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Sail car* and revise the trial instructions.
 - **v1.1** — Clarify the sail reason as less air hitting the narrow edge, and add checked-science sources.
 - **v1.0** — Introduce *Sail car* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

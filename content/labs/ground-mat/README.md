@@ -19,6 +19,7 @@ Blender measured three identical 8 cm bases under lids and checked that both cub
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A mat under ice* and revise the trial instructions.
 - **v1.1** — Match ice quantities and waiting times and restore the bowls and tray before a repeat.
 - **v1.0** — Replace inaccessible sources for *A mat under ice* and update the supporting notes.
 - **v1.0** — Introduce *A mat under ice* with Czech and English instructions, printable illustrations and a 3D assembly model.

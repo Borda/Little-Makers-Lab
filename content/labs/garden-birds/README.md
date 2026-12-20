@@ -20,6 +20,7 @@ The [model](scripts/garden_birds.py) checks the 28 × 14 cm desk-scale window, i
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Garden bird count* and revise the trial instructions.
 - **v1.1** — Explain how the timed bird count adapts Project FeederWatch’s counting rules.
 - **v1.1** — Add checked-science sources and have an adult call each minute with the stopwatch.
 - **v1.0** — Introduce *Garden bird count* with Czech and English instructions, printable illustrations and a 3D assembly model.

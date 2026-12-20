@@ -21,6 +21,7 @@ Follow the first coloured trail from a melting cube. Compare cold tap, room-temp
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Coloured water flow* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Currents in coloured water* and update the supporting notes.
 - **v1.2** — Reword the cube and water steps and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.

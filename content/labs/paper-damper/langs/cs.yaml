@@ -11,7 +11,7 @@ tools:
   - item: 📏 Pravítko
 steps:
   - 🧑 Slož 3 harmoniky po 2 cm. Každá má 3 vrcholky a 2 ploché patky.
-  - Pokaždé přilep patky nové harmoniky 6 cm od sebe. Usaď karton. Změř jeho výšku od stolu.
+  - Pokaždé přilep patky nové harmoniky 6 cm od sebe. Usaď karton. Změř jeho výšku od stolu. Vyber záhyb, který budeš sledovat při nárazu.
   - Tipni konečné výšky. Kostku polož na karton nebo ji pusť z 3 či 6 cm od kartonu ke spodku kostky.
   - ✅ Až se kostka zastaví, zapiš výšku kartonu od stolu v mm. Sundej kostku, karton i pásku. Při pádu mimo zastav.
 rows: [Pád (cm), Tip (mm), Konečná výška (mm)]
@@ -19,9 +19,9 @@ variants: ["0", "3", "6"]
 reason: Při nárazu může kostka zmáčknout záhyby, než se zastaví. Podobně se může zmáčknout papírová výplň v balíku.
 help: Nastříhejte díly. Zkoušejte uprostřed stolu a držte prsty mimo dráhu kostky.
 challenges:
-  - Ukaž, které záhyby se zploštily.
-  - Porovnej výšku kartonu po pokusech z 0 a 6 cm.
-  - Zkus silnější papír ze stejné výšky. Změní se konečná výška?
+  - Po zastavení kostky ukaž, jestli je tvůj záhyb ještě špičatý.
+  - O kolik mm je karton níž po pádu z 6 cm než při položení?
+  - Tipni výšku kartonu s novou silnější harmonikou. Pusť kostku stejně.
 how: 🛠️ Slož harmoniku
 why: 💡 Prohlédni si záhyby
 test: 🧪 Změř konečnou výšku

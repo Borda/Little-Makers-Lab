@@ -50,6 +50,7 @@ The checks establish static fit. Stiffness, how far a strip droops, light transm
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Material detective* and revise the trial instructions.
 - **v1.1** — Direct the child to observe the ceiling or paper instead of the torch.
 - **v1.0** — Replace inaccessible sources for *Material detective* and update the supporting notes.
 - **v1.0** — Introduce *Material detective* with Czech and English instructions, printable illustrations and a 3D assembly model.

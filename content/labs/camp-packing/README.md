@@ -16,6 +16,7 @@ Use scrap card at a table. An adult cuts the pieces. Allow under CZK 10 in reuse
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Packing a lunch box* and revise the trial instructions.
 - **v1.1** — Add a checked-science source for the rectangle area formula.
 - **v1.0** — Introduce *Packing a lunch box* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

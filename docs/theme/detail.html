@@ -26,6 +26,7 @@
       <a class="button" href="{{ base_url }}/{{ card.pdf }}{% if not card.standalone %}#page={{ card.page }}{% endif %}"
         >{{ ui.open }} · PDF ↗</a
       >
+      <p><a href="{{ downloads }}/play.pdf#page={{ card.play_page }}">{{ text.play_print | e }} · PDF ↗</a></p>
       {% endif %}
     </div>
     {% if card %}<img src="{{ base_url }}/{{ card.image }}" alt="" />{% endif %}

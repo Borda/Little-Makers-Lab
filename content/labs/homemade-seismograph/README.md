@@ -20,6 +20,7 @@ Run `make model homemade-seismograph` to check the marker reaches the paper and 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Home seismograph* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Homemade seismograph* and update the supporting notes.
 - **v1.2** — Rename to Home seismograph, add checked-science sources, and add a sideways slide step.
 - **v1.1** — Shorten the English text to fit the printable layout.

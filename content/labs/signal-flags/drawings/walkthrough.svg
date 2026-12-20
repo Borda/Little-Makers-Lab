@@ -1,30 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
-<g stroke-linecap="round" stroke-linejoin="round">
-<g transform="translate(5 5) rotate(0)"><g transform="translate(22 7) rotate(0)"><rect x="0" y="0" width="58" height="102" rx="5" fill="#FAC151" stroke="#153449" stroke-width="4"/>
-<text x="29" y="66" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="44" font-weight="bold">1</text></g>
-<g transform="translate(137 69) rotate(-90)"><path d="M0 12L0 -48" fill="none" stroke="#F1D9B6" stroke-width="6"/>
-<rect x="0" y="-45" width="29" height="26" rx="5" fill="#FAC151" stroke="1" stroke-width="4"/>
-<path d="M6 -32L23 -32" fill="none" stroke="#BC3B25" stroke-width="5"/>
-</g>
-<path d="M168 72L238.0 72.0" fill="none" stroke="#1C62A4" stroke-width="5"/>
-<path d="M250 72L238.0 78.0L238.0 66.0Z" fill="#1C62A4" stroke="none" stroke-width="4"/>
-<path d="M293 94l28-47 28 47Z" fill="#FFFFFF" stroke="#153449" stroke-width="4"/>
-</g>
-<path d="M18 140L382 140" fill="none" stroke="#94A9B2" stroke-width="3"/>
-<g transform="translate(5 145) rotate(0)"><g transform="translate(22 4) rotate(0)"><rect x="0" y="0" width="58" height="102" rx="5" fill="#E3F0FF" stroke="#153449" stroke-width="4"/>
-<text x="29" y="66" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="44" font-weight="bold">2</text></g>
-<g transform="translate(126 65) rotate(-90)"><path d="M0 12L0 -48" fill="none" stroke="#F1D9B6" stroke-width="6"/>
-<rect x="0" y="-45" width="29" height="26" rx="5" fill="#FAC151" stroke="1" stroke-width="4"/>
-<path d="M6 -32L23 -32" fill="none" stroke="#BC3B25" stroke-width="5"/>
-</g>
-<g transform="translate(180 79) rotate(0)"><path d="M0 12L0 -48" fill="none" stroke="#F1D9B6" stroke-width="6"/>
-<rect x="0" y="-45" width="29" height="26" rx="5" fill="#1C62A4" stroke="1" stroke-width="4"/>
-<ellipse cx="14" cy="-31" rx="6" ry="6" fill="#FFFFFF" stroke="none" stroke-width="4"/>
-</g>
-<path d="M217 70L255.0 70.0" fill="none" stroke="#1C62A4" stroke-width="5"/>
-<path d="M267 70L255.0 76.0L255.0 64.0Z" fill="#1C62A4" stroke="none" stroke-width="4"/>
-<path d="M293 93l28-47 28 47Z" fill="#FFFFFF" stroke="#153449" stroke-width="4"/>
-</g>
-
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="280" viewBox="0 0 400 280">
+  <defs>
+    <g id="scissors" stroke="#153449" stroke-width="3.5">
+      <path d="M17 17L58 46Q56 52 47 48L19 34ZM17 47L58 18Q56 12 47 16L19 30Z" fill="#D2E6F3"/>
+      <circle cx="15" cy="17" r="9" fill="#FF755F"/>
+      <circle cx="15" cy="47" r="9" fill="#FF755F"/>
+      <circle cx="15" cy="17" r="4" fill="#FFFEF8"/>
+      <circle cx="15" cy="47" r="4" fill="#FFFEF8"/>
+    </g>
+    <g id="adult" stroke="#153449" stroke-width="3.5">
+      <path d="M7 58Q8 37 32 37Q56 37 57 58Z" fill="#FF7C15"/>
+      <circle cx="32" cy="23" r="18" fill="#FFCE91"/>
+      <path d="M14 23Q12 4 32 4Q51 4 50 22Q39 20 33 12Q26 20 14 23Z" fill="#A34E28"/>
+      <path d="M24 24V26M40 24V26M28 32Q32 36 36 32" fill="none"/>
+    </g>
+    <g id="pole" stroke-linecap="round">
+      <path d="M0 0V-49" stroke-width="8"/>
+      <path d="M0 0V-48" stroke="#D3A779" stroke-width="4"/>
+    </g>
+    <g id="pencil" stroke="#153449" stroke-width="2.5">
+      <use xlink:href="#pole"/>
+      <path d="M-4-48L0-56L4-48Z" fill="#F4C9A6"/>
+    </g>
+    <g id="orange">
+      <use xlink:href="#pole" stroke="#153449"/>
+      <rect x="0" y="-49" width="27" height="27" fill="#FAC151" stroke="#75421F" stroke-width="2.5"/>
+      <path d="M6-35H23" stroke="#A94526" stroke-width="5"/>
+      <rect x="-4" y="-43" width="9" height="15" rx="1" fill="#FFF1A4" stroke="#99711F" stroke-width="1.5"/>
+    </g>
+    <g id="blue">
+      <use xlink:href="#pole" stroke="#153449"/>
+      <rect x="0" y="-49" width="27" height="27" fill="#2A739F" stroke="#164356" stroke-width="2.5"/>
+      <circle cx="16" cy="-35" r="5" fill="#FFF2CD"/>
+      <rect x="-4" y="-43" width="9" height="15" rx="1" fill="#FFF1A4" stroke="#99711F" stroke-width="1.5"/>
+    </g>
+    <g id="person" stroke="#153449" stroke-width="3">
+      <circle cy="-3" r="12" fill="#F4C9A6"/>
+      <path d="M-11-6Q-10-19 0-17Q10-18 12-6Q3-10-2-12Q-4-8-11-6Z" fill="#75421F" stroke-width="2"/>
+    </g>
+    <path id="triangle" d="M0-14L15 12H-15Z" fill="none" stroke="#153449" stroke-width="3.5"/>
+    <path id="arrow" d="M0 0H18M12-6L18 0L12 6" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 13V125M200 153V267M12 140H388" fill="none" stroke="#BFCED7" stroke-width="3"/>
+    <g fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">
+      <text x="12" y="31">1</text>
+      <text x="212" y="31">2</text>
+      <text x="12" y="170">3</text>
+      <text x="212" y="170">4</text>
+    </g>
+    <g>
+      <use xlink:href="#adult" transform="translate(36 9) scale(.55)"/>
+      <use xlink:href="#scissors" transform="translate(17 38) rotate(16) scale(.54)"/>
+      <rect x="21" y="76" width="31" height="31" fill="#FAC151" stroke="#75421F" stroke-width="2.5"/>
+      <path d="M26 92H46" stroke="#A94526" stroke-width="5"/>
+      <rect x="40" y="53" width="28" height="28" fill="#2A739F" stroke="#164356" stroke-width="2.5"/>
+      <circle cx="55" cy="66" r="5" fill="#FFF2CD"/>
+      <use xlink:href="#arrow" x="73" y="82"/>
+      <use xlink:href="#orange" transform="translate(112 115) scale(1.05)"/>
+      <use xlink:href="#blue" transform="translate(155 115) scale(1.05)"/>
+      <path d="M107 53L121 51L122 62L108 65Z" fill="#FFF1A4" stroke="#99711F" stroke-width="2.5"/>
+      <path d="M114 63V73M110 69L114 73L118 69" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+    </g>
+    <g>
+      <rect x="222" y="41" width="168" height="67" rx="10" fill="#FFFEF8" stroke="#8A5E3F" stroke-width="3"/>
+      <path d="M241 134Q241 117 260 117Q279 117 279 134Z" fill="#FAC151" stroke="#153449" stroke-width="3"/>
+      <path d="M332 134Q332 117 351 117Q370 117 370 134Z" fill="#BEE3D8" stroke="#153449" stroke-width="3"/>
+      <use xlink:href="#person" x="260" y="116"/>
+      <use xlink:href="#person" x="351" y="116"/>
+      <path d="M247 116L236 92M273 116L277 89M338 116L333 95" stroke="#153449" stroke-width="6" fill="none"/>
+      <path d="M247 116L236 92M273 116L277 89M338 116L333 95" stroke="#F4C9A6" stroke-width="3" fill="none"/>
+      <use xlink:href="#orange" transform="translate(236 92) scale(.83)"/>
+      <use xlink:href="#blue" transform="translate(277 89) rotate(90) scale(.72)"/>
+      <rect x="336" y="48" width="37" height="42" rx="2" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
+      <circle cx="347" cy="62" r="5" fill="none" stroke="#153449" stroke-width="2"/>
+      <use xlink:href="#triangle" transform="translate(363 64) scale(.36)"/>
+      <path d="M341 75H366M341 81H366" stroke="#BFCED7" stroke-width="2"/>
+    </g>
+    <g>
+      <use xlink:href="#orange" transform="translate(104 190) rotate(-90) scale(.85)"/>
+      <use xlink:href="#arrow" x="115" y="178"/>
+      <use xlink:href="#triangle" x="161" y="178"/>
+      <path d="M41 204H183" stroke="#BFCED7" stroke-width="2"/>
+      <use xlink:href="#orange" transform="translate(68 257) rotate(-90) scale(.85)"/>
+      <use xlink:href="#blue" transform="translate(85 261) scale(.85)"/>
+      <use xlink:href="#arrow" x="115" y="239"/>
+      <use xlink:href="#triangle" x="161" y="239"/>
+    </g>
+    <g>
+      <rect x="232" y="181" width="65" height="77" rx="4" fill="#E3F0FF" stroke="#153449" stroke-width="3"/>
+      <circle cx="247" cy="199" r="6" fill="none" stroke="#153449" stroke-width="2.5"/>
+      <use xlink:href="#triangle" transform="translate(265 199) scale(.43)"/>
+      <rect x="278" y="193" width="12" height="12" fill="none" stroke="#153449" stroke-width="2.5"/>
+      <use xlink:href="#orange" transform="translate(254 248) scale(.59)"/>
+      <use xlink:href="#blue" transform="translate(274 248) scale(.59)"/>
+      <rect x="310" y="186" width="66" height="73" rx="4" fill="#FFFEF8" stroke="#153449" stroke-width="3"/>
+      <use xlink:href="#triangle" transform="translate(331 209) scale(.7)"/>
+      <path d="M350 207L356 213L366 201" fill="none" stroke="#066E69" stroke-width="3.5"/>
+      <use xlink:href="#pencil" transform="translate(332 245) rotate(55) scale(.93)"/>
+    </g>
+  </g>
 </svg>

@@ -32,6 +32,7 @@ Reusing a scrap and borrowing the crayons, pencil and ruler gives an estimated e
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Which well is closest?* and revise the trial instructions.
 - **v1.1** — Add checked-science sources on shortest distance and ties, and clarify the measuring step.
 - **v1.0** — Introduce *Which well is closest?* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

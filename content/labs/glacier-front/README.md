@@ -22,6 +22,7 @@ Run `make model glacier-front` to check the dough's travel, the side clearance a
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Glacier front* and revise the trial instructions.
 - **v1.1** — Add checked-science sources on end moraines and choking, and explain the snowplough comparison.
 - **v1.0** — Introduce *Glacier front* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

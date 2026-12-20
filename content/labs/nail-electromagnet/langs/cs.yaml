@@ -18,7 +18,7 @@ tools:
     alternative: nůžky
 steps:
   - 🟨 Přilep drát 30 cm od konce pod hlavičku. Navin 10 těsných závitů k hrotu.
-  - 🧑 Dospělý spojí kratší konec s držákem. Zapiš tipy.
+  - "Vyber prázdnou misku pro náklad. 🧑 Dospělý spojí kratší konec s držákem. Zapiš tipy."
   - 🧑 Dospělý spojí obvod na 5 s. Hrotem naber sponky nad miskou. 🧑 Odpojí. Spočítej je.
   - ⏳ Po každém odpojení čekej 1 min. Teplou baterii nepřipojuj. Dovin 10, zopakuj. Pak 10 odviň.
 rows: [Závity, Můj tip, Sponky]
@@ -26,9 +26,9 @@ variants: [10 závitů, 20 závitů, 10 znovu]
 reason: Proud v závitech dělá z hřebíku magnet. Každý závit přidá pole, takže 20 závitů táhne víc. Vyšel ti tip? Stejně zvedá šrot jeřáb.
 help: Jen 1 alkalická AA, nikdy lithiová ani zásuvka. Spojte nejvýš na 5 s, hřeje-li, hned odpojte. Hrot od obličeje, sponky od malých dětí, mobil a karty dál.
 challenges:
-  - Ukaž, kde na hřebíku visí nejvíc sponek.
-  - Porovnej 10 a 20 závitů. O kolik sponek víc?
-  - Odlep pásku a vysuň hřebík z cívky. Zvedne cívka sama sponku? Tipni, 🧑 dospělý spojí.
+  - "Ohlas počet sponek v nákladu."
+  - "Kolik sponek navíc uneslo 20 závitů?"
+  - "Tipni rozdíl dvou jízd s 10 závity. Po pokusu ho porovnej s rozdílem pro 10 a 20."
 how: 🛠️ Postav elektromagnet
 why: 💡 Pochop magnet z proudu
 test: 🧪 Vyzkoušej dva počty závitů

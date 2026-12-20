@@ -11,15 +11,15 @@ steps:
   - 🧑 Vystřihni 4 karty po 5 × 8 cm. Nakresli tři světla na každou a vybarvi je podle obrázku.
   - Seřaď karty 1–4. Na zbytek papíru nakresli tlačítko a vystřihni šipku. Šipku dej pod 1.
   - Stiskni a pusť tlačítko. Pak posuň šipku o kartu. Po 4 se vrať na 1.
-  - ✅ Vždy začni na 1. Tipni konečnou kartu, zkus stisky z tabulky a čísla zapiš. Pak zkus celý oběh.
+  - "✅ Začni na 1. Vyber signál „stůj“. Tipni konec, zkus stisky z tabulky a čísla zapiš. Zkus celý oběh."
 rows: [Tlačítko, Můj tip, Karta]
 variants: [Krátce, Podrž 3 s, Dvakrát krátce]
 reason: Šipka si pamatuje, které světlo svítí, proto semafor ví, kde pokračovat. Posune se až po puštění tlačítka, a tak dlouhý stisk počítá jako jeden.
 help: Podle potřeby pomozte s nůžkami. Použijte model jen doma u stolu.
 challenges:
-  - Ukaž kartu, na níž svítí dvě světla.
-  - Předveď celý cyklus. Kolika stisky se vrátíš na červenou ze zelené?
-  - Posuň šipku už při stisku. Co uvidíš během držení?
+  - "U svého signálu ohlas „stůj“."
+  - "Kolik stisků od zelené k červené?"
+  - "Tipni kartu po dlouhém stisku a po dvou krátkých. Začni na 1."
 how: 🛠️ Postav semafor
 test: 🧪 Zkus tlačítko
 why: 💡 Pochop pořadí světel

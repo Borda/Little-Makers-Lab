@@ -24,6 +24,7 @@ Use a normal visible-light household torch. The adult braces the torch and check
 
 ## 📝 Changelog
 
+- **v2.0** — Add a shadow game and compare widths at marked distances.
 - Source the relationship between torch distance and shadow width.
 - **v1.2** — Replace inaccessible sources for *Changing the size of a shadow* and update the supporting notes.
 - **v1.2** — Add a walkthrough drawing and rewrite the measuring step and reason text.

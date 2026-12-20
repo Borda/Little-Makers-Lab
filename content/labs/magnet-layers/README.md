@@ -31,6 +31,7 @@ The opening shows the one-strip setup approaching the clip with a 1.3 cm gap for
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Magnet and clip* and revise the trial instructions.
 - **v1.1** — Keep the same magnet face down and check each lift from the side after two seconds.
 - **v1.0** — Introduce *Magnet and clip* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

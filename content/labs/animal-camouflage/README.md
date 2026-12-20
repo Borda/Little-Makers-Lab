@@ -23,6 +23,8 @@ The [model](scripts/animal_camouflage.py) uses 8.4 × 4.8 cm illustrative leaves
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Camouflage in nature* and revise the trial instructions.
+
 - Drop cutting and craft supervision links and keep the practical notes.
 
 - **v1.1** — Cite the Bristol full text for background matching.

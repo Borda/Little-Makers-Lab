@@ -30,6 +30,7 @@ The model projects the measured circular rims and adds an upper bound on spread 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Constellations in a box* and revise the trial instructions.
 - **v1.1** — Clarify the projection setup and measure star spacing from the front of the box at three distances.
 - **v1.0** — Replace inaccessible sources for *Constellations in a box* and update the supporting notes.
 - **v1.0** — Introduce *Constellations in a box* with Czech and English instructions, printable illustrations and a 3D assembly model.

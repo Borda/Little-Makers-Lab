@@ -21,12 +21,12 @@ variants: [Vzduch, Vzduch znovu, Voda]
 reason: Píst stlačí vzduch do menšího místa. Stlačený vzduch tlačí zpátky, a tak píst odskočí. Voda se skoro nestlačí. Vyšel ti tip? Tak pruží i míč.
 help: Jen bez jehly. Nemiřte na obličej ani na lidi. Vodu nasajte vy, tlačte lehce, mokro utřete. Gumička mimo batolata.
 challenges:
-  - Ukaž, kam se píst vrátí, když ho pustíš.
-  - Porovnej odskok vzduchu a vody. O kolik cm se liší?
-  - 🧑 Půl vody, půl vzduchu. Kam odskočí teď? Ověř tip.
+  - Ohlas „zpátky“, jakmile odskočí.
+  - O kolik cm se liší odskoky?
+  - Tipni údaj pro směs.
 how: 🛠️ Připrav stříkačku
 why: 💡 Pochop pružení vzduchu
-test: 🧪 Porovnej vzduch a vodu
+test: 🧪 Tipni cíl gumičky
 improve: 🚀 Vylepši pokus
 gap: Zatlač píst o
 construction:
@@ -44,5 +44,5 @@ construction:
     ]
   - [
       "Nasaj vodu",
-      "🧑 Dospělý ponoří špičku do misky a nasaje vodu kousek za čárku 20. Otočí špičku nahoru a ťukne. Vytlačí bublinu do misky, až je těsnění na 20. Je ve válci jen voda?",
+      "🧑 Dospělý ponoří špičku do misky a nasaje vodu kousek za čárku 20. Otočí špičku nahoru a ťukne. Vytlačí bublinu do misky, až je těsnění na 20. Je ve válci jen voda? Tipni odskok při 10 ml vody a 10 ml vzduchu. 🧑 Dospělý naplní. Tlač stejně lehce od 20 ke stejné pásce.",
     ]

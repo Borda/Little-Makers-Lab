@@ -21,6 +21,7 @@ The [model](scripts/colours_in_syrup.py) checks a 5 mm nominal radial gap. The m
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Colours in syrup* and revise the trial heading.
 - **v1.0** — Introduce *Colours in syrup* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Viscosity and Laminar Flow, OpenStax. <https://openstax.org/books/college-physics/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law>. "Each successive layer from the top down exerts a force on the one below it, trying to drag it along". Fetched 2026-12-20.

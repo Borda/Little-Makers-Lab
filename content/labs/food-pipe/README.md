@@ -21,6 +21,7 @@ This dry model asks whether a linked series of gentle squeezes can move a soft b
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Food in the oesophagus* and revise the trial instructions.
 - **v1.2** — Add checked-science sources on peristalsis and clarify the six-second count and pinch steps.
 - **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Food through the Oesophagus* with Czech and English instructions, printable illustrations and a 3D assembly model.

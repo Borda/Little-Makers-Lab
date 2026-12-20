@@ -42,6 +42,7 @@ This is a geometry check. Clay softness, how far a blunt end grips, how much the
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Folding nets into cubes* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toothpick cube and pyramid*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - Restore the canonical NRICH reference.

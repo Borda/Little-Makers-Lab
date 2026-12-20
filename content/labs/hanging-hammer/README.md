@@ -13,6 +13,7 @@ The model uses a 30 cm ruler and a 28 cm handle inclined at 30°. The loop passe
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Hanging hammer* and revise the trial instructions.
 - **v1.0** — Introduce *Hanging hammer* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Center of Mass with Sledge Hammer, Texas A&M University Physics Lab Center. <https://plc.tamu.edu/demo/center-of-mass-with-sledge-hammer-new/>. “As the hammer head is pulled down by gravity, it causes a torque pushing the handle up into the end of the rule”. Fetched 2026-12-20.

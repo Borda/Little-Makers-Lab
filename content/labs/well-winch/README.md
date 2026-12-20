@@ -51,6 +51,7 @@ This is a geometry check. The roll and can sizes are design assumptions, and whe
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Well winch* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Winch drum*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Well winch* and update the supporting notes.

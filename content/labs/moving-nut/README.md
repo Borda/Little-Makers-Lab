@@ -20,6 +20,7 @@ A marked nut advances along the same stationary bolt. Predict and read the trave
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Travelling nut* and revise the trial heading.
 - **v1.1** — Replace inaccessible sources for *Travelling nut* and update the supporting notes.
 - **v1.1** — Add a bottle-cap note, an adult-measured travel step and checked-science sources.
 - **v1.0** — Introduce *Travelling nut* with Czech and English instructions, printable illustrations and a 3D assembly model.

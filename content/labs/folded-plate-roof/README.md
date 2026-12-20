@@ -12,6 +12,7 @@ Use reused card and books on a flat indoor table. Estimated material cost CZK 50
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Folded-plate roof* and revise the trial instructions.
 - **v1.0** — Introduce *Folded-plate roof* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: *Selected Methods of Analysis of Folded Plate Structures*, Utah State University, abstract. <https://digitalcommons.usu.edu/gradreports/1772/>. "formed by monolithically joining rectangular plates along their edges and stiffening them by transverse diaphragms". Fetched 2026-12-20.

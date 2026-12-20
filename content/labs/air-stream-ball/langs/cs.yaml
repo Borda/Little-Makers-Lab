@@ -17,12 +17,12 @@ variants: [Vzhůru, Nakloněný, Znovu vzhůru]
 reason: Proud z fénu tlačí míček vzhůru. Když tahle síla vyrovná jeho tíhu, míček se drží ve vzduchu jako míč nad fukarem v muzeu.
 help: Fén držte a obsluhujte vy. Mimo vodu, s volnými otvory a nepoškozeným kabelem. Při pádu míčku vypněte. Nakonec odpojte.
 challenges:
-  - Ukaž, kam míček uhnul.
-  - Opakuj 3×. Kolikrát vydrží naklonění?
-  - Zkus odhadnout, zda vydrží o něco větší náklon. Ověř to.
+  - Po třech vteřinách ohlas „letí“.
+  - Ze tří náklonů sečti úspěšné lety.
+  - Tipni tři svislé pokusy.
 how: 🛠️ Připrav místo
 why: 💡 Pochop sílu proudu
-test: 🧪 Změň sklon proudu
+test: 🧪 Vyber náklon, kterému fandíš
 improve: 🚀 Vylepši pokus
 gap: Míček při vypuštění nad ústím
 construction:
@@ -40,5 +40,5 @@ construction:
     ]
   - [
       Vyzkoušej náklon,
-      "🧑 Dospělý drží výstup nad krabicí. Pomalu ho nakloní podle šikmé čáry. Nemění rychlost fénu. Při pádu míčku vypne. Při opakování začněte znovu od svislé polohy.",
+      "🧑 Dospělý drží výstup nad krabicí. Pomalu ho nakloní podle šikmé čáry. Nemění rychlost fénu. Při pádu míčku vypne. Při opakování začněte znovu od svislé polohy. Tipni počet úspěchů svisle. Dospělý vždy vrátí start a drží stejný studený proud. Srovnej tři pokusy po 3 s.",
     ]

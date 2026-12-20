@@ -14,17 +14,17 @@ tools:
   - item: ✂️ Nůžky a 📏 pravítko
 steps:
   - 🧑 Dospělý odstřihne hrot 🪵 špejle. Postav most a věž podle návodu.
-  - ✏️ Tužku zapíchni do 🟤 modelíny ve 🧢 víčku. Loďka stojí u mostu.
-  - Věšej 📎 sponky na háček, až se most zvedne a loďka projede. Zapiš počet.
-  - 🟤 Na křížek přitiskni kuličku z modelíny 2 cm, pak dvě. Pokaždé sundej sponky, spusť most a počítej znovu.
+  - ✏️ Tužku zapíchni do 🟤 modelíny ve 🧢 víčku. Pojmenuj loď.
+  - Na háček věš 📎 sponky, až loď středem řeky projede. Zapiš počet.
+  - Vrať loď, sundej sponky, spusť most. Na křížek dej 🟤 kuličku 2 cm. Počítej znovu. Pak totéž se dvěma vedle sebe.
 rows: [Ocas, Můj tip, Sponky]
 variants: [0 kuliček, 1 kulička, 2 kuličky]
 reason: Delší část mostu ho svou váhou točí kolem špejle dolů. Kulička na ocasu ho točí zpět, a tak sponkám pomáhá zvedat. Vyšel ti tip? Tak fungují i velké zvedací mosty.
 help: Odstřihněte hrot špejle a pomozte se zářezy. Drobnosti držte mimo děti do tří let.
 challenges:
-  - Ukaž, kam jde ocas, když se most zvedá.
-  - O kolik sponek méně stačí se dvěma kuličkami?
-  - Posuň kuličku ke špejli. Kolik sponek teď? Ověř tip.
+  - Kapitáne, kdy ohlásíš volno? Hlídej špičku tužky.
+  - O kolik se liší počty sponek pro 0 a 2 kuličky?
+  - Posuň jednu kuličku o 1 cm k ose. Tipni počet a přepočítej sponky.
 how: 🛠️ Postav most
 why: 💡 Pochop protiváhu
 test: 🧪 Spočítej sponky
@@ -33,17 +33,20 @@ gap: Kuličky
 construction:
   - [
       "Ruličky na podložce",
-      "🧑 Dospělý do dvou ruliček nahoře vystřihne dva protilehlé zářezy hluboké 1 cm. 🟨 Srovnej zářezy do řady a přilep ruličky středy 13 cm od sebe. Od řady odměř kolmo 22 cm k bližšímu okraji třetí ruličky. Přilep ji doprostřed proti dvojici. Mezi ně nakresli řeku.",
+      "🧑 Dospělý do dvou ruliček nahoře vystřihne dva protilehlé zářezy hluboké 1 cm. 🟨 Srovnej zářezy do řady a přilep ruličky středy 13 cm od sebe. Od řady odměř kolmo 22 cm k bližšímu okraji třetí ruličky. Přilep ji doprostřed proti dvojici. Mezi ně nakresli řeku. Střed plavby vyznač 14,5 cm od řady zářezů.",
     ]
   - [
       "Připrav most",
-      "Na kartonu 30 × 7 cm odměř 6 cm od kraje. 🟨 Tam zespodu přilep napříč kus 🥤 brčka. Kratší konec je ocas. Otoč karton. Na ocas nakresli křížek 4 cm od brčka. Na druhý konec přilep provázek.",
+      "Na kartonu 30 × 7 cm odměř 6 cm od kraje. 🟨 Tam zespodu přilep napříč kus 🥤 brčka. Kratší konec je ocas. Otoč karton. Na ocas nakresli křížek 4 cm od brčka. Na horní stranu dlouhého konce přilep provázek 5 mm od kraje.",
     ]
   - [
       "Usaď most na špejli",
-      "🧑 Dospělý odstřihne hrot špejle. Prostrč špejli brčkem a polož ji do zářezů. 🟨 Konce špejle přelep páskou. Konec mostu leží na třetí ruličce. Otáčí se most volně?",
+      "🧑 Dospělý odstřihne hrot špejle. Prostrč špejli brčkem pod mostem. Do zářezů polož jen špejli. Brčko zůstane mezi ruličkami. 🟨 Přelep konce špejle. Konec mostu leží na třetí ruličce. Otáčí se most volně? Když se špejle vysune, zastav.",
     ]
   - [
       "Postav věž",
-      "🟨 Čelo krabice přilep 8 cm za řadu zářezů. Na přední i zadní horní hranu přilep po jednom brčku. Provázek veď přes ně dozadu. Na konec přivaž 📎 rozevřenou sponku jako háček. Háček visí 20 cm nad podložkou.",
+      "🟨 Čelo krabice přilep 8 cm za řadu zářezů. Na přední i zadní horní hranu přilep po jednom brčku. Provázek od špičky mostu veď přes obě brčka za krabici. 🧑 Dospělý ohne 📎 sponku do háčku. Spusť most. Přivaž háček k provázku tak, aby spodek háčku visel 20 cm nad podložkou. Změř to.",
     ]
+craft_title: Kdo propluje pod mostem?
+craft_link: Lodě
+craft_hint: Vystřihni tři lodě a dva signály. Do oken nakresli posádky. Losuj loď. Začni se spuštěným mostem bez sponek. Číslo určí počet kuliček. Tipni počet sponek. Ukaž červenou. Až tužka projede bez dotyku, ukaž zelenou. Karty nech mimo most.

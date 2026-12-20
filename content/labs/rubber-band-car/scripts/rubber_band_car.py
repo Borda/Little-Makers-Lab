@@ -242,7 +242,27 @@ def _check_fit() -> None:
             for start in (edge, edge + board):
                 discs.append((x, start + disc_seam / 2, start + board - disc_seam / 2))
     cylinders("Wheel disc", discs, wheel_radius, axle_radius)
+    _check_wheel_patch(rear, half, max(ys), cylinders)
     print(f"Car fit verified: {front - rear:g} cm wheelbase, {len(discs)} wheel discs, {len(sleeves)} sleeves")
+
+
+def _check_wheel_patch(rear: float, half: float, sleeve_end: float, check_cylinders) -> None:
+    """Measure a temporary reinforcement on the inner face of one rear wheel."""
+    radius = d["wheel_patch_diameter"] / 2
+    thickness = d["wheel_patch_thickness"]
+    inner_face = half - 2 * board
+    clearance = inner_face - thickness - sleeve_end
+    if not axle_radius < radius < wheel_radius or thickness <= 0 or clearance <= 0.15:
+        raise ValueError(f"Wheel patch has invalid dimensions or insufficient clearance ({clearance:g} cm)")
+
+    # Keep the outer face and wheel track unchanged. Remove the variant before rendering the new car.
+    centre = inner_face - thickness / 2
+    patch = cyl("Wheel patch", (rear, centre, 0), radius, thickness, kraft, bev=0)
+    minus(patch, cyl("Patch bore", (rear, centre, 0), axle_radius, 2 * thickness, kraft, bev=0))
+    b.context.view_layer.update()
+    check_cylinders("Wheel patch", [(rear, inner_face - thickness, inner_face)], radius, axle_radius)
+    b.data.objects.remove(patch, do_unlink=True)
+    print(f"Wheel patch: {2 * radius:g} cm across, {thickness:g} cm thick, {clearance:g} cm to the straw")
 
 
 def _paper_body():

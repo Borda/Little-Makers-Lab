@@ -44,6 +44,12 @@ In [Vehicles and transport](../../content/chapters/vehicles/langs/en.yaml), the 
 
 Each lesson has a `title`, a `principle` and three `cases`. State the cause in the principle and link each case back to it, as the [writing guide](../writing.md#-chapter-readings) shows. Give each case a short heading and one or two sentences. Use a local lab slug as its key to make the entire example clickable. The teal arrow marks that link. Other examples stand on their own. Check each Czech pair and the last page at print size. Shorten text that overflows and preserve shared type sizes. Proof English pages when producing that edition.
 
+### One more round
+
+The chapter map opens the first play sheet. Place the sheets after the readings in manifest order. Use the same two-column layout for the separate printable download. Each A4 page repeats the chapter, adult help reminder, solo option and column headings. Use the warm heading for a family game and mint for an investigation. Set up to five activities on each sheet. Keep the age beside its linked title and leave an unruled prediction area beneath the family prompt. Use the same prompts in the online guide below the three age challenges.
+
+Follow the title to the local activity in a chapter or book, and to its web guide in the separate download. Verify the last reading’s cross-chapter link, the map shortcut and every title after assembly. Preserve the book’s existing contents structure. Keep the play pages outside any individual guide’s page range.
+
 ### Comparison card
 
 Follow the [bridge card](../../content/labs/paper-bridge/layout.tex) for a short comparison. Fit the opening, supplies, four numbered steps and a comparison drawing on one A4 page. For a card that serves any age from 4 to 6, put the picture sequence in `drawings/walkthrough.svg`. The card prints it to the left of the steps. Use it at other ages when it helps the reader follow the sequence. Put the results table beside the explanation and finish with three challenges.
@@ -101,6 +107,8 @@ Anchor **Improve** just above the footer on the card and the guide’s explanati
 ### Padding inside panels
 
 Anchor the title, opening illustration and facts column at the top. Let a longer prediction wrap naturally above the illustration. Distribute flexible space only below the opening group. Review a page when full-width gaps together exceed 20% of the printable height. Consider enlarging a diagram or adding a useful check, everyday example or trial tip. Preserve writing space, full-scale templates and modest gaps for translation. Keep the footer and bottom challenge block fixed. Use the shared `\panelpadding` for adult guidance, facts and supplies, and `\repairpadding` for the troubleshooting cards. Leave at least 2 mm above the faces and fault drawings and a clear gap below the final line. Keep room around the ends of text in both languages. Shorten wording or rearrange the page when a translation needs more space. Preserve the size of instructions, diagrams and writing areas.
+
+The gaps below the supplies table and the age challenges may each shrink by up to 1 mm to absorb small differences between typesetting environments. Check that the gold rule stays on the same page as the challenges. If a translation needs an extra line on a crowded card, shorten the wording before changing the layout.
 
 ### Space for answers
 

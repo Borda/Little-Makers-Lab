@@ -21,6 +21,7 @@ The model checks 30 mL in each of three matching cups, a liquid depth of 2.39 cm
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Colour from paprika* and revise the trial instructions.
 - **v1.2** — Add checked-science sources and correct the reason about oil and water colour.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Colour from paprika* with Czech and English instructions, printable illustrations and a 3D assembly model.

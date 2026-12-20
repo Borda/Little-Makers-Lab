@@ -8,8 +8,8 @@ tools:
 steps:
   - Vystřihni tři proužky 5 × 10 cm a přelož je napůl. Nakresli tři stejně velká kolečka podle vzorů A, B a C.
   - 🧑 Popros dospělého, ať dovnitř napíše tajné údaje ze stavby. Zavřené kartičky rozlož na stůl pod stejné světlo.
-  - Seřaď odstíny od červené k modré. Zapiš svůj tip na pořadí od nejchladnější po nejteplejší.
-  - ✅ Otevři kartičky. Seřaď hvězdy podle hodnot v kelvinech (K). Zapiš pořadí a porovnej ho s tipem.
+  - Zvol tajnou favoritku. Seřaď odstíny od červené k modré. Zapiš tip od nejchladnější po nejteplejší.
+  - ✅ Otevři karty. Seřaď hvězdy podle hodnot v kelvinech (K). Zapiš pořadí a srovnej s tipem.
 rows: [Kartička, Tip pořadí, Pořadí podle K]
 variants: [A, B, C]
 reason: Teplejší povrch hvězdy vysílá větší podíl modrého světla. Tak můžeš podle odstínu odhadnout teplotu.
@@ -20,9 +20,9 @@ test: 🧪 Porovnej barvu a teplotu
 improve: 🚀 Vylepši porovnání
 gap: Hvězdné odstíny
 challenges:
-  - Ukaž nejchladnější hvězdu.
-  - O kolik K se liší A a B?
-  - Zamíchej kartičky a vyzkoušej kamaráda.
+  - Po tipu odklop kartu.
+  - Kolik K dělí krajní údaje?
+  - Tipni nejbližší karty. Vypočti rozdíly v K mezi dvojicemi.
 construction:
   - [
       Vystřihni a přehni,

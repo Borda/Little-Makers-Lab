@@ -27,6 +27,7 @@ The [model](scripts/soil_permeability.py) measured a 3 mm outlet and 3.57 cm of 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Water through soil* and revise the trial instructions.
 - **v1.3** — Show the first drop from the side and repeat the same water dose for every cup.
 - **v1.2** — Add checked-science sources and reword the cup and tub measurement details.
 - **v1.1** — Shorten the English title and copy to fit the printable layout.

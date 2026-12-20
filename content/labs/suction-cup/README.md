@@ -19,6 +19,7 @@ The model shows the same 3.6 cm cup on a tray in the attached and edge-lifted co
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Suction cup with a tab* and revise the trial heading.
 - **v1.1** — Add checked-science sources and move the adult-hold note to the tray step.
 - **v1.0** — Introduce *Suction cup with a tab* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

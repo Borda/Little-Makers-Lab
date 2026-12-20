@@ -19,6 +19,7 @@ The model checks 14.8 × 21 cm leaves alternating across an 8 cm overlap. With 4
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Interleaved notebooks* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - Source friction in interleaved pages and the effect of more sheets.
 - **v1.1** — Replace inaccessible sources for *Interleaved notebooks* and update the supporting notes.

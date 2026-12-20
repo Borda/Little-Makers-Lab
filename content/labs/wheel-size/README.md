@@ -34,6 +34,7 @@ These are static measurements from `make model wheel-size`. Each polygonal rim l
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Wheel size test* and revise the trial heading.
 - **v1.2** — Add checked-science sources behind the rolling-distance and safe-edge claims.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Wheel size test* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -27,6 +27,7 @@ Estimated additional spend is CZK 0 when using a clean paper offcut, one househo
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper helicopter* and revise the trial heading.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add a plant-chapter cross-reference, checked-science sources and reworded steps.
 - **v1.0** — Introduce *Paper helicopter* with Czech and English instructions, printable illustrations and a 3D assembly model.

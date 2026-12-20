@@ -23,6 +23,7 @@ The [geometry](dimensions.yaml) and [Blender setup](scripts/chickpea_foam.py) sh
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Chickpea foam* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Rewrite the measuring steps and reason, and add checked-science sources on aquafaba foam.
 - **v1.0** — Introduce *Chickpea foam* with Czech and English instructions, printable illustrations and a 3D assembly model.

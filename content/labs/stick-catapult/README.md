@@ -12,6 +12,7 @@ The arm is 12 cm long. The pivot settings are 6 and 8 cm from the left edge of t
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Stick catapult* and revise the trial instructions.
 - **v1.0** — Introduce *Stick catapult* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Physics, §6.1 Angle of Rotation and Angular Velocity, OpenStax. <https://openstax.org/books/physics/pages/6-1-angle-of-rotation-and-angular-velocity>. “the tangential speed v is proportional to the distance r from the center of rotation.” Fetched 2026-12-20.

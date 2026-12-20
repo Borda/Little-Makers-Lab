@@ -16,12 +16,12 @@ variants: ["1,5 cm", 3 cm, "1,5 cm znovu"]
 reason: Mávnutí odtlačí vzduch a ten postrčí pírko. Sklady dělají papír tužší, jako vlny v lepence. Prohnutý vějíř může odtlačit vzduch slaběji. Který vějíř se ti ohýbal méně?
 help: Narýsujte čáry skladů. Přidržte pravítko podél mávnutí. Pírko mimo ústa. Při dotyku vějíře s pírkem zastavte.
 challenges:
-  - Ukaž vějíř s širšími sklady.
-  - O kolik dál doletělo pírko?
-  - Zkus odstup 20 cm. Změní se vítěz?
+  - Ohlas, jestli pírko dorazilo.
+  - O kolik cm vedl úspěšnější vějíř?
+  - Tipni posun z 20 cm.
 how: 🛠️ Slož dva vějíře
 why: 💡 Pochop pohyb vzduchu
-test: 🧪 Změř posun pírka
+test: 🧪 Ukaž pírku cíl
 improve: 🚀 Vylepši pokus
 gap: Šířka rozevření
 construction:
@@ -39,5 +39,5 @@ construction:
     ]
   - [
       "Změř rozevření",
-      "Roztáhni volné konce obou vějířů. Změř vzdálenost mezi krajními rohy každého z nich. U obou nastav 15 cm. Držátka mají zůstat sevřená.",
+      "Roztáhni volné konce obou vějířů. Změř vzdálenost mezi krajními rohy každého z nich. U obou nastav 15 cm. Držátka mají zůstat sevřená. Tipni posun, když vějíř začne o 5 cm dál. Vrať pírko na start. Stejný vějíř drž 20 cm od pírka a mávni k němu o 10 cm stejnou rychlostí. Změř posun v cm a porovnej.",
     ]

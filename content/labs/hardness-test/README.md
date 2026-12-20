@@ -19,6 +19,7 @@ The studio checks three 2 cm scratch lanes with bevel clearances of 1.33 cm on s
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Hardness test* and revise the trial instructions.
 - **v1.1** — Reword the prediction, steps and reason, and add checked-science sources on scratch hardness.
 - **v1.0** — Introduce *Hardness test* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

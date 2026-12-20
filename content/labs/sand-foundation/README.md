@@ -34,6 +34,7 @@ The slight weight difference among cardboard bases remains in this comparison. S
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Foundation on sand* and revise the trial instructions.
 - **v1.1** — Clarify how footing stiffness affects pressure on sand.
 - Source the dust inhalation precaution.
 - **v1.1** — Link to the OhioLINK thesis record and identify the contact pressure definition on PDF page 19.

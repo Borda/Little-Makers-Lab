@@ -26,6 +26,7 @@ These are static placements. The model leaves out threads and surface tension. A
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Canal lock* and revise the trial heading.
 - **v1.1** — Set water levels with both caps afloat and wait for settling before each height comparison.
 - **v1.0** — Introduce *Canal lock* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -43,6 +43,7 @@ The checks establish static fit. Thrust, friction on the string, string sag, the
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Balloon rocket* and revise the trial heading.
 - **v1.0** — Cite Vanderbilt’s comparison of balloon travel with different amounts of air.
 - **v1.0** — Introduce *Balloon rocket* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -38,6 +38,7 @@ Reuse a postcard and pencils and borrow a flat shatterproof school mirror with s
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Mirror symmetry* and revise the trial instructions.
 - Source the broken-glass precaution.
 - **v1.1** — Add checked-science sources for the mirror image and safety notes.
 - **v1.0** — Introduce *Mirror symmetry* with Czech and English instructions, printable illustrations and a 3D assembly model.

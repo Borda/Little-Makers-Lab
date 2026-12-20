@@ -21,6 +21,7 @@ The [model](scripts/translucent_window.py) read the [centimetre dimensions](dime
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Baking paper window* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - Source scattering by frosted glass and qualify the proximity example.
 - **v1.1** — Replace inaccessible sources for *Baking paper window* and update the supporting notes.

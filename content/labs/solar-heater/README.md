@@ -18,6 +18,7 @@ The model shows two identical 100 mL portions with 4.56 cm fill depth and the pr
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Solar water heater* and revise the trial instructions.
 - **v1.2** — Take baseline readings out of sunlight and start one timer for the sunny and shaded bottles.
 - **v1.1** — Link the solar collector explanation to Cornell Cooperative Extension.
 - **v1.1** — Reuse shared 3D helpers for smooth cylinder construction.

@@ -10,16 +10,16 @@ tools:
 steps:
   - U stolu narýsuj síť 4 × 4 po 3 cm. Označ ji jako na obrázku.
   - 🧑 Dospělý vystřihne 9 koleček. Rozlož 8 z nich jako na obrázku, dvě v každé řadě i sloupci.
-  - Otoč se. Kamarád nebo dospělý schová jedno kolečko. Najdi pak řadu i sloupec s lichým počtem.
+  - Otoč se. Někdo schová kolečko. Jako detektiv najdi lichou řadu i sloupec.
   - ✅ Zapiš řadu a sloupec. Ověřte průsečík. Vraťte kolečko a hrajte ještě dvakrát.
 rows: [Kolo, Řada, Sloupec]
 variants: ["1.", "2.", "3."]
 reason: Každá řada i sloupec měly dvě kolečka. Schované vzalo jedno z řady i ze sloupce, a tak zbyl lichý počet.
 help: Vystřihněte 9 koleček asi 2 cm širokých. Deváté je náhradní. Po hře je ukliďte.
 challenges:
-  - Ukaž dvě kolečka v jedné řadě.
+  - Ukaž, kde začínáš pátrat.
   - Přidej náhradní kolečko. Najde ho kamarád?
-  - Odeber dvě z téže řady. Co odhalí počty?
+  - Vrať vzor. Ber dvě z jedné či různých řad. Tipni a ověř liché řady.
 how: 🛠️ Připrav síť
 why: 💡 Pochop průsečík
 test: 🧪 Vyzkoušej tři kola

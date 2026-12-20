@@ -24,6 +24,7 @@ The [model](scripts/wind_vane.py) uses [centimetres](dimensions.yaml) and depict
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Weather vane* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v2.0** — Replace the Improve idea with a taped paper-strip tail and add checked-science sources.
 - **v1.0** — Introduce *Weather vane* with Czech and English instructions, printable illustrations and a 3D assembly model.

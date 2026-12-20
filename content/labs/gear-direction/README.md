@@ -44,6 +44,7 @@ This is a plan geometry check. It cannot show teeth wedging tip to tip, teeth be
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Forwards and backwards* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Bottle-cap gears*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.1** — Add checked-science sources and clarify the gear turning direction instructions.
 - **v1.0** — Introduce *Forwards and backwards* with Czech and English instructions, printable illustrations and a 3D assembly model.

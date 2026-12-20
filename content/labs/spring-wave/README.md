@@ -24,6 +24,7 @@ Send a small squeeze along a toy spring. Compare a launch from the left with one
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Sound wave in a spring* and revise the trial instructions.
 - **v1.2** — Update the source for compression along the spring.
 - **v1.2** — Rewrite the travelling-bunch wording and add checked-science sources and safety notes.
 - **v1.1** — Shorten the English text to fit the printable layout.

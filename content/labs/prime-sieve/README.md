@@ -36,6 +36,7 @@ Estimated additional cost is CZK 0 with household paper and pencils. Use an ordi
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Prime number sieve* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Change the grid to 20 × 20 cm, add stage guesses, reword the challenge, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.

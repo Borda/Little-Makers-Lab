@@ -21,6 +21,7 @@ The model uses matching molded plastic tubs with a nominal capacity of 1.056 L b
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Siphon over the rim* and revise the trial heading.
 - **v1.1** — Cite the University of Kentucky on filling a siphon by submersion.
 - **v1.1** — Add checked-science sources, new walkthrough and build-4 drawings, and reword steps and the reason.
 - **v1.0** — Introduce *Siphon over the rim* with Czech and English instructions, printable illustrations and a 3D assembly model.

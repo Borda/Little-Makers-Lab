@@ -9,16 +9,16 @@ tools:
 steps:
   - Na kartonu vyznač strany 1 až 3 jako v mapce. Vymodeluj kopce vysoké 4, 6 a 8 cm a rozestav je podle ní.
   - 🧑 Dospělý pomůže nastavit pohled kreslíře od středu strany, 20 cm od hrany a asi 5 cm nad stolem. Karton neotáčejte.
-  - Kamarád je kreslíř. Tajně zvolí pořadí stran a z každé nakreslí obrys kopců. Ty se při kreslení nedívej.
-  - ✅ Ke každé kresbě přiřaď stranu. Ověř tipy přímo u modelu. Zkuste jiné pořadí.
+  - Kamarád tajně zvolí pořadí stran a kreslí obrysy. Nedívej se. Hraješ sám? Nakresli tři strany sám.
+  - ✅ Přiřaď kresby, nebo sám počítej vrcholy. Ověř u modelu. Zkus jiné pořadí.
 rows: [Kresba, Můj tip, Skutečná strana]
 variants: ["1", "2", "3"]
 reason: Oko vidí po přímkách. Z jiné strany leží kopce za sebou jinak, a proto se změní pořadí vrcholů a bližší kopec může zakrýt vzdálený. Podle obrysu hor tak poznáš, odkud se díváš.
 help: Použijte volný stůl. Pomozte s výškou pohledu. Při nepohodlí zvedněte hlavu a skončete.
 challenges:
-  - Najdi nejvyšší kopec ze všech stran.
-  - Kde vidíš v obrysu nejméně vrcholů?
-  - Zvedni oko. Změní se obrys kopců?
+  - Ukaž vrchol, který prozradí stranu.
+  - Kde vidíš nejméně vrcholů?
+  - Tipni vrcholy z větší výšky. Ověř.
 how: 🛠️ Vymodeluj krajinu
 test: 🧪 Přiřaď tři výhledy
 why: 💡 Pochop změnu obrysu

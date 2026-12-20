@@ -23,6 +23,7 @@ Each initial portion mesh held 39.97 ml with 4.50 cm of headspace. The lid skirt
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Butter from cream* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Link to the producer’s 40% whipping cream listing.
 - **v1.1** — Clarify the cream and butter reason and add checked-science sources.

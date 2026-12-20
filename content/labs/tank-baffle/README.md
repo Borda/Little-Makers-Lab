@@ -31,6 +31,7 @@ Only the geometry has been checked. The stopping action, visibility of the first
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A baffle in a tank* and revise the trial heading.
 - **v1.1** — Tape the lid to the tub walls, update the tape count and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for length checks and mesh measurements after modifiers.
 - **v1.0** — Introduce *A baffle in a tank* with Czech and English instructions, printable illustrations and a 3D assembly model.

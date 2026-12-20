@@ -12,18 +12,18 @@ tools:
   - item: 🧱 1 kostka
     detail: se stranou 4 cm
 steps:
-  - Narýsuj síť 3 × 3 políčka po 5 × 5 cm. Vpravo nahoře označ poklad křížkem.
+  - "Narýsuj síť 3 × 3 po 5 cm. Vpravo nahoře nakresli křížek. Pojmenuj poklad."
   - Na dvě kartičky nakresli šipku doprava, na dvě nahoru. Slož řadu 1 podle obrázku.
-  - Zapiš tip. Začni s kostkou vlevo dole. Čti šipky zleva. Podle každé posuň kostku o políčko.
-  - ✅ Zapiš cíl a počet zatáček. První krok je bez zatáčky. Vrať kostku na start. Zkus řady 2 a 3.
+  - "Začni s kostkou vlevo dole. Tip zapiš. Čti zleva a posuň ji o políčko za každou šipku."
+  - "✅ Zapiš cíl a počet zatáček. První krok nepočítej jako zatáčku. Vrať kostku. Zkus řady 2 a 3."
 rows: [Řada, Můj tip, Konec a zatáčky]
 variants: ["1", "2", "3"]
 reason: Sousední různé šipky změní směr. Pořadí šipek tak určí zatáčky. Podlahový robot také čte postup krok za krokem.
 help: S kamarádem seďte vedle sebe. Jeden posouvá kostku, druhý počítá zatáčky.
 challenges:
-  - Ukaž prstem první zatáčku.
-  - O kolik zatáček se liší první a třetí cesta?
-  - Obrať pořadí. Bude víc zatáček? Ověř to.
+  - "Ohlas zatáčku."
+  - "Srovnej zatáčky 1 a 3."
+  - "Prohoď sousední šipky. Tipni zatáčky."
 how: 🛠️ Postav cestu ze šipek
 why: 💡 Pochop algoritmus
 test: 🧪 Vyzkoušej tři cesty

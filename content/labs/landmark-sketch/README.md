@@ -17,6 +17,7 @@ The model checks that the three faceted meshes sit apart and fit on the base, an
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Mountain outlines* and revise the trial instructions.
 - **v1.1** — Reword the outline title, steps and reason, and add checked-science sources on parallax.
 - **v1.0** — Introduce *Mountain peak silhouettes* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

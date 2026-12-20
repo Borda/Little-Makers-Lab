@@ -20,6 +20,7 @@ The paper cone acts as a horn. Its effect varies with direction and frequency. T
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper amplifier* and revise the trial instructions.
 - List the second sheet for the challenge.
 - **v1.1** — Clarify the cone sizes and whisper test, and add checked horn sources.
 - **v1.0** — Introduce *Paper amplifier* with Czech and English instructions, printable illustrations and a 3D assembly model.

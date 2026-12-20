@@ -30,6 +30,7 @@ The [model](scripts/leaf_key.py) uses the [illustrative dimensions](dimensions.y
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Leaf identification key* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and replace the mint challenge with a leaf-pair direction question.
 - **v1.0** — Introduce *Leaf identification key* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

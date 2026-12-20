@@ -20,12 +20,12 @@ variants: [Zakryté, Volné, Zase zakryté]
 reason: Vyšel ti tip? Voda stlačí vzduch v lahvi a ten tlačí zpět, takže voda stojí. Volným brčkem vzduch uteče a voda teče dál. Proto lahev při výlevu bublá.
 help: Ustřihněte 5 cm brčka. Držte lahev, nalévejte a nahlas počítejte do 10. Při rozlití zastavte a vodu utřete. Brčko nepatří do úst.
 challenges:
-  - Ukaž, kudy může vzduch ven.
+  - Na „deset“ hlas stav vody.
   - Kolikrát ti vyšel tip?
-  - Zkus 25 ml. Změní se odpovědi?
+  - Tipni stav při 25 ml.
 how: 🛠️ Postav cestu pro vzduch
 why: 💡 Pochop tlak vzduchu
-test: 🧪 Vyzkoušej tři nalití
+test: 🧪 Hlídej vodní bránu
 improve: 🚀 Vylepši pokus
 gap: Na jedno nalití
 construction:
@@ -43,5 +43,5 @@ construction:
     ]
   - [
       "Dosáhneš na brčko?",
-      "Zkus prstem zakrýt jen konec brčka a zase ho uvolni. Oba otvory musí zůstat čisté. 🧑 Dospělý připraví do odměrky 50 ml vody.",
+      "Zkus prstem zakrýt jen konec brčka a zase ho uvolni. Oba otvory musí zůstat čisté. 🧑 Dospělý připraví do odměrky 50 ml vody. Tipni výsledek pro 25 ml. Dospělý nalévá u dřezu. Se stejným těsněním zkus obě polohy po 10 s.",
     ]

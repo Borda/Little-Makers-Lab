@@ -24,6 +24,7 @@ The model shows the separated layers for one mixture. `make model oil-emulsion` 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Oil and water emulsion* and revise the trial instructions.
 - **v1.1** — Refresh the sources and supporting notes for *Oil and water emulsion*.
 - **v1.1** — Reword the reason on oil rising, and add checked-science sources on densities and creaming.
 - **v1.0** — Introduce *Oil and water emulsion* with Czech and English instructions, printable illustrations and a 3D assembly model.

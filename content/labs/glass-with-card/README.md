@@ -24,6 +24,7 @@ The [model](scripts/glass_with_card.py) checks the fitted cup, vent and card usi
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Glass with a card* and revise the trial heading.
 - **v1.0** — Introduce *Glass with a card* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: The card that defies gravity, University of Delaware. <https://www.eecis.udel.edu/~vijay/BLAST/air_pressure/card_air_pressure.html>. "cancel each other out and the weight of the water will push the card down." Fetched 2026-12-20.

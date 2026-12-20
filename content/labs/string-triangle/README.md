@@ -31,6 +31,7 @@ The static model idealises each bend and represents the knot by a wider junction
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *String right angle* and revise the trial instructions.
 - **v1.2** — Cite the Rutgers explanation of the converse of the Pythagorean theorem.
 - **v1.2** — Shorten the Czech challenge about 1 cm sections to keep the card on one page.
 - **v1.1** — Add checked-science sources and reword the string-marking steps and right-angle reason.

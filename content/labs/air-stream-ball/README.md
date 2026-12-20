@@ -13,6 +13,7 @@ The Blender model checks two guide positions, vertical and 14.04° from vertical
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Ball in an air stream* and revise the construction steps.
 - **v1.0** — Introduce *Ball in an air stream* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Levitating Ball, Museum of Engineering and Technology in Kraków. <https://www.mit.krakow.pl/en/levitating-ball/>. "When this force balances the ball’s weight (acting downward), the ball stays at a steady height." Fetched 2026-12-20.

@@ -6,7 +6,15 @@ Can an opposing thumb change how often four folding fingers lift a paper ball? T
 
 Use a clear indoor table. The adult holds the two sides of the palm level above the centre of one soft 6 cm paper ball. Pull the four finger strings evenly to first light resistance. Leave the thumb straight in A and draw it towards the ball with the other hand in B. Keep the same operators, start position and 2 cm lift. Count a success if the ball stays clear of the table for a count of two. Alternate A and B three times, restoring the shape of the same sheet before each attempt. Compare the two totals out of three. Pull force, ball deformation and practice remain possible sources of variation.
 
-Allow 60–90 minutes for ages 10–12 with an adult. Estimate CZK 20–60 for the amounts used with a reused cereal box, paper, string, straw, tape and bands. Borrow household scissors, a ruler, pencil, awl and cutting board. Allow up to CZK 500 per tool if needed. These are planning estimates. No purchase prices or family results have been recorded.
+Allow 60–90 minutes for ages 10–12 with an adult. Estimate CZK 20–60 for the amounts used with a reused cereal box, paper, string, straw, tape and bands. Borrow household scissors, a ruler, pencil, awl and cutting board. Allow up to CZK 500 per tool if needed. These are planning estimates. No purchase prices or lift counts from the family have been recorded.
+
+## 🔁 Family variants
+
+The family reported tracing an adult hand on corrugated board, pulling with elastic and adding a handle. The guide keeps the cereal-carton template as the starting point for the thumb trial. Fit the optional wooden handle through the centre of the wrist edge, with the stick on the straw side and tape wrapped around the edge. The adult holds it in both settings while the child keeps a hand free for the separate thumb pull.
+
+Fold two 2 × 6 cm strips cut from the same corrugated board, one along the flutes and one across them. Compare ease and visible damage at the same angle and after the same number of folds. Use the result for that piece of board. Before adding guides to a traced blank, check that its folded thumb reaches the same 6 cm ball from the side opposite the fingers. Hand shapes, flute directions and fold locations vary, so the template remains available if a traced blank cannot oppose the fingers.
+
+On the original hand, put the same outside finger at the same marked table corner. Alternate smooth string and equally long smooth elastic cord three times, using the same guides, 5 mm of pull at the loose end after taking up slack, straight starting position and return band. Mark the fingertip height on adjacent card and check the return to the start in each trial. The trial compares these two pull lines under the same travel, with friction and stretch still able to differ. The elastic pull does not model active muscle contraction.
 
 ## 📐 Geometry
 
@@ -21,6 +29,8 @@ The evaluated card and straw meshes were checked against a nominal 6 cm sphere c
 | B · Fingers and thumb bent |                  5.797 |                       0.060 |                        0.593 |
 
 These are approach poses before squeezing. The thumb hinges opposite the fingers, simplifying a human thumb's range of motion. The clearances exclude tape, strings, elastic and paper wrinkles. The opening scene shows the loose ball beside the open model. Only geometry has been checked. Check the printed 5 × 5 cm square at 100%, then test fold stiffness, string friction, elastic return, grip and child use in person.
+
+The optional 10 × 1 × 0.2 cm stick overlaps the wrist by 2 cm. A centred 1.5 cm tape band clears the nearest hole edge by 0.100 cm on each side. The stick clears the nominal ball by 0.621 cm. The one-finger setup has 0.200 cm minimum horizontal clearance between the modelled guides or folding panels and the table corner in the sampled pose. The two pointing angles (35° and 60°) check clearance and do not predict the response to a 5 mm pull. Measurements do not establish handle adhesion, elastic fibre wear, fingertip visibility, or fit of a family-traced outline.
 
 ## 📚 Sources and precautions
 
@@ -39,6 +49,7 @@ These are approach poses before squeezing. The thumb hinges opposite the fingers
 
 ## 📝 Changelog
 
+- **v2.0** — Add a grip, a traced adult hand and matched tests of corrugation direction and elastic pulls.
 - **v1.1** — Replace inaccessible sources for *Mechanical hand* and update the supporting notes.
 - **v1.1** — Change the materials to two straws and 100 cm cord, and add checked-science sources.
 - **v1.0** — Introduce *Mechanical hand* with Czech and English instructions, printable illustrations and a 3D assembly model.

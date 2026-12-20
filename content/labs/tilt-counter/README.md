@@ -18,6 +18,7 @@ For ages 10 and up, try the same idea with a borrowed micro:bit and its [pitch r
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Paper tilt counter* and revise the trial instructions.
 - **v2.0** — Add a position tracker alongside the five cards to distinguish a new tilt from a held one.
 - **v1.0** — Introduce *Paper tilt counter* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

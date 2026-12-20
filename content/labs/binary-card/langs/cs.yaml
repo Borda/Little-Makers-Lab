@@ -11,7 +11,7 @@ tools:
   - item: ✂️ Nůžky pro dospělého
 steps:
   - Na stole rozděl kartu na čtyři stejně široká pole. Zleva napiš 8, 4, 2, 1.
-  - U každého cíle si nejdřív zapiš tip, která čísla necháš vidět.
+  - Vyber tajný cíl. Ke každému cíli nejdřív zapiš tip na odkrytá čísla.
   - Zakryj ostatní čísla papírky. Sečti viditelná čísla a zapiš součet.
   - ✅ Liší se součet od cíle? Změň zakrytí a zkus to znovu. Před dalším cílem odkryj vše.
 rows: [Cíl, Můj tip, Součet]
@@ -19,9 +19,9 @@ variants: ["10", "7", "0"]
 reason: Každé pole má dvojnásobek souseda. Viditelné přičte hodnotu, zakryté nulu.
 help: Připravte papírky. Posunul se některý? Pomozte znovu celé číslo zakrýt.
 challenges:
-  - Zakryj jen osmičku. O kolik součet klesl?
+  - Zakryj 8. Ukaž zbývající čísla.
   - Ukaž na kartě postupně 5, 6 a 7.
-  - Zapiš viditelné pole jako 1 a zakryté jako 0. Jak zapíšeš 9?
+  - Začni vždy jen s 8. Přidej 1, 2 či 4. Tipni a ověř změny součtu.
 how: 🛠️ Vyrob počítací kartu
 why: 💡 Pochop součet
 test: 🧪 Zkus tři součty

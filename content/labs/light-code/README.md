@@ -21,6 +21,7 @@ The model checks the lens fit in one example flashlight, the contact of its barr
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Light alphabet* and revise the trial instructions.
 - **v1.2** — Cite a naval example of Morse signals sent by light.
 - Source Morse signals sent by light.
 - **v1.2** — Replace inaccessible sources for *Light alphabet* and update the supporting notes.

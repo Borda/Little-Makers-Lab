@@ -17,6 +17,7 @@ The model checks that six 15 cm threads cross a 12 × 12 cm aperture in 3 cm inc
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Window into the canopy* and revise the trial instructions.
 - **v1.0** — Introduce *Window into the canopy* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Handbook for Monitoring Ecological Effects, Ecological Restoration Institute at Northern Arizona University, §2.6 Extent of canopy cover, p. 33. <https://openknowledge.nau.edu/id/eprint/2506/1/Derr_T_etal_2005_MonitoringHandbook4MonitoringEcological.pdf#page=37>. "If there is a bit of sky at the dot in one corner of the imaged box, mark a tally for sky." Fetched 2026-12-20.

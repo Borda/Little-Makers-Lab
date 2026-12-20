@@ -11,16 +11,16 @@ tools:
 steps:
   - 🧑 Popros o díly. Spoj dlaň a tři prsty páskou zespodu. Na dlaň přilep brčka.
   - Provlékni provázky. Jeden konec přilep na prst, druhý na papírovou packu. Dlaň přilep ke stolu.
-  - Přitáhni packu A, pak zkus jen B a pak A + B. C nech být. U každého tahu zastav při zdvihu nebo odporu.
+  - Zvol prst pro pozdrav. Přitáhni A, pak jen B a pak A + B. C vynech. Při zdvihu nebo odporu zastav.
   - ✅ Po každém tahu zapiš, které prsty se zvedly. Pusť packy. Prsty modelu polož naplocho. Posuň packy, až provázky nemají průvěs. Pak teprve zkus další tah.
 rows: [Ohnuté prsty, Tip, Zvednuté prsty]
 variants: [A, B, A + B]
 reason: Každý provázek přenese tah na svůj kartonový prst. Když bereš hrnek, za prsty ti podobně tahají svaly přes šlachy.
 help: Nastříhejte karton, brčko a provázky. Packy zůstávají volné. Při zadrhnutí dítě packy pustí. Krátká brčka držte mimo dosah batolat.
 challenges:
-  - Ukaž packu a její kartonový prst.
-  - Kolik prstů se zvedlo při každém pokusu?
-  - Zkus současně A a C. Nech druhého hádat.
+  - Nech diváka vybrat prst. Zamávej mu.
+  - Kolik prstů zvedne A a kolik A + B?
+  - Tipni počet pro A + C. Narovnej prsty a zkus tah. Srovnej s A + B.
 how: 🛠️ Postav kartonovou ruku
 why: 💡 Pochop, kudy se přenáší tah
 test: 🧪 Vyzkoušej tři pohyby

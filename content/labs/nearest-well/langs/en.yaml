@@ -9,7 +9,7 @@ tools:
   - item: 🖍️ 3 different crayons
 steps:
   - 📏 🧑 Draw a 12 × 6 grid of 1 cm squares. Use the picture to add wells and houses with dots.
-  - 🖍️ Give each well a different colour. Guess A, B or C for each house.
+  - 🖍️ Give each well a colour. Choose your house. Guess A, B or C for each house.
   - Measure straight from each house dot to the three wells. Write the length by the line.
   - ✅ Write the nearest well’s letter. Colour each house to match its result.
 rows: [House, My guess, Nearest]
@@ -17,9 +17,9 @@ variants: ["1", "2", "3"]
 reason: The shortest way between two dots is a straight line. For a tie, use all the closest colours.
 help: Help with the grid and millimetre readings at a table.
 challenges:
-  - Find the house with the same colour as well C.
+  - Show your house's route to its well.
   - Which house is closest to its own well?
-  - Move well C 5 cm left. What do you measure from house 3?
+  - Move C 5 cm left. Guess and measure how many houses switch wells.
 how: 🛠️ Draw the map
 why: 💡 Understand distance
 test: 🧪 Compare the wells

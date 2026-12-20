@@ -58,6 +58,7 @@ The model assumes rigatoni 4.5 cm long and 1.4 cm across with a 0.15 cm wall. It
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Finger with a string tendon* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Pasta finger*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.1** — Replace inaccessible sources for *Finger with a string tendon* and update the supporting notes.
 - **v1.1** — Add checked-science sources, name the joints in the steps and raise difficulty to medium.

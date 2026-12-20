@@ -9,7 +9,7 @@ tools:
   - item: ✂️ Nůžky
 steps:
   - Nakresli obvod na papír podle obrázků. Připrav dvě papírové páčky.
-  - Tipni, při kterých dvojicích by světlo svítilo. Vnější konec každé páčky polož na krajní tečku. Vnitřní dej na A nebo B podle tabulky.
+  - "Vyber si levou či pravou páčku. Tipni světlo. Vnější konce dej na krajní tečky, vnitřní na A či B z tabulky."
   - Veď tužku od + přes žárovku a obě páčky k −. U mezery zastav. Zapiš ano, jen když dojdeš k −.
   - ✅ Zkus všechny řádky. Ke každému se vrať a změň jen levou páčku. Vrať ji a změň jen pravou. Co se pokaždé stane s cestou?
 rows: [Levá–pravá, Můj tip, Cesta]
@@ -17,9 +17,9 @@ variants: [A, B, A–B]
 reason: Každá páčka vybírá jednu ze dvou cest. Cesta je celá, jen když obě páčky vyberou stejnou čáru. Změna jedné páčky proto cestu otevře nebo zavře. Tak může jedna žárovka poslouchat z obou konců schodiště.
 help: Použijte rovný stůl. Pomozte s měřením podle potřeby. Model je jen papírový. Nepřipojujte baterii ani vodiče.
 challenges:
-  - Ukaž tečku, kolem které se páčka překládá.
-  - V kolika řádcích je cesta celá?
-  - Nakresli cesty křížem bez spoje uprostřed. Tipni, které dvojice teď fungují.
+  - "Ohlas „svítí“, když tužka projde."
+  - "Kolik dvojic dá světlo?"
+  - "Tipni cestu po dvou změnách. Překlop levou, pak pravou. U každé sleduj tužku."
 how: 🛠️ Sestav papírové přepínače
 test: 🧪 Zkus všechny dvojice
 why: 💡 Pochop cesty k žárovce

@@ -21,6 +21,7 @@ The model represents a 12 cm toy car with a 5 × 1.5 cm paddle attached across i
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Felt brake* and revise the trial instructions.
 - **v2.0** — Replace the parking-bay test with a carpet stopping test and add self-adhesive felt as an option.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Felt brake* with Czech and English instructions, printable illustrations and a 3D assembly model.

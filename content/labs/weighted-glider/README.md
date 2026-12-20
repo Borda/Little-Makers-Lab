@@ -19,6 +19,7 @@ The Blender build checked a 2 cm spine, a 17 cm spread across the wings and the 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Glider with sliding weight* and revise the trial heading.
 - Point the paper aircraft source at an archived copy, because the publisher page stopped answering.
 - **v1.1** — Add checked-science sources and reword the prediction, steps and challenges.
 - **v1.0** — Introduce *Glider with a sliding weight* with Czech and English instructions, printable illustrations and a 3D assembly model.

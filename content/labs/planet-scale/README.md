@@ -15,6 +15,7 @@ The model check measured 16.80 cm at 0°, 45° and 90°. Eleven 1.50 cm shifts l
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Planets to scale* and revise the trial instructions.
 - **v1.1** — Add a 7.5 mm compass setting, reword the reason and cite planet diameter and map scale sources.
 - **v1.0** — Introduce *Planets to scale* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

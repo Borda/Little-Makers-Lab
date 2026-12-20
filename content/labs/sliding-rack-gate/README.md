@@ -20,6 +20,7 @@ Reuse one sheet of smooth card and one piece of thicker corrugated packaging. Al
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Sliding rack gate* and revise the trial instructions.
 - **v1.0** — Introduce *Sliding rack gate* as a Czech and English construction guide with illustrations, a checked 3D model.
 
 [^1]: CSC 297 Robot Construction: Joints, University of Rochester. <https://www.cs.rochester.edu/u/nelson/courses/csc_robocon/robot_manual/joints.html>. "The linear element is the rack, the circular gear the pinion." Fetched 2026-12-20.

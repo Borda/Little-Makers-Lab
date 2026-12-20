@@ -17,6 +17,7 @@ The model measured 1.0 cm gaps across the coarse screen and 0.4 cm gaps across t
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Grain size sieves* and revise the trial instructions.
 - **v1.2** — Check the count in each sieve and the tray before remixing all 18 grains for another pass.
 - **v1.1** — Replace inaccessible sources for *Grain size sieves* and update the supporting notes.
 - **v1.1** — Shorten the English text to fit the printable layout.

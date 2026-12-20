@@ -35,6 +35,7 @@ The extension borrows the idea of measuring how far a structure deflects under a
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A one-sheet bridge* and revise the trial instructions.
 - **v1.2** — Keep the span open for all three folds and show unloading, reset and the separate support comparison.
 - Source folded edges, extra supports and the shelf analogy.
 - **v1.1** — Replace inaccessible sources for *One-sheet bridge* and update the supporting notes.

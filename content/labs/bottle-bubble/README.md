@@ -22,6 +22,7 @@ Compare a fresh soap film on three matching room-temperature bottles. Keep one u
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bubble on a bottle* and revise the trial instructions.
 - **v1.2** — Cite UCAR for the bottle demonstration and update the safety references.
 - **v1.2** — Add checked-science sources on warm and cold air in bubbles and bubble-solution safety.
 - **v1.1** — Shorten the English text to fit the printable layout.

@@ -18,6 +18,7 @@ Reused paper costs about CZK 0–5, and the marking ruler and pencil are reusabl
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Falling ruler* and revise the trial instructions.
 - **v1.1** — Add checked-science sources on reaction time and free-fall distance.
 - **v1.0** — Introduce *Falling ruler* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

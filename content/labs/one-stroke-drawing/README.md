@@ -20,6 +20,7 @@ Blender reports six 7 × 9 cm cards with a 0.965 cm minimum ink margin. Complete
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *One-stroke drawing* and revise the trial instructions.
 - **v1.0** — Introduce *One-stroke drawing* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: CS311H Discrete Mathematics, More Graph Theory, slide 13, University of Texas at Austin. <https://www.cs.utexas.edu/~isil/cs311h/lecture-graph4-revised.pdf#page=13>. “Except for (u, v), we must enter and leave each vertex same number of times”. Fetched 2026-12-20.

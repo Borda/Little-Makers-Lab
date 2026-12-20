@@ -20,6 +20,7 @@ The model samples represent 17.6, 31.7 and 52.5 ml. The tallest stone has 2.8 cm
 
 ## 📝 Changelog
 
+- **v2.0** — Pick the winning stone, compare volumes and repeat the trial with a dry tray and a full bowl. Keep the English challenges on the opening page.
 - **v1.3** — Shorten two English challenges to keep the activity on two pages.
 - **v1.2** — Add checked-science sources, clarify the tray steps, and add a cloth to the materials.
 - **v1.1** — Shorten the English text to fit the printable layout.

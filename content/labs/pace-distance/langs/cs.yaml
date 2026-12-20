@@ -11,16 +11,16 @@ tools:
 steps:
   - 🧑 Na rovině odměř 5 m a označ konce. Přejdi úsek dvakrát běžnou chůzí. Počítej každý došlap včetně prvního na cílové čáře nebo za ní.
   - 🧑 Dospělý vydělí na kalkulačce 1000 cm (to je 10 m) součtem kroků z obou průchodů. Zapiš délku jednoho kroku na celé cm.
-  - Označ jiný rovný úsek do 5 m. Přejdi ho třikrát stejnou chůzí a spočítej kroky. 🧑 Dospělý pokaždé vynásobí kroky délkou kroku.
+  - Vyber rovný úsek do 5 m. Označ konce. Přejdi ho 3× stejně a počítej kroky. 🧑 Dospělý násobí každý počet délkou kroku.
   - ✅ Zapiš odhady v cm. Změř úsek metrem. Který odhad byl nejblíž?
 rows: [Pokus, Kroky, Odhad (cm)]
 variants: ["1", "2", "3"]
 reason: Délku kroku spočítáš z celé trasy a pak ji vynásobíš počtem kroků. Každý krok je ale trochu jiný, proto se odhady liší. Tak si turisté odhadují vzdálenost, když nemají metr.
 help: Ověřte pravidla a počasí. Vyberte suché místo bez provozu. Při změně podmínek zkuste volnou chodbu.
 challenges:
-  - Počítej kroky nahlas s dospělým.
-  - O kolik cm se lišil nejbližší odhad?
-  - Zkrať kroky. Vypočti odhad s původní délkou. Co se změnilo?
+  - U cíle ohlas počet kroků.
+  - O kolik cm byl nejlepší odhad vedle?
+  - Tipni odhad při kratším kroku. Úsek neměň. Ověř.
 how: 🛠️ Připrav měřicí úsek
 why: 💡 Pochop rozdíl
 test: 🧪 Porovnej odhady

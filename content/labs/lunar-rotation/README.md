@@ -20,6 +20,7 @@ The Blender check verified four marks at a radius of 75 cm, chair-foot contact w
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Moon’s near side* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and correct the NHS falls guidance link.
 - **v1.0** — Introduce *Moon’s near side* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

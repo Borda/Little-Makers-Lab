@@ -17,6 +17,7 @@ The model checks that a 5 × 6 cm mask covers one half of a 4 cm sticker, opens 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Glow in the dark* and revise the trial instructions.
 - **v1.0** — Introduce *Glow in the dark* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Light It Up Activity Demo, NOAA Ocean Today. <https://oceantoday.noaa.gov/fullmoon-light-it-up/>. "Phosphorescent materials absorb energy from radiation, like light, and slowly re-emit it." Fetched 2026-12-20.

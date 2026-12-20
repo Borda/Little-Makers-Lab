@@ -31,6 +31,7 @@ The [Blender model](scripts/vibration_isolation.py) checks the [example dimensio
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Quieting vibrations* and revise the trial instructions.
 - **v1.1** — Cite Baylor College of Medicine for sound transmission through solids.
 - **v1.1** — Add checked-science sources and replace the washing-machine example with a sponge isolator.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.

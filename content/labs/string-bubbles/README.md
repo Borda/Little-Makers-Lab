@@ -19,6 +19,7 @@ The assembled loop spans 20 × 16 cm with a measured 72 cm cord path inside a 25
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bubbles on a string* and revise the construction steps.
 - **v1.1** — Refresh the sources and supporting notes for *Bubbles on a string*.
 - **v1.1** — Make the adult help and pace steps clearer, and rewrite the bubble reason.
 - **v1.0** — Introduce *Bubbles on a string* with Czech and English instructions, printable illustrations and a 3D assembly model.

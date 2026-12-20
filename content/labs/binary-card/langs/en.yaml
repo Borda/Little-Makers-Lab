@@ -11,7 +11,7 @@ tools:
   - item: ✂️ Scissors for the adult
 steps:
   - At a table, divide the card into four equal spaces. Write 8, 4, 2, 1 from the left.
-  - For each target, write which numbers you’d leave visible.
+  - Choose a secret target. For each target, first write which numbers you'd show.
   - Cover the others with scraps. Add the visible numbers and write the sum.
   - ✅ Missed the target? Move the covers and retry. Uncover all before the next target.
 rows: [Target, My guess, Sum]
@@ -19,9 +19,9 @@ variants: ["10", "7", "0"]
 reason: Each space is worth double its neighbour. Visible adds its value, covered adds zero.
 help: Prepare the scraps. If one slips, help cover the whole number again.
 challenges:
-  - Cover only 8. How much does the sum fall?
+  - Cover 8. Point to the numbers left.
   - Show 5, 6 and 7 in order.
-  - Write 1 for visible and 0 for covered. How do you write 9?
+  - Start with only 8. Add 1, 2 or 4. Guess and check the changes in total.
 how: 🛠️ Make a counting card
 why: 💡 Understand the sum
 test: 🧪 Try three sums

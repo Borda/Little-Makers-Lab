@@ -14,6 +14,7 @@ The fixed pivots are 12 cm apart. The crank radius is 2 cm and the leg pivots ar
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Walking linkage* and revise the trial heading.
 - **v1.0** — Introduce *Walking linkage* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Coupler Curves of Planar Four-Bar Linkages, McGill University. <https://cim.mcgill.ca/~rmsl/cdenweb/cden_various_files/couplercurve.pdf>. “The trajectory traced by a point P of the couple link of a four-bar linkage, like the one shown in Fig. 1”. Fetched 2026-12-20.

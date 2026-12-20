@@ -26,6 +26,7 @@ Test on a flat indoor floor away from feet. An adult cuts the marked doorway, ke
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Trolley on a slope* and revise the trial heading.
 - **v1.2** — Preserve mounting faces around the doorway, check cap contact and separate the load view from the wheel-gap and height readings.
 - **v1.1** — Clarify the cart build and tipping steps, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.

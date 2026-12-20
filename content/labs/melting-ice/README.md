@@ -35,6 +35,7 @@ The static scene checks placement only. Heat flow, puddle visibility, timing, ph
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Ice on metal and wood* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Ice on metal and wood* and update the supporting notes.
 - **v1.1** — Add checked-science sources and a choking precaution, and clarify the timing and reason wording.
 - **v1.0** — Introduce *Ice on metal and wood* with Czech and English instructions, printable illustrations and a 3D assembly model.

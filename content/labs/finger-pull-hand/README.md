@@ -14,6 +14,7 @@ The Blender model measures the 8 cm palm width, 5, 6 and 5 cm finger lengths and
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Finger-pull hand* and revise the trial instructions.
 - **v1.0** — Introduce *Finger-pull hand* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: 11.1 Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems>. "the tension created by the contraction of the fibers in most skeletal muscles is transferred to the tendons." Fetched 2026-12-20.

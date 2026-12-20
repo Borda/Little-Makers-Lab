@@ -25,6 +25,7 @@ The [model](scripts/food_web.py) builds the card-and-string setup from its [cent
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *String food web* and revise the trial instructions.
 - **v2.0** — Add a worm or fungus challenge showing how the decomposer circle closes, and checked-science sources.
 - **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *Food web made of string* with Czech and English instructions, printable illustrations and a 3D assembly model.

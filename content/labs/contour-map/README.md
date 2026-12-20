@@ -46,6 +46,7 @@ The model treats the cups as straight-walled square frustums. Real pulp cups hav
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Cardboard contour map* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Egg-carton hills*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Cardboard contour map* and update the supporting notes.

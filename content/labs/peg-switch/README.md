@@ -30,6 +30,7 @@ The [Blender assembly](scripts/peg_switch.py) uses the [representative sizes](di
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Clothes peg switch* and revise the trial instructions.
 - **v2.0** — Add an unclip-lead test as a new Improve idea and checked-science sources.
 - **v1.1** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.

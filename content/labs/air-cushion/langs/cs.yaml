@@ -19,12 +19,12 @@ variants: [Zavřené, Otevřené, Zavřené znovu]
 reason: Vzduch z balónku proudí otvorem pod disk a tenká vrstva ho nadzvedne. Disk se stolu skoro nedotýká, proto se o něj méně otírá a dojede dál. Stejně klouže puk na stole na vzdušný hokej.
 help: Jen vy lepte a nafukujte. Zbytky balónku ukliďte. Zastavte před hranou stolu.
 challenges:
-  - Ukaž, kudy uniká vzduch.
-  - Ukaž oba dojezdy. O kolik cm se liší? Co změnil vzduch?
-  - Přilep na stůl papír. Změní se dojezd?
+  - Ohlas dojezd do cíle.
+  - O kolik cm se lišily dva dojezdy bez vzduchu?
+  - Tipni dojezd po papíře.
 how: 🛠️ Postav vznášedlo
 why: 💡 Pochop menší tření
-test: 🧪 Změř dojezd
+test: 🧪 Vyber cíl před okrajem
 improve: 🚀 Vylepši pokus
 gap: Průměr disku
 construction:
@@ -42,5 +42,5 @@ construction:
     ]
   - [
       "Připrav start",
-      "Polož CD na hladký stůl a označ start páskou vedle něj. Zkontroluj, že uzávěr je zavřený a balónek drží. Před hranou stolu nech prostor k zastavení.",
+      "Polož CD na hladký stůl a označ start páskou vedle něj. Zkontroluj, že uzávěr je zavřený a balónek drží. Před hranou stolu nech prostor k zastavení. V dalším kole přilep na stůl papír. Vrať CD na start. Víčko nech ve stejné poloze. Přeměř dojezd se stejně nafouknutým balónkem.",
     ]

@@ -8,7 +8,7 @@ tools:
   - item: ✂️ Scissors, 📏 ruler, ✏️ pencil
 steps:
   - Set A behind rung 0. Put the pin in the inner hole. Turn it downhill.
-  - Turn the crank five times. Which rung holds A?
+  - "Choose a target rung. Turn the crank five times. Which rung does A finish behind?"
   - Reset. Try five turns with the outer hole.
   - ✅ Note rungs and slips. Count a slip when A drops back past a rung it already passed.
 rows: [Hole, Rungs, Slips]
@@ -16,9 +16,9 @@ variants: [Inner, Outer, Difference]
 reason: One catch holds while the other finds a rung. They swap and pull the body up. A ratchet spanner clicks as its catch moves.
 help: Cut the slots, secure the slope and lift the climber to reset it. Stop if it jams or leaves the guides. Keep fingers clear of moving parts.
 challenges:
-  - Show when A holds and when B holds.
-  - Measure both slider strokes on the table.
-  - Predict slips on a shallower slope. Test your guess.
+  - "Count down five turns and call the rung."
+  - "How many rungs apart are the results?"
+  - "Predict slips for both holes. Compare after five turns from rung 0."
 how: 🛠️ Build the climber
 why: 💡 How the catches work
 test: 🧪 Compare two holes

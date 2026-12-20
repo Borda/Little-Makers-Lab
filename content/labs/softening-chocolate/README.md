@@ -38,6 +38,7 @@ The static model establishes fit only. Buoyancy, heat transfer, the smear test, 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Softening chocolate* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Softening chocolate* and update the supporting notes.
 - **v1.1** — Add checked-science sources for melting, cocoa butter, conduction and scald safety.
 - **v1.0** — Introduce *Softening chocolate* with Czech and English instructions, printable illustrations and a 3D assembly model.

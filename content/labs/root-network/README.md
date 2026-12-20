@@ -31,6 +31,7 @@ Invite a friend to predict which collection area will catch more sand. Reset for
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Model root network* and revise the trial instructions.
 - **v1.1** — Match the sand slopes and water pours and collect settled sand after equal waiting times.
 - **v1.0** — Replace inaccessible sources for *Model root network* and update the supporting notes.
 - **v1.0** — Introduce *Model root network* with Czech and English instructions, printable illustrations and a 3D assembly model.

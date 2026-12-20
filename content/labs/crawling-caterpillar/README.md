@@ -16,6 +16,7 @@ Blender checks the 30 cm strip, the label end and the low and high fold geometry
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Crawling caterpillar* and revise the trial instructions.
 - **v1.0** — Introduce *Crawling caterpillar* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Locomotion, ENT 425 General Entomology, North Carolina State University. <https://genent.cals.ncsu.edu/bug-bytes/thorax/locomotion/>. "they hunch the abdomen up toward the thorax, grasp the substrate with their prolegs, and then extend the anterior end as far as possible." Fetched 2026-12-20.

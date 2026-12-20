@@ -27,6 +27,8 @@ The [assembly](scripts/conductivity_tester.py) uses the [dimensions](dimensions.
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Conductivity tester* and revise the trial instructions.
+
 - **v1.1** — Use OpenStax to explain the difference between conductors and insulators.
 
 - **v1.1** — Make adult steps clearer, reword the science reason and add checked-science sources.

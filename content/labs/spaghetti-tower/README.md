@@ -27,6 +27,7 @@ The [model](scripts/spaghetti_tower.py) uses the [dimensions in centimetres](dim
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Spaghetti tower* and revise the trial instructions.
 - Explain outward thrust in the ideal tripod model.
 - **v2.0** — Replace the height test with a coin-loading test of how much each tripod holds.
 - **v1.0** — Introduce *Spaghetti tower* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -16,6 +16,7 @@ The original source reports measurements of an actual travelling front at one en
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Woven stick chain* and revise the trial instructions.
 - **v1.0** — Introduce *Woven stick chain* with a bilingual card, illustrations, a checked 3D model and an Australian National University chain reaction reference.
 
 [^1]: Chain reaction, Australian National University College of Science and Medicine. <https://science.anu.edu.au/engagement/science-lab-experiments-home-school/chain-reaction>. "As the craft sticks are woven together, they become slightly bent and twisted. This stores energy in the wood." Fetched 2026-12-20.

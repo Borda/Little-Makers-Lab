@@ -11,16 +11,16 @@ tools:
 steps:
   - Vynuluj váhu s prázdným kelímkem. Odvaž 100 g vody. Stejně odvaž 100 g písku. Oba kelímky zakryj a dej do misky.
   - 🧑 Dospělý přileje do misky 3 cm vody o 38 °C. Každé 2 min odklop víčka a změř teplotu. Vyndej kelímky při shodě nad 30 °C.
-  - Osuš kelímky, dej je na tác a spusť stopky. Měř uprostřed vzorků a zakryj je.
+  - Zvol zásobník. Osuš kelímky. Na tácu spusť stopky. Měř uprostřed a zakryj.
   - ✅ Zapiš ustálené údaje hned, pak po 5 a 10 min od startu. Sondu vždy otři.
 rows: [Čas, Voda (°C), Písek (°C)]
 variants: [Start, 5 min, 10 min]
-reason: Voda potřebuje na ohřátí víc tepla než písek, takže víc tepla drží a chladne pomaleji.
+reason: Voda potřebuje na stejný ohřev víc tepla než písek. Víc ho drží a chladne pomaleji.
 help: Pomozte s vlažnou lázní a sondou. Stůl má být mimo průvan. Při rozlití zastavte a tác osušte.
 challenges:
-  - Ukaž, které číslo po čekání kleslo.
-  - Porovnej pokles obou teplot v °C.
-  - Odhadni výsledek po prohození míst kelímků. Ověř ho.
+  - Ohlas teplejší nádobu.
+  - O kolik °C vychladly?
+  - Tipni pokles po výměně. Zkus návod na str. 2.
 how: 🛠️ Připrav oba vzorky
 why: 💡 Pochop, jak voda ukládá teplo
 test: 🧪 Změř chladnutí
@@ -38,5 +38,5 @@ construction:
     ]
   - [
       "Spusť stopky",
-      "Osuš kelímky a postav je na tác. Spusť stopky. Měř uprostřed vzorku a hned zakryj. Sondu vždy otři.",
+      "Osuš kelímky a postav je na tác. Spusť stopky. Měř uprostřed a hned zakryj. Sondu vždy otři. U výzvy obnov v lázni první teplotu, na tácu prohoď místa a znovu změř pokles za 10 min.",
     ]

@@ -16,6 +16,7 @@ The model checks eight 2 cm panels, including the two feet, three crests 1.732 c
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper shock absorber* and revise the trial instructions.
 - **v1.1** — Start each drop with a fresh concertina and measure clearance from the underside of the block.
 - **v1.0** — Replace inaccessible sources for *Paper shock absorber* and update the supporting notes.
 - **v1.0** — Introduce *Paper shock absorber* with Czech and English instructions, printable illustrations and a 3D assembly model.

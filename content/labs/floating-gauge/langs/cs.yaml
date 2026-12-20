@@ -16,17 +16,18 @@ steps:
   - Nalij 100 ml. Nech víčko plavat otvorem nahoru. ⏳ Počkej, až se voda uklidní. Uvolni víčko, pokud se drží stěny.
   - Podívej se z výšky horního okraje víčka. Vyznač jeho výšku na pásce. 📏 Měř od tácu.
   - Přilévej po 100 ml mimo víčko. Při 200 a 300 ml opět znač a měř. Zapiš výšky a mezery. První mezeru vynech.
+
 rows: [Voda, Výška (cm), Mezera (cm)]
 variants: [100 ml, 200 ml, 300 ml]
 reason: Voda víčko nadnáší, a tak ho zvedá s hladinou. Mezi svislými stěnami ji stejné dávky zvednou stejně. Podobnou stupnici má odměrka.
 help: Buďte u pokusu. Při rozlití zastavte a utřete vodu. Nakonec nádobu vylijte. Víčko držte mimo dosah dětí do tří let.
 challenges:
-  - Ukaž značku pro nejvíc vody.
-  - Vylij vodu. Nalij znovu dvakrát 100 ml. Vrátí se víčko k druhé značce?
-  - Jaké budou mezery v širší nádobě? Ověř to.
+  - Ukaž kotviště plováku pro 300 ml.
+  - Změř rozdíl dvou skoků v mm.
+  - Tipni výšku. Vylij a nalij 200 ml naráz. Přeměř.
 how: 🛠️ Připrav ukazatel
 why: 💡 Pochop, proč víčko stoupá
-test: 🧪 Změř výšku značek
+test: 🧪 Tipni další výšku
 improve: 🚀 Vylepši měření
 gap: Jedna dávka
 construction:

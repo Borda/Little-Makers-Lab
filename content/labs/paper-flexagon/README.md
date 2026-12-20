@@ -15,6 +15,7 @@ The model reflects the strip at three successive creases. The ten equilateral pa
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper flexagon* and revise the trial instructions.
 - **v1.0** — Introduce *Paper flexagon* as a Czech and English activity card with illustrations, a checked 3D model and a printable template.
 
 [^1]: *Hexaflexagons*, University of Queensland School of Mathematics. <https://www.maths.uq.edu.au/ClubInfinity/Newsletters/12/hexaflex.html>. “The trihexaflexagon has three different faces.” Fetched 2026-12-20.

@@ -1,12 +1,12 @@
 title: Provázková lanovka
-question: 🔮 Odhadni – Pojede kabinka rychleji, když zvedneš horní stanici?
+question: 🔮 Odhadni – Na které dráze dovezeš cestující až do stanice?
 materials:
   - item: 🧶 Hladký tenký provázek
     detail: 40 cm
   - item: 🥤 Rovné brčko
     detail: 8 cm
-  - item: 📄 Papír
-    detail: 8 × 5 cm
+  - item: 📄 Bílý kancelářský papír
+    detail: list A4
   - item: 🟨 Lepicí páska
 tools:
   - item: 📏 Pravítko
@@ -16,18 +16,18 @@ tools:
   - item: ✏️ Pastelky
     alternative: tužka
 steps:
-  - ✏️ Nakresli na papír okna. 🟨 Na delší hranu přilep brčko. Konce nech volné.
-  - Protáhni provázek brčkem. Páskou označ stanice 5 cm od každého konce.
-  - 🧑 Dospělý drží značky nad stolem. 📏 Naměř 8 cm k cíli a 10 cm ke startu.
-  - Tipni si. Pusť kabinku ze startu bez postrčení. Zapiš, zda stála, jela pomalu, či rychle. 🧑 Zvedněte jen start na 18 cm a pak na 26 cm. Jízdu vždy zopakuj.
-rows: [Výška startu, Můj tip, Jízda]
+  - Nakresli cestující do oken šablony. Slož a slep kabinku.
+  - Přilep brčko doprostřed střechy. Provleč provázek. Vyznač stanice 5 cm od konců.
+  - Pojmenuj stanice. 🧑 Dospělý drží značky nad stolem. Cíl je 8 cm vysoko, start 10 cm.
+  - Pro každou výšku si tipni. Posuň brčko ke startovní značce. Kabinku pusť bez postrčení. Zapiš, kam dojela. Vrať ji na start. S dospělým změň jen výšku startu na 18 cm a 26 cm.
+rows: [Start, Můj tip, Kam dojela]
 variants: [10 cm, 18 cm, 26 cm]
-reason: Vyšel ti tip? Čím je dráha strmější, tím větší část tíže táhne kabinku po provázku dolů. Tření ji brzdí, a na mělké dráze zvítězí.
-help: Doma držte provázek rovně, dál od krku a batolat. Zamotá se? Pusťte ho.
+reason: Tíha táhne kabinku po strmější dráze silněji. Tření ji brzdí. Obojí působí i na skluzavce. Vyšel ti tip?
+help: Uvnitř držte provázek napnutý, dál od krku a batolat. Při zamotání jej hned pusťte.
 challenges:
-  - Ukaž nejstrmější dráhu.
-  - Kolikrát ze tří dojede z 18 cm? Porovnej tipy s kamarádem.
-  - Jak nízko můžeš začít a ještě dojet?
+  - Zahlas stanici, když do ní kabinka dojede.
+  - Tipni počet dojezdů z 18 cm. Pusť kabinku třikrát.
+  - Tipni nejnižší start nad cílem. Zkoušej po 1 cm.
 how: 🛠️ Postav lanovku
 why: 💡 Pochop jízdu
 test: 🧪 Vyzkoušej tři výšky
@@ -35,18 +35,21 @@ improve: 🚀 Vylepši lanovku
 gap: Mezi značkami
 construction:
   - [
-      "Vystřihni kabinku",
-      "Na papíře odměř obdélník 8 × 5 cm a vystřihni ho. Delší stranu otoč nahoru. Nakresli pod ní okna a nahoře nech místo na pásku.",
+      "Vystřihni síť a nakresli cestující",
+      "Vystřihni šablonu po obrysu. Nakresli cestující do bílých oken na obou dlouhých stěnách. Dokonči je před první jízdou, ať máš pro všechny jízdy stejnou kabinku.",
+    ]
+  - [
+      "Slož kabinku",
+      "Polož síť obrázky dolů. Ohnutím čtyř stěn vzhůru obklop střechu. Každý ze čtyř svislých rohů slep zvenčí. Přiklop dno a přelep jeho tři volné hrany. Otoč kabinku střechou nahoru.",
     ]
   - [
       "Připevni brčko",
-      "Ustřihni rovný kus brčka dlouhý 8 cm. Přilož ho k horní hraně kabinky. Dvěma proužky pásky ho přichyť k papíru. Oba otvory nech volné.",
+      "Ustřihni 8 cm rovného brčka. Polož ho na čáru uprostřed střechy tak, aby na obou koncích přečnívalo o 1 cm. Přelep ho napříč dvěma pásky. Oba otvory nech volné. 💡 Rychlá verze. Přilep brčko podél delší hrany papíru 8 × 5 cm. Při všech jízdách použij stejnou kabinku.",
     ]
   - [
-      "Navlékni kabinku",
-      "Ustřihni 40 cm hladkého provázku. Narovnej špičku a po kouskách ji zasouvej do brčka. Až vykoukne na druhé straně, přetáhni kabinku doprostřed.",
+      "Připrav obě stanice",
+      "Protáhni brčkem 40 cm provázku. Přehni kousek pásky přes provázek 5 cm od každého konce. 🧑 Dospělý drží značky napnuté nad stolem. Ručně posuň kabinku od značky ke značce. Ověř, že visí rovně a nikde nedrhne. Když se rozlepí, jízdu zastav.",
     ]
-  - [
-      "Vyznač stanice",
-      "Od každého konce naměř 5 cm a přehni tu přes provázek kousek pásky. 🧑 Dospělý drží značky nad stolem. Zkus, zda kabinka mezi nimi lehce klouže.",
-    ]
+craft_link: Šablona
+craft_title: Síť kabinky
+craft_hint: Vystřihni síť po plné čáře. Přerušované čáry jsou ohyby. Tenká čára uprostřed střechy ukazuje, kam položíš brčko. Okna nech bílá a nakresli do nich cestující.

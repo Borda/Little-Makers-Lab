@@ -25,6 +25,7 @@ The [geometry check](scripts/dark_surface.py) measured two 10 cm squares spaced 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Dark and light paper* and revise the trial instructions.
 - **v1.2** — Explain how the paper test adapts UCAR’s surface temperature activity.
 - **v1.2** — Cite the University of Alaska Museum of the North for comparing black and white surfaces.
 - **v1.2** — Add checked-science sources for dark and light surface absorption.

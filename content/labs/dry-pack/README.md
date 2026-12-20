@@ -17,6 +17,7 @@ In the [measured geometry](dimensions.yaml), the starting bag is 15 × 22 cm. Wi
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A roll-top bag* and revise the trial instructions.
 - Replace trade guidance with a safety source and bound the clipped-fold model.
 - **v1.1** — Replace inaccessible sources for *A roll-top bag* and update the supporting notes.
 - **v1.1** — Add checked-science sources for the bag safety claim and mark the fold claim unverified.

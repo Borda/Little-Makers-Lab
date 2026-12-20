@@ -24,6 +24,7 @@ An adult secures the stack and keeps the ruler from slipping. Stop if the stack 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Charged paper pendulum* and revise the trial instructions.
 - **v1.1** — Add checked static-charge sources and explain the ball's jump after contact.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Charged paper pendulum* with Czech and English instructions, printable illustrations and a 3D assembly model.

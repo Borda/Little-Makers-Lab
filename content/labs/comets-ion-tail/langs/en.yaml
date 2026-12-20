@@ -10,8 +10,8 @@ tools:
 steps:
   - Draw the track and stops A, B and C as shown. Add arrows pointing right between them.
   - Cut a 2 cm circle. Tape one ribbon end to its centre.
-  - Guess the tail's direction. Slide the circle from A to C. At each stop, extend the line from the Sun with the ribbon.
-  - ✅ As the circle moves, is the ribbon tip ahead, beside or behind? Record it. Return to A.
+  - Pick a stop and predict the tail. Move the disc from A to C. At each stop aim the ribbon along the line from Sun through disc.
+  - ✅ Note if the ribbon end is ahead, beside or behind the disc in the direction of travel. Reset to A.
 rows: [Stop, Guess, Ribbon tip]
 variants: [A, B, C]
 reason: The solar wind sweeps charged gas from the comet away from the Sun, forming the ion tail.
@@ -22,9 +22,9 @@ test: 🧪 Compare three stops
 improve: 🚀 Improve the comet’s pass
 gap: Stops along the track
 challenges:
-  - Show when the tail points sideways.
-  - Count the stops with the tail ahead.
-  - Guess where the tail points from C to A. Test it.
+  - Show a tail pointing ahead.
+  - How often was the tail ahead?
+  - Predict tails ahead on return. Count at the same stops.
 construction:
   - [
       Mark the stops,

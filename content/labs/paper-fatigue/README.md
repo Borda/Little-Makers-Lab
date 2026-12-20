@@ -25,6 +25,7 @@ The [scene](scripts/paper_fatigue.py) checks all nine material and pose combinat
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper fatigue* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - Source paper folding and flex fatigue, and qualify the paper-clip analogy.
 - **v1.1** — Replace inaccessible sources for *Paper fatigue* and update the supporting notes.

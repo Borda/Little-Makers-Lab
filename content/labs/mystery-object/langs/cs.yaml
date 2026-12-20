@@ -9,16 +9,16 @@ tools:
 steps:
   - Prohlédni si 3 díly. Napiš „Je to koule?“ a přikresli šipky ANO a NE.
   - Za ANO nakresli míček. Za NE napiš „Je to kostka?“ a větvi ke kostce (ANO) a kvádru (NE).
-  - Kamarád nebo dospělý tajně zvolí díl. Tipni počet otázek. Ptej se shora a sleduj šipky ANO či NE.
+  - "Kamarád nebo dospělý tajně zvolí díl. Tipni počet otázek. Ptej se shora a sleduj šipky ANO či NE. Vyber si první tajný předmět pro výměnu rolí."
   - ✅ Ukaž výsledek, ověř ho a zapiš počet otázek. Zkus i další dva díly.
 rows: [Tajný díl, Tip otázek, Počet otázek]
 variants: [Míček, Kostka, Kvádr]
 reason: Každá odpověď tě pošle po jedné větvi. Na konci zůstane jediná možnost.
 help: Připravte velké díly bez volných částí. Pomozte zapsat otázky. Když dítě hraje samo, tajně zvolte díl.
 challenges:
-  - Ukaž, kde se cesta rozděluje.
-  - Porovnej počty otázek pro míček a kvádr.
-  - Začni otázkou na kostku. Překresli a ověř mapu.
+  - "Zahraj si na stopaře. Po odpovědi ukaž šipku, kterou se vydáš."
+  - "O kolik otázek déle hledáš kvádr než míček?"
+  - "Tipni počty po změně první otázky na kostku. Se stejnými třemi díly ověř obě mapy odshora."
 how: 🛠️ Postav mapu otázek
 why: 💡 Pochop větvení
 test: 🧪 Vyzkoušej tři tajné díly

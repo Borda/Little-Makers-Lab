@@ -23,6 +23,7 @@ Checked the standalone illustrated and vector A4 pages in `build/labs/cs/muddy-w
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cloudy water* and revise the construction steps.
 - **v1.1** — Add checked-science section with sources on cloudy and clear-looking water safety.
 - **v1.0** — Split drawing sources onto one element per line. Rendered artwork is unchanged.
 - **v1.0** — Introduce *Cloudy water* with Czech and English instructions, printable illustrations and a 3D assembly model.

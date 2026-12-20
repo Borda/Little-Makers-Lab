@@ -26,6 +26,8 @@ The [model](scripts/magnetic_maze.py) checked a 26 × 24 cm board spanning two e
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Magnetic maze* and revise the trial instructions.
+
 - **v2.0** — Refresh the sources and supporting notes for *Magnetic maze*.
 
 - **v2.0** — Replace the new-bend challenge with a test of how many stacked cards the clip follows.

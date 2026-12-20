@@ -8,7 +8,7 @@ tools:
   - item: ✏️ Pastelky
     alternative: tužka
 steps:
-  - "Překresli mapu a pod ni časovou čáru 9.00–9.30 s čárkou na každou minutu. Víčko je cestující: jede po mapě, čas počítej na čáře. Startuj z A v 9.00."
+  - "Překresli mapu a pod ni časovou čáru 9.00–9.30 s čárkou na každou minutu. Víčko je cestující: jede po mapě, čas počítej na čáře. Startuj z A v 9.00. Pojmenuj zastávku B."
   - Přímá jízda do C trvá 20 min. V kolik tam budeš?
   - Zkus jet přes B. Do B jedeš 7 min. Další spoj jede v 9.09. Počkej na něj v B. Do C pojedeš 8 min.
   - ✅ Zapiš čekání a příjezd do C. Opakuj s odjezdem z B v 9.12 a 9.16. Kdy vyhraje přímá jízda?
@@ -17,9 +17,9 @@ variants: ["9.09", "9.12", "9.16"]
 reason: Cesta přes B zabere jízdu i čekání na spoj. Když ti první spoj ujede, čekání se prodlouží a přímá jízda dorazí dřív. Znáš to ze zastávky, kde ti autobus ujel.
 help: Pomozte počítat minuty po čárkách. Místo víčka dejte malým dětem složený papír.
 challenges:
-  - Ukaž, kde čekáš na spoj.
-  - Kdy obě cesty trvají stejně?
-  - Do B dojedeš o 3 min později. Který spoj teď stihneš nejdřív?
+  - "Ohlas, na který spoj čekáš."
+  - "Porovnej příjezdy pro 9.09 a 9.16."
+  - "Start vždy A v 9.00. Který odjezd z B dá shodu? Ověř tip."
 how: 🛠️ Nakresli mapu a vyraz
 why: 💡 Započítej čekání
 test: 🧪 Porovnej tři odjezdy

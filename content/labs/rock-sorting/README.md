@@ -16,6 +16,7 @@ The studio fitted six specimens of 3.6–4.3 cm length on 7 × 11 cm cards, with
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Pebble sorting key* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and clarify the hand-lens and rock-naming reasons.
 - **v1.0** — Introduce *Pebble sorting key* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

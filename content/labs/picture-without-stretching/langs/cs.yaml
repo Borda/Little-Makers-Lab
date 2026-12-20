@@ -9,16 +9,16 @@ tools:
 steps:
   - U stolu narýsuj pod sebe tři sítě po 6 sloupcích a 4 řadách. Políčka (šířka × výška) mají 1 × 1, 2 × 1 a 2 × 2 cm.
   - Do první sítě překresli míč a šikmou čáru podle šesti teček na obrázku.
-  - Od levého horního rohu spočítej sloupce a řady ke každé tečce. Označ stejné průsečíky v obou kopiích. Nakresli míč přes čtyři tečky a spoj konce čáry pravítkem.
+  - Vyber mřížku pro plakát s kulatým míčem. Od levého horního rohu spočítej sloupce a řady ke každé tečce. Označ stejné průsečíky v obou kopiích. Nakresli míč přes čtyři tečky a spoj konce čáry pravítkem.
   - ✅ Změř šířku a výšku míče ve všech sítích. Zapiš je a porovnej tip. U každé čáry měř od levého konce 2 cm doprava. O kolik cm tam čára stoupá?
 rows: [Políčko (cm), Šířka (cm), Výška (cm)]
 variants: ["1 × 1", "2 × 1", "2 × 2"]
 reason: V širších políčkách se míč roztáhne do stran. Když oba rozměry políčka zvětšíš stejně, míč zůstane kulatý a čára stejně strmá. Tak můžeš zvětšit i fotku.
 help: Ukažte počítání od rohu, když se dítě v síti ztratí.
 challenges:
-  - Která čára vypadá nejplošší? Pozvi někoho k tipování.
+  - Vystav plakát s nejkulatějším míčem.
   - O kolik centimetrů se liší rozměry míče v prostřední síti?
-  - Zopakuj pokus s políčky 1 × 2 cm. Jak se změní strmost čáry?
+  - Tipni stoupání na 2 cm. Dej stejné tečky do sítě 1 × 2 cm a změř ho.
 how: 🛠️ Překresli obrázek
 why: 💡 Odhal změnu tvaru
 test: 🧪 Změř míč

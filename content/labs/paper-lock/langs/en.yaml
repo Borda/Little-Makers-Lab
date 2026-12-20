@@ -33,7 +33,7 @@ steps:
 tips:
   - "Check • The centre lines on A and B still cross over the window in M when you slide the bolts."
 run: 🧪 Test every setting
-runsub: First predict which pairs of numbers let the paper key through.
+runsub: "First predict which pairs of numbers let the paper key through. Choose what the lock guards."
 trial_steps:
   - [
       Set up the first pair,
@@ -62,9 +62,9 @@ checks:
 tasks: 🚀 Improve the lock
 improve: "Think of a situation where two conditions both have to be met."
 challenges:
-  - Play locksmith. Move one bolt and show whether a window appears.
-  - Start with the lock open and move only A. How many fewer times out of three does the key pass?
-  - Cover the numbers beside the marks for B with tape and swap them. Predict the new pair and test it.
+  - "Let someone try a pair of numbers. Call out whether the key reaches its line."
+  - "Start with an open lock and move only A. How many fewer passes do you get out of three?"
+  - "Predict passes after moving only B. Start from the open pair three times and leave the key free to stop."
 legend: "M mat / A and B bolts / K key / Cut the red lines with scissors or ask an adult to cut the windows."
 everyday_title: Garden light with a sensor
 everyday: Some garden lights come on only when it is dark and their sensor detects movement. Can you spot the sensor on one?

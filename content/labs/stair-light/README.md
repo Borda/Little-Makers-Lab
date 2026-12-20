@@ -21,6 +21,7 @@ The [model](scripts/stair_light.py) uses the [dimensions in centimetres](dimensi
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Stair light* and revise the trial instructions.
 - **v1.0** — Introduce *Stair light* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^stairs-loop]: Circuit Design, Yini He and Duoer Zhang, University of California, Santa Barbara Physics Circus, version 2. <https://circus.physics.ucsb.edu/2021/01/04/circuit-design/>. "SW1 connects to the top line. SW2 connects to the bottom line." Fetched 2026-12-20.

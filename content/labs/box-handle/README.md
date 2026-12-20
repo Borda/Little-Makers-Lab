@@ -15,6 +15,7 @@ The studio measured 2 cm openings through both layers, a 1 cm lift and 5 cm of r
 
 ## 📝 Changelog
 
+- **v2.0** — Clarify strip dimensions and compare a second opening with the same load.
 - **v1.0** — Introduce *Box handle* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Fundamentals of Railway Track Engineering, Section IV, University of Illinois RailTEC, § IV.7. <https://railtec.illinois.edu/wp/wp-content/uploads/04-Fundamentals-of-Railway-Track-Engineering-Section-IV-Kerr-2003.pdf#page=46>. "This, in turn, increases the stresses there causing stress concentrations at the hole". Fetched 2026-12-20.

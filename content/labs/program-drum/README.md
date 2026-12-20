@@ -69,6 +69,7 @@ The 4–5 cm cups, the 3 cm depth, the 0.7 cm narrowing to the floor and the 0.5
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Program drum* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Egg-box program*, with numbered pictures, adult marks and a print-size check, and update the supply list, update the adult help.
 - **v1.0** — Introduce *Program drum* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

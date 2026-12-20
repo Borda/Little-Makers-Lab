@@ -12,6 +12,7 @@ The rear radii are 2.5 and 2.3 cm, with a 10 cm track and axle spacing. The rear
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Box chassis* and revise the trial instructions.
 - **v1.0** — Introduce *Box chassis* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Contemporary Mathematics, §10.4 Polygons, Perimeter, and Circumference, OpenStax. <https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference>. “Because this ratio is constant, our formula is accurate for any size circle.” Fetched 2026-12-20.

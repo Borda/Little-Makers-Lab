@@ -23,6 +23,7 @@ Use two sheets of card at a dry, flat table. An adult can help with measuring an
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Tank level switch* and revise the trial instructions.
 - **v1.0** — Introduce *Tank level switch* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Foundations of Embedded Systems, University of Iowa, Self-Regulating Switching Thermostat, p. 3. <https://homepage.cs.uiowa.edu/~tinelli/classes/4980/Spring20/notes/chap9a.pdf#page=3>. "State machine with two modes: on and off" Fetched 2026-12-20.

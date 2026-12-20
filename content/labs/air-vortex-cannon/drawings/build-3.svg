@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-<g transform="translate(40 14) scale(2.4)"><g transform="translate(77 -4)" stroke="#26525f" stroke-width="2">
+<g transform="translate(20 6) scale(2.15)"><g transform="translate(77 -4)" stroke="#26525f" stroke-width="2">
 <path d="M1 3 39 3 46 12 46 62 8 62 1 54Z" fill="#467e8b"/>
 <path d="M8 16H45 M8 29H45 M8 42H45 M8 55H45" stroke="#ecdec4" stroke-width="6"/>
 <path d="M1 3 39 3 46 12 8 12Z" fill="#78a8a9"/>
@@ -9,5 +9,14 @@
 <path d="M1 3 39 3 46 12 8 12Z" fill="#78a8a9"/>
 </g><path d="M28 30 l78 -27 13 3 -78 28Z" fill="#eab249" stroke="#866129" stroke-width="2"/>
 <path d="M66 20 l11 -4 0 39 -11 4Z" fill="#d64e42" stroke="#9d3937" stroke-width="2"/></g>
-<path d="M36 194h278" stroke="#67777a" stroke-width="2"/><text x="158" y="217" text-anchor="middle" font-family="Noto Sans" font-size="25" font-weight="700" fill="#234365">20 cm</text><text x="352" y="167" text-anchor="middle" font-family="Noto Sans" font-size="25" font-weight="700" fill="#234365">13 cm</text>
+<g fill="none" stroke="#21567d" stroke-width="2">
+  <path d="M138 187V209M203 134V209M138 199H203"/>
+  <path d="M145 195L138 199L145 203M196 195L203 199L196 203"/>
+  <path d="M290 23H306M290 131H306M299 23V131"/>
+  <path d="M295 30L299 23L303 30M295 124L299 131L303 124"/>
+</g>
+<g font-family="Noto Sans, sans-serif" font-size="26" font-weight="700" fill="#234365">
+  <text x="211" y="208">20 cm</text>
+  <text x="311" y="86">13 cm</text>
+</g>
 </svg>

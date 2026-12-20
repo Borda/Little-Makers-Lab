@@ -22,6 +22,7 @@ The [geometry](dimensions.yaml) and [Blender setup](scripts/grease_trace.py) sho
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Fat detective* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Clarify the reason with a greasy paper bag example and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.

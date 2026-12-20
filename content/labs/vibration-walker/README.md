@@ -12,6 +12,7 @@ The model checks a 9 × 5 cm support, 10 × 5 cm saddle, 18° tuft slope and 30 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Vibration walker* and revise the trial heading.
 - **v1.0** — Introduce *Vibration walker* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Dynamics and Steering of a Vibration-Driven Bristle Bot In a Pipe System, Clemson University. <https://open.clemson.edu/all_theses/3967/>. “This motion is primarily driven by stick-slip dynamics resulting from asymmetric frictional forces applied at the bristle tips.” Fetched 2026-12-20.

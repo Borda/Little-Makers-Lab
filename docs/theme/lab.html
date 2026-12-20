@@ -233,6 +233,21 @@ preview(index) %} {% if lab.sheets[index] %}
       {% endfor %}
     </ul>
   </section>
+  <section class="lab-section">
+    <h2>{{ text.play_title | e }}</h2>
+    <p>{{ text.play_hint | e }}</p>
+    <div class="lab-supplies">
+      <section>
+        <h3>{{ text.play_family | e }}</h3>
+        <p>{{ lab.play.family | e }}</p>
+      </section>
+      <section>
+        <h3>{{ text.play_discovery | e }}</h3>
+        <p>{{ lab.play.discovery | e }}</p>
+      </section>
+    </div>
+    <a href="{{ downloads }}/play.pdf#page={{ lab.play_page }}">{{ text.play_title | e }} · PDF ↗</a>
+  </section>
   {% if t.extension_title %}
   <section class="lab-stage">
     <div>

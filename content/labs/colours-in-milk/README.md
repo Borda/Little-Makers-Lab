@@ -19,6 +19,7 @@ The two dishes specify the same 30 mL fill and a 1 cm colour offset. The model c
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Colours in milk* and revise the trial instructions.
 - **v1.0** — Introduce *Colours in milk* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Biochemist: Milk on the Move, Oregon State University Extension, p. 2. <https://extension.oregonstate.edu/sites/extd8/files/documents/10551/stemactivity-biochemist-milkonmovelesson.pdf#page=2>. "The soap reduces the surface tension of the milk freeing the food color to flow." Fetched 2026-12-20.

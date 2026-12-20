@@ -20,6 +20,7 @@ The [model](scripts/parcel_loading.py) uses the [dimensions](dimensions.yaml) to
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Parcels in a delivery van* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - Source loading in reverse delivery order.
 - **v1.1** — Add checked-science sources, a scissors-safety note and an extra loading reason sentence.

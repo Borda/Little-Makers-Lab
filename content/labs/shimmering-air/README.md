@@ -20,6 +20,7 @@ The [scene](scripts/shimmering_air.py) checks two illustrative eye heights of 35
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Heat shimmer* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Heat shimmer* and update the supporting notes.
 - **v1.2** — Add checked-science sources behind the heat shimmer explanation and the heat safety advice.
 - **v1.1** — Shorten the English text to fit the printable layout.

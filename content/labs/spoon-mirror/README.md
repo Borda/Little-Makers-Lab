@@ -19,6 +19,7 @@ The studio stages a 17.80 cm steel spoon with a fitted handle. The centre-to-rim
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Spoon mirror* and revise the trial instructions.
 - **v1.1** — Reword the steps and reason for the mirror images and add checked-science sources.
 - **v1.0** — Introduce *Spoon mirror* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

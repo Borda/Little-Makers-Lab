@@ -50,6 +50,7 @@ The optional craft page turns the drawn flowers into standing ones. The paper-st
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Flower pollen transfer* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Egg-carton flowers*, with numbered pictures, adult marks and a print-size check, and update the supply list, update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Clarify the pollen transfer reason, add a new-strip step and cite checked-science sources.

@@ -12,6 +12,7 @@ Use a flat indoor table, reused packaging, a soft band and scraps. Incremental m
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Truss tower* and revise the trial instructions.
 - **v1.0** — Introduce *Truss tower* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: *Design of Steel Structures*, Indian Institute of Technology Madras, §1.1.2. <https://archive.nptel.ac.in/content/storage2/courses/105106113/3_multi_storey/1_introduction.pdf#page=6>. "Usually bracings are provided sloping in all four directions because they are effective only in tension and buckle easily in compression." Fetched 2026-12-20.

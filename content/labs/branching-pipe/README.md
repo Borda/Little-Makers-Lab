@@ -19,6 +19,7 @@ The model checks two 15.00 cm routes on 1.00 cm centres at the clay plug. The tw
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Pipe junction* and revise the construction steps.
 - Drop the tubing shop address and keep the listed price.
 - Source flow division by resistance.
 - **v1.1** — Rewrite the steps and reason, add checked-science sources and an adult pinching step.

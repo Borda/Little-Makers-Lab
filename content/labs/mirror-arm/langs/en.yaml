@@ -18,12 +18,12 @@ variants: [Lower, Upper, Difference]
 reason: Moving the arm moves its piston. Water carries pressure to the other piston. Brake fluid carries pressure from the pedal to the brakes.
 help: Adult help with water is strongly advised. Make holes. Fill and connect the tubes. Stop at a jam or leak. Keep fingers clear of joints.
 challenges:
-  - Point to both pistons on the first tube.
-  - Ask a friend to guess B’s change. Show your reading.
-  - Halve the move at the same joint. Compare the difference.
+  - Point to the leading arm.
+  - How many degrees off was your guess?
+  - Predict a half-step.
 how: 🛠️ Build the pair
 why: 💡 Understand the transfer
-test: 🧪 Measure angle changes
+test: 🧪 Choose a dance step
 improve: 🚀 Improve the comparison
 gap: Leader and copy
 construction:
@@ -41,5 +41,5 @@ construction:
     ]
   - [
       Read the angles,
-      "Mark the start positions on A and B. Place the protractor centre on the joint. Align zero with level for the lower joint and with the lower link for the upper joint. Mark A at −10° for the lower test and +5° for the upper test. For B’s dry fit, use −14° for the lower joint and +2° for the upper joint. Measure B’s change from its own start mark.",
+      "Mark the start positions on A and B. Place the protractor centre on the joint. Align zero with level for the lower joint and with the lower link for the upper joint. Mark A at −10° for the lower test and +5° for the upper test. For B’s dry fit, use −14° for the lower joint and +2° for the upper joint. Measure B’s change from its own start mark. Reset to the marks and predict B’s movement for half a step on A. Move the same joint and remeasure the angle.",
     ]

@@ -42,6 +42,7 @@ Use only the LED torch indoors, never sunlight. Keep the light away from faces. 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Indoor pinhole camera* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Indoor pinhole camera* and update the supporting notes.
 - **v1.1** — Add checked-science sources on the pinhole image and note the unverified torch-light safety point.

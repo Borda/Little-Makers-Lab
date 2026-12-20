@@ -27,6 +27,7 @@ The number of falling pieces depends on friction, soft foam and the accuracy of 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Staggered brickwork* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - Cite adult supervision for foam cutting.
 - **v1.1** — Add checked-science sources on running bond and reword the reason about offset blocks.

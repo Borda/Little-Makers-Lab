@@ -19,6 +19,7 @@ The model measured 34 cm between notches and floor clearances of 12.97 cm at lev
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Coat hanger scales* and revise the trial heading.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Coat hanger scales* and update the supporting notes.
 - **v1.1** — Reword the prediction question, add checked-science sources and a tape-levelling adjustment step.

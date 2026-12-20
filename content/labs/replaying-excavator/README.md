@@ -18,6 +18,7 @@ The swept nominal actuator pin spacing is 8.15–10.54 cm for A and 7.78–9.65 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Replaying excavator* and revise the trial instructions.
 - **v1.0** — Introduce *Replaying excavator* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^loom]: Jaquard Loom Punched Cards, The National Museum of Computing, hosted by Google Arts & Culture. <https://artsandculture.google.com/asset/jaquard-loom-punched-cards-joseph-marie-jacquard/NwHe1wubA-WW-Q?hl=en>. "The Jacquard Loom mechanism used pins to locate the position of the holes on the card." Fetched 2026-12-20.

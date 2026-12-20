@@ -9,7 +9,7 @@ tools:
   - item: ✏️ Pencil
 steps:
   - 🧑 Cut 5 cards, each 5 × 5 cm. Draw a level board on one side and a tilted board on the other.
-  - Set out row 1 on the table. Cut a strip from the spare paper. Draw both positions on it. Put your finger on level. Start at zero. Write your guess.
+  - "Lay out row 1 on a table. Draw both positions on a strip. Point at the flat board. Predict the score from 0."
   - Read from the left. Score a point only when your finger is on level and the card shows a tilted board. Move your finger to match the card. Record the running score.
   - ✅ Compare the score with your guess. Try the other rows. Always reset to zero with your finger on level.
 rows: [Row, My guess, Points]
@@ -17,9 +17,9 @@ variants: ["1", "2", "3"]
 reason: Your finger marks the last position, so a held tilt scores once. A counter can count a long button press as one press in the same way.
 help: Help with scissors as needed. Use a level table.
 challenges:
-  - Find two tilted boards side by side.
-  - Which row has the most tilt starts?
-  - Try scoring every tilted card. What changes?
+  - "Clap for each point."
+  - "Which row starts a tilt most often?"
+  - "Predict slopes together and with a flat card between. Start from 0."
 how: 🛠️ Make the cards
 test: 🧪 Try the counter
 why: 💡 Understand when to score

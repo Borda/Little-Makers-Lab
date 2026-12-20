@@ -21,6 +21,7 @@ The [local model](scripts/towel_absorption.py) measured a 5.00 cm cup opening an
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Towel absorbency* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Towel absorbency* and update the supporting notes.
 - **v1.2** — Add capillary-action sources, drop the 4-H citation and have an adult cut the squares.
 - **v1.1** — Shorten the English text to fit the printable layout.

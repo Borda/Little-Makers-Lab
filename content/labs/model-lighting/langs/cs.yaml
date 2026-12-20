@@ -9,7 +9,7 @@ tools:
     detail: vypínač pro každé ze 2 světel
 steps:
   - Obkresli domeček se 2 mezerami 3 cm. Vystřihni 2 čtverce 3 × 3 cm. Na každém spoj čárou středy protějších stran.
-  - Přilož čtverce jako v A. Čtvrtotáčkou cestu přeruš. Tipni, kde bude v A–C světlo.
+  - "Přilož čtverce jako v A. Čtvrtotáčkou cestu přeruš. Tipni, kde bude v A–C světlo. Vyber, kdo bude v kterém pokoji."
   - V A–C sleduj tužkou cesty od + přes světla k −. Mezeru nepřeskoč. 🧑 Se sadou zkouší dospělý.
   - ✅ Zapiš celé cesty a zvlášť světla, která svítila v sadě.
 rows: [Vypínače, Můj tip, Celé cesty]
@@ -17,9 +17,9 @@ variants: [A · Obě cesty, B · Kuchyň vypni, C · Pokoj vypni]
 reason: Každé světlo má svou větev. Přeruš jednu a proud dál teče druhou. Proto zhasneš kuchyň a v pokoji zůstane světlo.
 help: Zapojenou sadu obsluhujte sami na suchu. Bez zásuvky. Při vadě či zahřátí vypněte.
 challenges:
-  - Ukaž světlo v kuchyni.
-  - Ukaž cesty pro proud v B a C. Kolik jich zbylo?
-  - Přikresli třetí větev. Zkus ji přerušit.
+  - "Ohlas obyvatelům, kdo ještě může číst při světle."
+  - "Kolik celých cest máš v B a C?"
+  - "Tipni, zda otevření jedné větve ovlivní druhou. Vrať dva spoje, vystřídej mezery a počítej celé cesty."
 how: 🛠️ Postav domeček na papíře
 why: 💡 Pochop dvě větve
 test: 🧪 Vyzkoušej vypínače

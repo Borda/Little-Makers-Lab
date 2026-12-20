@@ -13,6 +13,7 @@ The studio stages a 12 × 12 × 6 cm tub, a 20 cm initial tail and a 24 cm catch
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Chain over the rim* and revise the trial heading.
 - **v1.0** — Introduce *Chain over the rim* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Growth and Shape of a Chain Fountain, Cavendish Laboratory, University of Cambridge. <https://arxiv.org/pdf/1401.5810>. “The fountain is driven by an unexpected push force from the pot that acts on the link of chain about to come into motion.” Fetched 2026-12-20.

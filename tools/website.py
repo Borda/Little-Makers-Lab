@@ -15,12 +15,13 @@ import shutil
 import tempfile
 from pathlib import Path
 
+import publication
 import pymupdf
 from book_downloads import REPOSITORY, book_urls
 from social_cards import write_card
 from typeset import age_range, styled_svg
 
-from build import CONTENT, ROOT, catalogue, languages, ordered_chapters, prepare, read
+from build import CONTENT, ROOT, catalogue, languages, ordered_chapters, play_prompts, prepare, read
 
 
 def analytics_settings() -> tuple[str, str]:
@@ -350,6 +351,35 @@ def repository_counts() -> tuple[int, int] | None:
     return int(stars), int(forks)
 
 
+def play_sheets(cards: list[dict], language: str, chapters: Path, output: Path, site_url: str) -> None:
+    """Pair each online activity with its two prompts and the corresponding printable chapter sheet."""
+    labels = read(CONTENT / "langs" / f"{language}.yaml")
+    project = read(CONTENT / "project.yaml")
+    project["name"] = labels["book_name"]
+    toc = []
+    with pymupdf.open() as pdf:
+        for card in cards:
+            source = chapters / card["slug"] / "langs" / f"play.{language}.yaml"
+            prompts = play_prompts(source, [lab["slug"] for lab in card["labs"]])
+            card["play_page"] = len(pdf) + 1
+            toc.append([1, card["title"], card["play_page"]])
+            for index, lab in enumerate(card["labs"]):
+                lab["play"] = prompts[lab["slug"]]
+                if index % publication.PLAYS_PER_PAGE == 0:
+                    page = publication.play_page(pdf, card, labels, project)
+                    publication.text(
+                        page, (250, 804, 345, 820), str(len(pdf)), publication.SIZES["footer"], centre=True
+                    )
+                lab["play_page"] = len(pdf)
+                bounds = publication.play_row(page, index, lab["title"], lab["meta"]["age"], lab["play"], labels)
+                uri = site_url.rstrip("/") + "/" + lab["url"]
+                page.insert_link({"kind": pymupdf.LINK_URI, "from": pymupdf.Rect(bounds), "uri": uri})
+        pdf.set_toc(toc)
+        pdf.set_metadata({"title": labels["play_title"], "author": project["credit"]})
+        pdf.subset_fonts()
+        pdf.save(output, garbage=4, deflate=True)
+
+
 def on_env(env, *, config, files):
     """Populate localized cards after MkDocs has cleaned its output directory."""
     env.globals["analytics_id"], env.globals["goatcounter"] = ("", "") if _preview_dir else analytics_settings()
@@ -387,6 +417,10 @@ def on_env(env, *, config, files):
             "size": round(book.stat().st_size / 1_000_000),
             "illustrated_size": round(full.stat().st_size / 1_000_000) if full else None,
         }
+    # Reload prompt text even when the preview server reuses the expensive book artwork.
+    for language, edition in editions.items():
+        output = site / "downloads" / language / "play.pdf"
+        play_sheets(edition["cards"], language, CONTENT / "chapters", output, config.site_url)
     if _preview_dir:
         shutil.copytree(site, config.site_dir, dirs_exist_ok=True)
     env.globals.update(

@@ -20,6 +20,7 @@ The Blender check measured 0.70 cm pencil insertion and an aligned eraser top an
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Parallax with a pencil* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Parallax with a pencil* and update the supporting notes.
 - **v1.1** — Add checked-science sources and shorten the materials, steps and reason for parallax.
 - **v1.0** — Introduce *Parallax with a pencil* with Czech and English instructions, printable illustrations and a 3D assembly model.

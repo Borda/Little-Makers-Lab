@@ -14,6 +14,7 @@ The Blender model measures a 6 cm outlet, 4 cm of clearance below the tissue and
 
 ## 📝 Changelog
 
+- **v2.0** — Clarify book spacing and predict tissue movement at a new distance.
 - **v1.0** — Introduce *Air vortex cannon* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Vortex Cannon, University of Wisconsin–Madison Department of Physics. <https://wp.physics.wisc.edu/outreach/wonders-of-physics-outreach-fellows/activities/vortex-cannon/>. "When you pull back and release or hit the diaphragm, air is pushed through the cylinder toward the circular opening." Fetched 2026-12-20.

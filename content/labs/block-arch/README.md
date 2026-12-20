@@ -27,6 +27,7 @@ The model checks fit. Cutting tolerance, card stiffness, friction, stability dur
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Block arch* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - Cite adult supervision for foam cutting.
 - **v1.1** — Add checked-science sources and clarify the wedge wording and support steps.

@@ -53,6 +53,7 @@ This is a geometry check. The roll length and diameter range are design assumpti
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Stool on a bump* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll stool*, with numbered pictures, adult marks and a print-size check, and adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and correct the dot positions and the rocking challenge.

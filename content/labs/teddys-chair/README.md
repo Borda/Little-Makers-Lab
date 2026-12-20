@@ -12,6 +12,7 @@ Use reused card scraps and tape on a flat indoor table. Estimated material cost 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Teddy's chair* and revise the trial instructions.
 - **v1.0** — Introduce *Teddy's chair* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: *Simply Supported Beams*, California College of the Arts course reader, pp. 152–153. <https://fluxus.cca.edu/~bbeazley/structures/reader/Salvadori-CH7.pdf#page=9>. "A simply supported beam transfers a load applied at midspan half to one support and half to the other." Fetched 2026-12-20.

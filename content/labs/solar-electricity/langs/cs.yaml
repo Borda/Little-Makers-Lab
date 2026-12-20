@@ -8,7 +8,7 @@ tools:
     alternative: vzorové nákresy
   - item: ✏️ Tužka
 steps:
-  - 🧑 U zavřeného okna polož kalkulačku do stálého světla. Zadej 8. Je vidět?
+  - "🧑 U zavřeného okna polož kalkulačku do stálého světla. Zadej 8. Vyber místo, odkud ji čteš."
   - Zakrývej jen tmavý proužek článku podle A–C. Kalkulačkou nehýbej.
   - Po každé změně počkej 5 s. Změnilo se světlo? Zkus celou řadu znovu.
   - ✅ Zapiš, kdy přečteš 8. Bez kalkulačky přečti vzor A–C a označ ho jako vzor.
@@ -17,9 +17,9 @@ variants: [A · Vše, B · Polovina, C · Nic]
 reason: Článek mění světlo na elektřinu. Zakryješ-li ho, vyrobí jí méně a displej může zhasnout. Větší solární panel vyrobí víc.
 help: Ověřte v návodu napájení jen světlem. Kryt neotevírejte. Zkoušejte na suchu, bez zásuvky.
 challenges:
-  - Ukaž, co na kalkulačce chytá světlo.
-  - Kolik článku zůstalo odkryto v posledním čitelném pokusu?
-  - Předpověz a vyzkoušej mezikrok k nečitelnému pokusu.
+  - "Ohlas, kdy znamení zmizelo."
+  - "Kdy naposled přečteš 8?"
+  - "Tipni a ověř návrat 8 při odkrývání. Stejné světlo, čekej 5 s."
 how: 🛠️ Připrav stínítko
 test: 🧪 Zakryj článek
 why: 💡 Pochop, jak světlo napájí displej

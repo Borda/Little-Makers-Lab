@@ -38,6 +38,7 @@ The [Smithsonian Science Education Center’s flashlight exploration](https://ss
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Star brightness* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Star brightness* and update the supporting notes.
 - **v1.1** — Add checked-science sources on light spread and reword the brightness reason.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.

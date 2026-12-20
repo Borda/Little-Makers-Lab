@@ -19,6 +19,7 @@ The [model](scripts/sharing_string.py) measures both strands and the three gauge
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Dividing strings* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.2** — Add checked-science sources on common divisors and change the gauges to 2 cm wide paper strips.
 - **v1.1** — Shorten the English text to fit the printable layout.

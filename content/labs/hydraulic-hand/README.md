@@ -20,6 +20,7 @@ The model checks a 24.00 cm hose with 0.60 cm of overlap at each tip. With the 2
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Hydraulic arm* and revise the construction steps.
 - Drop the tubing shop address and keep the listed price.
 - **v1.1** — Add checked-science sources, reword the build steps and rename the return and guess labels.
 - **v1.0** — Introduce *Hydraulic arm* with Czech and English instructions, printable illustrations and a 3D assembly model.

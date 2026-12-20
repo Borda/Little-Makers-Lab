@@ -19,6 +19,7 @@ ART = Path(__file__).resolve().parents[1] / "content/guide"
 INK = "#" + COLORS["ink"]
 TEAL = "#" + COLORS["teal"]
 LINE_HEIGHT = 1.16
+PLAYS_PER_PAGE = 5
 A4 = (595.276, 841.89)
 
 
@@ -212,7 +213,7 @@ def _map_face(page, bounds, height: float, wide: bool, name: str, drawing: Path)
         text(page, (x + width + 4, line, x + 155, line + lines + 2), name, size)
 
 
-def chapter_map(page, title, tiles, labels, project):
+def chapter_map(page, title, tiles, labels, project, play_start):
     """Offer a local route through the chapter without changing its reading order."""
     levels = list(labels["difficulty_names"])
     label_font = pdf.Font("hebo")
@@ -227,6 +228,10 @@ def chapter_map(page, title, tiles, labels, project):
     text(page, (43, 26, 551, 52), title, SIZES["label"], TEAL)
     page.draw_line((44, 52), (550, 52), color=rgb("gold"), width=3)
     text(page, (42, 60, 551, 100), labels["map_title"], SIZES["contents_title"])
+    button = (379, 63, 551, 94)
+    page.draw_rect(button, color=None, fill=rgb("sun"), radius=0.25)
+    text(page, (379, 70, 551, 94), labels["play_title"] + " →", SIZES["prompt"], TEAL, centre=True)
+    jump(page, button, play_start)
     text(page, (43, 101, 552, 128), labels["map_hint"], SIZES["prompt"], bold=False)
     rows = (len(tiles) + 1) // 2
     pitch = min(222, 670 / rows)
@@ -311,6 +316,32 @@ def _everyday_cases(page, row: float, bottom: float, cases: dict, chapter: dict,
         if linked:
             links.append((page.number, bounds, key))
     return links
+
+
+def play_page(doc, card, labels, project):
+    """Start a chapter sheet with the rules needed when someone prints a single page."""
+    page = doc.new_page(width=A4[0], height=A4[1])
+    text(page, (44, 26, 550, 55), labels["play_title"], SIZES["story"])
+    text(page, (44, 58, 550, 81), f"{card['number']:02}   /   {card['title']}", SIZES["label"], TEAL)
+    text(page, (44, 84, 551, 122), labels["play_hint"], SIZES["caption"], bold=False)
+    for x, key, colour in ((44, "play_family", "sun"), (303, "play_discovery", "mint")):
+        page.draw_rect((x, 126, x + 248, 154), color=None, fill=rgb(colour), radius=0.2)
+        text(page, (x, 131, x + 248, 153), labels[key], SIZES["prompt"], TEAL, centre=True)
+    footer(page, project)
+    return page
+
+
+def play_row(page, index, title, age, pair, labels):
+    """Leave a blank prediction area below the game and return the guide link bounds."""
+    top = 164 + index % PLAYS_PER_PAGE * 127
+    bounds = (44, top, 551, top + 23)
+    text(page, (44, top, 474, top + 23), title, SIZES["label"], TEAL)
+    text(page, (474, top, 551, top + 23), f"{age} {labels['years']}", SIZES["caption"], TEAL, centre=True)
+    page.draw_line((44, top + 22), (551, top + 22), color=rgb("frame"), width=1)
+    spare = text(page, (44, top + 28, 292, top + 100), pair["family"], SIZES["caption"], bold=False)
+    text(page, (44, top + 103 - spare, 292, top + 122 - spare), labels["play_guess"], SIZES["navigation"], TEAL)
+    text(page, (303, top + 28, 551, top + 127), pair["discovery"], SIZES["caption"], bold=False)
+    return bounds
 
 
 def introduction(doc, chapter, copy, labels, project, drawings: Path):

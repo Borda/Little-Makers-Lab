@@ -21,6 +21,7 @@ The model shows the suspended spiral over the bowl. The ruler rests 4.50 cm onto
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper spiral above a radiator* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Paper spiral above a radiator* and update the supporting notes.
 - **v1.2** — Add checked-science sources, flag unverifiable radiator claims, and reword the spiral cutting steps.
 - **v1.1** — Shorten the English text to fit the printable layout.

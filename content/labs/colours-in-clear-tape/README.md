@@ -17,6 +17,7 @@ The studio stages a clear 9 × 5 cm panel and parallel 1.8 × 3 cm patches, 3 cm
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Colours in clear tape* and revise the trial instructions.
 - **v1.0** — Introduce *Colours in clear tape* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Cellophane, Oberlin College. <https://www2.oberlin.edu/physics/catalog/demonstrations/optics/cellophane.html>. "The phase difference depends on the thickness of the material and the wavelength of the light (since n is wavelength dependent)." Fetched 2026-12-20.

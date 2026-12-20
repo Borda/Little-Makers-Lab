@@ -24,6 +24,7 @@ The [geometry model](scripts/air_or_water_drive.py) uses the [dimensions](dimens
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Air or water drive* and revise the trial heading.
 - **v1.0** — Introduce *Air or water drive* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Boyle's Law, University of Texas at Austin. <https://ch301.cm.utexas.edu/gases/gas-laws/boyles-law.html>. "the pressure (P) of a gas is inversely proportional to the volume (V)." Fetched 2026-12-20.

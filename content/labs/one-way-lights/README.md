@@ -26,6 +26,7 @@ The [Blender assembly](scripts/one_way_lights.py) uses the [dimensions in centim
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *One-way light* and revise the trial instructions.
 - **v1.1** — Reword the Predict question and the LED reason, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for printed circuit lines.
 - **v1.0** — Introduce *One-way light* with Czech and English instructions, printable illustrations and a 3D assembly model.

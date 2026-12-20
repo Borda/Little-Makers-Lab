@@ -10,8 +10,8 @@ tools:
 steps:
   - Nakresli dráhu se zastávkami A, B a C podle obrázku. Mezi zastávky nakresli šipky doprava.
   - Vystřihni kolečko o průměru 2 cm. Přilep konec stužky do středu kolečka.
-  - Tipni směr ohonu. Posouvej kolečko z A do C. Na každé zastávce srovnej stužku s čárou od Slunce přes kolečko.
-  - ✅ Zapiš, jestli je konec stužky před kolečkem ve směru pohybu, vedle něj, nebo za ním. Vrať kolečko na A.
+  - Zvol zastávku a tipni ohon. Posouvej kolečko z A do C. Na zastávkách namiř stužku po čáře od Slunce přes kolečko.
+  - ✅ Zapiš, jestli je konec stužky před kolečkem ve směru jízdy, vedle něj, nebo za ním. Vrať ho na A.
 rows: [Zastávka, Tip, Konec stužky]
 variants: [A, B, C]
 reason: Sluneční vítr unáší nabitý plyn z komety směrem od Slunce. Tak se tvoří iontový ohon.
@@ -22,9 +22,9 @@ test: 🧪 Porovnej tři zastávky
 improve: 🚀 Vylepši přelet komety
 gap: Zastávky na dráze
 challenges:
-  - Ukaž, kdy je ohon vedle kolečka.
-  - Kolikrát míří ohon před kometu?
-  - Tipni směr při cestě z C do A. Ověř ho.
+  - Ukaž ohon vpředu.
+  - Kolikrát byl ohon vpředu?
+  - Tipni, kolikrát je ohon vpředu při návratu.
 construction:
   - [
       Vyznač místa,

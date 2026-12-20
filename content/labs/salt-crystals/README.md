@@ -26,6 +26,7 @@ The [model](scripts/salt_crystals.py) measured three 4 cm circles on a 16 cm fla
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Crystals on a saucer* and revise the trial instructions.
 - **v1.2** — Cite Indiana University for growing crystals in a shallow dish.
 - **v1.2** — Rename the table rows, shorten the steps and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.

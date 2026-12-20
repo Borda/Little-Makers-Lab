@@ -18,6 +18,7 @@ Use one sheet of paper, a pencil, eraser, ruler and toy counter. Estimated cost 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Backtracking maze* and revise the trial instructions.
 - **v1.2** — Clarify route priorities, backtracking and step counting, and add a worked start.
 - **v1.1** — Add a walkthrough drawing and a junction rule for trying directions, with checked-science sources.
 - **v1.0** — Introduce *Backtracking maze* with Czech and English instructions, printable illustrations and a 3D assembly model.

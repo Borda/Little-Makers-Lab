@@ -34,6 +34,8 @@ Allow an estimated CZK 0–20 in consumed materials with a reused box, leftover 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cardboard loom* and revise the trial instructions.
+
 - Drop cutting and craft supervision links and keep the practical notes.
 
 - **v1.1** — Replace inaccessible sources for *Cardboard loom* and update the supporting notes.

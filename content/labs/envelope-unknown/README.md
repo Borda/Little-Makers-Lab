@@ -47,6 +47,7 @@ The checks establish static fit and arithmetic. They do not establish how a chil
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Mystery envelopes* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.0** — Introduce *Mystery envelopes* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

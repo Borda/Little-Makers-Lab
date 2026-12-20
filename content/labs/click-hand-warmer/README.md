@@ -43,6 +43,7 @@ The pad size is a design choice. A bought pad has its own size, so the card tell
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Click hand warmer* and revise the trial instructions.
 - **v1.2** — Transfer the visible front to a separate sketch and show the pad changing over time.
 - **v1.1** — Brighten the opening render.
 - **v1.0** — Introduce *Click hand warmer* with Czech and English instructions, printable illustrations and a 3D assembly model.

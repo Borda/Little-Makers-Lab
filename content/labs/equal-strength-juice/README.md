@@ -49,6 +49,7 @@ The checks establish static fit and volume arithmetic. The look from the side, t
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Equally sweet juice* and revise the trial instructions.
 - **v1.0** — Introduce *Equally sweet juice* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 3.3 Molarity, Chemistry 2e, OpenStax (Rice University). <https://openstax.org/books/chemistry-2e/pages/3-3-molarity>. "Dilution is the process whereby the concentration of a solution is lessened by the addition of solvent." Fetched 2026-12-15.

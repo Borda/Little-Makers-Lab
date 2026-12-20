@@ -17,6 +17,7 @@ The studio stages an 8 cm disc around a nominal 7 mm shaft. The arc groups clear
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Black and white colour spinner* and revise the trial instructions.
 - **v1.0** — Introduce *Black and white colour spinner* as a Czech and English activity card with illustrations, a checked 3D model and a printable template.
 
 [^1]: Benham's Disk, Neuroscience for Kids, University of Washington. <https://faculty.washington.edu/chudler/benham.html>. "Neither of these theories explains the colors of Benham's disk completely and the reason behind the illusion remains unsolved." Fetched 2026-12-20.

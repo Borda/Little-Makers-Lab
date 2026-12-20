@@ -19,6 +19,7 @@ Blender measured a 16 × 6 cm paper wing clamped in the middle of the short edge
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Wing in an air stream* and revise the trial heading.
 - **v1.1** — Add checked-science sources and specify adult tilting for the wing-angle test.
 - **v1.0** — Introduce *Wing in an air stream* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

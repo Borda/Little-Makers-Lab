@@ -20,6 +20,7 @@ The model checked 16 cm between clay centres and contact with the fingertip. For
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Binary star dance* and revise the trial instructions.
 - **v1.2** — Rewrite the steps and reason around a seesaw model, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Binary star dance* with Czech and English instructions, printable illustrations and a 3D assembly model.

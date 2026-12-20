@@ -16,6 +16,7 @@ The [model](scripts/compass_route.py) uses 3 cm cells, a wooden counter and a se
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Route by cardinal directions* and revise the trial instructions.
 - **v1.1** — Keep the direction reference fixed while turning the grid and resetting the start square.
 - **v1.0** — Introduce *Route by cardinal directions* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -20,6 +20,7 @@ The model checks 3, 5 and 7 objects on a 32 × 20 cm tray. Each set sits on the 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Missing object on a tray* and revise the trial instructions.
 - **v1.2** — Count correct answers with tally marks and a partner's count of ten.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Missing object on a tray* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -12,6 +12,7 @@ Use reused thin card and books on a flat indoor table. Estimated material cost C
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Box-section jib* and revise the trial instructions.
 - **v1.0** — Introduce *Box-section jib* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: *Elastic Beams in Three Dimensions*, Aalborg University, §2.2, p. 63 and concluding remarks. <https://homes.civil.aau.dk/jc/femtesemester/beams3d.pdf#page=99>. "a closed cross-section has a much higher torsional stiffness than an open cross-section with a similar cross-sectional area." Fetched 2026-12-20.

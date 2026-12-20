@@ -2,8 +2,8 @@
 
 Purpose: Check the fingertip and guide positions before illustrating the two grips.
 Scope: Dimensions in centimetres describe one sheet folded at ideal hinge lines. The two
-    comparison poses share the same four finger angles. Only the thumb changes. Sampling
-    poses does not predict the response of live folds, friction, grip or elastic recovery.
+    ball poses share the same four finger angles. The optional handle and tabletop pull
+    get clearance checks. Sampling poses cannot predict live folds, grip or recovery.
 Usage: Run make model mechanical-hand from the project root.
 Outputs: Populate the Blender scene with the open hand and a separate crumpled paper ball.
 Failure: Reject misplaced guides, obstructed string routes or collisions with the nominal
@@ -157,6 +157,43 @@ def _measure(d, pose, parts):
     )
 
 
+def _check_alternatives(d, stations, finishes):
+    """Check the stick footprint and the rightmost finger's sample clearance at the table corner."""
+    wrist = d["width"] / 2
+    start = wrist - d["grip_overlap"]
+    handle = box(
+        "Optional craft-stick handle",
+        (0, start + d["grip_length"] / 2, d["grip_thickness"] / 2),
+        (d["grip_width"], d["grip_length"], d["grip_thickness"]),
+        finishes[0],
+        0,
+    )
+    tape_margin = d["palm"] / 2 - d["exit"] - (d["grip_tape"] + d["hole"]) / 2
+    ball_margin = Vector((0, start, d["ball_height"] - d["grip_thickness"])).length - d["ball"] / 2
+    if not 0 < d["grip_overlap"] < d["grip_length"] or d["grip_tape"] <= d["grip_width"]:
+        raise ValueError("The grip must overlap the wrist and leave tape on both sides.")
+    if min(tape_margin, ball_margin) <= 0 or start <= 0:
+        raise ValueError("Keep the wrist handle clear of the pull holes and the ball.")
+    bpy.data.objects.remove(handle, do_unlink=True)
+
+    edge_x, edge_y = d["pull_corner"]
+    corner_margin = float("inf")
+    for sign, y in stations:
+        angles = d["pull_bend"] if (sign, y) == stations[1] else (0, 0)
+        panels, guides = _digit(d, sign, y, angles, finishes, False)
+        for obj in [*panels, *guides]:
+            bpy.context.view_layer.update()
+            vertices = [obj.matrix_world @ vertex.co for vertex in obj.data.vertices]
+            margin = max(min(v.x for v in vertices) - edge_x, min(v.y for v in vertices) - edge_y)
+            corner_margin = min(corner_margin, margin)
+            bpy.data.objects.remove(obj, do_unlink=True)
+    if corner_margin <= 0:
+        raise ValueError("Keep each guide and folding digit outside the table corner.")
+    print(
+        f"Options: wrist tape to exit {tape_margin:.3f}, stick to ball {ball_margin:.3f}, table edge {corner_margin:.3f} cm"
+    )
+
+
 def assemble() -> None:
     """Check all three poses and leave the open hand on a blue work surface."""
     d = dimensions()
@@ -175,6 +212,7 @@ def assemble() -> None:
     ]
     palm = box("Palm", (0, 0, -d["card"] / 2), (d["palm"], d["width"], d["card"]), finishes[0], 0)
     stations = [(-1, 0), *((1, (i - 1.5) * d["pitch"]) for i in range(4))]
+    _check_alternatives(d, stations, finishes)
     for sign, y in stations:
         bpy.ops.mesh.primitive_cylinder_add(
             vertices=32, radius=d["hole"] / 2, depth=1, location=(sign * (d["palm"] / 2 - d["exit"]), y, 0)

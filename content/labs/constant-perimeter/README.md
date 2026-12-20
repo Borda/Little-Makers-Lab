@@ -34,6 +34,7 @@ The model assumes sharp corners and touching ends. Real string can curve at a be
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Same-perimeter fences* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the grid and string steps for clarity.
 - **v1.0** — Introduce *Fences with the same perimeter* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

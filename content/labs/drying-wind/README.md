@@ -16,6 +16,7 @@ Change the airflow over one damp cotton square. Compare the visible wet widths a
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Drying in the wind* and revise the trial instructions.
 - Source faster drying in moving air.
 - **v1.2** — Replace inaccessible sources for *Drying in the wind* and update the supporting notes.
 - **v1.2** — Lengthen the fanning time to 5 min, reword steps, reason and challenges, and add sources.

@@ -21,6 +21,7 @@ The model measured the diver at 1.65 cm across by 4.80 cm long, with 0.27 cm rad
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Dropper submarine* and revise the trial heading.
 - **v1.1** — Refresh the sources and supporting notes for *Dropper submarine*.
 - **v1.1** — Add checked-science sources and clarify how the air bubble and water explain the dive.
 - **v1.0** — Introduce *Dropper submarine* with Czech and English instructions, printable illustrations and a 3D assembly model.

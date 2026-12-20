@@ -42,6 +42,7 @@ The mesh assumes straight edges, a knot at the straw tip and a stationary thread
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Builder’s plumb line* and revise the trial instructions.
 - Source toy-ball and cord precautions.
 - **v1.1** — Add checked-science sources and a bricklayer note to the reason text.
 - **v1.0** — Introduce *Builder’s plumb line* with Czech and English instructions, printable illustrations and a 3D assembly model.

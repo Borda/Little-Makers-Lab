@@ -17,6 +17,7 @@ Trace a route and draw six symbols. Compare the same sheet in two matching sleev
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Wet map sleeve* and revise the trial instructions.
 - Source refraction through drops and glare from creases.
 - **v1.2** — Rewrite the drop-lens steps and reason, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.

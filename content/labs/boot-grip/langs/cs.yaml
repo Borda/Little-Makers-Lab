@@ -13,17 +13,17 @@ tools:
   - item: 🧵 Utěrka
 steps:
   - 🧑 Dospělý nastříhá díly. Přilep žebra napříč rampou. Dole polož utěrku.
-  - Ke kostce přilep hladkou podložku, na druhou 3 proužky. Start označ tužkou.
-  - Kostku dej na start. 🧑 Dospělý zvedá rampu nejvýš na 12 cm. Drž pravítko a při skluzu řekni „stop“.
-  - ✅ Zapiš výšku. Střídej podložky ve 3 kolech. Bez skluzu piš „nad 12 cm“.
+  - Na jednu podložku přilep 3 proužky. Přilep kostku na podložku, kterou zkusíš první. Označ start.
+  - Dej kostku na start. 🧑 Dospělý zvedá rampu do 12 cm. Drž pravítko. Při skluzu volej „stop“.
+  - ✅ Zapiš výšku. Ve 3 kolech měň podložky pod stejnou kostkou. Bez skluzu piš „nad 12 cm“.
 rows: [Kolo, Hladká (cm), Vzorek (cm)]
 variants: ["1", "2", "3"]
 reason: Proužky se zapřou o žebra, hladká podložka klouže. Tak drží i vzorek bot.
 help: Měřte na suché podlaze. Stříhejte vy. Při posunu rampy zastavte. Nestoupejte na ni.
 challenges:
-  - Najdi žebra na rampě.
-  - O kolik cm se výsledky liší?
-  - Otoč proužky podél svahu. Co čekáš?
+  - Při skluzu volej „stop“.
+  - O kolik cm se lišily dva skluzy?
+  - Tipni skluz s proužky podél. Zkus do 12 cm.
 how: 🛠️ Připrav podrážky
 why: 💡 Pochop vzorek
 test: 🧪 Porovnej podrážky
@@ -44,5 +44,5 @@ construction:
     ]
   - [
       "Zkontroluj mezery",
-      "Přilep kostku doprostřed hladké podložky. Při výměně ji přilep na druhou podložku proužky dolů. Najdi start, kde všechny tři zapadnou mezi žebra.",
+      "Najdi start, kde proužky zapadnou mezi žebra. Vyber první podložku. Přilep kostku doprostřed. Při výměně přelep stejnou kostku. Proužky patří dolů.",
     ]

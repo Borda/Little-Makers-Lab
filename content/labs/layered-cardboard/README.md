@@ -21,6 +21,7 @@ The model measures aligned 8 × 8 cm faces and a total thickness of 0.564 cm in 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Layered cardboard* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Layered cardboard* and update the supporting notes.
 - **v1.1** — Add checked-science sources on bending direction and clarify the ruler lift and reason text.

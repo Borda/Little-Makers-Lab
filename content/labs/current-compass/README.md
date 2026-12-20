@@ -25,6 +25,7 @@ The [centimetre model](dimensions.yaml) places a 3.80 cm needle on the 5.20 cm c
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Current and a compass* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Current and a compass* and update the supporting notes.
 - **v1.2** — Add checked-science sources on magnetic fields around a current-carrying wire.
 - **v1.1** — Shorten the English text to fit the printable layout.

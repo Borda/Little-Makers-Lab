@@ -49,6 +49,16 @@ The same three faces mark the cover and the columns in **Improve**. Follow 👶 
 - **Construction guide.** The header shows the lab name and version. Select the underlined **Template** in the materials or instructions, or use the footer to open the cutting sheet. Select **Back to guide** to return. The step links beneath the troubleshooting pictures take you back to the relevant instructions. Print the sheet on A4 at 100% and check that the square measures 5 × 5 cm before cutting.
 - **Optional cutouts.** Open **Auto** in the footer of the [rubber band car](content/labs/rubber-band-car/) or **Vystřihovánka** on the [paper helicopter](content/labs/paper-helicopter/). The car template PDF has the chassis and wheels on the first sheet and the three-piece racing body on the second. Print single-sided. The helicopter works with a plain paper strip or the printed rescue design.
 
+### One more round
+
+On a chapter map choose **One more round** (**Ještě jedno kolo** in Czech). Each activity has a family game, space for a guess and a question to investigate. Select the title to open the instructions. Use the stated age and adult help. Play on your own by comparing a result with your prediction.
+
+Give a cable car passenger a name and a destination. Announce the arrival while someone else guesses which starting height will work. Then keep the passenger, finish and string tension the same. How low can you start and still get there? A short-lived experiment can leave a drawing instead. Trace a shadow and challenge someone to fit it back inside the outline.
+
+For a game after building, try the [snow plough](content/labs/cardboard-snowplough/README.md) or [lifting bridge](content/labs/lift-bridge/README.md). Pick a house to keep clear of snow, or draw a boat card and signal when its mast can pass. The last page of each guide has optional cut-outs. Keep them clear of the moving parts. Use the three challenges on the first page to try a different setting.
+
+Choose **Ten games for the family workshop** in the online catalogue to start with a small selection. Every online guide shows its own pair of ideas below **Improve**. Print only the pages you need from the separate **One more round** download. A local `make docs` writes these sheets to `build/site/downloads/cs/play.pdf` and `build/site/downloads/en/play.pdf`.
+
 ### A demonstration to share
 
 A strip of card and two matching sides turn the [rubber band car](content/labs/rubber-band-car/) into a racing coupé. The [tipper](content/labs/tipping-truck/) uses a hinge to unload, and the [train](content/labs/bending-train/) can try different couplings on the same bend. Follow the [craft guide](docs/authoring.md#craftsmanship-children-can-reproduce) when adapting a model.
@@ -57,7 +67,7 @@ What would you show a friend? Let them predict where the snow will go or which w
 
 ### Family trials
 
-Use the latest PDF and follow the trial notes for the [car](content/labs/rubber-band-car/README.md#-first-family-trial) or [bridge](content/labs/paper-bridge/README.md#-family-trial). Record the trial date, guide revision, elapsed time and any step that needed more explanation. Compare predictions with measurements and change one thing at a time. Advance verification only when the evidence supports it. Estimate difficulty separately.
+Note what the child chose, whether they asked for another turn, what came loose and what they could show you afterwards. Use the latest PDF and follow the trial notes for the [car](content/labs/rubber-band-car/README.md#-first-family-trial) or [bridge](content/labs/paper-bridge/README.md#-family-trial). Record the trial date, guide revision, elapsed time and any step that needed more explanation. Compare predictions with measurements and change one thing at a time. Advance verification only when the evidence supports it. Estimate difficulty separately.
 
 ## 🤝 Help improve a guide
 
@@ -319,6 +329,7 @@ Add each lab slug to the ordered `labs` list in `content/chapters/<chapter>/chap
 
 - **Covers.** The builder counts each distinct lab once per overlapping age group using `age` in the lab metadata and `age_groups` in [project settings](content/project.yaml). Each chapter counts only its own guides. A guide shared across chapters counts once per matching group in the book. Each group shows one total.
 - **Artwork.** Choose five to eight lab names for the `cover` list in [project settings](content/project.yaml) or a chapter manifest. The default shows the first six distinct labs, or all available labs in a shorter draft. Each picture and title opens its own guide. Both editions use the same selection.
+- **Play sheets.** Give every listed lab a family game and an investigation in the [chapter play files](docs/authoring.md#design-a-second-round). Keep the same slug in both languages.
 - **Introduction.** Start with a short `invitation` connecting everyday observations across subjects. Give each principle its own illustration. Two readings share a page unless an optional `check` needs space for a prediction or sketch. Link selected examples with a local lab slug as the case key, following the [chapter guide](docs/brand/README.md#chapter-introduction). A chapter map lists all activities. Set `related_lab` in `chapter.yaml` to connect another subject in the full book.
 
 ### Translate an edition

@@ -25,6 +25,7 @@ The render depicts the starting position. Thread response, repeatability, physic
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Swirling air behind an obstacle* and revise the trial heading.
 - **v1.1** — Reset the fan between strokes and let the thread settle before comparing its direction with and without the can.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.0** — Introduce *Swirling air behind an obstacle* with Czech and English instructions, printable illustrations and a 3D assembly model.

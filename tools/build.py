@@ -13,6 +13,7 @@ Used by: The root Makefile. The same lab metadata drives every selection.
 
 import argparse
 import json
+import math
 import os
 import re
 import shutil
@@ -265,8 +266,8 @@ def lab_version(meta: dict, initial: str) -> str:
     return value
 
 
-def validate_chapter(path: Path, labs: dict[str, tuple[str, int]]) -> None:
-    """Check that the saved chapter still links to every lab from both printed indexes."""
+def validate_chapter(path: Path, labs: dict[str, tuple[str, int]], play_start: int | None = None) -> None:
+    """Check that the saved chapter still links to every lab from each printed index."""
     with pymupdf.open(path) as pdf:
         toc = pdf.get_toc()
         if not toc or [(title, page) for level, title, page in toc if level == 2] != list(labs.values()):
@@ -275,7 +276,12 @@ def validate_chapter(path: Path, labs: dict[str, tuple[str, int]]) -> None:
         targets = {page: title for title, page in labs.values()}
         if toc[-1][0] != 1 or not targets or not 2 < min(targets) <= max(targets) < contents <= len(pdf):
             raise ValueError(f"{path.name}: invalid contents or lab destination.")
-        for label, pages in (("map", [1]), ("contents", range(contents - 1, len(pdf)))):
+        indexes = {"map": range(1, 2), "contents": range(contents - 1, len(pdf))}
+        if play_start is not None:
+            indexes["play"] = range(play_start - 1, min(targets) - 1)
+            if not any(link.get("page") == play_start - 1 and link["from"].y0 < 100 for link in pdf[1].get_links()):
+                raise ValueError(f"{path.name}: chapter map missing link to play sheets.")
+        for label, pages in indexes.items():
             # Footer arrows can reach a neighbouring lab even when its card or contents entry is missing.
             linked = set()
             for index in pages:
@@ -286,6 +292,8 @@ def validate_chapter(path: Path, labs: dict[str, tuple[str, int]]) -> None:
                     if link["kind"] != pymupdf.LINK_GOTO or link["from"].y0 >= 800:
                         continue
                     target = link["page"] + 1
+                    if label == "map" and target == play_start and link["from"].y0 < 100:
+                        continue
                     if label == "contents" and target == 1:
                         continue
                     caption = page.get_textbox(link["from"], textpage=text)
@@ -354,11 +362,12 @@ def _scaffold_translation(language: str) -> None:
         CONTENT / "langs/cs.yaml",
         CONTENT / "guide/langs/cs.md",
         *(manifest.parent / "langs/cs.yaml" for manifest in sorted(chapters.values())),
+        *(manifest.parent / "langs/play.cs.yaml" for manifest in sorted(chapters.values())),
         *(lab / "langs/cs.yaml" for lab in sorted(labs.values())),
     )
     created = 0
     for source in sources:
-        target = source.with_stem(language)
+        target = source.with_name(source.name.replace("cs.", f"{language}."))
         original = source.read_bytes()
         # Exclusive creation preserves drafts even if a second invocation reaches the same file first.
         try:
@@ -388,6 +397,11 @@ def part_bookmarks(section: pymupdf.Document, title: str, labs: list[str]) -> li
     headings = [(level, name) for level, name, _ in toc if level <= 2]
     if headings != [(1, title), *((2, lab) for lab in labs)] or toc[0][2] != 1:
         raise ValueError(f"{section.name}: unexpected chapter or lab bookmarks")
+    # An older part can match every title while lacking the pages used to locate the last reading.
+    openings = [page for level, _, page in toc if level == 2]
+    first = openings[0] - math.ceil(len(labs) / publication.PLAYS_PER_PAGE)
+    if first < 4 or not any(link.get("page") == first - 1 and link["from"].y0 < 100 for link in section[1].get_links()):
+        raise ValueError(f"{section.name}: rebuild the chapter with its play sheets")
     return toc
 
 
@@ -429,8 +443,9 @@ class _Book:
         for ref, destination in zip(chapter["labs"], openings, strict=True):
             self.destinations.setdefault(ref, destination)
         if "related_lab" in chapter:
-            # The last reading immediately precedes the first lab. Page indices start at zero.
-            self.related.append((openings[0][1] - 2, chapter["related_lab"]))
+            # Both live chapters and prebuilt parts place the play sheets after the last reading.
+            sheets = math.ceil(len(openings) / publication.PLAYS_PER_PAGE)
+            self.related.append((openings[0][1] - 2 - sheets, chapter["related_lab"]))
         self.cards.append((chapter["number"], toc[0][1], offset + 1, drawing, chapter_ages))
         self.bookmarks.extend([level, title, page + offset] for level, title, page in toc)
         self.pdf.insert_pdf(section)
@@ -534,6 +549,21 @@ def _link_cases(section: pymupdf.Document, cases: list, local_labs: dict[str, tu
         section.reload_page(page)
 
 
+def play_prompts(source: Path, refs: list[str]) -> dict:
+    """Reject missing activities and empty play prompts before printing or publishing online."""
+    prompts = read(source)
+    if not isinstance(prompts, dict) or set(prompts) != set(refs):
+        raise ValueError(f"{source}: expected exactly one pair of prompts per chapter lab")
+    for ref, pair in prompts.items():
+        if (
+            not isinstance(pair, dict)
+            or set(pair) != {"family", "discovery"}
+            or not all(isinstance(value, str) and value.strip() for value in pair.values())
+        ):
+            raise ValueError(f"{source}: missing family or discovery prompt for {ref}")
+    return prompts
+
+
 def _add_chapter(edition: _Edition, book: _Book, slug: str, chapter: dict) -> None:
     """Typeset one chapter, then merge it into the book, export it on its own or both."""
     refs = _chapter_labs(edition, book, slug, chapter)
@@ -552,10 +582,21 @@ def _add_chapter(edition: _Edition, book: _Book, slug: str, chapter: dict) -> No
         publication.cover(front, project, labels, chapter_ages, (chapter["number"], copy))
         section.new_page(width=publication.A4[0], height=publication.A4[1])
         cases = publication.introduction(section, chapter, copy, labels, project, CHAPTERS / slug / "drawings")
+        prompts = play_prompts(CHAPTERS / slug / f"langs/play.{edition.language}.yaml", refs)
+        play_start = len(section) + 1
+        for _ in range(math.ceil(len(refs) / publication.PLAYS_PER_PAGE)):
+            publication.play_page(section, {"number": chapter["number"], "title": copy["title"]}, labels, project)
         toc, local_labs, last_pages = _insert_labs(edition, book, section, chapter, copy)
+        for index, (ref, (title, destination)) in enumerate(local_labs.items()):
+            # A live Page retains its old links during insert_pdf, losing the final sheet's rows.
+            sheet = play_start - 1 + index // publication.PLAYS_PER_PAGE
+            ages = book.ages[ref]
+            age = f"{ages.start}–{ages.stop - 1}"
+            bounds = publication.play_row(section[sheet], index, title, age, prompts[ref], labels)
+            publication.jump(section[sheet], bounds, destination)
         cover_art(section[0], local_labs, edition.chapter_covers[slug], edition.illustrated, edition.work)
         tiles = _map_tiles(edition.work, section, local_labs, last_pages, cases)
-        publication.chapter_map(section[1], copy["title"], tiles, labels, project)
+        publication.chapter_map(section[1], copy["title"], tiles, labels, project, play_start)
         _link_cases(section, cases, local_labs)
         if parts:
             # Recompress the renders once for both downloads, keeping text and drawings vector.
@@ -573,7 +614,7 @@ def _add_chapter(edition: _Edition, book: _Book, slug: str, chapter: dict) -> No
             publication.finish(section, toc, project, labels)
             chapter_pdf = edition.work / f"chapter-{slug}.pdf"
             section.save(chapter_pdf, garbage=4, deflate=True)
-            validate_chapter(chapter_pdf, local_labs)
+            validate_chapter(chapter_pdf, local_labs, play_start)
 
 
 def _finish_book(edition: _Edition, book: _Book) -> None:

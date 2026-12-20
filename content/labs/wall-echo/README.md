@@ -22,6 +22,7 @@ Use the same child, wall, direction and clap at 10, 20 and 40 m. Listen for 2 s 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Playground echo* and revise the trial instructions.
 - **v1.1** — Replace the echo references and clarify the approximate delay for hearing a separate echo.
 - **v1.1** — Add checked-science sources and reword the distance and clap steps.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.

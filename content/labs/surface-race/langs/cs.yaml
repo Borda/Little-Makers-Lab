@@ -16,12 +16,12 @@ variants: [První, Druhá, Třetí]
 reason: Vyšel ti tip? Měkký povrch se pod koly stlačí a může jízdu brzdit. Zkus si představit vozík na trávě.
 help: Zajistěte volnou dráhu mimo chodbu. Stop, pokud se rampa či koberec hýbe.
 challenges:
-  - Nech kamaráda tipnout dojezd. Pak mu ho ukaž.
-  - Ukaž cíle prvních jízd. O kolik cm se liší? Čím to je?
-  - Zkus odhadnout a ověřit dojezd z nižšího startu.
+  - "Ukaž, kde závodník končí."
+  - "Porovnej první dojezdy v cm."
+  - "Tipni překryv dojezdů. Porovnej nejkratší a nejdelší."
 how: 🛠️ Postav rampu
 why: 💡 Pochop valení
-test: 🧪 Změř dojezd
+test: "🧪 Vyber cíl závodu"
 improve: 🚀 Vylepši porovnání
 gap: Výška rampy
 construction:

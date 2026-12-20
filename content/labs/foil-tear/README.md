@@ -18,6 +18,7 @@ Reusing a clean packet and household tools brings estimated consumables cost to 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Starting a tear* and revise the trial instructions.
 - **v1.1** — Use a fine felt-tip pen, explain the notch in the reason, and add checked-science sources.
 - **v1.0** — Introduce *Starting a tear* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

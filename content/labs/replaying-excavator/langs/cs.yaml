@@ -11,7 +11,7 @@ tools:
   - item: ✂️ Nůžky, 📏 pravítko, 📐 úhloměr
   - item: ✂️ Děrovačka, 🖍️ fix
 steps:
-  - Na tácu vrať A0 a B0. Vlož kuličku do lopaty a pásek I do čtečky.
+  - "Pojmenuj skládku. Na tácu vrať A0 B0. Vlož kuličku do lopaty, pásek I do čtečky."
   - Po řádcích nastav A a pak B. Díra znamená 1, plné místo 0.
   - Vrať bagr, kuličku a pásek na start. Zopakuj stejný pásek.
   - ✅ Zkus dvakrát i pásek II s dírou B2. U obou zapiš polohy a počet zásahů.
@@ -20,9 +20,9 @@ variants: [I, II, Rozdíl]
 reason: Díry určují tvoje kroky. Když je čteš ve stejném pořadí, bagr zopakuje pohyby. Díry ve štítcích také řídily tkalcovský stav.
 help: S vodou určitě pomozte. Udělejte otvory, naplňte a zapojte hadičky. Při odporu nebo úniku zastavte. Prsty mimo klouby.
 challenges:
-  - Ukaž kamarádovi pohyb z jedné díry.
-  - Porovnej polohu lopaty po druhém řádku obou pásků.
-  - Tipni, co udělá pásek otočený koncem napřed.
+  - "Ohlas zásah misky."
+  - "Ve kterém řádku se kroky liší?"
+  - "Tipni zásahy z A0 B0 s dírou B2. Stejná miska."
 how: 🛠️ Sestav bagr a čtečku
 why: 💡 Pochop opakování
 test: 🧪 Přečti dva pásky

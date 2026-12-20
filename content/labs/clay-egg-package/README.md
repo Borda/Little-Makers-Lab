@@ -42,6 +42,7 @@ The checks establish static fit. The thickness of the cloth and bubble wrap is a
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Package for a clay egg* and revise the trial instructions.
 - **v1.0** — Introduce *Package for a clay egg* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: University Physics Volume 1, section 9.2 Impulse and Collisions, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions>. "The airbag and seatbelt slow his velocity, such that he comes to a stop in approximately 2.5 s." Fetched 2026-12-15.

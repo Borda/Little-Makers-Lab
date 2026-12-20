@@ -30,6 +30,7 @@ Allow 25 minutes, about CZK 5–15 for foil, paper and water, and no new tools i
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Tiled roof* and revise the trial instructions.
 - **v1.1** — Document overlapping roof layers using the New York residential code draft.
 - **v1.1** — Add a dry napkin for drops, reword the wet-paper steps and extend the overlap reason.
 - **v1.0** — Introduce *Tiled roof* with Czech and English instructions, printable illustrations and a 3D assembly model.

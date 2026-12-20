@@ -21,6 +21,7 @@ The activity adapts [Science & Plants for Schools’ quadrat method](https://www
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Meadow in a frame* and revise the trial instructions.
 - **v1.1** — Add a construction section for the string square and checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for mesh construction.
 - **v1.0** — Introduce *Meadow in a frame* with Czech and English instructions, printable illustrations and a 3D assembly model.

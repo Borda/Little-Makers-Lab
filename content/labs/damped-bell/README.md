@@ -35,6 +35,7 @@ The Handbell Ringers of Great Britain's technique for damping a bell with finger
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bell with a damper* and revise the trial instructions.
 - **v1.1** — Cite Purdue’s cymbal guide for damping by touch.
 - **v1.1** — Document how a vibrating bell moves air using the Cal Poly Pomona lesson.
 - **v1.1** — Add checked-science sources and specify that the string fits through the handle.

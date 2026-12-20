@@ -19,6 +19,7 @@ The model checks the 5.00 cm target diameter for all three portions, 3.35 cm rad
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Handmade paper* and revise the trial instructions.
 - **v1.1** — Add checked-science sources on papermaking, redraw the walkthrough and reword the steps.
 - **v1.0** — Introduce *Handmade paper* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

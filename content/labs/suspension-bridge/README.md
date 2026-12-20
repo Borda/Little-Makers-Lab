@@ -17,6 +17,7 @@ Hang a small deck from two strings. Keep the span, hangers and foam block fixed.
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Suspension bridge* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the sag measurement and difficulty level.
 - **v1.0** — Introduce *Suspension bridge* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

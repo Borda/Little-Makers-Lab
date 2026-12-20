@@ -16,6 +16,7 @@ Compare shelter behind two equally sized fences at the same point. Use a solid c
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Windbreak with gaps* and revise the trial instructions.
 - **v2.0** — Replace inaccessible sources for *Windbreak with gaps* and update the supporting notes.
 - **v2.0** — Add checked-science sources, rebuild the fence parts list, and swap the improve challenge for a tube test.
 - **v1.0** — Introduce *Windbreak with gaps* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -1,0 +1,78 @@
+ticket-rule:
+  family: Vymysli jméno pro představení a dělej u dveří kontrolu vstupenek.
+  discovery: Při výměně pravidla z „nebo“ na „a zároveň“ nech karty stejné. Které konkrétní vstupenky přestanou procházet?
+program-drum:
+  family: Pojmenuj robota a předveď jeho pozdrav rukama, než roztočíš váleček.
+  discovery: Srovnej dva zápisy, v nichž se přesunul jediný výstupek. Co se změnilo v pořadí pohybů?
+binary-search:
+  family: Nech někoho doma vybrat číslo z řady a pátrej po něm jako detektiv.
+  discovery: Se stejným pravidlem zkus dvě sousední čísla. Mají stejný počet otočení? Ukaž první odkrytou kartu, kde se cesty rozejdou.
+marble-diverter:
+  family: Pojmenuj oba kelímky jako dvě zastávky a ohlas, kde tvoje kulička skončí.
+  discovery: Polož vedle sebe záznamy 1, 2 a znovu 1. Které dva ukážou, jestli se při návratu jazýčku vrátila i cesta?
+paper-lock:
+  family: Představ si, co zámek střeží. Nech druhého hráče hledat dvojici poloh, která pustí klíč.
+  discovery: Z otevřeného stavu posuň jen B a vrať ji. Pak totéž udělej jen s A. Kdy klíč projde a co vidíš v okénku?
+domino-chain:
+  family: Dej autíčku jméno a odstartuj ho jako závodník. Pak ukaž, jestli se kolo pohnulo.
+  discovery: Při stejném autě porovnej mezery, kde řada celá padla, a zápisy o kole. Kdy pád došel až k autu a kolo přesto stálo?
+mystery-object:
+  family: Vymysli pro předměty tři tajná jména. Při hádání sleduj jejich skutečné tvary.
+  discovery: Na dvou mapách změň jen první otázku. Který předmět se teď najde dřív a který potřebuje víc otázek?
+punched-card:
+  family: Ohlas řadu světlých a tmavých oken jako tajnou zprávu pro někoho doma.
+  discovery: Před zakrytím jednoho otvoru a po něm zapiš všechny tři řady při stejném světle. Které jediné místo v zápisu se mění?
+diameter-sorter:
+  family: Pojmenuj koule jako posádky a dej jim tip, kudy by měly nastoupit.
+  discovery: U jedné koule porovnej dva nejbližší otvory, kde máš opačné výsledky. Jak velký je rozdíl jejich průměrů?
+paper-robot:
+  family: Dej robotovi jméno a vymysli, co si u hvězdy vyzvedne.
+  discovery: Se stejným startem a mapou použij dvě řady, v nichž se liší jen druhá šipka. Které první políčko ukáže rozdíl?
+dance-loop:
+  family: Dej tanečku jméno. Zahraj ho vsedě někomu doma a nech ho uhodnout, kde začíná nový pár.
+  discovery: Nech pořadí pohybů v páru stejné a změň jen číslo na smyčce. O kolik pohybů se změní celý tanec?
+encoded-picture:
+  family: Nakresli do sítě malé znamení pro někoho doma a pošli mu jen čísla.
+  discovery: Porovnej dva řádky se stejným počtem černých políček, v jednom u sebe a v druhém od sebe. O kolik čísel se jejich kódy liší?
+hanoi-towers:
+  family: Pojmenuj místa A, B a C. Představ si, že stěhuješ věž z jednoho ostrova na druhý.
+  discovery: U tří kotoučků spočítej tahy před přesunem největšího a po něm. Porovnej oba počty s řešením pro dva kotoučky.
+mail-queue:
+  family: Přiřaď dopisům domácí adresáty a oznamuj, kdo dostane poštu jako první.
+  discovery: Prohoď jen první dva příchozí dopisy a zopakuj obě pravidla. Která dvě místa v doručených řadách si dopisy vymění?
+closing-door:
+  family: Vymysli, co je za dvířky, a při zavírání ohlas, jestli otvor zmizel celý.
+  discovery: Porovnej časy při dvou počtech mincí se stejným startem. Je rozdíl mezi nimi větší než rozdíl mezi opakováními?
+traffic-lights:
+  family: Buď hlasem papírové křižovatky a oznamuj, která světla zrovna svítí.
+  discovery: Od karty 1 porovnej stejně dlouhý jeden stisk a dva kratší stisky. Jak se liší konečná karta, když šipka čeká na každé puštění?
+traffic-counter:
+  family: Dej autům jména jako v seriálu a hraj si na komentátora jejich průjezdů.
+  discovery: Při stejném startu počítadla porovnej koncová čísla. Nakresli, kde se páka po projetí jednoho auta vrátí a kde ještě čeká.
+cube-dispenser:
+  family: Představ si kostku jako objednávku. Než stiskneš, ohlas, kolik objednávek vyjede.
+  discovery: V zápisu najdi dvě různé polohy zarážky se stejným výsledkem. Co ti tři opakování řeknou o jeho spolehlivosti?
+maze-search:
+  family: Vyber jméno pro figurku a vymysli, co hledá u křížku.
+  discovery: Porovnej dvě pořadí odboček při stejném cíli. Kolik ze všech kroků připadá na návraty?
+float-regulator:
+  family: Pojmenuj misky jako malé rybníky. Před každou zkouškou ukaž, který bys čekal plnější.
+  discovery: Srovnej zápisy pro první a poslední výšku 1 cm. Ukážou stejnou misku po návratu hladiny?
+tank-level-switch:
+  family: Vymysli, které zvíře bydlí u papírové nádrže, a oznam mu každé zapnutí čerpadla.
+  discovery: Srovnej oba proužky při prvním poklesu na 4 a návratu na 6. Který stav žetonu u každého odečteš?
+grid-algorithm:
+  family: Pojmenuj poklad a přenech parťákovi roli počtáře zatáček.
+  discovery: Prohoď dvě sousední různé šipky a nech ostatní na místě. Který krok teď změní směr a kde bude kostka na konci?
+tilt-counter:
+  family: Při čtení karet hraj rozhodčího a tleskni za každý bod.
+  discovery: Porovnej dvě řady se stejným počtem šikmých karet, jednou vedle sebe a jednou oddělených rovnou kartou. Co se stane s počtem bodů?
+replaying-excavator:
+  family: Dej bagru přezdívku a ohlašuj, kde čekáš zastávku lopaty podle pásku.
+  discovery: V zápisech obou pásků najdi první řádek, kde se lopata ocitla jinde. Co se tam liší na pásku?
+two-lever-digger:
+  family: Představ si, co by bagr na stavbě vyklápěl. Na nákresu ukaž jeho cíl.
+  discovery: Srovnej záznamy pro každou páku zvlášť a obě spolu. Který pohyb lopaty vedle terče v zápisu chybí?
+rung-climber:
+  family: Pojmenuj lezce a odpočítej jeho pět otoček. Po zastavení ohlas číslo příčky.
+  discovery: Porovnej zápisy pro oba otvory při pěti otočkách. Které nastavení má víc skluzů a doputovalo dál i přesto?

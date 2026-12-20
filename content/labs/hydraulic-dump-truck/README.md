@@ -19,6 +19,7 @@ The model uses a 4 cm horizontal offset from the hinge. The ridge is the contact
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Hydraulic dump truck* and revise the trial heading.
 - **v1.0** — Introduce *Hydraulic dump truck* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^pressure]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "Hydraulic brakes use Pascal’s principle." Fetched 2026-12-20.

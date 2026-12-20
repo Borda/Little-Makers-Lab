@@ -29,6 +29,7 @@ The [model](scripts/toy_parachute.py) checks two bare balls 5 cm high at the sam
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Toy parachute* and revise the trial heading.
 - **v1.1** — Replace inaccessible sources for *Toy parachute* and update the supporting notes.
 - **v1.1** — Add a checked-science section with sources on drag, falling speed and safety.
 - **v1.0** — Introduce *Toy parachute* with Czech and English instructions, printable illustrations and a 3D assembly model.

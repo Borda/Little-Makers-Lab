@@ -24,6 +24,7 @@ The miniature [model](scripts/landmark_map.py) uses a 20 × 15 cm ground tile an
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Map by landmarks* and revise the trial instructions.
 - Source the landmark alignment procedure.
 - **v1.1** — Rewrite the prediction question and turn test steps, and add checked-science sources.
 - **v1.0** — Introduce *Map by landmarks* with Czech and English instructions, printable illustrations and a 3D assembly model.

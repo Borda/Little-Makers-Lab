@@ -51,6 +51,7 @@ The strip length matches the 10 cm cut, which lies below the assumed 20 cm strai
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *A homemade flask* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Bottle-in-bottle flasks*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.1** — Replace inaccessible sources for *Homemade insulated flask* and update the supporting notes.
 - **v1.1** — Add checked-science sources behind the heat, scarf and melting claims.

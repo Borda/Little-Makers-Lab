@@ -181,6 +181,76 @@ def _profile(grip):
     return art
 
 
+def _wrist_grip():
+    """Show the taped overlap on the straw side and in profile."""
+    wrist = W
+    start = wrist - 10 * D["grip_overlap"]
+    end = start + 10 * D["grip_length"]
+    half_grip = 5 * D["grip_width"]
+    half_tape = 5 * D["grip_tape"]
+    drawing = _hand("cover")
+    drawing += (
+        f'<rect x="{-half_grip}" y="{start}" width="{2 * half_grip}" height="{end - start}" '
+        f'rx="{half_grip}" fill="#C3834E"/>'
+    )
+    drawing += _path(f"M{-half_tape} {start}H{half_tape}V{wrist}H{-half_tape}Z", "#9B630A", 0.6, "#FFCE40")
+    drawing += _path(f"M-17 {start}h5M-17 {wrist}h5M-14.5 {start}V{wrist}l-9 17", BLUE, 1.4)
+    drawing += _text(-32, wrist + 29, "2 cm", 16)
+    side = _path("M0 0h33", INK, 3.2) + _path("M0 0h33", KRAFT, 1.8)
+    side += _path("M20 3h47", "#C3834E", 4)
+    side += _path("M20 -2.5h15v9H20", "#9B630A", 3)
+    side += _path("M20 -2.5h15v9H20", "#FFCE40", 1.6)
+    _save(
+        "wrist-grip",
+        f'<g transform="translate(110 45) scale(.8)">{drawing}</g><g transform="translate(151 102)">{side}</g>',
+        225,
+        150,
+    )
+
+
+def _pull_figures():
+    """Show the table corner, equal travel marks and the part that gets swapped."""
+    edge_x, edge_y = (10 * value for value in D["pull_corner"])
+    table = _path(f"M-106 -53H{edge_x}V{edge_y}H-106Z", "#637889", 1, "#D3E5F0")
+    table += _path(f"M-106 {edge_y}H{edge_x}v6H-106Z", "#637889", 1, "#A4C1D4")
+    mark = _path(f"M{edge_x - 8} {edge_y - 4}H{TIP + 4}v15H{edge_x - 8}Z", "#846140", 0.8, "#FFF1D6")
+    mark += _path(f"M{TIP - 4} {edge_y - 2}h7", BLUE, 1.4)
+    layout = table + mark + _hand("return")
+    layout += _path(f"M{-HALF - 6} -32h6m0 -5v10M{edge_x - 3} -46v7", BLUE, 2)
+    layout += _path(f"M{TIP} -30l9 -9", BLUE, 1.8)
+    layout += _path("M-23 -37q0 -8 6 -8h20q6 0 6 6v3q-2 2-5 0l-2 -3h-18q-4 0-5 6", "#806044", 1, "#E4B793")
+    _save("pull-setup", f'<g transform="translate(113 66)">{layout}</g>', 230, 126)
+
+    art = _path("M14 75H92v35H14Z", "#637889", 1, "#D3E5F0")
+    art += _path("M84 74H198v38H84Z", "#846140", 1, "#FFF1D6")
+    art += _path("M190 74h8", BLUE, 1.8)
+    finger = "M23 74h87l31 14 29 21"
+    art += _path(finger, INK, 3.8) + _path(finger, KRAFT, 2)
+    art += _path("M95 69h12l33 14 14 10", VIOLET, 2.2)
+    art += _path("M18 18h14v54H18Z", "#637889", 1, "#E6F2F9")
+    for y in range(23, 71, 5):
+        art += _path(f"M{22 if y % 10 == 3 else 26} {y}h{10 if y % 10 == 3 else 6}", INK, 0.7)
+    art += _path("M50 47V27m-4 6 4 -6 4 6M39 47h22M39 27h22", BLUE, 1.6)
+    art += _text(97, 33, f"{10 * D['pull_travel']:g} mm", 16)
+    art += _path("M66 27v45q0 7 11 7h31l29 15 31 16", RED, 2.2)
+    art += _path("M87 79h12M121 86l10 5M147 101l10 7", TEAL, 4)
+    art += _path("M170 110H198M183 92v13m-4 -5 4 5 4 -5", BLUE, 1.8)
+    _save("string-pull", art, 220, 121)
+
+    art = _path("M25 67H176", INK, 3.8) + _path("M25 67H176", KRAFT, 2)
+    art += _path("M92 62H153", VIOLET, 2.2)
+    art += _path("M92 57v9m61-9v9", "#FFCE40", 2.7)
+    art += _path("M102 60v14m32-14v14", INK, 0.8)
+    art += _path("M66 36v28q0 8 11 8H171", VIOLET, 2.2)
+    art += _path("M151 72h12M125 72h12M90 72h13", TEAL, 4)
+    art += _path("M171 65v9", "#FFCE40", 3)
+    art += _path("M30 22q25-9 58 0h83", RED, 2)
+    art += _path("M158 19q4-6 10-7l5 4q-5 1-9 6Z", "#9B630A", 0.9, "#FFCE40")
+    art += _path("M176 13h20m-6-5 6 5-6 5M194 83h-18m5-5-5 5 5 5", BLUE, 1.7)
+    art += _text(118, 107, "Ø ≤ 1 mm", 16)
+    _save("elastic-pull", art, 220, 121)
+
+
 def _steps():
     """Show the front and back before changing to the side view for the lifting test."""
     positions = _path("M15 20v8M15 24H205M205 20v8", BLUE, 1.3) + _text(110, 17, "19 cm")
@@ -221,6 +291,8 @@ def main() -> None:
     Path("drawings/generated").mkdir(exist_ok=True)
     _sheet()
     _steps()
+    _wrist_grip()
+    _pull_figures()
     cover = '<path data-map="hide" d="M0 0H250V175H0Z" stroke="#C8E4F2" stroke-width="0" fill="#C8E4F2"/>'
     cover += _path(
         "M115 94Q104 145 52 159M135 64Q141 23 203 15M135 84Q157 28 218 29M135 104Q155 157 199 160M135 124Q145 148 161 162",

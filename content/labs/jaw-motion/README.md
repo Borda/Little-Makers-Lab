@@ -31,6 +31,8 @@ The resting, slightly open and forward schematic outlines all fit the sheet. The
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Jaw in motion* and revise the trial instructions.
+
 - **v1.1** — Link to the university abstract for jaw motion measurements.
 
 - **v1.1** — Add checked-science sources and say the jaw mostly turns and slides a little as it opens.

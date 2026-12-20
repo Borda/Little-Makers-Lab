@@ -24,6 +24,7 @@ The [geometry](dimensions.yaml) uses tiles 5 cm tall, 2.5 cm wide and 0.8 cm thi
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Chain reaction machine* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Chain reaction machine* and update the supporting notes.
 - **v1.1** — Add checked-science sources behind the domino spacing and chain claims.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.

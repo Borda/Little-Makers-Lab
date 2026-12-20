@@ -33,6 +33,7 @@ Only geometry is verified. Airflow, landing distances, print readability and use
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Windborne seeds* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Windborne seeds* and update the supporting notes.
 - **v1.1** — Note the adult cutting, clarify where the paper landed and rewrite the reason.

@@ -31,6 +31,7 @@ Estimated extra cost is CZK 0 when reusing a clean opaque paper bag, a 12 × 12 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *The colour draw* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v2.0** — Add a coin-toss challenge to compare with colour draws, and add checked-science sources.
 - **v1.0** — Introduce *The colour draw* with Czech and English instructions, printable illustrations and a 3D assembly model.

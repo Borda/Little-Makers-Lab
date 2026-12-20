@@ -25,6 +25,8 @@ The [scene](scripts/sugar_layers.py) illustrates a distinct boundary, a broader 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Coloured sugar layers* and revise the trial instructions.
+
 - **v1.1** — Refresh the sources and supporting notes for *Coloured sugar layers*.
 
 - **v1.1** — Reword the sugar-layer steps and add checked density sources.

@@ -11,16 +11,16 @@ tools:
 steps:
   - U stolu narýsuj stupnici po 1 cm. Nad 0 piš +1 až +5, pod 0 piš −1 až −5.
   - 🧑 ✂️ Vystřihni papírek 2 × 1 cm. Nakresli na něj šipku a přilož ji k rysce +3 °C.
-  - U každého poklesu tipni výsledek. Posouvej šipku dolů a počítej mezery mezi ryskami.
+  - Tipni každou teplotu. Posouvej šipku dolů, počítej mezery a ohlas cíl.
   - ✅ Zapiš teplotu i s případným minusem a porovnej ji s tipem. Vrať šipku na +3 °C.
 rows: [Pokles (°C), Tip (°C), Výsledek (°C)]
 variants: ["2", "3", "5"]
 reason: Pod nulou je mráz. Každá mezera dolů je o stupeň chladněji, proto píšeme minus.
 help: Pomozte se znaménky. Posunula se značka? Začněte znovu u +3 °C.
 challenges:
-  - Polož prst na nulu. Ukaž, kudy je větší zima.
+  - Ohlas teplotu jednu rysku od nuly.
   - Zkus od +3 °C dojít dolů na −3 °C. Kolik je to mezer?
-  - Z −2 °C se oteplí o 4 °C. Tipni výsledek a ověř ho.
+  - Tipni pokles o 3 °C. Ze startů +3 a −2 °C porovnej konce.
 how: 🛠️ Sestav teploměr
 why: 💡 Pochop minus
 test: 🧪 Zkus tři poklesy

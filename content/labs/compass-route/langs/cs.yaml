@@ -11,16 +11,16 @@ tools:
 steps:
   - Nakresli mřížku 5 × 5. Zleva piš A–E, shora 1–5. Do levého horního rohu udělej tečku. Dej figurku doprostřed.
   - Na druhý papír nakresli růžici. Odshora po směru hodin piš S, V, J, Z. Růžicí neotáčej.
-  - Horní okraj mřížky dej k severu. Tipni si cíl. Jdi 2 pole na východ, 1 na sever a 1 na západ.
+  - "Horní okraj mřížky dej k severu. Vyber, co figurka hledá, a tipni cíl. Hlas pokyny: 2 pole na východ, 1 na sever a 1 na západ."
   - ✅ Zapiš cíl. Dvakrát otoč jen mřížku o čtvrt doprava. Pokaždé tipni cíl, vyjdi ze středu a zapiš, kam dojdeš.
 rows: [Otočení, Můj tip, Cíl]
 variants: [Bez otočení, Čtvrt otáčky, Půl otáčky]
 reason: Šipky ukazují stále stejné směry po stole. Otočením mřížky se mění označení políček. I na výletě můžeš natočit mapu podle severu.
 help: Pracujte na rovném stole. Pomozte označit šipky a pohlídejte, že růžice zůstává na místě.
 challenges:
-  - Ukaž šipku, která míří proti severu.
-  - Jak se změnilo cílové políčko?
-  - Zkus stejnou trasu po třech čtvrtotáčkách.
+  - Ohlas, co našla figurka v cíli.
+  - Které souřadnice se vystřídaly?
+  - Tipni a ověř cíl po třech čtvrtotáčkách. Vyjdi ze středu, růžici neotáčej.
 how: 🛠️ Připrav mapu
 why: 💡 Pochop směr
 test: 🧪 Porovnej cíle

@@ -44,6 +44,7 @@ The flame height of 2.5 cm and its width are estimates for the illustration and 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Sheltered campfire* and revise the trial instructions.
 - **v1.1** — Give the adult the cooled stone setup and check the child's view of the unlit wick before repeating.
 - **v1.0** — Introduce *Sheltered campfire* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

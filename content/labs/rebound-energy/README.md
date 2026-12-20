@@ -19,6 +19,7 @@ The [scene](scripts/rebound_energy.py) checks the scale zero against the floor a
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Energy in a bounce* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Energy in a bounce* and update the supporting notes.
 - **v1.2** — Add checked-science sources and reword the slow-motion video step and the bounce explanation.
 - **v1.1** — Shorten the English text to fit the printable layout.

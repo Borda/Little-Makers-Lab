@@ -33,6 +33,7 @@ Reusing two scraps of paper and borrowing a pencil, millimetre ruler and childre
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A bedroom plan* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Replace the scissor source and add checked scale and scissor sources.
 - **v1.0** — Reuse shared 3D helpers for length checks and bounding-box measurements after modifiers.

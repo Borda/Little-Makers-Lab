@@ -26,6 +26,7 @@ The [model](scripts/applause_drawing.py) uses [centimetres](dimensions.yaml). Ru
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Claps on screen* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the reason on swing size.
 - **v1.0** — Introduce *Claps on screen* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

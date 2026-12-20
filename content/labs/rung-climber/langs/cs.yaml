@@ -8,7 +8,7 @@ tools:
   - item: ✂️ Nůžky, 📏 pravítko, ✏️ tužka
 steps:
   - Usaď A za příčku 0. Dej kolík do bližší díry. Natoč ho dolů po svahu.
-  - Otoč klikou pětkrát. Za kterou příčkou skončí A?
+  - "Zvol cílovou příčku. Otoč klikou pětkrát. Za kterou skončí A?"
   - Vrať lezce na start. Zkus pět otáček se vzdálenější dírou.
   - ✅ Zapiš příčky a skluzy. Skluz počítej, když A sjede zpět za už překonanou příčku.
 rows: [Díra, Příčky, Skluzy]
@@ -16,9 +16,9 @@ variants: [Blíž, Dál, Rozdíl]
 reason: Západky se střídají. Jedna drží, druhá hledá příčku. Pak se tělo přitáhne výš. Západku slyšíš i v ráčně.
 help: Vyřízněte štěrbiny, zajistěte svah a při návratu lezce zvedněte. Při záseku nebo vyjetí z lišt zastavte. Prsty mimo pohyb.
 challenges:
-  - Ukaž, kdy drží A a kdy B.
-  - Změř oba posuny jezdce na stole.
-  - Tipni počet skluzů na nižším svahu. Ověř ho.
+  - "Odpočítej pět otoček a ohlas příčku."
+  - "O kolik příček se posuny liší?"
+  - "Tipni skluzy v obou dírách. Srovnej je po pěti otočkách od příčky 0."
 how: 🛠️ Sestav lezce
 why: 💡 Pochop střídání západek
 test: 🧪 Porovnej dvě díry

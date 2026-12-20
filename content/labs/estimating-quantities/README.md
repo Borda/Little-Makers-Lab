@@ -29,6 +29,7 @@ The saved view shows the first ten caps on the table, in two rows of five with c
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Caps in a cup* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and clarify the grouping step for tens.
 - **v1.0** — Introduce *Caps in a cup* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -21,6 +21,7 @@ The model shows the centred start. `make model rail-wheels` measured an 8 cm gau
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Wheels on rails* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Wheels on rails* and update the supporting notes.
 - **v1.2** — Add checked-science sources, a board size and a clearer steering reason.
 - **v1.1** — Shorten the English text to fit the printable layout.

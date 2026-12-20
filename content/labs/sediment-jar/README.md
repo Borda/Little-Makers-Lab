@@ -26,6 +26,7 @@ The [model](scripts/sediment_jar.py) checked the cap disc on the rim, the skirt 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Sediment settling in a jar* and revise the trial instructions.
 - **v2.1** — Match the water volume and settling observations to the listed equipment.
 - **v2.0** — Replace inaccessible sources for *Sediment settling in a jar* and update the supporting notes.
 - **v2.0** — Add a drain-and-sieve step to check what settles from the soil.

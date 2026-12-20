@@ -16,6 +16,7 @@ A scrap of tracing paper costs an estimated CZK 0–5, and a pencil or coloured 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Fingerprint patterns* and revise the trial instructions.
 - **v2.0** — Trace marked ridge paths on paper and add three unlabelled examples for sorting by shape.
 - **v1.0** — Introduce *Fingerprint patterns* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

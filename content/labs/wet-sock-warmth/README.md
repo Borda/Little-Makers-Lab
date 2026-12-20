@@ -56,6 +56,7 @@ The checks establish static fit. Heat flow, evaporation, dripping, the wrinkling
 
 ## 📝 Changelog
 
+- **v2.0** — Show adult water handling and compare cooling with the bottle positions reversed.
 - **v1.1** — Match the two starting levels and allow a touch comparison without a thermometer.
 - **v1.0** — Introduce *Wet sock warmth* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

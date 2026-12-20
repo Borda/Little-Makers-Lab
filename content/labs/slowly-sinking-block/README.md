@@ -16,6 +16,7 @@ The studio measured 3 cm cube sides, 1.5 cm starting pad heights, 2.2 cm of cube
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Slowly sinking block* and revise the trial instructions.
 - **v1.0** — Introduce *Slowly sinking block* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Engineering Viscoelasticity, MIT OpenCourseWare, p. 4. <https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/3828997b92ebb6cb70e640826be1c5f2_19_visco.pdf#page=4>. "The creep test consists of measuring the time dependent strain". Fetched 2026-12-20.

@@ -16,6 +16,7 @@ The model checks a 0.2 cm radial cradle clearance and a 1.74 cm clear inner open
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bottle whistle* and revise the trial instructions.
 - **v1.0** — Introduce *Bottle whistle* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Helmholtz Resonance, UNSW Music Acoustics. <https://www.phys.unsw.edu.au/jw/Helmholtz.html>. "the air inside vibrates when you blow across the top" Fetched 2026-12-20.

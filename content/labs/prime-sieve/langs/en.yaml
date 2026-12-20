@@ -10,7 +10,7 @@ tools:
     alternative: pencil
 steps:
   - At a table, draw a 20 × 20 cm grid of 2 cm squares. Write 1 to 100 in it, left to right, row by row. Cross out 1.
-  - Write a guess for how many numbers will remain after pass 2, after 2 and 3, and after all four.
+  - Cheer for a number from 2 to 100. Guess counts after 2, after 2 and 3, and after all four.
   - Cross out every second number from 4. Then count in threes from 6, fives from 10 and sevens from 14. Stop when the next number would be over 100.
   - ✅ After each of those three stages, count the numbers left and compare with your guess.
 rows: [Passes done, My guess, Left]
@@ -18,9 +18,9 @@ variants: ["2", "2, 3", "2, 3, 5, 7"]
 reason: A crossed-out number can be split into equal rows. Seven pebbles cannot, so 7 stays. A prime has only two divisors, one and itself.
 help: Help with the grid. If the child loses their place, list the multiples and find them in order.
 challenges:
-  - Point to the only even number left.
+  - Call when your number goes.
   - Which pass crossed out 49? Find it.
-  - Do you need a pass by elevens for numbers up to 100? Why not?
+  - Copy after 2 and 3. Swap 5 and 7. Guess and compare survivors.
 how: 🛠️ Make and use the sieve
 why: 💡 Understand primes
 test: 🧪 Count after the passes

@@ -29,6 +29,7 @@ Estimated extra cost is CZK 0 with a clean flat box panel and borrowed pencils, 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Tangram cat* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources and explain why the seven pieces keep the same area.
 - **v1.0** — Introduce *Tangram cat* with Czech and English instructions, printable illustrations and a 3D assembly model.

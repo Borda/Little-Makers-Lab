@@ -87,23 +87,24 @@
 <ellipse cx="78.1" cy="92.3" rx="5.6" ry="4.7" fill="#F3E7CB" stroke="#153449" stroke-width="1.4"/>
 <ellipse cx="89.5" cy="92.3" rx="5.6" ry="4.7" fill="#F3E7CB" stroke="#153449" stroke-width="1.4"/>
 <ellipse cx="100.8" cy="92.3" rx="5.6" ry="4.7" fill="#F3E7CB" stroke="#153449" stroke-width="1.4"/>
-<ellipse cx="112.2" cy="92.3" rx="5.6" ry="4.7" fill="#F3E7CB" stroke="#153449" stroke-width="1.4"/>
+<ellipse cx="112.2" cy="82.3" rx="5.6" ry="4.7" fill="#F3E7CB" stroke="#153449" stroke-width="1.4"/>
 <path d="M70 22V113.2Q70 118 74.8 118H118Q122.8 118 122.8 113.2V22" fill="none" stroke="#153449" stroke-width="2.4"/>
 <path d="M68 91.6H124.8V98.8H68Z" fill="#FAC151" stroke="#925932" stroke-width="1.6"/>
-<path d="M128.8 38H148V118H128.8Z" fill="#F6E7B0" stroke="#153449" stroke-width="1.6"/>
-<path d="M128.8 91.6h9.6" fill="none" stroke="#153449" stroke-width="1"/>
+<path d="M128.8 38H148V96H128.8Z" fill="#F6E7B0" stroke="#153449" stroke-width="1.6"/>
+<path d="M124.8 91.6H138.4" fill="none" stroke="#1C62A4" stroke-width="2.2"/>
 <path d="M128.8 83.6h5.8" fill="none" stroke="#153449" stroke-width="1"/>
 <path d="M128.8 75.6h5.8" fill="none" stroke="#153449" stroke-width="1"/>
 <path d="M128.8 67.6h5.8" fill="none" stroke="#153449" stroke-width="1"/>
 <path d="M128.8 59.6h5.8" fill="none" stroke="#153449" stroke-width="1"/>
 <path d="M128.8 51.6h9.6" fill="none" stroke="#153449" stroke-width="1"/>
 <path d="M128.8 43.6h5.8" fill="none" stroke="#153449" stroke-width="1"/>
-<path d="M154.2 85.6Q166.8 74.8 179.4 85.6Q166.8 96.4 154.2 85.6Z" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
-<circle cx="169.5" cy="85.6" r="4" fill="#153449"/>
-<path d="M160.8 87.6H122.8" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M154.2 77.6Q166.8 66.8 179.4 77.6Q166.8 88.4 154.2 77.6Z" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
+<circle cx="169.5" cy="77.6" r="4" fill="#153449"/>
+<path d="M154.2 77.6H112.2" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="4 4"/>
 <circle cx="34" cy="30" r="20" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
 <path d="M34 30V15.6" fill="none" stroke="#153449" stroke-width="2.5"/>
 <path d="M34 30L39 21.3" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
+<text x="140" y="95" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12">0</text>
 <text x="72" y="81.6" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">?</text>
 <text x="12" y="116" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">3</text>
 </g>
@@ -124,24 +125,25 @@
 <ellipse cx="78.1" cy="92.3" rx="5.6" ry="4.7" fill="#F3E7CB" stroke="#153449" stroke-width="1.4"/>
 <ellipse cx="89.5" cy="92.3" rx="5.6" ry="4.7" fill="#F3E7CB" stroke="#153449" stroke-width="1.4"/>
 <ellipse cx="100.8" cy="92.3" rx="5.6" ry="4.7" fill="#F3E7CB" stroke="#153449" stroke-width="1.4"/>
-<ellipse cx="112.2" cy="92.3" rx="5.6" ry="4.7" fill="#F3E7CB" stroke="#153449" stroke-width="1.4"/>
+<ellipse cx="112.2" cy="82.3" rx="5.6" ry="4.7" fill="#F3E7CB" stroke="#153449" stroke-width="1.4"/>
 <path d="M70 22V113.2Q70 118 74.8 118H118Q122.8 118 122.8 113.2V22" fill="none" stroke="#153449" stroke-width="2.4"/>
 <path d="M68 91.6H124.8V98.8H68Z" fill="#FAC151" stroke="#925932" stroke-width="1.6"/>
-<path d="M128.8 38H148V118H128.8Z" fill="#F6E7B0" stroke="#153449" stroke-width="1.6"/>
-<path d="M128.8 91.6h9.6" fill="none" stroke="#153449" stroke-width="1"/>
+<path d="M128.8 38H148V96H128.8Z" fill="#F6E7B0" stroke="#153449" stroke-width="1.6"/>
+<path d="M124.8 91.6H138.4" fill="none" stroke="#1C62A4" stroke-width="2.2"/>
 <path d="M128.8 83.6h5.8" fill="none" stroke="#153449" stroke-width="1"/>
 <path d="M128.8 75.6h5.8" fill="none" stroke="#153449" stroke-width="1"/>
 <path d="M128.8 67.6h5.8" fill="none" stroke="#153449" stroke-width="1"/>
 <path d="M128.8 59.6h5.8" fill="none" stroke="#153449" stroke-width="1"/>
 <path d="M128.8 51.6h9.6" fill="none" stroke="#153449" stroke-width="1"/>
 <path d="M128.8 43.6h5.8" fill="none" stroke="#153449" stroke-width="1"/>
-<path d="M154.2 85.6Q166.8 74.8 179.4 85.6Q166.8 96.4 154.2 85.6Z" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
-<circle cx="169.5" cy="85.6" r="4" fill="#153449"/>
-<path d="M160.8 87.6H122.8" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M154.2 77.6Q166.8 66.8 179.4 77.6Q166.8 88.4 154.2 77.6Z" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
+<circle cx="169.5" cy="77.6" r="4" fill="#153449"/>
+<path d="M154.2 77.6H112.2" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="4 4"/>
 <circle cx="34" cy="30" r="20" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
 <path d="M34 30V15.6" fill="none" stroke="#153449" stroke-width="2.5"/>
 <path d="M34 30L44 30" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
 <path d="M34 63A15 15 0 1 0 34 93A9 15 0 1 1 34 63Z" fill="#FAC151" stroke="#153449" stroke-width="2.5"/>
+<text x="140" y="95" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12">0</text>
 <text x="72" y="81.6" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">?</text>
 <text x="12" y="116" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">4</text>
 </g>

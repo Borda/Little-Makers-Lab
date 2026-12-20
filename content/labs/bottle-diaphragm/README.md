@@ -50,6 +50,7 @@ The checks establish static fit only. The widths the balloon reaches, the stretc
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Diaphragm in a bottle* and revise the trial instructions.
 - **v1.1** — Lift the bottle off its stand and align the scale with the knot before measuring the balloon.
 - **v1.0** — Introduce *Diaphragm in a bottle* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

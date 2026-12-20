@@ -27,6 +27,7 @@ Running `make model leaf-arrangement` checked all twelve leaf attachments and th
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Leaves on a stem* and revise the trial instructions.
 - **v1.1** — Align the top leaf pairs and keep the pots fixed while recording each pair’s direction.
 - **v1.0** — Replace inaccessible sources for *Leaves on a stem* and update the supporting notes.
 - **v1.0** — Introduce *Leaves on a stem* with Czech and English instructions, printable illustrations and a 3D assembly model.

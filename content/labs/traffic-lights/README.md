@@ -19,6 +19,7 @@ For ages 10 and up, a borrowed micro:bit can show state numbers 1–4 on its LED
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper traffic lights* and revise the trial instructions.
 - Source the four Czech vehicle signal patterns.
 - **v1.2** — Add checked-science sources, flag the unchecked Czech signal law, and reword the press test.
 - **v1.1** — Shorten the English text to fit the printable layout.

@@ -20,6 +20,7 @@ Water can dissolve limestone and other soluble rock over long periods. A cavity 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *When a cave roof falls* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the roof-collapse text and construction steps.
 - **v1.0** — Introduce *When a cave roof collapses* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

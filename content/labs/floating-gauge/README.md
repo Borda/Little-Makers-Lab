@@ -29,6 +29,7 @@ Both measured gaps are 2.456 cm. The water mesh approximates a cylinder with a r
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Float gauge* and revise the trial heading.
 - **v1.2** — Mark the floating cap after equal pours and compare gaps only between measured heights.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Float gauge* with Czech and English instructions, printable illustrations and a 3D assembly model.

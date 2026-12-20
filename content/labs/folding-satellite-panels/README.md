@@ -16,6 +16,7 @@ The model records 2.96 cm hinge clearance, first contact at a 48.5° fold angle 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Folding satellite panels* and revise the trial instructions.
 - **v1.0** — Introduce *Folding satellite panels* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Jupiter Orbit Insertion Press Kit, “Solar Power”, p. 46, NASA Jet Propulsion Laboratory, hosted by NASA Science. <https://science.nasa.gov/wp-content/uploads/2023/09/juno-hires.pdf#page=46>. "Before deployment in space, the solar panels are folded into four-hinged segments so the spacecraft can fit into the launch vehicle’s payload fairing." Fetched 2026-12-20.

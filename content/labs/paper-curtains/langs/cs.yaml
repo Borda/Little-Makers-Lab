@@ -13,17 +13,18 @@ steps:
   - ✂️ Ustřihni dva proužky 8 × 16 cm. Na krátkém konci každého ohni 1 cm.
   - 🟨 Přilep ohyby shora vedle výřezu. 🧑 Dospělý drží rám vodorovně.
   - ✅ Sleduj dolní okraje v klidu, při krátkém fouknutí shora do mezery a po ustálení. Zapiš, jak se mění mezera.
+
 rows: [Kdy, Můj tip, Mezera]
 variants: [A · Před, B · Při fouknutí, C · Po]
 reason: Rychlý proud v mezeře strhne vzduch s sebou pryč. Zvenku pak vzduch tlačí víc, a tak se záclony přiblíží. Proto stůj na nástupišti za čárou, když projíždí vlak.
 help: Vyznačte a vystřihněte výřez a držte rám u stolu. Pomozte s nůžkami. Přerušte pokus, pokud se odlepí papír.
 challenges:
-  - Ukaž, které okraje se pohnuly.
-  - Vrátila se mezera na původní šířku?
-  - Zkus slabší výdech ze stejné výšky.
+  - Ohlas z boku „otevírá“, či „zavírá“.
+  - Porovnej klidnou mezeru před a po.
+  - Tipni pohyb při fouknutí výš.
 how: 🛠️ Zavěs záclony
 why: 💡 Pochop tlak vzduchu
-test: 🧪 Sleduj mezeru
+test: 🧪 Vyber, kam se pohnou závěsy
 improve: 🚀 Zkus víc
 gap: Šířka výřezu
 construction:
@@ -41,5 +42,5 @@ construction:
     ]
   - [
       "Nech je viset",
-      "🧑 Dospělý drží rám vodorovně asi 22 cm nad stolem. Počkej, až se papíry ustálí. Ověř, že visí vedle sebe 5 cm od sebe a nedotýkají se stolu.",
+      "🧑 Dospělý drží rám vodorovně asi 22 cm nad stolem. Počkej, až se papíry ustálí. Ověř, že visí vedle sebe 5 cm od sebe a nedotýkají se stolu. Tipni změnu při fouknutí z větší výšky. Nech rám vodorovně, ustal papír a foukni stejně krátce. Porovnej mezery.",
     ]

@@ -10,7 +10,7 @@ tools:
     alternative: tužka
 steps:
   - U stolu narýsuj mřížku 20 × 20 cm s poli po 2 cm. Piš do ní 1 až 100 zleva po řádcích. Škrtni 1.
-  - Zapiš tip, kolik čísel zůstane po průchodu 2, po 2 a 3 a po všech čtyřech.
+  - Vyber mezi 2 a 100 číslo, kterému fandíš. Zapiš tip, kolik čísel zůstane po průchodu 2, po 2 a 3 a po všech čtyřech.
   - Škrtej po dvou od 4. Pak po třech od 6, po pěti od 10 a po sedmi od 14. Zastav, když by další číslo bylo nad 100.
   - ✅ Po každém z těch tří kroků spočítej zbývající čísla a porovnej počet s tipem.
 rows: [Hotové průchody, Můj tip, Zbývá]
@@ -18,9 +18,9 @@ variants: ["2", "2, 3", "2, 3, 5, 7"]
 reason: Vyškrtnuté číslo se dá rozdělit do stejných řad. Sedm kamínků ne, a proto 7 zůstane. Prvočíslo má jen dva dělitele, jedničku a sebe.
 help: Pomozte s mřížkou. Při ztrátě místa napište násobky vedle a postupně je najděte.
 challenges:
-  - Ukaž jediné sudé číslo, které zůstalo.
+  - Ohlas, kdy skončilo tvé číslo.
   - Který průchod nově škrtl 49? Najdi ho.
-  - Potřebuješ pro čísla do 100 i průchod po jedenácti? Proč ne?
+  - Na kopii po 2 a 3 zkus 7 před 5. Tipni a porovnej počet i zbylá čísla.
 how: 🛠️ Připrav a použij síto
 why: 💡 Pochop prvočísla
 test: 🧪 Počítej po průchodech

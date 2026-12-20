@@ -23,6 +23,7 @@ Checked the standalone illustrated and vector A4 pages in `build/labs/cs/trail-s
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Time for a hike* and revise the trial instructions.
 - **v1.2** — Show both walking sections before counting the spare time.
 - **v1.1** — Add checked hiking-turnaround sources behind each claim.
 - **v1.0** — Split drawing sources onto one element per line. Rendered artwork is unchanged.

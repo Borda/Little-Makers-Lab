@@ -26,6 +26,7 @@ The [model](scripts/magnetic_train.py) checked all three configurations at a 1.0
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Uncoupled carriages* and revise the trial instructions.
 - **v1.2** — Add magnet safety sources and reword the carriage setup and pole-pair steps.
 - **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.

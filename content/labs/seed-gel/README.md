@@ -19,6 +19,7 @@ The model shows five separated seeds with illustrative coats in a 7 cm wide dish
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Gel round seeds* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and reword the setup, pour step and clear-rim reason.
 - **v1.0** — Introduce *Gel round seeds* with Czech and English instructions, printable illustrations and a 3D assembly model.

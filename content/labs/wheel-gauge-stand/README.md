@@ -12,6 +12,7 @@ The nominal 10 cm disc sits on an axle 8 cm from the table. The pointer is level
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Wheel in a gauge stand* and revise the trial heading.
 - **v1.0** — Introduce *Wheel in a gauge stand* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Astronomy 2e, §3.1 The Laws of Planetary Motion, OpenStax. <https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion>. “The distance from the center to anywhere on the circle is exactly the same.” Fetched 2026-12-20.

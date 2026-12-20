@@ -51,6 +51,7 @@ This is a geometry check. Which telephone sounds louder, whether a base dents be
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Cup telephone* and revise the trial instructions.
 - **v2.1** — Show the thread passing through the cup bases in section and clarify assembly and listening positions.
 - **v2.0** — Add an optional household-parts build, *Tin-can telephone*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build, reword the explanation.
 - **v1.2** — Rewrite the test steps and safety wording, and add checked-science sources.

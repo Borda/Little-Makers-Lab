@@ -26,6 +26,7 @@ The [model](scripts/soil_erosion.py) measured three identical 10 × 12 cm soil w
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Slope erosion* and revise the trial instructions.
 - Source mulch protection from rain.
 - **v2.0** — Replace inaccessible sources for *Erosion on a slope* and update the supporting notes.
 - **v2.0** — Swap the improve challenge for yarn roots on slope A and add checked sources.

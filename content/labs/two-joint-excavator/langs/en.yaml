@@ -14,17 +14,18 @@ steps:
   - Curl B at once. Lift A to 2. Over the dish, reset B to zero.
   - Reset. Curl B at A1. Lift A to 2 and empty as before.
   - ✅ Try both runs three times. When does the ball enter, stay in and land?
+
 rows: [Curl timing, In and stays, In dish (of 3)]
 variants: [At once, Halfway, Difference]
 reason: A and B push water to separate pistons, so each joint can move on its own. A real excavator uses oil pressure.
 help: Help with water. Make holes, fill and connect tubes. Stop at jams or leaks. Keep fingers clear of joints.
 challenges:
-  - Show what A lifts and what B moves.
-  - Move the dish 1 cm. How many runs work?
-  - Guess what happens if you curl at the top. Change only the timing.
+  - Call a hit in the bowl.
+  - How often did the ball miss the bowl?
+  - Predict three late scoops.
 how: 🛠️ Build the excavator
 why: 💡 Understand the two moves
-test: 🧪 Compare two timings
+test: 🧪 Predict the best trip
 improve: 🚀 Improve the scoop
 gap: Circuits
 construction:
@@ -42,5 +43,5 @@ construction:
     ]
   - [
       Fit the ramp and add marks,
-      "Cut a 4.5 × 4.6 cm card ramp. Tape it to a prop so it slopes towards the mouth and ends 2.35 cm above the tray. Set 6 cm of straw crosswise behind two taped card stops. Put the dish with a rim up to 1 cm under the raised, open mouth, clear of the ramp. Mark A at 1 (−11°) and 2 (3°). Return A to 0. Curl the bucket floor 45° from level. Mark B. Before each run, reset both plungers to 0 and rest the ball uphill against the straw.",
+      "Cut a 4.5 × 4.6 cm card ramp. Tape it to a prop so it slopes towards the mouth and ends 2.35 cm above the tray. Set 6 cm of straw crosswise behind two taped card stops. Put the dish with a rim up to 1 cm under the raised, open mouth, clear of the ramp. Mark A at 1 (−11°) and 2 (3°). Return A to 0. Curl the bucket floor 45° from level. Mark B. Before each run, reset both plungers to 0 and rest the ball uphill against the straw. Predict three runs with the scoop closed at the top. Reset both pistons to 0 and the ball to its start. Count the hits.",
     ]

@@ -33,6 +33,7 @@ The 1 cm limit is the chosen pass criterion. Card deflection, grip, figure stabi
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Balcony without pillars* and revise the construction steps.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and replace the tip-height measuring with a tape mark on the ruler.
 - **v1.0** — Introduce *Balcony without pillars* with Czech and English instructions, printable illustrations and a 3D assembly model.

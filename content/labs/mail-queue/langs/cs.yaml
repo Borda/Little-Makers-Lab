@@ -10,7 +10,7 @@ tools:
   - item: ✏️ Tužka
   - item: 📏 Pravítko
 steps:
-  - 🧑 Popros dospělého, ať vystřihne dopisy. Označ je A až D. Podložku dej na stůl.
+  - "🧑 Popros dospělého, ať vystřihne dopisy. Označ je A až D. Podložku dej na stůl. Vyber adresáta dopisu A."
   - Dopisy z tabulky polož zleva doprava. Doručuj vždy ten úplně vlevo. Odlož ho pod podložku do nové řady.
   - Stejné dopisy skládej ve stejném pořadí navrch hromádky. Doručuj shora a odkládej dopisy pod podložku do druhé řady.
   - ✅ Zapiš obě pořadí z odložených řad. Další pokus začni s prázdnou řadou i hromádkou.
@@ -19,9 +19,9 @@ variants: [ABCD, BDAC, DCBA]
 reason: Z řady bereš nejstarší dopis. Na hromádce leží nahoře ten nejnovější. Takhle čekají auta ve frontě u mýtné brány.
 help: Vystřihněte dopisy. Ukažte, odkud dítě bere další dopis.
 challenges:
-  - Ukaž, odkud vezmeš další dopis.
-  - Který dopis z řady dorazil dřív než z hromádky?
-  - Po prvním doručení přidej dopis E. Kdy přijde na řadu?
+  - "Buď pošťák. Ohlas, jestli A dorazil první z řady, nebo z hromádky."
+  - "O kolik míst se posunul A mezi výsledky?"
+  - "Tipni pořadí po prohození prvních dvou příchozích. Vyprázdni obě místa a roznes stejné dopisy."
 how: 🛠️ Rozjeď svou poštu
 why: 💡 Sleduj, kdo čeká nejdéle
 test: 🧪 Zapiš pořadí doručení

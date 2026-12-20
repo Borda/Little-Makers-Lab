@@ -19,6 +19,7 @@ Estimated consumables cost is CZK 5–20 using household card stock, paper and t
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Spreading sea floor* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Redraw the walkthrough tent and rewrite the pulling steps and reason with sources.
 - **v1.0** — Introduce *Spreading sea floor* with Czech and English instructions, printable illustrations and a 3D assembly model.

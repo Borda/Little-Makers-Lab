@@ -9,16 +9,16 @@ tools:
 steps:
   - Tipni si, zda tlak směrem do středu roste, nebo klesá.
   - ↪️ Přehni papírový čtverec po úhlopříčce. Špička trojúhelníku bude ukazovátko.
-  - Špičkou sleduj čáry od vnější dovnitř. Čti čísla v hPa. Stoupají, nebo klesají?
+  - Jako průvodce zvol, odkud začneš. Špičkou sleduj čáry od vnější dovnitř. Čti čísla v hPa. Stoupají, nebo klesají?
   - ✅ Zapiš směr změny tlaku. Postup zopakuj na všech mapkách a porovnej s tipem.
 rows: [Mapka, Můj tip, Tlak]
 variants: [A, B, C]
 reason: Izobara spojuje místa se stejným tlakem. Když tlak ke středu roste, je tam tlaková výše, kde vzduch klesá a bývá jasno. Když klesá, je tam tlaková níže, kde vzduch stoupá a tvoří se mraky.
 help: U stolu ukažte dítěti vnější čáru na mapce A. Nechte ho samostatně najít další dvě.
 challenges:
-  - Objeď jednu čáru. Změní se na ní tlak?
-  - O kolik hPa se liší vnitřní a vnější čára v A?
-  - Přičti ke všem číslům v C 10 hPa. Co se změní?
+  - Objeď čáru a ohlas její číslo.
+  - O kolik hPa se liší krajní čáry v A?
+  - V A tipni pořadí při cestě do středu z jiné strany. Ověř ho.
 how: 🛠️ Slož papírové ukazovátko
 why: 💡 Pochop tlakové mapy
 test: 🧪 Porovnej tři mapky

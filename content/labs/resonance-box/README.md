@@ -20,6 +20,7 @@ Contact can make the lid vibrate with the ruler and radiate sound into the air. 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Resonance box* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Replace the ruler activity link and cite UNSW on how a guitar soundboard vibrates.
 - **v1.1** — Add goggles to the supplies, reword the prediction and steps, and add checked-science sources.

@@ -44,6 +44,7 @@ Estimated extra cost is CZK 0 with paper scraps, a borrowed ruler and a dark mar
 
 ## 📝 Changelog
 
+- **v4.0** — Add family play and discovery tasks to *Lost paper robot* and revise the trial instructions.
 - **v3.0** — Add an optional household-parts build, *Toilet-roll robot*, with numbered pictures, adult marks and a print-size check, and update the adult help.
 - **v2.0** — Replace the Improve idea with a path-counting challenge and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.

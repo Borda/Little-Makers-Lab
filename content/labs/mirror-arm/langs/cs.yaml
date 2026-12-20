@@ -18,12 +18,12 @@ variants: [Spodní, Horní, Rozdíl]
 reason: Při pohybu ramene se hne píst. Voda v hadičce přenese tlak na druhý píst. Stejnou cestou přenáší kapalina tlak z pedálu do brzdy auta.
 help: S vodou určitě pomozte. Udělejte otvory, naplňte a zapojte hadičky. Při odporu nebo úniku zastavte. Prsty mimo klouby.
 challenges:
-  - Ukaž, které písty spojuje první hadička.
-  - Vyzvi kamaráda k odhadu změny na B a ukaž měření.
-  - Zkus polovinu pohybu v tomtéž kloubu. Porovnej odchylku.
+  - Ukaž rameno, které vede.
+  - O kolik stupňů se tvůj tip minul?
+  - Tipni poloviční krok.
 how: 🛠️ Sestav dvojici
 why: 💡 Pochop přenos
-test: 🧪 Změř změnu úhlu
+test: 🧪 Vyber taneční krok
 improve: 🚀 Vylepši porovnání
 gap: Vedení a kopie
 construction:
@@ -41,5 +41,5 @@ construction:
     ]
   - [
       Odečti úhly,
-      "Na A a B označ výchozí polohy. Střed úhloměru přilož ke středu kloubu. Pro spodní kloub dej nulu vodorovně, pro horní ji srovnej se spodním dílem. Vyznač na A −10° dole a +5° nahoře. Pro zkoušku nasucho na B použij −14° dole a +2° nahoře. Při pokusu měř změnu B od jeho výchozí rysky.",
+      "Na A a B označ výchozí polohy. Střed úhloměru přilož ke středu kloubu. Pro spodní kloub dej nulu vodorovně, pro horní ji srovnej se spodním dílem. Vyznač na A −10° dole a +5° nahoře. Pro zkoušku nasucho na B použij −14° dole a +2° nahoře. Při pokusu měř změnu B od jeho výchozí rysky. Vrať rysky a tipni pohyb B při polovičním kroku A. Pohni stejným kloubem a přeměř úhel.",
     ]

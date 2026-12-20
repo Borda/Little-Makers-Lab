@@ -10,16 +10,16 @@ tools:
 steps:
   - Vrať obě páky na 0. Drž B u rysky 0 na rameni a zvedni rameno pákou A.
   - Vrať A na 0 a drž ji. Pákou B lopatu přiklop a pak vyklop.
-  - Obnov start. Zkus každou pákou a pak oběma dostat střed lopaty nad terč stranou.
+  - "Vrať páky na 0. Zvol terč. Zkus nad něj dostat střed lopaty každou pákou, pak oběma."
   - ✅ Zapiš, kterou pákou zvedáš, přiklápíš a vyklápíš. Kdy dojedeš stranou?
 rows: [Páky, Pohyb, Terč]
 variants: [A, B, A + B]
 reason: Osy kloubů drží směr otáčení, takže páky mění polohu lopaty v jedné rovině. Dveře se také otáčejí kolem osy závěsů.
 help: Udělejte otvory a zakryjte nožky spojek páskou. Při viklání základny zastavte. Prsty mimo klouby.
 challenges:
-  - Ukaž, který kloub otáčí každá páka.
-  - Při stejném A změř výšku ústí při dvou polohách B.
-  - Zkus navrhnout třetí kloub pro pohyb do strany.
+  - "Ohlas „nad terčem“."
+  - "Změř výšku ústí při dvou B a stejném A."
+  - "Tipni počet terčů s oběma pákami. Začni od 0."
 how: 🛠️ Sestav bagr
 why: 💡 Pochop směr pohybu
 test: 🧪 Zkus čtyři pohyby

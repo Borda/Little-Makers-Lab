@@ -23,6 +23,7 @@ Choose a level garden with a straight, pointed tree whose full shadow can be see
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Measuring height with a shadow* and revise the trial instructions.
 - **v2.1** — Measure from the base in end-to-knot lengths and transfer each endpoint to the next start.
 - **v2.0** — Replace the shadow-ratio method with string-length counting, add a 2 m string item, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.

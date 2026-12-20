@@ -10,16 +10,16 @@ tools:
 steps:
   - Draw a 4 × 4 grid at a table, with 3 cm squares. Label it as shown.
   - 🧑 An adult cuts 9 counters. Lay out 8 of them as shown, two in every row and column.
-  - Turn away. A friend or an adult hides one counter. Then find the row and column with an odd count.
+  - Turn away. Someone hides a counter. Play detective and find the odd row and column.
   - ✅ Record the row and column. Check where they cross. Return the counter and play twice more.
 rows: [Round, Row, Column]
 variants: ["1.", "2.", "3."]
 reason: Each row and column had two counters. The hidden one took one from its row and column, so each has an odd count left.
 help: Cut out 9 counters about 2 cm across. Keep the ninth spare. Put them away after play.
 challenges:
-  - Point to two counters in the same row.
+  - Show where you start looking.
   - Add the spare counter. Can a friend find it?
-  - Remove two from one row. What do the counts reveal?
+  - Reset each time. Take two from one row or two. Guess and check odd rows.
 how: 🛠️ Prepare the grid
 why: 💡 Understand the crossing
 test: 🧪 Try three rounds

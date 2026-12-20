@@ -24,6 +24,7 @@ The geometry model represents the three starting fills before adding salt. `make
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Saturated salt solution* and revise the trial instructions.
 - **v1.2** — Cite Carnegie Mellon’s laboratory safety rules on spills and food.
 - **v1.2** — Add checked-science sources on saturated solutions and an adult timing step.
 - **v1.1** — Shorten the English text to fit the printable layout.

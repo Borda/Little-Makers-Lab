@@ -16,6 +16,7 @@ Run `make model moon-landing`. The fitted template is 7 × 7 cm. Its four marks 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Moon landing* and revise the trial instructions.
 - **v1.1** — Shorten the build steps and reason, retitle the why section and add sources.
 - **v1.0** — Introduce *Moon landing* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

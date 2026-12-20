@@ -30,6 +30,7 @@ The [model](scripts/apple_browning.py) shows the instant before spreading the ju
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Apple browning* and revise the trial instructions.
 - **v1.1** — Cite IFST for the comparison of treated and untreated fruit.
 - **v1.1** — Clarify the browning cause, add checked-science sources and reword the colour-check step.
 - **v1.0** — Introduce *Apple browning* with Czech and English instructions, printable illustrations and a 3D assembly model.

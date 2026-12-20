@@ -19,6 +19,7 @@ The model measured 14 panels at 1.5 cm and 7 panels at 3 cm. Each open edge meas
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Fans with varied folds* and revise the construction steps.
 - **v1.1** — Retitle the lab, reword the prompts and steps, and add a checked-science source.
 - **v1.0** — Introduce *Hand fans with different folds* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

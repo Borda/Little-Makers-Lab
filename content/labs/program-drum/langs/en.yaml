@@ -13,16 +13,16 @@ tools:
 steps:
   - 🛠️ Build the robot from the pictures. 🧑 An adult makes the holes. Do both straws rest on the drum?
   - ✂️ Cut 3 pieces of 2 cm from the third straw. These are the bumps.
-  - 🟨 Tape 2 bumps into the cells of program 1. Write your guess for the order of the arms.
+  - "🟨 Tape 2 bumps in program 1. Write your arm-order guess. Choose a greeting."
   - 🔄 Set the knob arrow at the dot. Turn once round, top of the drum towards you. Note the order. Move to programs 2 and 3.
 rows: [Program, My guess, Order of arms]
 variants: ["1", "2", "3"]
 reason: A bump lifts a straw only when it passes underneath. So the arms rise in the order the bumps sit round the drum. Was your guess right? A music box drum plucks its notes the same way.
 help: Only you use the awl. Trim the skewer point. Keep straw pieces away from toddlers. Use a clean, dry egg box.
 challenges:
-  - Point to the bump that is lifting an arm.
-  - Compare programs 1 and 2. Which bump moved?
-  - Add a third bump so the robot raises A, B, A. Test your guess.
+  - "Lift an arm with the robot."
+  - "Which bump moved?"
+  - "Predict A, B, A with one added bump. Turn from the dot."
 how: 🛠️ Build the robot
 why: 💡 Understand the program
 test: 🧪 Test three programs

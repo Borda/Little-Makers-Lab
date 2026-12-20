@@ -8,7 +8,7 @@ tools:
   - item: ✏️ Coloured pencils
     alternative: pencil
 steps:
-  - "Copy the map and draw a time line 9:00–9:30 under it, one tick per minute. The lid is your passenger: it rides the map, you count time on the line. Start at A at 9:00."
+  - "Copy the map and draw a time line 9:00–9:30 under it, one tick per minute. The lid is your passenger: it rides the map, you count time on the line. Start at A at 9:00. Name stop B."
   - The direct ride to C takes 20 min. When will you arrive?
   - Now go via B. A to B takes 7 min. The next bus leaves at 9:09. Wait at B, then ride 8 min to C.
   - ✅ Record the wait and arrival at C. Repeat for 9:12 and 9:16. When does the direct bus win?
@@ -17,9 +17,9 @@ variants: ["9:09", "9:12", "9:16"]
 reason: The trip via B takes the ride and the wait. If the first bus leaves without you, the wait grows and the direct ride arrives first. You know this from a missed bus.
 help: Help count the minutes along the ticks. Give younger children folded paper in place of a lid.
 challenges:
-  - Point to where you wait.
-  - When do the trips take the same time?
-  - You reach B 3 min late. Which bus can you catch first?
+  - "Announce your next service."
+  - "Compare arrivals for 9.09 and 9.16."
+  - "Start at A at 9.00. Guess and check which departure from B gives a tie."
 how: 🛠️ Draw the map and set off
 why: 💡 Include the wait
 test: 🧪 Compare three departures

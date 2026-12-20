@@ -52,6 +52,7 @@ The Czech illustrated and vector exports each include three A4 pages, the third 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Train on a bend* and revise the trial heading.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll carriages*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.2** — Add checked-science sources for the swing test and inter-vehicle clearance.
 - **v1.1** — Shorten the English text to fit the printable layout.

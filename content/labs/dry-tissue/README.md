@@ -22,6 +22,7 @@ The mesh places the same cup and tissue at the same opening-centre height in eac
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Dry tissue under water* and revise the trial heading.
 - **v1.1** — Replace inaccessible sources for *Dry tissue under water* and update the supporting notes.
 - **v1.1** — Add checked-science sources and rewrite the tilt test and reason text.
 - **v1.0** — Introduce *Dry tissue under water* with Czech and English instructions, printable illustrations and a 3D assembly model.

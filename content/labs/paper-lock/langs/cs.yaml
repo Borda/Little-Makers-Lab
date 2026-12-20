@@ -33,7 +33,7 @@ steps:
 tips:
   - "Kontrola • Prostřední čáry na A a B se kříží nad okénkem M i po posunutí závor."
 run: 🧪 Vyzkoušej všechny polohy
-runsub: Nejdřív si tipni, při kterých dvojicích čísel papírový klíč projde.
+runsub: "Nejdřív si tipni, při kterých dvojicích čísel papírový klíč projde. Vyber, co zámek střeží."
 trial_steps:
   - [
       Nastav první dvojici,
@@ -62,9 +62,9 @@ checks:
 tasks: 🚀 Vylepši zámek
 improve: "Vymysli situaci, ve které také musí platit dvě podmínky zároveň."
 challenges:
-  - Zahraj si na zámečníka. Posuň jednu závoru a ukaž, jestli se objeví okénko.
-  - S otevřeným zámkem posuň jen A. O kolik pokusů ze tří klíč projde méně?
-  - Zakryj čísla u rysek B páskou a napiš je obráceně. Tipni novou dvojici a vyzkoušej ji.
+  - "Nech druhého zkusit dvojici čísel. Ohlas, jestli klíč klesl k rysce."
+  - "S otevřeným zámkem posuň jen A. O kolik pokusů ze tří klíč projde méně?"
+  - "Tipni počet průchodů po posunu jen B. Třikrát začni od otevřené dvojice a nenuť klíč."
 legend: "M podložka / A a B závory / K klíč / Červeně stříhej nebo požádej dospělého o vyříznutí."
 everyday_title: Zahradní světlo s čidlem
 everyday: Některá zahradní světla se rozsvítí, jen když je tma a čidlo zachytí pohyb. Zkus na takovém světle najít čidlo.

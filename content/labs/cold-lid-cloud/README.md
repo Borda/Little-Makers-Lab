@@ -58,6 +58,7 @@ The bowl is modelled as a cone frustum and the lid underside as a spherical cap 
 
 ## 📝 Changelog
 
+- **v2.0** — Show adult help and compare droplet patterns before and after the ice trial.
 - **v1.0** — Introduce *Cloud on a cold lid* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Dew and Frost Development, NOAA National Weather Service (weather.gov). <https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm>. "Similarly, dew forms when the air or surface temperature falls below the dew point temperature." Fetched 2026-12-15.

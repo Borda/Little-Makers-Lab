@@ -13,6 +13,7 @@ The model gives 4.60 cm of floor clearance, 4.6 cm of side clearance at the 6 cm
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Pendulum through a dark lens* and revise the trial instructions.
 - **v1.0** — Introduce *Pendulum through a dark lens* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: The Pulfrich Effect: Discussions & Text Explanations, Southern Illinois University. <https://pulfrich.siu.edu/Pulfrich_Pages/explains/expl_txt/explaint.html>. "The real path of the pendulum is in a plane" and "appears to move in an elliptical path, toward and away from the observer." Fetched 2026-12-20.

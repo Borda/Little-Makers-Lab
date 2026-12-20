@@ -37,6 +37,8 @@ Never look into the light or aim it at eyes. An adult checks that the battery co
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Shadow theatre* and revise the trial instructions.
+
 - **v1.2** — Show the audience on the opposite side of the screen from the torch.
 
 - **v1.1** — Refresh the sources and supporting notes for *Shadow theatre*.

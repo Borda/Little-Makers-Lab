@@ -22,6 +22,7 @@ The model checked a 7 cm ball, a rim contact radius of 2.4 cm and a 21.99 cm equ
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Earth beneath a satellite* and revise the trial instructions.
 - **v1.2** — Mark the equator in quarters and align the starting location with a fixed pointing arrow.
 - Source polar orbit tracks and identify all four equator labels.
 - **v1.1** — Reword the equator spacing claims and mark the four-place spacing as a design choice.

@@ -29,6 +29,8 @@ The [Science Learning Hub](https://www.sciencelearn.org.nz/resources/47-colours-
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paint colour chart* and revise the trial instructions.
+
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 
 - **v1.1** — Replace inaccessible sources for *Paint colour chart* and update the supporting notes.

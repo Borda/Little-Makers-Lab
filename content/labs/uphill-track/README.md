@@ -27,6 +27,7 @@ The [model](scripts/uphill_track.py) measured a 42 cm track with a 10 cm clear b
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Uphill track* and revise the trial instructions.
 - **v1.1** — Reword the steps and reason on energy, add a walkthrough picture, and add checked-science sources.
 - **v1.0** — Introduce *Uphill track* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

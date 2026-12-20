@@ -18,6 +18,7 @@ Use a stiff reused box, cardboard, tape and light toy blocks, with a tray undern
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Single-block dispenser* and revise the trial heading.
 - **v1.2** — Replace the chute build with a scored strip, raise difficulty to advanced and add sources.
 - **v1.1** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.1** — Shorten the English text to fit the printable layout.

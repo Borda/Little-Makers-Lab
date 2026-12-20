@@ -16,17 +16,18 @@ steps:
   - Nasaj v kelímku tolik vody, aby balónek sotva vyčníval. Klesá? Vytlač kapku.
   - Na tácu vlož kapátko do láhve stopkou dolů. Dolij po okraj a zavři.
   - Zapiš tipy i směr v klidu, při krátkém stisku boků a hned po povolení. Zopakuj.
+
 rows: [Láhev, Tip, Směr]
 variants: [V klidu, Při stisku, Po povolení]
 reason: Stisk zvýší tlak ve vodě a ten bublinu stlačí. Do kapátka vteče voda, kapátko ztěžkne a klesne. Po povolení bublina povolí a vytlačí vodu ven.
 help: U stolu stříhejte vy a hlídejte matici i víčko. Pokud láhev teče, pokus zastavte a utřete vodu.
 challenges:
-  - Najdi bublinu v kapátku.
-  - Porovnej směr po třech stejných stiscích.
-  - Udržíš ji jemným stiskem uprostřed?
+  - Sleduj ponorku prstem zvenku.
+  - Kolikrát se ponořila?
+  - Tipni hloubku po 1 a 2 s. Stisk stejný, mezitím vynoř.
 how: 🛠️ Připrav ponorku
 why: 💡 Pochop potápění
-test: 🧪 Sleduj směr
+test: 🧪 Vyber hloubku ponoru
 improve: 🚀 Vylepši ponor
 gap: Objem láhve
 construction:

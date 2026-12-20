@@ -12,6 +12,7 @@ With Ø 4 cm wheels 8 cm apart, each 29.7 cm strip leaves a little over 1 cm for
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Crawler tractor* and revise the trial heading.
 - **v1.0** — Introduce *Crawler tractor* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: University Physics Volume 1, §11.1 Rolling Motion, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion>. “The bottom of the slightly deformed tire is at rest with respect to the road surface for a measurable amount of time.” Fetched 2026-12-20.

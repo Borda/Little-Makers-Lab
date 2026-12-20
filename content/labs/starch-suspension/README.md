@@ -24,6 +24,7 @@ The model measures 324.8 mL of bowl capacity, 1.65 cm of illustrative fill depth
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Starch suspension* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Identify maize starch using the manufacturer’s Gustin listing.
 - **v1.1** — Add checked-science sources on oobleck and clarify the reason about tapping versus slow dipping.

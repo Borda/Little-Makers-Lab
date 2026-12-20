@@ -19,12 +19,12 @@ variants: ["2", "4", "6"]
 reason: Kdy zbylo v A po první jízdě nejméně lidí? Čím víc jich odvezeš najednou, tím méněkrát se pro ně vracíš.
 help: Vystřihněte díly i okna a ukliďte nůžky. Kartičky držte mimo dosah batolat. Pokud některá chybí, hru přerušte.
 challenges:
-  - Ukaž, kdo čeká a kdo už jede.
-  - Ukaž, kolik jízd ušetří 4 místa místo 2.
-  - 5 míst. Kolik lidí jede naposled? Ověř tip.
+  - "Ohlas, kdo čeká na spoj."
+  - "Kolik jízd ušetří 4 místa proti 2?"
+  - "Vrať všech 12 do A. Tipni a spočítej, kdo zbude na 5 míst."
 how: 🛠️ Postav autobus a vyjeď
 why: 💡 Pochop, proč jízd ubývá
-test: 🧪 Vyzkoušej 2, 4 a 6 míst
+test: "🧪 Vyber první cestující"
 improve: 🚀 Vylepši dopravu
 gap: Karton na autobus
 construction:

@@ -26,6 +26,7 @@ The model shows the two cones and the saucer lifted at observation time. Scale a
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Wet and dry pine cones* and revise the trial instructions.
 - **v1.1** — Distinguish the short observation from Washington State University’s overnight pinecone test.
 - **v1.1** — Add checked-science sources, wool tie-on setup and new walkthrough and scale drawings.
 - **v1.0** — Introduce *Wet and dry pine cones* with Czech and English instructions, printable illustrations and a 3D assembly model.

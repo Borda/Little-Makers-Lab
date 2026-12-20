@@ -51,6 +51,7 @@ The checks establish static fit. The amount of water lifted, the spread between 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Archimedes’ screw* and revise the trial heading.
 - **v1.0** — Introduce *Archimedes’ screw* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Archimedes’ Screw (Optimal Design), Chris Rorres, Archimedes Home Page (Drexel University, hosted at New York University). <https://www.math.nyu.edu/~crorres/Archimedes/Screw/optimal/optimal.html>. "One of the oldest machines still in use is the Archimedes screw, a device for lifting water for irrigation and drainage purposes." Fetched 2026-12-15.

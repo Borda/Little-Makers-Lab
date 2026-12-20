@@ -24,6 +24,7 @@ The [model](scripts/rain_gauge.py) uses [centimetres](dimensions.yaml) and the s
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bottle rain gauge* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Reword the prediction question to ask about the first, second and third dose.
 - **v1.0** — Introduce *Bottle rain gauge* with Czech and English instructions, printable illustrations and a 3D assembly model.

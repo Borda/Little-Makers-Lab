@@ -1,3 +1,4 @@
+version: v2.0
 model: focus-box-camera
 views:
   preview: { position: [70, -125, 52], target: [-25, 0, 18], lens: 35, size: [1440, 880] }

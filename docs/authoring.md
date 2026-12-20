@@ -15,6 +15,32 @@ Start with the [Czech outline](../content/langs/outline.cs.md) and `make list`. 
 2. **Choose what to keep.** Favour a working object that can be reset and displayed when it improves the experience. Check that the added shell, cabin or decoration leaves the action visible and the comparison fair. Keep the bare test piece if its shape is the variable. For melting, dissolving or outdoor observations, a drawing or a set of results can tell the story. Put away wet, perishable or sensitive materials as the activity requires.
 3. **Let the child explain.** Invite a guess, demonstrate once, reset, change one setting and point to the evidence. A friend can guess or swap roles. A child working alone can compare with their own first prediction. Fit the invitation into the question, test or an age challenge. Preserve the measurement, age progression and adult-only jobs.
 
+### Design a second round
+
+Read the standalone guide with the chapter closed. A child should be able to choose a role or a target during the activity and find a second investigation in **Improve**. Put the choice where the child acts on it. Let the youngest child announce an observable event, the next child compare results and the oldest child predict and check a change. When a panel is tight, point back to a numbered action that already specifies the controls. Keep the measurement point, reset and adult handoff explicit.
+
+For example, the [lifting bridge](../content/labs/lift-bridge/README.md) lets the captain signal when the mast clears the deck. To investigate the counterweight, move the same ball towards the pivot and count clips from the closed position again. The [snow plough](../content/labs/cardboard-snowplough/README.md) puts the child's houses outside the test sheet so the blade can travel freely. Both games work without printing the cards.
+
+Start with the child’s own choice during the build or observation. Make it matter to the game. A child who draws passengers can name their destination, announce their arrival and invite a prediction about the next trip. Finish the drawings before measuring so the cabin stays the same. Keep a plain route when an elaborate version needs more supplies.
+
+Give each lab two short prompts in the chapter’s `langs/play.cs.yaml`, then translate them into `langs/play.en.yaml`. Use the chapter manifest order. The existing lab slug is the key. Write one `family` and one `discovery` sentence or short sequence per key. Read the actual steps and adult handoffs before writing. These prompts appear on the chapter sheets, the printable download and the website. Put essential operations, supplies, safety and reset instructions in the guide itself.
+
+- **Family.** Give the youngest participant a concrete choice, a job and something visible to announce or show. A sibling can guess or keep score. Preserve the option to compare against your own guess. Respect the age for the full experiment and keep adult duties with the adult.
+- **Discovery.** Leave a question open for the older child. Ask them to choose a setting, predict a boundary, swap the order or repeat a measurement. Name what stays fixed and the mark, interval or other evidence that will settle the question. For a one-way change, use fresh matched samples or compare a record of two moments.
+- **When the work is delicate.** Repeat the reset and ordinary handling with the finished body attached. Check the joint before and after each round. Stop on looseness or damage. Record wear, a repair and a repeat trial separately from geometric clearance. For a hazardous or fragile setup, use observations already recorded for the game.
+
+Before accepting the page, answer these seven questions with evidence from the guide or the trial.
+
+1. What can the child keep, draw or tell someone about afterwards?
+2. Which decision belongs to the child?
+3. What must withstand repeated handling, and when must the child stop?
+4. Which part can someone else guess without taking over?
+5. What invites another round and how does the child restore the start?
+6. What result can the child discover independently?
+7. What can the child point to when explaining the result?
+
+In a family trial, compare the previous and revised instructions under similar conditions. Record the choice the child made without help, whether they asked for another turn, any damage or unplanned adult rescue, and the evidence they used. Leave unobserved results pending. A family report about a different build is valuable design evidence and cannot verify the revised instructions.
+
 ### Craftsmanship children can reproduce
 
 A child should recognise the machine before reading its name, build it from familiar pieces and show a friend what moves. Start with the experiment and choose the simplest outline that makes that action legible. Apply this to models, vehicles and instruments. Leave a bare specimen alone when its shape, weight or surface is the variable.

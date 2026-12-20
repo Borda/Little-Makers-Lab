@@ -20,6 +20,8 @@ The [Blender model](scripts/bird_beaks.py) checked 30 non-overlapping 5 × 1 cm 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Model bird beaks* and revise the trial instructions.
+
 - **v1.2** — Replace inaccessible sources for *Model bird beaks* and update the supporting notes.
 
 - **v1.2** — Rewrite the steps, reason and help text, and add checked-science sources.

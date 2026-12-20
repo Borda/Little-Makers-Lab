@@ -28,6 +28,7 @@ The [model](scripts/pea_pod.py) uses the [illustrative dimensions](dimensions.ya
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Peas in a pod* and revise the trial instructions.
 - **v1.1** — Add a clean-pod adult step and checked seed-anatomy sources.
 - **v1.0** — Introduce *Peas in a pod* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

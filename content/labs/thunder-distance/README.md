@@ -19,6 +19,8 @@ The model shows the planned 3 cm tick spacing and 2 cm paper markers. It checks 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Lightning and thunder* and revise the trial instructions.
+
 - **v1.2** — Link to the fire service article on thunderstorms.
 
 - **v1.2** — Add checked-science sources behind the thunder distance counts.

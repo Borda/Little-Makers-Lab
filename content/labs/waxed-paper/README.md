@@ -31,6 +31,7 @@ The 15-minute duration and ages 5–12 with assistance are estimates. Allow abou
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Waxed paper* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Refresh the sources and supporting notes for *Waxed paper*.
 - **v1.1** — Add checked-science sources on drop shape and seepage through wax gaps.

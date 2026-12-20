@@ -12,6 +12,7 @@ Use reused card, ordinary tape and an existing smooth board on a flat indoor tab
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Tied arch bridge* and revise the trial instructions.
 - **v1.0** — Introduce *Tied arch bridge* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: *Engineering for Structural Stability in Bridge Construction*, Federal Highway Administration, printed p. 9.2, U.S. Government Publishing Office copy. <https://www.govinfo.gov/content/pkg/GOVPUB-TD2-PURL-gpo160263/pdf/GOVPUB-TD2-PURL-gpo160263.pdf#page=344>. "to resist the outward thrust at the base of the arch through tension". Fetched 2026-12-20.

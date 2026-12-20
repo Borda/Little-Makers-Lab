@@ -14,6 +14,7 @@ Use the supplied example temperatures to find where air gets warmer with height.
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Temperature inversion* and revise the trial instructions.
 - **v1.1** — Set out both graph scales and record the height interval and temperature rise for each profile.
 - **v1.0** — Introduce *Temperature inversion* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -17,6 +17,7 @@ Make a low roof from thin, stretchy fabric. Starting at the same spot each time,
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Tent roof* and revise the trial instructions.
 - Source the use of corner guylines.
 - **v1.1** — Replace inaccessible sources for *Tent roof* and update the supporting notes.
 - **v1.1** — Clarify why the ball escapes a low corner and add checked-science sources.

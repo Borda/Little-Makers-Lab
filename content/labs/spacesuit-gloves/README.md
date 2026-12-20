@@ -19,6 +19,7 @@ Run `make model spacesuit-gloves`. Five 5 cm lids at fixed, marked positions fit
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Working in a spacesuit* and revise the trial instructions.
 - **v1.1** — Shorten the steps, retitle the improve idea, rewrite the glove reason, and add checked-science sources.
 - **v1.0** — Introduce *Working in a spacesuit* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

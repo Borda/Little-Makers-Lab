@@ -16,6 +16,7 @@ The model checks that the head and ribbon fit on A4 in all three illustrated pos
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Comet’s ion tail* and revise the trial instructions.
 - **v1.0** — Introduce *Comet’s ion tail* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Helio and You: Comets, the Sun, and You, NASA. <https://science.nasa.gov/learning-resources/science-activation/helio-and-you-comets-the-sun-and-you/>. "When the solar wind pushes against the ionized gases this releases, it causes them to trail away from the Sun". Fetched 2026-12-20.

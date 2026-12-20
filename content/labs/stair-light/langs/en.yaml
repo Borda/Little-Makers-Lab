@@ -9,7 +9,7 @@ tools:
   - item: ✂️ Scissors
 steps:
   - Draw the circuit on paper using the pictures. Make two paper switch strips.
-  - Guess which pairs would light the bulb. Put the outer end of each strip on its outer dot. Put the inner end on A or B as shown in the table.
+  - "Choose left or right lever. Predict the light. Set the outer ends on the end dots, the inner ends on A or B from the table."
   - Trace from + through the bulb and both strips to −. Stop at a gap. Write yes only if you reach −.
   - ✅ Try all rows. Return to each and move only the left strip. Reset it and move only the right strip. What happens to the path each time?
 rows: [Left–right, My guess, Path]
@@ -17,9 +17,9 @@ variants: [A, B, A–B]
 reason: Each strip selects one of two paths. The loop is complete when both strips select the same line. Moving one strip opens or closes the loop. That is how one bulb can be controlled from either end of the stairs.
 help: Work on a flat table. Help with measuring as needed. This is a paper model. Attach no batteries or wires.
 challenges:
-  - Point to the dot the strip turns around.
-  - How many rows give a complete path?
-  - Draw the lines crossing without a joint. Guess which pairs work now.
+  - "Call ‘lit’ when the pencil goes through."
+  - "How many pairs give light?"
+  - "Predict the path after two changes. Flip left, then right. Trace each time."
 how: 🛠️ Make the paper switches
 test: 🧪 Try all four pairs
 why: 💡 Understand the bulb paths

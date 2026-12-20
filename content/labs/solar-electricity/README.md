@@ -24,6 +24,7 @@ The [model](scripts/solar_electricity.py) represents a 7.60 × 11.60 cm calculat
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Solar power station* and revise the trial instructions.
 - **v1.1** — Add checked-science sources, drop the ruler and replace the card steps with a folding method.
 - **v1.0** — Introduce *Solar power station* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

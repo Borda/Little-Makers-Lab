@@ -10,16 +10,16 @@ tools:
 steps:
   - 📏 Vyznač kolem středu karty mřížku 3 × 3 po 3 cm. Na čtečce vyznač jen prostřední řadu.
   - 🧑 Ukaž dospělému otvory z obrázku. Dospělý je vyřízne. Ohni konce čtečky volně kolem karty.
-  - Tipni vzor. Srovnej řadu 1 s okénky a namiř na světlou stěnu. Zleva piš 1 (světlo) či 0 (tma).
+  - "Tipni vzor. Srovnej řadu 1 s okénky a namiř na světlou stěnu. Zleva piš 1 (světlo) či 0 (tma). Vyber řadu pro tajný vzkaz."
   - ✅ Posuň kartu a přečti i řady 2 a 3. Čtečku drž stále stejně.
 rows: [Poloha, Můj tip, Vidím]
 variants: [Řada 1, Řada 2, Řada 3]
 reason: Otvorem projde světlo, proto okénko svítí a píšeš 1. Plná karta světlo zastaví, a tak píšeš 0. Podobně četly údaje z děrných štítků staré počítače.
 help: Vyřízněte čtverce 1 cm na podložce. Hned ukliďte nůž.
 challenges:
-  - Ukaž tmavé a světlé okénko.
-  - Spočítej jedničky v každé řadě.
-  - Zakryj otvor papírem. Tipni nový kód a ověř ho.
+  - "Svítí okénko? Řekni „jedna“, jinak „nula“. Nech druhého opsat signál."
+  - "Kolik jedniček má nejjasnější řada?"
+  - "Tipni počet změn v kódu po zakrytí jedné díry. Srovnej stejné řady při stejném světle."
 how: 🛠️ Postav čtečku
 why: 💡 Pochop zápis světlem
 test: 🧪 Přečti tři řádky

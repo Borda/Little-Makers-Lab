@@ -20,12 +20,12 @@ variants: [Malý, Střední, Velký]
 reason: Kámen zabere místo, a voda musí jinam. Vytlačí tolik vody, kolik sám zabírá. Proto stoupne hladina, když ponoříš lžíci.
 help: U stolu pomozte ponořit kámen a slít vodu. Při rozlití zastavte a vodu utřete.
 challenges:
-  - Který kámen vytlačil nejvíc vody?
-  - O kolik ml se liší krajní výsledky?
-  - Zkus oba menší kameny naráz. Vyjde součet?
+  - Ukaž vítěze u odměrky.
+  - O kolik ml vítěz vedl?
+  - Tipni opakování. Doplň misku, osuš tác. Změř ml.
 how: 🛠️ Připrav přepad
 why: 💡 Pochop vytlačenou vodu
-test: 🧪 Změř objem
+test: 🧪 Vyber vítězný kámen
 improve: 🚀 Vylepši měření
 gap: Dílek odměrky
 construction:

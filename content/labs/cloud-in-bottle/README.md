@@ -15,6 +15,7 @@ Unlike Cold-lid cloud, here the change is a brief squeeze and release and the ob
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cloud in a bottle* and revise the trial instructions.
 - **v1.0** — Introduce *Cloud in a bottle* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Cloud in a Bottle Lesson Plan, University of Utah College of Mines and Earth Sciences. <https://cmes.utah.edu/outreach/cloud-in-bottle_lesson-plan.php>. “air cools when it rises and expands”. “aerosols as smoke, pollution, and sea salt are important for water droplets to grow”. Fetched 2026-12-20.

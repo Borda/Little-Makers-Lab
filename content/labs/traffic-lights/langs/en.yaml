@@ -11,15 +11,15 @@ steps:
   - 🧑 Cut four 5 × 8 cm cards. Draw and colour 3 lights on each as shown.
   - Lay out cards 1–4. Draw a button on spare paper. Cut out an arrow and put it under card 1.
   - Press and release the button to move the arrow. After 4, go to 1.
-  - ✅ Start at 1 each time. Guess the final card, try the table’s presses, record the numbers. Then try a full loop.
+  - "✅ Start at 1. Pick a ‘stop’ signal. Predict the end, try the table presses and record. Try a full loop."
 rows: [Button, My guess, Card]
 variants: [Short, Hold 3 s, Short ×2]
 reason: The arrow remembers which light is on, so the lights know where to carry on. They move only when you let go, so a long press counts as one.
 help: Help with scissors as needed. Use the model indoors at a table.
 challenges:
-  - Point to the card with two lights on.
-  - Show the loop. How many presses from green to red?
-  - Move as you press. What do you see while holding?
+  - "Call ‘stop’ at your signal."
+  - "How many presses from green to red?"
+  - "Predict the card after a long press and after two short ones. Start at 1."
 how: 🛠️ Build the lights
 test: 🧪 Try the button
 why: 💡 Understand the order

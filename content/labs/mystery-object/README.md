@@ -20,6 +20,7 @@ The [model](scripts/mystery_object.py) uses a 29.7 × 21 cm landscape sheet. The
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Mystery object* and revise the trial instructions.
 - **v1.2** — Reword the prediction question and steps, and add sources on decision trees and choking hazards.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Mystery object* with Czech and English instructions, printable illustrations and a 3D assembly model.

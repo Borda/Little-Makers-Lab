@@ -21,6 +21,7 @@ Blender measured five 3.5 × 4.5 cm paper slips, 0.045 cm thick, with 0.5 cm gap
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Median vs mean* and revise the trial instructions.
 - **v1.1** — Rename the lab to Median vs mean, raise difficulty to advanced, and add checked-science sources.
 - **v1.0** — Introduce *Middle value or mean* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -25,6 +25,7 @@ Use a clean plastic lid and check its edges. The adult steadies it. Keep the vis
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Ghost in a box* and revise the trial instructions.
 - Source the shop-window transmission and reflection analogy.
 - **v1.2** — Add an adult-held lid step, a 20 × 5 cm strip and checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.

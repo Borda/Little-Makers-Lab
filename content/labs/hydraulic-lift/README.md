@@ -36,6 +36,7 @@ Both model hoses measure 24.00 cm with 0.60 cm insertion at each end. The wider 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Hydraulic lift* and revise the trial heading.
 - **v2.0** — Document how displaced volume and piston area determine lift travel.
 - Drop the tubing shop address and keep the listed price.
 - Cite the syringe table and identify the bore as model-specific.

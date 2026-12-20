@@ -126,7 +126,8 @@ def test_lab_data_preserves_ranges_and_guide_instructions():
     """Keep title and detail for multistep guides, including adult help."""
     car = lab_data("rubber-band-car", "en")
     assert (car["age_min"], car["age_max"], car["minutes_max"]) == (7, 12, 90)
-    assert "Trace part A" in car["steps"][0] and "test square" in car["steps"][0]
+    assert "shell" in car["steps"][0].lower() and "test square" in car["steps"][0]
+    assert "Trace part A" in car["steps"][3] and "test square" in car["steps"][3]
     assert car["url"] == "en/labs/rubber-band-car/"
     bridge = lab_data("paper-bridge", "cs")
     assert bridge["minutes_max"] == 20
@@ -262,3 +263,47 @@ def test_book_urls_use_named_release_assets() -> None:
         "illustrated": f"{base}/little-makers-lab-cs.pdf",
         "vector": f"{base}/little-makers-lab-cs-vector.pdf",
     }
+
+
+def test_play_sheets_pair_prompts_by_slug_across_pages(tmp_path: Path) -> None:
+    """Keep family and discovery prompts with the right lab when their source order differs."""
+    labs: list[dict] = [
+        {"meta": {"age": "7–9"}, "slug": f"lab-{i}", "title": f"Test {i}", "url": f"cs/labs/lab-{i}/"} for i in range(6)
+    ]
+    chapter = {"number": 2, "slug": "craft", "title": "Dílna", "labs": labs}
+    folder = tmp_path / "craft" / "langs"
+    folder.mkdir(parents=True)
+    (folder / "play.cs.yaml").write_text(
+        "".join(f"lab-{i}: {{family: Hra {i}, discovery: Pokus {i}}}\n" for i in reversed(range(6))), encoding="utf-8"
+    )
+    output = tmp_path / "play.pdf"
+    website.play_sheets([chapter], "cs", tmp_path, output, "https://example.org/books/")
+    with pymupdf.open(output) as pdf:
+        assert len(pdf) == 2
+        assert pdf.get_toc()[0][1:] == ["Dílna", 1]
+        assert pdf[0].search_for("7–9 let")
+        assert pdf[0].search_for("Hra 0")
+        assert not pdf[0].search_for("Pokus 5")
+        assert pdf[1].search_for("Test 5") and pdf[1].search_for("Pokus 5")
+        assert "https://example.org/books/cs/labs/lab-5/" in {link["uri"] for link in pdf[1].get_links()}
+        assert not pdf[0].get_images()
+    assert labs[0]["play"]["family"] == "Hra 0"
+    assert labs[5]["play_page"] == 2
+
+
+@pytest.mark.parametrize(
+    "source",
+    [
+        pytest.param("other: {family: Try, discovery: Count}", id="wrong-lab"),
+        pytest.param("boat: {family: Try, discovery: ' '}", id="blank-question"),
+        pytest.param("boat: {family: Try}", id="missing-question"),
+    ],
+)
+def test_play_sheets_reject_incomplete_chapter(tmp_path: Path, source: str) -> None:
+    """Fail before publishing a sheet with mismatched or empty activities."""
+    chapter = {"number": 1, "slug": "water", "title": "Water", "labs": [{"slug": "boat"}]}
+    folder = tmp_path / "water" / "langs"
+    folder.mkdir(parents=True)
+    (folder / "play.en.yaml").write_text(source, encoding="utf-8")
+    with pytest.raises(ValueError, match="water"):
+        website.play_sheets([chapter], "en", tmp_path, tmp_path / "play.pdf", "https://example.org/")

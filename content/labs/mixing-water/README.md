@@ -28,6 +28,7 @@ The model represents fit. Water temperatures, probe response, physical execution
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Lukewarm and cold mix* and revise the trial instructions.
 - **v1.2** — Rename the title, add checked-science sources and explain the heat transfer reason.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Mixing lukewarm and cold water* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -16,6 +16,8 @@ Reused paper costs about CZK 0–5, and a household marker and ruler are reusabl
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Blind spot* and revise the trial instructions.
+
 - **v1.1** — Replace inaccessible sources for *Blind spot* and update the supporting notes.
 
 - **v1.1** — Add checked-science sources, and reword the retry steps and the reason for the blind spot.

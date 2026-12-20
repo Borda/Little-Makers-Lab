@@ -21,6 +21,7 @@ Use an indoor flat table. Reused paper and a scrap of string cost an estimated C
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Two-focus ellipse* and revise the trial instructions.
 - **v1.1** — Clarify how pin spacing affects the ellipse and cite the shape of planetary orbits.
 - **v1.1** — Reword the prediction, loop steps and construction, and add checked-science sources.
 - **v1.0** — Introduce *Two-focus ellipse* with Czech and English instructions, printable illustrations and a 3D assembly model.

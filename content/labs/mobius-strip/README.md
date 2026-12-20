@@ -20,6 +20,7 @@ Work on a dry indoor table. Paper and short strips of paper tape cost an estimat
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Möbius strip* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and have an adult cut the three strips, with labelled strips A to C.
 - **v1.0** — Introduce *Möbius strip* with Czech and English instructions, printable illustrations and a 3D assembly model.

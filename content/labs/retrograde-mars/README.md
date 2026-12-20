@@ -19,6 +19,7 @@ The model checked orbit radii of 5 and 6 cm, a star line 14 cm from the centre, 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Retrograde motion of Mars* and revise the construction steps.
 - **v1.2** — Add step-by-step orbit construction and raise the difficulty to advanced.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Retrograde motion of Mars* with Czech and English instructions, printable illustrations and a 3D assembly model.

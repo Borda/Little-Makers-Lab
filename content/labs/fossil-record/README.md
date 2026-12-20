@@ -16,6 +16,7 @@ Compare two drawings of rock layers indoors at a table. Use colour for the first
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Fossils in cliffs* and revise the trial instructions.
 - **v1.1** — Rewrite the reason on fossil ages and add checked-science sources.
 - **v1.0** — Introduce *Fossils in cliffs* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

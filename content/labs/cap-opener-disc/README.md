@@ -46,6 +46,7 @@ The checks establish static fit. Thread friction, the closing torque at the line
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bottle cap opener* and revise the trial heading.
 - Source the steering-wheel leverage analogy.
 - **v1.0** — Introduce *Bottle cap opener* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

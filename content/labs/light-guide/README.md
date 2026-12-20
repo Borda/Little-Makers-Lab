@@ -22,6 +22,7 @@ The studio stages a clear 20 × 3 cm ruler, two rests, a paper hood and a remova
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Light inside a ruler* and revise the trial instructions.
 - Source light leaking through grooves.
 - **v1.1** — List cereal-box card and scissors, rewrite the light reason, and add checked-science sources.
 - **v1.0** — Introduce *Light inside a ruler* with Czech and English instructions, printable illustrations and a 3D assembly model.

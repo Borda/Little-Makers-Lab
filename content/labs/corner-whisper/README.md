@@ -21,6 +21,7 @@ Compare how many words a partner can repeat with a hose routed around a large ca
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Whispers round a corner* and revise the trial instructions.
 - **v1.3** — Alternate which listening condition comes first and score matching words across three pairs.
 - **v1.2** — Shorten the steps and reason, and clarify when an adult removes the hose.
 - **v1.1** — Shorten the English text to fit the printable layout.

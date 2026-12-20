@@ -16,6 +16,7 @@ The [model](scripts/triangle_dome.py) checks ideal edge-to-edge panels and measu
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Triangle dome* and revise the trial instructions.
 - **v1.0** — Introduce *Triangle dome* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^angles]: Proving There Are Only Five Platonic Solids, §3.1.1, Whitman College mathematics thesis repository. <https://www.whitman.edu/Documents/Academics/Mathematics/2016/DeHovitz.pdf#page=13>. "With six regular triangular faces we have exactly 2π radians and thus a flat surface". Fetched 2026-12-20.

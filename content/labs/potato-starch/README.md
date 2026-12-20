@@ -23,6 +23,7 @@ Watch one freshly strained sample at 0, 5 and 15 minutes. Predict whether a pale
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Starch from a potato* and revise the trial instructions.
 - **v2.0** — Replace inaccessible sources for *Starch from a potato* and update the supporting notes.
 - **v2.0** — Add checked-science sources, change the sieve and timing steps, and replace the stirring idea with a drying challenge.
 - **v1.0** — Introduce *Starch from a potato* with Czech and English instructions, printable illustrations and a 3D assembly model.

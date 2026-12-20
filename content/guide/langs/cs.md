@@ -34,6 +34,12 @@ Zkus čistá víčka, krabici nebo láhev od nápoje. Na podpěru se hodí such�
 
 Předveď třeba zatáčení lodičky. Nech někoho tipnout, kam popluje. Vrať ji na start a otoč jen kormidlo. Ukaž, kam se stočila příď. Podle čeho to poznáš? Když zkoušíš pokus bez kamaráda, porovnej výsledek se svým tipem. Na poličku si můžeš vystavit suchý model. Když pokus trval jen chvilku, nakresli, co se změnilo.
 
+### Ještě jedno kolo
+
+Na mapě kapitoly zvol **Ještě jedno kolo**. U každého pokusu najdeš hru a otázku k prozkoumání. Název tě zavede k návodu. Dospělého přizvi ke všem krokům, kde ti má pomoct.
+
+Komu dnes vezeš lanovkou batoh? Nakresli cestujícího do okna. Pojmenuj stanici a ohlas příjezd. Kdo si troufne odhadnout, odkud kabinka ještě dojede? Když hraješ bez spoluhráče, nakresli si vlastní tip. Vrať kabinku na start. Změň jen výšku startu. Kam dojela tentokrát?
+
 ## 🌳 Z dílny ven
 
 Pomůcky si můžeš vyrobit doma a vyzkoušet je na zahradě, v lese nebo u řeky.

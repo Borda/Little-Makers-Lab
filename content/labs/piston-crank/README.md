@@ -67,6 +67,7 @@ This is a geometry check with assumed household sizes: rolls 4–5 cm across wit
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Piston and crank* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Piston in a toilet roll*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add a check-square step, correct the rail offset to 21 mm and add checked-science sources.

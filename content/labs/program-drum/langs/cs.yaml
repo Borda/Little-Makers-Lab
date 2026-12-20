@@ -13,16 +13,16 @@ tools:
 steps:
   - 🛠️ Postav robota podle obrázků. 🧑 Otvory dělá dospělý. Leží obě brčka na válečku?
   - ✂️ Ze třetího brčka ustřihni 3 kousky po 2 cm. To jsou výstupky.
-  - 🟨 Přilep 2 výstupky do políček programu 1. Zapiš tip, v jakém pořadí se ruce zvednou.
+  - "🟨 Přilep 2 výstupky pro program 1. Zapiš tip na pořadí rukou. Vyber svůj pozdrav."
   - 🔄 Šipku knoflíku dej k tečce. Otoč jednou dokola, vršek válečku jde k tobě. Zapiš pořadí. Přelep na program 2 a 3.
 rows: [Program, Můj tip, Pořadí rukou]
 variants: ["1", "2", "3"]
 reason: Výstupek nadzvedne brčko, jen když pod ním projede. Ruce se proto zvednou v tom pořadí, v jakém výstupky stojí dokola válečku. Vyšel ti tip? Stejně váleček v hracím strojku drnká tóny.
 help: Šídlem dělejte otvory jen vy. Zastřihněte hrot špejle. Kousky brčka mimo batolata. Použijte čistou, suchou krabičku od vajec.
 challenges:
-  - Ukaž výstupek, který právě zvedá ruku.
-  - Porovnej program 1 a 2. Který výstupek se přesunul?
-  - Přidej třetí výstupek, aby robot zvedl A, B, A. Ověř tip.
+  - "Zvedni ruku zároveň s robotem."
+  - "Který výstupek změnil místo?"
+  - "Tipni A, B, A se třetím výstupkem. Otoč od tečky, původní dva nech."
 how: 🛠️ Postav robota
 why: 💡 Pochop program
 test: 🧪 Vyzkoušej tři programy

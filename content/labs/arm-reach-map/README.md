@@ -17,6 +17,7 @@ The [model](scripts/arm_reach_map.py) checks two effective 7 cm spans. With the 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Arm reach map* and revise the trial instructions.
 - **v1.0** — Introduce *Arm reach map* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^reach]: Nancy Lineken Hagelgans, Planar Linkages: Robot Arms and Carpenters’ Rulers, §3, Theorem 3.2, DIMACS, Rutgers University. <https://archive.dimacs.rutgers.edu/Publications/Modules/Module03-4/dimacs03-4.pdf#page=9>. "The reachability region of a 2-link robot arm is a closed annulus centered at the shoulder." Fetched 2026-12-20. The outer bound is the sum of the link lengths. For equal, unrestricted links the inner radius is zero. This cardboard model checks only the three marked targets.

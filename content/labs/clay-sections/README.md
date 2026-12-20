@@ -21,6 +21,7 @@ Physical deformation, repeatability, printed proof and child testing are pending
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Clay cross-sections* and revise the trial instructions.
 - **v1.2** — Cite Colorado State University for oblique cuts through a cylinder.
 - **v1.2** — Add checked-science sources, rename variant C to Steeper and clarify the floss cut steps.
 - **v1.1** — Shorten the English text to fit the printable layout.

@@ -15,6 +15,7 @@ The experiment compares landing positions of successive drops. When a person mov
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Slanting rain tracks* and revise the trial instructions.
 - **v1.1** — Clarify the paper-centre step, rewrite the reason, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Slanting rain tracks* with Czech and English instructions, printable illustrations and a 3D assembly model.

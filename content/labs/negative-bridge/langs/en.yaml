@@ -11,16 +11,16 @@ tools:
 steps:
   - At a table, mark ticks 1 cm apart. Above 0 write +1 to +5, below it −1 to −5.
   - 🧑 ✂️ Cut out the 2 × 1 cm scrap. Draw an arrow on it and set its tip at +3 °C.
-  - Guess each result. Slide the pointer down and count the spaces.
+  - Guess each temperature. Slide the pointer down, count gaps and announce the result.
   - ✅ Write the result, using − if needed. Compare it with your guess. Reset to +3 °C.
 rows: [Drop (°C), Guess (°C), Result (°C)]
 variants: ["2", "3", "5"]
 reason: Below zero it is freezing. Each space down is one degree colder, so we write a minus.
 help: Help with the signs. If the pointer slips, begin again at +3 °C.
 challenges:
-  - Put your finger on zero. Point towards colder temperatures.
+  - Announce the temperature one mark from zero.
   - Move down from +3 °C to −3 °C. How many spaces was that?
-  - It gets 4 °C warmer from −2 °C. Guess the result and check it.
+  - Guess the effect of a 3 °C drop. Compare the results from +3 and −2 °C.
 how: 🛠️ Draw the scale
 why: 💡 Understand minus
 test: 🧪 Try three drops

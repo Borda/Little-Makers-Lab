@@ -12,18 +12,18 @@ tools:
   - item: 🌡️ Teploměr do vody (volitelný)
   - item: 🥄 Lžička a 🍽️ tác
 steps:
-  - 🧑 Na tácu označ odměrky 1 (vlažná) a 2 (studená). Nalej dávky z prvního řádku.
+  - 🧑 Na tácu označ 1 (vlažná), 2 (studená). Nalej první řádek. Tipni nejstudenější směs.
   - Tipni teplotu směsi. 🌡️ Máš teploměr? Změř obě dávky uprostřed do ustálení.
   - Vlij obě dávky do kelímku a zamíchej. ✅ Změř směs stejně, nebo popiš, jak studí kelímek v dlani.
   - Vypláchni kelímek vodou z pokoje a osuš. Další řádky zkus při stejných teplotách.
 rows: [1 + 2 (ml), Tip, °C či popis]
 variants: [50 + 150, 100 + 100, 150 + 50]
-reason: Teplejší voda předává teplo studenější, dokud nemají stejnou teplotu. Stejné díly dají asi průměr obou teplot. Proto se vana ohřeje, když do ní doliješ teplou vodu.
+reason: Teplejší voda ohřívá studenou, až se teploty srovnají. Stejné díly dají asi průměr. Tak se ohřeje vana po dolití teplé vody.
 help: Voda do 35 °C. Pomozte lít i měřit. Při rozlití zastavte a vodu utřete.
 challenges:
-  - Ukaž nejstudenější směs.
+  - Ohlas nejstudenější kelímek.
   - Který tip byl nejblíž?
-  - Zkus 50 + 50 ml. Které směsi se podobá?
+  - Tipni výsledek pro 50 + 50 ml. Měř stejně.
 how: 🛠️ Připrav dvě odměrky
 why: 💡 Pochop teplotu směsi
 test: 🧪 Změř tři směsi

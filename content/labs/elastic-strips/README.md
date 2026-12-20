@@ -33,6 +33,7 @@ The extended pose keeps the grip lengths and strip width fixed for illustration.
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Strip elasticity* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and measure the extra millimetres past 10 cm instead of the gap.
 - **v1.0** — Introduce *Elasticity of strips* with Czech and English instructions, printable illustrations and a 3D assembly model.

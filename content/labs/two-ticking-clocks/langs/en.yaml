@@ -9,16 +9,16 @@ tools:
 steps:
   - 🧑 Cut 3 strips (26 × 2 cm). Mark 0.5 cm from one end as zero. Add ticks every 1 cm.
   - Highlight 0, then every 4th mark on A, 6th on B and 5th on C. Write your guesses.
-  - Line up zeros on A and B. Find the next matching bold ticks. Measure from zero in cm.
+  - You call out the shared tick. Line up zeros on A and B. Find the next matching bold ticks. Measure from zero in cm.
   - ✅ Swap B for C. Align zeros. Find the next match. Write both times in seconds.
 rows: [Pair, Guess (s), First match (s)]
 variants: [A + B, A + C, A + C (8 s)]
 reason: Each strip repeats a step. Ticks meet when whole steps cover the same distance. Two regular buses can leave together this way.
 help: Help space the marks evenly and hold the strips at zero. Supervise cutting.
 challenges:
-  - Point to a mark where only one clock ticks.
+  - Tap when both clocks tick.
   - Show a friend the gap in seconds.
-  - On the back of C, mark 0 and ticks every 8 s. Align zeros. First match?
+  - Mark 8 cm steps on C's back. Guess the difference from 5 cm. Align each with A at zero and measure the first matches.
 how: 🛠️ Make the strips
 why: 💡 Find the shared time
 test: 🧪 Compare the ticks

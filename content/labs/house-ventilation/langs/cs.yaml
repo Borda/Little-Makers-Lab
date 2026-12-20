@@ -21,12 +21,12 @@ variants: [A, B, A + B]
 reason: Vzduch ze dveří hledá cestu ven. Otevřeným oknem proudí a ohne tam třásně. Zakryté okno ho nepustí, proto se jeho třásně nehnou. Tak vzniká průvan.
 help: Vystřihněte otvory mimo dosah dítěte. Zkoušejte na stole bez průvanu.
 challenges:
-  - Ukaž třásně, které se zvedly ven.
-  - Opakuj pokus. Vyšel stejně?
-  - Odsuň vějíř. Co udělají třásně?
+  - Ohlas okno s třásněmi ven.
+  - Při kolika nastaveních ti vyšel tip?
+  - Tipni třásně A při A + B.
 how: 🛠️ Postav domeček
 why: 💡 Pochop proudění
-test: 🧪 Vyzkoušej okna
+test: 🧪 Tipni okno
 improve: 🚀 Vylepši domeček
 gap: Vzdálenost vějíře
 construction:
@@ -44,5 +44,5 @@ construction:
     ]
   - [
       "Zavři víko",
-      "Přichyť páskou krytku zevnitř přes B. A nech volné. Při dalším pokusu krytku přelepíš na A. Nasaď víko a ověř, že třásně volně visí. Na stole bez průvanu odměř 10 cm od dveří pro vějíř.",
+      "Přichyť páskou krytku zevnitř přes B. A nech volné. Při dalším pokusu krytku přelepíš na A. Nasaď víko a ověř, že třásně volně visí. Na stole bez průvanu odměř 10 cm od dveří pro vějíř. Tipni pohyb třásní A po otevření B. Mávni třikrát z 10 cm jen s A, nech třásně ustát a přidej B.",
     ]

@@ -23,6 +23,7 @@ Estimated additional cost is CZK 0 with a reused box and borrowed tools. No reta
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Ant on a box* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources and reword the face-pairing step and the unfolding reason.
 - **v1.0** — Introduce *Ant on a box* with Czech and English instructions, printable illustrations and a 3D assembly model.

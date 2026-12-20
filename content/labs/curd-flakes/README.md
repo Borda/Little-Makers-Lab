@@ -23,6 +23,7 @@ The 8.96 cm outside diameter sieve sat on the bowl rim. The 34.98 ml receiving m
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Milk curds* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and the cottage cheese example to the reason.
 - **v1.0** — Introduce *Milk curds* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

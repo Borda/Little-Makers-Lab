@@ -50,6 +50,8 @@ This is a geometry check. The cap size (Ø 3 cm, 1.1 cm high), the toothpick siz
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Cardboard ratchet* and revise the trial heading.
+
 - **v2.0** — Add an optional household-parts build, *Cap and toothpick ratchet*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 
 - **v1.1** — Replace inaccessible sources for *Cardboard ratchet* and update the supporting notes.

@@ -27,6 +27,7 @@ The [Blender assembly](scripts/bulb_circuit.py) uses [representative sizes](dime
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A bulb circuit* and revise the trial instructions.
 - **v1.1** — Separate pencil continuity from an adult’s optional bulb test, keep the opening model neutral and update the circuit and heating sources.
 - **v1.0** — Reuse shared 3D helpers for length checks and single-axis mesh measurements.
 - **v1.0** — Introduce *A bulb circuit* with Czech and English instructions, printable illustrations and a 3D assembly model.

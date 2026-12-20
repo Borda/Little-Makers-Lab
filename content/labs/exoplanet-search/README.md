@@ -23,6 +23,7 @@ When a planet passes between us and its star, it blocks some of the starlight. I
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Planet hunt* and revise the trial instructions.
 - **v1.1** — Add checked NASA sources for the dip and the ant-in-searchlight comparison.
 - **v1.0** — Introduce *Planet hunt* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

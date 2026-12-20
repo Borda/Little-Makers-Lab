@@ -18,6 +18,7 @@ The nominal cross slot passes a 3 mm pin through both full revolutions. The 1.6 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Rung climber* and revise the trial instructions.
 - **v1.0** — Introduce *Rung climber* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^pawl]: Strength Analysis of Scissor Lift Developed for Household Applications, Gnanabharathi Ganesan, Kaunas University of Technology, §3.8, p. 38. <https://epubl.ktu.edu/object/elaba:22903855/>. "the pawl will gently slide over the teeth" and "will block movement in that direction" Fetched 2026-12-20.

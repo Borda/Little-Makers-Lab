@@ -18,6 +18,7 @@ The fixed 8 mm dowel passes through 9 mm cap and disc bores. The 4 mm lifting ri
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bottle cap clutch* and revise the trial instructions.
 - **v1.0** — Introduce *Bottle cap clutch* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: FUNdaMENTALs of Design, Topic 5, Wheels: Clutches & Differentials, p. 5-20, Alexander Slocum, Massachusetts Institute of Technology. <https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/a/2056/files/FUNdaMENTALs-Topic-5.pdf#page=40>. "one plate is forced against a second plate through the use of a spring." Fetched 2026-12-20.

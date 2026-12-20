@@ -16,6 +16,7 @@ Use the same lightweight block and the same dry ribbed ramp with a plain pad and
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Boot sole pattern* and revise the construction steps.
 - Support the studded-boot comparison and delimit the ramp model.
 - **v1.1** — Reword the ramp steps and add a build drawing, plus checked friction sources.
 - **v1.0** — Introduce *Boot sole pattern* with Czech and English instructions, printable illustrations and a 3D assembly model.

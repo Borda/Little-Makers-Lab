@@ -18,6 +18,7 @@ The model checks identical folds, 5 × 5 cm closed cards, 2.4 cm swatches and ga
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Star colours* and revise the trial instructions.
 - **v1.0** — Introduce *Star colours* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Astronomy, section 17.2 Colors of Stars, OpenStax. <https://openstax.org/books/astronomy/pages/17-2-colors-of-stars>. "Blue colors dominate the visible light output of very hot stars". Fetched 2026-12-20.

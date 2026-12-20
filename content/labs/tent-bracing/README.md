@@ -21,6 +21,7 @@ The [geometry file](dimensions.yaml) specifies the fold and anchor distances. Bl
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A tent with a guy line* and revise the trial instructions.
 - Source anchored guylines and delimit the model.
 - **v1.1** — Reword the materials and steps, add a guy-line explanation and checked-science sources.
 - **v1.0** — Introduce *A tent with a guy line* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -19,6 +19,7 @@ Run `make model tilted-rain` to check the frame and cover fit and that the rain 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Tracking rain* and revise the trial instructions.
 - Source changes in storm motion and weakening rain.
 - **v1.1** — Add checked-science sources on rain-band motion and reword the reason on moving clouds.
 - **v1.0** — Introduce *Tracking rain* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -17,6 +17,7 @@ A small cardboard tabletop hangs from the arm rising out of its base. Three oute
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Table on strings* and revise the trial instructions.
 - **v1.0** — Introduce *Table on strings* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: 4.5 Normal, Tension, and Other Examples of Forces, OpenStax. <https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces>. "The tension force pulls outward along the two ends of a rope." Fetched 2026-12-20.

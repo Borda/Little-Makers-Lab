@@ -17,12 +17,12 @@ variants: [Zepředu, Šikmo, Z boku]
 reason: Proud vzduchu narazí na zahnuté listy a ty ho odkloní do strany. Vzduch proto listy odtlačí opačným směrem a větrník se točí. Stejně vítr roztáčí lopatky větrné elektrárny.
 help: S připínáčkem pracujte jen vy. Celý hrot musí zůstat v gumě. Zastavte, pokud se uvolní. Nemiřte větrníkem k očím.
 challenges:
-  - Ukaž směr, odkud foukáš z boku.
-  - Předveď nejrychlejší směr. Vyjde podruhé stejně otáček?
-  - Zkus 30 cm. Vyjde stejné pořadí?
+  - Ukaž dráhu tečky prstem.
+  - O kolik průchodů vedl vítěz?
+  - Tipni průchody z 30 cm.
 how: 🛠️ Postav větrník
 why: 💡 Pochop otáčení
-test: 🧪 Vyzkoušej tři směry
+test: 🧪 Vyber směr, kterému fandíš
 improve: 🚀 Vylepši pokus
 gap: Od úst ke středu
 construction:
@@ -40,5 +40,5 @@ construction:
     ]
   - [
       "Ověř volné otáčení",
-      "Přidrž tužku svisle a roztoč větrník zlehka za okraj. Papír se nesmí třít o gumu. Pokud drhne nebo se připínáček viklá, zavolej dospělého. Na list dej tečku.",
+      "Přidrž tužku svisle a roztoč větrník zlehka za okraj. Papír se nesmí třít o gumu. Pokud drhne nebo se připínáček viklá, zavolej dospělého. Na list dej tečku. Tipni průchody z 30 cm. Vrať tečku nahoru. Foukej 2 s stejným směrem a porovnej počet s 20 cm.",
     ]

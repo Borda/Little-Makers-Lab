@@ -26,6 +26,7 @@ The [model](scripts/electric_car.py) checks that the nose crosses the start and 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Electric car* and revise the trial instructions.
 - **v2.0** — Add weaker-battery runs with a new prediction and a battery comparison in the Improve section.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Electric car* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -24,6 +24,7 @@ The illustrative paper measures 20 × 10 cm and each silhouette measures 7.5 × 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Leaf prints* and revise the trial instructions.
 - **v1.1** — Specify three A4 sheets in the materials, clarify the printing steps, and add checked-science sources.
 - **v1.0** — Introduce *Leaf prints* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

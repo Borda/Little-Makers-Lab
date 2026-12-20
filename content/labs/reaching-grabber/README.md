@@ -19,6 +19,7 @@ Reuse a 38 cm cardboard tube and stiff packaging card. Estimate CZK 50–150 for
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Reaching grabber* and revise the trial instructions.
 - **v1.0** — Introduce *Reaching grabber* as a Czech and English construction guide with illustrations, a checked 3D model.
 
 [^1]: 03.4 Kinematic Analysis, Robot Mechanism Design, University of Texas at Austin. <https://cloud.wikis.utexas.edu/wiki/spaces/RMD/pages/666960213/03.4%2BKinematic%2BAnalysis>. "its motion is then transmitted to the symmetric finger linkage, producing coordinated opening and closing of the claw." Fetched 2026-12-20.

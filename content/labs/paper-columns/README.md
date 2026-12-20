@@ -32,6 +32,7 @@ The seam colour represents tape. The static model checks fit only. Load capacity
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper columns* and revise the trial instructions.
 - **v1.1** — Cite Caltech research on how shell imperfections affect buckling.
 - **v1.1** — Add checked-science sources on paper buckling and the choking-hazard safety wording.
 - **v1.0** — Introduce *Paper columns* with Czech and English instructions, printable illustrations and a 3D assembly model.

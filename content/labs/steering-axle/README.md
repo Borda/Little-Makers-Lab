@@ -44,6 +44,7 @@ The model checks rigid fit. It assumes concentric holes, even caps and centred s
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Steering with the front axle* and revise the trial instructions.
 - **v1.1** — Cite UC San Diego for rolling and sliding friction.
 - Source rigid-axle slip and steering by pivoting the front axle.
 - **v1.1** — Cite Sesame Workshop for the wheel and axle construction.

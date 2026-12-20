@@ -20,6 +20,7 @@ Compare the effort of holding a hanging paper cup when the same string makes no 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *String and spoon* and revise the trial heading.
 - **v2.0** — Add a no-wrap comparison and a three-wrap challenge, and add checked-science sources.
 - **v1.1** — Shorten the English title and copy to fit the printable layout.
 - **v1.0** — Introduce *String round a wooden spoon* with Czech and English instructions, printable illustrations and a 3D assembly model.

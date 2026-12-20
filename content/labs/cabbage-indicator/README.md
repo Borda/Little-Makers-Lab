@@ -24,6 +24,8 @@ The [scene](scripts/cabbage_indicator.py) lines up three 4 cm inside diameter cu
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cabbage pH indicator* and revise the trial instructions.
+
 - **v1.2** — Update the sources for cabbage indicators and laboratory safety.
 
 - **v1.2** — Rework the procedure with timed soaking and goggles, correct the minutes, and add checked-science sources.

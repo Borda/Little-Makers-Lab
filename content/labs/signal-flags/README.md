@@ -21,6 +21,7 @@ The model checks tape overlap across the flag and pencil and separation between 
 
 ## 📝 Changelog
 
+- **v2.0** — Show how to attach the flags and compare messages sent with one or two flags.
 - **v1.1** — Add a counting-principle source and reword the flag steps and reason.
 - **v1.0** — Introduce *Two-flag language* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

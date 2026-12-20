@@ -17,6 +17,7 @@ Two 8 cm semicircles give a nominal radius of 4.00 cm and a cone half-length of 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cone rolling uphill* and revise the trial heading.
 - **v1.0** — Introduce *Cone rolling uphill* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: 24.42 Cone rolls uphill, University of California, Santa Barbara Physics Lecture Demonstrations. <https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/24.42.html>. "the height of its center of mass decreases, and so does its gravitational potential energy." Fetched 2026-12-20.

@@ -23,6 +23,7 @@ Estimated additional cost is CZK 0 with coloured paper offcuts, reused card and 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Mosaic without gaps* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v2.0** — Test circles and squares beside triangles, with new drawings, model and checked tiling sources.
 - **v1.1** — Shorten the English text to fit the printable layout.

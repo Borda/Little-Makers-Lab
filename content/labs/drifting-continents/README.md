@@ -15,6 +15,7 @@ Slide and turn the same cutout of South America beside a fixed cutout of Africa 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Drifting continents* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Drifting continents* and update the supporting notes.
 - **v1.1** — Replace gap measuring with a 4 mm strip fit test and add checked-science sources.

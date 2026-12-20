@@ -8,7 +8,7 @@ tools:
     alternative: okraj kartonu
 steps:
   - Na papír dej výšku svisle od 0 do 300 m po 100 m. Teplotu dej vodorovně od 8 do 14 °C po 1 °C. Na každé ose dělej stejně dlouhé dílky.
-  - Vyznač čtyři body profilu A a spoj je odspodu. Který úsek jde šikmo vpravo nahoru?
+  - Vyznač čtyři body A a spoj je odspodu. Jako hlasatel označ úsek šikmo vpravo nahoru.
   - ✅ Zapiš výšky na začátku a konci oteplení a rozdíl teplot. Bez oteplení piš pomlčku.
   - Vyznač B a C každý do vlastního grafu. Když se otepluje ve dvou sousedních úsecích, počítej je spolu.
 rows: [Profil, Rozmezí (m), Nárůst (°C)]
@@ -16,9 +16,9 @@ variants: [A, B, C]
 reason: Když se u země vzduch ochladí, může být výš tepleji. Proto při inverzi může být v údolí chladněji než na svahu.
 help: U stolu pomozte s osami. Údaje slouží k nácviku.
 challenges:
-  - Ukaž nejchladnější místo v B.
-  - Porovnej nárůst teplot v B a C.
-  - Změň jediný údaj, ať má A inverzi.
+  - Ohlas z výtahu nejchladnější patro B.
+  - O kolik °C stoupne B a C?
+  - Tipni nárůst, když změníš jediný bod A. Ověř v °C.
 how: 🛠️ Připrav zápis
 why: 💡 Pochop, co je inverze
 test: 🧪 Porovnej profily

@@ -57,6 +57,7 @@ Both sizes leave the three test positions and the whole trace from the right to 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Elbow joint* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll arm*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.1** — Remove the split-pin source line and add checked-science sources on the hinge and circle geometry.
 - **v1.0** — Reuse shared 3D helpers for length checks.

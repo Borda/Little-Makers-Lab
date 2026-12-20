@@ -54,6 +54,7 @@ The egg is a Hügelschäffer egg lying on its side. Both eggs carry their dots o
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Mystery egg* and revise the trial instructions.
 - **v1.0** — Introduce *Mystery egg* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Science of Eggs: Take an Egg for a Spin, Exploratorium. <https://annex.exploratorium.edu/cooking/eggs/activity-spin.html>. "The hard-cooked egg will remain stationary, but the raw egg will start spinning again." Fetched 2026-12-15.

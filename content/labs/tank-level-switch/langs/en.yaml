@@ -11,7 +11,7 @@ tools:
     alternative: pencil
 steps:
   - Build as shown. Align A with the right wall and tank floor. Show 0 on the token.
-  - Guess both counts. Read the blue row from the left (8, 6, 4, 6…). Move the water’s top edge to each level in turn.
+  - "Guess both counts. Read the blue row from the left (8, 6, 4, 6…). Move the water’s top edge to each level in turn. Choose who needs the water in your tank."
   - For A, show I below 5, else 0. Tally only changes from 0 to I on scrap card. ✅ Record the total.
   - Fit B. Reset to 8 and 0. Replay the row. Show I below 3 and 0 at 7 or more. At 3–6 keep the last state. Count afresh.
 rows: [Strip, My guess, Starts]
@@ -19,9 +19,9 @@ variants: [A, B, Difference]
 reason: Check your guess. Between marks the token keeps its state, so small changes cause no switch. A thermostat can do this for heating.
 help: Help measure and cut at the table as needed. The child moves the paper level by hand.
 challenges:
-  - When does the token first flip?
-  - How far apart are the counts?
-  - Change the last 8 to 2. Guess and test both counts.
+  - "Call ‘pump on’ when you turn the token to I."
+  - "How many pump starts apart are the two rules?"
+  - "Predict the counts with the same row except a final 2 instead of 8. Start both strips at 8 with the token on 0."
 how: 🛠️ Build a paper tank
 why: 💡 Understand the switch
 test: 🧪 Compare the starts

@@ -23,6 +23,7 @@ The [model](scripts/hand_cranked_dynamo.py) places a representative torch profil
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Hand-cranked dynamo* and revise the trial instructions.
 - **v1.0** — Introduce *Hand-cranked dynamo* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^dynamo-demo]: 6B-09 Magneto (Electric Generator), Purdue University Department of Physics and Astronomy. <https://www.physics.purdue.edu/demos/display_page.php?item=6B-09>. "Then by turning the crank faster, show that the brightness increases." Fetched 2026-12-20.

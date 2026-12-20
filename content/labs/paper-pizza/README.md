@@ -25,6 +25,7 @@ Estimated extra cost is CZK 0 with two scrap sheets of paper and a borrowed plat
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Dividing a paper pizza* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.2** — Clarify the folding steps and reason, and add checked-science sources on eighths and halves.
 - **v1.1** — Shorten the English text to fit the printable layout.

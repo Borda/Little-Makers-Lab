@@ -16,6 +16,7 @@ The fixed pivots are 10 cm apart. The crank throw is 1.5 cm, the rod length 9 cm
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Crank wiper* and revise the trial heading.
 - **v1.0** — Introduce *Crank wiper* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Computer Aided Kinematics and Dynamics of Mechanical Systems, Volume I: Basic Methods, Edward J. Haug, §1.1 p. 6, Allyn and Bacon. <https://www.me.psu.edu/sommer/me581/Haug_text_PDF/Haug%201989.pdf#page=19>. "transmits motor-driven rotation of the crank to the reciprocating motion of windshield wipers." Fetched 2026-12-20.

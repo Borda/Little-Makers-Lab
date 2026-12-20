@@ -1,3 +1,4 @@
+version: v2.0
 model: constellation-depth
 views:
   preview: { position: [-30, -92, 30], target: [0, -4, 2], lens: 42, size: [1440, 880] }

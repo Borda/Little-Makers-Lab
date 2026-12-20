@@ -21,6 +21,7 @@ The model uses a 12 cm disc, 1.5 cm centre opening, 1.2 mm thickness and three l
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Spectrum on a CD* and revise the trial instructions.
 - Source the bank-card diffraction analogy.
 - **v1.1** — Cite OpenStax on CD diffraction and the FDA on reflected laser light.
 - **v1.1** — Add checked-science sources and clarify always lifting the same CD edge.

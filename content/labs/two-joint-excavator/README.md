@@ -19,6 +19,7 @@ The rigid model checks the swept nominal linkage between boom angles −25° and
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Two-joint excavator* and revise the construction steps.
 - **v1.0** — Introduce *Two-joint excavator* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^pressure]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "Any change in pressure is transmitted undiminished." Fetched 2026-12-20.

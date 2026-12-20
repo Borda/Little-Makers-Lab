@@ -21,6 +21,7 @@ Build three cords for hundreds, tens and ones. Predict and check what changes wh
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bead abacus* and revise the trial instructions.
 - **v1.2** — Rewrite the cord-building steps and safety wording, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Bead abacus* with Czech and English instructions, printable illustrations and a 3D assembly model.

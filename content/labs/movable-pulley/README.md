@@ -29,6 +29,7 @@ The fixed end in B stops one end from paying out. As the spool rises, each verti
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Block and tackle* and revise the trial instructions.
 - **v1.1** — Replace the hand-rise measurement with a flag on the string, and add checked-science sources.
 - **v1.0** — Introduce *Block and tackle* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

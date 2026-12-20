@@ -1,0 +1,78 @@
+ticket-rule:
+  family: Name your show and check the tickets at the door.
+  discovery: Keep the cards the same when you swap “or” for “and”. Which exact tickets stop getting through?
+program-drum:
+  family: Name the robot and act out its greeting with your arms before turning the drum.
+  discovery: Compare the two records where just one peg moved. What changed in the order of the movements?
+binary-search:
+  family: Ask someone at home to pick a number from the row and hunt for it like a detective.
+  discovery: Try two neighbouring numbers with the same rule. Do they take the same number of flips? Show the first revealed card where the searches part.
+marble-diverter:
+  family: Give the two cups names like stops on a route and announce where your marble will finish.
+  discovery: Put the records for 1, 2 and 1 again side by side. Which two show whether returning the flap also returned the route?
+paper-lock:
+  family: Imagine what the lock guards. Ask another player to find the two positions that let the key through.
+  discovery: From the open position move only B and return it. Then do the same with A alone. When does the key fit through and what do you see in the window?
+domino-chain:
+  family: Name the car and call its start like a racer. Then show whether the wheel moved.
+  discovery: With the same car, compare the gaps where the whole row fell with your wheel records. When did the fall reach the car while the wheel still stayed put?
+mystery-object:
+  family: Give the objects three secret names. Use their real shapes while guessing.
+  discovery: Compare two maps where only the first question changes. Which object can you now find sooner and which takes more questions?
+punched-card:
+  family: Read out the light and dark windows like a secret message for someone at home.
+  discovery: Record all three rows in the same light before and after covering one hole. Which single place in your record changes?
+diameter-sorter:
+  family: Name the balls like crews and suggest where they should board.
+  discovery: For one ball, compare the closest-sized holes that gave opposite results. How far apart are their diameters?
+paper-robot:
+  family: Give the robot a name and imagine what it will pick up at the star.
+  discovery: With the same start and map, use two rows where only the second arrow changes. Which is the first square that shows the difference?
+dance-loop:
+  family: Name the dance. Perform it sitting down for someone at home and let them guess where a new pair starts.
+  discovery: Keep the order of the moves in the pair and change only the loop number. By how many moves does the whole dance change?
+encoded-picture:
+  family: Draw a small sign in the grid for someone at home and send them only the numbers.
+  discovery: Compare two rows with the same number of black squares, together in one row and apart in the other. How many more numbers does one code need?
+hanoi-towers:
+  family: Name spots A, B and C. Imagine you’re moving a tower from one island to another.
+  discovery: With three discs, count the moves before and after moving the largest. Compare both counts with your solution for two discs.
+mail-queue:
+  family: Give the letters family recipients and announce who gets their post first.
+  discovery: Swap only the first two incoming letters and repeat both rules. Which two delivery positions do those letters swap?
+closing-door:
+  family: Imagine what’s behind the door and announce whether the whole opening vanishes as it closes.
+  discovery: Compare times for two coin counts from the same starting point. Is the difference larger than the spread of repeated times?
+traffic-lights:
+  family: Be the voice of the paper crossing and announce which lights are on.
+  discovery: From card 1, compare one press with two shorter presses that take the same total time. How does the final card change when the arrow waits for each release?
+traffic-counter:
+  family: Name the cars like characters in a show and commentate as they pass.
+  discovery: Compare the final numbers from the same starting count. Draw where the lever returns after one car passes and where it is still waiting.
+cube-dispenser:
+  family: Imagine each cube is an order. Before you press, announce how many orders will come out.
+  discovery: Find two stop positions with the same result in your record. What do the three repeats tell you about how reliably it happens?
+maze-search:
+  family: Name the figure and imagine what it’s looking for at the cross.
+  discovery: Compare two turning orders with the same finish. How many of their total steps are backtracking?
+float-regulator:
+  family: Name the bowls like little ponds. Before each trial point to the one you expect to get more water.
+  discovery: Compare the records for the first and last 1 cm levels. Do they show the same bowl when the water returns to its starting level?
+tank-level-switch:
+  family: Imagine an animal living beside the paper tank and announce each pump start to it.
+  discovery: Compare both strips when the level first drops to 4 and returns to 6. Which token state do you read on each?
+grid-algorithm:
+  family: Name the treasure and give your partner the job of counting turns.
+  discovery: Swap two different neighbouring arrows and leave the others in place. Which step now changes direction and where does the cube finish?
+tilt-counter:
+  family: Play the referee and clap for each point as you read the cards.
+  discovery: Compare two rows with the same number of tilted cards, together in one row and separated by a flat card in the other. What happens to the score?
+replaying-excavator:
+  family: Give the digger a nickname and announce where you expect the bucket to stop on each strip.
+  discovery: Find the first row in your records where the bucket positions differed. What is different on the strips at that row?
+two-lever-digger:
+  family: Imagine what the digger would tip out on a building site. Point to its destination in the drawing.
+  discovery: Compare the records for each lever on its own and then both together. Which movement of the bucket towards the side target is missing from your record?
+rung-climber:
+  family: Name the climber and count down its five turns. Call out the rung number after it stops.
+  discovery: Compare your records for both holes after five turns. Which setting slipped more often, and did it still get further?

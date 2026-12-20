@@ -22,12 +22,12 @@ variants: ["1.", "2.", "3."]
 reason: Vyšel ti tip? Dóza stojí, ale voda se ještě valí dál. Část narazí na víčko, část ho po stranách obteče. Proto voda v kbelíku šplouchne dopředu, když se zastavíš.
 help: U vody stále dohlížejte. Vždy vyjeďte s klidnou hladinou. Při rozlití zastavte a vodu utřete. Po hře dózu vylijte.
 challenges:
-  - Ukaž, kam se voda hrne.
-  - O kolik se liší počty „ano“?
-  - Víčko o 6 cm vpravo? Tip si ověř.
+  - Ohlas zásah značky.
+  - Srovnej počty zásahů.
+  - Víčko o 6 cm vpravo. Tipni počet. Jeď stejně.
 how: 🛠️ Postav nádrž
 why: 💡 Pochop pohyb vody
-test: 🧪 Vyzkoušej zastavení
+test: 🧪 Hlídej cisternu
 improve: 🚀 Vylepši nádrž
 gap: Od startu do cíle
 construction:

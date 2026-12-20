@@ -17,6 +17,7 @@ The model checks three 6 cm reference distances within the 10 cm sample. The ill
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Fabric on the bias* and revise the trial instructions.
 - **v2.0** — Replace inaccessible sources for *Fabric on the bias* and update the supporting notes.
 - **v2.0** — Replace dot measurements with a traced outline and update the tea towel materials.
 - **v1.0** — Introduce *Fabric on the bias* with Czech and English instructions, printable illustrations and a 3D assembly model.

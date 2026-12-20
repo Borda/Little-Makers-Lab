@@ -27,6 +27,7 @@ The source uses a 6 × 4 grid, a ball outline centred at column 2, row 2, and a 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A picture without stretching* and revise the trial instructions.
 - **v1.0** — Introduce *A picture without stretching* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^aspect]: Introduction to Computer Graphics, Section 2.1.3, David J. Eck, Hobart and William Smith Colleges. <https://math.hws.edu/eck/cs424/graphicsbook-1.2/c2/s1.html>. “If the aspect ratios don't match, then there will be some distortion.” Fetched 2026-12-20.

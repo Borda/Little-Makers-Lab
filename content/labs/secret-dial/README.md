@@ -19,6 +19,7 @@ The [model](scripts/secret_dial.py) measures the 18 cm and 12 cm discs, verifies
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cipher wheel* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Rewrite the alphabet steps and add checked Caesar cipher sources.
 - **v1.0** — Introduce *Cipher wheel* with Czech and English instructions, printable illustrations and a 3D assembly model.

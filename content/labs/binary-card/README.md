@@ -31,6 +31,7 @@ The [model](scripts/binary_card.py) verifies the 24 × 8 cm board and the fit of
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Binary counting card* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.2** — Add checked-science sources and replace the supply list with a ruler, pencil and scissors line.
 - **v1.1** — Reuse shared 3D helpers for mesh measurements after modifiers.

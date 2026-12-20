@@ -34,6 +34,7 @@ The geometry check covers placement only. Charge, jumping, print usability and a
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Static electricity with a comb* and revise the trial instructions.
 - **v1.2** — Add checked-science sources and replace the electrostatics links with TeachEngineering and NZCER.
 - **v1.1** — Use regular spaces in the English title so PDF bookmarks display it correctly.
 - **v1.0** — Introduce *Static electricity with a comb* with Czech and English instructions, printable illustrations and a 3D assembly model.

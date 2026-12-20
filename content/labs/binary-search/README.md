@@ -32,6 +32,7 @@ The [model](scripts/binary_search.py) checks one [starting arrangement](dimensio
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Halving the search* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources and clarify the sorted-row reason and adult supervision.
 - **v1.0** — Introduce *Halving the search* with Czech and English instructions, printable illustrations and a 3D assembly model.

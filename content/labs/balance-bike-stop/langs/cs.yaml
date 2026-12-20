@@ -18,12 +18,12 @@ variants: [Asfalt, Tráva, Asfalt znovu]
 reason: Boty se třou o zem (na kole brzda) a berou rychlost. Na trávě měkká zem kola brzdí. Vyšel ti tip? Proto se kočárek v písku tlačí ztěžka.
 help: Buďte u dítěte celou dobu. Jen rovina bez aut a svahů, přilba vždy. Ověřte pravidla místa a počasí. Za mokra, náledí nebo když jde někdo, končete. Kolo brzdit jen jemně zadní brzdou.
 challenges:
-  - Ukaž, kde stálo kolo na trávě a kde na asfaltu.
-  - Změř oba dojezdy metrem. O kolik cm se liší?
-  - Odraz se jen 2×. Tipni, kde zastavíš, a ověř to.
+  - "Ohlas počet kroků po zastavení."
+  - "Porovnej dojezdy v cm."
+  - "🧑 Týž start, přilba. Tipni a změř dojezd po 2 odrazech."
 how: 🛠️ Připrav dráhu
 why: 💡 Pochop brzdění
-test: 🧪 Změř dojezd
+test: "🧪 Ohlas dojezd v cíli"
 improve: 🚀 Vylepši pokus
 gap: Rozjezd
 construction:

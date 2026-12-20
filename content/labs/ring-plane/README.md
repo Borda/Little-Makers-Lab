@@ -20,6 +20,7 @@ The local Blender model measured both hoops flush with the straw ends and each s
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Hoop glider* and revise the trial heading.
 - Point the drag source at its current NASA address and the paper aircraft source at an archived copy.
 - **v1.1** — Add checked-science sources and reword the hoop build, launch and comparison steps.
 - **v1.0** — Introduce *Hoop glider* with Czech and English instructions, printable illustrations and a 3D assembly model.

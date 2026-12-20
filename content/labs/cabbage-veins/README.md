@@ -24,6 +24,8 @@ The [model](scripts/cabbage_veins.py) uses the [illustrative dimensions](dimensi
 
 ## 📝 Changelog
 
+- **v2.0** — Show leaf preparation and track the first coloured veins over time.
+
 - **v1.2** — Explain how the dyed-water activity adapts a celery demonstration for cabbage.
 
 - **v1.2** — Rewrite the prediction, steps and reason, add a tree example and cite checked-science sources.

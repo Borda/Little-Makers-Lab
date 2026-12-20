@@ -32,6 +32,7 @@ The model checks the conversion separately from the rendered buggy. With the ori
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Pivoting axle* and revise the trial heading.
 - **v1.2** — Add checked-science sources, reword the axle steps and raise difficulty to advanced.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Pivoting axle* with Czech and English instructions, printable illustrations and a 3D assembly model.

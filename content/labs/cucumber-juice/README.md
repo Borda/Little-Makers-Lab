@@ -23,6 +23,7 @@ The [geometry](dimensions.yaml) and [Blender model](scripts/cucumber_juice.py) d
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cucumber juice* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Cucumber juice* and update the supporting notes.
 - **v1.1** — Add checked-science sources, clarify the salt and water explanation, and reword the adult timing step.

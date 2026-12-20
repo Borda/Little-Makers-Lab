@@ -52,6 +52,7 @@ The checks establish static fit of the site, the bike and the measuring tape. Sp
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Balance bike stopping distance* and revise the trial heading.
 - Source rolling resistance in sand and rough grass.
 - **v1.0** — Introduce *Balance bike stopping distance* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

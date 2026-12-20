@@ -20,6 +20,7 @@ The studio stages two lenses 20 cm from the wall and compares two single spots a
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Mixing coloured light* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Mixing coloured light* and update the supporting notes.
 - **v1.1** — Add checked-science sources on additive colour mixing and blue light.
 - **v1.0** — Introduce *Mixing coloured light* with Czech and English instructions, printable illustrations and a 3D assembly model.

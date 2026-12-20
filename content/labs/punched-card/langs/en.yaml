@@ -10,16 +10,16 @@ tools:
 steps:
   - 📏 Mark a 3 × 3 grid around the card centre, spaced 3 cm apart. Mark only the middle row on the reader.
   - 🧑 Show an adult which holes to cut. The adult cuts them. Fold the reader’s ends loosely around the card.
-  - Predict the pattern. Align row 1 and face a bright wall. Write 1 (light) or 0 (dark) from the left.
+  - "Predict the pattern. Align row 1 and face a bright wall. Write 1 (light) or 0 (dark) from the left. Choose a row for a secret message."
   - ✅ Slide the card to read rows 2 and 3. Keep the reader facing the same way.
 rows: [Position, My guess, I see]
 variants: [Row 1, Row 2, Row 3]
 reason: A hole lets light through, so the window glows and you write 1. Solid card blocks the light, so you write 0. Old computers read data from holes in punched cards in a similar way.
 help: Cut 1 cm squares on a mat. Put the knife away immediately.
 challenges:
-  - Point to a dark and a light window.
-  - Count the ones in each row.
-  - Cover one hole with paper. Predict and check the new code.
+  - "Say ‘one’ for a bright window and ‘zero’ otherwise. Ask a reader to copy the signal."
+  - "How many ones are in the brightest row?"
+  - "Predict how many code positions change if you cover one hole. Match the same rows in the same light."
 how: 🛠️ Build a reader
 why: 💡 Understand the light code
 test: 🧪 Read three rows

@@ -16,6 +16,7 @@ Use a zip already attached to a bag or jacket. Estimated consumables cost is CZK
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Zip under a magnifying glass* and revise the trial instructions.
 - **v1.1** — Pause at the slider mouth and compare the same three points again after resetting the zip.
 - **v1.0** — Introduce *Zip under a magnifying glass* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

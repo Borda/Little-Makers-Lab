@@ -21,12 +21,12 @@ variants: [A, B, A + B]
 reason: Air from the door seeks a way out through an open window and bends its fringes. A covered window blocks it, so those fringes stay still. That is a draught.
 help: Cut the openings away from the child. Use a table out of draughts.
 challenges:
-  - Point to the fringes that moved out.
-  - Repeat the test. Do the results agree?
-  - Fan from farther back. What changes?
+  - Call the window that flutters out.
+  - Count your correct guesses.
+  - Predict fringe A with both open.
 how: 🛠️ Build a house
 why: 💡 Understand the airflow
-test: 🧪 Test the windows
+test: 🧪 Pick a window
 improve: 🚀 Improve the house
 gap: Fan distance
 construction:
@@ -44,5 +44,5 @@ construction:
     ]
   - [
       "Close the lid",
-      "Tape a cover inside over B. Leave A open. For the next trial move the cover to A. Close the lid and check the fringes hang freely. On a draught-free table, measure 10 cm from the door for the fan.",
+      "Tape a cover inside over B. Leave A open. For the next trial move the cover to A. Close the lid and check the fringes hang freely. On a draught-free table, measure 10 cm from the door for the fan. Predict fringe A’s motion after opening B. Fan three times from 10 cm with only A, let the fringes settle and open B.",
     ]

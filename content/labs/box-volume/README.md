@@ -28,6 +28,8 @@ The opening displays the assembly beside its carton so the row and layer divisio
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Volume in cubes* and revise the trial instructions.
+
 - **v1.1** — Replace inaccessible sources for *Volume in cubes* and update the supporting notes.
 
 - **v1.1** — Correct the layer reason, use an inside size and tea box alternative, and add checked-science sources.

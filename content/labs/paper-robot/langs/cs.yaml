@@ -10,7 +10,7 @@ tools:
   - item: 🖊️ 1 fix
     alternative: tužka
 steps:
-  - 🧑 U stolu obkresli mapu. Na kartičku nakresli robota a dej ho na kolečko.
+  - "🧑 U stolu obkresli mapu. Na kartičku nakresli robota a dej ho na kolečko. Vyber robotovi úkol u hvězdy."
   - Nakresli šipky na šest karet. Slož řadu 1. Před každou jízdou tipni konec.
   - Čti zleva. Každá šipka posune robota o políčko. Před křížkem či okrajem zastav.
   - ✅ Zapiš křížek, okraj či hvězdu. Měň jen šipku 2. Řady 2 a 3 zkus z kolečka.
@@ -19,9 +19,9 @@ variants: ["1", "2", "3"]
 reason: Robot zastaví u povelu, který by ho poslal na křížek. Proto víš, kterou kartu vyměnit, a ostatní necháš. Opravě povelů se říká ladění.
 help: Pomozte přenést značky do správných políček. Při posunutí mapy ji srovnejte a začněte znovu. Pro robota z ruličky vystřihněte dva důlky z plata od vajec.
 challenges:
-  - Ukaž, kam robot nesmí.
-  - Spočítej zatáčky na opravené cestě. Má jiná cesta ke hvězdě méně?
-  - Přesuň křížek. Navrhni opravu a ověř ji.
+  - "Jako navigátor ohlas, kde musí robot zastavit."
+  - "Kolik zatáček má cesta k hvězdě?"
+  - "Tipni první odlišný krok po výměně šipky 2. Z kolečka projdi obě řady na stejné mapě."
 how: 🛠️ Připrav mapu a povely
 why: 💡 Pochop ladění
 test: 🧪 Vyzkoušej opravu

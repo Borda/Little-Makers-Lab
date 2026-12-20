@@ -18,6 +18,7 @@ The Blender model measures the three active feet at table height with the 3 cm l
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Insect gait* and revise the trial instructions.
 - **v1.1** — Name the two leg sets to bend and add checked-science sources.
 - **v1.0** — Introduce *Insect gait* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

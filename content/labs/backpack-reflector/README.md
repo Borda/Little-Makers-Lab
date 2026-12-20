@@ -19,6 +19,8 @@ Compare one rucksack reflector with the torch held at three lateral offsets. Kee
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Rucksack reflector* and revise the trial instructions.
+
 - Cite retroreflection near vehicle headlights.
 
 - **v1.2** — Replace inaccessible sources for *Rucksack reflector* and update the supporting notes.

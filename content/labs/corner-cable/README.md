@@ -20,6 +20,7 @@ The 19.12 cm guide fits the 35 cm cord with 0.13 cm radial clearance. The 8 cm g
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cable round a corner* and revise the trial instructions.
 - **v1.1** — Add checked Bowden-cable and strangulation sources and clarify the friction caveat.
 - **v1.0** — Introduce *Cable round a corner* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

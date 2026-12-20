@@ -16,6 +16,7 @@ Lay an advancing parcel of warm air over a wedge of cold air. Use a paper arrow 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Cold air wedge* and revise the trial instructions.
 - **v2.0** — Add a steeper 16 × 8 cm wedge challenge with measured heights and new construction steps.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Warm front model* with Czech and English instructions, printable illustrations and a 3D assembly model.

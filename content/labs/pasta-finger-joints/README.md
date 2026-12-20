@@ -14,6 +14,7 @@ The Blender model measures the 4 cm nominal tube bodies and the 1 cm start gap. 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Pasta finger joints* and revise the trial instructions.
 - **v1.0** — Introduce *Pasta finger joints* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: 9.5 Types of Body Movements, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements>. "In the limbs, flexion decreases the angle between the bones (bending of the joint), while extension increases the angle and straightens the joint." Fetched 2026-12-20.

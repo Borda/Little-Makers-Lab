@@ -12,6 +12,7 @@ The Blender check confirmed a 15 cm gap between panel faces, a 15 × 8 cm openin
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Looking through fog* and revise the trial instructions.
 - **v2.0** — Compare three house contrasts by the first layer that hides a feature and repeat from zero.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Looking through fog* with Czech and English instructions, printable illustrations and a 3D assembly model.

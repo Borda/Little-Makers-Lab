@@ -9,7 +9,7 @@ tools:
     detail: LED polarity test with current limiting
 steps:
   - Copy the circuit with a 4 cm gap. Cut a 4 × 4 cm card and draw the LED symbol as shown.
-  - Put the card in the gap as in A. Give it a half turn in B and turn it back for C. When will the LED light up?
+  - "Choose a light prediction. Set the card as in A, turn it halfway in B and reset it in C."
   - Trace from + to −. Pass through the symbol in the direction it points. 🧑 An adult operates the kit.
   - ✅ Record when you reach −. Record separately when the kit’s LED lit.
 rows: [LED card, Guess, Reach −]
@@ -17,9 +17,9 @@ variants: [A · First try, B · Reversed, C · As in A]
 reason: An LED lets current through one way. Turned round, it blocks the path, so no current flows and it stays dark. That is why you fit LED torch batteries by the + and − marks.
 help: Operate the prewired kit yourself on a dry table. Keep away from outlets. Switch off if damaged or warm.
 challenges:
-  - Point to the tip of the LED symbol.
-  - Did A and C give the same result?
-  - Swap the battery terminals on paper. Can you get through?
+  - "Call ‘go’ or ‘stop’ at the LED."
+  - "Does A match C?"
+  - "Swap + and − on paper. Predict paths. Repeat A–B–C."
 how: 🛠️ Build a paper circuit
 why: 💡 Understand the LED’s direction
 test: 🧪 Try turning the LED

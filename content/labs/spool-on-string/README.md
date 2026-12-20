@@ -14,6 +14,7 @@ The flange and bare hub radii are 5 cm and 2.25 cm. The cord centre lies 2.31 cm
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Spool on a string* and revise the trial heading.
 - **v1.0** — Introduce *Spool on a string* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Rolling Spool, Yale Physics Lab Demonstrations. <https://yppsweb2.its.yale.edu/physics/demos/viewdemo.asp?ID=1J40.24&Record=1J40.24>. “If the rope is pulled parallel to the table, the spool will roll in the direction of the pull.” Fetched 2026-12-20.

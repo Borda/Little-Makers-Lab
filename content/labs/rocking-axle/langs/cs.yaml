@@ -20,12 +20,12 @@ variants: ["Volná, rovina", "Volná, podložka", "Pevná, podložka"]
 reason: Čep nakloní přední nápravu, a tak dosednou všechna kola. Pevná náprava se nenaklání.
 help: Propíchněte středy víček. Zkraťte a začistěte špejle. Malé díly mimo dosah batolat. Povolí-li díl, zastavte.
 challenges:
-  - Ohni kabinu z odřezku a vyzdob ji. Přilep ji, uvolni výkyv a projeď se.
-  - Nech kamaráda tipnout. Vysvětli výkyv podle počtu kol.
-  - Tipni, s jak vysokou podložkou ztratí volná náprava dotek. Zkus to.
+  - "Ohni kabinu z odřezku. Přilep ji. Uvolni výkyv a jeď."
+  - "Porovnej dotyky u volné a pevné nápravy."
+  - "Volná náprava. Tipni a spočítej dotyky u druhého kola na podložce."
 how: 🛠️ Sestav nápravy
 why: 💡 Pochop výkyv
-test: 🧪 Počítej opřená kola
+test: "🧪 Převez cestující přes hrbol"
 improve: 🚀 Vylepši podvozek
 gap: Výška podložky
 construction:

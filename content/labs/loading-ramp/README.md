@@ -34,6 +34,7 @@ Physical grip, board stiffness, tape adhesion, reading precision and child usabi
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Loading ramp* and revise the trial heading.
 - **v1.1** — Add checked-science sources and reword the ramp steps and the mark sequence.
 - **v1.0** — Introduce *Loading ramp* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

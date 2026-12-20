@@ -23,6 +23,7 @@ Three times use one geometrically identical setup. Colours on the model are illu
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Stripes on a soap film* and revise the trial instructions.
 - **v1.2** — Add checked-science sources and reword the timing and reflection steps.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Stripes on a soap film* with Czech and English instructions, printable illustrations and a 3D assembly model.

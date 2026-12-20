@@ -18,6 +18,7 @@ The model fitted a 3 cm bed of sand (1.8 L) within the 30 × 20 × 7 cm tray, le
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Craters in sand* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Craters in sand* and update the supporting notes.
 - **v1.1** — Add an adult step for levelling the sand, a crater-size explanation and checked-science sources.
 - **v1.0** — Introduce *Craters in sand* with Czech and English instructions, printable illustrations and a 3D assembly model.

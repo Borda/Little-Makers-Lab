@@ -31,6 +31,7 @@ Only geometry is verified. Airtightness after refitting, the effect of water esc
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Funnel with an air vent* and revise the construction steps.
 - **v1.1** — Cite LSU’s rules on spills and pipetting.
 - **v1.1** — Replace the timer with an adult counting to 10 and add checked-science sources.
 - **v1.0** — Introduce *Funnel with an air vent* with Czech and English instructions, printable illustrations and a 3D assembly model.

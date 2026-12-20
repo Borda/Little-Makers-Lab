@@ -12,7 +12,7 @@ tools:
   - item: ✏️ Tužka
 steps:
   - Na dno krabice dej 2 řady po 2 kostkách. Sraz je k sobě.
-  - Spočítej první vrstvu. Podle ní tipni celkový počet pro 1, 2 a 3 vrstvy.
+  - Spočítej zásilky v prvním patře. Podle něj tipni celkem pro 1, 2 a 3 vrstvy.
   - Přidávej stejné vrstvy. ✅ Po každé zapiš celkový počet kostek a porovnej ho s tipem.
   - 📏 Změř výšku 3 vrstev. Vyplní kostky celou krabici, nebo jen její část?
 rows: [Vrstvy, Tip (kostky), Výsledek (kostky)]
@@ -20,9 +20,9 @@ variants: ["1", "2", "3"]
 reason: Každá vrstva leží na stejném dně, má proto stejně kostek. Tři vrstvy jich mají třikrát tolik.
 help: U stolu nabídněte lehké kostky. Když se vrstvy viklají, rozeberte je a srovnejte základnu.
 challenges:
-  - Ukaž první vrstvu, potom třetí.
+  - Ohlas počet zásilek v patře.
   - Zkus počítat kostky po sloupcích.
-  - Kolik kostek s hranou 1 cm vyplní jednu s hranou 4 cm?
+  - Tipni počet a změř výšku dvou pater po 2 i po 4 kostkách.
 how: 🛠️ Skládej vrstvy
 why: 💡 Pochop objem
 test: 🧪 Porovnej počty kostek

@@ -21,6 +21,7 @@ The three pairs measure 8 × 8 cm. Each starts with a 2 cm centred slit through 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Reinforced paper* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v1.2** — Retitle the lab, rewrite the prediction, reason and steps, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.

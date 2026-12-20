@@ -16,6 +16,7 @@ The [geometry file](dimensions.yaml) sets the 20 × 12 cm backing and 2 cm low e
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A sloping tarp* and revise the trial instructions.
 - Replace the shop citation with a source for force along a slope.
 - **v1.1** — Add checked-science sources behind each claim.
 - **v1.0** — Introduce *A sloping tarp* with Czech and English instructions, printable illustrations and a 3D assembly model.

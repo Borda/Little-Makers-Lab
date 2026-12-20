@@ -18,6 +18,7 @@ The rigid model sweeps −25° to +3° at A and −20° to +25° at B, checking 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Two-lever digger* and revise the trial instructions.
 - **v1.0** — Introduce *Two-lever digger* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^joints]: CSC 297 Robot Construction, Joints, University of Rochester. <https://www.cs.rochester.edu/u/nelson/courses/csc_robocon/robot_manual/joints.html>. "A rotational joint allows two 3-dimensional bodies to rotate relative to each other about a fixed axis and permits no other relative motion." Fetched 2026-12-20.

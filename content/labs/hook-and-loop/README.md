@@ -29,6 +29,7 @@ The colours distinguish textures. The backing thickness and fibre profiles are i
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Hooks and loops* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v2.0** — Update the tape cost and cite fire service guidance on magnifiers in sunlight.
 - **v2.0** — Replace the touch-only challenge with a magnifier look at a jacket zip.

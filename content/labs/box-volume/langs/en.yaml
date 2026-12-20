@@ -12,7 +12,7 @@ tools:
   - item: ✏️ Pencil
 steps:
   - Place 2 rows of 2 cubes on the bottom of the box. Push them together.
-  - Count the first layer. Use it to guess the total for 1, 2 and 3 layers.
+  - Count packages in the first layer. Use that to guess totals for 1, 2 and 3 layers.
   - Add equal layers. ✅ After each one, record the total cube count and compare it with your guess.
   - 📏 Measure the height of 3 layers. Do the cubes fill the whole box or just part of it?
 rows: [Layers, Guess (cubes), Result (cubes)]
@@ -20,9 +20,9 @@ variants: ["1", "2", "3"]
 reason: Each layer rests on the same floor, so it has the same number of cubes. Three layers hold three times as many.
 help: Offer light cubes at a table. If the layers wobble, take them apart and straighten the base.
 challenges:
-  - Point to the first layer, then the third.
+  - Announce the number in a layer.
   - Try counting the cubes in columns.
-  - How many 1 cm cubes would fill a 4 cm cube?
+  - Guess totals and measure heights for two layers of 2 or 4 blocks.
 how: 🛠️ Stack the layers
 why: 💡 Understand volume
 test: 🧪 Compare cube counts

@@ -12,18 +12,18 @@ tools:
   - item: 🧱 1 block
     detail: with 4 cm sides
 steps:
-  - Draw a 3 × 3 grid of 5 × 5 cm squares. Mark X for treasure at top right.
+  - "Draw a 3 × 3 grid of 5 cm squares. Mark X at top right. Name the treasure."
   - Draw two right and two up arrows, one per card. Copy row 1.
-  - Write your guess. Start the block at bottom left. Read left to right. Move one square per arrow.
-  - ✅ Note the finish and turns. The first step has no turn. Go back to the start. Try rows 2 and 3.
+  - "Start the block at bottom left and write a guess. Read left to right, one square per arrow."
+  - "✅ Note the finish and turns. The first step has no turn. Reset. Try rows 2 and 3."
 rows: [Row, My guess, Finish and turns]
 variants: ["1", "2", "3"]
 reason: The block turns when the arrow changes, so order sets the turns. A floor robot follows steps too.
 help: Sit beside a friend. One moves the block, one counts turns.
 challenges:
-  - Point to the first turn.
-  - How many more turns in row 3 than row 1?
-  - Reverse the order. More turns? Test it.
+  - "Call each turn."
+  - "Compare turns in 1 and 3."
+  - "Swap adjacent arrows. Predict turns."
 how: 🛠️ Build a route
 why: 💡 Understand the algorithm
 test: 🧪 Test three routes

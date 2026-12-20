@@ -18,6 +18,7 @@ The model placed three separate 3 × 1.45 × 1.45 cm chalk pieces inside the 15 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *How pebbles round* and revise the trial instructions.
 - **v1.1** — Reword the chalk steps and add checked-science sources on rounding and chalk safety.
 - **v1.0** — Introduce *How pebbles round* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

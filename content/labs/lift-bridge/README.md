@@ -6,12 +6,14 @@ Ages 7–12 with an adult, about 45 minutes. How many paper clips on the pull st
 
 Use a dry kitchen table indoors. Provide three matching toilet roll cores about 10 cm tall and 4.5 cm across, a 30 × 7 cm strip and a 45 × 30 cm base cut from corrugated cardboard, one straw cut into three 7 cm pieces, a bamboo skewer at least 22 cm long, 70 cm of string, tape, plasticine, a tall cereal box about 30 cm high, 30 small paper clips, a pencil, a bottle cap, scissors and a ruler.
 
-1. Cut two opposite V notches, 1 cm deep, into the top of two cores. Tape them upright to the base with their centres 13 cm apart and the notches lined up across the river. Tape the third core with its near edge 22 cm from the notch line. Draw a river between them.
+1. Cut two opposite V notches, 1 cm deep, into the top of two cores. Tape them upright to the base with their centres 13 cm apart and the notches lined up across the river. Tape the third core with its near edge 22 cm from the notch line. Draw a river between them and mark the boat lane 14.5 cm from the notch line.
 2. Tape one straw piece across the underside of the card 6 cm from one end. The short end is the tail. On the top side, draw a cross on the tail 4 cm from the straw. Tape the string to the top of the long end, 0.5 cm from its tip.
 3. An adult cuts the point off the skewer. Push the skewer through the straw, lay its ends in the notches and tape them down. The bridge tip rests on the third core.
 4. Tape the cereal box upright with its front face 8 cm behind the notch line. Tape a straw piece along both top edges. Run the string over both straws and down the back. Tie on an opened paper clip as a hook so its bottom hangs 20 cm above the base.
 5. Stand the pencil in plasticine in the bottle cap. The boat sits on the river beside the closed bridge; its mast is taller than the bridge.
 6. Hang clips on the hook one at a time until the bridge rises. Record the count. Remove the clips, lower the bridge and repeat with one 2 cm plasticine ball on the cross, then with two balls side by side on the cross.
+
+The optional [harbour cards](drawings/craft.svg) stay off the moving parts. Each of the three 105 × 67 mm boat cards has two windows to draw a crew and a number matching a counterweight setting. Draw one after the first series. Predict a clip count, reset the deck and try that setting again. Keep the red signal up until the pencil clears the bridge without touching. Swap roles or check your own prediction. The two signals use different shapes as well as colours. Each measures 54 × 67 mm. The exported sheet has a 50 × 50 mm calibration square.
 
 The rising bridge stops when the clips touch the base. The deck then rests at about 57° and the boat can pass. Keep the card, string, hook height and ball size the same between rows. Repeat each row before comparing, because friction over the straws varies.
 
@@ -59,6 +61,7 @@ The estimated deck is 10.5 g, each 2 cm ball 7.1 g, and the string acts 13.7 cm 
 
 ## 📝 Changelog
 
+- **v2.0** — Add ship and signal cards and clarify the pivot, hanging clips and reset between loads.
 - **v1.1** — Specify the roll centres, far support edge, straw guides and reset between plasticine loads.
 - **v1.0** — Use Tower Bridge and OpenStax to explain counterweights and torque.
 - **v1.0** — Introduce *Lifting bridge* with Czech and English instructions, printable illustrations and a 3D assembly model.

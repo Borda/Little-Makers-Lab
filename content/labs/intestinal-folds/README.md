@@ -16,6 +16,7 @@ The nominal tube circumference is 12 cm. The 5 cm liner leaves 0.5 cm at each en
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Folds inside the intestine* and revise the trial instructions.
 - **v1.1** — Rewrite the fold-measuring steps to use length, add sources and redraw the build-3 and walkthrough artwork.
 - **v1.0** — Introduce *Folds inside the intestine* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

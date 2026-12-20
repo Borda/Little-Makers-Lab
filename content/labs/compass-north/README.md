@@ -32,6 +32,7 @@ Allow 20 minutes for ages 8–12. The estimated extra cost is CZK 0 with loaned 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Magnetic north* and revise the trial instructions.
 - **v1.1** — Add checked-science sources, tape the paper down and explain the forest compass.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Magnetic north* with Czech and English instructions, printable illustrations and a 3D assembly model.

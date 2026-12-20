@@ -21,6 +21,7 @@ All four 0.4 cm mesh slots fit the paddles. The 3.80 cm sweep leaves 0.81 cm abo
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Water wheel* and revise the construction steps.
 - **v1.1** — Raise the difficulty to advanced and reword the setup, steps and safety wording.
 - **v1.0** — Introduce *Water wheel* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

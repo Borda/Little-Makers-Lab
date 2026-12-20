@@ -36,6 +36,7 @@ The practice diagram preserves the order and proportions along those three direc
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Tree rings on a stump* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and clarify the ruler measuring steps.
 - **v1.0** — Introduce *Tree rings on a stump* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

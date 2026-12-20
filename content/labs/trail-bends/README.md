@@ -18,6 +18,7 @@ The [model](scripts/trail_bends.py) checks matching endpoints, available thread 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Length of a winding trail* and revise the trial instructions.
 - **v1.2** — Add checked-science sources and reword the trail-length steps and reason.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Length of a winding trail* with Czech and English instructions, printable illustrations and a 3D assembly model.

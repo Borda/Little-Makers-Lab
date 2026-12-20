@@ -25,6 +25,7 @@ The model checks a 6 cm skewer through a 4 cm straw, a vertical pivot with a 0.0
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Reversing a trailer* and revise the trial heading.
 - **v2.1** — Locate the axle centre inside the bed and read the offset on the exposed grid after each straight reverse. Cite the straw axle construction.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - Source loose-part and skewer precautions.

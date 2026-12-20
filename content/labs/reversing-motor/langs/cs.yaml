@@ -9,7 +9,7 @@ tools:
     detail: krytý kartáčový motorek s ukazatelem směru a přepínačem
 steps:
   - Obkresli motor s baterií. Vystřihni 2 karty 4 × 4 cm. Na A nakresli rovné přívody, na B překřížené.
-  - Tipni směr pro A–B–A. Pokaždé vlož kartu a sleduj čáru od +.
+  - "Tipni směr pro A–B–A. Pokaždé vlož kartu a sleduj čáru od +. Vyber kartu pro zpátečku."
   - Porovnej šipky. 🧑 Se sadou zkouší dospělý. Před změnou nechá motor zastavit.
   - ✅ Zapiš směr šipkou. Sleduj ukazatel směru na krytu sady. Dívej se vždy ze stejné strany.
 rows: [Karta, Tip, Směr]
@@ -17,9 +17,9 @@ variants: [A · Rovné, B · Prohozené, C · Zase A]
 reason: Motorek se točí podle toho, kudy do něj proud vstupuje. Prohozené přívody pošlou proud opačně, a motorek se točí zpět. Tak couvá autíčko na baterie. První šipka je příklad.
 help: Sadu obsluhujte sami na suchu a s krytem. Bez zásuvky. Při vadě, zahřátí či záseku vypněte.
 challenges:
-  - Ukaž, kde se čáry kříží.
-  - Porovnej šipky v A a C.
-  - Na papíře prohoď póly. Kam vede +?
+  - "Jako řidič ukaž rukou směr podle šipky."
+  - "Kolikrát se při A–B–A změnil směr?"
+  - "Na papíře prohoď + a −. Tipni směr pro A i B. Karty střídej na stejném nákresu a sleduj vstup."
 how: 🛠️ Sestav obvod na papíře
 why: 💡 Pochop změnu směru
 test: 🧪 Zkus prohodit přívody

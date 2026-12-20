@@ -8,7 +8,7 @@ tools:
     alternative: card edge
 steps:
   - Mark height up the side from 0 to 300 m in equal 100 m steps. Along the base, mark 8 to 14 °C in equal 1 °C steps.
-  - Plot A’s four points. Join them from the bottom up. Which line slopes up to the right?
+  - Plot the four points in A. Join them from the bottom. Report which section slopes up to the right.
   - ✅ Note the start and end heights and the rise in °C. Write a dash if there is no rise.
   - Plot B and C on separate graphs. Count two rises in a row as one.
 rows: [Profile, Range (m), Rise (°C)]
@@ -16,9 +16,9 @@ variants: [A, B, C]
 reason: Air higher up can be warmer when air near the ground cools. In an inversion, valleys can be colder than slopes.
 help: Help with axes at a table. These numbers are for practice.
 challenges:
-  - Point to the coldest point in B.
-  - Compare the temperature rises in B and C.
-  - Change one value to give A an inversion.
+  - Report the coldest floor in B.
+  - By how many °C do B and C rise?
+  - Guess and check the rise in °C after changing one point in A.
 how: 🛠️ Set up your notes
 why: 💡 Understand an inversion
 test: 🧪 Compare profiles

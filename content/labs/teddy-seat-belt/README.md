@@ -34,6 +34,7 @@ With the [example dimensions](dimensions.yaml), the [Blender model](scripts/tedd
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A seat belt for Teddy* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the wagon steps and reason.
 - **v1.0** — Reuse shared 3D helpers for length checks and bounding-box measurements after modifiers.
 - **v1.0** — Introduce *A seat belt for Teddy* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -25,6 +25,7 @@ The model treats the foil as a thin surface and shows the outside of each corner
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Aluminium foil boat* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Aluminium foil boat* and update the supporting notes.
 - **v1.1** — Add checked-science sources behind each buoyancy claim.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.

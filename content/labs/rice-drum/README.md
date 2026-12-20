@@ -35,6 +35,7 @@ The film gathers are illustrative. Adhesion, tension, motion, print quality and 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Drum with rice on top* and revise the trial instructions.
 - **v1.1** — Cite the Yale lesson on vibrating drumheads.
 - **v1.1** — Add checked-science sources and move tapping to the film, and reword the reason on vibration.
 - **v1.0** — Introduce *Drum with rice on top* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -20,6 +20,7 @@ The 2 × 14 cm strip dips 1.00 cm into 2 cm of water. From the waterline it rise
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Water climbing uphill* and revise the construction steps.
 - **v1.2** — Show how to hold the folded strip while taping and measure from the waterline.
 - **v1.1** — Replace inaccessible sources for *Water climbing uphill* and update the supporting notes.
 - **v1.1** — Add checked-science sources, a walkthrough towel illustration and adult-timed measuring steps.

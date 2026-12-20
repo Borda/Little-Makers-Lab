@@ -24,6 +24,7 @@ The [geometry file](dimensions.yaml) specifies a 25 cm tube, a five-turn foil sp
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Rice rainstick* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Rice rainstick* and update the supporting notes.
 - **v1.2** — Add checked-science sources and reword the reason for the rain stick rustle.
 - **v1.1** — Shorten the English text to fit the printable layout.

@@ -21,12 +21,12 @@ variants: [0 mm, 5 mm, 10 mm]
 reason: Voda v dóze je hlubší než na tácu a tlačí se otvorem ven. Stavidlo mění velikost otvoru. Lístek ukazuje, kam voda proudí po hladině.
 help: Pomáhejte u stolu. Začistěte řezy. Zastavte, uniká-li voda z tácu nebo zavřeným stavidlem.
 challenges:
-  - Ukaž, kam lístek plul při otevření.
-  - O kolik cm se lišily oba otevřené pokusy?
-  - Posuň start víc k boku. Změní se cesta lístku?
+  - Ohlas, jestli lístek doplul k cíli.
+  - Kolik cm dělí oba posuny?
+  - Tipni další posun.
 how: 🛠️ Postav stavidlo
 why: 💡 Pochop proudění
-test: 🧪 Sleduj lístek
+test: 🧪 Vyber přístav
 improve: 🚀 Vylepši zkoušku
 gap: Šířka otvoru
 construction:
@@ -44,5 +44,5 @@ construction:
     ]
   - [
       "Nastav hladiny",
-      "Drž stavidlo zavřené. S dospělým nalij do dózy 3 cm vody a na tác 5 mm. Pokud voda uniká, zastav. Na tác polož lístek na hladinu 2 cm před otvor.",
+      "Drž stavidlo zavřené. S dospělým nalij do dózy 3 cm vody a na tác 5 mm. Pokud voda uniká, zastav. Na tác polož lístek na hladinu 2 cm před otvor. Vyber výšku otvoru a tipni posun za 2 s. Obnov obě hladiny a start. Porovnej dva posuny.",
     ]

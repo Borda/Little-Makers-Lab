@@ -34,6 +34,12 @@ Try clean bottle caps, a box or a drinks bottle. A clean, dry toilet roll core o
 
 Try steering your boat. Invite a friend to predict which way it will turn. Return it to the start and change only the rudder. Point to the bow. How can you tell which way it turned? On your own, compare the result with your first guess. Display the dry model on a shelf or draw what changed if the experiment lasted only a moment.
 
+### One more round
+
+Choose **One more round** on the chapter map. Each activity has a game and a question to explore. Select the title to open the guide. Ask an adult to help with every step marked for them.
+
+Whose backpack is on the cable car today? Draw the passenger in a window. Name the station and announce the arrival. Who can guess how low the start can be for the cabin to reach the station? Playing on your own? Sketch your guess. Take the cabin back to the start. Change only the starting height. How far did it go this time?
+
 ## 🌳 Taking the workshop outside
 
 Make your kit at home and try it in a garden, in the woods or by a river.

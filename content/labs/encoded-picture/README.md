@@ -27,6 +27,7 @@ Estimated extra cost is CZK 0 with paper scraps or squared paper, a borrowed rul
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Picture code by rows* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and a solo-play option for the friend challenge.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.0** — Introduce *Picture code by rows* with Czech and English instructions, printable illustrations and a 3D assembly model.

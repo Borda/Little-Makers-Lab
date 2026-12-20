@@ -7,7 +7,7 @@ tools:
     alternative: pastelka
 steps:
   - Polož kartu na osvětlený stůl. Přilož pauzovací papír přes vzor A.
-  - U A, B a C tipni, kudy vede čára od tečky.
+  - Vyber jednu dráhu jako hádanku. U A, B a C tipni, kudy vede čára od tečky.
   - Vyjeď od tečky po její čáře. Obtahuj ji, dokud neskončí nebo se nevrátíš k tečce.
   - ✅ Zapiš, jestli čára vede napříč, vrací se na stejnou stranu, nebo se uzavře. Posuň papír na další vzor.
 rows: [Vzor, Můj tip, Dráha čáry]
@@ -15,9 +15,9 @@ variants: [A, B, C]
 reason: Tvar lišty určuje její dráhu. Na prstu tak poznáš vzory jako oblouk, smyčka nebo vír.
 help: Používejte jen vymyšlené kresby z karty. Při únavě očí si dejte pauzu.
 challenges:
-  - Sejmi papír a ukaž uzavřenou čáru.
-  - Kolik čar vede v každém vzoru přes obě strany?
-  - Roztřiď D, E a F jen podle dráhy.
+  - Ukaž start tajné trasy. Po tipu odkryj obtah.
+  - Kolik tras vede z jedné strany na druhou?
+  - Tipni počty tras. Posuň papír na D, E a F. Trasy obtáhni stejně od teček.
 how: 🛠️ Připrav papír na obkreslení
 why: 💡 Pochop tvary lišt
 test: 🧪 Sleduj dráhu čáry

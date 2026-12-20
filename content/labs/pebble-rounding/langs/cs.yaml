@@ -9,7 +9,7 @@ tools:
     detail: asi 15 cm dlouhá, s pevným víkem
 steps:
   - 🧑 Dej křídu do dózy. Dospělý zacvakne víko. Pod dózu polož tmavý papír.
-  - Tipni si výsledek. Zapiš počet kusů s oblým rohem, které vidíš přes stěnu.
+  - Tipni si výsledek. Zapiš počet kusů s oblým rohem, které vidíš přes stěnu. Vyber roh na průzkum.
   - Dózou zlehka pohybuj 30× tam a zpět nad stolem. Nech prach usadit.
   - ✅ Po 30 pohybech zapiš počet a nové úlomky. Přidej 30 stejných pohybů a znovu zapiš.
 rows: [Pohybů, S oblým rohem, Úlomky]
@@ -17,9 +17,9 @@ variants: [0×, 30×, 60×]
 reason: Když se křída bije o stěnu a o další kusy, úder dopadne na malou plošku ostrého rohu. Měkká křída se tam odlomí, proto jsou rohy oblejší a na dně je prach. V řece kamínky obrušuje proud, který je valí po dně.
 help: Nachystejte křídu z jedné tyčinky a ověřte víko. Povolí? Zastavte. Po usazení prachu dózu bez dětí vytřete navlhko.
 challenges:
-  - Ukaž nejkulatější roh.
+  - Najdi svůj roh přes stěnu.
   - Po které sérii se změnilo víc kusů?
-  - Zopakuj se třemi dalšími kusy. Změnily se podobně?
+  - Tipni, která třicítka obrousí víc kusů. Srovnej přírůstky.
 how: 🛠️ Připrav dózu
 why: 💡 Pochop obrušování
 test: 🧪 Porovnej rohy

@@ -54,6 +54,7 @@ The checks establish that the map reads off correctly. Whether a seven-year-old 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Volcanic ash trail* and revise the trial instructions.
 - **v1.0** — Introduce *Volcanic ash trail* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Preliminary Volcano-Hazard Assessment for Augustine Volcano, Alaska, U.S. Geological Survey, section "Volcanic Ash Fallout and Volcanic Bombs". <https://pubs.usgs.gov/of/1998/0106/report.pdf#page=20>. "wind direction and speed will control the movement of the ash plume" Fetched 2026-12-20.

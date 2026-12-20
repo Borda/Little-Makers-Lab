@@ -21,12 +21,12 @@ variants: [At rest, Press A, Return B]
 reason: Water cannot be squashed. Pressing A pushes it into B, so B's plunger moves out. Pulling B back returns it. Diggers use oil too.
 help: We strongly advise helping with the water. Keep fingers out of the gap. Stop if it sticks or leaks.
 challenges:
-  - Point to the part that moves.
-  - Show the grip. Measure the gap before and after.
-  - Can it grip a smaller ball? Same gap.
+  - Point from outside the gap when the finger grips.
+  - Measure the gap before and during grip.
+  - Reset B. Predict grip with a smaller ball. Measure the gap.
 how: 🛠️ Build gripper
 why: 💡 See the motion
-test: 🧪 Try the grip
+test: 🧪 Choose a delivery
 improve: 🚀 Improve the grip
 gap: Starting gap
 construction:
@@ -44,5 +44,5 @@ construction:
     ]
   - [
       "Make the ball",
-      "Scrunch paper into a ball 2 cm across. Place it against the box, level with the centre of plunger B. Fingers clear before touching A. Stop if it sticks or leaks.",
+      "Scrunch paper into a ball 2 cm across. Place it against the box, level with the centre of plunger B. Fingers clear before touching A. Stop if it sticks or leaks. Check that the barrels and box have not shifted after pressing.",
     ]

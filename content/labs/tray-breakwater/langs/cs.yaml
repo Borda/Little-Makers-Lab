@@ -20,12 +20,12 @@ variants: ["1.", "2.", "3."]
 reason: Úzkou mezerou projde jen kousek vlnky a ten se za ní rozšíří do oblouku. Širokou mezerou projde rovná vlnka a ohne se jen u krajů. Stejně se vlny stáčejí za vjezdem do přístavu.
 help: Zůstaňte u dítěte. Nádobu při pokusu neposouvejte. Při rozlití zastavte a vodu utřete.
 challenges:
-  - Ukaž, kam dorazí první vlnka.
-  - Ve které mezeře přibylo oblouků?
-  - Tipni si ještě výsledek pro 4 cm a ověř ho.
+  - Obtáhni první vlnku ve vzduchu.
+  - Kde jsi napočítal víc oblouků?
+  - Tipni vlnku z 8 cm.
 how: 🛠️ Postav hráz s mezerou
 why: 💡 Pochop šíření vlny
-test: 🧪 Porovnej mezery
+test: 🧪 Ukaž cíl vlnky
 improve: 🚀 Vylepši vlnolam
 gap: Voda do výšky
 construction:
@@ -43,5 +43,5 @@ construction:
     ]
   - [
       "Nachystej pravítko",
-      "Odměř 10 cm od středu hráze doleva. Tady podrž pravítko dlouhé 15 cm na hraně těsně nad vodou, rovnoběžně s hrází. Oba konce musí mít místo u stěn.",
+      "Odměř 10 cm od středu hráze doleva. Tady podrž pravítko dlouhé 15 cm na hraně těsně nad vodou, rovnoběžně s hrází. Oba konce musí mít místo u stěn. Vrať krajní kostky na místo, ať obnovíš mezeru 2 cm. Tipni tvar, když pravítko zvedáš z 8 cm místo 10 cm před hrází. Zkus tři vlnky, vždy od klidu.",
     ]

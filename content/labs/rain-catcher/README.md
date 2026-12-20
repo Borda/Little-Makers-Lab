@@ -22,6 +22,7 @@ Checked the standalone illustrated and vector A4 pages in `build/labs/cs/rain-ca
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Catching rain* and revise the trial instructions.
 - **v1.1** — Shorten the card wording and add a checked rain-gauge source with adult roles.
 - **v1.0** — Split drawing sources onto one element per line. Rendered artwork is unchanged.
 - **v1.0** — Introduce *Catching rain* with Czech and English instructions, printable illustrations and a 3D assembly model.

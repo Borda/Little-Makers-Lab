@@ -19,6 +19,7 @@ The studio model checks three 25.00 cm centre lines, each taking 2.89 cm across 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Knot strength* and revise the trial instructions.
 - Source neck-cord safety and the shoelace comparison.
 - **v1.1** — Add adult scissors to the supplies, reword the steps and reason, and add checked-science sources.
 - **v1.0** — Introduce *Knot strength* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -16,6 +16,7 @@ Make a model tent from a shoebox. Count the crosses visible on its side walls an
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Model tent lantern* and revise the trial instructions.
 - Source scattering through paper and the illuminated-tent analogy.
 - **v1.2** — Replace inaccessible sources for *Model tent lantern* and update the supporting notes.
 - **v1.2** — Fix the arch feet with tape, reword the reason, and add checked-science sources on scattering.

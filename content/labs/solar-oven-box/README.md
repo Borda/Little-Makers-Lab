@@ -84,6 +84,7 @@ Open limits: the bottle diameters and a straight side of at least 15 cm are assu
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Solar oven box* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Bottle trough*, with numbered pictures, adult marks and a print-size check, and update the supply list, update the adult help, adapt the challenges to the new build.
 - **v1.0** — Introduce *Solar oven box* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

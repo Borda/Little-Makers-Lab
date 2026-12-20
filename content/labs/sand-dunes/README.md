@@ -16,6 +16,7 @@ The 40 × 25 cm tray fits 20 paper squares of 5 mm with gaps between neighbours.
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Dune in the lee* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and clarify the fanning steps and the reason about sheltered sand.
 - **v1.0** — Introduce *Dune in the lee* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

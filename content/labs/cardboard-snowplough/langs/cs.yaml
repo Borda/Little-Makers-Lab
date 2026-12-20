@@ -11,17 +11,17 @@ tools:
   - item: ✏️ Tužka
 steps:
   - 🟨 Na kapotu přilep rameno 9 × 3 cm s přesahem 5 cm.
-  - ↪️ Pásek 4 × 3 cm přehni napůl. 🧑 Dospělý spojí pásek s ramenem nýtkem. Svislou půlku přilep za radlici těsně nad stolem.
-  - Nakresli silnici s osou. Zmačkej 3 útržky do kuliček asi 1 cm. Polož je doprostřed a obkresli.
-  - Označ polohy na rameni a přelep spoj. Veď nýt po ose stejně pomalu. ✅ Zapiš kuličky celé za každým bokem a vrať je.
+  - Pásek 4 × 3 cm přehni napůl. 🧑 Dospělý ho snýtuje s ramenem. Svislou půlku přilep za radlici těsně nad stolem.
+  - Narýsuj ulici s osou. Pojmenuj ji. Uprostřed napříč obkresli 3 kuličky z papíru asi 1 cm.
+  - Vyznač polohy na rameni. Přelep spoj. Veď nýt pomalu po ose. ✅ Sečti kuličky celé za každým bokem a vrať je.
 rows: [Radlice, Vlevo, Vpravo]
 variants: [Napříč, Levý konec vpředu, Pravý konec vpředu]
 reason: Šikmá radlice tlačí kuličky šikmo, a tak kloužou k jejímu zadnímu konci. Tam padají ze silnice.
 help: Propíchněte karton a zakryjte nožky nýtu páskou. Drobné díly mimo dosah batolat. Radlice drhne? Zastavte.
 challenges:
-  - Sleduj kuličku. Kam po radlici klouže?
-  - Při které poloze zbylo na silnici nejmíň kuliček?
-  - Zkus menší natočení na stejnou stranu. Odhrneš stejný počet?
+  - Který chodník ochráníš? Kam klouže kulička?
+  - Kdy zbylo v ulici nejmíň kuliček?
+  - Menší úhel na tutéž stranu. Tipni počet venku. Jeď stejně.
 how: 🛠️ Postav silniční pluh
 why: 💡 Pochop, jak pluh tlačí
 test: 🧪 Vyzkoušej tři polohy
@@ -30,7 +30,7 @@ gap: Šířka silnice
 construction:
   - [
       "Připevni rameno",
-      "Na kapotě vyznač střed. Vycentruj proužek 9 × 3 cm a posuň ho, aby 5 cm přečnívalo před kapotu. Zbytek přichyť páskou na dvou místech.",
+      "Na kapotě vyznač střed. Vycentruj proužek 9 × 3 cm a posuň ho, aby 5 cm přečnívalo před kapotu. Zbytek přichyť páskou na dvou místech. Na A3 nech za startem 16 cm pro auto. Nýt dej nad začátek osy. Tlač auto ke kuličkám, až nýt dojede na druhý konec osy.",
     ]
   - [
       "Ohni spojku",
@@ -42,5 +42,8 @@ construction:
     ]
   - [
       "Přilep radlici",
-      "Přilep svislou půlku doprostřed zadní strany radlice 12 × 5 cm. Kola stojí na stole a pod radlicí zůstane 1 mm. Otáčej radlicí kolem nýtu do stran. Drhne? Přilep ji o kousek výš. 💡 Mezeru prověř proužkem papíru.",
+      "Přilep svislou půlku doprostřed zadní strany radlice 12 × 5 cm. Kola stojí na stole a pod radlicí zůstane 1 mm. Podle obrázku nastav radlici napříč, pak šikmo na obě strany stejně. Obkresli hranu spojky na rameno. Pro každou jízdu oba díly znovu slep páskou. Drhne? Přilep ji o kousek výš. 💡 Mezeru prověř proužkem papíru.",
     ]
+craft_title: Sněhová služba
+craft_link: Ulice
+craft_hint: Vystřihni silnici. Obkresli ji podélně na A3 se startem 16 cm od kraje. Odlož ji. Dokresli osu a kolečka. Vystřihni domy. Do oken nakresli sousedy. Domy dej vlevo a vpravo mimo list. Vyber dům. Jak pošleš sníh na druhou stranu?

@@ -32,6 +32,7 @@ The [Melbourne Symphony Orchestra’s kazoo activity](https://melbournesymphonyo
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper buzzer* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Cite the NIDCD explanation of vocal fold vibration.
 - **v1.1** — Reword the covered-hole prediction and reason, and add checked-science sources on the membrane.

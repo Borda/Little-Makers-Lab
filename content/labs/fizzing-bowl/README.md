@@ -17,6 +17,7 @@ The model measured a 7.00 cm flat inner base and a 1.25 ml dose mesh sitting 2.2
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bicarbonate and vinegar bubbles* and revise the trial instructions.
 - **v1.2** — Show the starting setup before bubbles appear, record the first reaction location or no reaction and replace the chemistry references.
 - **v1.1** — Refresh the sources and supporting notes for *Bicarbonate and vinegar bubbles*.
 - **v1.1** — Shorten the English text to fit the printable layout.

@@ -11,16 +11,16 @@ tools:
 steps:
   - 🧑 U stolu narýsuj čtverec 5 × 5 cm. Přidej střechu vysokou 2 cm a obě úhlopříčky.
   - Na každé kartičce nakresli stejný domeček. Očísluj body tužkou od 1 do 6 podle obrázku.
-  - Zapiš tip. Na každé kartičce zkus prstem jiný start. V křížení smíš zatočit.
+  - Vyber první start pro svou postavu. Zapiš tip. Na každé kartičce zkus prstem jiný start. V křížení smíš zatočit.
   - ✅ Pokud cesta projde všemi dílky právě jednou, obtáhni ji pastelkou bez zvednutí. Zapiš start. Když uvázneš, zkus prstem jinudy. Které počty dílků mají úspěšné starty?
 rows: [Body, Tip, Vyšlo]
 variants: ["1 a 2", "3 a 4", "5 a 6"]
 reason: Bodem projdeš po dvojici dílků. Začátek a konec potřebují dílek navíc. Dolní rohy mají po třech dílcích, a proto tvoří konce. Stejně plánuj průchod ulicemi.
 help: Pomozte s prvním obrysem. Když tah pastelkou nevyjde, pomozte nakreslit novou kopii na rub.
 challenges:
-  - Ukaž, kde se na cestě potkají čtyři dílky.
+  - Zkus prstem projít od vybraného startu.
   - Porovnej počty dílků u špičky a dole.
-  - Vynech spodní čáru. Tipni, kde skončíš. Ověř to.
+  - Vynech spodní čáru na kopii. Tipni a porovnej počty úspěšných startů.
 how: 🛠️ Nakresli domečky
 why: 💡 Pochop průchod bodem
 test: 🧪 Porovnej starty

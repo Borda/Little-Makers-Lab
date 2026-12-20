@@ -39,6 +39,7 @@ Only geometry has been checked. Kinking, tape adhesion, visibility, settling, th
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Connected vessels* and revise the trial instructions.
 - **v1.1** — Cite Stony Brook’s demonstration of equal water levels and pressure at depth.
 - Drop shop and craft supervision links and keep the practical notes.
 - Source liquid levels and explain the open watering-can analogy.

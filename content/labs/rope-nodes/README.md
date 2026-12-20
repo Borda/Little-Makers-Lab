@@ -59,6 +59,7 @@ So the middle ribbon should stay at a node for two arcs only, and a ribbon tied 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Waves on a rope* and revise the trial instructions.
 - **v1.1** — Mark the standing position after tying and straightening the rope.
 - **v1.0** — Introduce *Waves on a rope* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

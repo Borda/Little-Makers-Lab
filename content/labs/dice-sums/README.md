@@ -26,6 +26,7 @@ Estimated extra cost is CZK 0 with borrowed board-game dice and pencil, a scrap 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Adding the scores of two dice* and revise the trial instructions.
 - **v1.1** — Add checked dice sources and explain why 7 comes up more often than 12.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.
 - **v1.0** — Introduce *Adding the scores of two dice* with Czech and English instructions, printable illustrations and a 3D assembly model.

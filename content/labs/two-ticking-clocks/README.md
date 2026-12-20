@@ -12,6 +12,7 @@ The design uses three 26 × 2 cm strips with 26 marks, spaced 1 cm apart. The st
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Two ticking clocks* and revise the trial instructions.
 - **v1.0** — Introduce *Two ticking clocks* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: *Prealgebra*, §2.5 Prime Factorization and the Least Common Multiple, OpenStax. <https://openstax.org/books/prealgebra/pages/2-5-prime-factorization-and-the-least-common-multiple>. “A common multiple of two numbers is a number that is a multiple of both numbers.” Fetched 2026-12-20.

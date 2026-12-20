@@ -29,6 +29,7 @@ Running `make model touch-pairs` verified two 8 × 8 cm squares per 8 × 16 cm s
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Match by touch* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources on skin receptors and touch pathways to the brain.
 - **v1.0** — Introduce *Match by touch* with Czech and English instructions, printable illustrations and a 3D assembly model.

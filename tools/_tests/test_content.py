@@ -181,6 +181,8 @@ def test_translation_scaffold_fills_missing_files_and_preserves_edits(
 ) -> None:
     """Copy Czech starting points without enabling the edition or rewriting a draft."""
     labels, guide, lab, chapter = draft_sources
+    play = chapter.with_name("play.cs.yaml")
+    play.write_text("family: Hra\n", encoding="utf-8")
     unrelated = guide.with_name("de.md")
     unrelated.write_text("Entwurf.\n", encoding="utf-8")
     monkeypatch.setattr(sys, "argv", ["build.py", "translation", "--language", "pt-br"])
@@ -190,6 +192,7 @@ def test_translation_scaffold_fills_missing_files_and_preserves_edits(
     assert labels.with_name("pt-br.yaml").read_bytes() == labels.read_bytes()
     assert lab.with_name("pt-br.yaml").read_bytes() == lab.read_bytes()
     assert chapter.with_name("pt-br.yaml").read_bytes() == chapter.read_bytes()
+    assert play.with_name("play.pt-br.yaml").read_bytes() == play.read_bytes()
     assert guide.with_name("pt-br.md").read_bytes() == guide.read_bytes()
     assert unrelated.read_text(encoding="utf-8") == "Entwurf.\n"
     assert build.languages() == ["cs", "en"]

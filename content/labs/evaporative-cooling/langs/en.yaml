@@ -11,7 +11,7 @@ tools:
   - item: 🕒 Timer
 steps:
   - 🧑 In the shade, tape thermometers to the blocks. Leave sensors out.
-  - 🧑 When readings match, wrap the sensors. Wet and wring out one strip, keep one dry.
+  - 🧑 At equal readings, wrap the sensors. Wet and wring one strip. Keep the other dry. Pick the cooler one.
   - Fan both sensors from the front at once. Record both readings after 2 min.
   - 🧑 Unwrap, dry sensors. Swap strips; rewet and wring the damp one. Once readings match, repeat 2×. ✅ Was your guess right?
 rows: [Trial, Dry (°C), Damp (°C)]
@@ -19,9 +19,9 @@ variants: ["1.", "2.", "3."]
 reason: Strip water evaporates and takes heat from the sensor, so it reads lower. Humid air slows this, so the gap is smaller.
 help: Help secure sensors and wring out cloth. Use a dry table. Wipe up spills.
 challenges:
-  - Point to the lower reading.
-  - How many degrees apart?
-  - Try without fanning. Does the gap change?
+  - Call the cooler reading.
+  - How many °C apart are the readings?
+  - Guess the gap without fanning. Reset and test as before.
 how: 🛠️ Wrap sensors
 why: 💡 Understand cooling
 test: 🧪 Compare readings

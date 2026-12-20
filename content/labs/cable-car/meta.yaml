@@ -1,9 +1,9 @@
-version: v1.1
+version: v2.0
 model: cable-car
 views:
   preview: { position: [18, -67, 25], target: [0, 0, 11], lens: 88, size: [1440, 880] }
-  lab: { position: [11, -66, 22], target: [-0.5, 0, 11], lens: 102, size: [1440, 710] }
-minutes: 25
+  lab: { position: [27, -62, 33], target: [0, 0, 9.5], lens: 100, size: [1440, 710] }
+minutes: 30
 age: 7–12
 difficulty: medium
 layout: card
@@ -11,3 +11,4 @@ image: drawings/cover.svg
 caption: 30 cm
 comparison: drawings/slopes.svg
 verification: geometry
+craft: drawings/craft.svg

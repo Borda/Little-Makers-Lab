@@ -25,6 +25,7 @@ The [model](scripts/rubber_tyres.py) checks wheel clearance, rim contact and the
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Rubber tyres* and revise the trial instructions.
 - **v1.2** — Add adult phone filming of each run, a walkthrough drawing and checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Rubber tyres* with Czech and English instructions, printable illustrations and a 3D assembly model.

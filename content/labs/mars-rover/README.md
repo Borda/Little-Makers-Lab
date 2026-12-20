@@ -23,6 +23,7 @@ Signals take time to travel between Earth and Mars. The time varies with distanc
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Mars rover* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and explain why STOP must be sent early.
 - **v1.0** — Introduce *Mars rover* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

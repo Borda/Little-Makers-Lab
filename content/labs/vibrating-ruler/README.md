@@ -36,6 +36,7 @@ All four settings passed the static mesh checks. Both opening views show the 10 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Ruler on the table edge* and revise the trial instructions.
 - **v1.1** — Cite the Yale explanation of pitch and frequency.
 - **v1.1** — Clarify the 2 mm press as two marks and rewrite the pitch reason.
 - **v1.0** — Introduce *Ruler on the table edge* with Czech and English instructions, printable illustrations and a 3D assembly model.

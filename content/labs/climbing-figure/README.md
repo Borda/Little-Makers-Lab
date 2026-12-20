@@ -21,6 +21,8 @@ Each 4 cm guide tilts 30° inwards from vertical. The upper openings are 3.20 cm
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Climbing figure* and revise the trial heading.
+
 - **v1.1** — Replace inaccessible sources for *Climbing figure* and update the supporting notes.
 
 - **v1.1** — Add checked-science sources behind the straw grip and string climbing claims.

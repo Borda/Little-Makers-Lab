@@ -17,6 +17,7 @@ Blender checks stamp clearance within each clay lane and measures the moulded re
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Animal tracks* and revise the trial instructions.
 - **v1.0** — Introduce *Animal tracks* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Trackway activities, Kentucky Geological Survey, University of Kentucky, Posture and gait. <https://www.uky.edu/KGS/education/make_tracks.htm>. "The footprints a walking or running animal makes in the mud are controlled by the position of the animal's legs beneath its body." Fetched 2026-12-20.

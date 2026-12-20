@@ -16,6 +16,7 @@ Unlike Salt and ice, this comparison changes contact with an ice seed while cool
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Ice on cue* and revise the trial instructions.
 - **v1.0** — Introduce *Ice on cue* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Supercooled Water Drops, Exploratorium. <https://annex.exploratorium.edu/cooking/candy/activity-drops.html>. “below freezing (32° F) and have the water remain liquid” Fetched 2026-12-20.

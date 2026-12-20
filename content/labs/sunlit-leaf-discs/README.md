@@ -46,6 +46,7 @@ The checks establish static fit. How long the discs take to rise under a househo
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Leaf discs in the light* and revise the trial instructions.
 - **v1.0** — Replace inaccessible sources for *Leaf discs in the light* and update the supporting notes.
 - **v1.0** — Introduce *Leaf discs in the light* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

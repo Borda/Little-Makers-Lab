@@ -32,6 +32,8 @@ The geometry leaves the mast able to begin tilting. The amount of tilt, feel of 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Guyed straw mast* and revise the trial instructions.
+
 - Drop cutting and craft supervision links and keep the practical notes.
 
 - **v1.1** — Update the references for cable tension and guyed towers.

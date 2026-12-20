@@ -18,6 +18,7 @@ The fit check measured two 8.10 cm single-wall mugs with 4.80 cm ice depth in ea
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Frost on a mug* and revise the trial instructions.
 - **v1.2** — Add checked-science sources and correct the salt and cold frost explanation.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Frost on a mug* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -24,6 +24,7 @@ Materials estimate with reused cups and string remnants is CZK 0–10. A househo
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Water Down a Thread* and revise the trial heading.
 - **v1.1** — Add checked-science sources on adhesion and cohesion and clarify the cup check and reason.
 - **v1.0** — Introduce *Water Down a Thread* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

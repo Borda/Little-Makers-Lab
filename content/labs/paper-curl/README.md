@@ -20,6 +20,7 @@ The model measures a 3 cm width for all three strips. The dry strip is 12.000 cm
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper curl* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Specify three 3 × 12 cm strips to draw and cut, and add checked-science sources.
 - **v1.0** — Introduce *Paper curl* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -36,6 +36,7 @@ The model measures a separate row outside the opening render. Each tin is 7.26 c
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Water xylophone* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Tin xylophone*, with numbered pictures, adult marks and a print-size check, and update the adult help.
 - **v1.1** — Clarify the tapping steps and rewrite the water-pitch reason with checked-science sources.
 - **v1.0** — Introduce *Water xylophone* with Czech and English instructions, printable illustrations and a 3D assembly model.

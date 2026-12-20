@@ -48,6 +48,7 @@ The checks establish static fit. Water uptake, the rise at each time, the effect
 
 ## 📝 Changelog
 
+- **v2.0** — Compare bean swelling at timed checks and sketch a prediction for the first root.
 - **v1.1** — Update the sources for raw bean safety and swelling during soaking.
 - **v1.1** — Add a bean symbol and cite water uptake and swelling.
 - **v1.0** — Introduce *Sprouting bean jar* with Czech and English instructions, printable illustrations and a 3D assembly model.

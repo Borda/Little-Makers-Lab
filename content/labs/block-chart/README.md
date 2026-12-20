@@ -23,6 +23,8 @@ The graph and comparison follow standard 2.MD.D.10 in the [Maryland grade-two ma
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Block graph* and revise the trial instructions.
+
 - **v1.1** — Replace inaccessible sources for *Graph built from blocks* and update the supporting notes.
 
 - **v1.1** — Add checked-science sources and reword the steps, reason and challenges for clarity.

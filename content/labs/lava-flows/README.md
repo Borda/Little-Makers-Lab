@@ -15,6 +15,7 @@ The [model](scripts/lava_flows.py) measures a 26 cm contact span on the 30 cm bo
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Two lava flows* and revise the trial instructions.
 - **v1.3** — Align both samples at the start and mark both flow fronts together after 30 seconds.
 - **v1.2** — Point the USGS lava-cooling link to the report PDF.
 - **v1.1** — Shorten the English text to fit the printable layout.

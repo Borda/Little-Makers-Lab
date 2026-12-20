@@ -32,6 +32,7 @@ Allow 20 minutes for ages 8–12. Estimated extra cost is CZK 0 with loaned tool
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Compass pole map* and revise the trial instructions.
 - **v1.2** — Retitle the lab, reword the steps and reason, and add checked-science sources on magnetic poles.
 - **v1.1** — Reuse shared 3D helpers for bounding-box measurements after modifiers.
 - **v1.1** — Shorten the English text to fit the printable layout.

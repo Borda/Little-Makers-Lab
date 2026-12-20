@@ -45,6 +45,7 @@ The checks establish static fit only: equal water, a half tablet that lies flat 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Fizzy tablet race* and revise the trial instructions.
 - **v1.1** — Add a tablet symbol and document ingredients in a verified formulation.
 - **v1.0** — Introduce *Fizzy tablet race* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

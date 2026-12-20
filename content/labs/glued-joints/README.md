@@ -19,6 +19,7 @@ The three 2 × 8 cm strip pairs use 0.5, 1 and 2 cm of overlap. The Blender chec
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Testing glued joints* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Add construction steps, a walkthrough drawing and checked-science sources, and reword the glue explanation.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.

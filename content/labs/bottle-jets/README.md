@@ -54,6 +54,7 @@ The checks establish static fit and the ideal landing order. Hole edges, a skewe
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bottle with three holes* and revise the trial heading.
 - Source ideal jet speed, fall time, dam shape and loose-cap safety.
 - **v1.0** — Introduce *Bottle with three holes* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

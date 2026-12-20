@@ -22,6 +22,7 @@ The [model](scripts/pace_distance.py) includes two lanes scaled 1:20. Start and 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Distance by footsteps* and revise the trial instructions.
 - Source step calibration for estimating distance.
 - **v1.2** — Replace inaccessible sources for *Distance by footsteps* and update the supporting notes.
 - **v1.2** — Switch the pace estimates to centimetres and add checked-science notes.

@@ -25,6 +25,7 @@ Use a lightweight clean paper bag and two short strips of tape. Estimated materi
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper bag in one breath* and revise the construction steps.
 - **v1.2** — Cite the NIOSH jet fan study for air entrainment and spreading.
 - **v1.2** — Add checked-science sources and specify puff distances of 2, 8 and 15 cm.
 - **v1.1** — Shorten the English text to fit the printable layout.

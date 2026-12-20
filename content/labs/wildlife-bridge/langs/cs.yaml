@@ -11,16 +11,16 @@ tools:
 steps:
   - Překresli stezky z obrázku na A4 naležato. Protáhni je i přes místo dálnice.
   - 🧑 Vystřihni dálnici, pruh dlouhý jako list a široký 4 cm. Vystřihni i most 5 × 6 cm. Dálnicí zakryj střed stezek.
-  - Označ B uprostřed dálnice, A a C 9 cm vlevo a vpravo od B. Tipni počty spojených stezek.
+  - Označ B uprostřed dálnice, A a C 9 cm vlevo a vpravo od B. Tipni počty spojených stezek. Vyber cestující zvíře.
   - ✅ Polož most delší stranou přes dálnici a středem na A, B i C. Zapiš počet stezek, které se ho dotýkají oběma konci.
 rows: [Místo, Můj tip, Stezky]
 variants: [A, B, C]
 reason: Dálnice přeruší stezky zvířat. Most spojí jen ty, které se ho dotýkají z obou stran, proto záleží, kam ho dáš. Přes ně zvířata dojdou k vodě a potravě.
 help: Pracujte s papírem u stolu. Podle potřeby pomozte se stříháním.
 challenges:
-  - Přejeď prstem po jedné spojené stezce.
+  - Proveď zvíře přes most.
   - O kolik stezek spojilo nejlepší místo víc než druhé?
-  - Zkus most poloviční šířky. Změní se nejlepší místo?
+  - Tipni počet stezek po otočení mostu na téže značce. Spočítej je.
 how: 🛠️ Připrav mapu
 why: 💡 Pochop spojení
 test: 🧪 Vyzkoušej tři místa

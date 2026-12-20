@@ -24,6 +24,8 @@ The model measured a 12.00 cm CD, a 1.50 cm central hole and a 15.00 cm balloon.
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cushion of air* and revise the construction steps.
+
 - **v1.1** — Replace inaccessible sources for *Cushion of air* and update the supporting notes.
 
 - **v1.1** — Add checked-science sources and shorten the steps and reason for the balloon hovercraft.

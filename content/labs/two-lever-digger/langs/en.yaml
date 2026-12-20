@@ -10,16 +10,16 @@ tools:
 steps:
   - Reset both levers to 0. Hold B at 0 on the boom and raise the boom with A.
   - Return A to 0 and hold it. Curl the bucket with B, then tip it.
-  - Reset. Try each lever and then both to bring the bucket centre over the side target.
+  - "Reset both levers to 0. Pick a target. Try moving the bucket centre above it with each lever, then both."
   - ✅ Record which lever you use to lift, curl and tip. When can you reach sideways?
 rows: [Levers, Move, Target]
 variants: [A, B, A + B]
 reason: The joint axes fix the direction of rotation, so the levers move the bucket in one plane. A door also turns around the axis of its hinges.
 help: Make the holes and tape over the pin legs. Stop if the base wobbles. Keep fingers clear of joints.
 challenges:
-  - Show which joint each lever turns.
-  - Keep A fixed. Measure mouth height at two B positions.
-  - Design a third joint to move the bucket sideways.
+  - "Call ‘over the target’."
+  - "Measure the lip height for two B settings at fixed A."
+  - "Predict the target count with both levers. Start from 0."
 how: 🛠️ Build the digger
 why: 💡 Understand the direction
 test: 🧪 Try four moves

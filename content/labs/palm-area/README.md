@@ -19,6 +19,7 @@ Trace one hand on a centimetre grid, including the fingers, and close the outlin
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Area of a handprint* and revise the trial instructions.
 - **v1.1** — Cite the upper and lower area estimates behind the square count.
 - **v1.1** — Add checked-science sources and rewrite the counting step to use dots in whole squares.
 - **v1.0** — Introduce *Area of a handprint* with Czech and English instructions, printable illustrations and a 3D assembly model.

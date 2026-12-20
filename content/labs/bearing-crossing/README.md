@@ -17,6 +17,7 @@ Use leftover yarn or paper, an ordinary ruler and a pencil at a table. Estimated
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Finding my position* and revise the trial instructions.
 - Source the intersection of two bearings.
 - **v1.1** — Add checked-science section with sources on parallel lines and crossing threads.
 - **v1.0** — Introduce *Finding my position* with Czech and English instructions, printable illustrations and a 3D assembly model.

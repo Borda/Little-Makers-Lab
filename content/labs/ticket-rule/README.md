@@ -30,6 +30,7 @@ The [model](scripts/ticket_rule.py) reads the [dimensions](dimensions.yaml) for 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Ticket sorter* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources on or and and statements, and update the glossary link.
 - **v1.0** — Introduce *Ticket sorter* with Czech and English instructions, printable illustrations and a 3D assembly model.

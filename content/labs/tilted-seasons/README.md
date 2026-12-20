@@ -24,6 +24,7 @@ The Blender check measured an 8.00 cm sphere seated 0.43 cm into the clay ring, 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Seasons on Earth* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the torch steps with a clearer adult role.
 - **v1.0** — Introduce *Seasons on Earth* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

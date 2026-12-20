@@ -26,6 +26,7 @@ Estimated extra cost is CZK 0 with scrap paper and a borrowed dark marker or pen
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Dance loop cards* and revise the trial instructions.
 - **v1.1** — Replace the Code.org reference with a primary computing glossary and add checked-science sources.
 - **v1.0** — Introduce *Dance loop cards* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

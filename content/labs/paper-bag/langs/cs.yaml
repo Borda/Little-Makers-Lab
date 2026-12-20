@@ -17,12 +17,12 @@ variants: [2 cm, 8 cm, 15 cm]
 reason: Proud z úst táhne s sebou i okolní vzduch, a tak do tašky vteče víc vzduchu, než kolik vydechneš. Z velké dálky se proud rozptýlí a otvor mine. Stejně táhne vzduch za sebou větrák.
 help: Použijte jen papír, držte ústí a odečítejte ze strany. Taška patří na stůl. Při závrati skončete.
 challenges:
-  - Ukaž, kde se taška zvedla.
-  - Jaký je rozdíl mezi výsledky z 2 a 15 cm?
-  - Zopakuj mezery odzadu. Vyjde stejné pořadí?
+  - Ohlas přiblížení k čárce.
+  - O kolik cm se liší dva nejbližší výsledky?
+  - Tipni výšku podruhé.
 how: 🛠️ Připrav tašku
 why: 💡 Co vletělo do tašky?
-test: 🧪 Změň vzdálenost
+test: 🧪 Tipni výšku na pravítku
 improve: 🚀 Zpřesni pokus
 gap: Zkoušené mezery
 construction:
@@ -40,5 +40,5 @@ construction:
     ]
   - [
       "Odměř vzdálenost",
-      "Druhé pravítko polož vedle otvoru nulou u jeho kraje. Najdi 2, 8 a 15 cm směrem k sobě. U každé značky můžeš mířit na střed otvoru bez dotyku ústy.",
+      "Druhé pravítko polož vedle otvoru nulou u jeho kraje. Najdi 2, 8 a 15 cm směrem k sobě. U každé značky můžeš mířit na střed otvoru bez dotyku ústy. Vyber odstup a tipni tři výšky. Dospělý drží ústí v 4 cm. Vždy tašku polož naplocho a jemně foukni jednou.",
     ]

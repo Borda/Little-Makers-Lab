@@ -27,6 +27,7 @@ Estimated materials cost is CZK 0 with salvaged card, two clean dessert tubs, bo
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Marble track switch* and revise the trial instructions.
 - **v1.1** — Shorten the build steps and add checked-science sources behind each claim.
 - **v1.0** — Introduce *Marble track switch* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -14,17 +14,18 @@ steps:
   - Přiklop B hned, pak zvedni A na 2. Vrať B na 0 nad miskou.
   - Obnov start. Při A na 1 přiklop B. Zvedni A na 2 a vysyp.
   - ✅ Zkus obě jízdy třikrát. Kdy kulička vjede, vydrží a dopadne?
+
 rows: [Přiklopení, Nabrání a udržení, V misce z 3]
 variants: [Hned, V půli, Rozdíl]
 reason: A i B tlačí vodu k jinému pístu. Proto můžeš zvedat rameno a zvlášť naklánět lopatu. Skutečný bagr používá tlak oleje.
 help: S vodou určitě pomozte. Udělejte otvory, naplňte a zapojte hadičky. Při odporu nebo úniku zastavte. Prsty mimo klouby.
 challenges:
-  - Ukaž, kterou část zvedá A a kterou B.
-  - Zkus misku posunout o centimetr. Kolik jízd vyjde?
-  - Tipni výsledek pro přiklopení až nahoře. Změň jen okamžik.
+  - Ohlas zásah misky.
+  - Kolikrát kulička minula misku?
+  - Tipni tři pozdní úchopy.
 how: 🛠️ Sestav bagr
 why: 💡 Pochop oba pohyby
-test: 🧪 Zkus dva okamžiky
+test: 🧪 Tipni úspěšnou jízdu
 improve: 🚀 Vylepši nabírání
 gap: Okruhy
 construction:
@@ -42,5 +43,5 @@ construction:
     ]
   - [
       Přidej rampu a značky,
-      "Vystřihni rampu 4,5 × 4,6 cm. Přilep ji na podložku tak, aby klesala k ústí a končila 2,35 cm nad tácem. Polož napříč 6 cm brčka za dvě přilepené kartonové zarážky. Dej misku s okrajem do 1 cm pod zvednuté otevřené ústí mimo rampu. Na A označ 1 (−11°) a 2 (3°). Vrať A na 0. Přiklop lopatu o 45° od vodorovné polohy dna. Označ polohu B. Před každou jízdou vrať písty na 0 a opři kuličku shora o brčko.",
+      "Vystřihni rampu 4,5 × 4,6 cm. Přilep ji na podložku tak, aby klesala k ústí a končila 2,35 cm nad tácem. Polož napříč 6 cm brčka za dvě přilepené kartonové zarážky. Dej misku s okrajem do 1 cm pod zvednuté otevřené ústí mimo rampu. Na A označ 1 (−11°) a 2 (3°). Vrať A na 0. Přiklop lopatu o 45° od vodorovné polohy dna. Označ polohu B. Před každou jízdou vrať písty na 0 a opři kuličku shora o brčko. Tipni tři jízdy s přiklopením až nahoře. Vracej oba písty na 0 i kuličku na start. Počítej zásahy.",
     ]

@@ -29,6 +29,7 @@ Estimated extra cost is CZK 0 with scrap paper, a borrowed ruler and marker or p
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Algorithm on a square grid* and revise the trial instructions.
 - **v1.1** — Clarify the starting square, arrow order and how to count turns along each route.
 - **v1.0** — Introduce *Algorithm on a square grid* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

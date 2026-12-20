@@ -2,11 +2,18 @@
   <rect x="3" y="3" width="594" height="232" rx="18" fill="#eef6f6"/>
   <path d="M73 40l465-18m-465 18 465 18M73 110l465-22m-465 22 465 23M73 181l465-30m-465 30 465 30" fill="none" stroke="#c8872d" stroke-width="3"/>
   <path d="M29 33h38l9-4v22l-9-4H29zm0 70h38l9-4v22l-9-4H29zm0 71h38l9-4v22l-9-4H29z" fill="#2a7895" stroke="#1b3444" stroke-width="3"/>
-  <path d="M460 30v22M383 99v22m-77 49v22" stroke="#168060" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#38a47d" stroke="#153449" stroke-width="3" stroke-linejoin="round">
+    <path d="M460 18l13 17h-6l11 15h-14v10h-8V50h-14l11-15h-6z"/>
+    <path d="M383 88l13 17h-6l11 15h-14v10h-8v-10h-14l11-15h-6z"/>
+    <path d="M306 159l13 17h-6l11 15h-14v10h-8v-10h-14l11-15h-6z"/>
+  </g>
+  <path d="M450 62L405 91m4-15-4 15 16 1M373 132l-45 30m4-15-4 15 16 1" stroke="#066e69" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   <path d="M538 11v54m0 10v70m0 3v74" fill="none" stroke="#9cabb4" stroke-width="8" stroke-linecap="round"/>
   <path d="M538 22v36m0 30v45m0 18v60" fill="none" stroke="#2b404d" stroke-width="9" stroke-linecap="round"/>
-  <path d="M282 31h95v31h-95zm-47 70h95v31h-95zm-47 71h95v31h-95z" fill="#eef6f6"/>
-  <text x="328" y="58" fill="#1b3444" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold">50 cm</text>
-  <text x="279" y="127" fill="#1b3444" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold">40 cm</text>
-  <text x="232" y="199" fill="#1b3444" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold">30 cm</text>
+  <path d="M76 40H444M76 110H367M76 181H290" stroke="#1c62a4" stroke-width="3"/>
+  <path d="M76 40l13-6v12zM444 40l-13-6v12zM76 110l13-6v12zM367 110l-13-6v12zM76 181l13-6v12zM290 181l-13-6v12z" fill="#1c62a4"/>
+  <path d="M210 24h116v33H210zM172 94h116v33H172zM133 165h116v33H133z" fill="#eef6f6"/>
+  <text x="268" y="54" fill="#1b3444" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold">50 cm</text>
+  <text x="230" y="124" fill="#1b3444" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold">40 cm</text>
+  <text x="191" y="195" fill="#1b3444" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold">30 cm</text>
 </svg>

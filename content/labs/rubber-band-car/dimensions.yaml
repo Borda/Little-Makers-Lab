@@ -9,6 +9,9 @@ axle_diameter: 0.3
 straw_outer: 0.6
 straw_inner: 0.5
 wheel_diameter: 5
+# One layer of light card on the inner face of a loose wheel.
+wheel_patch_diameter: 2
+wheel_patch_thickness: 0.06
 anchor_x: 12
 anchor_diameter: 0.6
 pin_length: 3

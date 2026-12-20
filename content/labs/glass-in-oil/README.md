@@ -17,6 +17,7 @@ The studio stages a straight 10 × 8 × 8 cm bath with a 4 cm diameter, 6 cm hig
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Glass in oil* and revise the trial instructions.
 - **v1.0** — Introduce *Glass in oil* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^3]: Rostlinné tuky a oleje z domácnosti, Praha 3. <https://www.praha3.cz/samosprava/kompetence-clenu-rmc/zivotni-prostredi/odpady/rostlinne-tuky-a-oleje-z-domacnosti>. "Prosíme, vhazujte pouze v pevně uzavřených PET láhvích!" Fetched 2026-12-20.

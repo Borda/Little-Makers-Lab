@@ -14,6 +14,7 @@ The model checks 0.5 cm of lid overhang around each 7 cm cup, 1 cm clearance bet
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Scent detective* and revise the trial instructions.
 - **v1.0** — Introduce *Scent detective* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Smell Disorders, NIDCD. <https://www.nidcd.nih.gov/health/smell-disorders>. "Microscopic molecules released by substances around us" Fetched 2026-12-20.

@@ -21,6 +21,7 @@ The model measured 2 cm and 6 cm openings, a 30 × 18 cm basin, 1 cm water depth
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Breakwater in a plastic basin* and revise the construction steps.
 - **v1.1** — Replace inaccessible sources for *Breakwater in a plastic basin* and update the supporting notes.
 - **v1.1** — Clarify the ripple-marking step and rewrite the ripple-spread reason with checked-science sources.
 - **v1.0** — Introduce *Breakwater in a plastic basin* with Czech and English instructions, printable illustrations and a 3D assembly model.

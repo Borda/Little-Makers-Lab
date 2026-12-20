@@ -21,6 +21,7 @@ Estimated extra cost is CZK 0 with a borrowed coin, pencil, tray or reused box l
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Tossing a coin* and revise the trial instructions.
 - **v2.0** — Compare two sets of 20 tosses, repeat invalid throws and total both named faces across 40 trials.
 - **v1.1** — Repair the Health Canada link in the safety note.
 - **v1.0** — Reuse shared 3D helpers for bounding-box measurements after modifiers and flat disc construction.

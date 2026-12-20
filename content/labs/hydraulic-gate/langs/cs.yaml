@@ -19,12 +19,12 @@ variants: [1 ml, 2 ml, 3 ml]
 reason: Vodu skoro nestlačíš, a tak pohne pístem B. Ten zvedne závoru tlakem na krátký konec. Kapalina přenáší tlak i v brzdách.
 help: Jen čisté stříkačky bez jehel. Hlavu dál od hadičky. Při odporu nebo úniku zastavte. Závoru při puštění přidržte.
 challenges:
-  - Ukaž, kudy projede autíčko.
-  - Srovnej naměřené výšky.
-  - Vyber stejně široké vyšší auto. Ověř první volný průjezd.
+  - Ohlas průjezd bez dotyku.
+  - Přeměř výšky dvou průjezdů.
+  - Tipni opačné pořadí.
 how: 🛠️ Sestav závoru
 why: 💡 Pochop tlak vody
-test: 🧪 Zkus tři zdvihy
+test: 🧪 Vyber cíl autíčka
 improve: 🚀 Vylepši průjezd
 gap: Jedna dávka
 construction:
@@ -42,5 +42,5 @@ construction:
     ]
   - [
       Zkus projet,
-      "Vyznač pruh široký 3 cm se středem 6 cm vpravo od kloubu. Stlač A na 5, 4 nebo 3 ml. 🧑 Dospělý drží píst. U kraje pruhu blíž ke kloubu měř od tácu svisle ke spodku závory. Odlož pravítko. Projede auto bez dotyku?",
+      "Vyznač pruh široký 3 cm se středem 6 cm vpravo od kloubu. Stlač A na 5, 4 nebo 3 ml. 🧑 Dospělý drží píst. U kraje pruhu blíž ke kloubu měř od tácu svisle ke spodku závory. Odlož pravítko. Projede auto bez dotyku? Tipni, zda vyjdou stejné výšky při 3, 2, 1 ml. Vždy vrať A na 6 ml a závoru na opěrku.",
     ]

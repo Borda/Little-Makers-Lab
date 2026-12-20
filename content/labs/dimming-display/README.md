@@ -16,6 +16,7 @@ The studio stages a 20 × 15 cm card, a 6 × 10 cm calculator, a nominal 3.2 × 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Dimming display* and revise the trial instructions.
 - **v1.0** — Introduce *Dimming display* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Polarized Light: LCD, Weber State University. <https://physics.weber.edu/amiri/physicsvideos/part2/polarization/default.asp>. "Light from a liquid crystal display on a hand-held calculator is demonstrated to be polarized." Fetched 2026-12-20.

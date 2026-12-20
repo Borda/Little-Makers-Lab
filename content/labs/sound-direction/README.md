@@ -20,6 +20,7 @@ The wooden scene figures set the example ear height at 96 cm. The model checks t
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Locating sounds by ear* and revise the trial instructions.
 - **v1.2** — Add checked-science sources and clarify the setup and the left-right sound reason.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Locating sounds by ear* with Czech and English instructions, printable illustrations and a 3D assembly model.

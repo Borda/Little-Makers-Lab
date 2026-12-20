@@ -16,6 +16,7 @@ Three matching cards measure 7 × 5 cm in the model. The cut layout with 1.15 cm
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Silent message* and revise the trial instructions.
 - **v1.1** — Add lip-reading and consonant sources; reword the steps and the P and B reason.
 - **v1.0** — Introduce *Silent message* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

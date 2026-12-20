@@ -19,6 +19,7 @@ The model checks the common 30 × 15 cm ramp with a 3 cm rise and a 5.10 cm whee
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Race on different surfaces* and revise the trial heading.
 - **v1.1** — Measure the front axle from the ramp edge and reset the same release point on carpet.
 - **v1.0** — Introduce *Race on different surfaces* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

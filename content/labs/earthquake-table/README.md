@@ -49,6 +49,7 @@ The 10 cm roll length and the 4–5 cm diameter are design assumptions, not meas
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Earthquake shake table* and revise the trial instructions.
 - **v2.0** — Cite UC San Diego’s shake table as the full-scale example.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll towers*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.

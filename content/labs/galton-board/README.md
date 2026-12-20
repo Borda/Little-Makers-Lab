@@ -56,6 +56,7 @@ Open limits: cup spacing, shape and depth vary between cartons and are assumptio
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Galton marble board* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Standing toothpick board*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.1** — Add checked-science sources, raise difficulty to advanced and redraw the build-3 divider illustration.
 - **v1.0** — Introduce *Galton marble board* with Czech and English instructions, printable illustrations and a 3D assembly model.

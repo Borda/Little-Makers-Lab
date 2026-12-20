@@ -27,6 +27,7 @@ The [model](scripts/cup_anemometer.py) uses [centimetres](dimensions.yaml) and c
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cup anemometer* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.2** — Shorten the English text, clarify the wind reason and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.

@@ -41,6 +41,7 @@ The 10 cm roll length and 4–5 cm diameter are design assumptions, not measurem
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Mirrored film kaleidoscope* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll kaleidoscope*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.1** — Add checked-science sources, redraw build 4, add a 4 × 4 cm cap, and change the predict question.
 - **v1.0** — Introduce *Mirrored film kaleidoscope* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -23,6 +23,7 @@ The [model](scripts/transfer_timetable.py) checks that the marker fits at all th
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Can you make the connection?* and revise the trial instructions.
 - Source ride and connection time.
 - **v1.1** — Add a minute timeline to the map for tracking waits and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for flat disc construction.

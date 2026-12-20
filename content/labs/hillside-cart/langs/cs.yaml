@@ -19,12 +19,12 @@ variants: [Na podlaze, Na střeše, Znovu dole]
 reason: Vyšší náklad zvedne těžiště. Svislice z něj dřív mine dolní kola, takže se dodávka překlopí už na mírnějším svahu.
 help: Vyřízněte otvor. Dolní hranu nechte na zemi. Na „Stůj“ držte desku bez hnutí. Při skluzu desku položte.
 challenges:
-  - Ukaž, které kolo se zvedá.
-  - Porovnej výšky. Který náklad překvapil?
-  - Zkus vozík bez nákladu.
+  - "Zvolej „Stůj!“, když uvidíš mezeru."
+  - "O kolik cm se výšky liší?"
+  - "🧑 Bez gumy. Tipni a změř výšku při první mezeře."
 how: 🛠️ Postav vozík
 why: 💡 Pochop překlopení
-test: 🧪 Změř výšku zdvihu
+test: "🧪 Hlídej náklad ve svahu"
 improve: 🚀 Vylepši stabilitu
 gap: Šířka desky
 construction:

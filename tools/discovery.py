@@ -23,7 +23,7 @@ from build import ROOT, catalogue, lab_version, ordered_chapters, read
 REPO = "https://github.com/Borda/Little-Makers-Lab"
 AUDIENCES = ("parents", "teachers", "clubs", "homeschooling")
 TIME_FILTERS = {"short-experiments": 20, "one-lesson": 45}
-COLLECTIONS = ("everyday-materials", "outdoors", "recycled-materials")
+COLLECTIONS = ("family-play", "everyday-materials", "outdoors", "recycled-materials")
 SHORTCUTS = (*AUDIENCES, *TIME_FILTERS, *COLLECTIONS)
 
 

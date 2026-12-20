@@ -22,6 +22,8 @@ Model poses had mesh volumes of 459.90–459.92 ml for dips of 0, 0.450 and 1.15
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Water vortex* and revise the trial heading.
+
 - **v1.1** — Distinguish the bowl’s observation times from UCAR’s jar experiment.
 
 - **v1.1** — Link to the University of Alicante record for the vortex study and identify the sections supporting each observation.

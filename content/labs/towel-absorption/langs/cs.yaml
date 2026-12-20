@@ -13,7 +13,7 @@ tools:
   - item: 🕒 Stopky a ✏️ tužka
 steps:
   - 🧑 Popros dospělého, ať ze starých suchých utěrek vystřihne čtverce 8 × 8 cm. Zapiš tipy.
-  - 🧑 Popros dospělého o vodu. Překryj suchý kelímek prvním čtvercem.
+  - 🧑 Popros o vodu. Překryj suchý kelímek prvním čtvercem. Zvol strážce.
   - Kapej po jedné, svisle 2 cm nad středem. ⏳ Po každé kapce sleduj spodek 3 s.
   - Spadla kapka zespodu? Zapiš počet přidaných kapek. Po 60 bez prosáknutí zapiš 60+. Osuš kelímek a zkus další čtverec stejným kapátkem.
 rows: [Utěrka, Tip, Kapky]
@@ -21,9 +21,9 @@ variants: [Papír, Bavlna, Mikrovlákno]
 reason: Mezi vlákny jsou úzké skulinky a voda se do nich sama nasává. Dokud je v nich místo, kapka zůstane, proto utěrka vytře rozlitý čaj. Která měla nejvíc místa?
 help: S vodou určitě pomozte. Při rozlití pokus přerušte a stůl osušte.
 challenges:
-  - Ukaž okraj mokré skvrny.
-  - ✅ Porovnej počty kapek se svými tipy.
-  - Přidej druhou vrstvu stejné utěrky. Tipni počet a ověř ho.
+  - Ohlas kapku pod utěrkou.
+  - O kolik kapek minul tvůj tip?
+  - Tipni, kdy prokápnou 2 vrstvy. Připrav suché a kapej stejně.
 how: 🛠️ Připrav zkoušku
 why: 💡 Sleduj vodu mezi vlákny
 test: 🧪 Zapiš počet kapek

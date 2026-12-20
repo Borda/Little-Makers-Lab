@@ -20,12 +20,12 @@ variants: [4 cm, 6 cm, 8 cm]
 reason: Pásy mají stejnou délku i sklon. Stěna police zůstává svislá. Vyšel tip?
 help: Přidržte díly při lepení a pomozte změřit výšky od stolu. Prsty mimo spoje. Při odlepení zastavte.
 challenges:
-  - Ukaž, kdy je police nejvýš.
-  - O kolik cm police klesla při vysunutí?
-  - Tipni si výšku při mezeře 5 cm a ověř ji.
+  - "Tipni, kde je police nejníž."
+  - "Porovnej výšky okrajů u čáry 6 cm."
+  - "🧑 Předek při 5 cm. Tipni a změř stejný kraj od stolu."
 how: 🛠️ Sestav polici
 why: 💡 Pochop pohyb police
-test: 🧪 Změř výšky krajů
+test: "🧪 Vyber patro obchodu"
 improve: 🚀 Vylepši pokus
 gap: Vodorovná mezera mezi stěnami
 construction:

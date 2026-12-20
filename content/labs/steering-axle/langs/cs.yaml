@@ -65,7 +65,7 @@ trial_steps:
       "Obrať auto koly nahoru, přídí doprava. Odlep jen přední pásky. Drž střed brčka na kroužku a otoč ho na čáru B. Znovu ho přilep. Postav auto na kola a zopakuj tři jízdy. Nech stejný start i kelímek a zkus pokaždé postrčit stejně.",
     ]
 run: 🧪 Vyzkoušej jízdu kolem kelímku
-runsub: "Vyber volné místo doma, daleko od schodů. Před každou jízdou vrať kelímek na stejné místo."
+runsub: "Vyber volné místo doma, daleko od schodů. Před každou jízdou vrať kelímek na stejné místo. Vyber jméno pro zatáčku u kelímku."
 log: Kudy auto projelo?
 measure: "Zapiš „dotyk“, „vlevo“ nebo „vpravo“ podle směru jízdy. Zastavilo auto dřív, než dojelo ke kelímku? Napiš „krátká“. Která jízda odpovídá tvému tipu?"
 columns: [Poloha, 1. jízda, 2. jízda, 3. jízda]
@@ -87,9 +87,9 @@ checks:
 tasks: 🚀 Vylepši řízení
 improve: "Co se stane, když nakloníš přední nápravu na druhou stranu? Nech její střed na kroužku."
 challenges:
-  - "Ukaž na obrázku, která kola se natočila."
-  - "Nech kamaráda tipnout vítěze. Ukaž počty jízd bez ťuknutí na A a B."
-  - "Nakresli zrcadlový obraz čáry B podle A. Odhadni směr a zkus tři jízdy."
+  - "Dělej traťového rozhodčího. Ohlas „Ťuk!“, když se auto dotkne kelímku."
+  - "Ukaž počty jízd bez ťuknutí na A a B. O kolik se liší?"
+  - "Tipni stranu průjezdu pro zrcadlovou čáru B. Nech stejný start i kelímek. Zkus tři jízdy."
 legend: "Vystřihni jen červený obdélník. A a B jsou polohy přední nápravy. Dole máš měřítka pro brčko a špejli."
 everyday_title: Vozík s ojí
 everyday: "U vozíku na obrázku se přední náprava natáčí spolu s ojí. Podívej se, kam míří přední kola, když oj vytočíš stranou."

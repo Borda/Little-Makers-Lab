@@ -1,4 +1,4 @@
-version: v1.1
+version: v2.0
 model: mechanical-hand
 generator: hand-parts
 views:
@@ -20,13 +20,19 @@ illustrations:
   - drawings/generated/anchor.svg
   - drawings/generated/return.svg
   - drawings/generated/release.svg
+  - drawings/generated/wrist-grip.svg
+  - drawings/flute-folds.svg
+  - drawings/traced-hand.svg
+  - drawings/generated/pull-setup.svg
+  - drawings/generated/string-pull.svg
+  - drawings/generated/elastic-pull.svg
   - drawings/generated/fingers.svg
   - drawings/generated/opposition.svg
 troubleshooting:
   - { image: drawings/crooked-straw.svg, step: 5 }
   - { image: drawings/slack-elastic.svg, step: 8 }
   - { image: drawings/loose-knot.svg, step: 7 }
-  - { image: drawings/missed-grip.svg, step: 11 }
+  - { image: drawings/missed-grip.svg, step: 17 }
 trial_values: [A, B]
 sheet:
   image: drawings/generated/template.svg

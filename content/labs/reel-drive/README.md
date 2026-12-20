@@ -21,6 +21,7 @@ The [geometry](dimensions.yaml) and [Blender assembly](scripts/reel_drive.py) us
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Cardboard reel drive* and revise the trial instructions.
 - **v1.1** — Add checked-science sources behind the reel speed explanation.
 - **v1.0** — Introduce *Cardboard reel drive* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

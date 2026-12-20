@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+  <g id="adult-help">
+    <circle cx="32" cy="32" r="31" fill="#FFF1D8"/>
+    <g stroke="#153449" stroke-width="3.5" fill="none">
+      <path d="M7 58Q8 37 32 37Q56 37 57 58Z" fill="#ff7c15"/>
+      <circle cx="32" cy="23" r="18" fill="#ffce91"/>
+      <path d="M14 23Q12 4 32 4Q51 4 50 22Q39 20 33 12Q26 20 14 23Z" fill="#a34e28"/>
+      <path d="M24 24V26M40 24V26M28 32Q32 36 36 32M19 56V51M45 56V51"/>
+    </g>
+  </g>
+</defs>
 <!-- Step 1: ice into the bag, bowl on the tray, an adult pours lukewarm water 3 cm deep. -->
 <g transform="translate(7 7)">
 <rect x="0" y="0" width="188" height="126" rx="12" fill="#EFF6F9"/>
@@ -14,6 +25,7 @@
 <path d="M140 24H152V36H140Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2"/>
 <path d="M157 26H169V38H157Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2"/>
 <path d="M132 18H178" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+<use href="#adult-help" transform="translate(9 53) scale(.60)"/>
 </g>
 <!-- Step 2: lid on for 3 minutes, then lift it and look underneath. -->
 <g transform="translate(205 7)">
@@ -30,6 +42,7 @@
 <circle cx="32" cy="63" r="4" fill="#153449"/>
 <path d="M44 60L64 48" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-dasharray="4 4"/>
 <text x="10" y="22" fill="#153449" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold">3 min</text>
+<use href="#adult-help" transform="translate(150 56) scale(.51)"/>
 </g>
 <!-- Step 3: dry lid back on, bag of ice on top for 3 minutes. -->
 <g transform="translate(7 147)">
@@ -44,6 +57,8 @@
 <path d="M78 54Q76 34 106 33Q136 34 134 54Q106 58 78 54Z" fill="#FFFFFF" fill-opacity="0.55" stroke="#153449" stroke-width="2.5"/>
 <path d="M106 8V26M106 26L100 18M106 26L112 18" fill="none" stroke="#1C62A4" stroke-width="3"/>
 <text x="10" y="22" fill="#153449" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold">3 min</text>
+<path d="M157 47L146 55" stroke="#925932" stroke-width="2.5"/>
+<use href="#adult-help" transform="translate(149 15) scale(.55)"/>
 </g>
 <!-- Step 4: dry the lid, lay it beside the bowl, wait 10 minutes, then repeat step 2 without ice. -->
 <g transform="translate(205 147)">
@@ -57,5 +72,6 @@
 <path d="M8 70H50M8 70L14 66M8 70L14 74M50 70L44 66M50 70L44 74" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
 <path d="M14 10H32M14 42H32M16 10Q16 26 23 26Q16 26 16 42M30 10Q30 26 23 26Q30 26 30 42" fill="none" stroke="#153449" stroke-width="2.5"/>
 <text x="40" y="33" fill="#153449" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold">10 min</text>
+<use href="#adult-help" transform="translate(16 42) scale(.41)"/>
 </g>
 </svg>

@@ -1,5 +1,5 @@
 title: Dráha do kopce
-question: 🔮 Odhadni – Vyjede míček na druhé straně stejně vysoko, jako začal?
+question: 🔮 Odhadni – Jak vysoko vyjede míček na druhé straně?
 materials:
   - item: 📦 Ohebná čtvrtka 42 × 14 cm
   - item: 🟨 Lepicí páska
@@ -12,15 +12,15 @@ steps:
   - 🧑 Nech nastříhat dlouhé okraje 2 cm hluboko po 3 cm. Zoubky ohni nahoru.
   - 🟨 Posuň stohy, ať střed hladce dosedne na podlahu. Přilep konce.
   - 📏 Měř výšku dna svisle od podlahy. Vyznač 3, 5 a 7 cm na startu a po 1 cm naproti.
-  - ✅ Pro každý start tipni výšku. Polož spodek míčku na značku a pusť ho. Sleduj z boku jen pravou stranu. Zapiš nejvyšší značku (0, když žádnou).
+  - ✅ Pro každý start zvol na pravé straně cíl. Pusť míček spodkem ze značky. Z boku zapiš nejvyšší značku vpravo (0, když žádnou).
 rows: [Start (cm), Tip (cm), Výjezd (cm)]
 variants: ["3", "5", "7"]
 reason: Z kopce míček zrychlí, výška se mění na rychlost. Do kopce ji mění zpět, jenže tření část energie změní na teplo. Proto nevyjede tak vysoko.
 help: Nastříhejte karton. Uvolněte podlahu a zajistěte stohy. Když míček vyjede bokem, zastavte a srovnejte žlábek.
 challenges:
-  - Ukaž, kde míček zrychluje.
-  - Porovnej výšku startu s výjezdem.
-  - Předpověz výsledek ze 6 cm a ověř ho.
+  - Hlásíš dojezd k cíli.
+  - O kolik cm minul cíl ze 5 cm?
+  - Tipni výjezd ze 6 cm. Znovu pusť.
 how: 🛠️ Postav prohnutý žlábek
 why: 💡 Pochop jízdu do kopce
 test: 🧪 Vyzkoušej tři starty

@@ -20,12 +20,12 @@ variants: [Rovně, Doleva, Doprava]
 reason: Voda proudí kolem lodi dozadu a naráží do šikmého listu. List zatlačí záď do strany, a proto se příď stočí na druhou.
 help: Začistěte díly. Lavor dejte na zem. Stále hlídejte zblízka. Dítě je mimo vodu. Utřete louže. Vodu hned vylijte.
 challenges:
-  - Ať kamarád tipne směr. Ukaž a vysvětli jízdu.
-  - Porovnej obě zatáčky. Zatočí loď doleva i doprava stejně?
-  - Menší úhel, menší zatáčka? Zkus to.
+  - "Ukaž směr k přístavu."
+  - "Která šipka uhnula víc?"
+  - "Menší úhel. 🧑 Tipni a zakresli směr před stěnou."
 how: 🛠️ Postav a vypusť loď
 why: 💡 Pochop zatáčení
-test: 🧪 Vyzkoušej tři polohy
+test: "🧪 Najdi směr k přístavu"
 improve: 🚀 Vylepši řízení
 gap: List kormidla z víčka
 construction:

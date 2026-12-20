@@ -25,6 +25,7 @@ The [model](scripts/geological_core.py) uses the [dimensions](dimensions.yaml) t
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Geological core sample* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.2** — Replace inaccessible sources for *Geological core sample* and update the supporting notes.
 - **v1.2** — Reword the slab and drilling steps, rewrite the layer reason, and add checked-science sources.

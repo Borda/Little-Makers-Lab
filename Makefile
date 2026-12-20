@@ -32,7 +32,7 @@ docs:
 	@PYTHONPATH=tools "$(PYTHON)" -m mkdocs build --strict
 
 docs-serve:
-	@PYTHONPATH=tools "$(PYTHON)" -m mkdocs serve --watch-theme --watch docs/langs --watch templates/style.yaml --watch content/langs --watch content/project.yaml
+	@PYTHONPATH=tools "$(PYTHON)" -m mkdocs serve --watch-theme --watch docs/langs --watch templates/style.yaml --watch content/langs --watch content/chapters --watch content/project.yaml
 
 cs en:
 	@"$(PYTHON)" tools/build.py book --language $@ --pages "$$PAGES" $(ART_FLAGS)

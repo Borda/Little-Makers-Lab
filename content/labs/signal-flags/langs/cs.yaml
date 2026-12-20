@@ -9,16 +9,16 @@ tools:
 steps:
   - 🧑 Dospělý vystřihne dva čtverce. Vybarvi je podle klíče a přilep každý k přednímu konci tužky.
   - U stolu dej vlajky vedle sebe jako v klíči. Každá míří vpřed (od tebe) nebo ven (do strany). Kamarád sedí vedle tebe.
-  - Ukaž každý tvar v tajném pořadí nejprve levou vlajkou, pak oběma. Tvar bez kódu přeskoč.
+  - Zvol pozdrav. Tvary pošli tajně po řadě levou vlajkou, pak oběma. Tvar bez kódu přeskoč.
   - ✅ Kamarád má klíč a kreslí tipy. Po každé sadě porovnejte shody. Místa neměňte.
 rows: [Tvar, 1 vlajka, 2 vlajky]
 variants: [Kruh, Trojúhelník, Čtverec]
 reason: Ke každé poloze levé vlajky přidáš obě polohy pravé, takže dvě vlajky dají 2 × 2 = 4 dvojice. Jedna vlajka dá jen 2 polohy.
 help: Podle potřeby pomozte s nůžkami. Hrajte u volného stolu. Přestaňte, pokud u vlajek není místo pro ruce.
 challenges:
-  - Ukaž polohu obou vlajek pro kruh.
-  - Který tvar šel poslat až dvěma?
-  - Vymysli tvar pro obě vlajky ven.
+  - Pošli první tvar jako pozdrav.
+  - Který tvar potřebuje obě vlajky?
+  - Tipni shody pro dva tvary. Změň jen jednu vlajku.
 how: 🛠️ Připrav si dvojici vlajek
 test: 🧪 Pošli tři tajné tvary
 why: 💡 Pochop polohy vlajek

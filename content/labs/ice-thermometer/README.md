@@ -20,6 +20,7 @@ The model checks 50 mL of starting water and 65 mL after the 15 g of ice melts, 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Thermometer in ice* and revise the trial instructions.
 - **v1.2** — Add a paper item, shorten titles and steps, and add checked-science sources.
 - **v1.1** — Reuse shared 3D helpers for smooth cylinder construction.
 - **v1.1** — Shorten the English text to fit the printable layout.

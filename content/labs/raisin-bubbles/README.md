@@ -36,6 +36,8 @@ The [Blender scene](scripts/raisin_bubbles.py) uses the [dimensions in centimetr
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bubbles on a raisin* and revise the trial instructions.
+
 - **v1.1** — Refresh the sources and supporting notes for *Bubbles on a raisin*.
 
 - **v1.1** — Add checked-science sources and tighten the setup and magnifier wording.

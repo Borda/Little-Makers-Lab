@@ -19,6 +19,7 @@ The schematic acoustic guitar model checks a 65 cm open length, a clear sound ho
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Singing string* and revise the trial instructions.
 - **v1.0** — Introduce *Singing string* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Tuning, Timbre, Spectrum, Scale, William A. Sethares, University of Wisconsin–Madison, p. 19, “Guitar Pluck: Experiment”. <https://sethares.engr.wisc.edu/paperspdf/ttss.pdf#page=36>. "Similarly, the string continues to vibrate after you have stopped singing." Fetched 2026-12-20.

@@ -47,6 +47,7 @@ The fabric is a design profile: it falls steeply near the orange and flattens to
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Gravity well* and revise the trial instructions.
 - **v1.0** — Introduce *Gravity well* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Chapter 3: Gravity & Mechanics (page two), NASA Science, Basics of Space Flight. <https://science.nasa.gov/learn/basics-of-space-flight/chapter3-2/>. "Every body continues in a state of rest, or of uniform motion in a straight line, unless it is compelled to change that state". Fetched 2026-12-15.

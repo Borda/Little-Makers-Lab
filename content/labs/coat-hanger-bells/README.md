@@ -19,6 +19,7 @@ The model checks a 38 cm hanger with equal effective cord spans, a reserve at bo
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Coat hanger bells* and revise the trial instructions.
 - **v1.0** — Introduce *Coat hanger bells* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Musical coat hangers, Royal Institution, page 3, The science. <https://www.rigb.org/sites/default/files/attachments/musicalcoathangers_infosheet_1_0.pdf#page=3>. "the vibrations travel to our ears through the string". Fetched 2026-12-20.

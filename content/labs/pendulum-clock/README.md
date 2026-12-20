@@ -38,6 +38,7 @@ The static checks assume a fixed pivot and a centred knot. Tape grip, clay reten
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Timing a pendulum* and revise the trial instructions.
 - **v1.1** — Cite the Bates College procedure for timing multiple swings.
 - **v1.1** — Replace inaccessible sources for *Timing a pendulum* and update the supporting notes.
 - **v1.1** — Add checked-science sources with computed swing times for each string length.

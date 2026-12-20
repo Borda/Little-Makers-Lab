@@ -31,6 +31,7 @@ The rigid model checks fit and obstruction. Cutting accuracy, paper stiffness, h
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Two-condition paper lock* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources on logic and craft safety, and reword the safety text.
 - **v1.0** — Introduce *Two-condition paper lock* with Czech and English instructions, printable illustrations and a 3D assembly model.

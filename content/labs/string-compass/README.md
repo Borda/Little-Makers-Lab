@@ -28,6 +28,7 @@ The model represents ideal traces and a stationary pivot. The family trial still
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *String drawing compass* and revise the trial instructions.
 - **v1.2** — Source the fixed radius and diameter relationship from Fullerton College.
 - **v1.2** — Rename to String drawing compass, add checked-science sources, and shorten the reason text.
 - **v1.1** — Shorten the English text to fit the printable layout.

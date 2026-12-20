@@ -33,6 +33,7 @@ The [Swiss Federal Office of Public Health](https://www.bag.admin.ch/en/light-li
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Day and night* and revise the trial instructions.
 - **v2.0** — Add a satellite pole-to-pole challenge and add checked-science sources.
 - **v1.0** — Introduce *Day and night* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

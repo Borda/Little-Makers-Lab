@@ -21,6 +21,7 @@ The activity adapts [National Park Service sound mapping](https://www.nps.gov/ke
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Forest sound map* and revise the trial instructions.
 - **v1.1** — Add saucer and mug tools, reword the steps and reason, and add checked-science sources on sound distance.
 - **v1.0** — Introduce *Forest sound map* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

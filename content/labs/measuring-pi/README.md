@@ -34,6 +34,7 @@ These are geometry checks from `make model measuring-pi`. Each polygonal turn di
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Discovering pi* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Replace inaccessible sources for *Discovering pi* and update the supporting notes.
 - **v1.1** — Rewrite the reason around pi and add checked-science sources on the circle ratio.

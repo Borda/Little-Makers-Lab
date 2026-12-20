@@ -17,6 +17,7 @@ The [model](scripts/circle_centre.py) measured a 16 cm diameter on the tracing a
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Finding the centre of a circle* and revise the trial instructions.
 - **v1.0** — Introduce *Finding the centre of a circle* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^fold]: The Magic Circle!, Ted Ostrander and Arthur Wiebe, p. 11, hosted by Colorado State University. <https://www.cns-eoc.colostate.edu/docs/math/mathactivities/june2007/The%20Magic%20Circle.pdf#page=1>. "Open the circle. Fold a second semi-circle. Mark the point where the diameters intersect." Fetched 2026-12-20.

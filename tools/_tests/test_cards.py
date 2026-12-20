@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pymupdf
 import pytest
+from typeset import rgb
 
 import build
 
@@ -25,6 +26,31 @@ def render_card(source: Path, work: Path) -> Path:
 def card(tmp_path: Path) -> Path:
     """Copy the pilot, leaving the author's original drawings untouched."""
     return shutil.copytree(build.LABS / "ruler-seesaw", tmp_path / "pilot")
+
+
+@pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
+def test_english_overflow_card_has_room_for_font_variation(tmp_path: Path) -> None:
+    """Keep the challenges and footer on the opening when typesetting takes five extra points."""
+    source = shutil.copytree(build.LABS / "overflow-cup", tmp_path / "overflow-cup")
+    layout = source / "layout.tex"
+    layout.write_text("\\enlargethispage{-5pt}\n" + layout.read_text(encoding="utf-8"), encoding="utf-8")
+    labels = build.read(build.CONTENT / "langs/en.yaml")
+    project = build.read(build.CONTENT / "project.yaml")
+    project["name"] = labels["book_name"]
+    work = tmp_path / "out"
+    work.mkdir()
+    with pymupdf.open(build.render_lab(source, work, "en", labels, project, False)) as doc:
+        assert len(doc) == 2
+        prompt = build.read(source / "langs/en.yaml")["challenges"][-1]
+        last_line = doc[0].search_for(prompt)[-1]
+        footer = doc[0].search_for(project["credit"])[0]
+        assert any(
+            rule["rect"].width > 450
+            and last_line.y1 < rule["rect"].y0 < footer.y0
+            and rule["color"] == pytest.approx(rgb("gold"), abs=0.001)
+            for rule in doc[0].get_drawings()
+        )
+        assert doc[1].search_for("Build step by step")
 
 
 @pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
@@ -77,13 +103,15 @@ def test_young_card_requires_picture_sequence(card: Path, tmp_path: Path) -> Non
 
 @pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
 def test_construction_route(tmp_path: Path) -> None:
-    """A child can follow all four illustrated stages and return to the trial."""
+    """A child can reach the illustrated stages and street template and return to the trial."""
     source = build.LABS / "cardboard-snowplough"
     with pymupdf.open(render_card(source, tmp_path / "out")) as doc:
-        assert len(doc) == 2
-        for index in (0, 1):
-            assert any(link.get("page") == 1 - index for link in doc[index].get_links())
-        assert doc.get_toc()[1] == [2, "Stavba krok za krokem", 2]
+        assert len(doc) == 3
+        assert doc.get_toc()[1:] == [[2, "Stavba krok za krokem", 2], [2, "Sněhová služba", 3]]
+        for sheet in (1, 2):
+            assert any(link.get("page") == sheet for link in doc[0].get_links())
+            assert any(link.get("page") == 0 and link["from"].y0 > 35 for link in doc[sheet].get_links())
+        assert not doc[2].get_image_info()
         page = doc[1]
         assert not page.get_image_info()
         for heading, _ in build.read(source / "langs/cs.yaml")["construction"]:

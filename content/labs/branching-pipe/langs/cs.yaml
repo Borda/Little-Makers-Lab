@@ -21,12 +21,12 @@ variants: [Volná, Sevřené A, Sevřené B]
 reason: Sevřené brčko je užší, a proto jím voda protéká hůř. Voda z nálevky si hledá snazší cestu, takže víc jí odteče druhým brčkem. Podobně se voda dělí v domovním potrubí.
 help: S vodou pomozte. Přidržte krabici na tácu. Při úniku pokus zastavte a vodu utřete.
 challenges:
-  - Ukaž, kde se voda rozdělila.
-  - O kolik ml se lišily objemy při sevření A?
-  - Sevři A víc. Co naměříš v B?
+  - Ukaž, kde se proud rozdělil.
+  - O kolik ml vedl plnější kelímek?
+  - Tipni změnu v B.
 how: 🛠️ Sestav odbočku
 why: 💡 Pochop rozdělení vody
-test: 🧪 Změř objemy
+test: 🧪 Kterému kelímku fandíš?
 improve: 🚀 Vylepši porovnání
 gap: Jedna dávka vody
 construction:
@@ -44,5 +44,5 @@ construction:
     ]
   - [
       "Srovnej vývody",
-      "Ohnutá brčka nasměruj každé nad střed jednoho kelímku. Levý je A, pravý B. Podívej se z boku, zda jsou oba konce stejně vysoko nad okraji. Při úniku vody zastav.",
+      "Ohnutá brčka nasměruj každé nad střed jednoho kelímku. Levý je A, pravý B. Podívej se z boku, zda jsou oba konce stejně vysoko nad okraji. Při úniku vody zastav. Tipni ml v B při silnějším sevření A. Vyprázdni kelímky. 🧑 Dospělý sevře A silněji na stejném místě, 3 cm od konce. Přilij 100 ml. Oběma brčky musí téct voda. Po dotečení změř ml v B.",
     ]

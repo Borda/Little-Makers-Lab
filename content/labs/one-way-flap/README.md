@@ -24,6 +24,7 @@ Use a flat section of a clean cereal box, scrap copy paper and a short strip of 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *One-way flap* and revise the trial heading.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Cite the ventilation guide and damper manual for the bathroom fan example.
 - **v1.1** — Add checked-science sources and reword the blow test and tape steps.

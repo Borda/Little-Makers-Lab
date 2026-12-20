@@ -53,6 +53,7 @@ The checks establish static fit. Sound, the real bore of the bought hose and kit
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Funnel stethoscope* and revise the construction steps.
 - **v1.0** — Introduce *Funnel stethoscope* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 3.1 Cardiovascular and Respiratory System, Medicine LibreTexts, De Anza College. <https://med.libretexts.org/Courses/De_Anza_College/Fit_Happens:_Essential_Principles_of_Fitness_Wellness_and_Health/03:_Cardiorespiratory_Endurance/3.01:_Cardiovascular_and_Respiratory_System>. "Body cells, particularly working muscles, need to obtain more oxygen and fuel and to eliminate more waste products." Fetched 2026-12-15.

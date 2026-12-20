@@ -11,16 +11,16 @@ tools:
 steps:
   - Write 1, 2 and 3 on three slips. Draw an apple, a pear and grapes on them. Set them in a row on a level table.
   - 🧑 Nine people each write one number on a slip. Fewer people? Make up nine votes.
-  - Read the slips one by one. For each vote, stack a cube behind its number.
+  - Pick a fruit. Read votes in order. Stack a cube behind each vote's number.
   - ✅ After 3, 6 and 9 votes, write each leader and its cubes. Was your guess right?
 rows: [Total votes, Leader, Its votes]
 variants: ["3", "6", "9"]
 reason: Each vote is one cube, so more votes make a taller tower. You compare towers by eye from the table, like bars on a classroom chart. A spot with no cubes means zero votes.
 help: Help with the slips. If a tower wobbles, compare rows from the same line.
 challenges:
-  - Point to the fruit with the fewest cubes.
+  - Call the leader after three votes.
   - How many cubes apart are the tallest and shortest towers?
-  - Shuffle the votes and retry. Who leads after 3 and 9 votes?
+  - Shuffle the same votes. Guess leads at 3 and 6. Check.
 how: 🛠️ Build the graph
 why: 💡 Read the graph
 test: 🧪 See who leads

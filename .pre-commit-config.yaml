@@ -44,7 +44,7 @@ repos:
           - --ignore-words-list=ore,tread,trough
           - '--ignore-regex=^\[\^[0-9]+\]:.*|https://www\.krizport\.cz/rady/chytre-blondynky-radi/'
         additional_dependencies: [tomli]
-        exclude: /langs/(outline\.)?cs\.(yaml|md)$|/test\.csv$
+        exclude: /langs/((outline|play)\.)?cs\.(yaml|md)$|/test\.csv$
 
   - repo: https://github.com/PyCQA/docformatter
     rev: v1.7.8

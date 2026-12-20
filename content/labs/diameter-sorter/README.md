@@ -23,6 +23,8 @@ The [model](scripts/diameter_sorter.py) checks the fixed aperture walls and comp
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Sorting by diameter* and revise the trial instructions.
+
 - Drop cutting and craft supervision links and keep the practical notes.
 
 - **v1.1** — Cite the US corn grading standard for round sieve openings.

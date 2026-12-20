@@ -40,6 +40,7 @@ The table gives ideal model positions. A pencil has a flat contact surface, so s
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Ruler seesaw* and revise the trial instructions.
 - **v1.1** — Cite OpenStax on torque and balance.
 - **v1.1** — Add a tape line marking the pivot, a third tape strip and checked-science sources.
 - **v1.0** — Introduce *Ruler seesaw* with Czech and English instructions, printable illustrations and a 3D assembly model.

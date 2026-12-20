@@ -54,6 +54,7 @@ This is a geometry check. Tape adhesion, friction between the tiers, crushing of
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Cardboard dome* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll dome*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.2** — Shorten the steps and reason, and add checked-science sources on dome thrust.

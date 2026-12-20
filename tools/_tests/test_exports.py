@@ -161,11 +161,41 @@ def test_book_parts_require_localized_lab_order(tmp_path: Path):
     with pymupdf.open() as section:
         for _ in range(5):
             section.new_page()
-        section.set_toc([[1, "Vehicles", 1], [2, "Car", 3], [3, "Assembly", 4], [2, "Bus", 5]])
+        section.new_page()
+        section.new_page()
+        build.publication.jump(section[1], (379, 63, 551, 94), 4)
+        section.set_toc([[1, "Vehicles", 1], [2, "Car", 5], [3, "Assembly", 6], [2, "Bus", 7]])
         section.save(section_path)
     with pymupdf.open(section_path) as section:
-        assert build.part_bookmarks(section, "Vehicles", ["Car", "Bus"])[2] == [3, "Assembly", 4]
+        assert build.part_bookmarks(section, "Vehicles", ["Car", "Bus"])[2] == [3, "Assembly", 6]
         with pytest.raises(ValueError, match="vehicles-en"):
             build.part_bookmarks(section, "Vehicles", ["Bus", "Car"])
         with pytest.raises(ValueError, match="vehicles-en"):
             build.part_bookmarks(section, "Vozidla", ["Car", "Bus"])
+
+
+def test_related_experiment_stays_on_last_reading() -> None:
+    """Place cross-chapter suggestions before the play sheets, even in a merged book."""
+    with pymupdf.open() as pdf, pymupdf.open() as section:
+        pdf.new_page()
+        refs = ["one", "two", "three", "four", "five", "six"]
+        chapter = {"number": 1, "labs": refs, "related_lab": "boat"}
+        toc = [[1, "Water", 1], *[[2, ref, index + 6] for index, ref in enumerate(refs)]]
+        for _ in range(11):
+            section.new_page()
+        book = build._Book(pdf)
+        book.append_section(section, toc, chapter, Path("cover.svg"), [])
+        assert book.related == [(3, "boat")]
+
+
+def test_reject_prebuilt_chapter_without_play_sheets() -> None:
+    """An old part can have the right lab bookmarks but no longer fit the reading offsets."""
+    with pymupdf.open() as section:
+        for _ in range(5):
+            section.new_page()
+        section.set_toc([[1, "Water", 1], [2, "Boat", 5]])
+        with pytest.raises(ValueError, match="play"):
+            build.part_bookmarks(section, "Water", ["Boat"])
+        build.publication.jump(section[1], (379, 63, 551, 94), 4)
+        build.publication.jump(section[3], (44, 164, 551, 187), 5)
+        assert build.part_bookmarks(section, "Water", ["Boat"])[1] == [2, "Boat", 5]

@@ -68,6 +68,7 @@ No physical trial yet. To be checked:
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Nail electromagnet* and revise the trial instructions.
 - **v1.0** — Cite TeachEngineering for testing the electromagnet and avoiding overheating.
 - **v1.0** — Introduce *Nail electromagnet* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

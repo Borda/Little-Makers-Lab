@@ -13,6 +13,7 @@ The Blender model checks layer separation, rim clearance and the running slot ov
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Flapping bird* and revise the construction steps.
 - **v1.0** — Introduce *Flapping bird* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Quick return mechanism, Virtual Labs, Ministry of Education, India. <https://virtual-labs.github.io/exp-quick-return-mechanism-iitkgp/theory.html>. "slides along the slotted bar AP and thus causes AP to oscillate about the pivoted point A." Fetched 2026-12-20.

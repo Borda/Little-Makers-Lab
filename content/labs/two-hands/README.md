@@ -21,6 +21,7 @@ Draw circles with the same hand for 10 seconds in each of three trials. Rest the
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Two hands at once* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Two hands at once* and update the supporting notes.
 - **v1.1** — Add checked-science sources on bimanual movement and reword the prediction, steps and challenges.
 - **v1.0** — Introduce *Two hands at once* with Czech and English instructions, printable illustrations and a 3D assembly model.

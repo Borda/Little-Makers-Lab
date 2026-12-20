@@ -14,6 +14,7 @@ The model measures a 21 × 14.85 cm record sheet and 2 cm between its edge and t
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Pulse and footsteps* and revise the trial instructions.
 - **v1.0** — Introduce *Pulse and footsteps* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: How do I check my pulse?, Collingwood Health Group, NHS. <https://collingwoodsurgery.nhs.uk/jubilee-park/common-questions/accidents-first-aid-and-treatmentshow-do-i-check-my-pulse>. "first (index) finger and middle finger" and "at the base of your thumb" and "count the number for 30 seconds". Fetched 2026-12-20.

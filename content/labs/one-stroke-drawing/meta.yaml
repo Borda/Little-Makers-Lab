@@ -1,3 +1,4 @@
+version: v2.0
 model: one-stroke-drawing
 views:
   preview: { position: [1, -8, 24], target: [0, 0, 0], scale: 18, size: [1440, 880] }

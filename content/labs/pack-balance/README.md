@@ -18,6 +18,7 @@ Checked the standalone illustrated and vector A4 pages in `build/labs/cs/pack-ba
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Backpack lever* and revise the trial instructions.
 - **v1.1** — Balance the empty lever and count blocks at first lift while changing only the load position.
 - **v1.0** — Split drawing sources onto one element per line. Rendered artwork is unchanged.
 - **v1.0** — Introduce *Backpack lever* with Czech and English instructions, printable illustrations and a 3D assembly model.

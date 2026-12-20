@@ -18,6 +18,7 @@ The Blender model measures four symmetric 11.8 cm reaches, giving 23.6 cm of tau
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Spider’s web* and revise the trial instructions.
 - **v2.0** — Add an unnumbered back-arm challenge to test a tug by touch.
 - **v1.0** — Introduce *Spider’s web* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

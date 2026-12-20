@@ -17,6 +17,7 @@ The studio stages a 7 cm diameter, 10 cm high glass, a 1 cm window, a 2.5 cm arr
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Arrow behind a glass* and revise the trial instructions.
 - **v1.0** — Introduce *Arrow behind a glass* with a fixed viewing hole, a stationary glass and a sliding arrow card.
 
 [^1]: Experiment 4: Reversing Arrow, Institute of Physics, hosted by the National Science and Media Museum, p. 2. <https://www.scienceandmediamuseum.org.uk/sites/default/files/2020-10/IOP_Reversing_Arrow.pdf#page=2>. "changing the path of the rays of light enough for them to cross over and spread back out." Fetched 2026-12-20.

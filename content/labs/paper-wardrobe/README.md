@@ -31,6 +31,7 @@ Use a table indoors. Sit beside the child and supervise cutting with round-tippe
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper doll outfits* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add an adult cutting step and checked-science sources, and rewrite the outfit reason.
 - **v1.0** — Introduce *Paper doll outfits* with Czech and English instructions, printable illustrations and a 3D assembly model.

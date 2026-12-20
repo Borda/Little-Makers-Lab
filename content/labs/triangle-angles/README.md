@@ -34,6 +34,7 @@ Reusing paper and borrowing a pencil, ruler and children's scissors gives an est
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Angles from a paper triangle* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Replace inaccessible sources for *Angles from a paper triangle* and update the supporting notes.
 - **v1.1** — Add checked-science sources, add a colour-the-corners step and rewrite the angle-sum explanation.

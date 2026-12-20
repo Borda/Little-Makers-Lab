@@ -26,6 +26,7 @@ The [Blender assembly](scripts/model_lighting.py) uses the [dimensions in centim
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Doll’s house lighting* and revise the trial instructions.
 - **v1.1** — Expand the parallel-circuit reason and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for printed circuit lines.
 - **v1.0** — Introduce *Doll’s house lighting* with Czech and English instructions, printable illustrations and a 3D assembly model.

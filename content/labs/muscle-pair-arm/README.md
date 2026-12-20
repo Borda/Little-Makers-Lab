@@ -14,6 +14,7 @@ The Blender model measures the two 12 cm strips. The assumed radial clearance at
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Muscle pair arm* and revise the trial instructions.
 - **v1.0** — Introduce *Muscle pair arm* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: 11.1 Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems>. "The biceps brachii flexes the forearm, whereas the triceps brachii extends it." Fetched 2026-12-20.

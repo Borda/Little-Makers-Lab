@@ -14,6 +14,7 @@ The render shows the 8 cm setup. The Blender scene checks first corner contact, 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Adjustable doorstop* and revise the trial instructions.
 - **v1.1** — Add checked-science sources behind the trigonometry claim.
 - **v1.0** — Introduce *Adjustable doorstop* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -19,6 +19,7 @@ The model shows the held frame without hands, the hanging strips and the tape. A
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paper curtains* and revise the construction steps.
 - **v1.1** — Reword the predict question, notch-cutting and steps, and add checked-science sources on train air.
 - **v1.0** — Introduce *Paper curtains* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

@@ -14,6 +14,7 @@ The model checks the three 3 cm cubes, the six 2.4 cm label patches per cube and
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Dice without a champion* and revise the trial instructions.
 - **v1.0** — Introduce *Dice without a champion* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: *Chance: A guide for teachers – Year 7*, Helen MacGillivray, “Throwing two dice”, p. 9, Australian Mathematical Sciences Institute. <https://amsi.org.au/teacher_modules/pdfs/Chance_year_7.pdf#page=9>. "each of the above 36 outcomes is equally-likely." Fetched 2026-12-20.

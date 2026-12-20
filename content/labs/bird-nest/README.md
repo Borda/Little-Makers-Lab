@@ -46,6 +46,8 @@ This is a geometry check. The size of the flat spot, whether the cotton changes 
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Bird’s nest* and revise the trial instructions.
+
 - **v2.0** — Add an optional household-parts build, *Egg-carton nest*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 
 - **v1.1** — Replace inaccessible sources for *Paper bird’s nest* and update the supporting notes.

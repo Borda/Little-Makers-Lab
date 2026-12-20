@@ -17,6 +17,7 @@ The [Indiana DOT pavement inspection guide](https://www.in.gov/indot/div/aviatio
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Expansion joint* and revise the trial instructions.
 - **v1.2** — Align the ruler and displacement direction with the moving strip.
 - Source bridge expansion joints and jointed rails.
 - **v1.1** — Add two spare strips and a blowup reference, and reword the strip-cutting steps.

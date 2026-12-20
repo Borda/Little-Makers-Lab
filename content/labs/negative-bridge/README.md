@@ -35,6 +35,7 @@ Estimated extra cost is CZK 0 with used paper, a household ruler and a child-app
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Below zero* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.2** — Add checked-science sources and specify cutting the scrap and the ruler and scissors supplies.
 - **v1.1** — Reuse shared 3D helpers for mesh measurements after modifiers.

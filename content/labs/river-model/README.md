@@ -33,6 +33,7 @@ The open end measures 10 × 18 cm. If all the water collects there with no sand 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A river in a baking tray* and revise the trial instructions.
 - **v1.1** — Reword the reason on bank erosion, drop the Victoria link, and add checked-science sources on bends.
 - **v1.0** — Introduce *A river in a baking tray* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

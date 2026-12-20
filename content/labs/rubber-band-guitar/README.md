@@ -63,6 +63,7 @@ The comparison is between two whole instruments. Besides the body, the can's cle
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Rubber band guitar* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Tin-can guitar*, with numbered pictures, adult marks and a print-size check, and update the supply list, update the adult help, adapt the challenges to the new build.
 - **v1.2** — Update the sources for string vibration and pitch.
 - **v1.2** — Add checked-science sources behind each claim.

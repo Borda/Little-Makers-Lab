@@ -23,6 +23,7 @@ The [model](scripts/bending_water_stream.py) checks a straight reference stream,
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Bending a water stream* and revise the trial instructions.
 - **v1.0** — Introduce *Bending a water stream* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^water-comb]: Bending Water, QuickStarts, University of Regina. <https://www.cmste.uregina.ca/Quickstarts/pdf/bendingwater.pdf#page=1>. "the neutral water was attracted to the charged object and moved towards it." Fetched 2026-12-20.

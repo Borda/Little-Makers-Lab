@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+  <g id="adult-help">
+    <circle cx="32" cy="32" r="31" fill="#FFF1D8"/>
+    <g stroke="#153449" stroke-width="3.5" fill="none">
+      <path d="M7 58Q8 37 32 37Q56 37 57 58Z" fill="#ff7c15"/>
+      <circle cx="32" cy="23" r="18" fill="#ffce91"/>
+      <path d="M14 23Q12 4 32 4Q51 4 50 22Q39 20 33 12Q26 20 14 23Z" fill="#a34e28"/>
+      <path d="M24 24V26M40 24V26M28 32Q32 36 36 32M19 56V51M45 56V51"/>
+    </g>
+  </g>
+</defs>
 <path d="M0 200H400V220H0Z" fill="#D9B27C" stroke="#925932" stroke-width="2.5"/>
 <path d="M24 150H150Q150 196 87 196Q24 196 24 150Z" fill="#E7B36F" stroke="#153449" stroke-width="3"/>
 <path d="M30 156H144Q140 176 87 176Q34 176 30 156Z" fill="#69BEF0"/>
@@ -14,4 +25,5 @@
 <path d="M298 40H350V180Q350 196 324 196Q298 196 298 180Z" fill="#F6E7B0" stroke="#153449" stroke-width="3"/>
 <path d="M298 40H350V56H298Z" fill="#E25438" stroke="#153449" stroke-width="2.5"/>
 <path d="M312 70V180M324 70V180M336 70V180" fill="none" stroke="#C9A94F" stroke-width="2" stroke-dasharray="3 5"/>
+<use href="#adult-help" transform="translate(135 16) scale(.78)"/>
 </svg>

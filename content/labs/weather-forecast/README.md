@@ -17,6 +17,7 @@ The model shows a printed worksheet and an opaque paper strip. The check confirm
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Forecast contest* and revise the trial instructions.
 - **v1.2** — Rename the lab to Forecast contest, reword the opening, and add checked-science sources.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Checking temperature forecasts* with Czech and English instructions, printable illustrations and a 3D assembly model.

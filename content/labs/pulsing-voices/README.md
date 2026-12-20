@@ -15,6 +15,7 @@ The studio measured 100 cm between each pair of seat centres. The note paper fit
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Pulsing voices* and revise the trial instructions.
 - **v1.0** — Introduce *Pulsing voices* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: 14.4 Sound Interference and Resonance, OpenStax. <https://openstax.org/books/physics/pages/14-4-sound-interference-and-resonance>. "gets louder and softer at the beat frequency." Fetched 2026-12-20.

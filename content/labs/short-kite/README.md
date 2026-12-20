@@ -20,6 +20,7 @@ The assembled model joins both corners to the 6.5 cm staple and leaves 6 mm hole
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Short-string kite* and revise the trial heading.
 - **v1.2** — Distinguish the hole diameter from the distance to the fold.
 - **v1.1** — Replace inaccessible sources for *Short-string kite* and update the supporting notes.
 - **v1.1** — Reword the steps and reason, add a bridle point note and cite checked-science sources.

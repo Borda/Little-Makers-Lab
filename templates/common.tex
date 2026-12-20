@@ -31,7 +31,8 @@
     \ageprompt{@@color0@@}{@@band0@@}{@@challenge0@@}&
     \ageprompt{@@color1@@}{@@band1@@}{@@challenge1@@}&
     \ageprompt{@@color2@@}{@@band2@@}{@@challenge2@@}
-  \end{tabular}\par\endgroup}\vskip\panelpadding}
+  % Allow for small font metric differences without pushing the rule onto a new page.
+  \end{tabular}\par\endgroup}\vskip\dimexpr\panelpadding\relax minus 1mm\relax}
 \newcommand{\alternative}[1]{\textcolor{labteal}{(#1)}}
 % Start each item with \par but leave the last line open for the table's
 % final strut. Closing it here adds a blank line on TeX Live 2023.
@@ -67,4 +68,4 @@
     \cellcolor{labtools}\large\bfseries @@tools_heading@@\rule[-\panelpadding]{0pt}{\panelpadding}\\
     \cellcolor{labsun}#1 @@materials@@&
     \cellcolor{labmint}#1 @@tools@@
-  \end{tabular}\par\endgroup\vspace{2mm}}
+  \end{tabular}\par\endgroup\vspace{2mm minus 1mm}}

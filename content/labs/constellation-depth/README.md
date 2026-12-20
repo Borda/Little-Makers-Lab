@@ -45,6 +45,7 @@ The checks establish static geometry only. Card sag, thread swing, how a child h
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Stars at different distances* and revise the trial instructions.
 - Source star distances and the scale of stellar parallax.
 - **v1.0** — Introduce *Stars at different distances* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

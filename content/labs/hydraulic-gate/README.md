@@ -21,6 +21,7 @@ The [geometry model](scripts/hydraulic_gate.py) reads [centimetres](dimensions.y
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Hydraulic gate* and revise the construction steps.
 - **v1.0** — Introduce *Hydraulic gate* with a taped pivot, syringe setup and a marked lane for clearance readings.
 
 [^1]: Pascal’s Principle and Hydraulics, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "A change in pressure applied to an enclosed fluid is transmitted undiminished to all portions of the fluid and to the walls of its container." Fetched 2026-12-20.

@@ -9,7 +9,7 @@ tools:
   - item: 📏 Pravítko
 steps:
   - 🧑 U stolu vystřihni pás. Opiš čísla i na rub. Předem ohni přerušované čáry.
-  - Slož a slep pás podle další strany. Natoč 1 vlevo nahoru. Všimni si rubu pod ní.
+  - Slož a slep pás podle další strany. Dej 1 vlevo nahoru a všimni si rubu pod ní. Vyber plochu, kterou schováš.
   - Které sevření otevře střed? Zkus A. Při odporu povol.
   - ✅ Vrať přehyb zpět. Srovnej 1 i rub jako předtím a zkus B. Zapiš, kdy se střed otevřel. Označ nové plochy.
 rows: [Sevření, Odhad, Co udělal střed]
@@ -17,9 +17,9 @@ variants: [A, B, Další přehnutí]
 reason: Když vrstvy uprostřed rozevřeš, uvidíš plochy dřív obrácené dovnitř. Tak objevíš skryté plochy i při rozložení mapy.
 help: Pomoz se střihem a prvním přehybem. Při odporu přestaňte tlačit. Slepte pouze dvě vyznačené plochy.
 challenges:
-  - Po otevření ukaž plochu, která se objevila.
+  - Schovej plochu a znovu ji najdi.
   - Kolik různých ploch najdeš opakováním?
-  - Zkus začít z jiné plochy. Předem odhadni, kam se dostaneš po dvou otevřeních.
+  - Tipni plochy po dvou otevřeních. Z téže plochy změň první sevření.
 how: 🛠️ Slož pásek
 why: 💡 Odhal skryté vrstvy
 test: 🧪 Zkus sevření

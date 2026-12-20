@@ -9,7 +9,7 @@ tools:
   - item: ✏️ Tužka
 steps:
   - 🧑 Vystřihni 5 karet po 5 × 5 cm. Na líc nakresli vodorovnou desku, na rub nakloněnou.
-  - Na stole slož řadu 1. Ze zbytku vystřihni proužek. Nakresli na něj obě polohy. Polož prst na vodorovnou. Začni od nuly. Zapiš tip.
+  - "Na stole slož řadu 1. Na proužek nakresli obě polohy. Prst dej na vodorovnou. Ze stavu 0 odhadni skóre."
   - Čti zleva. Přičti bod, jen když je pod prstem vodorovná deska a na kartě je šikmá deska. Pak přesuň prst na polohu z karty. Zapiš stav bodů.
   - ✅ Porovnej body s tipem. Zkus další řady. Vždy začni od nuly s prstem na vodorovné desce.
 rows: [Řada, Můj tip, Body]
@@ -17,9 +17,9 @@ variants: ["1", "2", "3"]
 reason: Prst drží minulou polohu, takže stejný náklon znovu neboduje. Dlouhé stisknutí tlačítka se dá stejně spočítat jako jeden stisk.
 help: Podle potřeby pomozte s nůžkami. Použijte rovný stůl.
 challenges:
-  - Najdi dvě nakloněné desky vedle sebe.
-  - Která řada má nejvíc začátků náklonu?
-  - Zkus dát bod za každou šikmou kartu. Co se změní?
+  - "Tleskni za každý bod."
+  - "Která řada má nejvíc začátků náklonu?"
+  - "Tipni skóre šikmých karet spolu a oddělených rovnou. Začni na 0."
 how: 🛠️ Připrav karty
 test: 🧪 Zkus počítat
 why: 💡 Pochop, kdy bod přibude

@@ -16,6 +16,7 @@ The studio measured six 4 cm edges. The starting edge contacts the track and one
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Nut in a balloon* and revise the trial instructions.
 - **v1.0** — Introduce *Nut in a balloon* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Acoustic emission from successive impacts on elastic membranes, EPL, author copy at École normale supérieure de Lyon, p. 64001-p1. <https://perso.ens-lyon.fr/nicolas.plihon/Publis/Taberlet_EPL_126.pdf#page=2>. "impacts the rubber and triggers vibrations". Fetched 2026-12-20.

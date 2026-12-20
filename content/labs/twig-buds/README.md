@@ -28,6 +28,7 @@ The [Blender model](scripts/twig_buds.py) uses [illustrative dimensions](dimensi
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Buds on a twig* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Buds on a twig* and update the supporting notes.
 - **v1.1** — Rewrite the scar wording and add checked-science sources.
 - **v1.0** — Introduce *Buds on a twig* with Czech and English instructions, printable illustrations and a 3D assembly model.

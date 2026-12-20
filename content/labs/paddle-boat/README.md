@@ -49,6 +49,8 @@ The checks establish static fit. Trim from the overhanging stern, the grip of th
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Paddle boat* and revise the trial instructions.
+
 - **v1.0** — Explain the paddle’s reaction force using Newton’s third law.
 
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.

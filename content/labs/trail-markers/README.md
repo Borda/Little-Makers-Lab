@@ -16,6 +16,7 @@ The model checks the three along-path gaps, the fixed offsets on the board, the 
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *Markers past a bend* and revise the trial instructions.
 - **v1.2** — Add checked-science sources, a construction guide and clearer eye-height and gap steps.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Markers around a bend* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -22,6 +22,7 @@ A drainage divide separates land that drains to different outlets. The foil repr
 
 ## 📝 Changelog
 
+- **v2.0** — Add family play and discovery tasks to *A ridge divides runoff* and revise the trial instructions.
 - **v1.1** — Rename the ridge to drainage divide and add checked-science sources.
 - **v1.0** — Introduce *A ridge divides runoff* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

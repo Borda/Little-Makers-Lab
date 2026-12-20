@@ -18,6 +18,8 @@ The studio stages a 2.45 cm coin centred on the floor of a bowl 12 cm across ins
 
 ## 📝 Changelog
 
+- **v3.0** — Add family play and discovery tasks to *Refraction in a bowl* and revise the trial instructions.
+
 - Source the coin choking precaution.
 
 - **v2.0** — Replace inaccessible sources for *Refraction in a bowl* and update the supporting notes.
