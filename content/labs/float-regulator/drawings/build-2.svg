@@ -1,20 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke="#1b4052" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
-  <path d="M17 183L53 154H345L384 184V196L353 211H48L17 196Z" fill="#358476" stroke="#1b4052" stroke-width="3" />
-  <path d="M18 183L53 154H345L384 184L352 201H48Z" fill="#c6e7ea" stroke="#1b4052" stroke-width="3" />
-  <rect x="169" y="109" width="48" height="81" rx="2" fill="#dea568" stroke="#1b4052" stroke-width="3"/>
-  <path d="M169 109L188 91H236L217 109Z" fill="#f4c597" stroke="#1b4052" stroke-width="3" />
-  <path d="M217 109L236 91V172L217 190Z" fill="#b97c48" stroke="#1b4052" stroke-width="3" />
-  <path d="M42 146H162L155 190H49Z" fill="#e5f7fb" stroke="#1b4052" stroke-width="3" />
-  <path d="M245 146H363L356 190H252Z" fill="#e5f7fb" stroke="#1b4052" stroke-width="3" />
-  <path d="M177 118L221 77L234 73L229 85L185 126Z" fill="#ffd263" stroke="#1b4052" stroke-width="3" />
-  <ellipse cx="181" cy="122" rx="6" ry="6" fill="#d95031" stroke="#1b4052" stroke-width="3"/>
-  <path d="M176 99L185 90L203 102L194 111Z" fill="#ffd263" stroke="#1b4052" stroke-width="3" />
-  <path d="M150 63L181 88" fill="none" stroke="#1265ae" stroke-width="5" />
-  <g transform="translate(181 88) rotate(38.88)">
-  <path d="M0 0L-14 -7V7Z" fill="#1265ae" stroke="#1265ae" stroke-width="3" />
-  </g>
-  <path d="M258 131L219 106" fill="none" stroke="#1265ae" stroke-width="5" />
-  <g transform="translate(219 106) rotate(-147.34)">
-  <path d="M0 0L-14 -7V7Z" fill="#1265ae" stroke="#1265ae" stroke-width="3" />
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="20" y="40" width="360" height="135" fill="#e7b36f"/>
+<path d="M20 70h360M20 145h360M200 40v135" fill="none" stroke-dasharray="6 6"/>
+<path d="M70 107h130m-130 -10v20m130 -20v20" fill="none" />
+<circle cx="80" cy="107" r="6" fill="#f4866f"/>
+<text x="139" y="138" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">8 cm</text>
+<text x="200" y="206" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">12 + 12 cm</text>
 </svg>

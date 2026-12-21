@@ -9,14 +9,14 @@ tools:
   - item: 📏 Pravítko, tužka, nůžky
   - item: 📝 Telefon s kamerou
 steps:
-  - 🧑 Sestav páku. Nulu dej pod bambuli.
-  - 🧑 Dospělý vloží bambuli a zavře zip. Přes fólii stlačí levý konec k dorazu. Toč z boku.
-  - "Změř od nuly k prvnímu dopadu. Dotyk fólie za letu vynech. Bez odlepení piš „bez letu“. Vyber snímek vzletu."
-  - ✅ Stejná bambule, tři stisky na A i B. Na videu srovnej čas od začátku stisku k dorazu. Odlišné stisky zopakujte.
-rows: [Opora, Tip (cm), Dolet (cm)]
-variants: [A, B, Znovu A]
+  - 🧑 Sestav páku. Nulu dej pod bambuli. Tipni dolet na A a B.
+  - 🧑 Dospělý vždy vloží bambuli a zavře zip. Přes fólii stlačí levý konec k dorazu. Toč z boku.
+  - "Změř od nuly k prvnímu dopadu. Dotyk fólie za letu vynech. Bez odlepení piš „bez letu“."
+  - ✅ Stejná bambule, tři stisky na A i B. Z videa porovnej časy stisku k dorazu. Odlišné stisky zopakujte.
+rows: [Pokus, A (cm), B (cm)]
+variants: ["1", "2", "3"]
 reason: Při stejném otočení urazí bod dál od opory delší dráhu. Za stejný čas se tedy pohne rychleji, jako špička ručičky na hodinách.
-help: Pouze měkká bambule. Dospělý zavře zip a spouští pokus přes neporušenou fólii. Sáček leží na tácu. Při posunu nebo poškození pokus ukončete.
+help: Jen měkká bambule. Sáček na tácu otevře jen dospělý, až se páka zastaví. Fólie musí být celá. Při posunu či poškození skončete.
 challenges:
   - "Ukaž snímek vzletu."
   - "Porovnej krajní dolety u A."
@@ -34,4 +34,7 @@ construction:
   - - Nastav start
     - Z kartonu udělej dvě podložky. První nalep pod konec u nuly. Dřívko je v klidu vodorovně. Druhý doraz nalep pod levý konec tak, aby tam byla mezera 6 mm. Na konec u nuly nalep mělké očko pro bambuli.
   - - Zakryj celý pokus
-    - Na dva konce podložky přilep kartonové oblouky vysoké 8 cm. Vlož sestavu do sáčku na tácu. Dospělý položí bambuli do očka a zavře zip. Při přestavení opory přesuň svazek i očko pásky na B. Polohu dřívka v klidu nech stejnou.
+    - Na dva konce podložky přilep kartonové oblouky vysoké 8 cm. Vlož sestavu do sáčku na tácu. 🧑 Jen dospělý otevře sáček, až se páka zastaví. Po třech pokusech na A přelepí svazek i s očkem pásky na B. Dřívko nechá ve stejné výchozí poloze. Před každým stiskem vrátí bambuli do očka a zavře zip.
+craft_title: Kam dopadne bambule?
+craft_link: Terč
+craft_hint: Vyber jedno pásmo pro tři pokusy na A i tři na B. Jen dospělý otevře sáček, až se páka zastaví. Před každým stiskem zavře zip. Dolet z videa najdi na stupnici vlevo. Zapiš cm a za zásah +, jinak −. Čáru počítej do vyššího pásma. Kde máš víc plusů?

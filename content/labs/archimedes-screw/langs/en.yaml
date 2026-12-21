@@ -2,7 +2,7 @@ title: Archimedes’ screw
 question: 🔮 Predict – How much water will you lift each way of turning?
 materials:
   - item: 🍼 1 empty 1.5 l bottle
-    detail: straight, with cap
+    detail: straight, capped, about 9 cm across
   - item: 🌀 1.3 m of clear tubing
     detail: 8 mm thick
   - item: 🟨 Tape and 💧 water
@@ -11,11 +11,11 @@ tools:
   - item: 🥣 Bowl
     detail: 20 cm wide, 6 cm deep
   - item: 🗃️ Box and 🥛 clear cup
-    detail: 16 × 12 cm, cup 9 cm
+    detail: 16 × 12 × 6 cm, cup 9 cm
   - item: 🍽️ Tray, 📏 ruler, 🖊️ marker, ✂️ scissors
 steps:
   - 🧑 With an adult, put the 🥣 bowl with 3 cm of 💧 water and the 🗃️ box on the 🍽️ tray.
-  - Stand the bottle in the bowl. Hold the neck slanting, tube end over the box.
+  - Stand the bottle in the bowl. Match the 35° template. Keep the outlet over the box.
   - 🔄 Turn the bottle 20× as if closing the cap. Pour into the 🥛 cup and 📏 measure it.
   - Tip it back. Try 20× as if opening, then closing again.
 rows: [Turning, My guess (cm), Water (cm)]
@@ -38,7 +38,7 @@ construction:
     ]
   - [
       "Start at the bottom",
-      "🧑 An adult cuts 1.3 m of tubing. Lay the tube on the lowest dot so that its end sticks out 3 cm past it. 🟨 Tape it at the dot with a short strip. Is the opening clear?",
+      "Mark 1.3 m on the tube. Try the four turns in step 3. Is there about 3 cm left at each end? If not, try another bottle. 🧑 An adult cuts at the mark. Leave about 3 cm free at the lowest dot. 🟨 Tape it at the dot with a short strip. Is the opening clear?",
     ]
   - [
       "Wind the tube",
@@ -46,5 +46,24 @@ construction:
     ]
   - [
       "Tape the windings",
-      "🟨 Tape over the windings along the bottle with the 4 long strips. Tape the top end at the last dot with a short strip, leaving 3 cm sticking out. Are the gaps between windings the same everywhere?",
+      "🟨 Tape over the windings along the bottle with the 4 long strips. Tape the top end at the last dot with a short strip, leaving about 3 cm sticking out. Are the gaps between windings the same everywhere?",
     ]
+  - [
+      "Set out two containers",
+      "🧑 With an adult fill the bowl on the tray to a depth of 3 cm. Set an empty box no more than 6 cm tall right beside it. Point the long side away from the bowl.",
+    ]
+  - [
+      "Find the tilt",
+      "Rest the bottle base on the bowl floor. 🧑 An adult holds the triangle alongside with its base level. Match the bottle side to the slope. The outlet hangs over the box. In one turn the inlet must dip below the water and come back out.",
+    ]
+  - [
+      "Follow a water pocket",
+      "Look from the cap. Turn slowly 20 times as if closing it. No water in the first turn? Check the dip and look for kinks. Drips missing? Move the box under the drops. Return the water and restart the count.",
+    ]
+  - [
+      "Measure the catch",
+      "Pour from the box into the cup. Measure from its inside base to the surface. Record zero too. Drain the tube into the bowl. Return the cup water too. Check for 3 cm of water. Try opening and then closing again at the same tilt.",
+    ]
+craft_title: Winding spacing and tilt
+craft_link: Template
+craft_hint: Line up the first mark with the bottle base. Transfer five marks. Hold the triangle base level and its slope parallel to the bottle. Check water depth and box height on the card.

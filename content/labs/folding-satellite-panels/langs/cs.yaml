@@ -3,14 +3,15 @@ question: 🔮 Odhadni – Jak daleko otevřeš panely, když anténu přesuneš
 materials:
   - item: 📦 Krabička a kartonová podložka
     detail: 6 × 6 × 4 cm, 30 × 20 cm
-  - item: 📄 1 list papíru a 🟨 páska
+  - item: 📄 Papír, 🟨 páska, zbytky kartonu
+    detail: 2× 3 × 1 cm a 10 × 1,5 cm
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko a ✏️ tužka
 steps:
   - Přilep krabičku doprostřed podložky. Ze dvou pásků 9 × 3 cm slož harmoniky. Přilep je k horním protějším hranám.
-  - Podle obrázků připrav anténu a držáky. Zasuň nožku do A. Tipni, ve kterém držáku pravý panel otevřeš celý.
-  - Vyklop panel do výšky víka a rozkládej rovně ven. Při dotyku zastav. Zapiš dotyk nebo plné otevření.
+  - Připrav anténu a držáky. Zasuň nožku do A. Tipni, kde pravý panel otevřeš celý.
+  - Rozkládej panel rovně ve výšce víka. Při dotyku zastav. Zapiš výsledek.
   - ✅ Slož oba panely. Přesuň anténu do B a zkus totéž. Pak zopakuj pokus v A.
 rows: [Držák, Tip, Dotyk / rozložení]
 variants: [A, B, A znovu]
@@ -36,9 +37,12 @@ construction:
     ]
   - [
       Připrav držáky,
-      "Vystřihni anténu 10 × 1,5 cm a ohni 2 cm na nožku. Na pravé straně označ A ve směru panelu, 6 cm od krabičky. Označ B o 4 cm dál od sebe. Přes nožku přilož proužek kartonu 3 × 1 cm napříč směrem panelu. Přilep jen konce. Vytáhni nožku a stejně udělej druhý držák.",
+      "Z kartonu vystřihni anténu 10 × 1,5 cm a ohni 2 cm na nožku. Na pravé straně označ A ve směru panelu, 6 cm od krabičky. Označ B o 4 cm dál od sebe. Přes nožku přilož proužek kartonu 3 × 1 cm napříč směrem panelu. Přilep jen konce. Vytáhni nožku a stejně udělej druhý držák. Použij šablonu. 💡 Drží nožka příliš pevně? Uvolni pásku uprostřed držáku. Zkus nožku vysunout zprava a zase zasunout.",
     ]
   - [
       Vyzkoušej chod,
       "Zasuň nožku antény z pravé strany pod držák až k ohybu. Zvedni složenou harmoniku do výšky víka. Táhni za volný konec ven. Při dotyku zastav. Po zkoušce harmoniku slož a sklop.",
     ]
+craft_link: Šablona
+craft_title: Panely, anténa a poloha držáků
+craft_hint: "Polož křížek do středu podložky. Přenes rohy krabičky i držáků. Modré hrany patří k sobě na víku. Ohýbej od modré hrany dolů a pak nahoru. Držáky obkresli na karton. Přilep jen žluté konce. Ohyb nožky patří k červené čáře."

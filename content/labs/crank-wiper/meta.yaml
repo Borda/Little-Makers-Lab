@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: crank-wiper
 views:
   preview: { position: [-4, -26, 34], target: [0, 3.3, 0], scale: 26, size: [1440, 940] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 comparison: drawings/sweep.svg
 caption: 10 cm
+craft: drawings/craft.svg

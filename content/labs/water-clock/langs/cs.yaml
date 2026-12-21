@@ -11,8 +11,8 @@ tools:
 steps:
   - 🧑 Dospělý udělá otvor 1 cm nade dnem. Přelep ho. Na podstavci otoč otvor k míse.
   - Nalep svislou pásku vedle otvoru. Nalij vodu do výšky 11 cm a označ hladinu.
-  - Vyber signál pro uplynulou minutu. ⏳ Odkryj otvor a spusť stopky. Z boku označ hladinu po 1, 2 a 3 min.
-  - 📏 Změř mezery v mm a porovnej s tipem.
+  - 🧑 Dospělý odkryje otvor na tvůj signál. ⏳ Zároveň spusť stopky. Z výšky hladiny udělej čárky po 1, 2 a 3 min.
+  - 📏 Změř svislou mezeru mezi každými dvěma sousedními čárkami v mm. Porovnej s tipem.
 rows: [Minuta, Tip (mm), Pokles (mm)]
 variants: [0–1, 1–2, 2–3]
 reason: Vyšší sloupec vody tlačí u otvoru víc, takže voda zprvu vytéká rychleji.
@@ -37,7 +37,7 @@ construction:
     ]
   - [
       "Namiř výtok",
-      "Na rovný stůl dej pevný podstavec vysoký 10 cm a hned vedle něj dvoulitrovou mísu. Dózu postav na podstavec. Otoč přelepený otvor k míse nad její okraj.",
+      "Na rovný stůl dej pevný podstavec vysoký 10 cm a hned vedle něj dvoulitrovou mísu. Dózu postav na podstavec. Otoč přelepený otvor k míse nad její okraj. Směřuje dovnitř mísy?",
     ]
   - [
       "Vyznač začátek",

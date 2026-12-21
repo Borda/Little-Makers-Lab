@@ -27,6 +27,7 @@ The trip counts follow from the rules. A family trial still needs to check glue 
 
 ## 📝 Changelog
 
+- **v2.1** — Let the child order the passengers and mark the stops before boarding.
 - **v2.0** — Add family play and discovery tasks to *How many bus trips?* and revise the trial heading.
 - **v1.1** — Add checked-science sources for the small-parts choking warning.
 - **v1.0** — Introduce *How many bus trips?* with Czech and English instructions, printable illustrations and a 3D assembly model.

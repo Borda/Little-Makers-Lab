@@ -12,6 +12,7 @@ The centreline radius of 30 cm and track of 10 cm give ideal paths of 25 cm and 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Wheels and bend guide* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Wheels in a bend* and revise the trial heading.
 - **v1.0** — Introduce *Wheels in a bend* with an axle reference mark and a repeat run with the wheel released.
 

@@ -10,6 +10,8 @@ Use an indoor table. An adult cuts the cardboard, yarn and tape. Keep the short 
 2. Read the row instructions and predict each maximum before weaving. Keep the same face up, the same blue spacing and three equal orange wefts. Work each row from the left and leave the rows separate.
 3. Compare the top and bottom rows. They start the same way and differ only at the fourth strand. The middle row shows the ordinary reversal between adjacent rows. Count consecutive crossings where orange is on top, excluding the loose ends. Repair the bottom row by passing under the fourth strand and recount.
 
+If the strands slip, remove them and have an adult snip 5 mm into both long edges at each mark. Pinch the tips in opposite slits without wrapping around the back and tape as before. The model checks the taped front runs. Slit grip and clearance for the optional thin card shuttle need a physical trial.
+
 The family trial is pending. Check whether a child can lift the taped warp, tell which yarn is on top and count a stretch without counting the gaps. Record any help needed. No strength or durability claim follows from the count.
 
 ## 📐 Model
@@ -33,6 +35,8 @@ Allow an estimated CZK 0–20 in consumed materials with a reused box, leftover 
 - Skipping one dip joins two visible stretches and so forms a pattern in woven cloth: unable to verify, the opened page names no such rule. The card's count of the longest run is our own measure.
 
 ## 📝 Changelog
+
+- **v3.0** — Add the printable *Loom, shuttle and patterns* sheet and revise the illustrated instructions.
 
 - **v2.0** — Add family play and discovery tasks to *Cardboard loom* and revise the trial instructions.
 

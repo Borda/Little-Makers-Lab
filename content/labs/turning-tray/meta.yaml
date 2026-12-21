@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: turning-tray
 views:
   preview: { position: [15, -29, 32], target: [0, 0, 0.6], scale: 45, size: [1440, 760] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 18 mm
 comparison: drawings/bearing.svg
+craft: drawings/craft.svg

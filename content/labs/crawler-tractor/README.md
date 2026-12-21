@@ -12,6 +12,7 @@ With Ø 4 cm wheels 8 cm apart, each 29.7 cm strip leaves a little over 1 cm for
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Wheel spacing and track joint* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Crawler tractor* and revise the trial heading.
 - **v1.0** — Introduce *Crawler tractor* as a Czech and English activity card with illustrations, a checked 3D model.
 

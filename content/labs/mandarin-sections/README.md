@@ -24,6 +24,7 @@ The [model](scripts/mandarin_sections.py) uses the [illustrative dimensions](dim
 
 ## 📝 Changelog
 
+- **v2.1** — Clarify how to compare juice sacs on dry spots and record drops.
 - **v2.0** — Add family play and discovery tasks to *Inside a mandarin* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the juice sac steps, prediction and reason.
 - **v1.0** — Introduce *Inside a mandarin* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -51,6 +51,7 @@ The checks establish static fit. The amount of water lifted, the spread between 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Winding spacing and tilt* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Archimedes’ screw* and revise the trial heading.
 - **v1.0** — Introduce *Archimedes’ screw* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

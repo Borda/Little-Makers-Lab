@@ -18,6 +18,7 @@ Use a stiff reused box, cardboard, tape and light toy blocks, with a tray undern
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Chute and stop* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Single-block dispenser* and revise the trial heading.
 - **v1.2** — Replace the chute build with a scored strip, raise difficulty to advanced and add sources.
 - **v1.1** — Reuse shared 3D helpers for world-space bounding-box measurements.

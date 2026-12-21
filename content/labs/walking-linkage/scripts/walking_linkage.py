@@ -99,7 +99,11 @@ def assemble() -> None:
         phase = radians(angle)
         radial = Vector((cos(phase), sin(phase)))
         plan_stroke("Base tick", a + radial * (disc + 0.08), a + radial * (disc + 0.42), 0.022, black, 0.055)
-    plan_stroke("Crank index", (a.x + disc - 0.64, a.y), (a.x + disc - 0.08, a.y), washer + card + 0.01, grid, 0.095)
+    # The leg hides the rim in line with AB. Use opposite marks perpendicular to AB.
+    for sign in (-1, 1):
+        start = (a.x, a.y + sign * (disc - 0.64))
+        end = (a.x, a.y + sign * (disc - 0.08))
+        plan_stroke("Crank index", start, end, washer + card + 0.01, grid, 0.095)
 
     axis = c - d
     strip = box("Short strip", (*((c + d) / 2), washer + card / 2), (short + 2, 2 * half_width, card), orange, 0.025)

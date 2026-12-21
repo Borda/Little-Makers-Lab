@@ -2,7 +2,11 @@
 
 Play at a clear indoor table in normal room lighting with a willing partner. Keep the sender, observer, distance, sheet and unit of time the same. Let the observer use the code key and repeat guesses. The observer sees the sheet and signal. The sender shuffles, draws one card, records its letter in secret, sends the code and puts the card back. Shuffle again after each draw. After three draws, compare the guesses with the recorded order. A dot lasts 1 s, a dash lasts 3 s, the gap within A lasts 1 s, and the gap between letters lasts 3 s. Use a yellow card held in view for the same durations when using the light-free version.
 
-The international code assigns E one dot, T one dash, and A a dot followed by a dash. The one-second unit adapts the timing ratios of the standard for a tabletop game. The older challenge reverses A to produce N. [ITU-R M.1677-1](https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en).
+The international code assigns E one dot, T one dash, and A a dot followed by a dash. The one-second unit adapts the timing ratios of the standard for a tabletop game. [ITU-R M.1677-1](https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en).
+
+## ✉️ Send and receive a message
+
+The optional second page uses the same three letters and timing to send TEA or EAT as an agreed request. The sender writes the choice in secret. The receiver writes their own record of the signs and letter breaks. The players compare the two records position by position, then send the other request under the same conditions. The solo route reads a printed sequence and checks its meaning against the key. It checks decoding on paper.
 
 ## 🧑 Safety and supplies
 
@@ -16,11 +20,13 @@ The model checks the lens fit in one example flashlight, the contact of its barr
 
 - In international Morse code a dash is three dots long, the gap inside a letter is one dot and the gap between letters is three dots.[^1][^2][^3]
 - A is a dot and a dash, T is a dash and E is a dot.[^4][^5]
+- A one-second gap between E and T would give them the timing of A in this tabletop adaptation.[^2][^3][^4][^5]
 - Flashing lights can trigger seizures in some people, so the card keeps the room lit and offers a yellow card instead.[^6] The source lists flashing lights among possible triggers and does not say how common this is.
 - Ships have used flashes of light to send Morse code, the same short and long signals used in the lab.[^7]
 
 ## 📝 Changelog
 
+- **v3.0** — Add a timed message exchange with a card alternative.
 - **v2.0** — Add family play and discovery tasks to *Light alphabet* and revise the trial instructions.
 - **v1.2** — Cite a naval example of Morse signals sent by light.
 - Source Morse signals sent by light.

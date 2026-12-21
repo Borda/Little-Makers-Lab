@@ -33,6 +33,7 @@ Reusing two scraps of paper and borrowing a pencil, millimetre ruler and childre
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Room and furniture at 1 : 50* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *A bedroom plan* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Replace the scissor source and add checked scale and scissor sources.

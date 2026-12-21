@@ -20,7 +20,7 @@ help: Pomozte s kružítkem na stole. Po kreslení ho zavřete.
 challenges:
   - Ukaž, kde Země Mars předjíždí.
   - Změř posun z 2 do 4. Míří stejně jako z 1 do 2?
-  - Tipni couvání. Vrať žetony na start a posouvej po stejné dráze jen Mars. Počítej obraty.
+  - Tipni počet obratů. Nech Zemi na 8. Zkus Mars na 10, 11 a 12. Spočítej obraty.
 how: 🛠️ Nakresli dráhy planet
 why: 💡 Pochop zdánlivý obrat
 test: 🧪 Sleduj Mars mezi hvězdami
@@ -41,5 +41,8 @@ construction:
     ]
   - [
       "Spoj planety",
-      "Půl cm pod horním okrajem narýsuj čáru hvězd. Podle tabulky polož modrý žeton na Zemi a červený na Mars. Veď přímku od Země přes Mars až k hvězdám.",
+      "Půl cm pod horním okrajem narýsuj čáru hvězd. Podle tabulky polož modrý žeton na Zemi a červený na Mars. Veď přímku od Země přes Mars až k hvězdám. 💡 Čára míjí hvězdy? Zkontroluj dvojici na šabloně. V hlavním pokusu posuň při každém kroku Zemi o dvě hodiny a Mars o jednu po směru ručiček.",
     ]
+craft_link: Šablona
+craft_title: Dráhy planet a čára hvězd
+craft_hint: "Polož modrý žeton na vnitřní dráhu a červený na vnější. Čti vždy jeden řádek. Přilož pravítko ke středům žetonů. Přidrž ho, odsuň žetony a označ průsečík s čárou hvězd. Napiš k němu číslo řádku."

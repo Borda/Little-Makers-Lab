@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <g stroke-width="2.7" stroke-linejoin="round">
+    <rect x="10" y="6" width="380" height="209" fill="#f9f4e3" stroke="#153449"/>
+    <circle cx="89" cy="68" r="44" fill="#97cce5" stroke="#153449"/>
+    <path d="M135 68H142" fill="none" stroke="#254962" transform="rotate(0 89 68)"/>
+    <path d="M135 68H142" fill="none" stroke="#254962" transform="rotate(45 89 68)"/>
+    <path d="M135 68H142" fill="none" stroke="#254962" transform="rotate(90 89 68)"/>
+    <path d="M135 68H142" fill="none" stroke="#254962" transform="rotate(135 89 68)"/>
+    <path d="M135 68H142" fill="none" stroke="#254962" transform="rotate(180 89 68)"/>
+    <path d="M135 68H142" fill="none" stroke="#254962" transform="rotate(225 89 68)"/>
+    <path d="M135 68H142" fill="none" stroke="#254962" transform="rotate(270 89 68)"/>
+    <path d="M135 68H142" fill="none" stroke="#254962" transform="rotate(315 89 68)"/>
+    <path d="M89 25V33M89 103V111" fill="none" stroke="#153449" stroke-width="4"/>
+    <circle cx="89" cy="68" r="6" fill="#f4cf90" stroke="#153449"/>
+    <path d="M269 68L232 166" fill="none" stroke="#ec985d" stroke-width="24"/>
+    <circle cx="269" cy="68" r="6" fill="#153449" stroke="#153449"/>
+    <g transform="translate(119 68) rotate(41)">
+    <path d="M-15 -15H165V15L90 75H60L-15 15Z" fill="#a9dfd0" stroke="#153449" />
+    <circle cx="75" cy="60" r="5" fill="#ffffff" stroke="#153449"/>
+    </g>
+    <circle cx="119" cy="68" r="6" fill="#f4cf90" stroke="#153449"/>
+    <circle cx="232" cy="166" r="6" fill="#f4cf90" stroke="#153449"/>
+    <text x="119" y="39" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">B</text>
+    <text x="269" y="50" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">D</text>
+    <text x="258" y="196" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">C</text>
+    <path d="M45 77Q35 125 77 132l-12 -12m12 12l-15 5" fill="none" stroke="#236baa" stroke-width="5"/>
+    <g transform="translate(320 162) rotate(180)">
+    <path d="M0 0H68m-12 -9l12 9 -12 9" fill="none" stroke="#236baa" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

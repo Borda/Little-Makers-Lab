@@ -17,6 +17,7 @@ The [model](scripts/arm_reach_map.py) checks two effective 7 cm spans. With the 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Arm links and map markers* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Arm reach map* and revise the trial instructions.
 - **v1.0** — Introduce *Arm reach map* as a Czech and English activity card with illustrations, a checked 3D model.
 

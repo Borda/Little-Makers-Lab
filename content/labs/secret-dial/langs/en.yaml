@@ -9,16 +9,16 @@ tools:
   - item: ✂️ Round-ended scissors
   - item: ✏️ Pencil
 steps:
-  - Trace both bowls. Trace the small one in the large circle's centre too. 🧑 ✂️ Cut out both discs.
-  - Stack them. Label both rims A–Z clockwise as shown. Space them evenly and line up matching letters.
-  - 🔄 Move the inner disc until its D meets the outer A. Keep it there.
+  - Trace both bowls. Trace the small one in the large circle's centre too. Or print the template. 🧑 ✂️ Cut out both discs.
+  - Fit the small disc inside the outline. On hand-made discs, write A–Z evenly around both rims clockwise. Line up matching letters.
+  - 🔄 Turn the inner disc anticlockwise. Stop when its D meets the outer A.
   - ✅ Pick W, X or Z first. Guess all three. Find them outside and write their partners inside.
 rows: [Original, My guess, New letter]
 variants: [W, X, Z]
 reason: After 26 letters the circle closes, so A follows Z. The turned inner disc shifts every letter the same way, so you code everything the same way.
 help: Supervise cutting and help space the 26 letters around the circle.
 challenges:
-  - Point to the alphabet's wrap.
+  - Point to where you find A again after Z.
   - Encode your name without accents.
   - Reset. Guess and test Y at 1 and 2 steps.
 how: 🛠️ Stack the discs
@@ -26,6 +26,19 @@ why: 💡 Understand the wraparound
 test: 🧪 Test three letters
 improve: 🚀 Improve the code
 gap: Shift
+craft_title: Discs to cut out
+craft_hint: Print on card. With an adult, cut out discs 1 and 2 along the thick outlines. Fit the small one inside the thin circle on the big one. Line up both As.
+craft_link: Template
+extension_title: A message for a friend
+extension_question: 🔮 Predict – How will a short note change if you shift every letter three places?
+extension_supplies: About 10 min extra · cipher wheel, pencil and two scraps of paper
+extension_skill: To encode, read from outside in. To read the note, go the other way.
+extension_step1: Line up the inner D with the outer A. Playing with a friend? Show them the setting. Write a short note without accents on one scrap, perhaps an invitation to share a snack.
+extension_step2: Find the letters of your note on the outer disc. Copy their inner partners onto the second scrap. Keep the spaces. Give your friend the coded note and the wheel.
+extension_step3: Your friend holds the discs at the same setting. They find the letters inside and write their outer partners. Playing on your own? Cover the original and read the coded note the same way.
+extension_test: Uncover the original. Do the letters and spaces match? Then line up both As and start again with a different note.
+extension_reason: At the same setting the pairs stay together. When you read them in reverse, you get back to the same letters you started with.
+extension_prompt: Write down your guess and compare it with the coded note.
 construction:
   - [
       "Trace the bowls",
@@ -41,5 +54,5 @@ construction:
     ]
   - [
       "Set the shift",
-      "Hold the big disc still. Turn the small one three places anticlockwise until its D meets the outer A. Check that it still fits the outline. Hold it with a finger.",
+      "Hold the big disc still. Turn the small one three places anticlockwise until its D meets the outer A. Leave the discs loose. Hold the centre of the small disc with a finger. 💡 Did it slip? Match its edge to the outline all the way round. Check D against A again.",
     ]

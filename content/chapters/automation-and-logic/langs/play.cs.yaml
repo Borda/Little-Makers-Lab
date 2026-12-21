@@ -2,13 +2,13 @@ ticket-rule:
   family: Vymysli jméno pro představení a dělej u dveří kontrolu vstupenek.
   discovery: Při výměně pravidla z „nebo“ na „a zároveň“ nech karty stejné. Které konkrétní vstupenky přestanou procházet?
 program-drum:
-  family: Pojmenuj robota a předveď jeho pozdrav rukama, než roztočíš váleček.
+  family: Vyber jeden výstupek. Ukaž, která ruka se má zvednout, až k němu váleček dojede. Otoč a zkontroluj pozdrav.
   discovery: Srovnej dva zápisy, v nichž se přesunul jediný výstupek. Co se změnilo v pořadí pohybů?
 binary-search:
   family: Nech někoho doma vybrat číslo z řady a pátrej po něm jako detektiv.
   discovery: Se stejným pravidlem zkus dvě sousední čísla. Mají stejný počet otočení? Ukaž první odkrytou kartu, kde se cesty rozejdou.
 marble-diverter:
-  family: Pojmenuj oba kelímky jako dvě zastávky a ohlas, kde tvoje kulička skončí.
+  family: Vyber cílový kelímek. Nastav jazýček a pusť kuličku. Zkus teď doručit zásilku do druhého kelímku.
   discovery: Polož vedle sebe záznamy 1, 2 a znovu 1. Které dva ukážou, jestli se při návratu jazýčku vrátila i cesta?
 paper-lock:
   family: Představ si, co zámek střeží. Nech druhého hráče hledat dvojici poloh, která pustí klíč.
@@ -23,10 +23,10 @@ punched-card:
   family: Ohlas řadu světlých a tmavých oken jako tajnou zprávu pro někoho doma.
   discovery: Před zakrytím jednoho otvoru a po něm zapiš všechny tři řady při stejném světle. Které jediné místo v zápisu se mění?
 diameter-sorter:
-  family: Pojmenuj koule jako posádky a dej jim tip, kudy by měly nastoupit.
+  family: Vyber kouli a ukaž nejmenší otvor, kterým podle tebe projde. Ověř tip i u sousedního menšího otvoru, pokud tam je.
   discovery: U jedné koule porovnej dva nejbližší otvory, kde máš opačné výsledky. Jak velký je rozdíl jejich průměrů?
 paper-robot:
-  family: Dej robotovi jméno a vymysli, co si u hvězdy vyzvedne.
+  family: Vyber jeden ze tří řádků šipek. Ukaž, kde podle tebe robot zastaví. Projdi s ním řádek od startu. Kam došel?
   discovery: Se stejným startem a mapou použij dvě řady, v nichž se liší jen druhá šipka. Které první políčko ukáže rozdíl?
 dance-loop:
   family: Dej tanečku jméno. Zahraj ho vsedě někomu doma a nech ho uhodnout, kde začíná nový pár.
@@ -47,7 +47,7 @@ traffic-lights:
   family: Buď hlasem papírové křižovatky a oznamuj, která světla zrovna svítí.
   discovery: Od karty 1 porovnej stejně dlouhý jeden stisk a dva kratší stisky. Jak se liší konečná karta, když šipka čeká na každé puštění?
 traffic-counter:
-  family: Dej autům jména jako v seriálu a hraj si na komentátora jejich průjezdů.
+  family: Než vyšleš auta, tipni konečné číslo. Po každém průjezdu sleduj, o kolik se počítadlo posunulo.
   discovery: Při stejném startu počítadla porovnej koncová čísla. Nakresli, kde se páka po projetí jednoho auta vrátí a kde ještě čeká.
 cube-dispenser:
   family: Představ si kostku jako objednávku. Než stiskneš, ohlas, kolik objednávek vyjede.
@@ -68,11 +68,11 @@ tilt-counter:
   family: Při čtení karet hraj rozhodčího a tleskni za každý bod.
   discovery: Porovnej dvě řady se stejným počtem šikmých karet, jednou vedle sebe a jednou oddělených rovnou kartou. Co se stane s počtem bodů?
 replaying-excavator:
-  family: Dej bagru přezdívku a ohlašuj, kde čekáš zastávku lopaty podle pásku.
+  family: Najdi na páscích první řádek, kde se dírky liší. Ukaž, co se má změnit na bagru. Ověř to při přehrávání od A0 a B0.
   discovery: V zápisech obou pásků najdi první řádek, kde se lopata ocitla jinde. Co se tam liší na pásku?
 two-lever-digger:
   family: Představ si, co by bagr na stavbě vyklápěl. Na nákresu ukaž jeho cíl.
   discovery: Srovnej záznamy pro každou páku zvlášť a obě spolu. Který pohyb lopaty vedle terče v zápisu chybí?
 rung-climber:
-  family: Pojmenuj lezce a odpočítej jeho pět otoček. Po zastavení ohlas číslo příčky.
+  family: Vyber příčku, kam by měl lezec za pět otoček dojít. Který otvor zvolíš? Porovnej cíl se skutečnou příčkou.
   discovery: Porovnej zápisy pro oba otvory při pěti otočkách. Které nastavení má víc skluzů a doputovalo dál i přesto?

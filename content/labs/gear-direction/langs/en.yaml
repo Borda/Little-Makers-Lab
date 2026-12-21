@@ -13,6 +13,7 @@ materials:
     detail: 3 matching stands about 2 × 2 × 1.5 cm
   - item: 📄 Template
     detail: printed at actual size
+  - item: 🟨 Tape for marks
 tools:
   - item: ✂️ Scissors
   - item: 📏 Ruler
@@ -35,7 +36,7 @@ steps:
       "Put the blue and orange gears side by side on the table. Set the gears at the same height with their centres 6 cm apart. Turn the gears a little so a tooth fits a gap in its neighbour. If the stands slide, press them onto the table.",
     ]
 tips:
-  - Look from the side. Are the card gears at the same height? Adjust the stands so the teeth mesh.
+  - Put a piece of tape on the table beside each stand. After turning, check that the stands are still at the marks and the straws are upright.
 run: 🧪 Compare turning directions
 runsub: "Look from above. In both setups, turn the blue gear slowly by a quarter turn. Predict which way the orange gear will turn. Choose who will watch the orange mark."
 trial_steps:
@@ -45,20 +46,23 @@ trial_steps:
     ]
   - [
       ⬇️ Add a gear between them,
-      "Move the orange gear and its stand 6 cm further away. Put the green gear in the gap. Keep the three axles in a straight line, each 6 cm from its neighbour. Turn blue clockwise again. Watch orange and repeat.",
+      "Move the orange gear and its stand 6 cm further away. Put the green gear in the gap. Keep the axles in a straight line, each 6 cm from its neighbour. Mark the new stand positions. Turn blue clockwise. Watch orange and repeat.",
     ]
 log: Which way did the orange gear turn?
 measure: Write clockwise or anticlockwise in each box. Which result surprised you?
 columns: [Number of gears, My prediction, Trial 1, Trial 2]
-stop: Stop if the gears jam. Check for tilted axles and line up a tooth with a gap.
+stop: Lift your finger if a gear skips, jams or a stand shifts. Line up the stands and check the axles. Repeat from the starting mark.
 science: 💡 Understand the directions
 explain: "A tooth pushes the side of the tooth next to it. The neighbouring gear turns the opposite way. With a middle gear, the direction reverses twice. Where does your table show this?"
 fix: When the gears turn separately
 checks:
-  - [The teeth cannot reach, "Bring the stands closer. Measure between the centres. Try turning slowly again."]
+  - [
+      The teeth cannot reach,
+      "Measure 6 cm between the centres. Level the gears. Turn a tooth into a gap and try again.",
+    ]
   - [
       One gear leans,
-      "Lift off the gear. Straighten the straw in its clay and flatten the stand. Set the gear back on the support.",
+      "Lift off the gear. Straighten the straw in its clay. Press the stand onto the table at its mark. Put the gear back on its support.",
     ]
 tasks: 🚀 Improve the experiment
 improve: "Turn the blue gear anticlockwise. Predict and check which way orange turns."

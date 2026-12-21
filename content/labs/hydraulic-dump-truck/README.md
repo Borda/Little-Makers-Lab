@@ -19,6 +19,7 @@ The model uses a 4 cm horizontal offset from the hinge. The ridge is the contact
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Bed, ridge and angle scale* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Hydraulic dump truck* and revise the trial heading.
 - **v1.0** — Introduce *Hydraulic dump truck* as a Czech and English activity card with illustrations, a checked 3D model.
 

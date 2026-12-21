@@ -16,6 +16,7 @@ The model records 2.96 cm hinge clearance, first contact at a 48.5° fold angle 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Panels, aerial and socket positions* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Folding satellite panels* and revise the trial instructions.
 - **v1.0** — Introduce *Folding satellite panels* as a Czech and English activity card with illustrations, a checked 3D model.
 

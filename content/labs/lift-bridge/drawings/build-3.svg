@@ -1,25 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Left: the whole bridge from the side at 3.2 px per cm, closed on the far roll. -->
-  <path d="M20 198.7H164V201H20Z" fill="#C79B66" stroke="#183650" stroke-width="1.5"/>
-  <path d="M70.4 166.7H84.8V198.7H70.4Z" fill="#D9BE94" stroke="#183650" stroke-width="2"/>
-  <path d="M148 166.7H162.4V198.7H148Z" fill="#D9BE94" stroke="#183650" stroke-width="2"/>
-  <path d="M58.4 169.4L154.4 166.5V165.2L58.4 168.1Z" fill="#A87A4C" stroke="#183650" stroke-width="1.5"/>
-  <rect x="14" y="158" width="154" height="46" fill="#FFFFFF" fill-opacity="0.55"/>
-  <path d="M74 165H81L77.6 170Z" fill="#DDB36F" stroke="#183650" stroke-width="1.5"/>
-  <circle cx="77.6" cy="168" r="13" fill="none" stroke="#FFFFFF" stroke-width="8"/>
-  <circle cx="77.6" cy="168" r="13" fill="none" stroke="#1265B8" stroke-width="4"/>
-  <path d="M86 158L176 48M88 177L176 132" fill="none" stroke="#1265B8" stroke-width="2"/>
-  <!-- Right: looking along the bridge from the tail. The skewer lies in the notches of both rolls, through the straw under the deck. -->
-  <path d="M197.5 76L202.5 66H237.5L242.5 76V130H197.5Z" fill="#D9BE94" stroke="#183650" stroke-width="2.5"/>
-  <path d="M327.5 76L332.5 66H367.5L372.5 76V130H327.5Z" fill="#D9BE94" stroke="#183650" stroke-width="2.5"/>
-  <path d="M195 130Q201 126 207 130T219 130T231 130T245 130" fill="none" stroke="#183650" stroke-width="2"/>
-  <path d="M325 130Q331 126 337 130T349 130T361 130T375 130" fill="none" stroke="#183650" stroke-width="2"/>
-  <path d="M250 72.5H320V79.5H250Z" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2"/>
-  <path d="M176 74.5H394" fill="none" stroke="#B98A4C" stroke-width="3.5"/>
-  <path d="M250 68.5H320V72.5H250Z" fill="#A87A4C" stroke="#183650" stroke-width="2"/>
-  <path d="M211 67H229V82H211Z" fill="#FFD23F" fill-opacity="0.85" stroke="#925932" stroke-width="1.5"/>
-  <path d="M341 67H359V82H341Z" fill="#FFD23F" fill-opacity="0.85" stroke="#925932" stroke-width="1.5"/>
-  <path d="M285 104V88M279 94L285 88L291 94" fill="none" stroke="#1265B8" stroke-width="2.5"/>
-  <path d="M260 104Q285 118 310 104" fill="none" stroke="#1265B8" stroke-width="2.5"/>
-  <path d="M302 102L310 104L306 111" fill="none" stroke="#1265B8" stroke-width="2.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+<rect x="50" y="10" width="300" height="200" fill="#fff3d4" stroke="#183650"/>
+<path d="M170 10V210M170 110H350" stroke="#1265b8" stroke-width="2" fill="none"/>
+<circle cx="170" cy="67" r="15" fill="#dec095" stroke="none"/>
+<circle cx="170" cy="153" r="15" fill="#dec095" stroke="none"/>
+<circle cx="170" cy="67" r="15" fill="none" stroke="#183650"/>
+<circle cx="170" cy="153" r="15" fill="none" stroke="#183650"/>
+<circle cx="332" cy="110" r="15" fill="none" stroke="#183650"/>
+<rect x="240" y="40" width="53" height="110" fill="#d7f0ff" stroke="#1265b8"/>
+<path d="M267 150V40m-7 9 7-9 7 9" stroke="#1265b8" stroke-width="4" fill="none"/>
+<path d="M170 192H267m0-5v10m-97-10v10" stroke="#183650" stroke-width="3" fill="none"/>
+<text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="219" y="180" font-size="24" fill="#183650" stroke="none">14,5 cm</text>
 </svg>

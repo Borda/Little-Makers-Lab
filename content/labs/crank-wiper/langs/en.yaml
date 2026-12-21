@@ -2,43 +2,46 @@ title: Crank wiper
 question: 🔮 Predict – How much of the window will the wiper sweep in one turn?
 materials:
   - item: 🟫 Stiff card (22 × 16 cm) and a scrap
-  - item: 📄 Cereal-box card
+  - item: 📄 Cereal-box card, template (optional)
   - item: 🧷 4 split pins, masking tape
 tools:
   - item: 📏 Ruler, protractor and compasses
   - item: ✂️ Scissors, pencil, awl for the adult
 steps:
-  - Make the wiper. Use the pictures to connect the rod to the nearer wiper hole.
-  - Give the disc one turn from its mark. Read both end positions of the wiper on the scale.
-  - 🧑 Move the pin to the farther hole. Repeat one turn from the same mark.
-  - ✅ Take the smaller angle from the larger. Compare both differences.
-rows: [Hole, End angles (°), Difference (°)]
-variants: [Nearer, Farther, Nearer again]
-reason: Was your guess right? The disc pushes and pulls the rod, so the wiper rocks. The same rod movement can turn the wiper farther at the nearer hole. Car wipers also use this kind of linkage.
-help: Punch the holes and help move the pin. Stop if the rod sticks.
+  - Build the wiper on a table. Start at the nearer hole.
+  - Turn the disc once from the mark. Read both reversals from above at the wiper’s right edge.
+  - 🧑 An adult moves the pin and spacer to the farther hole. Repeat from the mark, same direction and edge.
+  - ✅ Subtract the smaller angle from the larger in each column. Compare.
+rows: [Angle (°), Nearer, Farther]
+variants: [Smaller, Larger, Difference]
+reason: How was your guess? The disc pushes and pulls the rod, so the wiper rocks. The same movement can turn it farther at the nearer hole. Car wipers use this linkage.
+help: Punch holes and move the pin. Stop if it loosens or the rod sticks.
 challenges:
-  - "Which corner will you miss?"
-  - "Compare sweeps in degrees."
-  - "Same hole and start. Guess and measure angles turning back."
+  - Which corner will you miss?
+  - How many degrees apart are the sweeps?
+  - Guess the reverse sweep. Measure with the same mark and hole.
 how: 🛠️ Make the wiper
 why: 💡 Understand the sweep
-test: "🧪 Clear the window"
+test: 🧪 Measure the sweep
 improve: 🚀 Improve the comparison
 gap: Distance between fixed pivots
 construction:
   - [
-      "Mark the fixed pivots",
-      "On 22 × 16 cm card draw a line 4 cm from the lower side. Mark A 6 cm and B 16 cm from the left. With a protractor mark a scale around B above the line, in steps of 10°.",
+      "Mark the base",
+      "Place the 22 × 16 cm card with a long side facing you. Draw a line 4 cm from that side. Mark A 6 cm and B 16 cm from the left. Centre the protractor on B with zero on the right. Draw an arc 7.5 cm from B with your compasses. Mark 70° to 160° on it in steps of 10°. Or stick the scale from the template here.",
     ]
   - [
-      "Cut the moving parts",
-      "Cut a disc 5 cm across. Mark its centre and a point 1.5 cm away. Cut strips 11 × 1.4 cm and 9 × 1.4 cm. Mark the long strip 1 cm from each end. Mark the short strip 1 cm from one end for the pivot. Mark two more holes 3.5 and 5.5 cm from the pivot.",
+      "Cut and mark the parts",
+      "Trace the parts from the template or draw them as shown. Mark the disc centre and a hole 1.5 cm away. The rod is the longer strip. Mark a hole 1 cm from each end. Mark the wiper pivot 1 cm from the end. Measure the other two holes from the pivot. Cut four Ø 1 cm spacers from card about 3 mm thick. 🧑 An adult punches every mark, including A, B and the spacer centres.",
     ]
   - [
       "Pin the disc and wiper",
-      "Cut four small spacers from the thick card. 🧑 An adult punches the spacers and marks. Pin the disc centre at A and the short strip at B. Put a spacer under each. Open the split pins underneath and cover their ends with tape.",
+      "Put a spacer at A and the disc centre on top. Put a spacer at B and the wiper pivot on top. Insert the pins from above. Hold the heads with your thumbs and flip the base. Spread the legs beneath and tape them down. Set the base back on the table. The disc and wiper should turn separately. 💡 Sticking? Ask an adult to loosen the legs a little and tape them down again.",
     ]
   - [
-      "Join the rod",
-      "Point the wiper above the line. Pin the longer strip to the disc’s outer hole and to the nearer wiper hole. Add a spacer between the moving parts at each joint. Open the pins loosely. Draw matching start marks on the rim and the base. Turn the disc and watch the mark return.",
+      "Join the rod and try a turn",
+      "Turn the disc’s outer hole to the right. Point the wiper above the line. Place spacers over the outer disc hole and nearer wiper hole. Lay the rod over them. Insert the pins from above and spread the legs loosely. Draw matching marks on the rim and base. Try a full turn without pushing hard. The marks meet again. 🧑 The adult moves the pin during the trial. 💡 Rod rubbing? Stop and check both spacers under the rod. Show a loose pin to an adult.",
     ]
+craft_title: Wiper parts and angle scale
+craft_link: Template
+craft_hint: Trace the disc, rod and wiper on thin card. Trace the four spacers on thick card. Transfer the crosses. Cut around the scale. Stick it with its cross at B and bottom edge along the line.

@@ -14,6 +14,7 @@ The Blender model measures the 8 cm palm width, 5, 6 and 5 cm finger lengths and
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Palm, fingers and tabs* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Finger-pull hand* and revise the trial instructions.
 - **v1.0** — Introduce *Finger-pull hand* as a Czech and English activity card with illustrations, a checked 3D model.
 

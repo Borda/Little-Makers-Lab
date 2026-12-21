@@ -18,6 +18,7 @@ Find how many equal scoops of sand make a cardboard wall lean with no foot and w
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Wall, heels and braces* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Retaining wall* and revise the trial instructions.
 - **v1.1** — Swap the sandbox safety link and add checked-science sources.
 - **v1.0** — Introduce *Retaining wall* with Czech and English instructions, printable illustrations and a 3D assembly model.

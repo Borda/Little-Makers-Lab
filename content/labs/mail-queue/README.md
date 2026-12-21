@@ -16,6 +16,7 @@ The opening puts the line and the pile side by side as two views of the same fou
 
 ## 📝 Changelog
 
+- **v2.1** — Label the letters and invite a prediction before demonstrating the queue.
 - **v2.0** — Add family play and discovery tasks to *Post office queue* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and clarify the delivery rows and the toll-booth reason.
 - **v1.0** — Introduce *Post office queue* with Czech and English instructions, printable illustrations and a 3D assembly model.

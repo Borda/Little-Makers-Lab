@@ -1,20 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<g stroke="#153449" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans, sans-serif" font-weight="bold">
-<rect x="38" y="46" width="270" height="148" rx="4" fill="#E9CB96"/>
-<g transform="translate(133 -13)">
-<path d="M114 66h32m-16 0v46" fill="none" stroke="#1D5366" stroke-width="6"/>
-<rect x="116" y="94" width="28" height="55" rx="4" fill="#D1EDF5"/>
-<path d="M130 149v11m-9-44h9m-9-8h9m-9 16h9m-9 8h9" fill="none"/>
-<path d="M111 99h38m-38 46h38" stroke="#C39438" stroke-width="6"/>
-<text x="81" y="124" font-size="24" fill="#153449" stroke="none">B</text>
-</g>
-<path d="M248 57h11v27h-11Zm19 0h11v27h-11Z" fill="#D9A454" stroke="#79502E" stroke-width="2"/>
-<path d="M187 54v15h20V54" fill="#E9CB96"/>
-<path d="M192 47h164v8H192Z" fill="#E59C51"/>
-<rect x="313" y="24" width="41" height="23" rx="6" fill="#F0CE63"/>
-<path d="M188 49h13" stroke="#996F33" stroke-width="6"/>
-<path d="M197 110h66m-66-7v14m66-14v14" stroke="#1B62A1" stroke-width="3"/>
-<text x="201" y="139" font-size="24" fill="#1B62A1" stroke="none">5 cm</text>
-<path d="M196 47h170m-170 0 145-49M224 47a28 28 0 0 0-2-9" fill="none" stroke="#087A76" stroke-width="3"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" fill="none" stroke="#193949" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="120" y="98" width="160" height="103" fill="#bde4f2"/>
+  <rect x="78" y="83" width="244" height="15" fill="#bde4f2"/>
+  <rect x="184" y="52" width="32" height="31" fill="#80c7a8"/>
+  <rect x="101" y="37" width="198" height="15" fill="#80c7a8"/>
+  <rect x="123" y="52" width="48" height="31" fill="#edc181"/>
+  <rect x="229" y="52" width="48" height="31" fill="#edc181"/>
+  <text x="200" y="165" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">B 0,8 ml</text>
+  <path d="M88 64H119m-8 -8l8 8l-8 8M312 64h-31l8 8m-8 -8l8 -8"/>
 </svg>

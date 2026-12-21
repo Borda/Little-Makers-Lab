@@ -1,4 +1,4 @@
-version: v3.0
+version: v4.0
 model: box-periscope
 views:
   preview: { position: [-29, -104, 49], target: [16, 0, 13], scale: 70, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 45°
 comparison: drawings/light-path.svg
+craft: drawings/craft.svg

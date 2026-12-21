@@ -1,5 +1,5 @@
 title: Walking linkage
-question: 🔮 Predict – How will the cardboard foot's step change if you swap one strip?
+question: 🔮 Predict – How does swapping a strip change the step?
 materials:
   - item: 📦 25 × 17 cm card plus card for the parts
   - item: 📄 Squared paper and tape
@@ -9,29 +9,56 @@ tools:
   - item: 📏 Ruler, compasses and protractor
   - item: ✏️ Pencil and two colours
 steps:
-  - 🧑 Build the leg with the shorter strip. Line up the disc and base marks.
-  - Mark a dot through the toe. Turn the disc by 45°. Mark another dot. Continue to the start.
-  - 🧑 Swap the short strip for the longer one. Trace the path in another colour from the same mark.
-  - ✅ Join the dots in order. Measure from the leftmost dot to the left edge of the paper.
+  - 🧑 Pin the leg to disc and short strip. Start with B right.
+  - Follow the visible bold mark. Dot through the toe every 45° for a full turn.
+  - 🧑 Fit the long strip. Repeat in a new colour with B starting on the right.
+  - ✅ Join dots in order. Measure each leftmost dot from the left edge. Find the difference.
 rows: [Hole spacing, Guess (cm), Position (cm)]
-variants: [7 cm, 9 cm, 7 cm again]
+variants: [7 cm, 9 cm, Difference]
 reason: The crank moves one end of the leg. The strip guides the other in an arc. A longer strip changes the arc and the toe path. Similar arms guide a car’s windscreen wiper.
 help: Pierce the marks. Help with the pins and cover their ends under the card. Stop if the leg jams.
 challenges:
   - "Choose a walker. Trace the step."
   - "Compare both path widths."
-  - "Same strip. Guess a point halfway between ticks. Measure the error."
+  - "Keep the strip. Guess a midway dot. Measure the error."
 how: 🛠️ Assemble the leg
 why: 💡 Understand the step
 test: "🧪 Draw someone’s step"
 improve: 🚀 Explore further
 gap: Fixed pivot spacing
 construction:
-  - - Fixed pivots
-    - Tape the paper to the 25 × 17 cm card. At 12 cm from the lower edge, mark A 5 cm from the left and D 17 cm from the left. On a circle 3 cm around A, mark eight points at 45° intervals. Start on the right.
-  - - Disc, leg and strips
-    - Cut out a 6 cm disc. Mark its centre A and B 2 cm from it. Cut the leg from a 12 × 6 cm rectangle. B and C are 1 cm from the top and the ends. The toe hole is 6 cm from the left and 5 cm from the top. Mark holes 1 cm from each end of the 9 × 2 cm and 11 × 2 cm strips.
-  - - Fasten the disc and strip
-    - Make four small cardboard washers. 🧑 The adult pierces the washers and the marked holes, including the toe. Pin the centres A together. Pin the shorter strip at D. Put a washer under each moving part. Mark the disc edge next to B.
-  - - Add the leg
-    - Line up the disc mark with the right-hand mark on the base. Point the strip downwards. Pin the leg at B to the disc and at C to the free end of the strip. Put washers between the parts. The toe points below both joints.
+  - [
+      "Prepare the base",
+      "Tape squared paper to the 25 × 17 cm base. Mark A and D 12 cm above the bottom edge, 5 cm and 17 cm from the left. Check the distance from A to D. Is it 12 cm?",
+    ]
+  - [
+      "Mark eight stops",
+      "Centre the paper disc pattern on A. Point B right. Extend all eight marks onto the base. Without the pattern draw a circle of radius 3 cm and use a protractor. Mark every 45°.",
+    ]
+  - [
+      "Cut out the parts",
+      "Trace a 6 cm disc with B 2 cm from A. Cut the leg from a 12 × 6 cm rectangle. B and C are 1 cm from the top and the ends. Mark the toe 6 cm from the left and 5 cm from the top. On the 9 × 2 and 11 × 2 cm strips mark holes 1 cm from each end.",
+    ]
+  - [
+      "Prepare four joints",
+      "Cut four card washers. 🧑 An adult pierces their centres and all marks including the toe. At each joint put a washer between the parts. Insert the split pin from above. Spread the legs loosely. Ask an adult to tape over the ends under the base.",
+    ]
+  - [
+      "Fit the disc and strip",
+      "Pin the centres A together. Fit the shorter strip at D. Point B right. Copy only the two bold marks onto the disc rim, top and bottom at right angles to AB. Turn the disc and swing the strip separately. Sticking? 🧑 Ask an adult to check the washers and loosen any tight pins.",
+    ]
+  - [
+      "Attach the leg",
+      "Keep B on the right. Align both bold marks with the base ticks. Point the strip downwards. Pin the leg to the disc at B. Swing the strip under the leg to C and pin them together. Include both washers. The toe points below the two joints.",
+    ]
+  - [
+      "Check a full turn",
+      "Move the visible mark to the next tick on the base. If the leg hides it, follow the opposite mark. Complete one turn. If the leg locks, stop pushing. Return B to the right. Is C below the line from A to D? 🧑 With an adult swing the strip down. Check that the ends of pins B and C clear the paper.",
+    ]
+  - [
+      "How to change strips",
+      "After the first path leave B on the right. 🧑 With an adult undo only C and D. Transfer both washers to the longer strip. Fit D first, then C. Tape the ends under the base. Check a full turn. Keep the paper still.",
+    ]
+craft_title: Walking leg parts
+craft_link: Template
+craft_hint: Trace the outlines and crosses onto card. Strip labels give the hole spacing. Copy all eight ticks onto the base. Copy only the two bold marks at right angles to AB onto the disc.

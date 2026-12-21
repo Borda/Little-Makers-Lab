@@ -27,6 +27,7 @@ The draft and balance in the opening view are modeled. Flotation, stability, tap
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Hull and rudder settings* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Boat with a rudder* and revise the trial heading.
 - **v1.2** — Cite the New York vessel guide for the sideways push on the stern.
 - **v1.2** — Replace inaccessible sources for *Boat with a rudder* and update the supporting notes.

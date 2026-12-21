@@ -20,9 +20,9 @@ variants: [1 ml (5 ml left), 2 ml (4 ml left), 3 ml (3 ml left)]
 reason: Water barely compresses, so it lifts plunger B. The same water spreads out under a wider plunger, so the plunger rises less. A garage hydraulic jack lifts a car this way too.
 help: Please help with water. Use cold water and needle-free syringes. Press gently. Stop if anything sticks or leaks.
 challenges:
-  - Call out “leaving ground floor”.
-  - How many mm separate two floors?
-  - Guess a floor height. Reset A to 6 ml and check.
+  - Point out the ground floor on the ruler.
+  - Pick a floor. How many mm off are you?
+  - Guess the rise with wider B. Try steps 5 to 8.
 how: 🛠️ Build the lift
 why: 💡 Why it rises
 test: 🧪 Choose a floor
@@ -31,17 +31,33 @@ gap: Barrel centres
 construction:
   - [
       "Fill the tube",
-      "🧑 Put the tray on a table. An adult fills syringe A with cold water. They fit the tube. They push out the air and a few drops of water. They leave about 6.8 ml in A, just below 7 ml. Check the tube for bubbles.",
+      "🧑 On the tray an adult fills A with cold water. They fit the tube and push out the air and a few drops. Leave 6.8 ml in A, 0.2 ml below 7 ml. Hold the tube to the light. See a bubble? Fill again.",
     ]
   - [
-      "Connect syringe B",
-      "🧑 Take the 10 ml syringe B. Push its plunger fully in. Wet its tip with an adult. Slide the full tube over it. Check both joints for slips or drips. For the challenge, start again together at step 1 with the wider B. The same tube must fit snugly.",
+      "Connect the 10 ml B",
+      "Push the small B plunger fully in. 🧑 Wet the tip with an adult. Slide the full tube over it. Check both joints for slips or drips.",
     ]
   - [
       "Secure the barrels",
       "Stand the box on the tray. Mark two centres 12 cm apart on the wide side. Point both tips down. Align them about 8.8 cm above the tray. Tape each barrel to the box at the top and bottom. Leave the plungers free. Does the tube hang in a U above the tray?",
     ]
   - [
-      "Read the platform height",
-      "Tape the centre of the card to plunger B. Stand the ruler with zero on the tray. Press A to 6 ml. Read the height of the top of the card for each set-up. To reset, press B gently until A reads 6 ml. The rise shown for the wider B is an estimate.",
+      "Find the ground floor",
+      "Tape the centre of the card to plunger B. Stand the ruler with zero on the tray. Press A to 6 ml. Record the height of the empty platform’s top edge. This is the ground floor. Measure the rise at 5, 4 and 3 ml as on page 1. Then press B gently until A reads 6 ml.",
+    ]
+  - [
+      "Try a wider B",
+      "Keep the results for the small B. 🧑 An adult disconnects it over the tray. Remove the platform. The adult refills A and the tube as in step 1. Can you see 6.8 ml in A and only water in the tube?",
+    ]
+  - [
+      "Change only B",
+      "🧑 With an adult push the 20 ml plunger fully in. Wet its tip. Connect the same tube. End the challenge if it slips or drips on the wider B.",
+    ]
+  - [
+      "Refit the platform",
+      "Tape the wider B on the right mark. The tips are level. The tube hangs freely. Tape the same platform to the centre of the plunger. Press A to 6 ml. Measure the new ground floor.",
+    ]
+  - [
+      "Compare the rises",
+      "At 5, 4 and 3 ml in A subtract the new ground floor from each height. Stop if the ruler runs out. Compare rises for equal amounts. The figure below the picture estimates the last rise. How close are you?",
     ]

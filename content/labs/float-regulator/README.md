@@ -19,6 +19,7 @@ Use an empty capped drinks bottle and clean milk carton, a small rigid box and t
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Two halves of the channel* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Float controller* and revise the trial heading.
 - **v1.1** — Replace inaccessible sources for *Float controller* and update the supporting notes.
 - **v1.1** — Lower difficulty to advanced, reword the prediction and steps, and expand the cause explanation.

@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: electric-quiz
 views:
   preview: { position: [-8, -51, 79], target: [0, 0, 1], scale: 30, size: [1440, 900] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: A · B · C
 comparison: drawings/board.svg
+craft: drawings/craft.svg

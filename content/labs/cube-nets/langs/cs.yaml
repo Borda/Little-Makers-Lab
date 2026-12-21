@@ -1,7 +1,17 @@
 title: Skládání sítí krychle
-craft_link: Párátka
-craft_title: Krychle a jehlan z párátek
-craft_hint: Dospělý ustřihne párátkům špičky. Ty nestříhej. Uválej kuličky z modelíny. Spoje krychle A přelep páskou. Kolik párátek a kuliček potřebuješ na krychli? Na stole postav krychli a jehlan. Zapiš počty stěn, hran a rohů do řádků. Sedí odhad? Párátka vytáhni.
+craft_link: Šablona
+craft_title: Čtyři obrazce na jedné šabloně
+craft_hint: Pro každý obrazec vezmi novou kopii. Vybarvi čtyři modrá pole a dvě žlutá se zvoleným písmenem. Zapiš tip i pro D. Pod dohledem vystřihni všech šest polí vcelku. Ohni jen vnitřní čárkované čáry. Spodní část si nech na párátka.
+extension_title: Krychle a jehlan z párátek
+extension_question: 🔮 Odhadni – Kolik párátek a kuliček potřebuješ na krychli?
+extension_supplies: Papírová krychle A, 7 kousků pásky po 3 cm, 20 párátek po 65 mm a modelína na 13 kuliček.
+extension_skill: 🧑 Jen dospělý ustřihne obě špičky každého párátka po 3 mm. Pracuj s ním u stolu mimo dosah batolat.
+extension_step1: Podle obrázku 1 na šabloně uválej kuličky velké 2 cm. Podle obrázku 2 přelep volné spoje krychle A.
+extension_step2: Podle obrázku 3 na šabloně zapíchni tupé konce 5 mm do kuliček. Sestav tři čtverce. Dva spoj čtyřmi svislými párátky. Sedí tvůj tip?
+extension_step3: Do rohů třetího čtverce zapíchni čtyři párátka. Nakloň je k sobě. Nahoře je spoj jedinou kuličkou.
+extension_test: ✅ Počítej stěny, hrany a rohy. Do tabulky na šabloně zapiš po řádcích papírovou krychli, krychli z párátek a jehlan.
+extension_reason: Párátko leží tam, kde se stýkají dvě stěny. Ukazuje ti tedy hranu. V rohu spojuješ několik hran jednou kuličkou.
+extension_prompt: Nakresli jeden roh každého tvaru. Kolik hran se tam potkává? Nakonec párátka vytáhni a vrať dospělému.
 question: 🔮 Odhadni – Které obrazce ze šesti čtverců uzavřou krychli?
 materials:
   - item: 📄 3 listy papíru

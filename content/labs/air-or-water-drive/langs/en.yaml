@@ -8,19 +8,19 @@ tools:
   - item: 🧴 2 matching 10 ml syringes
     detail: needle-free
   - item: 📦 18 × 8 × 16 cm box and tray
-  - item: 📏 Ruler, protractor, marker and 🕒 stopwatch
+  - item: 📏 Ruler, protractor, marker, ✂️ scissors and 🕒 stopwatch
 steps:
   - On the tray, tape both syringes tip down to the box. Fit the loaded arm above B.
   - 🧑 Join A at 6 ml to B at 0.8 ml. Support B’s pad as shown.
-  - Press A to 3 ml and hold. Read the angle. Let go. Read again after 1 s.
-  - 🧑 Swap the air for water without bubbles. Start at the same marks and measure again.
+  - Press A to 3 ml and hold. Read the angle. Release. Read after 1 s. Allow ties.
+  - 🧑 Swap the air for water without bubbles. Measure twice from the same marks.
 rows: [Fill, Held (°), After 1 s (°)]
-variants: [Air, Water, Repeat]
-reason: Part of the push can compress air, so the arm rises less. After release the bag can push B down with either fill. Air makes a ball springy too.
+variants: [Air, Water, Water again]
+reason: Part of the push can compress air, so the arm may rise less. After release the bag can push B down with either fill. Air makes a ball springy too.
 help: Use clean needle-free syringes. Keep faces clear of tube ends. Stop if they stick or leak and wipe spills.
 challenges:
   - Show where the arm reached.
-  - How many degrees apart are the angles?
+  - Compare held angles to the nearest 5°.
   - Reset the marks. Guess both angles pushing from 6 to 4 ml.
 how: 🛠️ Fit the drive
 why: 💡 Understand compression
@@ -29,18 +29,37 @@ improve: 🚀 Improve the comparison
 gap: Plunger stroke
 construction:
   - [
-      Attach the syringes,
+      "Attach the syringes",
       "Stand the box on a tray. Tape two syringes tip down to its long side. Set their centres 12 cm apart. Put B’s centre 1.5 cm from the right edge. Line the top flanges up with the top of the box. Tape only the barrels. The plungers should slide freely.",
     ]
   - [
-      Rest the arm on the plunger,
-      "🧑 An adult holds B at 0.8 ml. Tape pieces of card to the flange under B’s pad, one on each side of the shaft. The pad rests on them and can still rise. Tape the bag onto the free end of the 12 × 3 cm arm. Set the arm on B so the plunger is 5 cm from the other end. Tape a stack of card under the other end. Match its height to the top of B’s pad. Fold tape from the top of the arm over its left edge onto the side of the stack. Lift the right end. The hinge bends freely. Set the protractor behind the arm with its centre on the hinge.",
+      "Support the pad",
+      "🧑 An adult holds B at 0.8 ml, 0.2 ml below 1 ml. Tape layers of card into two stacks. Slide them under the pad from either side. Use a removable strip of tape to hold each stack on the flange. The pad must lift freely.",
     ]
   - [
-      Mark the start,
-      "🧑 Join A at 6 ml to B at 0.8 ml. The adult holds A on its mark and lowers the arm onto B. Leave the card stop in place. If B or the arm moves, stop and adjust the card. Mark the arm height. Press A slowly to 3 ml and hold it for the reading. Stop if it sticks. Read again 1 s after release.",
+      "Mark the arm",
+      "On the 12 × 3 cm arm mark B 5 cm from the left. Tape a sealed 50 g rice pouch to the right end. It must stay in place.",
     ]
   - [
-      Change the fill,
-      "🧑 The adult disconnects the system over the tray. They fill A with water and push until water flows out of the tube without bubbles. Leave 6.8 ml in A. Lift the arm and set the card stop aside. Connect B with its plunger fully in and its tip wet. Move A to 6 ml. Replace the stop and lower the arm onto B. Start at the same marks. Refill if the marks differ or you see a bubble.",
+      "Fit the hinge",
+      "Set mark B on the pad. Tape a stack of card under the left end, level with the pad. Fold tape over the left end onto the side of the stack. Lift the right end. The hinge bends freely. Fit the scale behind it, centred on the hinge with zero at the resting arm.",
     ]
+  - [
+      "Mark the start",
+      "🧑 Join A at 6 ml to B at 0.8 ml. The adult holds A on its mark and lowers the arm onto B. Leave the stacks in place. If B or the arm moves, stop and adjust the stacks. Mark the arm height. Press A slowly to 3 ml and hold it for the reading. Stop if it sticks. Read again 1 s after release.",
+    ]
+  - [
+      "Prepare the water",
+      "🧑 An adult lifts the arm. They peel off both strips and slide the stacks out sideways. They disconnect over the tray and fill A with cold water. They expel the air and a few drops from the tube, leaving 6.8 ml in A, 0.2 ml below 7 ml. See a bubble? Fill again.",
+    ]
+  - [
+      "Restore the start",
+      "🧑 An adult connects the wet tip of B with its plunger fully in. They press A to 6 ml. They slide both stacks back in, tape them down and lower the arm. Does B read 0.8 ml and the arm zero? If marks differ, refill. Measure as for air.",
+    ]
+  - [
+      "Check the return",
+      "🧑 An adult gently resets A to 6 ml. Check B and repeat with water. The 38 mm line shows the estimated tip rise with water. Plunger stayed still? Keep the same load. Record what you see. Stop at resistance.",
+    ]
+craft_title: Arm and angle scale
+craft_link: Template
+craft_hint: Transfer mark B to the arm. Cut out the scale. Put the centre behind the hinge and align zero with the resting arm. Compare the rise at the tip with the 38 mm line on the card.

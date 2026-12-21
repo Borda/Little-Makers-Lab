@@ -5,9 +5,9 @@ materials:
   - item: ✏️ Krátká tupá tužka s gumou Ø 7 mm
   - item: 🟨 Lepicí páska a lepidlo
 tools:
-  - item: ✂️ Nůžky
+  - item: ✂️ Nůžky, 📏 pravítko a podložka
 steps:
-  - Nalep šablonu na karton. Vystřihni kotouč. 🧑 Dospělý udělá otvor uprostřed.
+  - Nalep vzor A ze šablony na karton. Vystřihni kotouč. 🧑 Dospělý udělá otvor uprostřed.
   - Nasuň kotouč 2 cm nad gumu, vzorem nahoru. Zespodu přilep dva protilehlé pásky ke kotouči i tužce.
   - Postav káču na gumu. Tipni změnu na jednom pruhu. Káču roztoč mezi prsty. Sleduj svůj pruh.
   - Nech káču zastavit. Roztoč ji opačně se stejnou silou. Při různé rychlosti oba směry zopakuj. ✅ Zapiš barvy nebo „žádné“.
@@ -24,6 +24,23 @@ test: 🧪 Porovnej kotouč
 why: 💡 Pochop zdánlivé barvy
 improve: 🚀 Vylepši pokus
 gap: Průměr kotouče
-craft_title: Černobílý kotouč
-craft_hint: Vzor nalep na karton a vystřihni kotouč. Otvor uprostřed udělá dospělý.
-craft_link: Kotouč →
+construction:
+  - [
+      "Začni vzorem A",
+      "Vystřihni papír kolem vzoru A s kouskem navíc. Přilep ho na rovný karton vzorem nahoru. Po zaschnutí vystřihni kotouč přesně po obvodu. Přes střed naměříš 8 cm.",
+    ]
+  - [
+      "Najdi malý kroužek",
+      "🧑 Dospělý na podložce udělá otvor podle kroužku uprostřed. Zkus do něj zasunout tupou tužku gumou napřed. Má držet rovně. Viklá se? Zkontroluj průměr tužky.",
+    ]
+  - [
+      "Srovnej kotouč",
+      "Od konce gumy odměř 2 cm. Posuň kotouč ke značce. Přilep ho zespodu k tužce dvěma protilehlými pásky. Naklání se? Pásky uvolni a srovnej oba kraje do stejné výšky.",
+    ]
+  - [
+      "Zkus oba směry",
+      "Pod stálým bílým světlem postav káču na gumu. Roztoč ji na stole. Sleduj jeden pruh. Po zastavení ji roztoč opačně. Při nepohodlí skonči. Pak můžeš s dospělým místo A nasadit vzor B a zkusit oba směry znovu.",
+    ]
+craft_title: Dva vzory pro káču
+craft_link: Šablona
+craft_hint: Použij vždy jen jeden kotouč. Druhý má obloučky na opačné straně. Před výměnou odlep pásky. Otvor udělá dospělý. U obou vzorů zachovej stejnou výšku kotouče a stejné osvětlení.

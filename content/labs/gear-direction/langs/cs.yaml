@@ -13,6 +13,7 @@ materials:
     detail: 3 stejné podstavce asi 2 × 2 × 1,5 cm
   - item: 📄 Šablona
     detail: vytiskni ve skutečné velikosti
+  - item: 🟨 Páska na značky
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko
@@ -35,7 +36,7 @@ steps:
       "Modré a oranžové kolo postav na stůl vedle sebe. Srovnej kola do stejné výšky, středy 6 cm od sebe. Pootoč kola, aby zub jednoho zapadl do mezery druhého. Kloužou-li podstavce, přitlač je ke stolu.",
     ]
 tips:
-  - Podívej se z boku. Jsou kartonová kola stejně vysoko? Uprav podstavce, aby do sebe zuby zabíraly.
+  - Nalep na stůl kousek pásky vedle každého podstavce. Po pootočení zkontroluj, že podstavce zůstaly u značek a brčka stojí svisle.
 run: 🧪 Porovnej směr otáčení
 runsub: "Dívej se shora. V obou sestavách otoč modrým kolem stejně, pomalu o čtvrt otočky. Tipni si směr oranžového kola. Vyber, kdo bude hlídat oranžovou čárku."
 trial_steps:
@@ -45,18 +46,21 @@ trial_steps:
     ]
   - [
       ⬇️ Vlož kolo mezi ně,
-      "Posuň oranžové kolo i s podstavcem o 6 cm dál a do mezery dej zelené. Všechny osy nech v jedné řadě, vždy 6 cm od sousední. Znovu otoč modrým jako ručičky hodin. Sleduj oranžové a pokus zopakuj.",
+      "Posuň oranžové kolo i s podstavcem o 6 cm dál a do mezery dej zelené. Všechny osy nech v jedné řadě, vždy 6 cm od sousední. Vyznač nové polohy podstavců. Otoč modrým jako ručičky hodin. Sleduj oranžové a pokus zopakuj.",
     ]
 log: Kam se otočilo oranžové kolo?
 measure: Do každého políčka zapiš po směru, nebo proti směru hodin. Který výsledek tě překvapil?
 columns: [Počet kol, Můj tip, 1. pokus, 2. pokus]
-stop: Při záseku zastav. Zkontroluj, zda se osy nenaklonily, a srovnej zub s mezerou.
+stop: Když kolo přeskočí, zasekne se nebo ujede podstavec, zvedni prst. Srovnej podstavce a zkontroluj osy. Zopakuj pokus od výchozí čárky.
 science: 💡 Pochop směr kol
 explain: "Zub tlačí na bok sousedního zubu. Sousední kolo se proto točí opačně. S prostředním kolem se směr změní dvakrát. Čím se to projevilo v tabulce?"
 fix: Když se kola netočí spolu
 checks:
-  - [Zuby na sebe nedosáhnou, "Přisuň podstavce blíž. Změř vzdálenost mezi středy. Zkus znovu pomalu otočit."]
-  - [Jedno kolo se naklonilo, "Sundej kolo. Narovnej brčko v modelíně a zplošti podstavec. Vrať kolo na podložku."]
+  - [Zuby na sebe nedosáhnou, "Změř 6 cm mezi středy. Srovnej výšky kol. Pootoč zub do mezery a zkus znovu."]
+  - [
+      Jedno kolo se naklonilo,
+      "Sundej kolo. Narovnej brčko v modelíně. Přitlač podstavec ke stolu u značky. Vrať kolo na podložku.",
+    ]
 tasks: 🚀 Vylepši pokus
 improve: "Otoč modrým kolem proti směru hodin. Tipni si a ověř, kam se otočí oranžové."
 challenges:

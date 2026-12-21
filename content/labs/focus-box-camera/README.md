@@ -56,6 +56,7 @@ The checks establish static fit and the ideal thin-lens positions. Picture brigh
 
 ## 📝 Changelog
 
+- **v3.0** — Show the screen, alignment and focusing sequence in eight steps.
 - **v2.0** — Add family play and discovery tasks to *Box focus camera* and revise the trial instructions.
 - Source the ignition precaution for focused sunlight.
 - **v1.0** — Introduce *Box focus camera* with Czech and English instructions, printable illustrations and a 3D assembly model.

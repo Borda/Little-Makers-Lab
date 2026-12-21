@@ -1,17 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-
-<path d="M72 122H58C13 122 22 45 63 45H220C283 45 299 90 255 110H231" fill="none" stroke="#3c83b6" stroke-width="6"/>
-<rect x="72" y="110" width="78" height="24" rx="5" fill="#b5ddeb" stroke="#39708c" stroke-width="3"/>
-<path d="M150 122H193m0 -15v30" stroke="#39708c" stroke-width="4"/>
-<rect x="155" y="100" width="76" height="23" rx="5" fill="#b5ddeb" stroke="#39708c" stroke-width="3" transform="translate(0 60)"/>
-<path d="M155 171H144m0 -15v30" stroke="#39708c" stroke-width="4"/>
-<path d="M231 112C255 112 248 171 231 171" fill="none" stroke="#3c83b6" stroke-width="6"/>
-<text x="119" y="103" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">A · 7 ml</text>
-<text x="190" y="205" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">B</text>
-<path d="M295 149H360V170H295Z" fill="#b5ddeb" stroke="#39708c" stroke-width="2"/>
-<path d="M303 149L327 125L351 149Z" fill="#e9b64b" stroke="#744822" stroke-width="3"/>
-<path d="M355 125V149m-4 -24h9m-9 24h9" fill="none" stroke="#374c58" stroke-width="2"/>
-<text x="361" y="114" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">6 mm</text>
-<text x="325" y="197" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">12 mm</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" fill="none" stroke="#193949" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="65" y="49" width="270" height="120" fill="#edc181"/>
+  <rect x="65" y="27" width="270" height="164" fill="none"/>
+  <path d="M65 49H335M65 169H335" stroke-dasharray="6 6"/>
+  <rect x="55" y="49" width="20" height="120" fill="#ffdb59"/>
+  <path d="M137 27v22M137 169v22" stroke="#155c92" stroke-width="5"/>
+  <text x="103" y="95" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">4 cm</text>
+  <text x="246" y="122" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">8 cm</text>
+  <text x="245" y="47" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">25 mm</text>
+  <text x="245" y="189" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">25 mm</text>
 </svg>

@@ -16,16 +16,18 @@
 <circle cx="187.97" cy="108.70" r="3" fill="#f3d9a1"/>
 <circle cx="265.01" cy="119.62" r="3" fill="#f3d9a1"/>
 
-<path d="M110 145Q100 184 121 190H291" fill="none" stroke="#3e83bc" stroke-width="3"/>
-<path d="M191 109C156 121 145 171 170 177H310" fill="none" stroke="#d4663a" stroke-width="3"/>
-<path d="M289 190H343m0 -6v12m-27 -10v8M308 177H355m0 -6v12m-26 -10v8" stroke="#526a7b" stroke-width="3"/>
-<text x="364" y="197" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">A</text>
-<text x="373" y="179" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">B</text>
+<path d="M117 65L264 132m-144 -72l-6 10m154 58l-7 10" stroke="#4b7691" stroke-width="2"/>
+<text x="186" y="78" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">16 cm</text>
+<path d="M274 114h46m-45 0v30" stroke="#4b7691" stroke-width="2"/>
+<text x="322" y="110" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">2,5 cm</text>
+<path d="M208 155H264" stroke="#4b7691" stroke-width="2"/>
+<text x="236" y="178" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">5 cm</text>
+<text x="75" y="201" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">14 × 11 × 9 cm</text>
 
-<path d="M120 77H197M120 77L186 108" stroke="#527c8f" stroke-dasharray="4 4" stroke-width="2"/>
-<path d="M149 77A29 29 0 0 1 146 89" fill="none" stroke="#527c8f" stroke-width="2"/>
-<text x="163" y="64" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">−25°</text>
-<text x="305" y="153" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">7 ml + 7 ml</text>
-<text x="225" y="170" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">0</text>
-
+<g fill="#e1ae6d" stroke="#734922" stroke-width="2">
+  <path d="M288 27h50v50h-50Z" fill="#ffebce"/>
+  <path d="M288 10h50v15h-50ZM288 79h50v15h-50ZM340 27h15v50h-15Z"/>
+</g>
+<path d="M262 52h22m-8-7 8 7-8 7" fill="none" stroke="#3981b7" stroke-width="3"/>
+<circle cx="338" cy="77" r="4" fill="#394951"/>
 </svg>

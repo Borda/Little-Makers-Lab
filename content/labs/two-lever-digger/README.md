@@ -18,6 +18,7 @@ The rigid model sweeps −25° to +3° at A and −20° to +25° at B, checking 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Levers, bucket and targets* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Two-lever digger* and revise the trial instructions.
 - **v1.0** — Introduce *Two-lever digger* as a Czech and English activity card with illustrations, a checked 3D model.
 

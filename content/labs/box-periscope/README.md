@@ -2,7 +2,7 @@
 
 ## 📬 Family trial
 
-Cut two 28 × 4 cm strips from a recycled box. Mark a 4 × 4 cm square at each end of one strip and draw parallel rising diagonals. Use two smooth 6 × 5.6 cm pieces of card. Stretch an 8 × 8 cm square of kitchen foil over each, shinier side out. Fold the margins behind and tape them down. Alternatively use two intact flat mirrors about 6 cm across. Retain protective frames. Line up the shorter edges with the diagonals, faces towards each other. Tape the backs to both side strips.
+Cut two 28 × 4 cm strips from a recycled box. Mark a 4 × 4 cm square at each end of one strip and draw parallel rising diagonals. Use two intact flat plastic mirrors 6 × 5.6 cm across. For an optional contrast trial, use two smooth 6 × 5.6 cm pieces of card. Stretch an 8 × 8 cm square of kitchen foil over each, shinier side out. Fold the margins behind and tape them down. Retain protective frames. Line up the shorter edges with the diagonals, faces towards each other. Tape the backs to both side strips.
 
 Tape a bold arrow to a wall 26 cm above a steady indoor table. Keep the eye 2 cm above the tabletop. Place the 20 cm high box close enough to hide the arrow. Try the unaided view, both reflectors and the top reflector covered with paper. Record the direction, a blur or no image. Remove the cover and check again. For a second demonstration have someone turn the arrow between guesses. A written message is an extra challenge.
 
@@ -28,6 +28,7 @@ The adult cuts cardboard and secures intact mirrors. Use plastic mirrors when av
 
 ## 📝 Changelog
 
+- **v4.0** — Add the printable *Sides and secret arrows* sheet and revise the illustrated instructions.
 - **v3.0** — Add family play and discovery tasks to *Cardboard periscope* and revise the trial instructions.
 - **v2.0** — Add a kitchen foil build alongside mirrors and test the reflected arrow with the upper plate covered and uncovered.
 - **v1.2** — Add checked-science sources and reword the mirror assembly steps for clarity.

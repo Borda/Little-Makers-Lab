@@ -25,6 +25,8 @@ The [scene](scripts/sand_separation.py) models a lined funnel with retained sand
 
 ## 📝 Changelog
 
+- **v2.1** — Clarify adult handling of sample cups and filter setup.
+
 - **v2.0** — Add family play and discovery tasks to *Separating sand and salt* and revise the trial instructions.
 
 - **v1.1** — Cite Indiana University for salt crystallisation and Carnegie Mellon for laboratory safety.

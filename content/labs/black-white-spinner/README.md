@@ -17,6 +17,7 @@ The studio stages an 8 cm disc around a nominal 7 mm shaft. The arc groups clear
 
 ## 📝 Changelog
 
+- **v3.0** — Add a four-step build before the printable spinner patterns.
 - **v2.0** — Add family play and discovery tasks to *Black and white colour spinner* and revise the trial instructions.
 - **v1.0** — Introduce *Black and white colour spinner* as a Czech and English activity card with illustrations, a checked 3D model and a printable template.
 

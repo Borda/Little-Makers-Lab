@@ -21,6 +21,7 @@ The [model](scripts/stair_light.py) uses the [dimensions in centimetres](dimensi
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Two switches on the stairs* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Stair light* and revise the trial instructions.
 - **v1.0** — Introduce *Stair light* as a Czech and English activity card with illustrations, a checked 3D model.
 

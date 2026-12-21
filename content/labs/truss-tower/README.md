@@ -12,6 +12,7 @@ Use a flat indoor table, reused packaging, a soft band and scraps. Incremental m
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Tower and posts* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Truss tower* and revise the trial instructions.
 - **v1.0** — Introduce *Truss tower* as a Czech and English activity card with illustrations, a checked 3D model.
 

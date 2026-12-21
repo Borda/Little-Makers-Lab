@@ -10,7 +10,7 @@ Work at a kitchen table. Provide one empty 1.5 l PET bottle, one small balloon n
 2. The adult stretches the small balloon by hand a few times. The child slides its neck 2 cm onto one end of the straw and wraps it with tape so no air can pass. The child pushes the free end of the straw out through the bottle neck from inside, so the balloon hangs inside the bottle. Plasticine plugs the neck round the straw, with 3 cm of straw left outside.
 3. The adult ties a knot in the neck of the big balloon, cuts off its top third and throws the scrap away at once. The child stretches the rest over the cut edge with the knot outside and tapes it all round. This is the sheet, the model diaphragm. It should be flat and tight.
 4. The child draws lines at 0, 2 and 4 cm on the paper strip and tapes it upright on the bottle, with the 0 line level with the knot. The clear ruler is taped level across the front of the bottle at the middle of the hanging balloon.
-5. The child lifts the bottle off the stand, holds it by its shoulder with one hand and reads the balloon width through the ruler. With the other hand the child pulls the knot down to the 2 cm line, holds it there and reads the width again. Letting go resets the model. Then the child pulls to the 4 cm line and reads the width.
+5. The adult holds the bottle above the table by its shoulders. The child reads the balloon width through the ruler, then pulls the knot down to the 2 cm line, holds it there and reads the width again. Letting go resets the model. Then the child pulls to the 4 cm line and reads the width.
 
 Keep the same bottle, balloons, seal and ruler position for all three readings. Read with the eye level with the ruler. The ruler sits on the front of the bottle, so the reading is a little smaller than the true width. The error is the same each time, so the comparison stays fair. If the balloon does not go flat when the knot is released, air is leaking past the plasticine or the tape. Seal it and start again.
 
@@ -50,6 +50,7 @@ The checks establish static fit only. The widths the balloon reaches, the stretc
 
 ## 📝 Changelog
 
+- **v3.0** — Expand the illustrated bottle and membrane assembly to eight steps.
 - **v2.0** — Add family play and discovery tasks to *Diaphragm in a bottle* and revise the trial instructions.
 - **v1.1** — Lift the bottle off its stand and align the scale with the knot before measuring the balloon.
 - **v1.0** — Introduce *Diaphragm in a bottle* with Czech and English instructions, printable illustrations and a 3D assembly model.

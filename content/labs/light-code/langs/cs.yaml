@@ -19,9 +19,19 @@ help: Rozsviťte v místnosti. Nemiřte do očí. Bez laseru a blikání. Při c
 challenges:
   - Kartou ukaž krátký a dlouhý znak.
   - Která písmena si kamarád spletl?
-  - Tipni A bez pauzy. Zkus s kartou.
+  - Pošli vzkaz na další straně.
 how: 🛠️ Připrav si abecedu
 test: 🧪 Pošli tři tajná písmena
 why: 💡 Pochop tečku a čárku
 improve: 🚀 Vylepši vzkaz
 gap: Krátký svit
+extension_title: Zpráva pro druhou stanici
+extension_question: 🔮 Odhadni – Kolik písmen kamarád přečte správně? Kde se může splést?
+extension_supplies: Asi 10 min navíc · dva listy na zápis a tužka pro každého
+extension_skill: Rozsviťte v místnosti. 🧑 Dospělý zkontroluje slabou svítilnu namířenou na papír. Bez laseru a blikacího režimu. Při citlivosti nebo nepohodlí použij žlutou kartu.
+extension_step1: Dohodni s kamarádem dva vzkazy. TEA znamená „čas na pití“ a EAT „čas na svačinu“. Jeden si vyber a tajně ho napiš na svůj list.
+extension_step2: Až kamarád kývne, pošli tři písmena. Najdi klíč E, T, A na první straně. Sviť 1 s za tečku a 3 s za čárku. Zhasni na 1 s uvnitř A a na 3 s mezi písmeny. Místo svitu ukazuj stejně dlouho žlutou kartu. V pauze ji schovej pod stůl.
+extension_step3: Kamarád sleduje papír nebo kartu a zapisuje tečky a čárky. Při delší pauze oddělí skupinu svislou čarou. Po třetím písmenu zhasni nebo schovej kartu. Kamarád přepíše skupiny na písmena. Nejisté písmeno označí otazníkem.
+extension_test: Srovnej zápisy. Spočítej shody na stejných místech z 3 písmen. Na nový řádek pošli druhý vzkaz ze stejného místa a stejným způsobem.
+extension_reason: Delší pauza rozdělí tečky a čárky na písmena. Když po E počkáš jen 1 s a pošleš T, kamarád může přečíst A.
+extension_prompt: Zapiš oba vzkazy, přijatá písmena a počet shod. Hraješ sólo? Přečti • | • — | — podle klíče. Zapiš písmena i význam a ověř je v kroku 1.

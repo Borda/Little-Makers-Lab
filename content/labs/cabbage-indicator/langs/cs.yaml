@@ -18,7 +18,7 @@ variants: [Voda, Citron, Jedlá soda]
 reason: Barvivo ze zelí mění barvu podle kyselosti. V citronu zčervená, v sodě zmodrá. Proto se červené zelí vaří s octem.
 help: U stolu pomozte s vodou. Brýle nechte nasazené. Vzorky neochutnávejte. Při rozlití zastavte.
 challenges:
-  - Vyber barvu do zprávy. Nech druhého hádat vzorek.
+  - Zkus neviditelný dopis na další straně.
   - Kolik vzorků dalo podobné barvy?
   - 🧑 V kroku 4 kape dospělý tajně. Kolik proužků přiřadíš k výluhům?
 how: 🛠️ Připrav zelný výluh
@@ -26,3 +26,13 @@ why: 💡 Pochop změnu barvy
 test: 🧪 Porovnej barvy
 improve: 🚀 Vylepši porovnání
 gap: Zelný výluh na kelímek
+extension_title: Neviditelný dopis
+extension_question: 🔮 Odhadni – Jak po přetření výluhem rozeznáš stopy po citronu a po vodě?
+extension_supplies: Asi 20 min navíc · 2 listy bílého papíru A5, tužka, 2 vatové tyčinky, čistý plochý štětec, omyvatelný tác a čistý kelímek.
+extension_skill: 🥽 Nech si brýle. 🧑 Dospělý pomůže s tekutinami. Nic neochutnávej. Při rozlití zastav.
+extension_step1: Do čistého kelímku odměř lžičku výluhu přímo ze sáčku. Pokud výluh došel, připrav nový podle první strany. Na tác polož papír. Jen tužkou nakresli kapku vlevo a plátek citronu vpravo.
+extension_step2: Namoč jednu tyčinku do čisté vody. Pod kapkou udělej krátkou čáru. Druhou tyčinkou udělej stejnou čáru citronovou šťávou ve stejné výšce. ⏳ Počkej, až obě čáry na vzduchu oschnou.
+extension_step3: Namoč čistý štětec do odloženého výluhu. Otři ho o okraj kelímku, aby nekapal. Jedním tahem přetři obě čáry bez zahřívání.
+extension_test: ✅ Hned se podívej shora. U které čáry vidíš jinou barvu než v okolí? Porovnej výsledek se svým tipem.
+extension_reason: Na místě, kde zaschl citron, je výluh kyselejší. Barvivo tam proto mění barvu k růžové nebo červené, stejně jako v kelímku s citronem.
+extension_prompt: Zapiš barvu obou míst. Na nový papír napiš citronem krátkou zprávu. Po zaschnutí ji odhal nebo ji předej k odhalení.

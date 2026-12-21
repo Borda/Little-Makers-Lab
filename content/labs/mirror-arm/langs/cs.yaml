@@ -4,14 +4,15 @@ materials:
   - item: 📦 2 krabice 12 × 8 × 9 cm, karton, páska
   - item: 📎 12 spojek s rozvíracími nožkami, brčko
   - item: 💧 Studená voda
+  - item: 📄 Šablona (volitelná)
 tools:
   - item: 🧴 4 stejné stříkačky 10 ml bez jehly
   - item: 🌀 2 těsné hadičky po 45 cm, 🍽️ tác
-  - item: 📏 Pravítko, 📐 úhloměr, ✂️ nůžky
+  - item: 📏 Pravítko, 📐 úhloměr, ✂️ nůžky, fix
 steps:
   - Nastav obě ramena na výchozí rysky. Rameno A vede, B kopíruje.
   - Zvedni spodní díl A o 15°. Horní díl udrž ve stejném úhlu k němu. Změř změnu na B.
-  - Vrať na rysky. Pohni jen horním dílem A o 20°. Odečti změnu na B.
+  - Vrať na rysky. Sklop jen horní díl A o 20°. Odečti změnu na B.
   - ✅ Opakuj. Porovnej velikost změn bez ohledu na směr.
 rows: [Kloub, Změna A (°), Změna B (°)]
 variants: [Spodní, Horní, Rozdíl]
@@ -28,18 +29,53 @@ improve: 🚀 Vylepši porovnání
 gap: Vedení a kopie
 construction:
   - [
-      Postav stejná ramena,
-      "Přilep krabice na tác rovnoběžně se středy 16 cm od sebe. Na každý horní přední roh připni spodní kartonový díl s otvory 16 cm od sebe. K volnému konci připni horní díl dlouhý 7 cm. Na horním dílu nech ouško kolmé k dílu s dírou 2,5 cm od kloubu.",
+      "Srovnej základny",
+      "Na rovný stůl dej tác. Označ krabice A a B. Přilep je vedle sebe na tác. Obě směřují dopředu, středy mají 16 cm od sebe. 🧑 Popros dospělého o otvor u horního předního rohu stejného boku každé krabice. Zkontroluj, že otvory jsou stejně vysoko.",
     ]
   - [
-      Připni písty,
-      "🧑 Přilep boční ouška k tělům stříkaček 1,45 cm od špiček a k plochým koncům pístů. První tělo připni 1 cm za a 6,5 cm pod spodním kloubem, píst 7 cm podél spodního dílu. Na jeho opačnou plochu připni druhé tělo 7,5 cm od spodního kloubu. Druhý píst připni na ouško horního dílu. Totéž na B. Ouška se musí volně pohybovat v rozmezí 7,78–10,54 cm od sebe.",
+      "Připrav dolní díly",
+      "Ze šablony obkresli dva stejné dolní díly nebo narýsuj pásky 17 cm. První křížek dej doprostřed šířky 5 mm od konce. Od něj měř po ose 7 cm, 7,5 cm a 16 cm. Vystřihni oba díly. 🧑 Dospělý propíchne křížky. Polož díly na sebe. Vidíš skrz všechny čtyři otvory?",
     ]
   - [
-      Spoj odpovídající klouby,
-      "Spodní díly A a B nastav na −25° a +3° vůči stolu. Horní díly nastav na +25° a −20° vůči spodním dílům. 🧑 Vyzkoušejte nasucho úhly z kroku 4. Písty nesmějí drhnout ani dojet na doraz. Označte výchozí polohy pístů. Dospělý naplní stříkačky po rysky bez bublin. Nad tácem naplní každou hadičku, až vyteče voda bez bublin. Propojí stříkačky u spodních kloubů A a B. Druhou hadičkou propojí stříkačky u horních kloubů. Ověř rysky. Hadičky visí volně.",
+      "Přidej lokty",
+      "Vystřihni dva horní díly do L. Od kloubu měří dlouhá část 7 cm, dírka na kolmém oušku je 2,5 cm od kloubu. 🧑 Dospělý udělá oba otvory. Připni první otvor dolního dílu ke krabici a poslední k rohu L. Ouško míří vzhůru. Rozevři nožky volně a přelep je. Totéž udělej na B.",
     ]
   - [
-      Odečti úhly,
-      "Na A a B označ výchozí polohy. Střed úhloměru přilož ke středu kloubu. Pro spodní kloub dej nulu vodorovně, pro horní ji srovnej se spodním dílem. Vyznač na A −10° dole a +5° nahoře. Pro zkoušku nasucho na B použij −14° dole a +2° nahoře. Při pokusu měř změnu B od jeho výchozí rysky. Vrať rysky a tipni pohyb B při polovičním kroku A. Pohni stejným kloubem a přeměř úhel.",
+      "Přilep osm oušek",
+      "Vystřihni osm malých oušek. 🧑 Dospělý propíchne volné konce. Ke každému válci přilep páskou z boku ouško. Přilož červenou měrku ze šablony od špičky ke středu otvoru. Ukazuje 1,45 cm. Druhé ouško přilep na plochý konec pístu. Zkus pístem posunout. Páska se nedotýká pohyblivé tyčky.",
     ]
+  - [
+      "Připoj písty",
+      "🧑 Dospělý udělá otvor 1 cm za a 6,5 cm pod kloubem krabice. Připni tam první válec. Píst připni na 7 cm dolního dílu. Z opačné strany připni druhý válec na 7,5 cm. Jeho píst patří nahoru na ouško lokte. Mezi díly navlékni na spojky kousky brčka. Nožky volně rozevři a přelep. Zopakuj na B.",
+    ]
+  - [
+      "Najdi nulu dole",
+      "Přilož střed úhloměru nebo stupnice na dolní kloub. Nulu namiř vodorovně dopředu. Čti podél spojnice obou kloubů. Pod nulou máš minus, nad ní plus. Nasucho zkus A na −25° a −10°, na B +3° a −14°. 💡 Píst na dorazu? Zastav. S dospělým ověř otvory i ouška.",
+    ]
+  - [
+      "Nastav start",
+      "Na A nastav dole −25°. Střed stupnice přesuň na loket. Nulu veď dál ve směru dolního dílu. Horní díl nastav na +25°. Teď je vodorovný. 🧑 Popros dospělého, aby podržel B dole na +3°. Nastav jeho horní díl na −20° vůči dolnímu. Vyznač všechny čtyři starty.",
+    ]
+  - [
+      "Prověř lokty nasucho",
+      "Na A sklop horní díl z +25° na +5°. Vrať ho. Na B zkus nasucho posun z −20° na +2°. Znovu nastav oba starty. Mezi dírkami oušek ověř volný chod podle měrky 7,78–10,54 cm. 🧑 Dospělý označí každý píst u okraje válce. Označ dvojice pro dolní klouby jednou čárkou a pro lokty dvěma.",
+    ]
+  - [
+      "Naplň válce",
+      "🧑 Dospělý uvolní vždy jednu stříkačku nad tácem. Natáhne studenou vodu. Špičkou vzhůru vytlačí vzduch a přebytek vody po vlastní rysku pístu. Vrátí obě spojky do stejných otvorů. Sleduj špičku. 💡 Bublina? Nech dospělého plnění zopakovat, než připojí hadičku.",
+    ]
+  - [
+      "Naplň hadičky",
+      "🧑 Dospělý uvolní jednu dolní stříkačku a nasadí hadičku. Nad tácem vytlačí vodu hadičkou, až vytéká bez bublin. Konec ponoří do čisté vody a natáhne vodu zpět k rysce pístu. Dospělý ji znovu připne. Drž rameno mimo klouby. Popros dospělého o totéž u lokte.",
+    ]
+  - [
+      "Spoj dvojice",
+      "🧑 Dospělý napojí plnou dolní hadičku na druhou stříkačku s jednou čárkou. Pak propojí i lokty se dvěma čárkami. Sleduj cestu každé hadičky od A k B. Obě mají volný oblouk. 💡 Hadička táhne za rameno? Zastav a nech dospělého uvolnit smyčku.",
+    ]
+  - [
+      "Zkontroluj rysky",
+      "🧑 Dospělý přidrží B na startu. Srovnej A a ověř všechny rysky pístů. Při pokusu drž druhý kloub A beze změny. Dospělý čte z boku úhel B od jeho vlastní nuly. Od koncového úhlu odečti startovní. 💡 Ujel druhý kloub? Vrať rysky a opakuj. Zkus i poloviční krok od startu.",
+    ]
+craft_title: Dvě ramena a stupnice
+craft_link: Šablona
+craft_hint: Přenes křížky na karton. Červenou měrkou ověř vzdálenost dírky od špičky. Střed stupnice patří na kloub. Malý dílek je 1°.

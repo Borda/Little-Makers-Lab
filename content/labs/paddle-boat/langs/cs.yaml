@@ -30,19 +30,22 @@ test: 🧪 Vyzkoušej dva směry
 improve: 🚀 Vylepši loďku
 gap: Navíjení
 construction:
-  - [
-      "Vystřihni díly",
-      "Polož krabici naplocho. 🧑 Dospělý odstřihne její horní stěnu podél hran. Na stěně vyznač obdélník 6 × 8 cm. 🧑 Dospělý ho vystřihne, to je lopatka. 🧑 Dospělý odstřihne špejlím hroty.",
-    ]
-  - [
-      "Přilep špejle",
-      "Přilož špejli k boku 2 cm nade dnem. Za zádí přečnívá 7 cm. 🟨 Přilep ji dvěma proužky pásky. Stejně přilep druhou špejli. Jsou obě stejně vysoko?",
-    ]
-  - [
-      "Nasaď kolo",
-      "🟨 Omotej konec každé špejle páskou. ➰ Natáhni gumičku přes oba konce před pásku. Zasuň lopatku nastojato mezi dva pásky gumičky, přesně doprostřed.",
-    ]
-  - [
-      "Zkontroluj kolo",
-      "Otoč lopatkou prstem. Míjí záď i špejle? 🧑 S dospělým polož loďku na vodu. Sahá spodek lopatky do vody, ale ne na dno?",
-    ]
+  - - Připrav trup
+    - "Polož vymytou krabici naplocho. 🧑 Dospělý odstřihne horní stěnu podél hran a zkrátí špejle bez hrotů na 24 cm. Na odstřižené stěně vyznač podle šablony nebo pravítka lopatku 6 × 8 cm. Dospělý ji vystřihne."
+  - - Ochraň hrany
+    - "Přehni voděodolnou pásku přes řezné hrany trupu i lopatky. Uhlaď ji. Napříč lopatkou udělej čáru 4 cm od kratšího okraje. Máš dvě stejné poloviny."
+  - - Srovnej špejle
+    - "Na obou bocích udělej čáru 2 cm nade dnem. Na každé špejli označ 7 cm od konce. Polož špejli na čáru. Značku srovnej se zádí. Delší část špejle leží na boku lodi."
+  - - Přilep obě podpěry
+    - "Přes každou špejli přitiskni dva proužky pásky. Pohlédni od zádi. Konce špejlí mají být stejně vysoko. 💡 Míří jeden dolů? Odlep pásku a vrať špejli na čáru."
+  - - Napni gumičku
+    - "Omotej konce špejlí páskou jako zarážky. Dál od obličeje nasaď gumičku těsně před ně, 6,5 cm od zádi. 💡 Visí volně? Zkontroluj, zda má položená gumička bez natažení 6 cm."
+  - - Zasuň lopatku
+    - "Mezi obě části gumičky zasuň lopatku kratší hranou napřed. Srovnej čáru s gumičkou. Nech po obou stranách stejně místa. 💡 Sjíždí gumička? Nech ji rozmotat a oprav zarážky."
+  - - Zkus otočku nasucho
+    - "Prstem pomalu přetoč lopatku naplocho. K zádi zbývá asi 2,5 cm. Zkus celou otočku. 💡 Škrtá roh? Vrať gumičku na čáru uprostřed lopatky. Zkontroluj oba přesahy špejlí."
+  - - Spusť loď na vodu
+    - "🧑 S dospělým posaď loď do 6 cm vody ve vaně nebo lavoru. Trup se nenaklání a dovnitř neteče? Spodek svislé lopatky má být ve vodě nad dnem. 💡 Při zatékání loď vyndej. Osuš ji a přelep netěsné místo. Zkus to znovu před navíjením."
+craft_title: Lopatka a poloha špejlí
+craft_link: Šablona
+craft_hint: Přenes čárkovaný střed na lopatku. Vpravo ověř přesah špejle a délku volné gumičky. Červená značí polohu gumičky. Na zádi přenes výšku modré čáry.

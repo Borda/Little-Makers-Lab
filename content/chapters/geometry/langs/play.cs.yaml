@@ -1,81 +1,81 @@
 room-plan:
-  family: Zařiď pokoj pro oblíbenou postavu. Ukaž doma, kde jí necháš u postele místo na stání.
+  family: Vyber místo pro postel. Spočítej volná pole mezi ní a stolem. Po posunu postele podle návodu je spočítej znovu. Kdy je místa víc?
   discovery: Ze stejné polohy posuň postel jednou o 2 mm a jednou o 4 mm. Porovnej počet volných polí ke stolu.
 constant-perimeter:
-  family: Pojmenuj králíka a vyber mu ze svých výběhů místo na hraní. Ukaž, kam až doskáče.
+  family: Vyber výběh pro králíka. Zkus ze stejného provázku udělat výběh s více políčky uvnitř. Který vyhraje?
   discovery: Ze stejného provázku udělej obdélníky široké 1 a 2 políčka. Kolik polí navíc má širší výběh?
 tile-pattern:
-  family: Vymysli zvuk pro tečku a druhý pro křížek. Zahraj řadu, ať ostatní hádají, který zvuk chybí.
+  family: Vyber mezeru, kterou zkusíš doplnit první. Zazpívej si řadu se zvukem pro tečku a zvukem pro křížek. Ověř dílek podle trojice.
   discovery: Nech stejnou trojici, ale začni druhým dílkem a poslední přidej na konec. Jak se změní dílek na 11. místě?
 measuring-pi:
-  family: Vyber víčko a nech doma ukázat na proužku, kam podle nich dosáhne jedna otočka kolem okraje.
+  family: Vyber víčko a vyznač na proužku, kam podle tebe dosáhne jedna otočka. Obtoč proužek kolem víčka. Jak daleko je čárka od tipu?
   discovery: Na stejném víčku porovnej těsný a volný proužek. O kolik se změní vypočtený poměr obvodu k průměru?
 tangram-cat:
-  family: Dej kočce jméno a vyber, kde má mít ocas. Předveď doma její další pózu ze všech sedmi dílků.
+  family: Vyber kočičí pózu. Tipni její výšku. Slož ji ze všech sedmi dílků bez překryvu. Jak vysoká je podle pravítka?
   discovery: Otoč jednu hotovou kočku o čtvrt otáčky bez posunu dílků. Porovnej novou výšku s původní šířkou.
 string-triangle:
-  family: Jsi stavitel papírového domu. Vyber provázkový roh pro jeho podlahu a přilož ho k rohu papíru.
+  family: Vyber jednu trojici délek. Přilož roh mezi první a druhou stranou k rohu papíru. Sedí obě strany na okrajích?
   discovery: Posuň v trojúhelníku 3, 4, 5 jen roh mezi prvními dvěma stranami o jeden dílek. Sedí u papíru obě hrany?
 string-compass:
-  family: Udělej z kružnic mapu tří oběžných drah. Vyber jednu pro svou planetu a ukaž doma její střed.
+  family: Vyber své planetě dráhu. Tipni, kolikrát se její průměr vejde do průměru největší dráhy. Změř oba přes střed.
   discovery: Se stejnou délkou provázku udělej nový kruh s jiným středem. Změř oba průměry a porovnej je.
 palm-area:
-  family: Podepiš svůj obrys a nech doma tipnout, kolik celých polí v něm najdou.
+  family: Tipni, kolik celých polí se vejde do obrysu tvé dlaně. Označ každé celé pole. Jak se počet liší od tipu?
   discovery: Na témže obrysu počítej krajní políčka nejdřív po půlkách a pak po čtvrtinách. O kolik se změní odhad?
 clay-sections:
-  family: Vyber řez pro razítko oblíbené postavy a předem jí nakresli jeho otisk.
+  family: Vyber řez pro razítko. Nakresli tvar, který čekáš. Až dospělý rozřízne váleček, obkresli řez. Jak se tvary liší?
   discovery: Dospělý udělá stejně šikmé řezy dvěma stejnými válečky, jednou středem a jednou u konce. Porovnej obrysy.
 box-volume:
-  family: Kostky jsou zásilky. Vyber patro krabice, které zaplníš jako první, a ohlas počet po každém patře.
+  family: Vyber, kolik vrstev zásilek naložíš. Tipni počet kostek. Postav stejně velké vrstvy a zkontroluj součet.
   discovery: Použij stejné kostky ve vrstvách po dvou a po čtyřech. Porovnej výšku dvou vrstev a celkový počet kostek.
 cube-nets:
-  family: Vyber síť pro hrací kostku. Před složením označ, který čtverec má ležet naproti dnu.
+  family: Vyber síť a označ čtverec, který podle tebe bude naproti dnu. Slož síť. Kde čtverec skončil?
   discovery: Posuň v síti C jeden čtverec. Při skládání zjisti, které stěny se nově potkají a kde zůstane mezera.
 mobius-strip:
   family: Představ si čáru jako dráhu pro vláček. Vyber smyčku a doma předveď, kdy se vláček vrátí na tečku.
   discovery: Přidej k jedné půlotáčce ještě jednu. Jak se změní počet průchodů přes spoj při jízdě středem pásu?
 two-focus-ellipse:
-  family: Vyber obrys běžecké dráhy pro svou postavu. Ukaž doma, na kterých značkách stály fixy.
+  family: Vyber rozestup fixů. Tipni rozdíl délky a šířky dráhy. Dospělý drží oba fixy svisle. Nakresli ovál a změř ho v obou směrech.
   discovery: Se stejnou smyčkou zkus rozestupy fixů 2 a 5 cm. Změř, o kolik je každý ovál delší než širší.
 gapless-mosaic:
   family: Navrhni podlahu pro domeček. Otoč trojúhelníky podle sebe a ukaž, kde podlaha prosvítá.
   discovery: Zakryj dva čtverce čtyřmi trojúhelníky. Otoč jen jeden a spočítej, kolik čtverců zůstane celých zakrytých.
 snowflake-symmetry:
-  family: Dej vločce jméno a vyber přehyb, kde má dospělý zrcátkem zkusit doplnit její druhou půlku.
+  family: Vyber přehyb, kde podle tebe odraz doplní vločku. Dospělý tam podrží zrcátko. Které zářezy na sebe navazují?
   discovery: Na stejné vločce s dospělým srovnej odraz na přehybu a mimo něj. Které zářezy v odrazu navazují?
 box-ant:
-  family: Pojmenuj mravence a nakresli mu trasu mezi značkami. Ukaž doma, kde přeleze hranu.
+  family: Vyber dvojici stěn pro mravence. Tipni nejkratší trasu mezi značkami. Změř ji na rozložených stěnách a porovnej s další trasou.
   discovery: Na stejné dvojici stěn změř přímou cestu a cestu s oklikou přes roh. O kolik je oklika delší?
 shadow-height:
-  family: Vyber s dospělým strom a pojmenuj ho podle obrysu stínu. Ukaž špičku, ke které budeš měřit.
+  family: Vyber strom s dospělým a odhadni jeho výšku. Změř stín stromu i tyče podle návodu. Jak blízko byl tvůj odhad?
   discovery: Změř stín téhož stromu i tyče jindy. Jak se změní délky stínů a jak odhad výšky?
 side-view:
   family: Postav kostkový vzkaz. Vyber první obrázek, který někomu doma předáš, aby podle něj stavěl.
   discovery: Na stejné stavbě přesuň jedinou kostku. Který pohled ji skryje a ve kterých se změní kresba?
 nearest-well:
-  family: Vyber domek své postavy a vybarvi studnu, ke které ji pošleš pro vodu.
+  family: Vyber domek a tipni nejbližší studnu. Změř cestu od domku přímo ke každé studni. Která je nejkratší?
   discovery: Posuň jen studnu C podle návodu. Kterým domkům se podle nového měření změní nejbližší studna?
 triangle-angles:
-  family: Vyber barvy rohů a pozvi někoho doma, ať tipne, jakou hranu společně složí.
+  family: Vyber trojúhelník. Tipni, jakou hranu složí jeho rohy. Přisuň špičky a přilož pravítko podle návodu. Leží hrany v jedné přímce?
   discovery: Přeskup stejné tři rohy a znovu přilož pravítko. Jak se změní krajní hrana, když vyměníš pořadí barev?
 one-stroke-drawing:
-  family: Pojmenuj obyvatele domečku a vyber mu start na procházku po všech čárách.
+  family: Vyber start v domečku. Projdi prstem každou čáru právě jednou. Kde skončíš? Když uvázneš, zkus jiný start.
   discovery: Na kopii vynech spodní čáru a zkus svůj původní start. Kde teď prst skončí nebo uvázne?
 picture-without-stretching:
-  family: Vyber pro míč obrázek na plakát. Ukaž doma, kde vypadá tak kulatý, jak si přeješ.
+  family: Vyber mřížku pro plakát s kulatým míčem. Nakresli míč podle návodu. Jsou šířka a výška stejné?
   discovery: Nech políčko široké 1 cm a jeho výšku zdvojnásob. O kolik se změní stoupání čáry na 2 cm?
 circle-centre:
   family: Dej na kruh tečku tam, kde bys postavil střed kolotoče. Doma ukaž, jak blízko byl tvůj tip.
   discovery: Porovnej přesný přehyb s vychýleným na stejné kopii. U kterých bodů se změní mezera od hrotu kružítka?
 arm-reach-map:
-  family: Dej rameni jméno a vyber značku jako místo, kam má doručit vzkaz.
+  family: Vyber cíl pro doručení vzkazu. Dosáhne tam špička ramene s přelepeným loktem? Odlep pásku a zkus stejný cíl znovu.
   discovery: Na mapu přikresli cíl. Zkus ho se zajištěným i volným loktem bez posunu ramene. V které poloze špička dosáhne?
 triangle-dome:
-  family: Vyber zvíře, kterému kopule poslouží jako střecha. Ukaž doma, kde je pod ní nejvíc místa.
+  family: Vyber kopuli a označ na proužku výšku, kterou čekáš. Změř vrchol podle návodu. Sedí výška na tvou značku?
   discovery: Ze stejných dílů zavři tvar jednou se čtyřmi a jednou s pěti trojúhelníky. Porovnej výšky od stolu.
 paper-flexagon:
-  family: Udělej z ukázky kouzlo. Vyber plochu, kterou zkusíš před ostatními schovat a znovu najít.
+  family: Vyber, kde papír podle návodu sevřeš. Při odporu povol. Otevře se střed a objeví se nová plocha?
   discovery: Začni ze stejné plochy a změň jen místo sevření. Který pokus otevře střed a kterou plochu ukáže?
 walk-through-card:
-  family: Vymysli kartičkám jména jako pro cestující. Tipni, která nejširší projde každým okem.
+  family: Vyber oko a tipni nejširšího cestujícího, který projde. Zkoušej kartičky od nejmenší, naplocho a bez tahu. Vyšel tip?
   discovery: Se stejnými kartičkami porovnej A a B. O kolik se liší šířka největší kartičky, která projde naplocho?

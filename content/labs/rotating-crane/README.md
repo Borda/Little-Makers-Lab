@@ -51,6 +51,7 @@ The load radius is the horizontal distance from the pivot to the hoist line. A f
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the adult pivot assembly and add a landing challenge.
 - **v3.0** — Add family play and discovery tasks to *Rotating crane* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll tower crane*, with numbered pictures, adult marks and a print-size check, and adapt the challenges to the new build.
 - Use the OSHA source for the crane definitions and requirements.

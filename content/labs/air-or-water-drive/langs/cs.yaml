@@ -8,19 +8,19 @@ tools:
   - item: 🧴 2 stejné stříkačky 10 ml
     detail: bez jehel
   - item: 📦 Krabice 18 × 8 × 16 cm a tác
-  - item: 📏 Pravítko, úhloměr, fix a 🕒 stopky
+  - item: 📏 Pravítko, úhloměr, fix, ✂️ nůžky a 🕒 stopky
 steps:
   - Na tácu přilep stříkačky ke krabici špičkami dolů. Nad B upevni zatížené rameno.
   - 🧑 Spojte A na 6 ml a B na 0,8 ml. Podložte plošku B podle obrázku.
-  - Stlač A na 3 ml a drž ho. Odečti úhel. Pusť píst. Po 1 s přeměř.
-  - 🧑 Vyměňte vzduch za vodu bez bublin. Začni ze stejných značek a měř znovu.
+  - Stlač A na 3 ml a drž ho. Odečti úhel. Pusť píst. Po 1 s přeměř. Uznej i shodu.
+  - 🧑 Vyměňte vzduch za vodu bez bublin. Ze stejných rysek měř dvakrát.
 rows: [Náplň, Při držení (°), Po 1 s (°)]
-variants: [Vzduch, Voda, Opakování]
-reason: Část zdvihu může stlačit vzduch, a rameno se zvedne méně. Po puštění může sáček stlačit B s oběma náplněmi. Vzduch pruží i v míči.
+variants: [Vzduch, Voda, Voda znovu]
+reason: Část zdvihu může stlačit vzduch, takže rameno může stoupnout míň. Po puštění může sáček stlačit B s oběma náplněmi. Vzduch pruží i v míči.
 help: Jen čisté stříkačky bez jehel. Hlavu dál od konců hadičky. Při odporu či úniku přestaňte a vodu utřete.
 challenges:
   - Ukaž, kam dosáhlo rameno.
-  - O kolik stupňů se úhly liší?
+  - Porovnej úhly při držení po 5°.
   - Vrať značky. Tipni oba úhly při stisku z 6 na 4 ml.
 how: 🛠️ Sestav pohon
 why: 💡 Pochop stlačení
@@ -29,18 +29,37 @@ improve: 🚀 Vylepši porovnání
 gap: Zdvih pístu
 construction:
   - [
-      Připevni stříkačky,
+      "Připevni stříkačky",
       "Postav krabici na tác. Přilep na její dlouhou stěnu dvě stříkačky špičkami dolů. Jejich osy jsou 12 cm od sebe. Dej osu B 1,5 cm od pravého okraje. Horní přírubu srovnej s horním okrajem krabice. Páska drží jen válce. Písty se volně hýbou.",
     ]
   - [
-      Posaď rameno na píst,
-      "🧑 Dospělý drží píst B na 0,8 ml. Páskou přichyť kousky kartonu na přírubu pod ploškou B, po obou stranách dříku. Ploška na nich sedí a může stoupat. Přilep sáček na volný konec ramene dlouhého 12 cm a širokého 3 cm. Polož rameno na píst B tak, aby píst ležel 5 cm od druhého konce. Pod druhý konec přilep stoh kartonu. Srovnej ho s horní plochou pístu B. Přehni pásku z horní strany ramene přes levý okraj na bok stohu. Zvedni pravý konec. Kloub se volně ohýbá. Polož úhloměr za rameno středem ke kloubu.",
+      "Podepři plošku",
+      "🧑 Dospělý drží B na 0,8 ml, tedy 0,2 ml pod 1 ml. Slep páskou dvě podložky z vrstev kartonu. Zasuň je z boků pod plošku. Každou přichyť k přírubě odlepitelným proužkem pásky. Ploška musí jít volně zvednout.",
     ]
   - [
-      Označ start,
-      "🧑 Spojte A na 6 ml a B na 0,8 ml. Dospělý drží A na rysce a spustí rameno na B. Doraz z kartonu nech na místě. Pokud se B nebo rameno posune, zastavte a srovnejte doraz. Označ výšku ramene. Pomalu stlač A na 3 ml a drž ho při odečtu. Při odporu přestaň tlačit. Znovu měř 1 s po puštění.",
+      "Označ rameno",
+      "Na rameni 12 × 3 cm vyznač B ve vzdálenosti 5 cm zleva. Na pravý konec přilep uzavřený sáček s 50 g rýže. Sáček se nesmí posouvat.",
     ]
   - [
-      Vyměň náplň,
-      "🧑 Dospělý rozpojí soustavu nad tácem. Naplní A vodou a tlačí, až z hadičky teče voda bez bublin. V A nechá 6,8 ml. Zvedne rameno a odloží doraz. Připojí mokrou špičku B se zasunutým pístem. Posune A na 6 ml. Vrátí doraz a spustí rameno na B. Začni ze stejných rysek. Při neshodě nebo bublině naplňte znovu.",
+      "Upevni kloub",
+      "Polož značku B na plošku. Pod levý konec přilep stoh kartonu. Srovnej ho s ploškou. Přehni pásku z ramene přes levý okraj na bok stohu. Zvedni pravý konec. Kloub se volně ohýbá. Připevni za něj stupnici středem ke kloubu a nulou k rameni v klidu.",
     ]
+  - [
+      "Označ start",
+      "🧑 Spojte A na 6 ml a B na 0,8 ml. Dospělý drží A na rysce a spustí rameno na B. Podložky nech na místě. Pokud se B nebo rameno posune, zastavte a srovnejte podložky. Označ výšku ramene. Pomalu stlač A na 3 ml a drž ho při odečtu. Při odporu přestaň tlačit. Znovu měř 1 s po puštění.",
+    ]
+  - [
+      "Připrav vodu",
+      "🧑 Dospělý zvedne rameno. Odlepí oba proužky a vysune podložky do stran. Rozpojí soustavu nad tácem. Naplní A studenou vodou. Vytlačí vzduch z hadičky i pár kapek vody. V A nechá 6,8 ml, tedy 0,2 ml pod 7 ml. Vidíš bublinu? Plnění zopakujte.",
+    ]
+  - [
+      "Obnov start",
+      "🧑 Dospělý připojí mokrou špičku B se zasunutým pístem. Posune A na 6 ml. Zasune obě podložky zpět. Dospělý je přichytí páskou a spustí rameno na B. Ukazuje B 0,8 ml a rameno nulu? Při neshodě naplňte znovu. Měř jako se vzduchem.",
+    ]
+  - [
+      "Zkontroluj návrat",
+      "🧑 Dospělý jemně vrátí A na 6 ml. Zkontroluj B a zopakuj měření s vodou. Čárka 38 mm ukazuje odhad zdvihu konce s vodou. Zůstal píst stát? Nepřitěžuj. Zapiš, co vidíš. Při odporu přestaň.",
+    ]
+craft_title: Rameno a stupnice
+craft_link: Šablona
+craft_hint: Přenes značku B na rameno. Stupnici vystřihni. Střed dej za kloub a nulu k rameni v klidu. Na kartičce porovnej zdvih konce s úsečkou 38 mm.

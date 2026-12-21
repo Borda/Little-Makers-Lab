@@ -19,6 +19,7 @@ The rigid model checks the swept nominal linkage between boom angles −25° and
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Boom, bucket and ramp* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Two-joint excavator* and revise the construction steps.
 - **v1.0** — Introduce *Two-joint excavator* as a Czech and English activity card with illustrations, a checked 3D model.
 

@@ -13,6 +13,7 @@ The Blender model checks layer separation, rim clearance and the running slot ov
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Wings, slots and wheel* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Flapping bird* and revise the construction steps.
 - **v1.0** — Introduce *Flapping bird* as a Czech and English activity card with illustrations, a checked 3D model.
 

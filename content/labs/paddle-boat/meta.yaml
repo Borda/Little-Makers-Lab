@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: paddle-boat
 views:
   preview: { position: [-36, -60, 40], target: [-5, 0, 7], lens: 55, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 10×
 comparison: drawings/winding.svg
+craft: drawings/craft.svg

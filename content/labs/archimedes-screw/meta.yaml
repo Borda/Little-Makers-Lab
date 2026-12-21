@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: archimedes-screw
 views:
   preview: { position: [-34, -78, 52], target: [2, 0, 7], lens: 50, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: "20"
 comparison: drawings/directions.svg
+craft: drawings/craft.svg

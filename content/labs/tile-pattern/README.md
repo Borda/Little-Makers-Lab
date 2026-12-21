@@ -31,6 +31,7 @@ Estimated additional cost is CZK 0 with coloured paper offcuts and a borrowed ru
 
 ## 📝 Changelog
 
+- **v2.1** — Pair tile markings with sounds to play the pattern.
 - **v2.0** — Add family play and discovery tasks to *Tile pattern* and revise the trial instructions.
 - **v1.2** — Show the adult cutting the tiles and the child marking and counting both sets.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.

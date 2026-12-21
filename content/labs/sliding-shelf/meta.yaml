@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: sliding-shelf
 generator: shelf-drawings
 views:
@@ -12,3 +12,4 @@ layout: card
 image: drawings/generated/cover.svg
 caption: 6 cm
 comparison: drawings/generated/positions.svg
+craft: drawings/craft.svg

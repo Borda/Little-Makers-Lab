@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: secret-dial
 views:
   preview: { position: [1, -6, 32], target: [0, 0, 0], scale: 36.5, size: [1440, 880] }
@@ -11,3 +11,5 @@ layout: card
 image: drawings/cover.svg
 caption: "+3"
 comparison: drawings/shift.svg
+extension: drawings/extension.svg
+craft: drawings/craft.svg

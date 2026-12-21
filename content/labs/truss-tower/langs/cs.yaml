@@ -35,11 +35,38 @@ test: 🧪 Změř posuny
 improve: 🚀 Vylepši věž
 gap: Výška sloupků
 construction:
-  - - Dvě čtvercové desky
-    - 🧑 Vystřihni základnu 10 × 10 cm, střechu 14 × 14 cm a čtyři proužky 14 × 1,5 cm. Obě desky si označ stejně. Uprostřed každé vyznač čtverec o straně 8 cm. Na proužcích ohni poslední 2 cm na každém konci do pravého úhlu.
-  - - Sloupky a střecha
-    - Páskou přilep spodní patky k rohům malého čtverce. Horní patky přilep zespodu ke stejným rohům na střeše. Obě desky srovnej nad sebe. Otoč základnu úhlopříčkou podél linek papíru. Přilep ji. Narýsuj šipku ven z rohu podél úhlopříčky.
-  - - Dvě polohy vzpěr
-    - Přilep dva 17cm provázky podle A. Napni je do rovna. Čtverce nech nad sebou. Pro druhý pokus povol gumičku a přemísti jen modrý provázek podle B.
-  - - Stejný tah
-    - Pod boční rohy střechy přilep dvě 13cm nitě se sponkami. Posuň nitě v pásce, až sponky visí těsně nad papírem. Přilep gumičku na úhlopříčku ve směru šipky. Bez tahu označ oba starty zvlášť pro A a B. Dospělý táhne vodorovně, nejvýš o 1 cm za klidovou délku. Změř oba posuny od příslušných startů ve směru šipky. Různé posuny znamenají pootočení střechy.
+  - [
+      "Dva čtverce",
+      "🧑 Vystřihni základnu 10 × 10 cm a střechu 14 × 14 cm. Na každé desce vyznač uprostřed čtverec o straně 8 cm. Na střeše ho budeš potřebovat zespodu.",
+    ]
+  - [
+      "Čtyři stejné sloupky",
+      "🧑 Vystřihni čtyři proužky 14 × 1,5 cm. Na každém konci ohni 2 cm do pravého úhlu. Přilož sloupky k sobě. Pokud se ohyby míjejí, oprav je před lepením.",
+    ]
+  - [
+      "Patky na základně",
+      "Postav sloupek na každý roh vyznačeného čtverce. Dolní patky přilep páskou dovnitř. Podívej se shora. Mezi sousedními sloupky má být od středu ke středu 8 cm.",
+    ]
+  - [
+      "Střecha nad základnou",
+      "Přilep horní patky zespodu ke stejným rohům na střeše. Podívej se ze dvou stran. Naklání se některý sloupek? Posuň horní patku zpátky na značku.",
+    ]
+  - [
+      "Směr tahu",
+      "Přilep čtverečkovaný papír ke stolu. Otoč základnu tak, aby dva protější rohy ležely na jedné lince. Přilep základnu. Pokračuj po lince šipkou ven z rohu.",
+    ]
+  - [
+      "Vzpěry vedle sebe",
+      "Přilep dva 17cm provázky podle A. Vedou od dvou dolních rohů ke společnému hornímu rohu. Narovnej je, ale neposuň střechu. Teprve po měření A povol gumičku a přesuň modrý provázek na protější stěnu podle B.",
+    ]
+  - [
+      "Dvě visící sponky",
+      "Na konec každého ze dvou 13cm provázků uvaž sponku. Druhé konce přilep zespodu k bočním rohům střechy. Drhne sponka o papír? Posuň provázek v pásce. Nech pod sponkou asi 5 mm.",
+    ]
+  - [
+      "Od vlastních značek",
+      "Přilep gumičku na střechu podél šipky. Bez tahu označ oba starty zvlášť pro A a B. 🧑 Dospělý táhne vodorovně pokaždé stejně, nejvýš o 1 cm za klidovou délku. Změř oba posuny od jejich značek podél šipky. Různé posuny ukazují pootočení.",
+    ]
+craft_title: Věž a sloupky
+craft_link: Šablona
+craft_hint: Přenes velký a prostřední čtverec na karton. Na oba přenes rohy mřížky. Proužek obkresli čtyřikrát. Čárky označují ohyby. Provázky měř přeložené napůl.

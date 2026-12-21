@@ -24,6 +24,7 @@ The [model](scripts/glass_with_card.py) checks the fitted cup, vent and card usi
 
 ## 📝 Changelog
 
+- **v2.1** — Clarify the adult handoff for covering the hole and inverting the cup.
 - **v2.0** — Add family play and discovery tasks to *Glass with a card* and revise the trial heading.
 - **v1.0** — Introduce *Glass with a card* as a Czech and English activity card with illustrations, a checked 3D model.
 

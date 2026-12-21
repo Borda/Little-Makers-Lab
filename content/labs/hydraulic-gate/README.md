@@ -21,6 +21,7 @@ The [geometry model](scripts/hydraulic_gate.py) reads [centimetres](dimensions.y
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Barrier and lane* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Hydraulic gate* and revise the construction steps.
 - **v1.0** — Introduce *Hydraulic gate* with a taped pivot, syringe setup and a marked lane for clearance readings.
 

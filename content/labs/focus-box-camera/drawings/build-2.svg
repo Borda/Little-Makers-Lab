@@ -1,30 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<!-- Left, side view: the small box stands with its window against the front end of the large box. -->
-<path d="M8 196H232" fill="none" stroke="#b1c9ca" stroke-width="2"/>
-<path d="M14 132H96V196H14Z" fill="#E8742A" stroke="#153449" stroke-width="2.5"/>
-<path d="M14 132H96V146H14Z" fill="#D2601C" stroke="#153449" stroke-width="2"/>
-<path d="M96 150H100V182H96Z" fill="#F4F1E4" stroke="#153449" stroke-width="1.5"/>
-<path d="M102 112H228V196H102Z" fill="#2E7D8C" stroke="#153449" stroke-width="2.5"/>
-<path d="M100 108H230V126H100Z" fill="#F2F0E8" stroke="#153449" stroke-width="2.5"/>
-<path d="M60 166H120" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="5 4"/>
-<path d="M110 160L122 172M122 160L110 172" fill="none" stroke="#153449" stroke-width="3"/>
-<!-- Pencil making the mark. -->
-<path d="M126 150L150 120" fill="none" stroke="#FAC151" stroke-width="7"/>
-<path d="M126 150L122 158L130 154Z" fill="#153449"/>
-<!-- Right, front end of the large box: cut a circle 15 mm smaller than the glass. -->
-<path d="M252 40H392V196H252Z" fill="#2E7D8C" stroke="#153449" stroke-width="2.5"/>
-<path d="M252 40H392V64H252Z" fill="#F2F0E8" stroke="#153449" stroke-width="2.5"/>
-<circle cx="322" cy="142" r="38" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="322" cy="142" r="30" fill="#1F5E6A" stroke="#BC3B25" stroke-width="3" stroke-dasharray="7 5"/>
-<path d="M316 136L328 148M328 136L316 148" fill="none" stroke="#153449" stroke-width="3"/>
-<path d="M284 92H360" fill="none" stroke="#1C62A4" stroke-width="2"/>
-<path d="M284 86V98M360 86V98" fill="none" stroke="#1C62A4" stroke-width="2"/>
-<text x="322" y="84" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="14" font-weight="bold">75 mm</text>
-<path d="M292 186H352" fill="none" stroke="#BC3B25" stroke-width="2"/>
-<path d="M292 180V192M352 180V192" fill="none" stroke="#BC3B25" stroke-width="2"/>
-<text x="322" y="212" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="14" font-weight="bold">60 mm</text>
-<!-- The back end of the box and of its lid is cut off. -->
-<path d="M226 102V198" fill="none" stroke="#BC3B25" stroke-width="3" stroke-dasharray="7 5"/>
-<path d="M234 150H246" fill="none" stroke="#1C62A4" stroke-width="4"/>
-<path d="M242 142L254 150L242 158Z" fill="#1C62A4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linejoin="round" stroke-linecap="round">
+<!-- Left: the small box seen from the front. The lid is taped on and the window is cut. -->
+<path d="M8 206H200" fill="none" stroke="#b1c9ca" stroke-width="2"/>
+<path d="M60 96H176L196 112H80Z" fill="#F29A5C" stroke="#153449" stroke-width="2.5"/>
+<path d="M176 96L196 112V196L176 180Z" fill="#D2601C" stroke="#153449" stroke-width="2.5"/>
+<path d="M20 112H196V196H20Z" fill="#E8742A" stroke="#153449" stroke-width="2.5"/>
+<path d="M20 112H196V128H20Z" fill="#D2601C" stroke="#153449" stroke-width="2"/>
+<path d="M22 120H44M172 120H194" fill="none" stroke="#FFD23F" stroke-width="6"/>
+<path d="M30 136H186V182H30Z" fill="#FFFAEF" stroke="#BC3B25" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M30 146H186" fill="none" stroke="#153449" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="108" y="166" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="15" font-weight="bold">13 × 5 cm</text>
+<path d="M200 182V196" fill="none" stroke="#1C62A4" stroke-width="2"/>
+<text x="204" y="194" fill="#153449" font-family="Noto Sans, sans-serif" font-size="13" font-weight="bold">15 mm</text>
+<path d="M60 96L20 112M176 96L196 112" fill="none" stroke="#153449" stroke-width="2.5"/>
+<!-- The back end is cut off along the dashed line behind the box. -->
+<path d="M60 96V180L80 196" fill="none" stroke="#BC3B25" stroke-width="2.5" stroke-dasharray="7 5"/>
+<!-- Right: looking in from the open back. Tracing paper is taped over the window inside. -->
+<path d="M248 40H392V196H248Z" fill="#E8742A" stroke="#153449" stroke-width="2.5"/>
+<path d="M262 54H378V182H262Z" fill="#B44F14" stroke="#153449" stroke-width="2"/>
+<path d="M284 110H356V160H284Z" fill="#FFFAEF" stroke="#153449" stroke-width="2"/>
+<path d="M276 102H364V168H276Z" fill="#F4F1E4" fill-opacity="0.85" stroke="#153449" stroke-width="2"/>
+<path d="M272 100H292V106H272ZM348 100H368V106H348ZM272 164H292V170H272ZM348 164H368V170H348Z" fill="#FFD23F" stroke="#925932" stroke-width="1.5"/>
+<path d="M262 54L276 102M378 54L364 102M262 182L276 168M378 182L364 168" fill="none" stroke="#153449" stroke-width="1.5"/>
 </svg>

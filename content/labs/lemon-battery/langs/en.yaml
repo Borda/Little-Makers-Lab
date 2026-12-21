@@ -15,8 +15,8 @@ tools:
 steps:
   - 🍋 Lay the lemons on the tray. 🧑 An adult ⬇️ pushes a nail and a wire into each, 3 cm deep and 3 cm apart.
   - Join the wire of lemon 1 to the nail of lemon 2 with a lead; likewise 2 to 3, 3 to 4.
-  - "Pick a team. Clip LED short leg to nail 1, long leg to wire 1. Lights off, ⏳ 1 min."
-  - Move only the long leg’s clip to the copper wire of lemons 2, 3 and 4 in turn. Look from the side. Note any glow, even faint. Wash your hands.
+  - "Pick a team. Clip the short LED leg to nail 1 and the long leg to wire 1. Switch off the room light. ⏳ After 1 min remember what you see for comparison."
+  - Move only the long leg’s clip to the copper wire of lemons 2, 3 and 4 in turn. Look from the side. Record even a faint glow or no light. Wash your hands.
 rows: [Lemons, My guess, LED glow]
 variants: [2 lemons, 3 lemons, 4 lemons]
 reason: The nail's zinc dissolves in the sour juice and drives a current through the LED. Lemons in a row add their pushes. Was your guess right? Torch cells add up so.
@@ -27,7 +27,7 @@ challenges:
   - "Predict two readings at 3. Test 3–4–3 from one spot."
 how: 🛠️ Build the battery
 why: 💡 Understand the current
-test: 🧪 Try 1 to 4 lemons
+test: 🧪 Compare 2, 3 and 4 lemons
 improve: 🚀 Improve the test
 gap: Number of lemons
 construction:
@@ -40,10 +40,45 @@ construction:
       "🧑 An adult pushes a nail into the left of each lemon and a copper wire into the right. Both go 3 cm deep and 3 cm apart. Are they apart?",
     ]
   - [
-      "Join the lemons in a row",
-      "Clip a lead to the wire of lemon 1. Clip its other end to the nail of lemon 2. Join 2 to 3 and 3 to 4 the same way. Does each lead run from a wire to a nail?",
+      "Find the first link",
+      "Find the copper wire (Cu, +) on the first lemon. Clip one end of a lead to it. Clip the other end to the zinc-coated nail (Zn, −) on lemon 2. The nail on lemon 1 should still be free.",
     ]
   - [
-      "Connect the LED",
-      "Clip a lead from the short LED leg to the nail of lemon 1. Clip another from the long leg to the wire of lemon 1. Leave the other leads in place. Move just this clip to the wires of lemons 2, 3 and 4 in turn.",
+      "Complete the row",
+      "Join the wire of lemon 2 to the nail of lemon 3. Then join the wire of lemon 3 to the nail of lemon 4. Count the leads between lemons. Are there three? Trace each link from copper to nail.",
     ]
+  - [
+      "Compare the LED legs",
+      "Before clipping on the leads, lay the LED with its legs pointing towards you. Find the longer leg (+) and the shorter one (−). Clip a separate lead to each. Keep the metal clips apart. Which lead runs from the shorter leg?",
+    ]
+  - [
+      "Fix the short leg in place",
+      "Clip the other end of the short leg’s lead to the nail of lemon 1. Leave this link in place for every reading. Can you see the LED from the side at a distance?",
+    ]
+  - [
+      "Set up one lemon",
+      "Clip the free end from the long leg to the copper wire of lemon 1. There are now two clips on this wire. Both should grip the copper itself. Check that the clip on the nail stays separate.",
+    ]
+  - [
+      "Which clip moves?",
+      "Find the long leg’s clip on the copper. Point to the next three places you will move it to during the test. The short leg stays connected to the first nail. Leave all the other leads in place.",
+    ]
+  - [
+      "Dark? Trace the links",
+      "In good light disconnect the LED. Look for a link like the one on the left joining two copper wires. Move its right clip to the nail on that same lemon. Check all three links. Does each go from + to the next −?",
+    ]
+  - [
+      "Check both legs",
+      "With the LED disconnected, compare the legs again. Move the clips apart so they do not touch. Connect the short leg to the first nail. Reconnect the long one to copper using the same number of lemons as before the repair.",
+    ]
+  - [
+      "Just a faint spot?",
+      "Switch off the room light. Give your eyes a minute to adjust. Look at the LED from the side from the same spot. Keep your eyes back. Record even a barely visible spot as a faint glow. What do you see with the same row after the repair?",
+    ]
+  - [
+      "Still dark?",
+      "Record no glow even if all four lemons stay dark. Do not add a battery. Unclip the leads after the test. Let the adult remove the metals. Do not eat the lemons. Wash your hands.",
+    ]
+craft_title: Metal spacing and insertion depth
+craft_link: Gauge
+craft_hint: Use the dry sheet to check the spacing of the lemon centres and the metals. The yellow strip shows how much metal an adult inserts on the tray. Line up the base of your LED with the blue line below. Which leg reaches further?

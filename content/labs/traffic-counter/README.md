@@ -6,7 +6,7 @@ Ages 7–12 with an adult, about 35 minutes. Does a long car move the counter fu
 
 Use an indoor table or floor with a clear 40 cm run for the car. Provide a 20 × 13 cm piece of corrugated card about 3 mm thick, a paper circle Ø 6 cm, one split pin, one toothpick, tape, scissors, a pencil, a 30 cm ruler and two toy cars 3 cm wide and 6 cm long. Tape two cars end to end for the long car.
 
-1. Fold the paper circle in half three times and trace it on the card. Measure 6 mm in from the edge on each fold and draw eight teeth with one radial face each. Write 0 to 7 beside the teeth. An adult cuts out the wheel and pierces the centre.
+1. Fold the paper circle in half three times and trace it on the card. Measure 6 mm in from the edge on each fold and draw eight teeth with one radial face each. Write 0 to 7 clockwise beside the teeth. With zero on the left, mark its position on the base and read every count there. An adult cuts out the wheel and pierces the centre.
 2. Fix the wheel with the pin so it turns freely, with the pin loose and its ends taped. Tape a 4 × 0.8 cm strip with its tip against a radial face. The wheel should turn one way only.
 3. Cut an L-shaped lever from the card: a 9.7 × 1 cm arm and a 3.2 × 1 cm arm with a wedge at its end. Tape a toothpick along the long arm with its point 0.3 cm beyond the tip, pointing at a tooth. Tape the right end of the lever to the card so the arm can swing.
 4. Push the wedge with a finger until the wheel clicks and draw a line along its tip. Stand a car at the line and lay the ruler on the car's other side. Turn the wheel to 0 by lifting the strip. Predict, then send four short cars along the ruler without pushing the wedge by hand and read the number. Reset, repeat with four long cars and finish with four short cars again.
@@ -54,6 +54,7 @@ No physical trial has been recorded. Open questions for the trial are whether th
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Counter wheel and lever* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Traffic counter* and revise the trial instructions.
 - **v1.2** — Specify wheel, lever, strip and wedge dimensions and show how the counting mechanism fits.
 - **v1.1** — Show digits on the rendered wheel and list the paper circle and numbering in both languages.

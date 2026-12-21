@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: folded-plate-roof
 views:
   preview: { position: [24, -33, 22], target: [0, 0, 4], scale: 40, size: [1440, 920] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 12 cm
 comparison: drawings/end-panels.svg
+craft: drawings/craft.svg

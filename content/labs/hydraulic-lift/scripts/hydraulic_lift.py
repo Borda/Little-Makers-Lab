@@ -166,7 +166,7 @@ def _check_travel(d, second, area_a, area_b):
         print(f"{displaced} ml pose: rise {rise * 10:.2f} mm, platform at {platform_top:.2f} cm.")
     if second is not d:
         # The answer lives on the picture guide so the child can guess on the card first.
-        picture = ElementTree.parse("drawings/build-4.svg")
+        picture = ElementTree.parse("drawings/build-8.svg")
         volume = picture.findtext(".//*[@id='challenge-volume']")
         answer = picture.findtext(".//*[@id='challenge-rise']")
         if second["capacity_ml"] != 20 or volume != f"{displaced} ml ↑" or answer != f"≈ {round(rise * 10)} mm":

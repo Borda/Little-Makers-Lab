@@ -54,6 +54,8 @@ Follow the title to the local activity in a chapter or book, and to its web guid
 
 Follow the [bridge card](../../content/labs/paper-bridge/layout.tex) for a short comparison. Fit the opening, supplies, four numbered steps and a comparison drawing on one A4 page. For a card that serves any age from 4 to 6, put the picture sequence in `drawings/walkthrough.svg`. The card prints it to the left of the steps. Use it at other ages when it helps the reader follow the sequence. Put the results table beside the explanation and finish with three challenges.
 
+On a card with a picture guide, keep the first attempt short. Place four illustrated steps on each following construction page. Continue step numbers across pages and show the page position beside the heading. Keep the return to the experiment visible alongside links to adjacent construction pages. Essential safety and preparation belong before the action they govern.
+
 For a challenge with additional parts or skills, follow the [extension instructions](../authoring.md#optional-illustrated-extension). Keep the original three age challenges. Add a full-width diagram, the extra preparation, three actions, a fair test and a blank space to record the result on a separate page.
 
 ### Construction guide

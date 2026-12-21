@@ -13,6 +13,7 @@ The model uses a 30 cm ruler and a 28 cm handle inclined at 30°. The loop passe
 
 ## 📝 Changelog
 
+- **v2.1** — Separate the adult support task from the child's balance prediction.
 - **v2.0** — Add family play and discovery tasks to *Hanging hammer* and revise the trial instructions.
 - **v1.0** — Introduce *Hanging hammer* as a Czech and English activity card with illustrations, a checked 3D model.
 

@@ -12,6 +12,7 @@ The rear radii are 2.5 and 2.3 cm, with a 10 cm track and axle spacing. The rear
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Wheels and chassis base* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Box chassis* and revise the trial instructions.
 - **v1.0** — Introduce *Box chassis* as a Czech and English activity card with illustrations, a checked 3D model.
 

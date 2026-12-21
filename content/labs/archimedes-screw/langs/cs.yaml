@@ -2,7 +2,7 @@ title: Archimédův šroub
 question: 🔮 Odhadni – Kolik vody vyneseš při každém směru točení?
 materials:
   - item: 🍼 1 prázdná lahev 1,5 l s víčkem
-    detail: rovné stěny
+    detail: rovné stěny, Ø asi 9 cm
   - item: 🌀 Čirá hadička 1,3 m
     detail: tloušťka 8 mm
   - item: 🟨 Páska a 💧 voda
@@ -11,11 +11,11 @@ tools:
   - item: 🥣 Miska
     detail: široká 20 cm, hluboká 6 cm
   - item: 🗃️ Krabička a 🥛 čirý kelímek
-    detail: 16 × 12 cm, kelímek 9 cm
+    detail: 16 × 12 × 6 cm, kelímek 9 cm
   - item: 🍽️ Tác, 📏 pravítko, 🖊️ fix, ✂️ nůžky
 steps:
   - 🧑 S dospělým dej na 🍽️ tác 🥣 misku s 3 cm 💧 vody a 🗃️ krabičku.
-  - Dno lahve postav do misky. Drž hrdlo šikmo, konec hadičky nad krabičkou.
+  - Dno lahve postav do misky. Drž lahev pod úhlem 35° podle šablony. Výtok patří nad krabičku.
   - 🔄 Otoč lahví 20× jako při zavírání víčka. Přelij vodu do 🥛 kelímku a 📏 změř ji.
   - Vylij ji do misky. Zkus 20× jako při otvírání, pak znovu zavírání.
 rows: [Otáčení, Můj tip (cm), Voda (cm)]
@@ -38,7 +38,7 @@ construction:
     ]
   - [
       "Začátek u dna",
-      "🧑 Dospělý ustřihne 1,3 m hadičky. Přilož hadičku na spodní tečku tak, aby konec přečníval 3 cm za ni. 🟨 Přelep ji u tečky krátkou páskou. Je otvor volný?",
+      "Na hadičce označ 1,3 m. Zkus čtyři závity podle kroku 3. Zbývají na obou koncích asi 3 cm? Pokud ne, zkus jinou lahev. 🧑 Dospělý ustřihne hadičku na značce. U spodní tečky nech asi 3 cm volné. 🟨 Přelep ji u tečky krátkou páskou. Je otvor volný?",
     ]
   - [
       "Oviň hadičku",
@@ -46,5 +46,24 @@ construction:
     ]
   - [
       "Přilep závity",
-      "🟨 Přelep závity podél lahve 4 dlouhými proužky. Horní konec přilep krátkou páskou u poslední tečky, ať přečnívá 3 cm. Je mezi závity všude stejná mezera?",
+      "🟨 Přelep závity podél lahve 4 dlouhými proužky. Horní konec přilep krátkou páskou u poslední tečky, ať přečnívá asi 3 cm. Je mezi závity všude stejná mezera?",
     ]
+  - [
+      "Připrav dvě nádoby",
+      "🧑 S dospělým nalij do misky na tácu vodu do výšky 3 cm. Hned vedle postav prázdnou krabičku vysokou nejvýš 6 cm. Delší strana vede od misky pryč.",
+    ]
+  - [
+      "Najdi sklon",
+      "Opři dno lahve o dno misky. 🧑 Dospělý přidrží vedle lahve trojúhelník základnou vodorovně. Srovnej bok lahve se šikmou hranou. Horní konec hadičky míří nad krabičku. Při otočce musí dolní otvor zajet pod vodu a zase vyjet.",
+    ]
+  - [
+      "Sleduj kapsu vody",
+      "Dívej se od víčka. Toč pomalu 20× jako při zavírání. Nevidíš vodu v prvním závitu? Zkontroluj ponor a ohyby. Kape vedle? Posuň krabičku pod dráhu kapek. Vodu vrať a začni počítat znovu.",
+    ]
+  - [
+      "Přeměř úlovek",
+      "Přelij vodu z krabičky do kelímku. Měř od jeho vnitřního dna k hladině. Zapiš i nulu. Nech hadičku vytéct do misky. Vrať do ní i vodu z kelímku. Zkontroluj 3 cm vody. Zkus otvírání a znovu zavírání při stejném sklonu.",
+    ]
+craft_title: Rozteč závitů a sklon
+craft_link: Šablona
+craft_hint: Přilož první čárku pásku ke dnu lahve. Přenes pět značek. Spodní stranu trojúhelníku drž vodorovně a šikmou rovnoběžně s lahví. Na kartičce ověř hloubku vody a výšku krabičky.

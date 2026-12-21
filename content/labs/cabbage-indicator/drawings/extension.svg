@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="780" height="300" viewBox="0 0 780 300">
+  <defs>
+    <path id="water" d="M0 -12C-3 -5 -8 0 -8 6a8 8 0 0 0 16 0c0 -6 -5 -11 -8 -18Z"/>
+    <g id="lemon">
+      <circle r="12"/>
+      <path d="M-8 0H8M-4 -7L4 7M-4 7L4 -7" fill="none" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <g id="paper">
+      <rect x="11" y="106" width="222" height="162" rx="13" fill="#D9E7EB" stroke="#718B97" stroke-width="2.5"/>
+      <rect x="23" y="115" width="198" height="140" rx="2" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
+      <use xlink:href="#water" x="75" y="142" fill="none" stroke="#486477" stroke-width="2.5"/>
+      <use xlink:href="#lemon" x="168" y="144" fill="none" stroke="#486477" stroke-width="2.5"/>
+    </g>
+    <g id="bud">
+      <path d="M0 -6L16 -46" fill="none" stroke="#153449" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-3" rx="5" ry="9" transform="rotate(22 0 -3)" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+    </g>
+    <path id="stroke" d="M56 185H93"/>
+    <circle id="number" cx="30" cy="33" r="18" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2.5"/>
+  </defs>
+  <rect x="2" y="2" width="244" height="296" rx="13" fill="#F2F9FC"/>
+  <rect x="268" y="2" width="244" height="296" rx="13" fill="#F2F9FC"/>
+  <rect x="534" y="2" width="244" height="296" rx="13" fill="#FAF5FB"/>
+  <use xlink:href="#number"/>
+  <use xlink:href="#number" x="266"/>
+  <use xlink:href="#number" x="532"/>
+  <g fill="#153449" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">
+    <text x="30" y="42">1</text>
+    <text x="296" y="42">2</text>
+    <text x="562" y="42">3</text>
+  </g>
+  <g transform="translate(2 0)">
+    <use xlink:href="#paper"/>
+    <path d="M75 26H117L124 87Q97 96 68 87Z" fill="#F1E7F5" stroke="#573666" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M73 40H119M75 68Q97 62 120 68L123 86Q97 94 69 86Z" fill="#B18CC3" stroke="#573666" stroke-width="2.5"/>
+    <path d="M144 29L170 46M172 43Q180 42 184 48Q182 58 175 57Q166 54 172 43Z" fill="#DBE5E9" stroke="#153449" stroke-width="3" stroke-linecap="round"/>
+    <path d="M166 67L172 94Q186 100 200 94L206 67Z" fill="#F1E7F5" stroke="#573666" stroke-width="2.5"/>
+    <ellipse cx="186" cy="68" rx="20" ry="5" fill="#FFFFFF" stroke="#573666" stroke-width="2.5"/>
+    <path d="M178 57V64M173 82Q186 86 199 82L197 94Q186 98 175 94Z" fill="#81499A" stroke="#573666" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(268 0)">
+    <use xlink:href="#paper"/>
+    <use xlink:href="#water" x="75" y="67" fill="#BDE8F5" stroke="#1C62A4" stroke-width="2.5"/>
+    <use xlink:href="#lemon" x="168" y="68" fill="#FFE078" stroke="#856321" stroke-width="2.5"/>
+    <use xlink:href="#stroke" fill="none" stroke="#99CADA" stroke-width="5" stroke-linecap="round"/>
+    <use xlink:href="#stroke" x="93" fill="none" stroke="#DAB966" stroke-width="5" stroke-linecap="round"/>
+    <use xlink:href="#bud" x="93" y="184"/>
+    <use xlink:href="#bud" x="186" y="184"/>
+    <path d="M56 205H93M86 200L93 205L86 210M149 205H186M179 200L186 205L179 210" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="122" cy="237" r="13" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2.5"/>
+    <path d="M122 229V237L129 242" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(534 0)">
+    <use xlink:href="#paper"/>
+    <path d="M85 65L91 93Q107 101 123 93L129 65Z" fill="#F1E7F5" stroke="#573666" stroke-width="2.5"/>
+    <path d="M89 79Q107 86 125 79L122 92Q107 99 92 92Z" fill="#81499A"/>
+    <ellipse cx="107" cy="65" rx="22" ry="9" fill="#B18CC3" stroke="#573666" stroke-width="2.5"/>
+    <path d="M121 60L151 39L155 44L126 65Z" fill="#CD9354" stroke="#153449" stroke-width="2"/>
+    <path d="M113 62L125 54L130 61L118 69Z" fill="#CAD9E0" stroke="#153449" stroke-width="2"/>
+    <path d="M108 68L114 62L119 69L109 74Z" fill="#81499A" stroke="#573666" stroke-width="2"/>
+    <path d="M139 82H168M161 75L168 82L161 89" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M48 173Q59 170 76 172L198 172V198H75Q61 200 48 196Z" fill="#C5A3D7"/>
+    <use xlink:href="#stroke" x="93" fill="none" stroke="#A93561" stroke-width="6" stroke-linecap="round"/>
+    <path d="M192 181L211 150L218 154L199 186Z" fill="#CD9354" stroke="#153449" stroke-width="2"/>
+    <path d="M192 176L204 183L194 200L182 193Z" fill="#CAD9E0" stroke="#153449" stroke-width="2"/>
+    <path d="M184 189L196 196L191 203L174 200Z" fill="#81499A" stroke="#573666" stroke-width="2"/>
+    <path d="M49 222H195M186 215L195 222L186 229" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

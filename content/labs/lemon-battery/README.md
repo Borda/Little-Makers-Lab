@@ -54,6 +54,7 @@ The checks establish static fit only. Voltage, current, LED brightness and how l
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Metal spacing and insertion depth* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Lemon battery* and revise the trial instructions.
 - **v1.1** — Start the LED test on one lemon and move only the long leg’s clip through the series.
 - **v1.0** — Replace inaccessible sources for *Lemon battery* and update the supporting notes.

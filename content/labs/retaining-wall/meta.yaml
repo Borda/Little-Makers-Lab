@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: retaining-wall
 views:
   preview: { position: [39, -56, 49], target: [1, -2, 3.2], lens: 52, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 50 ml
 comparison: drawings/heels.svg
+craft: drawings/craft.svg

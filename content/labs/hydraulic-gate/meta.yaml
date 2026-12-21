@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: hydraulic-gate
 views:
   preview: { position: [24, -45, 28], target: [5, -2, 8], scale: 35, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 1 ml
 comparison: drawings/trials.svg
+craft: drawings/craft.svg

@@ -8,7 +8,7 @@ The [cam dancer](../cam-dancer/README.md) also turns a shaft under a follower, b
 
 Work at a table. Provide an open box about 15 × 10 × 10 cm, a cardboard toilet roll core about 4.5 cm across and 10 cm long, one 20 cm skewer, three drinking straws, some cardboard, a 14 × 10 cm sheet of paper, masking tape, a ruler, scissors and a marker. An adult needs an awl or a sharp pencil.
 
-1. Trace round the roll twice on cardboard and cut out the circles. An adult pierces their centres so the skewer fits tightly. Tape the circles over the roll ends. Fold the paper in half and in half again across its 14 cm length, then once along its length, to make eight squares. Number the rows 1 to 4 and the columns A and B. Wrap it round the roll with the seam between rows 4 and 1, column A on the left, and tape it.
+1. Trace round the roll twice on cardboard and cut out the circles. An adult pierces their centres so the skewer fits tightly. Tape the circles over the roll ends. Fold the paper in half and in half again across its 14 cm length, then once along its length, to make eight squares. Number the wrapper rows from 1 at the bottom to 4 at the top, with A left and B right. The program charts and egg box keep row 1 at the top. Wrap it round the roll with the seam between rows 4 and 1, column A on the left, and tape it.
 2. An adult trims the skewer point and pierces both sides of the box 5 cm above the bottom and halfway back. Lay the box with its open side towards the child. Push the skewer through one side, the drum and the other side, then tape the drum to the skewer. Tape a 6 cm cardboard knob with an arrow to the skewer outside the right side and draw a dot on the box above it.
 3. Tape a 15 × 9 cm card to the front edge of the roof so its bottom hangs 3.5 cm below the roof. Cut two 1 × 4 cm slots up from its bottom edge, 3 cm left and right of the middle, and draw a face above the box.
 4. An adult pierces the back wall 7.5 cm above the bottom, straight behind each slot. Push a whole straw in from behind, over the drum and out through its slot, leaving 1 cm behind the box. Tape paper hands A and B to the front ends.
@@ -69,6 +69,7 @@ The 4–5 cm cups, the 3 cm depth, the 0.7 cm narrowing to the floor and the 0.5
 
 ## 📝 Changelog
 
+- **v4.0** — Expand the drum build to sixteen steps covering the follower, hand movements and two programs.
 - **v3.0** — Add family play and discovery tasks to *Program drum* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Egg-box program*, with numbered pictures, adult marks and a print-size check, and update the supply list, update the adult help.
 - **v1.0** — Introduce *Program drum* with Czech and English instructions, printable illustrations and a 3D assembly model.

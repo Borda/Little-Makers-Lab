@@ -13,6 +13,7 @@ The design leaves 1 cm at both ends and at each alternating cut stop. The model 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Where to stop cutting A and B* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Walk through a card* and revise the trial instructions.
 - **v1.0** — Introduce *Walk through a card* as a Czech and English activity card with illustrations, a checked 3D model.
 

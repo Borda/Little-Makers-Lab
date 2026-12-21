@@ -14,6 +14,7 @@ The fixed pivots are 12 cm apart. The crank radius is 2 cm and the leg pivots ar
 
 ## 📝 Changelog
 
+- **v3.0** — Add a printable leg pattern, an eight-step assembly and paired rotation marks to keep one visible.
 - **v2.0** — Add family play and discovery tasks to *Walking linkage* and revise the trial heading.
 - **v1.0** — Introduce *Walking linkage* as a Czech and English activity card with illustrations, a checked 3D model.
 

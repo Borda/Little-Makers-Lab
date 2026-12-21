@@ -92,8 +92,15 @@ def assemble() -> None:
         flat_disc("Split pin head", (*position, top + d["pin_head"] / 2), 0.23, d["pin_head"], brass)
     free_hole = right + (tip - right).normalized() * d["wiper_holes"][1]
     flat_disc("Alternate hole mark", (*free_hole, arm_top + 0.002), 0.14, 0.004, ink)
-    for angle in range(0, 181, 10):
+    radius = d["scale_radius"]
+    for angle in range(d["scale_angles"][0], d["scale_angles"][1] + 1, 10):
         theta = angle * pi / 180
         direction = Vector((cos(theta), sin(theta)))
-        plan_stroke("Scale mark", tuple(right + 5.5 * direction), tuple(right + 5.9 * direction), card_top + 0.012, ink)
+        plan_stroke(
+            "Scale mark",
+            tuple(right + (radius - 0.4) * direction),
+            tuple(right + radius * direction),
+            card_top + 0.012,
+            ink,
+        )
     plan_stroke("Start mark", tuple(left + Vector((1.7, 0))), tuple(left + Vector((2.3, 0))), arm_top + 0.012, ink)

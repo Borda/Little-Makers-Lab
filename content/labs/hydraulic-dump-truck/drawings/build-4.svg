@@ -1,20 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
 
-<path d="M45 163H220V198H45Z" fill="#d39a61" stroke="#744822" stroke-width="3"/>
-<path d="M124 161V89A72 72 0 0 1 196 161Z" fill="#c4e7ef" stroke="#39708c" stroke-width="3"/>
-<path d="M124 161H196M124 161L190 133M124 161L172 108M124 161L150 94" stroke="#39708c" stroke-width="2"/>
-<path d="M124 161L218 107" stroke="#8a562b" stroke-width="6"/>
-<circle cx="124" cy="161" r="5" fill="#eaba4a"/>
-<text x="202" y="156" font-family="sans-serif" font-size="16" fill="#243a47">0°</text>
-<path d="M251 66H309V87H251Z" fill="#c2e6ef" stroke="#39708c" stroke-width="2"/>
-<path d="M309 77H371m0 -9v18" stroke="#39708c" stroke-width="4"/>
-<path d="M277 96H371V129H277Z" fill="#edce78" stroke="#a87528" stroke-width="2"/>
-<path d="M311 96v11m20 -11v11m20 -11v11m20 -11v11" stroke="#a87528" stroke-width="2"/>
-<text x="371" y="123" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">0</text>
-<text x="350" y="123" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">1</text>
-<text x="330" y="123" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">2</text>
-<text x="310" y="123" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">3</text>
-<text x="278" y="54" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">A</text>
-<path d="M370 52h-32m8 -6l-8 6l8 6" fill="none" stroke="#39708c" stroke-width="3"/>
+<path d="M72 122H58C13 122 22 45 63 45H220C283 45 299 90 255 110H231" fill="none" stroke="#3c83b6" stroke-width="6"/>
+<rect x="72" y="110" width="78" height="24" rx="5" fill="#b5ddeb" stroke="#39708c" stroke-width="3"/>
+<path d="M150 122H193m0 -15v30" stroke="#39708c" stroke-width="4"/>
+<rect x="155" y="100" width="76" height="23" rx="5" fill="#b5ddeb" stroke="#39708c" stroke-width="3" transform="translate(0 60)"/>
+<path d="M155 171H144m0 -15v30" stroke="#39708c" stroke-width="4"/>
+<path d="M231 112C255 112 248 171 231 171" fill="none" stroke="#3c83b6" stroke-width="6"/>
+<text x="119" y="103" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">A · 7 ml</text>
+<text x="190" y="205" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">B</text>
+<path d="M295 149H360V170H295Z" fill="#b5ddeb" stroke="#39708c" stroke-width="2"/>
+<path d="M303 149L327 125L351 149Z" fill="#e9b64b" stroke="#744822" stroke-width="3"/>
+<path d="M355 125V149m-4 -24h9m-9 24h9" fill="none" stroke="#374c58" stroke-width="2"/>
+<text x="361" y="114" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">6 mm</text>
+<text x="325" y="197" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">12 mm</text>
 
 </svg>

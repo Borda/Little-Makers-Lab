@@ -23,6 +23,7 @@ The [model](scripts/bending_water_stream.py) checks a straight reference stream,
 
 ## 📝 Changelog
 
+- **v2.1** — Clarify the adult water handoff and where to read the stream displacement.
 - **v2.0** — Add family play and discovery tasks to *Bending a water stream* and revise the trial instructions.
 - **v1.0** — Introduce *Bending a water stream* as a Czech and English activity card with illustrations, a checked 3D model.
 

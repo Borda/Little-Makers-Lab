@@ -18,6 +18,7 @@ The swept nominal actuator pin spacing is 8.15–10.54 cm for A and 7.78–9.65 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Excavator, reader and strip* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Replaying excavator* and revise the trial instructions.
 - **v1.0** — Introduce *Replaying excavator* as a Czech and English activity card with illustrations, a checked 3D model.
 

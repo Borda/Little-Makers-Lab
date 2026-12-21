@@ -17,6 +17,7 @@ Two 8 cm semicircles give a nominal radius of 4.00 cm and a cone half-length of 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Two halves of the double cone* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Cone rolling uphill* and revise the trial heading.
 - **v1.0** — Introduce *Cone rolling uphill* as a Czech and English activity card with illustrations, a checked 3D model.
 

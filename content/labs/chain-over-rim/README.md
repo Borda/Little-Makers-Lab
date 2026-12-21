@@ -13,6 +13,7 @@ The studio stages a 12 × 12 × 6 cm tub, a 20 cm initial tail and a 24 cm catch
 
 ## 📝 Changelog
 
+- **v2.1** — Identify the repeated floor trial and record a zero peak explicitly.
 - **v2.0** — Add family play and discovery tasks to *Chain over the rim* and revise the trial heading.
 - **v1.0** — Introduce *Chain over the rim* as a Czech and English activity card with illustrations, a checked 3D model.
 

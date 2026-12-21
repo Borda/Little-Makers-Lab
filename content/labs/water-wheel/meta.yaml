@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: water-wheel
 views:
   preview: { position: [32, -40, 25], target: [0, 0, 4.5], scale: 35, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 3 cm
 comparison: drawings/aim.svg
+craft: drawings/craft.svg

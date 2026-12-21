@@ -20,6 +20,8 @@ The model swept each cam through one revolution in 5° steps. The centred circle
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Cams and support square* sheet and expand the illustrated build to 8 steps.
+
 - **v2.0** — Add family play and discovery tasks to *Cam-driven dancer* and revise the trial instructions.
 
 - Drop cutting and craft supervision links and keep the practical notes.

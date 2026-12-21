@@ -22,6 +22,7 @@ Reuse packaging card and a rigid box. Allow an estimated CZK 10–30 for cloth t
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Shelf, two strips and gauges* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Swing-out shelf* and revise the trial heading.
 - **v1.2** — Rewrite the measuring step with drawn lines, and add checked-science sources on the linkage.
 - **v1.1** — Shorten the English text to fit the printable layout.

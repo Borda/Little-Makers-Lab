@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Fill at the starting pose, then mark the pump plungers at their barrel rims</title>
+  <path d="M12 114H62V61H12Z" fill="#b98048" stroke="#734922" stroke-width="3"/>
+  <path d="M62 61l91 42" stroke="#d69c3d" stroke-width="9"/>
+  <path d="M120 103h33V90" fill="none" stroke="#976238" stroke-width="4"/>
+  <path d="M59 101l43-22" stroke="#3e83bc" stroke-width="5"/>
+  <path d="M103 80l50 6" stroke="#d4663a" stroke-width="5"/>
+  <path d="M59 103q-7 11 15 27l20 12m14-62q-10 14 6 36l19 26" fill="none" stroke="#658591" stroke-width="2.5"/>
+  <path d="M62 61h52m-30 0a22 22 0 0 1-2 9" fill="none" stroke="#507484" stroke-width="2"/>
+  <circle cx="62" cy="61" r="4" fill="#344752"/>
+  <circle cx="153" cy="103" r="4" fill="#344752"/>
+  <g fill="#243a47" font-family="Noto Sans,sans-serif" font-size="16" font-weight="700">
+    <text x="82" y="49">−25°</text>
+    <text x="125" y="119">0°</text>
+    <text x="72" y="155">7 ml + 7 ml</text>
+  </g>
+
+  <path d="M192 77H284M192 77l92-5m-92 5 90 17" fill="none" stroke="#507484" stroke-width="2"/>
+  <rect x="181" y="77" width="22" height="22" rx="2" fill="#b98048" stroke="#734922" stroke-width="2"/>
+  <circle cx="192" cy="77" r="3.5" fill="#243a47"/>
+  <g fill="#243a47" font-family="Noto Sans,sans-serif" font-size="16" font-weight="700">
+    <text x="290" y="73">A1 +3°</text>
+    <text x="290" y="98">A0 −11°</text>
+  </g>
+
+  <path d="M363 128h-85" fill="none" stroke="#d69c3d" stroke-width="9"/>
+  <path d="M278 128h-58" fill="none" stroke="#507484" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M228 110l50 18-51 24" fill="none" stroke="#976238" stroke-width="4"/>
+  <circle cx="278" cy="128" r="4" fill="#243a47"/>
+  <path d="M249 118a31 31 0 0 0 0 23" fill="none" stroke="#507484" stroke-width="2"/>
+  <g fill="#243a47" font-family="Noto Sans,sans-serif" font-size="16" font-weight="700">
+    <text x="157" y="108">B0 −20°</text>
+    <text x="157" y="157">B1 +25°</text>
+  </g>
+
+  <path d="M50 188h24m177 0h24" stroke="#658591" stroke-width="3"/>
+  <rect x="70" y="176" width="58" height="24" rx="4" fill="#dbeaf3" stroke="#3e83bc" stroke-width="3"/>
+  <rect x="271" y="176" width="58" height="24" rx="4" fill="#fae5dc" stroke="#d4663a" stroke-width="3"/>
+  <path d="M128 188h53m0-10v20m148-10h53m0-10v20" fill="none" stroke="#526a7b" stroke-width="4"/>
+  <path d="M128 180v16m27-16v16m174-16v16m27-16v16" fill="none" stroke="#243a47" stroke-width="2.5"/>
+  <path d="M128 174v-7l-4 4m4-4 4 4m197 3v-7l-4 4m4-4 4 4" fill="none" stroke="#507484" stroke-width="2"/>
+  <g fill="#243a47" font-family="Noto Sans,sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <text x="128" y="215" text-anchor="middle">A0</text>
+    <text x="155" y="215" text-anchor="middle">A1</text>
+    <text x="329" y="215" text-anchor="middle">B1</text>
+    <text x="356" y="215" text-anchor="middle">B0</text>
+  </g>
+</svg>

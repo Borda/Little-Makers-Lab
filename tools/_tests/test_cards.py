@@ -174,7 +174,7 @@ def test_reuse_keeps_base_construction_and_extension(tmp_path: Path, add_cutout:
         with (source / "meta.yaml").open("a", encoding="utf-8") as lab:
             lab.write("\ncraft: drawings/craft.svg\n")
         with (source / "langs/cs.yaml").open("a", encoding="utf-8") as translation:
-            translation.write("\ncraft_link: Kabina\ncraft_title: Kapota\ncraft_hint: Přehni papír.\n")
+            translation.write("\ncraft_link: Šablona\ncraft_title: Kapota\ncraft_hint: Přehni papír.\n")
     with pymupdf.open(render_card(source, tmp_path / "out")) as doc:
         assert len(doc) == (4 if add_cutout else 3)
         assert [row[2] for row in doc.get_toc()] == list(range(1, len(doc) + 1))
@@ -183,6 +183,10 @@ def test_reuse_keeps_base_construction_and_extension(tmp_path: Path, add_cutout:
         assert doc[1].search_for("Tip")
         routes = [{1, 2}, {0, 2}, {0}]
         if add_cutout:
+            extension = doc[0].search_for("Vylepšení")[-1]
+            cutout = doc[0].search_for("Šablona")[-1]
+            assert cutout.x0 - extension.x1 >= 4
+            assert sum(link["from"].intersects(cutout) for link in doc[0].get_links()) == 1
             routes[0].add(3)
             routes[1].add(3)
             routes.append({0})
@@ -216,8 +220,8 @@ def test_optional_cutout(tmp_path: Path) -> None:
 @pytest.mark.parametrize(
     ("slug", "index", "word", "target"),
     [
-        pytest.param("black-white-spinner", 0, "šablona", 1, id="disc-supply"),
-        pytest.param("black-white-spinner", 0, "šablonu", 1, id="disc-cutting"),
+        pytest.param("black-white-spinner", 0, "šablona", 2, id="disc-supply"),
+        pytest.param("black-white-spinner", 0, "šablony", 2, id="disc-cutting"),
         pytest.param("paper-flexagon", 0, "šablona", 2, id="strip-supply"),
         pytest.param("paper-flexagon", 1, "šablony", 2, id="strip-construction"),
     ],
@@ -270,3 +274,44 @@ def test_flexagon_folds_print_with_gaps(tmp_path: Path) -> None:
                 y = 767.5 + 242.5 * (offset / 140 if index % 2 == 0 else 1 - offset / 140)
                 ink.append(sheet.pixel(start + offset, round(y))[0] < 180)
             assert sum(a != b for a, b in pairwise(ink)) >= 6, index
+
+
+@pytest.fixture
+def long_build(tmp_path: Path) -> Path:
+    """Add a second group of illustrated steps to a card with a printable sheet."""
+    source = shutil.copytree(build.LABS / "cardboard-snowplough", tmp_path / "long-build")
+    path = source / "langs/cs.yaml"
+    extra = "".join(f"  - [Kontrola {i}, Zkontroluj značku {i}.]\n" for i in range(5, 9))
+    path.write_text(path.read_text(encoding="utf-8").replace("craft_title:", extra + "craft_title:"), encoding="utf-8")
+    drawings = source / "drawings"
+    for i in range(5, 9):
+        shutil.copyfile(drawings / f"build-{i - 4}.svg", drawings / f"build-{i}.svg")
+    return source
+
+
+@pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
+def test_long_build_links_every_stage_and_cutout(long_build: Path, tmp_path: Path) -> None:
+    """Check numbering, two-way navigation and the final sheet after a second construction page."""
+    with pymupdf.open(render_card(long_build, tmp_path / "out")) as doc:
+        assert len(doc) == 4
+        assert doc.get_toc()[1:] == [
+            [2, "Stavba krok za krokem 1/2", 2],
+            [2, "Stavba krok za krokem 2/2", 3],
+            [2, "Sněhová služba", 4],
+        ]
+        assert doc[2].search_for("5. Kontrola 5") and doc[2].search_for("8. Kontrola 8")
+        assert {1, 3} <= {link.get("page") for link in doc[0].get_links()}
+        destinations = {
+            (i, label): link.get("page")
+            for i in (1, 2)
+            for label in ("Zpět k pokusu", "Další kroky", "Předchozí kroky")
+            for bounds in doc[i].search_for(label)
+            for link in doc[i].get_links()
+            if link["from"].intersects(bounds)
+        }
+        assert destinations == {
+            (1, "Zpět k pokusu"): 0,
+            (1, "Další kroky"): 2,
+            (2, "Předchozí kroky"): 1,
+            (2, "Zpět k pokusu"): 0,
+        }

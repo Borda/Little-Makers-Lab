@@ -20,6 +20,7 @@ Compare how much a tray resists the same quarter turn when it slides on a box li
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Disc for six marbles* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Marble turntable* and revise the trial heading.
 - **v1.1** — Turn the tray between two taped markers instead of one mark, and add checked-science sources.
 - **v1.0** — Introduce *Marble turntable* with Czech and English instructions, printable illustrations and a 3D assembly model.

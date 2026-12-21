@@ -1,17 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-
-<path d="M51 144H144V188H51Z" fill="#d3a26b" stroke="#794d2a" stroke-width="2"/>
-<path d="M119 144H224M119 144L214 161M119 144L204 184" stroke="#6b8795" stroke-dasharray="4 4" stroke-width="2"/>
-<path d="M119 144L214 161L278 166" stroke="#cc963f" stroke-width="8" fill="none"/>
-<path d="M119 144L213 161M214 161L280 173" stroke="#6b8795" stroke-dasharray="4 4" stroke-width="2"/>
-<path d="M162 145A43 43 0 0 1 159 161M258 165Q259 172 257 175" fill="none" stroke="#3e83bc" stroke-width="3"/>
-<circle cx="119" cy="144" r="5" fill="#394951"/>
-<circle cx="214" cy="161" r="5" fill="#394951"/>
-<text x="166" y="124" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">−10°</text>
-<text x="263" y="149" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">+5°</text>
-<text x="69" y="164" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">A</text>
-<path d="M82 61H333M92 51L82 61L92 71M323 51L333 61L323 71" fill="none" stroke="#3e83bc" stroke-width="3"/>
-<text x="68" y="99" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">A</text>
-<text x="343" y="99" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">B</text>
-
+<rect x="54" y="73" width="203" height="52" rx="6" fill="#daeff6" stroke="#286795" stroke-width="3"/>
+<path d="M54 97H21M258 98H355M355 63v74M242 60v78" fill="none" stroke="#286795" stroke-width="8"/>
+<path d="M76 90h24v74H76ZM333 88h24v76h-24Z" fill="#edc07c" stroke="#936039" stroke-width="3"/>
+<rect x="66" y="86" width="44" height="28" rx="0" fill="#eadfc9" stroke="#243a47" stroke-width="1"/>
+<rect x="325" y="82" width="40" height="28" rx="0" fill="#eadfc9" stroke="#243a47" stroke-width="1"/>
+<circle cx="88" cy="151" r="6" fill="#243a47" stroke="#243a47" stroke-width="2"/>
+<circle cx="345" cy="151" r="6" fill="#243a47" stroke="#243a47" stroke-width="2"/>
+<path d="M21 82V46H88V70M88 173v14H345v-14" fill="none" stroke="#243a47" stroke-width="2"/>
+<text x="89" y="34" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-weight="bold" font-size="22">1,45 cm</text>
+<text x="215" y="211" text-anchor="middle" fill="#286795" font-family="sans-serif" font-weight="bold" font-size="25">↔</text>
 </svg>

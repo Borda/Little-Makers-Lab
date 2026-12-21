@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: block-arch
 views:
   preview: { position: [8, -39, 16], target: [0, 0, 2.2], scale: 26.5, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 6 cm
 comparison: drawings/wedge-and-form.svg
+craft: drawings/craft.svg

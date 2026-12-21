@@ -13,8 +13,8 @@ steps:
   - Připevni kotouč a křídla. 🧑 Dospělý zasune kolík drážkami do otvoru 1 cm.
   - Otoč kotoučem jednou. Spočítej mávnutí křídla. Na papír pod špičkou označ obě krajní polohy.
   - 🧑 Dospělý přesune kolík do otvoru 2 cm. Zopakuj otáčku a označ krajní polohy stejné špičky. Porovnej rozestupy obou dvojic značek.
-rows: [Od osy, Mávnutí, Rozestup]
-variants: [1 cm, 2 cm, Zpět 1 cm]
+rows: [Od osy, Mávnutí, Rozestup (cm)]
+variants: [1 cm, 2 cm, Rozdíl]
 reason: Kolík obíhá a tlačí do drážek. Křídla se proto kývou. U šicího stroje zase otáčení rozhýbe jehlu.
 help: Vyřízněte drážky, udělejte otvory a přendejte kolík vy. Drobné díly chraňte před batolaty. Při zadrhnutí zastavte.
 challenges:
@@ -28,18 +28,37 @@ improve: 🚀 Vylepši ptáka
 gap: Vzdálenost mezi osami křídel
 construction:
   - [
-      Vyznač díly,
-      "Na kartonu označ střed a na přímce dva body po 4 cm od středu. Vystřihni kotouč Ø 6 cm. Vyznač jeho osu a na jedné přímce další body 1 a 2 cm od osy.",
+      "Vyznač osy",
+      "Na kartonu 27 × 17 cm označ střed. Na čáře podél delší strany vyznač po 4 cm vlevo i vpravo od středu osy křídel. Vystřihni kotouč Ø 6 cm ze šablony. Oba otvory pro kolík leží na jedné straně od středu.",
     ]
   - [
-      Vyřízni obě křídla,
-      "Každý díl má špičku 7 cm ven od osy a jazýček 7 cm dovnitř. 🧑 Dospělý vyřízne podél středu jazýčku drážku širokou 6 mm, od 16 do 64 mm od osy. Propíchne u os otvory jen tak široké, aby prošly nožičky nýtů a dva otvory Ø 4 mm do kotouče.",
+      "Připrav obě křídla",
+      "Vystřihni obě křídla. Od osy je ke špičce i ke konci jazýčku 7 cm. 🧑 Dospělý vyřízne středem obou jazýčků drážku širokou 6 mm od 16 do 64 mm od osy. Zkus v každé posunout tupý kolík od konce ke konci.",
     ]
   - [
-      Nasaď volně na osy,
-      "Protáhni nýt středem kotouče a základny. Pod levé křídlo vlož podložku 8 mm a pod pravé 10 mm. Jsou široké 1,4 cm. Protáhni nýty shora křídly, podložkami a základnou. Rozevři konce zespodu. Křídla se překrývají a volně kývou.",
+      "Připni kotouč",
+      "🧑 Dospělý propíchne všechny osy na šířku nožek nýtů. V kotouči udělá otvory Ø 4 mm ve vzdálenosti 1 a 2 cm od středu. Spoj střed kotouče se středem podkladu nýtem. Nožky rozevři zespodu. Kotouč se volně otáčí.",
     ]
   - [
-      Vlož a přesuň kolík,
-      "Překryj drážky nad prvním otvorem. 🧑 Dospělý zasune tupý kolík shora do kotouče. Na kotouči a základně vyznač proti sobě start. Toč po hraně kotouče a sleduj stejnou špičku. Zastav na startu a teprve pak požádej o přesun kolíku. Po pokusu s 2 cm požádej o návrat na 1 cm. Dospělý zkontroluje, že kolík prochází oběma drážkami. Otoč znovu. Tipni rozestup při opačném otáčení. Vrať kotouč na start. Neměň otvor kolíku a znovu vyznač a změř rozestup.",
+      "Odliš podložky",
+      "Z kartonových koleček Ø 14 mm sestav dvě podložky. Přeměř je z boku. Vlevo použij výšku 8 mm a vpravo 10 mm. 🧑 Dospělý propíchne středy. Polož podložky na osy. Kotouč se ani jedné nedotýká.",
     ]
+  - [
+      "Připevni křídla",
+      "Na nižší podložku polož levé křídlo špičkou ven. Protáhni nýt shora křídlem, podložkou a podkladem. Rozevři nožky zespodu. Stejně připevni pravé křídlo. Jeho jazýček leží výš. Každé křídlo se kývá zvlášť.",
+    ]
+  - [
+      "Najdi průhled",
+      "Namiř oba otvory kotouče doprava. Srovnej jazýčky nad kotoučem. Podívej se shora skrz obě drážky. Vidíš bližší otvor celý? Když ho okraj zakrývá, pohni jen tím křídlem, které překáží.",
+    ]
+  - [
+      "Vlož kolík",
+      "🧑 Dospělý zasune tupý kolík oběma drážkami do otvoru 1 cm. Vyznač start na kotouči i podkladu. Pomalu otoč kotoučem za okraj. Drhne? Zastav. 🧑 Dospělý vyjme kolík. Zkus zvlášť obě drážky jako v kroku 2. Zkontroluj výšky podložek.",
+    ]
+  - [
+      "Jak přesunout kolík",
+      "Po pokusu zastav na startu. 🧑 Dospělý vytáhne kolík nahoru. Srovnej průhled nad otvorem 2 cm. Dospělý zasune kolík oběma drážkami. Zůstává jedno křídlo stát? Zastav a požádej o kontrolu dolní drážky.",
+    ]
+craft_title: Křídla, drážky a kotouč
+craft_link: Šablona
+craft_hint: Přenes obě křídla na tenký karton. Číslo na křídle udává výšku podložky. Kotouč obkresli na karton silný 4 mm. Drážky a otvory připraví dospělý.

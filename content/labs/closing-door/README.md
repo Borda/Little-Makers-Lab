@@ -18,6 +18,7 @@ The model checks an 8 × 6 cm sliding panel over a 5 × 4 cm opening on a 25 × 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Door, rails and stops* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Self-closing door* and revise the trial instructions.
 - **v1.1** — Raise difficulty to advanced, add checked-science sources and a timing method.
 - **v1.0** — Introduce *Self-closing door* with Czech and English instructions, printable illustrations and a 3D assembly model.

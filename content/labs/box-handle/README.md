@@ -15,6 +15,7 @@ The studio measured 2 cm openings through both layers, a 1 cm lift and 5 cm of r
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Patches and gauge* sheet and revise the illustrated instructions.
 - **v2.0** — Clarify strip dimensions and compare a second opening with the same load.
 - **v1.0** — Introduce *Box handle* as a Czech and English activity card with illustrations, a checked 3D model.
 

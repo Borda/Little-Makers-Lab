@@ -30,6 +30,7 @@ The cross pin joins the two strips halfway up. The horizontal distance and the h
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Lift strips and track* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Cardboard scissor lift* and revise the trial instructions.
 - **v1.2** — Replace the unavailable scissor lift definition with university safety guidance.
 - **v1.2** — Replace inaccessible sources for *Cardboard scissor lift* and update the supporting notes.

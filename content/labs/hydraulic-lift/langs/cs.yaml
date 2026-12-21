@@ -20,9 +20,9 @@ variants: [1 ml (zbývá 5 ml), 2 ml (zbývají 4 ml), 3 ml (zbývají 3 ml)]
 reason: Vodu skoro nestlačíš, a tak vysune píst B. Stejná dávka se pod širším pístem rozprostře víc do stran. Proto píst stoupne míň. Stejně zvedá auto zvedák v dílně.
 help: S vodou určitě pomozte. Jen studená voda a stříkačky bez jehel. Tlačte lehce. Při odporu či úniku vody přestaňte.
 challenges:
-  - Ohlas odjezd z přízemí.
-  - Kolik mm dělí dvě patra?
-  - Tipni výšku patra. Vrať A na 6 ml a přeměř.
+  - Ukaž na pravítku přízemí.
+  - Zvol patro. O kolik mm mineš cíl?
+  - Tipni zdvih širší B. Zkus kroky 5 až 8.
 how: 🛠️ Sestav zvedák
 why: 💡 Pochop zdvih
 test: 🧪 Vyber patro
@@ -31,17 +31,33 @@ gap: Rozestup středů válců
 construction:
   - [
       "Naplň hadičku",
-      "🧑 Postav tác na stůl. Dospělý naplní stříkačku A studenou vodou. Nasadí hadičku. Vytlačí vzduch i pár kapek vody. V A nechá asi 6,8 ml, těsně pod 7 ml. Zkontroluj, že v hadičce nejsou bublinky.",
+      "🧑 Dospělý na tácu naplní A studenou vodou. Nasadí hadičku. Vytlačí vzduch i pár kapek vody. V A nechá 6,8 ml, tedy 0,2 ml pod 7 ml. Prohlédni hadičku proti světlu. Vidíš bublinu? Plnění zopakujte.",
     ]
   - [
-      "Připoj stříkačku B",
-      "🧑 Vezmi 10ml stříkačku B. Zasuň píst nadoraz. S dospělým namoč špičku B. Nasuň na ni plnou hadičku. Spoje nesmějí klouzat ani kapat. Pro výzvu začněte krokem 1 s širší B. Hadička musí těsnit i na ní.",
+      "Připoj B na 10 ml",
+      "Zasuň píst malé B nadoraz. 🧑 S dospělým namoč špičku B. Nasuň na ni plnou hadičku. Spoje nesmějí klouzat ani kapat.",
     ]
   - [
       "Připevni válce",
       "Postav krabičku na tác. Na širší stěně vyznač středy 12 cm od sebe. Obrať špičky dolů. Srovnej je asi 8,8 cm nad tác. Přelep každý válec nahoře i dole páskou. Písty nech volné. Visí hadička nad tácem do U?",
     ]
   - [
-      "Změř výšku plošiny",
-      "Přilep střed kartonu na píst B. Postav pravítko nulou na tác. Stlač A na 6 ml. U každé sestavy změř výšku horní hrany kartonu. Chceš pokus zopakovat? Jemně stlač B, až A ukáže 6 ml. Zdvih u širší B na obrázku je odhad.",
+      "Změř přízemí",
+      "Přilep střed kartonu na píst B. Postav pravítko nulou na tác. Stlač A na 6 ml. Zapiš výšku horní hrany prázdné plošiny. To je přízemí. Změř zdvih při 5, 4 a 3 ml podle první strany. Pak jemně stlač B, až A ukáže 6 ml.",
+    ]
+  - [
+      "Výzva s širší B",
+      "Schovej výsledky pro malou B. 🧑 Dospělý nad tácem odpojí malou B. Odlep z ní plošinu. Dospělý znovu naplní A a hadičku jako v kroku 1. Vidíš v A 6,8 ml a v hadičce jen vodu?",
+    ]
+  - [
+      "Vyměň jen B",
+      "🧑 S dospělým zasuň píst stříkačky na 20 ml nadoraz. Namoč špičku. Připoj stejnou hadičku. Pokud na širší B nedrží nebo kape, výzvu ukonči.",
+    ]
+  - [
+      "Vrať plošinu",
+      "Přilep širší B na pravou značku. Špičky jsou stejně vysoko. Hadička visí volně. Přilep stejnou plošinu na střed pístu. Stlač A na 6 ml. Změř nové přízemí.",
+    ]
+  - [
+      "Porovnej zdvihy",
+      "Při 5, 4 a 3 ml v A odečti od výšky nové přízemí. Pokud pravítko nestačí, zastav. Porovnej zdvihy při stejné dávce. Číslo pod obrázkem je odhad pro poslední dávku. Jak blízko jsi?",
     ]

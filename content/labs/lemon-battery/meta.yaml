@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: lemon-battery
 views:
   preview: { position: [1, -74, 42], target: [-3.5, 0, 5], lens: 54, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 1 · 2 · 3 · 4
 comparison: drawings/counts.svg
+craft: drawings/craft.svg

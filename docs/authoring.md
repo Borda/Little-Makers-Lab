@@ -94,10 +94,10 @@ Start with the Czech vector proof to catch long lines before rendering the openi
 
 ### Picture guide
 
-Use the [water wheel](../content/labs/water-wheel) as a two-page example. Choose by what the youngest reader can reconstruct. Even an easy observation warrants a second page when a small diagram hides how to arrange, fill, align, attach or release something. Keep self-evident trials compact. If a reader has to guess a join, add the missing visual before shortening the copy.
+Use the [cap opener](../content/labs/cap-opener-disc) as a two-page example. Choose by what the youngest reader can reconstruct. Even an easy observation warrants a second page when a small diagram hides how to arrange, fill, align, attach or release something. Keep self-evident trials compact. If a reader has to guess a join, add the missing visual before shortening the copy.
 
-- Keep the base card and its short overview. Add `construction` to both translations with four ordered pairs of short heading and concrete instruction. Pair them with `drawings/build-1.svg` through `drawings/build-4.svg`, each with a 400 × 220 viewBox. The [shared template](../templates/construction.tex) supplies numbers, large illustrations, a link from the base card and a return link. Check both destinations inside the chapter too.
-- Start with actual loose parts and dimensions. Show each change of state, the joint and what stays free. End with a visible check before testing. Keep all necessary actions on the base route. If more operations need space or full-size patterns, use the longer guide.
+- Keep the base card and its short overview. Add `construction` to both translations in groups of four ordered pairs of heading and instruction. Match each step to a distinct 400 × 220 drawing, starting with `drawings/build-1.svg` and numbering continuously across pages. The [shared template](../templates/construction.tex) adds one page per group. Check the opening link, previous and next links, and the return to the experiment from every page in both standalone and chapter exports.
+- Start with actual loose parts and dimensions. Show each change of state, the joint and what stays free. End with a visible check before testing. Keep all necessary actions on the base route. Add another group when a child needs to see the intermediate states of a joint, alignment or calibration. Use the longer guide for separate assemblies that need dedicated test and troubleshooting sections.
 - Give the child a reason to reset, try again and show a friend. Additional play is optional. Only add an extension for a genuinely extra activity. An optional conversion may follow the picture guide. Let readers with a compatible build skip the steps they already completed.
 
 ### Reusing a build

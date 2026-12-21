@@ -10,8 +10,8 @@ tools:
   - item: ✏️ Pastelky
     alternative: tužka
 steps:
-  - 🧑 U stolu postav podle obrázků autobus se šesti otevřenými okny. Popros dospělého, ať díly vystřihne.
-  - Označ zastávky A a B. Na 12 kartiček nakresli tváře a polož je k A.
+  - 🧑 Podle obrázků vyznač díly a šest oken. Dospělý je vystřihne. Pak ohni a slep autobus.
+  - Označ zastávky A a B. Na 12 kartiček nakresli tváře. Seřaď je u A podle toho, kdo pojede první.
   - Polož dvě tváře na dno, každou k jinému oknu. Posuň autobus k B, vylož je a zapiš jízdu. Čeká někdo v A? Vrať se prázdný a zapiš návrat.
   - ✅ Je všech 12 v B? Vyšel tip? Vrať všechny do A a voz je po 4. Pak totéž zkus po 6.
 rows: [Míst, Jízdy do B, Návraty do A]
@@ -21,7 +21,7 @@ help: Vystřihněte díly i okna a ukliďte nůžky. Kartičky držte mimo dosah
 challenges:
   - "Ohlas, kdo čeká na spoj."
   - "Kolik jízd ušetří 4 místa proti 2?"
-  - "Vrať všech 12 do A. Tipni a spočítej, kdo zbude na 5 míst."
+  - "Vrať 12 do A. Při 5 místech tipni počet jízd do B a volných míst při poslední jízdě. Ověř obojí."
 how: 🛠️ Postav autobus a vyjeď
 why: 💡 Pochop, proč jízd ubývá
 test: "🧪 Vyber první cestující"
@@ -29,8 +29,8 @@ improve: 🚀 Vylepši dopravu
 gap: Karton na autobus
 construction:
   - [
-      "Vystřihni díly",
-      "🧑 Dospělý vystřihne z A4 obdélník 23 × 15 cm a ze zbytku 14 čtverců 2,5 × 2,5 cm. Vyznač čáry ohybu 3,5 cm od všech okrajů.",
+      "Vyznač díly",
+      "🧑 Na A4 narýsuj obdélník 23 × 15 cm a vedle něj 14 čtverců 2,5 × 2,5 cm. Popros dospělého, ať je vystřihne. Na obdélníku vyznač čáry ohybu 3,5 cm od všech okrajů.",
     ]
   - [
       "Otevři okna",

@@ -18,9 +18,9 @@ tools:
     alternative: nůžky
 steps:
   - 🟨 Přilep drát 30 cm od konce pod hlavičku. Navin 10 těsných závitů k hrotu.
-  - "Vyber prázdnou misku pro náklad. 🧑 Dospělý spojí kratší konec s držákem. Zapiš tipy."
-  - 🧑 Dospělý spojí obvod na 5 s. Hrotem naber sponky nad miskou. 🧑 Odpojí. Spočítej je.
-  - ⏳ Po každém odpojení čekej 1 min. Teplou baterii nepřipojuj. Dovin 10, zopakuj. Pak 10 odviň.
+  - "Dej 20 sponek do jedné misky. 🧑 Dospělý spojí kratší konec s držákem. Zapiš tipy."
+  - 🧑 Dospělý spojí obvod nejvýš na 5 s. Přenes sponky hrotem nad prázdnou misku. 🧑 Dospělý odpojí obvod. Spočítej sponky.
+  - ⏳ Po odpojení čekej vždy 1 min. Teplou baterii nepřipojuj. Přidej 10 závitů a zkus to znovu. Odviň 10 a pokus zopakuj.
 rows: [Závity, Můj tip, Sponky]
 variants: [10 závitů, 20 závitů, 10 znovu]
 reason: Proud v závitech dělá z hřebíku magnet. Každý závit přidá pole, takže 20 závitů táhne víc. Vyšel ti tip? Stejně zvedá šrot jeřáb.
@@ -50,4 +50,20 @@ construction:
   - [
       "Zkontroluj obvod",
       "Leží závity těsně vedle sebe bez křížení? Je hrot holý? Leží držák aspoň 20 cm od hřebíku? Ve všech pokusech použij stejnou baterii. Obvod zůstane rozpojený. Dospělý ho spojí jen na chvíli, nikdy natrvalo.",
+    ]
+  - [
+      "Vrací se drát zpátky?",
+      "Nech obvod rozpojený. Najdi první závit, který se kříží s předchozím nebo míří opačně. Odviň drát až k němu. Naviň ho znovu stejným směrem jako na začátku. Vidíš deset stejně skloněných závitů?",
+    ]
+  - [
+      "Hlídej čas s dospělým",
+      "🧑 Jen dospělý spojí obvod, nejvýš na 5 s. Při zahřátí ho hned rozpojí. Po každém rozpojení počkej aspoň 1 min. Je baterie pořád teplá? Nechte ji odpojenou.",
+    ]
+  - [
+      "Drží sponka i bez proudu?",
+      "Přenes sponky na hrotu nad prázdnou misku. 🧑 Dospělý rozpojí obvod nejpozději po 5 s, i když ještě nejsi nad miskou. Zůstala na něm sponka? Započítej ji do nákladu jen jednou. Nech dospělého sponku sundat. Před dalším pokusem vrať všech 20 sponek do první misky.",
+    ]
+  - [
+      "Vrať se k deseti",
+      "Měň závity jen s rozpojeným obvodem. Přidej dalších 10 těsně vedle prvních. Pokračuj stejným směrem k hrotu. Po pokusu s 20 závity odviň posledních 10. Jsou ty první pořád na místě? Zopakuj pokus s 10 závity. Počet sponek zapiš do posledního řádku.",
     ]

@@ -12,6 +12,7 @@ Use reused thin card and books on a flat indoor table. Estimated material cost C
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Folds and protractor* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Box-section jib* and revise the trial instructions.
 - **v1.0** — Introduce *Box-section jib* as a Czech and English activity card with illustrations, a checked 3D model.
 

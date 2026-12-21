@@ -20,7 +20,7 @@ help: Help with the compass at a table. Close it after drawing.
 challenges:
   - Show Earth passing Mars.
   - Measure 2–4. Same direction as 1–2?
-  - Guess reversals with only Mars moving.
+  - Earth at 8. Guess turns for Mars at 10–12.
 how: 🛠️ Draw the orbits
 why: 💡 Why Mars seems to turn
 test: 🧪 Follow Mars among the stars
@@ -41,5 +41,8 @@ construction:
     ]
   - [
       "Join the planets",
-      "Draw the star line 0.5 cm below the top edge. Following the table, put the blue token on Earth and the red token on Mars. Draw a straight line from Earth through Mars up to the stars. For the last challenge, reset both tokens. Keep Earth still, move Mars on the same track and count direction changes.",
+      "Draw the star line 0.5 cm below the top edge. Following the table, put the blue token on Earth and the red token on Mars. Draw a straight line from Earth through Mars up to the stars. For the last challenge, leave Earth at 8. Count turns using only Mars at 10, 11 and 12. 💡 Missed the stars? Check the pair on the template. In the main test, move Earth two hours clockwise and Mars one hour clockwise each turn.",
     ]
+craft_link: Template
+craft_title: Planet tracks and star line
+craft_hint: "Put the blue token on the inner track and red on the outer one. Read one row at a time. Line the ruler up with the token centres. Hold it still, move the tokens aside and mark where the edge meets the star line. Label the crossing with the row number."

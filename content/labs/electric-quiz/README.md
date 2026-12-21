@@ -28,6 +28,7 @@ The [assembly](scripts/electric_quiz.py) models the [board dimensions](dimension
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Two themes for one quiz* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Electric quiz* and revise the trial instructions.
 - **v1.1** — Cite Education Above All for the matching quiz circuit.
 - **v1.1** — Add an awl or skewer for piercing the card, and add checked-science sources.

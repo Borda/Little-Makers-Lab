@@ -22,6 +22,7 @@ Estimated additional cost is CZK 0 with thin paper scraps and borrowed scissors,
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the adult mirror role and compare symmetry counts after unfolding.
 - **v3.0** — Add family play and discovery tasks to *Snowflake geometry* and revise the trial instructions.
 - **v2.1** — Show the three wedge folds, shared cut and mirror position in a linked picture guide.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.

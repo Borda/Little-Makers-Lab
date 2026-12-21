@@ -16,6 +16,7 @@ The [model](scripts/triangle_dome.py) checks ideal edge-to-edge panels and measu
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Six pieces and a height strip* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Triangle dome* and revise the trial instructions.
 - **v1.0** — Introduce *Triangle dome* as a Czech and English activity card with illustrations, a checked 3D model.
 

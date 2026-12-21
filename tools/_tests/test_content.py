@@ -297,9 +297,10 @@ def test_chapter_readings_keep_order_and_three_illustrated_cases(manifest: Path)
 def test_stage_drawings_and_cues(folder: Path) -> None:
     """Reject missing, repeated or blank stages and dropped adult cues across languages."""
     drawings = folder / "drawings"
-    files = sorted(drawings.glob("build-*.svg"))
-    assert [path.name for path in files] == [f"build-{i}.svg" for i in range(1, 5)]
     stages = build.read(folder / "langs/cs.yaml")["construction"]
+    assert stages and len(stages) % 4 == 0
+    files = [drawings / f"build-{i}.svg" for i in range(1, len(stages) + 1)]
+    assert set(files) == set(drawings.glob("build-*.svg"))
     translations = [build.read(folder / f"langs/{lang}.yaml")["construction"] for lang in LANGUAGES[1:]]
     signatures = set()
     for path, stage, *translated in zip(files, stages, *translations, strict=True):
@@ -310,7 +311,7 @@ def test_stage_drawings_and_cues(folder: Path) -> None:
             preview = drawing[0].get_pixmap(matrix=pymupdf.Matrix(0.6, 0.6))
             assert not preview.is_unicolor
             signatures.add(preview.digest)
-    assert len(signatures) == 4
+    assert len(signatures) == len(stages)
 
 
 @pytest.mark.parametrize("manifest", [pytest.param(path, id=path.parent.name) for path in CHAPTERS])

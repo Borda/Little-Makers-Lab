@@ -18,9 +18,9 @@ tools:
     alternative: scissors
 steps:
   - 🟨 Tape the wire under the head, 30 cm from its end. Wind 10 turns to the point.
-  - "Pick the empty bowl. 🧑 An adult joins the shorter end to the holder. Note your guesses."
-  - 🧑 An adult closes the circuit for 5 s. Lift clips over the dish. 🧑 Disconnect. Count them.
-  - ⏳ Wait 1 min per disconnect. Never reconnect it warm. Wind 10 more. Unwind 10.
+  - "Put 20 clips in one dish. 🧑 An adult joins the short end to the holder. Predict."
+  - 🧑 An adult connects for up to 5 s. Lift clips over the empty dish. 🧑 They disconnect. Count.
+  - ⏳ Rest 1 min each time. Never reconnect it warm. Test 20 turns, then 10 again.
 rows: [Turns, My guess, Clips]
 variants: [10 turns, 20 turns, 10 again]
 reason: Current in the turns makes the nail a magnet. Each turn adds a field, so 20 turns pull harder. Was your guess right? Scrapyard cranes work so.
@@ -50,4 +50,20 @@ construction:
   - [
       "Check the circuit",
       "Do the turns lie side by side without crossing? Is the point bare? Is the holder at least 20 cm from the nail? Use the same battery in every trial. The circuit stays open. The adult closes it only briefly, never for long.",
+    ]
+  - [
+      "Does the wire turn back?",
+      "Keep the circuit open. Find the first turn that crosses another or goes the other way. Unwind it and all the turns after it. Wind again in the original direction. Can you see ten turns sloping the same way?",
+    ]
+  - [
+      "Watch the time together",
+      "🧑 Only an adult closes the circuit, for at most 5 s. They disconnect at once if it warms up. Wait at least 1 min after every disconnection. Still warm? Leave the battery disconnected.",
+    ]
+  - [
+      "Still holding a clip?",
+      "Carry the clips on the point over the empty dish. 🧑 The adult disconnects within 5 s even if you are still moving. Count any stuck clip once. An adult takes it off. Put all 20 back in the first dish.",
+    ]
+  - [
+      "Back to ten",
+      "With the circuit open, wind 10 more turns the same way towards the point. Test 20. With the circuit open, unwind the last 10. Test the first 10 again. Record the count in the last row.",
     ]

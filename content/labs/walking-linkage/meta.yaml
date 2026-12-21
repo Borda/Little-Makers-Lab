@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: walking-linkage
 views:
   preview: { position: [-5, -24, 35], target: [12, 8, 0], scale: 30, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 12 cm
 comparison: drawings/compare.svg
+craft: drawings/craft.svg

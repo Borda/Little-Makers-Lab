@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: box-handle
 views:
   preview: { position: [24, -45, 28], target: [0, 0, 4], scale: 45, size: [1440, 880] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 4 cm / 7 cm
 comparison: drawings/compare.svg
+craft: drawings/craft.svg

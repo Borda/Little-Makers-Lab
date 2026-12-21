@@ -14,6 +14,7 @@ The Blender model measures the two 12 cm strips. The assumed radial clearance at
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Elbow and cord marks* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Muscle pair arm* and revise the trial instructions.
 - **v1.0** — Introduce *Muscle pair arm* as a Czech and English activity card with illustrations, a checked 3D model.
 

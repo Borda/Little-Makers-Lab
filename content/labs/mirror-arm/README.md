@@ -17,6 +17,7 @@ The digital model uses the same 16 cm first link, 7 cm second link, 2.5 cm crank
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Twin arms and scale* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Mirror arm* and revise the construction steps.
 - **v1.0** — Introduce *Mirror arm* with distinct syringe mounts and matched hydraulic circuits.
 

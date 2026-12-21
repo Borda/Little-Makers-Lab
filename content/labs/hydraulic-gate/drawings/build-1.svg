@@ -1,12 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<g stroke="#153449" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans, sans-serif" font-weight="bold">
-<rect x="34" y="21" width="201" height="165" rx="6" fill="#DAB78C"/>
-<path d="M22 186v13h358v-13" fill="#78AEAE"/>
-<path d="M231 186v-32h18v32" fill="#B68150"/>
-<path d="M164 146h199v8H164Z" fill="#F2B147"/><path d="M252 147l7 6m14-6 7 6m14-6 7 6m14-6 7 6m14-6 7 6" stroke="#BC5138"/>
-<path d="M236 146h8v37h-8Z" fill="#ffe795" stroke-width="2"/>
-<path d="M164 140v-12m76 12v-12m-76 6h76" stroke="#1B62A1" stroke-width="2"/>
-<text x="202" y="121" text-anchor="middle" font-size="24" fill="#1B62A1" stroke="none">5 cm</text>
-<path d="M250 145v40m-7-40h14m-14 40h14" stroke="#1B62A1"/><text x="263" y="175" font-size="24" fill="#1B62A1" stroke="none">3 cm</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" fill="none" stroke="#193949" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="30" y="58" width="336" height="60" fill="#edc181"/>
+  <path d="M54 58v60M150 58v60" stroke-dasharray="6 5"/>
+  <text x="54" y="48" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">B</text>
+  <text x="102" y="102" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">4 cm</text>
+  <text x="252" y="102" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">9 cm</text>
+  <path d="M30 133v17m0 -8h120m0 -9v17"/>
+  <text x="90" y="180" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">5 cm</text>
 </svg>

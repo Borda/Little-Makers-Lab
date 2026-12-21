@@ -23,6 +23,8 @@ The [model](scripts/diameter_sorter.py) checks the fixed aperture walls and comp
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Three circles for the lid* sheet and revise the illustrated instructions.
+
 - **v2.0** — Add family play and discovery tasks to *Sorting by diameter* and revise the trial instructions.
 
 - Drop cutting and craft supervision links and keep the practical notes.

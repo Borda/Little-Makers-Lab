@@ -11,10 +11,10 @@ tools:
   - item: ✂️ Nůžky a ✏️ tužka
   - item: 📏 Pravítko 30 cm
 steps:
-  - ✏️ Přelož papírový kruh Ø 6 cm třikrát. Nakresli 8 zubů a očísluj je 0 až 7. 🧑 Dospělý kolo vystřihne a vyrazí střed.
+  - ✏️ Přelož papírový kruh Ø 6 cm třikrát. Nakresli 8 zubů a čísluj je po směru hodin od 0 do 7. 🧑 Dospělý kolo vystřihne a vyrazí střed.
   - 🔩 Přichyť kolo nýtkem. 🟨 Proužek přilep špičkou k zubu.
   - Podle obrázku sestav páku s klínem. Připevni 🪵 párátko a 🟨 páku.
-  - "Seřiď dráhu podle obrázku. Odjisti proužek a otoč kolo na 0 před každou sérií 4 aut. Dlouhé auto slep ze dvou. Vyber, která auta projedou první."
+  - "Seřiď dráhu podle obrázku. Odjisti proužek a před každou sérií 4 aut nastav 0 k rysce vlevo. Dlouhé auto slep ze dvou. Vyber, která auta projedou první."
 rows: [Auta, Můj tip, Číslo na kole]
 variants: [4 krátká, 4 dlouhá, 4 krátká znovu]
 reason: Bok auta tlačí na klín, páka posune kolo o zub a proužek ho drží. Páka se vrátí až po projetí auta. Vyšel ti tip? Podobně počítá turniket.
@@ -31,11 +31,11 @@ gap: Délka auta
 construction:
   - [
       "Nakresli zuby",
-      "Papírový kruh Ø 6 cm přelož třikrát napůl. Rozlož ho a přenes obrys i konce přehybů na karton. Na osmi paprscích odměř 6 mm dovnitř. Od každé značky veď čáru k příslušnému konci přehybu a šikmou čáru ke špičce dalšího zubu podle obrázku a napiš 0 až 7. 🧑 Dospělý kolo vystřihne a vyrazí střed.",
+      "Obkresli kolo ze šablony nebo ho narýsuj. K tomu přelož papírový kruh Ø 6 cm třikrát napůl. Rozlož ho a přenes obrys i konce přehybů na karton. Na osmi paprscích odměř 6 mm dovnitř. Od každé značky veď čáru k příslušnému konci přehybu a šikmou čáru ke špičce dalšího zubu podle obrázku. Od nuly vlevo piš 1 až 7 po směru hodin. 🧑 Dospělý kolo vystřihne a vyrazí střed.",
     ]
   - [
       "Připevni kolo",
-      "Na podložce označ střed 6 cm od levé hrany a 4,5 cm od zadní. Středem kola a podložky protáhni nýtek. 🧑 Dospělý ho volně rozevře a přelepí. Přilep tenký proužek 4 × 0,8 cm špičkou k zadnímu zubu. Točí se kolo jen jedním směrem?",
+      "Na podložce označ střed 6 cm od levé hrany a 4,5 cm od zadní. Středem kola a podložky protáhni nýtek. 🧑 Dospělý ho volně rozevře a přelepí. Přilep tenký proužek 4 × 0,8 cm špičkou k zadnímu zubu. Natoč nulu doleva. Vedle ní udělej na podložce rysku. Točí se kolo jen jedním směrem?",
     ]
   - [
       "Postav páku",
@@ -43,5 +43,8 @@ construction:
     ]
   - [
       "Připrav dráhu",
-      "Prstem odtlač klín, až kolo cvakne. Podél špičky nakresli čáru. Auto postav k čáře a 📏 pravítko přilož z druhé strany. Nadzvedni proužek u kola. Otoč kolo na 0 a proužek pusť. Projede auto bez drhnutí?",
+      "Prstem odtlač klín, až kolo cvakne. Podél špičky nakresli čáru. Auto postav k čáře a 📏 pravítko přilož z druhé strany. Nadzvedni proužek u kola. Nastav 0 k rysce a proužek pusť. Po průjezdu auta čti číslo u rysky. 💡 Přeskočilo kolo víc zubů? Posuň pravítko o kousek od klínu a začni znovu na 0.",
     ]
+craft_title: Kolo a páka počítadla
+craft_link: Šablona
+craft_hint: Dospělý vystřihne kolo z kartonu silného 3 mm. Přenes čísla a křížek. Z téhož kartonu je pět vrstev klínu. Na tenký karton přenes proužek a ramena. Čárka ukazuje střed krátkého ramena.

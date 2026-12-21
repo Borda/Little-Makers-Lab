@@ -12,6 +12,7 @@ Use reused card and books on a flat indoor table. Estimated material cost CZK 50
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Roof folds and ends* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Folded-plate roof* and revise the trial instructions.
 - **v1.0** — Introduce *Folded-plate roof* as a Czech and English activity card with illustrations, a checked 3D model.
 

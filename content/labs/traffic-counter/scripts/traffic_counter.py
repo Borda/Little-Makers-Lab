@@ -57,8 +57,10 @@ def _wheel(d, orientation):
     # Centre each digit between radial cuts, clear of the split pin and the pawl.
     ink = material("Pencil marks", (0.015, 0.025, 0.035), (22, 22, 24), 0.001)
     radius = inner * 0.72
+    # A tooth moves anticlockwise past the fixed left tick, so numbers increase clockwise.
+    box("Count tick", (cx - outer - 0.6, cy, depth + 0.002), (0.8, 0.12, 0.004), ink, 0)
     for number in range(d["teeth"]):
-        angle = orientation + (number + 0.5) * 2 * pi / d["teeth"]
+        angle = pi + orientation + (0.5 - number) * 2 * pi / d["teeth"]
         bpy.ops.object.text_add(
             location=(cx + radius * cos(angle), cy + radius * sin(angle), depth + thickness + 0.002)
         )

@@ -531,10 +531,10 @@ def _card_fields(folder: Path, text: dict, ages: range, project: dict) -> dict[s
 
 
 def _add_construction(folder: Path, meta: dict, text: dict, fields: dict[str, str], body: str) -> str:
-    """Fill the four construction stages and insert their page before any extension."""
+    """Group illustrated stages in fours before any optional extension."""
     stages = text.get("construction")
-    if meta["layout"] != "card" or not isinstance(stages, list) or len(stages) != 4:
-        raise ValueError("Provide four construction stages on a card.")
+    if meta["layout"] != "card" or not isinstance(stages, list) or not stages or len(stages) % 4:
+        raise ValueError("Provide complete groups of four construction stages on a card.")
     for i, stage in enumerate(stages, 1):
         if not isinstance(stage, list) or len(stage) != 2 or not all(isinstance(v, str) and v.strip() for v in stage):
             raise ValueError(f"Construction stage {i} needs a heading and instruction.")
@@ -552,7 +552,27 @@ def _add_construction(folder: Path, meta: dict, text: dict, fields: dict[str, st
                 break
         fields[f"build_image{i}"] = _illustration(folder, f"drawings/build-{i}.svg", f"build-{i}")
     fields["how"] = r"🛠️ \underline{" + fields["construction_link"] + "}"
-    construction = (TEMPLATES / "construction.tex").read_text(encoding="utf-8")
+    template = (TEMPLATES / "construction.tex").read_text(encoding="utf-8")
+    pages = []
+    count = len(stages) // 4
+    for number in range(1, count + 1):
+        steps = "\n".join(
+            rf"\buildstage{{{i}}}{{@@build_image{i}@@}}{{@@build_title{i}@@}}{{@@build_text{i}@@}}"
+            for i in range(4 * number - 3, 4 * number + 1)
+        )
+        links = ["construction_return"]
+        if number > 1:
+            links.insert(0, "construction_previous")
+        if number < count:
+            links.append("construction_next")
+        navigation = r"\hfill".join(rf"\underline{{@@{key}@@}}" for key in links)
+        heading = "@@construction_title@@" + (f" {number}/{count}" if count > 1 else "")
+        pages.append(
+            template.replace("@@build_stages@@", steps)
+            .replace("@@build_heading@@", heading)
+            .replace("@@build_navigation@@", navigation)
+        )
+    construction = "\n".join(pages)
     if "extension" in meta:
         return body.replace(r"\extensionpage", construction + "\n" + r"\extensionpage")
     return body + "\n" + construction
@@ -587,19 +607,28 @@ def _fill_template(layout: str, body: str, fields: dict[str, str]) -> str:
     return re.sub(r"@@(\w+)@@", lambda match: fields[match[1]], template)
 
 
-def _link_construction(doc: pymupdf.Document, labels: dict) -> None:
-    """Link the card to its construction page and back."""
-    for index, key in enumerate(("construction_link", "construction_return")):
+def _link_construction(doc: pymupdf.Document, labels: dict, count: int) -> None:
+    """Connect successive picture pages and give each one a route back to the trial."""
+    for index in range(count + 1):
         page = doc[index]
-        (rect,) = page.search_for(labels[key])
-        page.insert_link({"kind": pymupdf.LINK_GOTO, "from": rect, "page": 1 - index})
+        links = {"construction_link": 1} if index == 0 else {"construction_return": 0}
+        if index > 1:
+            links["construction_previous"] = index - 1
+        if 0 < index < count:
+            links["construction_next"] = index + 1
+        for key, target in links.items():
+            (rect,) = page.search_for(labels[key])
+            page.insert_link({"kind": pymupdf.LINK_GOTO, "from": rect, "page": target})
 
 
 def _card_bookmarks(doc: pymupdf.Document, meta: dict, text: dict, labels: dict, expected: int) -> None:
     """Bookmark the card with its optional construction and extension pages."""
     entries = [[1, text["title"], 1]]
     if "construction" in text:
-        entries.append([2, labels["construction_title"], 2])
+        count = len(text["construction"]) // 4
+        for number in range(1, count + 1):
+            title = labels["construction_title"] + (f" {number}/{count}" if count > 1 else "")
+            entries.append([2, title, number + 1])
     if "extension" in meta:
         entries.append([2, text["extension_title"], expected])
     doc.set_toc(entries)
@@ -661,7 +690,7 @@ def _link_forward(doc: pymupdf.Document, meta: dict, text: dict, labels: dict, l
             label = label.removesuffix(" →")
         _footer_link(page, 201, 246 if shared_slot else 281, label, target)
         if shared_slot:
-            _footer_link(page, 246, 288, text["craft_link"], len(doc) - 1)
+            _footer_link(page, 252, 294, text["craft_link"], len(doc) - 1)
 
 
 def _assemble_pdf(folder: Path, body: str, expected: int, meta: dict, text: dict, labels: dict, project: dict) -> None:
@@ -673,7 +702,7 @@ def _assemble_pdf(folder: Path, body: str, expected: int, meta: dict, text: dict
         for page in doc:
             footer(page, project)
         if "construction" in text:
-            _link_construction(doc, labels)
+            _link_construction(doc, labels, len(text["construction"]) // 4)
         if layout == "card" and expected > 1:
             _card_bookmarks(doc, meta, text, labels, expected)
         if layout == "guide":
@@ -690,12 +719,13 @@ def _assemble_pdf(folder: Path, body: str, expected: int, meta: dict, text: dict
             with pymupdf.open() as template:
                 template.insert_pdf(doc, from_page=last_instruction if layout == "guide" else len(doc) - 1)
                 template.save(folder / "out/template.pdf", garbage=4, deflate=True)
+        # Scan the body before adding a footer that may itself say “Template”.
+        if "craft" in meta and layout == "card":
+            for index in range(len(doc) - 1):
+                _link_sheet_terms(doc[index], labels, len(doc) - 1)
         if layout == "guide" or "extension" in meta:
             _link_forward(doc, meta, text, labels, last_instruction)
         if "craft" in meta:
-            if layout == "card":
-                for index in range(len(doc) - 1):
-                    _link_sheet_terms(doc[index], labels, len(doc) - 1)
             if layout == "card" and "extension" not in meta:
                 _footer_link(doc[0], 201, 288, text["craft_link"], len(doc) - 1)
             _footer_link(doc[-1], 201, 281, labels["back_to_lab"], 0)
@@ -727,7 +757,7 @@ def typeset(folder: Path, meta: dict, text: dict, labels: dict, project: dict, i
     body = (folder / "layout.tex").read_text(encoding="utf-8")
     if "construction" in text or any((folder / "drawings").glob("build-*.svg")):
         body = _add_construction(folder, meta, text, fields, body)
-        expected += 1
+        expected += len(text["construction"]) // 4
     if "extension" in meta:
         body = _add_extension(folder, meta, fields, body)
         expected += 1

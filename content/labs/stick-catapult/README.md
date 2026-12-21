@@ -12,6 +12,7 @@ The arm is 12 cm long. The pivot settings are 6 and 8 cm from the left edge of t
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Where will the pom-pom land?* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Stick catapult* and revise the trial instructions.
 - **v1.0** — Introduce *Stick catapult* as a Czech and English activity card with illustrations, a checked 3D model.
 

@@ -18,6 +18,7 @@ The 2.5 cm eraser fits the 7.70 cm open rear. The 3 cm wheels clear the tabletop
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Tipper parts and height gauge* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Tipper lorry* and revise the trial heading.
 - **v1.2** — Mark the eraser’s starting position and measure the bed at first slip or record no slip.
 - **v1.1** — Shorten the English text to fit the printable layout.

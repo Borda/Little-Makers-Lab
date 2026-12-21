@@ -24,6 +24,7 @@ Use scrap paper and card, part of a tissue, a bendy straw and tape. Estimated ma
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Propeller, sleeve and fringe* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Crank propeller* and revise the construction steps.
 - **v1.1** — Add a paper sleeve item, reword the steps and reason, and add a walkthrough drawing.
 - **v1.0** — Reuse shared 3D helpers for mesh construction.

@@ -18,6 +18,7 @@ The nominal cross slot passes a 3 mm pin through both full revolutions. The 1.6 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Climber body and slider* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Rung climber* and revise the trial instructions.
 - **v1.0** — Introduce *Rung climber* as a Czech and English activity card with illustrations, a checked 3D model.
 

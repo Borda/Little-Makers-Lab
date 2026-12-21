@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: stair-light
 views:
   preview: { position: [-2, -15, 33], target: [0, -1.0, 0], scale: 27, size: [1440, 900] }
@@ -10,3 +10,4 @@ verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 6 cm
+craft: drawings/craft.svg

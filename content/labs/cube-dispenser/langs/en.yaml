@@ -10,7 +10,7 @@ tools:
 steps:
   - Fold a 21 × 10 cm strip into a chute 10 cm tall and 4.4 × 4.4 cm inside. 🧑 An adult cuts two opposite full-width openings, 4.4 cm high from the bottom.
   - 🟨 Tape the chute to the box, front over the tray. Tape three cubes in a row. Slide the row up to the rear opening. Mark the start. Load two cubes from above.
-  - Tape a 4 × 1.4 cm card stop upright on the row, 1 cm from the chute. Push until the stop touches. Record how many cubes fell. Reset and refill to two.
+  - Tape a 4 × 1.4 cm card stop upright on the row, 1 cm from the chute. Push until the stop touches. Record how many cubes fell. Reset the row. Slide any protruding cube back. Refill to two.
   - ✅ Do three trials at each stop distance. Try 1 cm, then 3 cm, then 5 cm. Stop if a cube jams.
 rows: [Travel, My guess, Three counts]
 variants: [1 cm, 3 cm, 5 cm]
@@ -19,7 +19,7 @@ help: Cut the openings. Secure the box. Empty the chute if a block jams.
 challenges:
   - "Choose an order. Call the cube count."
   - "What shortest stroke gave one cube each time?"
-  - "Predict 0.5 cm shorter. Reset and refill to two. Try three times."
+  - "Predict for 0.5 cm less. Reset as above. Try three times."
 how: 🛠️ Build a dispenser
 why: 💡 Understand how blocks swap
 test: 🧪 Try three distances
@@ -27,18 +27,53 @@ improve: 🚀 Improve dispensing
 gap: Block width
 construction:
   - [
-      "Make a square chute",
-      "Draw a 21 × 10 cm strip on the cardboard. On the side that will face inwards, mark every 4.5 cm: 4.5 – 9 – 13.5 – 18 cm. The rest is the glue flap. Fold the card on the marks along the ruler, glue it into a square tube and tape the seam. Does a cube slide in freely? 🧑 Have an adult cut away the full width of two opposite walls up to 4.4 cm from the bottom.",
+      "Mark the folds",
+      "Trace the pattern on thin card or draw a 21 × 10 cm strip. Mark 4.5, 9, 13.5 and 18 cm along both long edges. Join opposite marks. Leave 3 cm for the flap.",
     ]
   - [
-      "Set it on the edge",
-      "🧑 Have an adult secure the box. Line up the front opening with the edge above the tray. Tape both side walls to the box. Leave both openings clear.",
+      "Point out two openings",
+      "Lay the flap on your right. Mark 4.4 cm up from the bottom in the second and fourth panels from the left. 🧑 An adult cuts out both marked areas across the full panel width. Are the other walls intact?",
     ]
   - [
-      "Join three cubes",
-      "Line up three 4 cm cubes and tape across both joins. Slide the row up to the rear opening of the chute. Mark the box at the back end of the row.",
+      "Tape the chute",
+      "Fold the walls against a ruler. Wrap the flap outside the first wall. Tape the join. Look down from above. Measure the inside width both ways. Look for a 4.4 × 4.4 cm square.",
     ]
   - [
-      "Add a stop",
-      "Measure 1 cm back from the chute along the row. Tape a piece of card 4 cm wide and 1.4 cm tall upright across the row. Load two cubes from above. If they jam, call an adult.",
+      "Try one block",
+      "Stand the chute on the table. Lower a 4 cm block into it. Does it reach the table? Lift the chute. 💡 Sticking? Let an adult empty the chute. Square the corners and retape the join outside.",
     ]
+  - [
+      "Mount the chute",
+      "🧑 An adult secures the box next to the tray. Set the front opening at the edge above the tray. Tape both solid side walls to the box. Can you see through from the back?",
+    ]
+  - [
+      "Join three blocks",
+      "Line up three 4 cm blocks with no gaps. Tape both joins. Run a finger along the row. Check for loose tape ends.",
+    ]
+  - [
+      "Mark the start",
+      "Slide the front of the row up to the rear opening. Stop flush with the wall. Mark the box at the back end of the row. Pull the row away and find the start again using the mark.",
+    ]
+  - [
+      "Mark three distances",
+      "Measure along the top of the row from the end nearest the chute each time. Mark 1, 3 and 5 cm. The third mark falls on the second block.",
+    ]
+  - [
+      "Add the stop",
+      "Stand a piece of card 4 cm wide and 1.4 cm high across the 1 cm mark. Tape it from behind. Push the row into the empty chute up to the stop. Return it to the start.",
+    ]
+  - [
+      "Load the chute",
+      "Lower one block into the chute. Add a second on top. Both should lie flat. Keep the back end of the row at the mark. 💡 Block hanging at an angle? Stop. An adult empties the chute.",
+    ]
+  - [
+      "Try one push",
+      "Push the row to the stop. Count the blocks on the tray. Record even a zero. Return to the mark. After a zero, gently slide any protruding block back under the top one. Sticking? Stop and call an adult. Top up to two blocks. After three pushes move the stop to 3 cm, then to 5 cm.",
+    ]
+  - [
+      "If a block jams",
+      "Stop pushing. 🧑 An adult empties the chute. Check the corners, clear openings and smooth joins in the row. Try one block without the row again. Does it slide freely? Only then restore the same setting and repeat the trial.",
+    ]
+craft_title: Chute and stop
+craft_link: Pattern
+craft_hint: Trace the outline and dashed folds. An adult cuts out both crossed areas. Tape the yellow flap on the outside. The green piece is the stop. Align the top edge of the scale with the front of the row of blocks.

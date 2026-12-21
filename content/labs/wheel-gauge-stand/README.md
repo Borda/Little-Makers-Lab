@@ -12,6 +12,7 @@ The nominal 10 cm disc sits on an axle 8 cm from the table. The pointer is level
 
 ## 📝 Changelog
 
+- **v2.1** — Repeat the second axle setting without moving the pointer.
 - **v2.0** — Add family play and discovery tasks to *Wheel in a gauge stand* and revise the trial heading.
 - **v1.0** — Introduce *Wheel in a gauge stand* as a Czech and English activity card with illustrations, a checked 3D model.
 

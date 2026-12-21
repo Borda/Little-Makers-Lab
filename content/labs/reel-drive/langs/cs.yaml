@@ -39,7 +39,7 @@ steps:
     ]
   - [
       ⬇️ Navlékni a spoj,
-      "Zapíchni osy svisle do modelíny, asi 4,5 cm od sebe a 1,5 cm hluboko. Navlékni podložky a cívky. Nahoře u kraje udělej čárky. Zkus, zda se obě volně točí. 🧑 Dospělý nasadí gumičku bez překřížení do žlábků.",
+      "Zapíchni osy svisle do modelíny, asi 4,5 cm od sebe a 1,5 cm hluboko. Navlékni podložky a cívky. Nahoře u kraje udělej čárky. Zkus, zda se obě volně točí. 🧑 Dospělý nasadí gumičku bez překřížení do žlábků. Ověř z boku, že osy zůstaly svisle.",
     ]
 tips:
   - Nakresli dvě figurky na kartičky 2 × 3 cm a 1,5 × 2 cm. Dole ohni 5 mm na patku. Přilep je na cívky vedle os, naproti čárkám. Patky nesmí přečnívat přes okraj.
@@ -57,7 +57,7 @@ trial_steps:
 log: Kolikrát se otočila druhá cívka?
 measure: "Zapiš otáčky druhé cívky s přesností na půl otáčky. Který tip byl nejblíž?"
 columns: [Otáčím jednou, Můj tip (ot.), 1. měření (ot.), 2. měření (ot.)]
-stop: "Když se osa viklá nebo gumička sjíždí, zastav. 🧑 Popros dospělého o kontrolu."
+stop: "Když se osa nakloní či viklá nebo gumička sjíždí, zastav. 🧑 Popros dospělého o kontrolu. Po opravě zopakuj měření."
 science: 💡 Pochop rychlost cívek
 explain: "Když gumička neklouže, projede kolem obou cívek za stejnou dobu stejně dlouhý kus. Malá cívka má kratší obvod v žlábku. Aby po něm tento kus gumičky projel, musí se malá cívka otočit víckrát. Kde to vidíš ve své tabulce?"
 fix: Když se převod zadrhává
@@ -68,7 +68,7 @@ checks:
     ]
   - [
       Gumička utíká ze žlábku,
-      "🧑 Dospělý ji sundá. Srovnej osy svisle a žlábky do stejné výšky. Když je gumička volná, posuň osy trochu od sebe.",
+      "🧑 Dospělý ji sundá. V modelíně srovnej osy svisle, asi 4,5 cm od sebe. Srovnej žlábky do výšky podle obrázku. 🧑 Dospělý gumičku znovu nasadí jen lehce napnutou.",
     ]
 tasks: 🚀 Vylepši kolotoč
 improve: "Ať kamarád tipne, kolikrát se otočí malá figurka při jedné otáčce velké cívky. Předveď to. Ukaž oba žlábky a pomocí tabulky vysvětli výsledek."

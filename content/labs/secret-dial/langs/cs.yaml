@@ -9,16 +9,16 @@ tools:
   - item: ✂️ Nůžky se zaoblenou špičkou
   - item: ✏️ Tužka
 steps:
-  - Obkresli obě misky. Menší kruh obkresli i doprostřed většího. 🧑 ✂️ Vystřihni oba kotouče.
-  - Slož je na sebe. Na oba obvody rovnoměrně napiš A–Z po směru hodinových ručiček. Stejná písmena zarovnej.
-  - 🔄 Vnitřní kotouč posuň, až je jeho D u vnějšího A. Dál už jím netoč.
+  - Obkresli obě misky. Menší kruh obkresli i doprostřed většího. Nebo vytiskni šablonu. 🧑 ✂️ Vystřihni oba kotouče.
+  - Malý kotouč polož do obrysu. Na ruční kotouče napiš A–Z rovnoměrně po směru hodinových ručiček. Stejná písmena zarovnej.
+  - 🔄 Otoč vnitřní kotouč doleva. Zastav, až je jeho D u vnějšího A.
   - ✅ Vyber favorita z W, X a Z. Tipni znaky pro všechny. Najdi je venku a zapiš protějšky uvnitř.
 rows: [Původní znak, Můj tip, Nový znak]
 variants: [W, X, Z]
 reason: Po 26 písmenech se kruh uzavře, a proto za Z přijde A. Otočený vnitřní kotouč posune všechna písmena stejně, takže šifruješ pořád stejně.
 help: Dohlédněte na stříhání a pomozte rozložit 26 znaků kolem kruhu.
 challenges:
-  - Ukaž, kde abeceda začne znovu.
+  - Ukaž, kde po Z znovu najdeš A.
   - Zašifruj své jméno bez diakritiky.
   - Tipni posun Y o 1 a 2 kroky. Mezi pokusy srovnej stejná písmena.
 how: 🛠️ Slož číselník
@@ -26,6 +26,19 @@ why: 💡 Pochop návrat na začátek
 test: 🧪 Vyzkoušej tři znaky
 improve: 🚀 Vylepši šifru
 gap: Posun
+craft_title: Kotouče k vystřižení
+craft_hint: Vytiskni na tvrdý papír. S dospělým vystřihni kotouče 1 a 2 po silném obrysu. Menší polož do tenkého kruhu na větším. Srovnej obě A.
+craft_link: Šablona
+extension_title: Zpráva pro kamaráda
+extension_question: 🔮 Odhadni – Jak se změní krátký vzkaz, když každé písmeno posuneš o tři místa?
+extension_supplies: Asi 10 min navíc · číselník, tužka a dva kousky papíru
+extension_skill: Při šifrování čti zvenku dovnitř. Při čtení vzkazu postupuj opačně.
+extension_step1: Zarovnej vnitřní D s vnějším A. Hraješ s kamarádem? Ukaž mu nastavení. Na jeden papír napiš krátký vzkaz bez háčků a čárek, třeba pozvání na svačinu.
+extension_step2: Najdi písmena vzkazu na vnějším kotouči. Na druhý papír přepiš jejich vnitřní protějšky. Mezery ponech. Předej kamarádovi přepsaný vzkaz a číselník.
+extension_step3: Kamarád přidrží kotouče ve stejném nastavení. Písmena vzkazu hledá uvnitř a zapíše jejich vnější protějšky. Zkoušíš to bez pomoci? Zakryj původní vzkaz a přečti přepsaný stejným postupem.
+extension_test: Odkryj původní vzkaz. Shodují se písmena i mezery? Pak zarovnej obě A a začni znovu s jiným vzkazem.
+extension_reason: Ve stejném nastavení zůstanou dvojice vedle sebe. Když je čteš opačným směrem, vrátíš se ke stejným písmenům jako na počátku.
+extension_prompt: Zapiš svůj tip a porovnej ho s přepsaným vzkazem.
 construction:
   - [
       "Obkresli misky",
@@ -41,5 +54,5 @@ construction:
     ]
   - [
       "Nastav posun",
-      "Přidrž velký kotouč. Malým otoč doleva o tři místa, až bude jeho D u velkého A. Zkontroluj, že malý kotouč stále sedí v obrysu. Přidrž ho prstem.",
+      "Přidrž velký kotouč. Malým otoč doleva o tři místa, až bude jeho D u velkého A. Kotouče nespojuj. Přidrž prstem střed malého kotouče. 💡 Ujel ti? Srovnej jeho okraj s obrysem po celém kruhu. Znovu zkontroluj D u A.",
     ]

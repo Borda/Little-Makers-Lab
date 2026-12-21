@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: cam-dancer
 views:
   preview: { position: [32, -60, 34], target: [0, 0, 13], scale: 48, size: [1440, 930] }
@@ -11,3 +11,4 @@ layout: card
 image: drawings/cover.svg
 caption: 7 cm
 comparison: drawings/profiles.svg
+craft: drawings/craft.svg

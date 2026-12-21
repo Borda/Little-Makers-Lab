@@ -12,6 +12,7 @@ Use reused card scraps and tape on a flat indoor table. Estimated material cost 
 
 ## 📝 Changelog
 
+- **v3.0** — Add the printable *Seat, rails and ribs* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Teddy's chair* and revise the trial instructions.
 - **v1.0** — Introduce *Teddy's chair* as a Czech and English activity card with illustrations, a checked 3D model.
 

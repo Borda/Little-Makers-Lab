@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300">
+  <rect x="2" y="2" width="378" height="148" rx="14" fill="#F2F9FC"/>
+  <rect x="400" y="2" width="378" height="148" rx="14" fill="#F2FAF7"/>
+  <g stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- The torch stays on the book and lights the paper below its lens. -->
+    <path d="M22 106h336" fill="none" stroke="#90A9AA"/>
+    <path d="M41 78l68-16 66 16-68 21z" fill="#C18F4A"/>
+    <path d="M41 78v15l66 22 68-21V78l-68 21z" fill="#4B6D78"/>
+    <path d="M45 84l62 21 63-20v6l-63 19-62-20z" fill="#EFD3A0" stroke="none"/>
+    <path d="M171 111l76-17 84 19-77 20z" fill="#FFF8DF"/>
+    <ellipse cx="249" cy="112" rx="29" ry="7" fill="#FBD578" stroke="none"/>
+    <path d="M81 35l77 29-8 20-76-30z" fill="#214B62"/>
+    <path d="M77 40l72 27" stroke="#6E9BA5"/>
+    <ellipse cx="154" cy="74" rx="6" ry="12" transform="rotate(22 154 74)" fill="#FFE39A"/>
+    <path d="M166 78l58 29m-54-36 107 36" stroke="#BB7427" stroke-dasharray="5 6" fill="none"/>
+    <path d="M216 48q17-19 34 0-17 18-34 0z" fill="#FFFFFF"/>
+    <circle cx="233" cy="48" r="5" fill="#1C62A4" stroke="none"/>
+    <path d="M236 61l12 37" stroke="#1C62A4" stroke-dasharray="3 5"/>
+    <!-- The table edge hides the card during each pause in the light-free route. -->
+    <path d="M417 87h344v14H417z" fill="#D9E7E5" stroke="#90A9AA"/>
+    <rect x="441" y="25" width="62" height="54" rx="4" fill="#FFC24D"/>
+    <path d="M529 49v66m-10-10 10 10 10-10" stroke="#1C62A4" fill="none"/>
+    <rect x="550" y="103" width="53" height="34" rx="4" fill="none" stroke="#835315" stroke-dasharray="4 5"/>
+    <path d="M686 47q17-19 34 0-17 18-34 0z" fill="#FFFFFF"/>
+    <circle cx="703" cy="47" r="5" fill="#1C62A4" stroke="none"/>
+    <path d="M690 48l-170 11" stroke="#1C62A4" stroke-dasharray="3 6"/>
+    <path d="M686 81l60 7-5 41-60-7z" fill="#FFFFFF"/>
+    <path d="M694 103l15 2m4-8-3 21" fill="none"/>
+    <path d="M727 113l10-17 7 4-11 17-8 3z" fill="#FFC24D"/>
+  </g>
+  <!-- Each second occupies 45 units. Yellow is visible, grey is a pause. -->
+  <rect x="2" y="161" width="776" height="137" rx="14" fill="#F2F9FC"/>
+  <g fill="#153449">
+    <text x="122.5" y="192" font-size="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold">T</text>
+    <text x="437.5" y="192" font-size="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold">A</text>
+    <text x="707.5" y="192" font-size="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold">E</text>
+    <text x="122.5" y="275" font-size="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold">3 s</text>
+    <text x="257.5" y="275" font-size="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold">3 s</text>
+    <text x="347.5" y="275" font-size="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold">1 s</text>
+    <text x="392.5" y="275" font-size="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold">1 s</text>
+    <text x="482.5" y="275" font-size="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold">3 s</text>
+    <text x="617.5" y="275" font-size="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold">3 s</text>
+    <text x="707.5" y="275" font-size="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold">1 s</text>
+  </g>
+  <g fill="#FFC24D" stroke="#835315" stroke-width="3">
+    <rect x="55" y="211" width="135" height="25" rx="4"/>
+    <rect x="325" y="211" width="45" height="25" rx="4"/>
+    <rect x="415" y="211" width="135" height="25" rx="4"/>
+    <rect x="685" y="211" width="45" height="25" rx="4"/>
+  </g>
+  <path d="M190 224h135m45 0h45m135 0h135" stroke="#576F80" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
+  <path d="M257.5 203v40m360-40v40" stroke="#1C62A4" stroke-width="4" stroke-linecap="round"/>
+</svg>
