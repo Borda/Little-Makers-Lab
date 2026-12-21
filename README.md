@@ -204,7 +204,7 @@ Each lab’s `build/models/<name>/render.json` records fingerprints of the scene
 
 ### Illustrated books
 
-Choose the illustrated PDF for the 3D views of finished projects. Choose the smaller vector PDF for diagrams without rendered images. Both editions contain all activities, instructions and printable templates.
+The main download on the [Czech](https://borda.github.io/Little-Makers-Lab/cs/) and [English](https://borda.github.io/Little-Makers-Lab/en/) sites is **Compact**. It keeps the 3D pictures at their original pixel dimensions and uses JPEG quality 92 for a smaller download. Choose **Original** for lossless 3D renders or **Vector** for diagrams without rendered images. All three include the same activities, navigation and full-size templates. Print templates at 100% and check the calibration square.
 
 To print from the original lossless renders, run these commands from the repository root. The first build can take a long time. The second language reuses the same verified Blender output.
 
@@ -214,7 +214,11 @@ make illustrated LANG_CODE=cs
 make illustrated LANG_CODE=en
 ```
 
-Open `build/illustrated/cs/book.pdf` or `build/illustrated/en/book.pdf`. Run only the matching command if you need one language. The website editions use JPEG compression for rendered pictures and keep the diagrams, text and templates as vectors.
+Open `build/illustrated/cs/book.pdf` or `build/illustrated/en/book.pdf`. Run only the matching command if you need one language. To create the compact download from the finished Czech book, run the following command. Substitute `en` in both paths for English. The script checks the size reduction, page count, bookmarks, links, page sizes and image dimensions before replacing the compact copy.
+
+```bash
+.venv/bin/python tools/compact.py build/illustrated/cs/book.pdf build/compact/cs/book.pdf
+```
 
 ### Book builds on GitHub
 
@@ -226,11 +230,11 @@ The [Build book workflow](.github/workflows/build-book.yaml) runs pytest on pull
 | ----------- | ------------------------------ | --------------------------------- | ------------------------------------ |
 | Vector      | Language in `editions.txt`     | Complete book in that language    | `make book LANG_CODE=en VECTOR=1`    |
 | Illustrated | Chapter in `content/chapters/` | One archive with all translations | `make chapter vehicles LANG_CODE=cs` |
-| Illustrated | Language in `editions.txt`     | One complete illustrated book     | `make illustrated LANG_CODE=en`      |
+| Illustrated | Language in `editions.txt`     | Original and compact books        | `make illustrated LANG_CODE=en`      |
 
 The workflow caches uv downloads and pre-commit environments. Illustrated jobs restore the latest available PNGs and manifests for their chapter, then verify each requested image before reuse. These caches exclude Blender scenes and published PDFs.
 
-Each chapter job reads the languages from `make list FORMAT=json`. It renders once in Czech and typesets later editions with `REUSE_RENDERS=1`. A missing or stale image stops that pass. The artifact `chapter-<slug>-illustrated` contains `<language>/chapter-<slug>.pdf` for every enabled language. A full run also saves each chapter body before standalone page numbers and contents are added. One assembly job per language combines the bodies with shared artwork, adds navigation and verifies the illustrated book without TeX or Blender.
+Each chapter job reads the languages from `make list FORMAT=json`. It renders once in Czech and typesets later editions with `REUSE_RENDERS=1`. A missing or stale image stops that pass. The artifact `chapter-<slug>-illustrated` contains `<language>/chapter-<slug>.pdf` for every enabled language. A full run saves each chapter body with lossless pictures before applying JPEG compression and adding standalone page numbers and contents to the chapter download. One assembly job per language combines the bodies with shared artwork, adds navigation and verifies the illustrated book without TeX or Blender. The same job creates the compact copy and uploads separate `book-<language>-illustrated` and `book-<language>-compact` artifacts.
 
 Each build checks page size, artwork, lab bookmarks and links from the chapter map and contents. Up to ten illustrated chapters render at once. Each vector job checks all the chapter exports while assembling the book and uploads only the book.
 
@@ -255,17 +259,17 @@ Open [the Czech site](http://127.0.0.1:8000/Little-Makers-Lab/) or [the English 
 
 Use `make docs` for a strict static build in `build/site/`. The docs profile needs no Blender or TeX. To use extracted workflow artifacts instead, run `make docs ARTIFACTS=build/artifacts` with each artifact in its own named directory. Missing inputs stop the build.
 
-Full workflow runs assemble the website from the same run’s PDF artifacts. Only pushes to `main` in `Borda/Little-Makers-Lab` publish books and deploy the site. Select **GitHub Actions** as the source in **Settings → Pages** before the first deployment. Pull requests and complete manual runs build the Pages artifact for inspection. Filtered runs skip the site. Local builds and inspection artifacts keep their own book downloads.
+Full workflow runs assemble the website from the same run’s PDF artifacts. Only pushes to `main` in `Borda/Little-Makers-Lab` publish books and deploy the site. Select **GitHub Actions** as the source in **Settings → Pages** before the first deployment. Pull requests and complete manual runs build the Pages artifact for inspection. Filtered runs skip the site. Self-contained workflow previews include Compact and Vector to stay within the 1 GB site budget. The original remains a separate workflow artifact. Local builds without `ARTIFACTS` offer all available editions, falling back to the original and then the vector book when Compact is unavailable.
 
 ### Rolling book downloads
 
-Production keeps chapter PDFs on Pages so links to individual pages still work. The [publisher](.github/scripts/publish_books.py) updates one GitHub prerelease per enabled language, currently `published-cs` and `published-en`. Use `releases/download/published-<language>/little-makers-lab-<language>.pdf` under the repository URL for the illustrated edition and append `-vector` before `.pdf` for the vector edition. Replace old direct links to `downloads/<language>/illustrated.pdf` and `downloads/<language>/book.pdf` with these URLs. The release notes record the exact build commit. The tags stay at their original commits.
+Production keeps chapter PDFs on Pages so links to individual pages still work. The [publisher](.github/scripts/publish_books.py) updates one GitHub prerelease per enabled language, currently `published-cs` and `published-en`. Use `releases/download/published-<language>/little-makers-lab-<language>.pdf` under the repository URL for the original. Insert `-compact` or `-vector` before `.pdf` for the other downloads. Replace old direct links to `downloads/<language>/illustrated.pdf` and `downloads/<language>/book.pdf` with these URLs. The release notes record the exact build commit. The tags stay at their original commits.
 
-Only the publishing job has `contents: write`. It uses the workflow token after the books are assembled, checks that the source still matches `main` and verifies uploaded PDF hashes. Keep these prereleases mutable and preserve the ownership marker in their notes. Production Pages checks chapter order against the vector books and deploys independently of illustrated book assembly and publication. Assembly checks bookmarks against the matching vector book before upload. Only self-contained previews show file sizes for whole books because production downloads can point to an earlier build. A failed build can leave the previous downloads online. Until the first successful publication, the book links have no target. A file can briefly be unavailable during replacement, and an interruption between languages can leave different revisions online. Rerun the failed jobs for the current push while its artifacts are available, or let the next full push refresh the releases.
+Only the publishing job has `contents: write`. It uses the workflow token after the books are assembled, checks that the source still matches `main` and verifies uploaded PDF hashes. Keep these prereleases mutable and preserve the ownership marker in their notes. Production Pages checks chapter order against the vector books and waits for successful book publication before deploying the new download links. Assembly checks bookmarks against the matching vector book before upload. Only self-contained previews show file sizes for whole books because production downloads can point to an earlier build. A failed build can leave the previous downloads online. Until the first successful publication, the book links have no target. A file can briefly be unavailable during replacement, and an interruption between languages can leave different revisions online. Rerun the failed jobs for the current push while its artifacts are available, or let the next full push refresh the releases.
 
 ### Book download counts
 
-Each language release records **Previous PDF downloads** for retired illustrated and vector files. For a running total, add each figure to the matching current asset’s `download_count` in the [Czech release](https://api.github.com/repos/Borda/Little-Makers-Lab/releases/tags/published-cs) or [English release](https://api.github.com/repos/Borda/Little-Makers-Lab/releases/tags/published-en). Preserve the counter line when editing release notes.
+Each language release records **Previous PDF downloads** for retired original, vector and compact files. Existing two-edition releases start with zero retired compact downloads. For a running total, add each figure to the matching current asset’s `download_count` in the [Czech release](https://api.github.com/repos/Borda/Little-Makers-Lab/releases/tags/published-cs) or [English release](https://api.github.com/repos/Borda/Little-Makers-Lab/releases/tags/published-en). Preserve the counter line when editing release notes.
 
 The publisher reads aggregate GitHub counters during replacement without adding browser tracking. These figures can include automated downloads and repeat requests. They exclude chapter downloads, page views, files deleted before counting began, abandoned uploads from interrupted releases and downloads recorded after the snapshot. Website analytics count opted-in clicks separately. Adding those clicks to the GitHub totals would double-count some downloads.
 

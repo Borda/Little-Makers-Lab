@@ -70,10 +70,9 @@ no_results: Zkus kratší slovo nebo zruš některý filtr.
 age_units: {4: roky}
 chapters: Kapitoly
 browse: Prozkoumej kapitoly
-illustrated: Stáhnout ilustrovanou knihu
-vector: Stáhnout vektorovou knihu
-smaller: Menší vektorové PDF
-no_renders: bez 3D obrázků
+compact: Stáhnout menší PDF s 3D obrázky
+illustrated: Stáhnout originál s 3D obrázky v plné kvalitě
+vector: Stáhnout vektorové PDF bez 3D obrázků
 print_guide: Jak si v počítači připravit ilustrovanou knihu pro tisk
 preview: Náhled
 chapter_pdf: Stáhnout PDF

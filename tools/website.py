@@ -108,6 +108,24 @@ def write_previews(pdf: pymupdf.Document, start: int, images: Path, stem: str) -
         (images / filename).write_bytes(data)
 
 
+def compact_book(language: str, original: Path) -> Path | None:
+    """Only offer a compact copy with the same page destinations as the illustrated original."""
+    artifacts = os.getenv("ARTIFACTS")
+    directory = Path(artifacts) / f"book-{language}-compact" if artifacts else Path("build/compact") / language
+    book = directory / "book.pdf"
+    if not book.is_file():
+        if artifacts:
+            raise FileNotFoundError(f"Missing publication PDF: {book}")
+        return None
+    with pymupdf.open(book) as compact, pymupdf.open(original) as full:
+        if len(compact) == len(full) and compact[0].get_images() and compact.get_toc() == full.get_toc():
+            return book
+    if artifacts:
+        raise ValueError(f"{book}: compact edition does not match {original}")
+    logging.getLogger("mkdocs").info("Skipping outdated local edition %s", book)
+    return None
+
+
 def illustrated_book(language: str, vector: Path) -> Path | None:
     """Allow a local preview with only vector books.
 
@@ -342,6 +360,34 @@ def release_links(language: str) -> dict[str, str]:
     return book_urls(language)
 
 
+def book_downloads(
+    language: str, downloads: Path, releases: dict[str, str], book: Path, full: Path | None, compact: Path | None
+) -> list[dict]:
+    """List downloads in preference order and copy only the files served by this site."""
+    # The first available edition is the primary download and the structured Book URL.
+    books: list[dict] = []
+    for key, source, name in (
+        ("compact", compact, "compact.pdf"),
+        ("illustrated", full, "illustrated.pdf"),
+        ("vector", book, "book.pdf"),
+    ):
+        if releases:
+            books.append({"key": key, "url": releases[key], "size": None})
+        elif key == "illustrated" and os.getenv("ARTIFACTS"):
+            # Two lossless originals alone exceed the self-contained preview's 1 GB limit.
+            continue
+        elif source:
+            shutil.copyfile(source, downloads / name)
+            books.append(
+                {
+                    "key": key,
+                    "url": f"downloads/{language}/{name}",
+                    "size": round(source.stat().st_size / 1_000_000),
+                }
+            )
+    return books
+
+
 def repository_counts() -> tuple[int, int] | None:
     """Show the upstream GitHub snapshot only when both counters are available."""
     stars = os.getenv("REPO_STARS", "")
@@ -399,10 +445,8 @@ def on_env(env, *, config, files):
             continue
         releases = release_links(language)
         full = None if releases else illustrated_book(language, book)
-        if not releases:
-            shutil.copyfile(book, downloads / "book.pdf")
-            if full:
-                shutil.copyfile(full, downloads / "illustrated.pdf")
+        compact = compact_book(language, full) if full else None
+        books = book_downloads(language, downloads, releases, book, full, compact)
         cards = chapter_cards(site, language, chapters, paths, labels, book, full)
         for card in cards:
             for lab in card["labs"]:
@@ -410,13 +454,7 @@ def on_env(env, *, config, files):
                 if slug not in artwork:
                     artwork[slug] = lab_art(site, lab)
                 lab["art"] = artwork[slug]
-        editions[language] = {
-            "releases": releases,
-            "labels": labels,
-            "cards": cards,
-            "size": round(book.stat().st_size / 1_000_000),
-            "illustrated_size": round(full.stat().st_size / 1_000_000) if full else None,
-        }
+        editions[language] = {"books": books, "labels": labels, "cards": cards}
     # Reload prompt text even when the preview server reuses the expensive book artwork.
     for language, edition in editions.items():
         output = site / "downloads" / language / "play.pdf"

@@ -124,7 +124,7 @@ jobs:
           enable-cache: true
           cache-dependency-glob: uv.lock
       - name: Install illustrated dependencies
-        timeout-minutes: 20
+        timeout-minutes: 30
         run: make install INSTALL_PROFILE=illustrated
       - name: Fingerprint the chapter and its Blender inputs
         timeout-minutes: 5
@@ -166,7 +166,7 @@ jobs:
           retention-days: 1
 
   assemble:
-    name: Book · ${{ matrix.language }} (illustrated)
+    name: Book · ${{ matrix.language }} (illustrated and compact)
     needs: [checks, illustrated]
     strategy:
       fail-fast: false
@@ -176,7 +176,7 @@ jobs:
       LANG_CODE: ${{ matrix.language }}
     if: ${{ !inputs.language && !inputs.chapter }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
         timeout-minutes: 5
@@ -210,12 +210,23 @@ jobs:
         env:
           PYTHONPATH: tools
         run: uv run --no-sync python .github/scripts/check_book.py
+      - name: Compress and check the compact book at JPEG quality 92
+        timeout-minutes: 10
+        run: uv run --no-sync python tools/compact.py "build/illustrated/$LANG_CODE/book.pdf" "build/compact/$LANG_CODE/book.pdf"
       - name: Upload the illustrated book
         timeout-minutes: 10
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: book-${{ matrix.language }}-illustrated
           path: build/illustrated/${{ matrix.language }}/book.pdf
+          if-no-files-found: error
+          retention-days: 1
+      - name: Upload the compact book
+        timeout-minutes: 10
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: book-${{ matrix.language }}-compact
+          path: build/compact/${{ matrix.language }}/book.pdf
           if-no-files-found: error
           retention-days: 1
   docs:
@@ -268,7 +279,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      SITE_ARTIFACTS: "{book-*-vector,book-*-illustrated,chapter-*-illustrated}"
+      SITE_ARTIFACTS: "{book-*-vector,book-*-illustrated,book-*-compact,chapter-*-illustrated}"
     steps: *site-steps
 
   publish-books:
@@ -290,7 +301,7 @@ jobs:
           path: build/artifacts
           pattern: book-*
           merge-multiple: false
-      - name: Verify and publish both editions of each book
+      - name: Verify and publish all three editions of each book
         env:
           PYTHONPATH: tools
           GH_TOKEN: ${{ github.token }}
@@ -299,7 +310,7 @@ jobs:
   deploy:
     timeout-minutes: 25
     name: Publish to GitHub Pages
-    needs: docs
+    needs: [docs, publish-books]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Borda/Little-Makers-Lab'
     runs-on: ubuntu-24.04
     permissions:

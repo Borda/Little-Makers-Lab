@@ -239,6 +239,7 @@ def test_book_destinations(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> N
     monkeypatch.setenv("GITHUB_EVENT_NAME", "push")
     prefix = "https://github.com/Borda/Little-Makers-Lab/releases/download/published-en/"
     assert website.release_links("en") == {
+        "compact": prefix + "little-makers-lab-en-compact.pdf",
         "vector": prefix + "little-makers-lab-en-vector.pdf",
         "illustrated": prefix + "little-makers-lab-en.pdf",
     }
@@ -257,12 +258,39 @@ def test_book_destinations(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> N
 
 
 def test_book_urls_use_named_release_assets() -> None:
-    """Keep illustrated and vector downloads on the same language-specific release."""
+    """Keep all three downloads on the same language-specific release."""
     base = "https://github.com/Borda/Little-Makers-Lab/releases/download/published-cs"
     assert book_downloads.book_urls("cs") == {
         "illustrated": f"{base}/little-makers-lab-cs.pdf",
+        "compact": f"{base}/little-makers-lab-cs-compact.pdf",
         "vector": f"{base}/little-makers-lab-cs-vector.pdf",
     }
+
+
+def test_local_compact_download(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Prefer a matching compact PDF and reject missing or stale preview artifacts."""
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.delenv("ARTIFACTS", raising=False)
+    full = tmp_path / "full.pdf"
+    compact = Path("build/compact/en/book.pdf")
+    compact.parent.mkdir(parents=True)
+    with pymupdf.open() as pdf:
+        page = pdf.new_page()
+        page.insert_image(page.rect, pixmap=pymupdf.Pixmap(pymupdf.csRGB, (0, 0, 2, 2), 0))
+        pdf.set_toc([[1, "Sound", 1]])
+        pdf.save(full)
+        assert website.compact_book("en", full) is None
+        pdf.save(compact)
+        assert website.compact_book("en", full) == compact
+        monkeypatch.setenv("ARTIFACTS", "run")
+        with pytest.raises(FileNotFoundError, match="book-en-compact"):
+            website.compact_book("en", full)
+        remote = Path("run/book-en-compact/book.pdf")
+        remote.parent.mkdir(parents=True)
+        pdf.new_page()
+        pdf.save(remote)
+        with pytest.raises(ValueError, match="compact"):
+            website.compact_book("en", full)
 
 
 def test_play_sheets_pair_prompts_by_slug_across_pages(tmp_path: Path) -> None:
@@ -307,3 +335,25 @@ def test_play_sheets_reject_incomplete_chapter(tmp_path: Path, source: str) -> N
     (folder / "play.en.yaml").write_text(source, encoding="utf-8")
     with pytest.raises(ValueError, match="water"):
         website.play_sheets([chapter], "en", tmp_path, tmp_path / "play.pdf", "https://example.org/")
+
+
+def test_site_downloads_keep_large_original_out_of_pages(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
+    """Offer three release URLs, but keep the self-contained preview under the Pages budget."""
+    vector, full, compact = (tmp_path / name for name in ("vector", "original", "compact"))
+    for source in (vector, full, compact):
+        source.write_bytes(source.name.encode())
+    folder = tmp_path / "downloads"
+    folder.mkdir()
+    monkeypatch.setenv("ARTIFACTS", "run")
+    options = website.book_downloads("en", folder, {}, vector, full, compact)
+    assert [item["key"] for item in options] == ["compact", "vector"]
+    assert options[0]["url"] == "downloads/en/compact.pdf"
+    assert (folder / "compact.pdf").read_bytes() == b"compact"
+    assert not (folder / "illustrated.pdf").exists()
+    releases = book_downloads.book_urls("en")
+    options = website.book_downloads("en", folder, releases, vector, None, None)
+    assert [item["url"] for item in options] == [releases[key] for key in ("compact", "illustrated", "vector")]
+    assert all(item["size"] is None for item in options)
+    monkeypatch.delenv("ARTIFACTS")
+    options = website.book_downloads("en", folder, {}, vector, full, None)
+    assert [item["key"] for item in options] == ["illustrated", "vector"]

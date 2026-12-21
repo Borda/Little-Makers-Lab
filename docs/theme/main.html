@@ -1,6 +1,5 @@
-{% set downloads = base_url ~ '/downloads/' ~ lang %} {% set vector = edition.releases.vector or downloads ~ '/book.pdf'
-%} {% set illustrated = edition.releases or edition.illustrated_size is not none %} {% set book =
-(edition.releases.illustrated or downloads ~ '/illustrated.pdf') if illustrated else vector %}
+{% set downloads = base_url ~ '/downloads/' ~ lang %} {% set primary = edition.books[0] %} {% set book = primary.url |
+url %}
 <!doctype html>
 <html lang="{{ lang }}">
   <head>
@@ -103,19 +102,20 @@
                 class="button"
                 download
                 href="{{ book }}"
-                data-goatcounter-click="download/{{ lang }}/{{ 'illustrated' if illustrated else 'vector' }}"
-                >{{ ui.illustrated if illustrated else ui.vector }} ↓</a
+                data-goatcounter-click="download/{{ lang }}/{{ primary.key }}"
+                >{{ ui[primary.key] }} ↓</a
               >
-              <small
-                >PDF{% if not illustrated %} {{ ui.no_renders }}{% endif %}{% if not edition.releases %} · {{
-                edition.illustrated_size if illustrated else edition.size }} MB{% endif %}</small
-              >
+              <small>PDF{% if primary.size is not none %} · {{ primary.size }} MB{% endif %}</small>
             </div>
-            {% if illustrated %}
-            <a class="alternative" download href="{{ vector }}" data-goatcounter-click="download/{{ lang }}/vector"
-              >{{ ui.smaller }} {{ ui.no_renders }}{% if not edition.releases %} · {{ edition.size }} MB{% endif %} ↓</a
+            {% for option in edition.books[1:] %}
+            <a
+              class="alternative"
+              download
+              href="{{ option.url | url }}"
+              data-goatcounter-click="download/{{ lang }}/{{ option.key }}"
+              >{{ ui[option.key] }}{% if option.size is not none %} · {{ option.size }} MB{% endif %} ↓</a
             >
-            {% endif %}
+            {% endfor %}
             <a class="alternative" download href="{{ downloads }}/play.pdf">{{ text.play_title | e }} · PDF ↓</a>
             <a class="print-guide" href="https://github.com/Borda/Little-Makers-Lab#illustrated-books"
               >{{ ui.print_guide }} ↗</a

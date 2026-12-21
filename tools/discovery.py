@@ -12,7 +12,7 @@ Used by: MkDocs after the PDF catalogue in website.py has prepared the guide art
 import os
 from html import escape
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urljoin
 
 from mkdocs.structure.files import File  # type: ignore[import-not-found,import-untyped]
 from social_cards import write_card
@@ -187,13 +187,11 @@ def on_page_context(context, *, page, config, nav):
         topic = edition["topics"][key]
         title, description, labs = topic["title"], topic["intro"], topic["labs"]
     else:
-        edition_key = "illustrated" if edition["releases"] or edition["illustrated_size"] is not None else "vector"
         resource = {
             "@type": "Book",
             "name": brand,
             "bookFormat": "https://schema.org/EBook",
-            "url": edition["releases"].get(edition_key)
-            or base + f"downloads/{lang}/" + ("illustrated.pdf" if edition_key == "illustrated" else "book.pdf"),
+            "url": urljoin(base, edition["books"][0]["url"]),
         }
     if route:
         crumbs.append((title, page.url))

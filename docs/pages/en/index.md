@@ -70,10 +70,9 @@ no_results: Try a shorter word or clear a filter.
 age_units: {}
 chapters: Chapters
 browse: Explore the chapters
-illustrated: Download the illustrated book
-vector: Download the vector book
-smaller: Smaller vector PDF
-no_renders: without 3D renders
+compact: Download compact PDF with 3D renders
+illustrated: Download original PDF with full-quality 3D renders
+vector: Download vector PDF without 3D renders
 print_guide: How to build the illustrated book on your computer for printing
 preview: Preview
 chapter_pdf: Download PDF

@@ -21,6 +21,7 @@ CS = "published-cs"
 EN = "published-en"
 ILLUSTRATED = "little-makers-lab-cs.pdf"
 VECTOR = "little-makers-lab-cs-vector.pdf"
+COMPACT = "little-makers-lab-cs-compact.pdf"
 
 
 class _Response(io.BytesIO):
@@ -156,7 +157,7 @@ class _GitHub:
 def _write_books(root: Path, commit: str) -> None:
     """Create distinct artifact bytes for every language and edition."""
     for language in ("cs", "en"):
-        for edition in ("illustrated", "vector"):
+        for edition in ("illustrated", "vector", "compact"):
             folder = root / f"book-{language}-{edition}"
             folder.mkdir(exist_ok=True)
             (folder / "book.pdf").write_bytes(f"%PDF-1.7\n{commit} {language} {edition}\n%%EOF\n".encode())
@@ -196,11 +197,11 @@ def test_rollover_stages_all_pdfs_before_swapping_and_keeps_original_tags(
 
     publish_books.main()
 
-    assert [method for method, _, _ in github.writes[:5]] == ["POST", "POST", "POST", "POST", "PATCH"]
+    assert [method for method, _, _ in github.writes[:7]] == ["POST"] * 6 + ["PATCH"]
     assert github.tags == {CS: FIRST, EN: FIRST}
     assert SECOND in github.release(CS)["body"] and SECOND in github.release(EN)["body"]
     assert github.release(CS)["prerelease"] is True and github.release(CS)["draft"] is False
-    assert set(github.by_name(CS)) == {ILLUSTRATED, VECTOR}
+    assert set(github.by_name(CS)) == {ILLUSTRATED, VECTOR, COMPACT}
     assert github.by_name(CS)[ILLUSTRATED]["id"] != previous
     assert (
         github.by_name(CS)[VECTOR]["digest"]
@@ -216,25 +217,25 @@ def test_bad_staged_digest_leaves_both_releases_intact(
 ) -> None:
     """Fail before any stable rename if even the last uploaded PDF has a wrong digest."""
     _second_run(github, tmp_path, monkeypatch)
-    github.bad_digest_for = "little-makers-lab-en-vector.pdf"
+    github.bad_digest_for = "little-makers-lab-en-compact.pdf"
     previous = github.by_name(CS)[ILLUSTRATED].copy()
 
     with pytest.raises(SystemExit, match="1"):
         publish_books.main()
 
     assert "did not confirm the staged PDF digest" in capsys.readouterr().err
-    assert [method for method, _, _ in github.writes] == ["POST"] * 4
+    assert [method for method, _, _ in github.writes] == ["POST"] * 6
     assert github.by_name(CS)[ILLUSTRATED] == previous
     assert FIRST in github.release(EN)["body"]
 
 
-def test_failed_second_rename_restores_old_pdfs_and_rerun_finishes(
+def test_failed_compact_rename_restores_old_pdfs_and_rerun_finishes(
     github: _GitHub, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """Recover an interrupted pair swap and promote the staged assets on a retry."""
+    """Recover an interrupted swap and promote the staged assets on a retry."""
     _second_run(github, tmp_path, monkeypatch)
     previous = {name: asset.copy() for name, asset in github.by_name(CS).items()}
-    github.fail_rename_to = VECTOR
+    github.fail_rename_to = COMPACT
 
     with pytest.raises(SystemExit, match="1"):
         publish_books.main()
@@ -242,7 +243,7 @@ def test_failed_second_rename_restores_old_pdfs_and_rerun_finishes(
     restored = {name: github.by_name(CS)[name] for name in previous}
     assert restored == previous
     assert FIRST in github.release(CS)["body"]
-    assert len(github.by_name(CS)) == 4
+    assert len(github.by_name(CS)) == 6
     github.writes.clear()
     publish_books.main()
     assert all(method != "POST" for method, _, _ in github.writes)
@@ -262,7 +263,7 @@ def test_ambiguous_patch_response_keeps_committed_assets(
         publish_books.main()
 
     assert SECOND in github.release(CS)["body"]
-    assert set(github.by_name(CS)) == {ILLUSTRATED, VECTOR}
+    assert set(github.by_name(CS)) == {ILLUSTRATED, VECTOR, COMPACT}
     assert github.by_name(CS)[ILLUSTRATED]["id"] != previous
     assert FIRST in github.release(EN)["body"]
     publish_books.main()
@@ -291,16 +292,20 @@ def test_new_push_recovers_after_interruption_and_cleans_abandoned_uploads(
     publish_books.main()
 
     assert github.tags == {CS: FIRST, EN: FIRST}
-    assert "Previous PDF downloads (illustrated 11, vector 0)" in github.release(CS)["body"]
+    assert "Previous PDF downloads (illustrated 11, vector 0, compact 0)" in github.release(CS)["body"]
     assert latest in github.release(CS)["body"] and latest in github.release(EN)["body"]
-    assert set(github.by_name(CS)) == {ILLUSTRATED, VECTOR}
-    assert set(github.by_name(EN)) == {"little-makers-lab-en.pdf", "little-makers-lab-en-vector.pdf"}
+    assert set(github.by_name(CS)) == {ILLUSTRATED, VECTOR, COMPACT}
+    assert set(github.by_name(EN)) == {
+        "little-makers-lab-en.pdf",
+        "little-makers-lab-en-vector.pdf",
+        "little-makers-lab-en-compact.pdf",
+    }
 
 
 def test_main_change_during_swap_restores_previous_edition(
     github: _GitHub, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """Restore both stable files if main changes before the release notes can be committed."""
+    """Restore all stable files if main changes before the release notes can be committed."""
     _second_run(github, tmp_path, monkeypatch)
     previous = {name: asset.copy() for name, asset in github.by_name(CS).items()}
     github.advance_head_on_rename = VECTOR
@@ -354,13 +359,53 @@ def test_incomplete_local_batch_never_calls_github(
     tmp_path: Path, github: _GitHub, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     """Reject missing artifacts before any authenticated request."""
-    (tmp_path / "book-en-vector/book.pdf").unlink()
+    (tmp_path / "book-en-compact/book.pdf").unlink()
     monkeypatch.setattr(publish_books, "urlopen", lambda *args, **kwargs: pytest.fail("unexpected GitHub request"))
 
     with pytest.raises(SystemExit, match="1"):
         publish_books.main()
 
     assert github.writes == []
+
+
+def test_upgrade_preserves_two_edition_history(
+    github: _GitHub, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Add the first compact download without losing earlier illustrated or vector counts."""
+    _second_run(github, tmp_path, monkeypatch)
+    release = github.release(CS)
+    del github.assets[release["id"]][github.by_name(CS)[COMPACT]["id"]]
+    release["body"] = release["body"].split("\n\nPrevious PDF downloads")[0] + (
+        "\n\nPrevious PDF downloads (illustrated 19, vector 12)"
+    )
+    github.by_name(CS)[ILLUSTRATED]["download_count"] = 3
+    github.by_name(CS)[VECTOR]["download_count"] = 2
+
+    publish_books.main()
+
+    assert "Previous PDF downloads (illustrated 22, vector 14, compact 0)" in release["body"]
+    assert (
+        github.by_name(CS)[COMPACT]["digest"]
+        == "sha256:" + sha256((tmp_path / "book-cs-compact/book.pdf").read_bytes()).hexdigest()
+    )
+
+
+def test_failed_upgrade_restores_only_previous_editions(
+    github: _GitHub, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Return a newly promoted compact PDF to staging if main advances during the first upgrade."""
+    _second_run(github, tmp_path, monkeypatch)
+    release = github.release(CS)
+    del github.assets[release["id"]][github.by_name(CS)[COMPACT]["id"]]
+    github.advance_head_on_rename = COMPACT
+    previous = {name: asset.copy() for name, asset in github.by_name(CS).items()}
+
+    with pytest.raises(SystemExit, match="1"):
+        publish_books.main()
+
+    assert COMPACT not in github.by_name(CS)
+    assert {name: github.by_name(CS)[name] for name in previous} == previous
+    assert any(name.startswith(f"{COMPACT}.pending-") for name in github.by_name(CS))
 
 
 def test_downloads_survive_rollovers_and_lost_response(
@@ -371,15 +416,17 @@ def test_downloads_survive_rollovers_and_lost_response(
     # Start with a release created before counters were recorded.
     github.release(CS)["body"] = github.release(CS)["body"].split("\n\nPrevious PDF downloads")[0]
     github.by_name(CS)[ILLUSTRATED]["download_count"] = 17
+    github.by_name(CS)[COMPACT]["download_count"] = 8
     github.by_name(CS)[VECTOR]["download_count"] = 3
     github.by_name(EN)["little-makers-lab-en.pdf"]["download_count"] = 29
     github.fail_after_release_patch = True
     with pytest.raises(SystemExit, match="1"):
         publish_books.main()
+    github.by_name(CS)[COMPACT]["download_count"] = 2
     github.by_name(CS)[VECTOR]["download_count"] = 4
     publish_books.main()
-    assert "Previous PDF downloads (illustrated 17, vector 3)" in github.release(CS)["body"]
-    assert "Previous PDF downloads (illustrated 29, vector 0)" in github.release(EN)["body"]
+    assert "Previous PDF downloads (illustrated 17, vector 3, compact 8)" in github.release(CS)["body"]
+    assert "Previous PDF downloads (illustrated 29, vector 0, compact 0)" in github.release(EN)["body"]
     github.release(CS)["body"] = (
         github.release(CS)["body"].replace("\n", "\r\n").replace("Previous PDF downloads", "  Previous PDF downloads")
     )
@@ -387,13 +434,14 @@ def test_downloads_survive_rollovers_and_lost_response(
     monkeypatch.setenv("GITHUB_SHA", github.head)
     _write_books(tmp_path, github.head)
     publish_books.main()
-    assert "Previous PDF downloads (illustrated 17, vector 7)" in github.release(CS)["body"]
-    assert "Previous PDF downloads (illustrated 29, vector 0)" in github.release(EN)["body"]
+    assert "Previous PDF downloads (illustrated 17, vector 7, compact 10)" in github.release(CS)["body"]
+    assert "Previous PDF downloads (illustrated 29, vector 0, compact 0)" in github.release(EN)["body"]
 
 
 @pytest.mark.parametrize(
     "history",
     [
+        pytest.param("Previous PDF downloads (illustrated 2, vector 0, compact -1)", id="negative-compact"),
         pytest.param("Previous PDF downloads (illustrated -2, vector 0)", id="negative"),
         pytest.param("Previous PDF downloads (illustrated 1, vector 0)\n" * 2, id="duplicate"),
     ],

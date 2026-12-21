@@ -599,11 +599,12 @@ def _add_chapter(edition: _Edition, book: _Book, slug: str, chapter: dict) -> No
         publication.chapter_map(section[1], copy["title"], tiles, labels, project, play_start)
         _link_cases(section, cases, local_labs)
         if parts:
-            # Recompress the renders once for both downloads, keeping text and drawings vector.
+            # Save lossless book inputs before compressing the standalone chapter.
+            # Both book downloads need the original renders to avoid a second JPEG pass.
             parts.mkdir(parents=True, exist_ok=True)
             section.set_toc(toc)
-            section.rewrite_images(quality=90)
             section.save(parts / f"{slug}-{edition.language}.pdf", garbage=4, deflate=True)
+            section.rewrite_images(quality=90)
             if os.environ.get("REUSE_RENDERS") != "1":
                 shutil.copyfile(tiles[0][3], parts / f"{slug}.svg")
                 for ref in set(edition.book_cover).intersection(refs):

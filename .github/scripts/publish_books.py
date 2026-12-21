@@ -1,9 +1,9 @@
-"""Publish the main branch's illustrated and vector books to GitHub Releases.
+"""Publish the main branch's illustrated, vector and compact books to GitHub Releases.
 
 Purpose: Keep the book downloads at stable, language-specific URLs while recording their exact build commit.
 Scope: Accept only complete production artifacts from a push to main in the Borda/Little-Makers-Lab repository.
 Usage: Run PYTHONPATH=tools python .github/scripts/publish_books.py build/artifacts with the GitHub Actions environment and GH_TOKEN.
-Outputs: Publish two verified PDF assets on each language's continuous prerelease without moving existing tags.
+Outputs: Publish three verified PDF assets on each language's continuous prerelease without moving existing tags.
 Failure: Refuse stale or unrelated runs and keep recoverable copies of assets during replacement. Exit with an error
 when a complete publication cannot be confirmed.
 Used by: The Build book workflow on the main branch.
@@ -136,7 +136,7 @@ def _notes(language: str, transaction: str | None, commit: str) -> str:
     if not transaction:
         return f"{marker}\n\nThe book PDFs are being prepared."
     return (
-        f"{marker}\n\nIllustrated and vector PDFs for Little Makers Lab ({language}).\n\n"
+        f"{marker}\n\nIllustrated, vector and compact PDFs for Little Makers Lab ({language}).\n\n"
         f"Built from [`{commit}`](https://github.com/{REPOSITORY}/commit/{commit})."
     )
 
@@ -164,12 +164,14 @@ def _state(api: _GitHub, language: str, release: dict[str, Any]) -> _Release:
         raise ValueError(f"Release {release_tag(language)} has inconsistent publication state")
     # Legacy releases have no snapshot. A malformed snapshot must never reset a published total.
     history = [line.strip() for line in body.splitlines() if line.lstrip().startswith("Previous PDF downloads")]
-    totals = {"illustrated": 0, "vector": 0}
+    totals = {"illustrated": 0, "vector": 0, "compact": 0}
     if history:
-        counts = re.fullmatch(r"Previous PDF downloads \(illustrated ([0-9]+), vector ([0-9]+)\)", history[0])
+        counts = re.fullmatch(
+            r"Previous PDF downloads \(illustrated ([0-9]+), vector ([0-9]+)(?:, compact ([0-9]+))?\)", history[0]
+        )
         if len(history) != 1 or not counts:
             raise ValueError(f"Invalid download history for {release_tag(language)}")
-        totals = {"illustrated": int(counts[1]), "vector": int(counts[2])}
+        totals = {"illustrated": int(counts[1]), "vector": int(counts[2]), "compact": int(counts[3] or 0)}
     release_id = _id(release)
     assets = {}
     for asset in api.list(f"/releases/{release_id}/assets"):
@@ -309,7 +311,10 @@ def _promote(
             if _id(backup) != _id(release.assets[name]) or type(count) is not int or count < 0:
                 raise ValueError(f"Invalid download snapshot for {name}")
             totals[edition] += count
-        history = f"Previous PDF downloads (illustrated {totals['illustrated']}, vector {totals['vector']})"
+        history = (
+            f"Previous PDF downloads (illustrated {totals['illustrated']}, vector {totals['vector']}, "
+            f"compact {totals['compact']})"
+        )
         body = f"{_notes(language, transaction, commit)}\n\n{history}"
         payload: dict[str, Any] = {"body": body, "make_latest": "false"}
         if release.draft:
@@ -326,6 +331,13 @@ def _promote(
             current_release = _state(api, language, api.request("GET", release_path))
             for asset_id, replacement in _recovery(current_release, names):
                 _change_asset(api, asset_id, replacement)
+            # A newly introduced edition has no backup. Undo only our own promotion
+            # if the release notes prove the previous transaction is still current.
+            if current_release.transaction == release.transaction:
+                for name in staged.keys() - release.assets.keys():
+                    promoted = current_release.assets.get(name)
+                    if promoted and _id(promoted) == staged[name]:
+                        _change_asset(api, staged[name], f"{name}.pending-{transaction}")
         except (OSError, ValueError, RuntimeError, KeyError, TypeError) as error:
             LOGGER.error("Recovery of %s is pending: %s", release_tag(language), error)
         raise
