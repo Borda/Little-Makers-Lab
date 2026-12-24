@@ -1,63 +1,59 @@
 <nav class="wrap crumbs" aria-label="{{ text.contents | e }}">
-  {% if lab %}<a href="{{ base_url }}/{{ prefix }}labs/#results">← {{ ui.back_to_labs | e }}</a>{% endif %} {% for
-  label, url in crumbs %} {% if loop.last %}<span aria-current="location">{{ label | e }}</span> {% else %}<a
-    href="{{ base_url }}/{{ url }}"
-    >{{ label | e }}</a
-  >
-  / {% endif %} {% endfor %}
+  {% if lab %}
+  <a href="{{ catalogue }}#results">← {{ ui.back_to_labs | e }}</a>
+  <a href="{{ base_url }}/{{ lab.chapter_url }}">{{ lab.chapter_title | e }}</a>
+  {% else %} {% for label, url in crumbs[:-1] %}
+  <a href="{{ base_url }}/{{ url }}">← {{ label | e }}</a>
+  {% endfor %} {% endif %}
 </nav>
 {% if lab %} {% include "lab.html" %}
-<section class="wrap response">
-  <h2>{{ ui.feedback }}</h2>
-  <p>{{ ui.privacy | e }}</p>
-  <div>{% for label, url in feedback %}<a href="{{ url | e }}">{{ label | e }} ↗</a>{% endfor %}</div>
+<p class="wrap sources">
   <a href="{{ repo }}/blob/main/content/labs/{{ lab.slug }}/README.md">{{ ui.sources | e }} ↗</a>
-  · <a href="{{ base_url }}/{{ prefix }}community/">{{ edition.topics.community.title | e }}</a>
-</section>
+</p>
 {% else %}
 <div class="wrap listing">
-  <section class="opening">
+  <section class="opening{% if route == 'labs/' %} opening-plain{% endif %}">
     <div>
       {% if card %}<strong class="ages">{{ text.chapter }} {{ card.number }}</strong>{% endif %}
       <h1>{{ title | e }}</h1>
       <p>{{ description | e }}</p>
       {% if card %}
-      <p>{{ card.invitation | e }}</p>
-      <a class="button" href="{{ base_url }}/{{ card.pdf }}{% if not card.standalone %}#page={{ card.page }}{% endif %}"
-        >{{ ui.open }} · PDF ↗</a
-      >
-      <p><a href="{{ downloads }}/play.pdf#page={{ card.play_page }}">{{ text.play_print | e }} · PDF ↗</a></p>
+      <div class="actions">
+        <a
+          class="button"
+          href="{{ base_url }}/{{ card.pdf }}{% if not card.standalone %}#page={{ card.page }}{% endif %}"
+          >{{ ui.open }} · PDF ↗</a
+        >
+        <a href="{{ downloads }}/play.pdf#page={{ card.play_page }}">{{ text.play_print | e }} · PDF ↗</a>
+      </div>
       {% endif %}
     </div>
     {% if card %}<img src="{{ base_url }}/{{ card.image }}" alt="" />{% endif %}
   </section>
-  {% if topic %}
+  {% if key == 'community' %} {% include "feedback.html" %} {% endif %} {% if topic %}
   <ul class="tips">
     {% for tip in topic.tips %}
     <li>{{ tip | e }}</li>
     {% endfor %}
   </ul>
-  {% if key in ['community','contributors'] %}
-  <div class="response">
+  {% endif %} {% if key == 'contributors' %}
+  <section class="response">
     <h2>{{ ui.credits }}</h2>
     <p>{{ project.credit }} · {{ project.license }}</p>
-    <div>
-      <a href="{{ repo }}/issues/new/choose">{{ ui.feedback }} ↗</a>
-      <a href="{{ repo }}/blob/main/.github/CONTRIBUTING.md">{{ edition.topics.contributors.title | e }} ↗</a>
+    <div class="actions">
+      <a href="{{ repo }}/blob/main/.github/CONTRIBUTING.md">{{ title | e }} ↗</a>
+      <a href="{{ repo }}/discussions">{{ ui.discussion }} ↗</a>
       <a href="{{ repo }}/graphs/contributors">GitHub ↗</a>
     </div>
-  </div>
-  {% endif %} {% endif %} {% if key == 'community' %}
-  <h2>{{ ui.pending }}</h2>
-  {% endif %} {% if labs %}{% include "search.html" %}{% endif %}
+  </section>
+  {% endif %} {% if labs %}{% include "search.html" %}{% endif %} {% if card %}
+  <nav class="turn" aria-label="{{ ui.chapters | e }}">
+    {% if neighbours[0] %}
+    <a href="{{ base_url }}/{{ neighbours[0].url }}">← {{ neighbours[0].title | e }}</a>
+    {% endif %} {% if neighbours[1] %}
+    <a class="next" href="{{ base_url }}/{{ neighbours[1].url }}">{{ neighbours[1].title | e }} →</a>
+    {% endif %}
+  </nav>
+  {% endif %}
 </div>
 {% endif %}
-<section class="wrap response">
-  <h2>{{ ui.discussion }}</h2>
-  <p>{{ ui.discussion_hint | e }} {% if not lab %}{{ ui.privacy | e }}{% endif %}</p>
-  <div>
-    {% if lab or card %}<a href="{{ discussion_search | e }}">{{ ui.discuss }} ↗</a>{% endif %}
-    <a href="{{ repo }}/discussions">{{ ui.discussion }} ↗</a>
-    <a href="{{ repo }}/discussions/new/choose">{{ ui.start_thread }} ↗</a>
-  </div>
-</section>

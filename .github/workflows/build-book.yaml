@@ -104,10 +104,11 @@ jobs:
     name: ${{ matrix.chapter }} (illustrated)
     # The bubble material uses the newer Principled BSDF thin film input.
     runs-on: ubuntu-26.04
-    timeout-minutes: 60
+    # A chapter without cached renders takes about two minutes per lab.
+    timeout-minutes: 150
     strategy:
       fail-fast: false
-      max-parallel: 10
+      max-parallel: 18
       matrix:
         chapter: ${{ fromJSON(needs.checks.outputs.chapters) }}
     env:
@@ -132,21 +133,33 @@ jobs:
         run: |
           digest=$(make fingerprint "$CHAPTER")
           echo "digest=$digest" >> "$GITHUB_OUTPUT"
-      - name: Cache chapter renders
+      - name: Restore chapter renders
         timeout-minutes: 10
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
+        id: restored
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
         with:
-          path: |
+          path: &render-paths |
             build/models/*/*.png
             build/models/*/render.json
           key: renders-${{ runner.os }}-${{ matrix.chapter }}-${{ steps.renders.outputs.digest }}-${{ inputs.chapter && 'chapter' || hashFiles('content/project.yaml') }}
           # The build checks each restored lab against its own fingerprint.
           restore-keys: renders-${{ runner.os }}-${{ matrix.chapter }}-
       - name: Typeset all enabled languages from one set of renders
+        id: typeset
+        # Stop before the job limit, so that finished renders are still saved.
+        timeout-minutes: 120
         env:
           LANGUAGES: ${{ needs.checks.outputs.languages }}
           BOOK_PARTS: ${{ !inputs.chapter && 'build/book-parts' || '' }}
         run: python3 .github/scripts/build_chapters.py
+      - name: Save chapter renders
+        # Keep the finished renders of a stopped build under their own key, so that a rerun continues from them.
+        if: ${{ !cancelled() && steps.restored.outputs.cache-hit != 'true' && steps.typeset.outcome != 'skipped' }}
+        timeout-minutes: 10
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v5
+        with:
+          path: *render-paths
+          key: ${{ steps.restored.outputs.cache-primary-key }}${{ steps.typeset.outcome != 'success' && format('-partial-{0}-{1}', github.run_id, github.run_attempt) || '' }}
       - name: Upload chapter parts for book assembly
         timeout-minutes: 10
         if: ${{ !inputs.chapter }}

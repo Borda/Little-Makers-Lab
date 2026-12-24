@@ -28,6 +28,7 @@ The [model](scripts/soil_permeability.py) measured a 3 mm outlet and 3.57 cm of 
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Sediment settling in a jar*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Water through soil* and revise the trial instructions.
 - **v1.3** — Show the first drop from the side and repeat the same water dose for every cup.
@@ -41,4 +42,4 @@ The [model](scripts/soil_permeability.py) measured a 3 mm outlet and 3.57 cm of 
 
 [^3]: Ground Water Poster, Grade School Activities, U.S. Geological Survey. <https://water.usgs.gov/outreach/Posters/groundwater/grade_school/Page4.html>. "It will be a formidable task for water molecules to move through the clay." Fetched 2026-12-15.
 
-[^4]: Infiltration and the Water Cycle, U.S. Geological Survey. <https://www.usgs.gov/special-topics/water-science-school/science/infiltration-and-water-cycle>. "Some soils, such as clays, absorb less water at a slower rate than sandy soils." Fetched 2026-12-24.
+[^4]: Lecture 7: Soils and Infiltration, Western Washington University, Geology. <https://www.geol.wwu.edu/rjmitch/L7_soils_infiltration.pdf#page=22>. "sandy soils allow water to infiltrate silt and clay soils have slow infiltration rates, hence more surface runoff" Fetched 2026-12-24.

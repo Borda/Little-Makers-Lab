@@ -370,3 +370,30 @@ def test_changelog_starts_with_the_printed_version(folder: Path) -> None:
     history = (folder / "README.md").read_text(encoding="utf-8").split("## 📝 Changelog\n")
     assert len(history) == 2, f"{folder.name} needs one changelog."
     assert history[1].lstrip().startswith(f"- **{build.read(folder / 'meta.yaml')['version']}**")
+
+
+# These hosts refused the hosted link check with 403, an untrusted certificate or no answer on 2026-12-24.
+REFUSING_HOSTS = {
+    "chicagoacs.org",
+    "cushman.host.dartmouth.edu",
+    "home.nps.gov",
+    "image-ppubs.uspto.gov",
+    "sail.usc.edu",
+    "wiki.physics.wisc.edu",
+    "www.exploratorium.edu",
+    "www.mdpi.com",
+    "www.osha.gov",
+    "www.usgs.gov",
+    "www.woodlandtrust.org.uk",
+}
+
+
+def test_sources_avoid_hosts_that_refuse_the_link_check() -> None:
+    """A source must open for the hosted check as well as in a browser."""
+    faults = [
+        f"{path.relative_to(build.CONTENT)}: {host}"
+        for path in sorted(build.CONTENT.rglob("*.md"))
+        for host in re.findall(r"https?://([^/\s)>]+)", path.read_text(encoding="utf-8"))
+        if host in REFUSING_HOSTS
+    ]
+    assert not faults, "\n".join(faults)

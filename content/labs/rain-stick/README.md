@@ -21,11 +21,12 @@ The [geometry file](dimensions.yaml) specifies a 25 cm tube, a 2 cm marker, a si
 ## 🔬 Checked science
 
 - On a gentler tilt, less of the grains' weight pulls them along the tube, so they fall more slowly and the rustle lasts longer.[^1] The source gives the pull along a slope as the weight times sin θ for a smooth block. Rice also bounces off the coils and rubs the foil, so the card's ranking of the three tilts is an expectation to test, not a calculation.
-- Grains tapping the parts inside the tube make the rustle.[^3] The Exploratorium describes nails pushed through the tube, and the card applies the same cause to turns of foil. The family can check it by comparing the tube before and after the coil goes in.
+- Grains tapping the parts inside the tube make the rustle.[^3] The Horniman Museum describes thorns or sticks inside a branch that catch the seeds, and the card applies the same cause to turns of foil. The family can check it by comparing the tube before and after the coil goes in.
 - Loose rice and small parts are a choking risk for children under three.[^2] The CPSC page states the rule for toys and children's products, so the card applies it to loose rice by analogy.
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Film footsteps*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Rice rainstick* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Rice rainstick* and update the supporting notes.
@@ -35,6 +36,6 @@ The [geometry file](dimensions.yaml) specifies a 25 cm tube, a 2 cm marker, a si
 
 [^1]: University Physics Volume 1, 6.2 Friction, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/6-2-friction>. "The component of the weight down the slope is equal to m g sin θ". Fetched 2026-12-15.
 
-[^3]: Make Your Own Rainstick, Exploratorium Science Snacks. <https://www.exploratorium.edu/snacks/make-your-own-rainstick>. "Each time a dry bean or grain of raw rice hits a nail it makes a tiny click." Fetched 2026-12-23.
+[^3]: Rainstick, palo de agua, krenceng krenceng, Horniman Museum and Gardens. <https://www.horniman.ac.uk/object/HC.1999.1588/>. "thorns or sticks that would "catch" the seeds as they fell, creating a noise that sounded like the slow drizzle of rain." Fetched 2026-12-24.
 
 [^2]: Small Parts and Choking Hazard Labeling FAQs, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs>. "prevents deaths and injuries to children under three from choking on, inhaling, or swallowing small objects". Fetched 2026-12-15 (WebFetch only).

@@ -29,6 +29,7 @@ Checked the standalone illustrated and vector A4 pages in `build/labs/cs/muddy-w
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Beam in milky water*. Set the time to 40 minutes instead of 30. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Cloudy water* and revise the construction steps.
 - **v1.1** — Add checked-science section with sources on cloudy and clear-looking water safety.
@@ -39,9 +40,9 @@ Checked the standalone illustrated and vector A4 pages in `build/labs/cs/muddy-w
 
 [^2]: Water treatment for hiking, camping and travelling, U.S. Centers for Disease Control and Prevention. <https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html>. "Drinking water straight from a clear mountain stream is generally not safe." Fetched 2026-12-15.
 
-[^4]: Turbidity and Water, U.S. Geological Survey. <https://www.usgs.gov/water-science-school/science/turbidity-and-water>. "Materials that cause water to be turbid include clay, silt" Fetched 2026-12-24.
+[^4]: National Field Manual, chapter A6, section 6.7 Turbidity, U.S. Geological Survey. <https://pubs.usgs.gov/twri/twri9a6/twri9a67/twri9a_Section6.7_v2.1.pdf#page=3>. "is caused by the presence of suspended and dissolved matter, such as clay, silt" Fetched 2026-12-24.
 
-[^5]: Turbidity and Water, U.S. Geological Survey. <https://www.usgs.gov/water-science-school/science/turbidity-and-water>. "the amount of light that is scattered by material in the water" Fetched 2026-12-24.
+[^5]: National Field Manual, chapter A6, section 6.7 Turbidity, U.S. Geological Survey. <https://pubs.usgs.gov/twri/twri9a6/twri9a67/twri9a_Section6.7_v2.1.pdf#page=12>. "Nephelometry: the measurement of light scattering using a light detector 90 degrees from the incident light" Fetched 2026-12-24.
 
 [^6]: Making water safe in an emergency, U.S. Centers for Disease Control and Prevention. <https://www.cdc.gov/water-emergency/about/index.html>. "UV light does not work well in cloudy water because small particles can block germs from the light." Fetched 2026-12-24.
 

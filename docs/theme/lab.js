@@ -6,6 +6,7 @@ for (const viewer of document.querySelectorAll("[data-step-viewer]")) {
   const previous = viewer.querySelector("[data-step-prev]");
   const next = viewer.querySelector("[data-step-next]");
   const progress = viewer.querySelector("[data-step-progress]");
+  const stuck = viewer.querySelector("[data-stuck]");
   const toggle = viewer.querySelector("[data-step-toggle]");
   let current = 0;
   let showAll = false;
@@ -24,6 +25,10 @@ for (const viewer of document.querySelectorAll("[data-step-viewer]")) {
     next.setAttribute("aria-disabled", current === steps.length - 1);
     progress.textContent = `${current + 1} / ${steps.length}`;
     navigation.hidden = showAll;
+    const report = new URL(stuck.href);
+    const number = steps[current].value;
+    report.searchParams.set("title", stuck.dataset.title + (showAll ? "" : ` · ${stuck.dataset.step} ${number}`));
+    stuck.href = report.href;
     toggle.textContent = showAll ? toggle.dataset.stepByStep : toggle.dataset.showAll;
   }
 
@@ -63,3 +68,17 @@ for (const viewer of document.querySelectorAll("[data-step-viewer]")) {
   renderSteps();
   controls.hidden = false;
 }
+
+// Paper has no folded sections. Restore the reader's choice after printing.
+const folded = document.querySelectorAll(".lab-page details:not([open])");
+window.addEventListener("beforeprint", () => folded.forEach((section) => section.setAttribute("open", "")));
+window.addEventListener("afterprint", () => folded.forEach((section) => section.removeAttribute("open")));
+
+// The explanation waits until the reader asks for it. A link to it counts as asking.
+function unfoldLinked() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target?.matches("details")) target.open = true;
+}
+window.addEventListener("hashchange", unfoldLinked);
+document.querySelector(".lab-jump").addEventListener("click", () => setTimeout(unfoldLinked));
+unfoldLinked();

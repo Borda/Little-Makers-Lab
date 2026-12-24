@@ -25,21 +25,22 @@ The disc is wide and low on purpose. A rough rigid-body estimate with assumed ma
 
 ## 📝 Changelog
 
+- **v4.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v4.0** — Add a simpler start and a link to *Paint colour chart*. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add a four-step build before the printable spinner patterns.
 - **v2.0** — Add family play and discovery tasks to *Black and white colour spinner* and revise the trial instructions.
 - **v1.0** — Introduce *Black and white colour spinner* as a Czech and English activity card with illustrations, a checked 3D model and a printable template.
 
-[^1]: Benham's Disk, Exploratorium. <https://www.exploratorium.edu/snacks/benhams-disk>. "You see color because different color receptors in your eyes respond at different rates." Fetched 2026-12-23.
+[^1]: Benham top, RSC Education. <https://edu.rsc.org/resources/benham-top/1946.article>. "(cones) in our eyes react at different rates to red, green and blue, and fast moving objects." Fetched 2026-12-24.
 
 [^2]: Benham's Disk, Neuroscience for Kids, University of Washington. <https://faculty.washington.edu/chudler/benham.html>. "Neither of these theories explains the colors of Benham's disk completely and the reason behind the illusion remains unsolved." Fetched 2026-12-23.
 
-[^3]: Benham's Disk, Exploratorium. <https://www.exploratorium.edu/snacks/benhams-disk>. "Different people see different intensities of colors on this spinning disk." Fetched 2026-12-23.
+[^3]: Benham top, RSC Education. <https://edu.rsc.org/resources/benham-top/1946.article>. "not everyone sees the same colours." Fetched 2026-12-24.
 
 [^4]: Benham's Disk, Neuroscience for Kids, University of Washington. <https://faculty.washington.edu/chudler/benham.html>. "If the direction of rotation is reversed, the order of these tints is also reversed." Fetched 2026-12-23.
 
 [^5]: Benham's Disk, Neuroscience for Kids, University of Washington. <https://faculty.washington.edu/chudler/benham.html>. "The colors are seen best at slow speeds (between 3-5 rotations/second)." Fetched 2026-12-23.
 
-[^6]: Benham's Disk, Exploratorium. <https://www.exploratorium.edu/snacks/benhams-disk>. "Fluorescent and LED lights will work, but there’s a strobe effect that gives the disk a pulsating appearance". Fetched 2026-12-23.
+[^6]: Flicker Basics, U.S. Department of Energy. <https://www.energy.gov/cmei/ssl/flicker-basics>. "fluorescent lighting for example, especially when it was operated with magnetic ballasts, had a pronounced light output variation" Also "those LEDs can flicker" Fetched 2026-12-24.
 
 [^7]: Epilepsy, NHS. <https://www.nhs.uk/conditions/epilepsy/>. "things that might trigger a seizure, such as tiredness, stress, your period, flashing lights, food or drink". Fetched 2026-12-23.

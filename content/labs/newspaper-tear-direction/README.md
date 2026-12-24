@@ -17,23 +17,22 @@ Run `make model newspaper-tear-direction` from the repository root. The model ch
 ## 🔬 Checked science
 
 - Most fibres in a sheet of paper lie in one direction,[^1] and paper tears more easily along it.[^2]
-- Newspaper torn the easy way gives a straight line,[^3] the other way a crooked tear that soon leaves the strip.[^4] The tear turns because it finds a path around the fibres.[^5]
+- Paper torn along its grain tears fairly straight.[^3] Torn across the grain, the tear tends to wander as it works against the fibres.[^4] The page speaks of paper in general, not of newspaper.
 - Toilet paper behaves in the same way. Beyond the fingers, a tear turns to follow the fibres.[^6]
 - Wood splits along its fibres too.[^7]
 
 ## 📝 Changelog
 
+- **v1.1** — Explain the swerving tear in the words of the new source and replace a source that the link check cannot open.
 - **v1.0** — Introduce *Newspaper tearing* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [University of Utah, J. Willard Marriott Library, Opening Artists' Books](https://oab.lib.utah.edu/?p=1774): "grain direction is the predominant directional alignment of cellulose fibers in a sheet of paper." Fetched 2026-12-24.
 
 [^2]: [University of Utah, J. Willard Marriott Library, Opening Artists' Books](https://oab.lib.utah.edu/?p=1774): "Folding and tearing is also easier along the same axis as the grain." Fetched 2026-12-24.
 
-[^3]: [American Chemical Society, Chicago Section](https://chicagoacs.org/articles/442): "when ripping the vertical newspaper strip that it is pretty easy to tear it in a straight line." Fetched 2026-12-24.
+[^3]: [Indiana Public Media, A Moment of Science, The Science Behind Tearing Paper](https://www.ipm.org/show/amomentofscience/2019-09-13/science-tearing-paper): "When paper is ripped with the grain the tear goes with the direction of the fibers, and is fairly straight." Fetched 2026-12-24.
 
-[^4]: [American Chemical Society, Chicago Section](https://chicagoacs.org/articles/442): "Ripping newspaper that has been cut horizontally, however, gives a crooked tear that quickly runs off the edge." Fetched 2026-12-24.
-
-[^5]: [American Chemical Society, Chicago Section](https://chicagoacs.org/articles/442): "the tear zig-zags across the paper to find a path around individual fiber molecules." Fetched 2026-12-24.
+[^4]: [Indiana Public Media, A Moment of Science, The Science Behind Tearing Paper](https://www.ipm.org/show/amomentofscience/2019-09-13/science-tearing-paper): "When you tear the paper across the grain the tear tends to wander as it works against the direction of the fibers." Fetched 2026-12-24.
 
 [^6]: [Science in School, Science in a toilet-paper roll](https://scienceinschool.web.cern.ch/article/2024/science-in-a-toilet-paper-roll): "the moment the tear goes beyond them, it changes direction along the fibres’ length." Fetched 2026-12-24.
 

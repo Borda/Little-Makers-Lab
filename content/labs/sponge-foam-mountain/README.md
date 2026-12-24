@@ -18,7 +18,7 @@ Run `make model sponge-foam-mountain` from the repository root. The model checks
 
 ## 🔬 Checked science
 
-- A sponge takes in air while it returns to its shape.[^1] It uses this air to make foam when it is squeezed again.[^2] The source is a university study of a dishwashing sponge in a pressing device, with a much stronger solution than on the card.
+- A sponge takes in air while it returns to its shape.[^1] It uses this air to make foam when it is squeezed again.[^2] The source is a university study of soft porous materials in a pressing device.
 - Air bubbles in plain water pop as soon as they reach the surface.[^3] Soap helps the water spread into a thin film around the air.[^4]
 - Washing hands with soap makes bubbles too.[^5]
 - Foam in the eyes can irritate mildly and is rinsed out with water.[^6] Hand washing-up liquid is used, not dishwasher detergent.[^7]
@@ -26,11 +26,12 @@ Run `make model sponge-foam-mountain` from the repository root. The model checks
 
 ## 📝 Changelog
 
+- **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Sponge foam mountain* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Johnson, Vaccaro, Starov and Trybala, Loughborough University, Foam Formation by Compression/Decompression Cycle of Soft Porous Media. <https://www.mdpi.com/2504-5377/4/3/31>. "During the release part of the process, the air is moving from outside into the sponge and accumulates in the form of bubbles." Fetched 2026-12-24.
+[^1]: Johnson, Vaccaro, Starov and Trybala, Loughborough University, Foam Formation by Compression/Decompression Cycle of Soft Porous Media, abstract in the Directory of Open Access Journals. <https://doaj.org/api/articles/7256628ef05749b39d46f404f68bacac>. "the decompression of the media as this is the mechanism of where the air penetrates into the soft porous material" Fetched 2026-12-24.
 
-[^2]: Johnson, Vaccaro, Starov and Trybala, Loughborough University, Foam Formation by Compression/Decompression Cycle of Soft Porous Media. <https://www.mdpi.com/2504-5377/4/3/31>. "The accumulated air is used during the compression stage for foam formation." Fetched 2026-12-24.
+[^2]: The same abstract. <https://doaj.org/api/articles/7256628ef05749b39d46f404f68bacac>. "The accumulated air is used during the compression stage for foam formation." Fetched 2026-12-24.
 
 [^3]: Why does soap get bubbly?, Ask Dr. Universe, Washington State University. <https://askdruniverse.wsu.edu/2020/06/19/soap-get-bubbly/>. "When they rise to the top of the water, they immediately pop." Fetched 2026-12-24.
 

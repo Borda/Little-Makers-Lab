@@ -16,10 +16,11 @@ Run `make model homemade-seismograph` to check the marker reaches the paper and 
 
 - In a seismograph the suspended mass stays at rest while the instrument moves.[^1] The source describes a spring and pivot, while the card hangs the pen on a string, so the pen stays only almost still.
 - The pen fixed to the mass records the motion between itself and the rest of the instrument, which gives the wavy line.[^2] The card's millimetres are not calibrated ground motion.
-- When the ground shakes, the base of a seismograph shakes and the freely hanging heavy weight does not, and the difference is recorded.[^3] The card uses this as its real-world case. The source speaks of a spring or string. The card says "hardly moves" because the light pen on a short string does swing a little.
+- When the ground shakes, the frame of a seismograph moves with it while the hanging weight tends to stay still, and the difference is recorded.[^3] The card uses this as its real-world case. The source speaks of a weight on a spring. The card says "hardly moves" because the light pen on a short string does swing a little.
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Road across a fault*. Set the suggested age to 7–12 instead of 8–12. Set the time to 45 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Home seismograph* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Homemade seismograph* and update the supporting notes.
@@ -31,4 +32,4 @@ Run `make model homemade-seismograph` to check the marker reaches the paper and 
 
 [^2]: Seismograph: Horizontal, Incorporated Research Institutions for Seismology (IRIS). <https://www.iris.edu/hq/inclass/animation/seismograph_horizontal>. "records the relative motion between itself and the rest of the instrument, thus recording the ground motion." Fetched 2026-12-15.
 
-[^3]: The Science of Earthquakes, U.S. Geological Survey. <https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes>. "the base of the seismograph shakes too, but the hanging weight does not." Fetched 2026-12-24.
+[^3]: What is a seismograph and how does it work?, Incorporated Research Institutions for Seismology (IRIS). <https://www.iris.edu/hq/programs/epo/life_of_a_seismologist/its_instrumental/what_is_a_seismograph_and_how_does_it_work>. "relative motion between the weight and earth can be recorded" and "The weight thus tends to remain stationary while the frame and drum are moving." Fetched 2026-12-24.

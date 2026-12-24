@@ -21,18 +21,19 @@ Run `make model paper-cup-stage` from the repository root. The model measures th
 ## 🔬 Checked science
 
 - A load on many supports is shared among them, so each carries only a part of it.[^2] The source describes a person on a bed of nails. The card applies the same cause to cups under a board.
-- A short blow is shared in the same way.[^3]
-- The parts are not equal. Supports under the heavier place carry more.[^4] The card therefore says "a small part" and the picture with one block on each cup is a simplified model.
+- A short blow is shared in the same way.[^3] The source shows a bed of nails and a sledgehammer. It also names inertia, which the card does not use.
+- The parts are not equal. Supports under the heavier place carry more.[^4] The source describes two hands that hold one pole and compares them with two people carrying a load. The card therefore says "a small part" and the picture with one block on each cup is a simplified model.
 - The chair is an everyday application of the same sharing. Its legs do not carry exactly equal parts either.
 
 ## 📝 Changelog
 
+- **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Paper cup stage* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Design estimate, not a science source: [US patent 4578296, Comparative Example 2](https://patents.google.com/patent/US4578296A/en). "For a commercially available high quality papermade drink cup, the buckling strength was 44 kilograms" Fetched 2026-12-24.
 
-[^2]: [Bed of Nails, University of Wisconsin–Madison Physics](https://wiki.physics.wisc.edu/facultywiki/BedofNails). "is spread out among all the nails that are in contact with the volunteer" Fetched 2026-12-24.
+[^2]: [1T-02 Bed of Nails, Purdue University Physics Demos](https://www.physics.purdue.edu/demos/display_page.php?item=1T-02). "you are spreading your weight over a large area (hundreds of nail tips" Fetched 2026-12-24.
 
-[^3]: [Bed of Nails, University of Wisconsin–Madison Physics](https://wiki.physics.wisc.edu/facultywiki/BedofNails). "The force imparted by the hammer is distributed across all of these nails." Fetched 2026-12-24.
+[^3]: [Inertia and Pressure With Assistance of Bed-of-Nails, Vanderbilt University Physics Demonstrations](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo010.htm). "sledgehammer are used to show how forces on an observer can be moderated to be reasonably safe by spreading them out" Fetched 2026-12-24.
 
-[^4]: [Bed of Nails, University of Wisconsin–Madison Physics](https://wiki.physics.wisc.edu/facultywiki/BedofNails). "more weight will be supported by some nails than others" Fetched 2026-12-24.
+[^4]: [9.4 Applications of Statics, College Physics 2e, OpenStax](https://openstax.org/books/college-physics-2e/pages/9-4-applications-of-statics-including-problem-solving-strategies). "This situation is exactly analogous to two people carrying a load; the one closer to the cg carries more of its weight." Fetched 2026-12-24.

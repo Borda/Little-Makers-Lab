@@ -23,14 +23,15 @@ The model checks a hanger 38 cm wide on two 60 cm strings with 4 cm for each kno
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Cup telephone*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Coat hanger bells* and revise the trial instructions.
 - **v1.0** — Introduce *Coat hanger bells* as a Czech and English activity card with illustrations, a checked 3D model.
 
 [^1]: Musical coat hangers, Royal Institution, page 3, The science. <https://www.rigb.org/sites/default/files/attachments/musicalcoathangers_infosheet_1_0.pdf#page=3>. "the vibrations travel to our ears through the string, not through air. This is why it sounds different." Fetched 2026-12-23.
 
-[^2]: Secret Bells, Exploratorium, What's Going On. <https://www.exploratorium.edu/snacks/secret-bells>. "The vibrations in the metal travel through the string and into your fingers. The vibration is transferred to your head through solid objects, not air." Fetched 2026-12-23.
+[^2]: Hanging Around with Sound: Make Your Own Secret Bell, Scientific American. <https://www.scientificamerican.com/article/hanging-around-with-sound-make-your-own-secret-bell/>. "These vibrations traveled up the string and into your fingers, then through them into your head." Fetched 2026-12-24.
 
-[^3]: Secret Bells, Exploratorium, To Do and Notice. <https://www.exploratorium.edu/snacks/secret-bells>. "closing off the ear canal without putting your fingers into your ears". Fetched 2026-12-23.
+[^3]: Hanging Around with Sound: Make Your Own Secret Bell, Scientific American. <https://www.scientificamerican.com/article/hanging-around-with-sound-make-your-own-secret-bell/>. "on the small flaps of skin just in front of your ears, gently closing off the ear canals without putting your fingers into your ears" Fetched 2026-12-24.
 
-[^4]: Secret Bells, Exploratorium, What's Going On. <https://www.exploratorium.edu/snacks/secret-bells>. "put your ear to the table with the clock on it and the ticking will sound much louder". Fetched 2026-12-23.
+[^4]: Sound propagation in solid bodies, Siemens Stiftung. <https://medienportal.siemens-stiftung.org/en/sound-propagation-in-solid-bodies-101922>. "If you position your ear on the table top the alarm clock seems to be louder." Fetched 2026-12-24.

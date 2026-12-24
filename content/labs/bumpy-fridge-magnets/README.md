@@ -18,17 +18,18 @@ Run `make model bumpy-fridge-magnets` from the repository root. The model uses a
 
 - The poles of a rubber refrigerator magnet lie in stripes, which helps it to hold on the refrigerator.[^1]
 - Unlike poles pull together and like poles push apart.[^2]
-- A strip cut from such a magnet moves up and down when it is pulled across the stripes.[^3] The source cuts one strip from each of two neighbouring edges and tells the one that bounces, attracted and repelled in turn, from the other.[^4]
+- A strip cut from such a magnet moves up and down when it is dragged over the magnet in one direction, not the other.[^3] We read that direction as across the stripes. The source tries strips cut from the long and the short sides and says that only one of them works.[^4] That the strip bounces because it is pulled and pushed in turn is our reading of these facts: unable to verify.
 - The card says only that a crossed stripe lies over both kinds of pole, which follows from the shape. That the pulls and pushes then cancel and the ride feels smooth is our expectation, not a sourced fact: unable to verify. A physical trial must confirm it.
 
 ## 📝 Changelog
 
+- **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Fridge magnet rides* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [University of Kentucky, Magnetic field](https://www.pa.uky.edu/sciworks/courses/em/field4.htm): "has the poles arranged in stripes, because this makes more lines close to the rubber magnet, so that it sticks to the refrigerator better." Fetched 2026-12-24.
 
 [^2]: [National High Magnetic Field Laboratory, Magnetic Hopping](https://nationalmaglab.org/media/0ikmgoqk/magnetic-hopping.pdf): "Opposite poles attract each other. Like poles repel each other." Fetched 2026-12-24.
 
-[^3]: [American Chemical Society, Chicago Section](https://chicagoacs.org/articles/218): "will be deflected up and down when pulled across the back of the magnet perpendicular to the stripes." Fetched 2026-12-24.
+[^3]: [Science Learning Hub, Probing fridge magnets](https://www.datocms-assets.com/117510/1722401998-probing_fridge_magnets.docx): "The probe tip should move up and down slightly, in a regular pattern. It will only behave like this when dragged in one direction" Fetched 2026-12-24.
 
-[^4]: [American Chemical Society, Chicago Section](https://chicagoacs.org/articles/218): "The strip that is alternately attracted and repelled (bounces) should be used as the probe strip." Fetched 2026-12-24.
+[^4]: [Science Learning Hub, Probing fridge magnets](https://www.datocms-assets.com/117510/1722401998-probing_fridge_magnets.docx): "strips cut from the long and short sides of the fridge magnet. Only one will work." Fetched 2026-12-24.

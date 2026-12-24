@@ -18,19 +18,24 @@ Run `make model pouring-sand-hill` from the repository root. The model derives b
 
 ## 🔬 Checked science
 
-- A sand pile has a steepest slope that it may not exceed.[^1] The model uses 33 degrees, slightly less than the 35 degrees that the same page lists for a pile of dry sand. This is a design choice.
-- Grains poured onto a full slope set off a slide, and the slide makes the slope less steep.[^2] The card applies the same limit to a slope made steeper by scraping at its foot. The page does not describe scraping, so for that step: unable to verify.
+- A sand pile has a steepest slope that it may not exceed.[^1] The model uses 33 degrees, inside the range that another textbook page gives for dry grains that are not very angular.[^5] This is a design choice.
+- Grains poured onto a full slope set off a slide, and the slide makes the slope less steep.[^2] The card applies the same limit to a slope made steeper by scraping at its foot. The same page names undercutting the base of a slope, for example by a stream, as a possible cause of failure.[^6] It does not describe scraping with a finger, so for that step: unable to verify.
 - Ants slide down the steep sand of an antlion's pit.[^3]
 - Wet sand holds a steeper slope than dry sand.[^4]
 
 ## 📝 Changelog
 
+- **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Mug mountain* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: [Sand and Granular Materials, Dartmouth](https://cushman.host.dartmouth.edu/books/PracticalFM/Chap16.pdf): "The maximum slope just prior to an avalanche is a critical slope in the sense that it may not be exceeded." Fetched 2026-12-24.
+[^1]: [LibreTexts, An Introduction to Geology, Slope Strength](https://geo.libretexts.org/Courses/California_State_University_Los_Angeles/Book%3A_An_Introduction_to_Geology_%28Johnson_Affolter_Inkenbrandt_and_Mosher%29/11.0%3A_Mass_Wasting/11.01%3A_Slope_Strength): "The steepest angle at which rock and soil material is stable and will not move downslope is called the angle of repose." Fetched 2026-12-24.
 
-[^2]: [Sand and Granular Materials, Dartmouth](https://cushman.host.dartmouth.edu/books/PracticalFM/Chap16.pdf): "Such an avalanche reduces the slope of the pile and in so doing restores some degree of equilibrium to the pile." Fetched 2026-12-24.
+[^5]: [LibreTexts, Southard, The Controls on Downslope Movement](https://geo.libretexts.org/Bookshelves/Geography_%28Physical%29/The_Environment_of_the_Earth%27s_Surface_%28Southard%29/10:_Mass_Wasting/10.02:_The_Controls_on_Downslope_Movement): "For dry granular materials that are not extremely angular or jagged, the angle of repose lies in the range 30–35°." Fetched 2026-12-24.
 
-[^3]: [Sand and Granular Materials, Dartmouth](https://cushman.host.dartmouth.edu/books/PracticalFM/Chap16.pdf): "The unfortunate ants slide with a small sand avalanche into the center hole to be eaten by the waiting antlion". Fetched 2026-12-24.
+[^2]: [LibreTexts, Southard, The Controls on Downslope Movement](https://geo.libretexts.org/Bookshelves/Geography_%28Physical%29/The_Environment_of_the_Earth%27s_Surface_%28Southard%29/10:_Mass_Wasting/10.02:_The_Controls_on_Downslope_Movement): "a surface layer of sand suddenly slides down the slope, thereby decreasing the slope angle." Fetched 2026-12-24.
 
-[^4]: [Sand and Granular Materials, Dartmouth](https://cushman.host.dartmouth.edu/books/PracticalFM/Chap16.pdf): "Wetness causes cohesion between grains, allowing for much steeper angles of repose, all the way to vertical." Fetched 2026-12-24.
+[^6]: [LibreTexts, Southard, The Controls on Downslope Movement](https://geo.libretexts.org/Bookshelves/Geography_%28Physical%29/The_Environment_of_the_Earth%27s_Surface_%28Southard%29/10:_Mass_Wasting/10.02:_The_Controls_on_Downslope_Movement): "The base of the slope might be undercut, by stream erosion, for example." Fetched 2026-12-24.
+
+[^3]: [University of Colorado Boulder, An ingenious predator digs pit traps](https://www.colorado.edu/asmagazine/2017/06/02/ingenious-predator-digs-pit-traps): "the steep, loose sand gives way so the ant slides to the bottom" Fetched 2026-12-24.
+
+[^4]: [LibreTexts, An Introduction to Geology, Slope Strength](https://geo.libretexts.org/Courses/California_State_University_Los_Angeles/Book%3A_An_Introduction_to_Geology_%28Johnson_Affolter_Inkenbrandt_and_Mosher%29/11.0%3A_Mass_Wasting/11.01%3A_Slope_Strength): "If water is added to the sand, the angle of repose will increase" Fetched 2026-12-24.

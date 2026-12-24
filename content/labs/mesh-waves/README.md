@@ -27,6 +27,7 @@ Physical contrast, print legibility and child use await trials.
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Black and white colour spinner*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Ripples in mesh* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Ripples in mesh* and update the supporting notes.
@@ -39,4 +40,4 @@ Physical contrast, print legibility and child use await trials.
 
 [^3]: Moire Patterns, University of Arizona. <https://wp.optics.arizona.edu/oscoutreach/moire-patterns/>. "As the misalignment increases, the lines of the moiré pattern will appear thinner and closer together." Fetched 2026-12-15.
 
-[^4]: Moiré Patterns, Exploratorium. <https://www.exploratorium.edu/snacks/moire-patterns>. "Look through a thin, finely woven fabric, such as a thin curtain or some pantyhose material." Fetched 2026-12-23.
+[^4]: Interfering Patterns, Scientific American. <https://www.scientificamerican.com/article/interfering-patterns/>. "Can you find other moiré patterns around the house, such as folded thin curtains or, when outside, driving or walking around town?" Fetched 2026-12-24.

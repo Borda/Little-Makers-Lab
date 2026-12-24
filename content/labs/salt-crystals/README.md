@@ -35,6 +35,7 @@ The [model](scripts/salt_crystals.py) measured three 4 cm circles on a 16 cm fla
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Saturated salt solution*. Set the time to 20 minutes instead of 15. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Crystals on a saucer* and revise the trial instructions.
 - **v1.2** — Cite Indiana University for growing crystals in a shallow dish.
@@ -48,4 +49,4 @@ The [model](scripts/salt_crystals.py) measured three 4 cm circles on a 16 cm fla
 
 [^3]: Investigating evaporation, Royal Society of Chemistry (Education in Chemistry). <https://edu.rsc.org/download?ac=514059>. "Table salt forms cubic crystals over a few days when a saturated solution of the salt evaporates." Fetched 2026-12-23.
 
-[^4]: Hardness of Water, U.S. Geological Survey. <https://www.usgs.gov/special-topics/water-science-school/science/hardness-water>. "Hard water is high in dissolved minerals, largely calcium and magnesium." Fetched 2026-12-23.
+[^4]: Hard Water, Chemistry LibreTexts. <https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Descriptive_Chemistry/Main_Group_Reactions/Hard_Water>. "Hard water contains high amounts of minerals in the form of ions, especially the metals calcium and magnesium, which can precipitate out" Fetched 2026-12-24.

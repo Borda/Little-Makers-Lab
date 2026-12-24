@@ -3,8 +3,6 @@
   display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem;
   padding:clamp(1rem,3vw,1.5rem); background:var(--mint); border-radius:20px; align-items:end;
 }
-.finder-query { grid-column:span 3 }
-.finder form:has([name=chapter]) .finder-query { grid-column:span 1 }
 .finder select:has(option:checked:not([value=""])) { border-color:var(--teal); background:var(--mint); font-weight:700 }
 .finder details { margin:0 0 1rem 1rem }
 .finder > details { margin-left:0 }
@@ -17,8 +15,16 @@
   display:block; margin-top:.3rem; padding:.65rem .8rem; font-family:inherit; font-weight:400;
   color:var(--ink); background:white; border:1px solid var(--sketch);
 }
-.finder button { background:var(--teal); color:white }
-.finder button:hover { background:var(--ink) }
+.finder form .finder-more { grid-column:span 2; margin:0 }
+.finder-more > div { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem }
+.finder-more[open] { grid-column:1/-1 }
+.finder-actions { grid-column:span 2; display:flex; gap:.6rem }
+.finder button { background:white; color:var(--teal); border:1px solid var(--teal) }
+.finder button:hover { background:var(--teal); color:white }
+.finder [data-surprise] { background:var(--sun) }
+.finder [data-surprise]:hover { color:var(--ink) }
+.finder .finder-next:not([hidden]) { display:block; width:auto; margin:1.5rem auto; padding-inline:2.5rem }
+.finder-grid [hidden] { display:none }
 .finder :focus-visible { outline:3px solid var(--ink); outline-offset:3px }
 .finder-count { margin:1.5rem 0 1rem; font-weight:700 }
 .finder-count strong { padding:.2em .65em; background:var(--sun); border-radius:2rem }
@@ -36,6 +42,7 @@
 .finder-grid img { width:100%; aspect-ratio:1.6; object-fit:contain; background:var(--paper) }
 .finder-grid small { margin:1rem 1rem .25rem; color:var(--teal) }
 .finder-grid strong { margin:0 1rem 1rem; line-height:1.25; letter-spacing:-.02em; font-size:1.16rem }
+.finder-grid img + strong { margin-top:1rem }
 .finder-details {
   margin:auto 1rem 1rem; font-size:.8rem; font-weight:700; display:flex; flex-wrap:wrap; gap:.35rem;
 }
@@ -44,8 +51,19 @@
 .finder-details span:last-child { background:#e9e0ff }
 @media (max-width:780px) {
   .finder form:not([hidden]) { grid-template-columns:repeat(2,minmax(0,1fr)) }
-  .finder form:has([name=chapter]) .finder-query,.finder-query,.finder-material { grid-column:1/-1 }
+  .finder-query,.finder label:has([name=chapter]) { grid-column:1/-1 }
 }
-@media (max-width:420px) {
-  .finder form:not([hidden]) { grid-template-columns:minmax(0,1fr); gap:.65rem }
+@media (max-width:600px) {
+  .finder-more > div { grid-template-columns:minmax(0,1fr) }
+  .finder form .finder-more,.finder-actions { grid-column:1/-1 }
+}
+/* A phone shows more experiments when the picture stands beside the text. */
+@media (max-width:560px) {
+  .finder-grid { gap:.8rem }
+  .finder-grid a { display:grid; grid-template-columns:38% 1fr; align-content:center; column-gap:.2rem }
+  .finder-grid img { grid-row:1 / span 3; height:100%; aspect-ratio:auto; min-height:7rem; object-fit:cover }
+  .finder-grid small { margin:.7rem .8rem .1rem; font-size:.8rem }
+  .finder-grid strong { margin:0 .8rem .5rem; font-size:1.05rem }
+  .finder-grid img + strong { margin-top:.7rem }
+  .finder-details { margin:0 .8rem .7rem }
 }

@@ -8,16 +8,16 @@
 \labtitle{@@title@@}
 \vspace{1mm}{\large @@question@@\par}
 \par\vspace{1.5mm}
-\includegraphics[width=\linewidth]{@@imagepath@@}\par
+\centerline{\includegraphics[width=@@opening_width@@\linewidth]{@@imagepath@@}}\par
 \centering\large\bfseries\textcolor{labblue}{@@gap@@ @@caption@@}
 \end{minipage}\hfill
 \labsidebar{}\par\vspace{2mm minus .7mm}\vfill\nointerlineskip%
 }
 % The step pictures need the height, so the opening, the facts column and the supply table stay compact.
 % The facts column and supply table use a slightly smaller inset on a single sheet.
-\setlength{\panelpadding}{2mm}
+\setlength{\panelpadding}{@@panel_inset@@mm}
 \renewcommand{\verificationitem}[1]{\includegraphics[height=7.5mm]{#1}}
-\renewcommand{\supplystretch}{1.15}
+\renewcommand{\supplystretch}{@@supply_stretch@@}
 \newcommand{\writtensteps}{%
 \raggedright
 \step{1}{@@steps0@@}
@@ -39,7 +39,7 @@
 \newlength{\cmpwidth}
 \newcommand{\compare}[1]{%
 \begin{minipage}[t]{.49\linewidth}\head{@@test@@}
-\small\renewcommand\arraystretch{1.6}
+\small\renewcommand\arraystretch{@@result_stretch@@}\setlength\tabcolsep{4pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcc@{}}
 \bfseries @@rows0@@&\bfseries @@rows1@@&\bfseries @@rows2@@\\\hline
 @@variants0@@&&\\\hline

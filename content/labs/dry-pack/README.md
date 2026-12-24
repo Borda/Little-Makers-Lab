@@ -20,6 +20,7 @@ In the [measured geometry](dimensions.yaml), the starting bag is 15 × 22 cm. Th
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Wet map sleeve*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *A roll-top bag* and revise the trial instructions.
 - Replace trade guidance with a safety source and bound the clipped-fold model.
@@ -29,4 +30,4 @@ In the [measured geometry](dimensions.yaml), the starting bag is 15 × 22 cm. Th
 
 [^1]: CPSC Reminds Early Holiday Shoppers to Follow These Top Safety Tips, U.S. Consumer Product Safety Commission, Toy Safety. <https://www.cpsc.gov/Newsroom/News-Releases/2023/CPSC-Reminds-Early-Holiday-Shoppers-to-Follow-These-Top-Safety-Tips>. "Properly dispose of thin plastic bags and packaging, as children can suffocate." Fetched 2026-12-16.
 
-[^2]: Surface Runoff and the Water Cycle, U.S. Geological Survey, Water Science School. <https://www.usgs.gov/special-topics/water-science-school/science/surface-runoff-and-water-cycle>. "Due to gravity, the water you wash your car with runs down the driveway as you work, and rain runs downhill." Fetched 2026-12-24.
+[^2]: From My Backyard to Your Bay, section What is Runoff?, University of Maryland Extension. <https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/Backyardtobay.pdf#page=6>. "Runoff is water flowing downhill as it is pulled by gravity" Fetched 2026-12-24.

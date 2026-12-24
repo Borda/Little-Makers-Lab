@@ -25,13 +25,14 @@ The [model](scripts/mixing_lights.py) places two lenses 20 cm from an A4 sheet a
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Star colours*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Mixing coloured light* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Mixing coloured light* and update the supporting notes.
 - **v1.1** — Add checked-science sources on additive colour mixing and blue light.
 - **v1.0** — Introduce *Mixing coloured light* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Colored Shadows, Exploratorium. <https://www.exploratorium.edu/snacks/colored-shadows>. "the light reflecting from that spot to your eyes is called an additive mixture because it is the sum of all the light" Fetched 2026-12-23.
+[^1]: Color Mixing by Addition, Ohio University. <https://people.ohio.edu/elster/psc1051/c9d/chap9b.html>. "fall on a piece of paper. Since both lights enter your eye together, they add to each other." Fetched 2026-12-24.
 
 [^2]: Colours of light, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/47-colours-of-light>. "red and green lights are used to make our brain perceive the image as yellow" Fetched 2026-12-23.
 

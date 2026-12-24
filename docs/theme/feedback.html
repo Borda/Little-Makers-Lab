@@ -1,0 +1,12 @@
+<section class="wrap response">
+  <h2>{{ (ui.feedback if lab else ui.feedback_title) | e }}</h2>
+  <p>{{ ui.feedback_intro | e }}</p>
+  <div class="answers">
+    {% for reply in feedback %}
+    <a href="{{ reply.url | e }}"><strong>{{ reply.label | e }}</strong><span>{{ reply.hint | e }}</span></a>
+    {% endfor %} {% if ui.form_url %}
+    <a href="{{ ui.form_url | e }}"><strong>{{ ui.form | e }}</strong><span>{{ ui.form_hint | e }}</span></a>
+    {% endif %}
+  </div>
+  <small>{{ ui.privacy | e }}</small>
+</section>

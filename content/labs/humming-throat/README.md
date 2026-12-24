@@ -18,7 +18,7 @@ Run `make model humming-throat` from the repository root. The model checks that 
 
 ## 🔬 Checked science
 
-- Breath from the lungs makes the vocal folds tremble when only a narrow gap lies between them.[^1] The two folds in the picture are a simplified cut from the front.
+- Breath from the lungs makes the vocal folds tremble when only a narrow gap lies between them.[^1][^7] The two folds in the picture are a simplified cut from the front.
 - During a sound without voice the folds are apart.[^2] The card calls them still.
 - The sound *s* is voiceless and *z* is voiced.[^3] The source gives *f* and *v* as another such pair.
 - Fingertips on the larynx feel the tremble.[^4]
@@ -27,16 +27,19 @@ Run `make model humming-throat` from the repository root. The model checks that 
 
 ## 📝 Changelog
 
+- **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Humming throat* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Ladefoged, A Course in Phonetics, chapter 1, page 3, course copy at the University of Southern California. <https://sail.usc.edu/~lgoldste/General_Phonetics/Week1/Ladefoged_chap1.pdf>. "there is only a narrow passage between them, the airstream from the lungs will set them vibrating" Fetched 2026-12-24.
+[^1]: University of New South Wales, Voice Acoustics. <https://www.phys.unsw.edu.au/jw/voice.html>. "to produce vibrations we must use our arytenoid cartilage to restrict our vocal folds to a narrower position than in normal breathing." Fetched 2026-12-24.
 
-[^2]: Ladefoged, A Course in Phonetics, chapter 1, page 3, course copy at the University of Southern California. <https://sail.usc.edu/~lgoldste/General_Phonetics/Week1/Ladefoged_chap1.pdf>. "those in which the vocal folds are apart, which are said to be voiceless" Fetched 2026-12-24.
+[^7]: National Institute on Deafness and Other Communication Disorders, Taking Care of Your Voice. <https://www.nidcd.nih.gov/health/taking-care-your-voice>. "The vocal folds snap together while air from the lungs blows past, making them vibrate." Fetched 2026-12-24.
 
-[^3]: Ladefoged, A Course in Phonetics, chapter 1, page 3, course copy at the University of Southern California. <https://sail.usc.edu/~lgoldste/General_Phonetics/Week1/Ladefoged_chap1.pdf>. "Sue, zoo the first consonant in the first word of each pair is voiceless; in the second word, it is voiced" Fetched 2026-12-24.
+[^2]: University of Oxford, Phonetics Laboratory, Air and Phonation. <https://www.phon.ox.ac.uk/jcoleman/phonation.htm>. "If the vocal cords are held apart, air can flow between them without being obstructed, so that no noise is produced by the larynx." Fetched 2026-12-24.
 
-[^4]: Ladefoged, A Course in Phonetics, chapter 1, page 3, course copy at the University of Southern California. <https://sail.usc.edu/~lgoldste/General_Phonetics/Week1/Ladefoged_chap1.pdf>. "You can feel the vocal fold vibrations in [v] if you put your fingertips against your larynx." Fetched 2026-12-24.
+[^3]: University of New South Wales, Voice Acoustics, table of voiced and unvoiced sounds. <https://www.phys.unsw.edu.au/jw/voice.html>. "voiced normal vowels z j v b d g unvoiced whispered vowels ss sh f p t k" Fetched 2026-12-24.
 
-[^5]: Ladefoged, A Course in Phonetics, chapter 1, page 21, course copy at the University of Southern California. <https://sail.usc.edu/~lgoldste/General_Phonetics/Week1/Ladefoged_chap1.pdf>. "when you whisper, the vocal folds are not vibrating" Fetched 2026-12-24.
+[^4]: University of New South Wales, Physics in Speech. <https://www.animations.physics.unsw.edu.au/jw/speech.html>. "You can put your fingers on your throat to determine whether vocal fold vibrate or not" Fetched 2026-12-24.
+
+[^5]: University of New South Wales, Voice Acoustics. <https://www.phys.unsw.edu.au/jw/voice.html>. "In whispering, the folds do not vibrate, but are held close together." Fetched 2026-12-24.
 
 [^6]: Weill Cornell Medicine, voice centre page on the vocal folds. <https://voice.weill.cornell.edu/node/8>. "Voice is produced by vibration of the vocal folds." Fetched 2026-12-24.

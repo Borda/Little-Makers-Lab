@@ -97,7 +97,7 @@ make cs
 - **Linux** requires APT, Python 3.11+ in the distribution and sudo access for non-root users. The installer updates the package index, installs Python, XeTeX, Latin Modern, Noto Sans and Blender, and uses pipx to install uv if needed.
 - **Windows** skips installation. Other systems without a supported package manager receive a diagnostic.
 
-By default, the installer uses [uv.lock](uv.lock) to sync runtime dependencies and the `test` and `lint` groups. An existing compatible environment is reused. An incomplete or incompatible one stops setup before any package installation. Run the installer as your usual user. The system package manager may request administrator approval.
+By default, the installer uses [uv.lock](uv.lock) to sync runtime dependencies and the `test`, `docs` and `lint` groups. An existing compatible environment is reused. An incomplete or incompatible one stops setup before any package installation. Run the installer as your usual user. The system package manager may request administrator approval.
 
 ### Focused installation
 
@@ -198,7 +198,7 @@ The [pinned hooks](.pre-commit-config.yaml) check YAML, XML including SVG, JSON,
 
 ### Blender render cache
 
-Illustrated builds render each lab image at its authored resolution with 16 Cycles samples and denoising. Only labs selected for the requested covers also need a second camera view. These previews use 32 samples and roughly half the original width and height, with a minimum size for 300 ppi cover placement. The maps use SVG artwork. Run `make render <name>` to regenerate both views and the editable Blender scene explicitly.
+Illustrated builds render each lab image at its authored resolution with up to 48 Cycles samples and denoising. Only labs selected for the requested covers also need a second camera view. These previews use the same samples and roughly half the original width and height, with a minimum size for 300 ppi cover placement. The maps use SVG artwork. Run `make render <name>` to regenerate both views and the editable Blender scene explicitly.
 
 Each lab’s `build/models/<name>/render.json` records fingerprints of the scene inputs, Blender version and rendered PNGs. Changing translations or the printed version alone reuses the images. A change to a model, camera, dimension, relevant scene helper or texture triggers a fresh render. The shared studio settings affect every lab.
 
@@ -232,7 +232,7 @@ The [Build book workflow](.github/workflows/build-book.yaml) runs pytest on pull
 | Illustrated | Chapter in `content/chapters/` | One archive with all translations | `make chapter vehicles LANG_CODE=cs` |
 | Illustrated | Language in `editions.txt`     | Original and compact books        | `make illustrated LANG_CODE=en`      |
 
-The workflow caches uv downloads and pre-commit environments. Illustrated jobs restore the latest available PNGs and manifests for their chapter, then verify each requested image before reuse. These caches exclude Blender scenes and published PDFs.
+The workflow caches uv downloads and pre-commit environments. Illustrated jobs restore the latest available PNGs and manifests for their chapter, then verify each requested image before reuse. A chapter that fails or reaches its two-hour rendering limit still saves its finished images, so rerun the failed jobs to continue from them. These caches exclude Blender scenes and published PDFs.
 
 Each chapter job reads the languages from `make list FORMAT=json`. It renders once in Czech and typesets later editions with `REUSE_RENDERS=1`. A missing or stale image stops that pass. The artifact `chapter-<slug>-illustrated` contains `<language>/chapter-<slug>.pdf` for every enabled language. A full run saves each chapter body with lossless pictures before applying JPEG compression and adding standalone page numbers and contents to the chapter download. One assembly job per language combines the bodies with shared artwork, adds navigation and verifies the illustrated book without TeX or Blender. The same job creates the compact copy and uploads separate `book-<language>-illustrated` and `book-<language>-compact` artifacts.
 

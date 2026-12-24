@@ -15,16 +15,17 @@ The Blender model checks the ball over the box at three positions: upright, 14.0
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Swirling air behind an obstacle*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Ball in an air stream* and revise the construction steps.
 - **v1.0** — Introduce *Ball in an air stream* as a Czech and English activity card with illustrations, a checked 3D model.
 
-[^1]: Balancing Ball, Exploratorium. <https://www.exploratorium.edu/snacks/balancing-ball>. "The high-pressure region of air under the ball holds the ball up against the pull of gravity." Fetched 2026-12-23.
+[^1]: Hair Dryer Levitation, UCSB Physics Circus. <https://circus.physics.ucsb.edu/2021/12/07/hair-dryer-levitation/>. "The air from the hair dryer knocks the ball upwards, which is why it floats." Fetched 2026-12-24.
 
 [^2]: Levitating Ball, Museum of Engineering and Technology in Kraków. <https://www.mit.krakow.pl/en/levitating-ball/>. "When this force balances the ball’s weight (acting downward), the ball stays at a steady height." Fetched 2026-12-23.
 
-[^3]: Balancing Ball, Exploratorium. <https://www.exploratorium.edu/snacks/balancing-ball>. "allowing the normal atmospheric pressure of the calm air on the other side of the ball to push the ball back into the air stream." Fetched 2026-12-23.
+[^3]: Hair Dryer Levitation, UCSB Physics Circus. <https://circus.physics.ucsb.edu/2021/12/07/hair-dryer-levitation/>. "there is essentially a wall of air of higher pressure keeping the ball from falling off the sides!" Fetched 2026-12-24.
 
-[^4]: Balancing Ball, Exploratorium. <https://www.exploratorium.edu/snacks/balancing-ball>. "Tilt the air stream to one side and notice that the ball can still be suspended." Fetched 2026-12-23.
+[^4]: Hair Dryer Levitation, UCSB Physics Circus. <https://circus.physics.ucsb.edu/2021/12/07/hair-dryer-levitation/>. "even when tilting the hair dryer to the side, the ball will stay floating" Fetched 2026-12-24.
 
 [^5]: Electrical Safety Advice for Hair Dryers, Electrical Safety First. <https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/beauty-hygiene/hair-dryers/>. "A hair dryer must not be used in the bathroom or near a sink full of water." Fetched 2026-12-23.

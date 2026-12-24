@@ -22,6 +22,8 @@ INK = "#" + COLORS["ink"]
 TEAL = "#" + COLORS["teal"]
 LINE_HEIGHT = 1.16
 PLAYS_PER_PAGE = 5
+# Points available for the games below the heading of a play sheet.
+PLAY_AREA = 635
 OPENING_PAGES = 3
 #: Column widths tried for the everyday cases, in points.
 CASE_WIDTHS = range(138, 200, 12)
@@ -541,9 +543,21 @@ def play_page(doc, card, labels, project):
     return page
 
 
-def play_row(page, index, title, age, pair, labels):
+def play_places(count: int) -> list[tuple[int, int, int]]:
+    """Share the labs evenly, so that no sheet ends with a single game.
+
+    Return the sheet, the row and the number of rows on that sheet for every lab.
+    """
+    sheets = -(-count // PLAYS_PER_PAGE)
+    sizes = [count // sheets + (sheet < count % sheets) for sheet in range(sheets)]
+    return [(sheet, row, size) for sheet, size in enumerate(sizes) for row in range(size)]
+
+
+def play_row(page, place, title, age, pair, labels):
     """Leave a blank prediction area below the game and return the guide link bounds."""
-    top = 164 + index % PLAYS_PER_PAGE * 127
+    _, row, rows = place
+    # Fewer games share the same height. A short draft keeps its rows together at the top.
+    top = 164 + row * min(PLAY_AREA / rows, PLAY_AREA / (PLAYS_PER_PAGE - 1))
     bounds = (44, top, 551, top + 23)
     text(page, (44, top, 474, top + 23), title, SIZES["label"], TEAL)
     text(page, (474, top, 551, top + 23), f"{age} {labels['years']}", SIZES["caption"], TEAL, centre=True)

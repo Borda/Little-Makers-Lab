@@ -4,26 +4,16 @@ summary: Explore free illustrated science experiments and STEM activities for ho
 finder: Find experiments by age, time and materials
 find_hint: Search for a project, a chapter or a material such as paper. Time filters use the longer estimate.
 step_hint: Illustrated instructions, materials and free printable guide.
-responses: [It worked, We adapted the guide, Unclear step, Improvement idea]
 discussion: GitHub Discussions
 repo_stars: Stars
 repo_forks: Forks
-discuss: Find related discussions
-start_thread: Start a discussion
-discussion_hint: Have a question or a new idea? Include this page’s link in your post so readers of either language can find the conversation.
-privacy: Adults only. Reports are public. Leave out children's names and photos, addresses and school details.
-prompt: What did you try? Include the step, supplies and result.
 find: Find a lab
 audience: Tips for making together
 sets: Browse collections
 share: Share
 copy: Copy link
 copied: Link copied
-poster: Download share image
-feedback: How did your experiment go?
-pending: Awaiting trials with children
 credits: Acknowledgements
-language: en
 analytics_heading: Optional analytics for adults
 analytics_notice: Help us see which guides readers use. With your permission we use
 analytics_settings: Privacy settings
@@ -62,10 +52,7 @@ max_time: Maximum time
 any_time: Any duration
 any_difficulty: All levels
 clear_filters: Clear filters
-selection: In this selection
-full_selection: In the full catalogue
 out_of: of
-catalogue: Full catalogue
 no_results: Try a shorter word or clear a filter.
 age_units: {}
 chapters: Chapters
@@ -74,16 +61,43 @@ compact: Download compact PDF with 3D renders
 illustrated: Download original PDF with full-quality 3D renders
 vector: Download vector PDF without 3D renders
 print_guide: How to build the illustrated book on your computer for printing
-preview: Preview
-chapter_pdf: Download PDF
-close: Close
-samples: [Cover, Map, First experiment]
 open: Open chapter
 count: experiments
-search: Find a chapter
-empty: Try a different chapter name.
-note: Choose a chapter to see its cover, map and first experiment.
 ages: For ages 4 to 12
+ask: What shall we try today?
+surprise: 🎲 Pick one for me
+shortcuts: {short-experiments: Up to 20 minutes, everyday-materials: Things at home, outdoors: Outdoors}
+book_title: Download the book
+chapters_count: chapters
+download: Download the PDF book
+other_versions: Other versions and printing
+more_filters: More filters
+show_more: Show more
+filter_chapter: Filter by age and time
+reveal: Open it once you have tried the experiment
+step: step
+stuck_here: We got stuck here
+jump: {build: Build, test: Test, fix: If it does not work, why: Why it happens, more: Improve, feedback: Tell us}
+feedback_nav: Show what you built
+feedback: How did it go?
+feedback_title: Built something? Show us!
+feedback_intro: Send a photo or a short video and tell us what worked and where you got stuck. Your messages help us repair the guides.
+responses:
+  - kind: show
+    label: It worked
+    hint: Share a photo or a short video of what you built.
+  - kind: stuck
+    label: Something went wrong
+    hint: An unclear step, a mistake in the guide or a part that would not hold.
+    prompt: "Which step did not work? What did you expect and what happened? What would help? A photo of the build helps too."
+  - kind: idea
+    label: I have an idea
+    hint: An easier way, another material or a new experiment.
+    prompt: "What would you change and why? Have you tried it yet?"
+form: Write without an account
+form_hint: A short form. A few sentences are enough.
+form_url: ""
+privacy: An adult posts through a GitHub account and the message is public. Show the build and hands only. Leave out faces, names, children's voices, schools and addresses. Send videos without sound.
 ---
 
 Build a rubber band car, spin a water wheel or explore the stars. Start with a few things you can find at home.

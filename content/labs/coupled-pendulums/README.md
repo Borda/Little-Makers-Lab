@@ -25,6 +25,7 @@ The sag matters. Treating the cord as weightless and the swings as small, a calc
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Uphill track*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Coupled pendulums* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Coupled pendulums* and update the supporting notes.
@@ -35,6 +36,6 @@ The sag matters. Treating the cord as weightless and the swings as small, a calc
 
 [^2]: Multiple Coupled Pendulum, Texas A&M University Physics Lab Center. <https://plc.tamu.edu/demo/multiple-coupled-pendulum/>. "the other (same length) pendula will start to swing" Fetched 2026-12-15.
 
-[^4]: Coupled Resonant Pendulums, Exploratorium Science Snacks. <https://www.exploratorium.edu/snacks/coupled-resonant-pendulums>. "When you push on the swing at just the right moments, it goes higher and higher." Fetched 2026-12-24.
+[^4]: College Physics 2e, §16.8 Forced Oscillations and Resonance, OpenStax. <https://openstax.org/books/college-physics-2e/pages/16-8-forced-oscillations-and-resonance>. "A child on a swing is driven by a parent at the swing’s natural frequency to achieve maximum amplitude." Fetched 2026-12-24.
 
 [^3]: University Physics Volume 1, §15.4 Pendulums, equation 15.19, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums>. "The period of a simple pendulum depends on its length and the acceleration due to gravity." Fetched 2026-12-15.

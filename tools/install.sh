@@ -111,12 +111,13 @@ fi
 if [ ! -x "$python" ]; then
     python=${PYTHON_VERSION:-$default_python}
 fi
+# The website tests import MkDocs, so every profile that runs the tests installs it.
 # Keep extra tools when switching profiles in an existing developer environment.
 set -- uv sync --locked --inexact --python "$python"
 case "$profile" in
-    full) set -- "$@" --group test --group lint ;;
+    full) set -- "$@" --group test --group docs --group lint ;;
     docs) set -- "$@" --group docs ;;
     lint) set -- "$@" --only-group lint ;;
-    test) set -- "$@" --group test ;;
+    test) set -- "$@" --group test --group docs ;;
 esac
 run "$@"

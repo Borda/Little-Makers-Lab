@@ -46,6 +46,15 @@ preview(index) %} {% if lab.sheets[index] %}
   >
     {{ ui.show_all | e }}
   </button>
+  {% set stuck = feedback | selectattr('kind', 'eq', 'stuck') | first %}
+  <a
+    class="lab-stuck"
+    data-stuck
+    data-title="{{ lab.title | e }} — {{ stuck.label | e }}"
+    data-step="{{ ui.step | e }}"
+    href="{{ stuck.url | e }}"
+    >{{ ui.stuck_here | e }} ↗</a
+  >
 </div>
 {% endmacro %}
 <div class="wrap lab-page">
@@ -74,6 +83,14 @@ preview(index) %} {% if lab.sheets[index] %}
       {% endif %}
     </figure>
   </div>
+  <nav class="lab-jump" aria-label="{{ text.contents | e }}">
+    {% if guide or t.construction %}<a href="#build">{{ ui.jump.build | e }}</a>{% endif %}
+    <a href="#test">{{ ui.jump.test | e }}</a>
+    {% if t.checks %}<a href="#fix">{{ ui.jump.fix | e }}</a>{% endif %}
+    <a href="#why">{{ ui.jump.why | e }}</a>
+    <a href="#more">{{ ui.jump.more | e }}</a>
+    <a href="#feedback">{{ ui.jump.feedback | e }}</a>
+  </nav>
   <section class="lab-adult">
     <h2>{{ text.adult | e }}</h2>
     <p>{{ t.help | e }}</p>
@@ -120,7 +137,7 @@ preview(index) %} {% if lab.sheets[index] %}
     </div>
   </section>
   {% endif %} {% if guide %}
-  <div class="lab-section" data-step-viewer>
+  <div class="lab-section" id="build" data-step-viewer>
     {{ controls('build-steps') }}
     <div id="build-steps">
       {% for title, description in t.pages %} {% set offset = loop.index0 * 3 %}
@@ -134,7 +151,7 @@ preview(index) %} {% if lab.sheets[index] %}
     </div>
   </div>
   {% else %} {% if t.construction %}
-  <section class="lab-section" data-step-viewer>
+  <section class="lab-section" id="build" data-step-viewer>
     <h2>{{ text.construction_title | e }}</h2>
     {{ controls('build-steps') }}
     <div id="build-steps" data-step-group>
@@ -142,7 +159,7 @@ preview(index) %} {% if lab.sheets[index] %}
     </div>
   </section>
   {% endif %}
-  <section class="lab-stage">
+  <section class="lab-stage" id="test">
     <div>
       <h2>{{ t.how | e }}</h2>
       {{ sequence(t.steps) }}
@@ -150,7 +167,7 @@ preview(index) %} {% if lab.sheets[index] %}
     {{ illustration(lab.art.walkthrough or lab.art.cover) }}
   </section>
   {% endif %}
-  <section class="lab-stage">
+  <section class="lab-stage" {% if guide %} id="test" {% endif %}>
     <div>
       <h2>{{ (t.run if guide else t.test) | e }}</h2>
       {% if guide %}
@@ -182,27 +199,9 @@ preview(index) %} {% if lab.sheets[index] %}
       </table>
     </div>
   </section>
-  <section class="lab-stage lab-science">
-    <div>
-      <h2>{{ (t.science if guide else t.why) | e }}</h2>
-      <p>{{ (t.explain if guide else t.reason) | e }}</p>
-      {% if t.principle_hint %}
-      <p>{{ t.principle_hint | e }}</p>
-      {% endif %}
-    </div>
-    {{ illustration(lab.art.principle if guide else lab.art.comparison) }}
-  </section>
-  {% if guide %}
-  <section class="lab-stage">
-    <div>
-      <h2>{{ t.everyday_title | e }}</h2>
-      <p>{{ t.everyday | e }}</p>
-    </div>
-    {{ illustration(lab.art.everyday) }}
-  </section>
-  {% endif %} {% if t.checks %}
-  <section class="lab-section">
-    <h2>{{ t.fix | e }}</h2>
+  {% if t.checks %}
+  <section class="lab-section" id="fix">
+    <h2>{{ (t.fix or text.fix_heading) | e }}</h2>
     <div class="lab-fixes">
       {% for problem, solution in t.checks %} {% set step = lab.meta.troubleshooting[loop.index0].step %}
       <div>
@@ -217,24 +216,56 @@ preview(index) %} {% if lab.sheets[index] %}
     </div>
   </section>
   {% endif %}
-  <section class="lab-section">
+  <details class="lab-fold" id="why">
+    <summary>
+      <h2>{{ (t.science if guide else t.why) | e }}</h2>
+      <span>{{ ui.reveal | e }}</span>
+    </summary>
+    <section class="lab-stage lab-science">
+      <div>
+        <p>{{ (t.explain if guide else t.reason) | e }}</p>
+        {% if t.principle_hint %}
+        <p>{{ t.principle_hint | e }}</p>
+        {% endif %}
+      </div>
+      {{ illustration(lab.art.principle if guide else lab.art.comparison) }}
+    </section>
+    {% if guide %}
+    <section class="lab-stage">
+      <div>
+        <h2>{{ t.everyday_title | e }}</h2>
+        <p>{{ t.everyday | e }}</p>
+      </div>
+      {{ illustration(lab.art.everyday) }}
+    </section>
+    {% endif %}
+  </details>
+  <section class="lab-section" id="more">
     <h2>{{ (t.tasks if guide else t.improve) | e }}</h2>
     {% if guide %}
     <p>{{ t.improve | e }}</p>
+    {% endif %} {% if t.easier %}
+    <p><strong>{{ text.easier_label | e }}</strong> {{ t.easier | e }}</p>
     {% endif %}
     <ul class="lab-challenges">
-      {% for challenge in t.challenges %}
-      <li style="background:#{{ project.age_groups[loop.index0].color | e }}">
-        <strong
-          >{{ project.age_groups[loop.index0].min }}–{{ project.age_groups[loop.index0].max }} {{ text.years | e
-          }}</strong
-        >{{ challenge | e }}
+      {% for group in project.age_groups %} {% set challenge = t.challenges[group.icon] if t.challenges is mapping else
+      t.challenges[loop.index0] %} {% if challenge %}
+      <li style="background:#{{ group.color | e }}">
+        <strong>{{ group.min }}–{{ group.max }} {{ text.years | e }}</strong>{{ challenge | e }}
       </li>
-      {% endfor %}
+      {% endif %} {% endfor %}
     </ul>
+    {% if lab.next %}
+    <p>
+      <strong
+        >{{ text.next_label | e }} <a href="{{ base_url }}/{{ lab.next.url | e }}">{{ lab.next.title | e }}</a></strong
+      >
+      {{ t.next | e }}
+    </p>
+    {% endif %}
   </section>
-  <section class="lab-section">
-    <h2>{{ text.play_title | e }}</h2>
+  <details class="lab-fold">
+    <summary><h2>{{ text.play_title | e }}</h2></summary>
     <p>{{ text.play_hint | e }}</p>
     <div class="lab-supplies">
       <section>
@@ -247,25 +278,27 @@ preview(index) %} {% if lab.sheets[index] %}
       </section>
     </div>
     <a href="{{ downloads }}/play.pdf#page={{ lab.play_page }}">{{ text.play_title | e }} · PDF ↗</a>
-  </section>
+  </details>
   {% if t.extension_title %}
-  <section class="lab-stage">
-    <div>
-      <h2>{{ t.extension_title | e }}</h2>
-      <p>{{ t.extension_question | e }}</p>
-      <p>{{ t.extension_supplies | e }}</p>
-      <p>{{ t.extension_skill | e }}</p>
-      <ol class="lab-steps">
-        {% for step in [t.extension_step1, t.extension_step2, t.extension_step3] %}
-        <li>{{ step | e }}</li>
-        {% endfor %}
-      </ol>
-      <p>{{ t.extension_test | e }}</p>
-      <p>{{ t.extension_prompt | e }}</p>
-      <p>{{ t.extension_reason | e }}</p>
+  <details class="lab-fold">
+    <summary><h2>{{ t.extension_title | e }}</h2></summary>
+    <div class="lab-stage">
+      <div>
+        <p>{{ t.extension_question | e }}</p>
+        <p>{{ t.extension_supplies | e }}</p>
+        <p>{{ t.extension_skill | e }}</p>
+        <ol class="lab-steps">
+          {% for step in [t.extension_step1, t.extension_step2, t.extension_step3] %}
+          <li>{{ step | e }}</li>
+          {% endfor %}
+        </ol>
+        <p>{{ t.extension_test | e }}</p>
+        <p>{{ t.extension_prompt | e }}</p>
+        <p>{{ t.extension_reason | e }}</p>
+      </div>
+      {{ illustration(lab.art.extension) }}
     </div>
-    {{ illustration(lab.art.extension) }}
-  </section>
+  </details>
   {% endif %} {% if lab.related %}
   <section class="lab-section lab-related">
     <h2>{{ ui.try_next | e }}</h2>
@@ -280,3 +313,4 @@ preview(index) %} {% if lab.sheets[index] %}
   </section>
   {% endif %}
 </div>
+<div id="feedback">{% include "feedback.html" %}</div>

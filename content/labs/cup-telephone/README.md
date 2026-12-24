@@ -53,6 +53,7 @@ This is a geometry check. Which telephone sounds louder, whether a base dents be
 
 ## 📝 Changelog
 
+- **v4.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v4.0** — Add a simpler start and a link to *Spider’s web*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, adult guidance and explanation.
 - **v3.0** — Add family play and discovery tasks to *Cup telephone* and revise the trial instructions.
 - **v2.1** — Show the thread passing through the cup bases in section and clarify assembly and listening positions.
@@ -71,4 +72,4 @@ This is a geometry check. Which telephone sounds louder, whether a base dents be
 
 [^5]: Small Parts and Choking Hazard Labeling FAQs, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs>. "prevents deaths and injuries to children under three from choking on, inhaling, or swallowing small objects". Fetched 2026-12-15 (WebFetch only).
 
-[^6]: Secret Bells, Exploratorium. <https://www.exploratorium.edu/snacks/secret-bells>. "put your ear to the table with the clock on it and the ticking will sound much louder." Fetched 2026-12-23 (WebFetch only).
+[^6]: Hanging Around with Sound: Make Your Own Secret Bell, Scientific American. <https://www.scientificamerican.com/article/hanging-around-with-sound-make-your-own-secret-bell/>. "The sound should be much louder, because the counter is better than air at transmitting the sound vibrations caused by the tapping!" Fetched 2026-12-24.

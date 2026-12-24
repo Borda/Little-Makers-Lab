@@ -1,5 +1,6 @@
 """Verify age bands and map artwork through the publication helpers."""
 
+import math
 import re
 import unicodedata
 from pathlib import Path
@@ -167,3 +168,16 @@ def test_readings_have_at_most_one_prompt_and_readable_labels(chapter: Path) -> 
         sizes = [float(size) * scale for size in re.findall(r'<text[^>]*font-size="([\d.]+)"', source)]
         small += [key] if sizes and min(sizes) < 10 else []
     assert small == []
+
+
+@pytest.mark.parametrize("count", range(1, 61))
+def test_play_sheets_share_the_labs_evenly(count: int) -> None:
+    """A last sheet with a single game leaves most of the page empty."""
+    places = publication.play_places(count)
+    sizes = [sum(place[0] == sheet for place in places) for sheet in range(places[-1][0] + 1)]
+    assert len(places) == count
+    assert len(sizes) == math.ceil(count / publication.PLAYS_PER_PAGE)
+    assert max(sizes) <= publication.PLAYS_PER_PAGE
+    assert max(sizes) - min(sizes) <= 1
+    if count >= 16:
+        assert min(sizes) >= publication.PLAYS_PER_PAGE - 1

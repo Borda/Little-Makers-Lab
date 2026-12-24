@@ -20,16 +20,17 @@ Run `make model table-listening` from the repository root. The model lays a 16 c
 
 ## 🔬 Checked science
 
-- A sound can travel through solids as well as through air, and air is not the best carrier. A ticking clock sounds much louder with an ear on the table where it stands.[^1][^2] The card applies this to a scratch on the same kind of table.
+- A sound can travel through solids as well as through air, and air is not the best carrier. A ticking clock seems louder with an ear on the table where it stands.[^1][^2] The card applies this to a scratch on the same kind of table.
 - Shaking that starts in one solid part can reach the head through solid objects.[^3]
-- What a towel under the ear or under the board changes: unable to verify from the page above. The challenges ask the child to find out and the card states no result.
+- What a towel under the ear or under the board changes: unable to verify from the pages above. The challenges ask the child to find out and the card states no result.
 
 ## 📝 Changelog
 
+- **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Ear to the table* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: [Exploratorium, Secret Bells, What's Going On](https://www.exploratorium.edu/snacks/secret-bells): "put your ear to the table with the clock on it and the ticking will sound much louder". Fetched 2026-12-24.
+[^1]: [Siemens Stiftung, Sound propagation in solid bodies](https://medienportal.siemens-stiftung.org/en/sound-propagation-in-solid-bodies-101922): "If you position your ear on the table top the alarm clock seems to be louder." Fetched 2026-12-24.
 
-[^2]: [Exploratorium, Secret Bells, What's Going On](https://www.exploratorium.edu/snacks/secret-bells): "air is not the only carrier of sound waves—nor is it the best". Fetched 2026-12-24.
+[^2]: [Scientific American, Make Your Own Secret Bell](https://www.scientificamerican.com/article/hanging-around-with-sound-make-your-own-secret-bell/): "Sound waves, however, can travel through other materials, too, and in fact many materials are much better than air at transmitting sound!" Fetched 2026-12-24.
 
-[^3]: [Exploratorium, Secret Bells, What's Going On](https://www.exploratorium.edu/snacks/secret-bells): "The vibration is transferred to your head through solid objects, not air." Fetched 2026-12-24.
+[^3]: [Scientific American, Make Your Own Secret Bell](https://www.scientificamerican.com/article/hanging-around-with-sound-make-your-own-secret-bell/): "These vibrations traveled up the string and into your fingers, then through them into your head." Fetched 2026-12-24.

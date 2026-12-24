@@ -16,19 +16,18 @@ Run `make model shaken-stones` from the repository root. The model checks a ston
 
 ## 🔬 Checked science
 
-- Shaking a closed container of rice up and down brings a buried heavy ball to the top.[^1] The page shows a marble. The card uses a larger stone.
-- Small grains slip into the spaces under a larger piece during shaking.[^2] The page also names the effect granular convection. Other causes can act together with this one, so the card does not call it the only cause.
+- Shaking a closed container of rice up and down brings a buried heavy ball to the top.[^1] The page states this for a larger object among smaller ones and tries it with a marble in sand. The card uses a larger stone in rice.
+- Small grains slip into the spaces under a larger piece during shaking.[^2] The page shows this with muesli and nuts. The page cited for the first claim gives convection as the cause. Other causes can act together with this one, so the card does not call it the only cause.
 - The largest nuts in a shaken can of mixed nuts end up on top.[^3] The card says "often".
-- A quick flip hides the ball under the rice again.[^4] The page then turns the container upright. The card leaves it standing on its lid.
+- A quick flip hides the ball under the rice again: unable to verify. The card flips the jar only when the stone shows on top and leaves it standing on its lid.
 
 ## 📝 Changelog
 
+- **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *The hidden stone* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: [Avalanche, Exploratorium](https://www.exploratorium.edu/snacks/avalanche): "shake the container up and down a few times and you'll see the marble begin to rise up through the rice, until finally it is back on top." Fetched 2026-12-24.
+[^1]: [Shake It!, Penn State MRSEC](https://www.mrsec.psu.edu/sites/default/files/file_attach/shake_it.pdf): "a container of smaller objects with a larger object mixed in is shaken and the larger object rises to the top" Fetched 2026-12-24.
 
-[^2]: [Avalanche, Exploratorium](https://www.exploratorium.edu/snacks/avalanche): "smaller particles slip between the spaces created beneath the larger particles as the mixture is shaken." Fetched 2026-12-24.
+[^2]: [Maths in a minute: The brazil nut effect, Plus Magazine, University of Cambridge](https://plus.maths.org/maths-minute-brazil-nut-effect): "leaving gaps beneath them. The smaller and faster moving muesli then flows into these gaps." Fetched 2026-12-24.
 
-[^3]: [Avalanche, Exploratorium](https://www.exploratorium.edu/snacks/avalanche): "the largest nuts—for example, the Brazil nuts—always end up on top." Fetched 2026-12-24.
-
-[^4]: [Avalanche, Exploratorium](https://www.exploratorium.edu/snacks/avalanche): "If you quickly invert the container and then tip it right side up, the marble will end up under the rice, hidden from view." Fetched 2026-12-24.
+[^3]: [Shake It!, Penn State MRSEC](https://www.mrsec.psu.edu/sites/default/files/file_attach/shake_it.pdf): "you may have noticed that the larger nuts tend to be on the top" Fetched 2026-12-24.

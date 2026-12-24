@@ -1,5 +1,5 @@
-{% set downloads = base_url ~ '/downloads/' ~ lang %} {% set primary = edition.books[0] %} {% set book = primary.url |
-url %}
+{% set downloads = base_url ~ '/downloads/' ~ lang %} {% set catalogue = base_url ~ '/' ~ prefix ~ 'labs/' %} {% set
+primary = edition.books[0] %} {% set book = primary.url | url %}
 <!doctype html>
 <html lang="{{ lang }}">
   <head>
@@ -34,16 +34,16 @@ url %}
     <link rel="icon" href="{{ base_url }}/plane.svg" />
     <link rel="stylesheet" href="{{ base_url }}/style.css" />
     <script defer src="{{ base_url }}/language.js"></script>
-    {% if not route %}
-    <script defer src="{{ base_url }}/gallery.js"></script>
-    {% endif %} {% if labs %}
+    {% if labs %}
     <link rel="stylesheet" href="{{ base_url }}/search.css" />
+    {% endif %} {% if route == 'labs/' %}
     <script defer src="{{ base_url }}/search.js"></script>
     {% endif %} {% if lab %}
     <link rel="stylesheet" href="{{ base_url }}/lab.css" />
     <script defer src="{{ base_url }}/lab.js"></script>
-    {% endif %}
+    {% endif %} {% if route %}
     <script defer src="{{ base_url }}/share.js"></script>
+    {% endif %}
   </head>
   <body style="{% for name, value in colors.items() %}--{{ name }}:#{{ value }};{% endfor %}">
     <header>
@@ -54,7 +54,7 @@ url %}
         <nav>
           <a class="find" href="{{ base_url }}/{{ prefix }}labs/">{{ ui.find }}</a>
           <a href="{{ base_url }}/{{ prefix }}#chapters">{{ ui.chapters }}</a>
-          <a href="{{ base_url }}/{{ prefix }}community/">{{ ui.feedback }}</a>
+          <a href="{{ base_url }}/{{ prefix }}community/">{{ ui.feedback_nav }}</a>
           <div class="languages" {% if router %}data-language-entry{% endif %}>
             {% for code in editions %}
             <a
@@ -97,97 +97,62 @@ url %}
             <strong class="ages">{{ ui.ages }}</strong>
             <h1>{{ text.slogan.split('. ')[0] }}.<br /><span>{{ text.slogan.split('. ')[1] }}</span></h1>
             {{ page.content }}
-            <div class="actions">
-              <a
-                class="button"
-                download
-                href="{{ book }}"
-                data-goatcounter-click="download/{{ lang }}/{{ primary.key }}"
-                >{{ ui[primary.key] }} ↓</a
+            <form class="quick" role="search" action="{{ catalogue }}">
+              <label for="query">{{ ui.ask | e }}</label>
+              <div>
+                <input id="query" type="search" name="query" placeholder="{{ ui.search_hint | e }}" />
+                <button class="button">{{ ui.find | e }}</button>
+              </div>
+            </form>
+            <nav class="chips" aria-label="{{ ui.sets | e }}">
+              {% for group in project.age_groups %}
+              <a href="{{ catalogue }}?age={{ (group.min + group.max) // 2 }}"
+                >{{ group.min }}–{{ group.max }} {{ text.years | e }}</a
               >
-              <small>PDF{% if primary.size is not none %} · {{ primary.size }} MB{% endif %}</small>
+              {% endfor %} {% for slug in shortcuts %}
+              <a href="{{ base_url }}/{{ edition.topics[slug].url }}">{{ ui.shortcuts[slug] | e }}</a>
+              {% endfor %}
+              <a class="surprise" href="{{ catalogue }}#surprise">{{ ui.surprise | e }}</a>
+            </nav>
+          </div>
+          <aside class="book" id="book">
+            <div class="collage" aria-hidden="true">
+              <img src="{{ base_url }}/images/structures.jpg" alt="" />
+              <img src="{{ base_url }}/images/space.jpg" alt="" />
+              <img src="{{ base_url }}/images/vehicles.jpg" alt="" />
             </div>
-            {% for option in edition.books[1:] %}
-            <a
-              class="alternative"
-              download
-              href="{{ option.url | url }}"
-              data-goatcounter-click="download/{{ lang }}/{{ option.key }}"
-              >{{ ui[option.key] }}{% if option.size is not none %} · {{ option.size }} MB{% endif %} ↓</a
+            <h2>{{ ui.book_title | e }}</h2>
+            <p>{{ total }} {{ ui.count }} · {{ edition.cards | length }} {{ ui.chapters_count }}</p>
+            <a class="button" download href="{{ book }}" data-goatcounter-click="download/{{ lang }}/{{ primary.key }}"
+              >{{ ui.download | e }}{% if primary.size is not none %} · {{ primary.size }} MB{% endif %} ↓</a
             >
-            {% endfor %}
-            <a class="alternative" download href="{{ downloads }}/play.pdf">{{ text.play_title | e }} · PDF ↓</a>
-            <a class="print-guide" href="https://github.com/Borda/Little-Makers-Lab#illustrated-books"
-              >{{ ui.print_guide }} ↗</a
-            >
-          </div>
-          <div class="collage" aria-hidden="true">
-            <img src="{{ base_url }}/images/structures.jpg" alt="" />
-            <img src="{{ base_url }}/images/space.jpg" alt="" />
-            <img src="{{ base_url }}/images/vehicles.jpg" alt="" />
-            <b>✦</b>
-          </div>
+            <details>
+              <summary>{{ ui.other_versions | e }}</summary>
+              {% for option in edition.books[1:] %}
+              <a download href="{{ option.url | url }}" data-goatcounter-click="download/{{ lang }}/{{ option.key }}"
+                >{{ ui[option.key] }}{% if option.size is not none %} · {{ option.size }} MB{% endif %} ↓</a
+              >
+              {% endfor %}
+              <a download href="{{ downloads }}/play.pdf">{{ text.play_title | e }} · PDF ↓</a>
+              <a href="{{ repo }}#illustrated-books">{{ ui.print_guide }} ↗</a>
+            </details>
+          </aside>
         </div>
       </section>
       <section class="wrap" id="chapters">
-        <div class="heading">
-          <div>
-            <h2>{{ ui.browse }} <small>{{ total }} {{ ui.count }}</small></h2>
-            <p>{{ ui.note }}</p>
-          </div>
-          <input type="search" aria-label="{{ ui.search }}" placeholder="{{ ui.search }}…" hidden />
-        </div>
-        <p id="empty" role="status" hidden>{{ ui.empty }}</p>
-        <div class="grid">
-          {% for card in edition.cards %} {% set pdf = downloads ~ '/chapter-' ~ card.slug ~ '.pdf' %} {% set target =
-          pdf if card.standalone else book ~ '#page=' ~ card.page %}
-          <article>
-            <a href="{{ base_url }}/{{ card.url }}" data-image="{{ base_url }}/images/{{ card.slug }}-{{ lang }}">
-              <img loading="lazy" src="{{ base_url }}/images/{{ card.slug }}.jpg" alt="{{ card.title | e }}" />
-              <span>{{ '%02d' | format(card.number) }}</span>
-              <h3>{{ card.title | e }}</h3>
-            </a>
-            <p>{{ card.question | e }}</p>
-            <div class="links">
-              <a class="sample" href="{{ target }}">{{ ui.preview }} ↗</a>
-              {% if card.standalone %}
-              <a
-                download
-                href="{{ pdf }}"
-                data-goatcounter-click="download/{{ lang }}/chapter-{{ card.slug }}"
-                data-goatcounter-title="{{ card.title | e }}"
-                hreflang="{{ lang }}"
-                >{{ ui.chapter_pdf }} ↓</a
-              >
-              {% else %}
-              <a href="{{ target }}">{{ ui.open }} ↗</a>
-              {% endif %}
-            </div>
-          </article>
+        <h2>{{ ui.browse }}</h2>
+        <div class="tiles">
+          {% for card in edition.cards %}
+          <a href="{{ base_url }}/{{ card.url }}">
+            <img loading="lazy" src="{{ base_url }}/images/{{ card.slug }}.jpg" alt="" />
+            <strong>{{ card.title | e }}</strong>
+            <small>{{ card.labs | length }} {{ ui.count }}</small>
+          </a>
           {% endfor %}
         </div>
       </section>
-      <dialog aria-labelledby="title">
-        <div class="bar">
-          <strong id="title"></strong>
-          <form method="dialog"><button aria-label="{{ ui.close }}">×</button></form>
-        </div>
-        <div class="tabs">
-          {% for kind in ['cover', 'map', 'lab'] %}
-          <button data-kind="{{ kind }}">{{ ui.samples[loop.index0] }}</button>
-          {% endfor %}
-        </div>
-        <div class="sheet"><img alt="" /></div>
-        <a id="open">{{ ui.open }} ↗</a>
-      </dialog>
-      {% endif %}
+      {% include "feedback.html" %} {% endif %} {% if route %}
       <section class="wrap share">
-        <a href="{{ base_url }}/{{ share }}" download>
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
-          </svg>
-          {{ ui.poster | e }}
-        </a>
         <button hidden data-copy data-done="{{ ui.copied | e }}">
           <svg aria-hidden="true" viewBox="0 0 24 24">
             <rect x="8" y="8" width="13" height="13" rx="3" />
@@ -206,30 +171,12 @@ url %}
         </button>
         <input hidden readonly value="{{ canonical | e }}" aria-label="URL" />
       </section>
-      <aside class="wrap topics">
-        <div>
-          <h2>{{ ui.sets }}</h2>
-          {% for link, minutes in time_filters.items() %}
-          <a data-preset href="{{ base_url }}/{{ edition.topics[link].url }}#results"
-            >{{ edition.topics[link].title | e }} · {{ minutes }} min →</a
-          >
-          {% endfor %} {% for link in collections %}<a
-            data-preset
-            href="{{ base_url }}/{{ edition.topics[link].url }}#results"
-            >{{ edition.topics[link].title | e }} →</a
-          >{% endfor %}
-        </div>
-        <div>
-          <h2>{{ ui.find }}</h2>
-          <p>{{ ui.find_hint | e }}</p>
-          <a href="{{ base_url }}/{{ prefix }}labs/">{{ ui.finder }} →</a>
-        </div>
-      </aside>
+      {% endif %}
     </main>
     <footer>
       <div class="wrap">
         <strong>{{ text.book_name }}</strong>
-        <a href="{{ base_url }}/{{ prefix }}community/">{{ ui.feedback }}</a>
+        <a href="{{ base_url }}/{{ prefix }}community/">{{ ui.feedback_nav }}</a>
         <a href="{{ base_url }}/{{ prefix }}contributors/">{{ ui.credits }}</a>
         <a href="{{ repo }}/discussions">{{ ui.discussion }} ↗</a>
         <a href="{{ repo }}">GitHub ↗</a>

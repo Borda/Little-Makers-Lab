@@ -36,7 +36,7 @@
 .lab-preview img { width:100%; aspect-ratio:210/297; display:block; border:1px solid var(--frame); margin-bottom:.6rem; box-shadow:0 4px 12px #15344917 }
 .lab-preview:hover img { border-color:var(--teal) }
 .lab-steps { padding-left:2.2rem }
-.lab-steps li { padding:.85rem 0 .85rem .5rem; border-bottom:1px solid var(--mint); scroll-margin-top:2rem }
+.lab-steps li { padding:.85rem 0 .85rem .5rem; border-bottom:1px solid var(--mint); scroll-margin-top:4rem }
 .lab-steps li::marker { font-weight:900; color:var(--teal); font-size:1.2em }
 .lab-steps li:target { background:var(--sun) }
 .lab-steps-illustrated { max-width:none }
@@ -62,6 +62,17 @@
 .lab-step-controls [data-step-next][aria-disabled=false] { background:var(--teal); color:white }
 .lab-step-progress { min-width:6ch; text-align:center; font-weight:750; font-variant-numeric:tabular-nums }
 .lab-step-toggle { margin-inline-start:auto }
+.lab-stuck { font-size:.92rem }
+.lab-jump { position:sticky; top:0; z-index:5; display:flex; gap:.4rem; overflow-x:auto; padding:.6rem 0; margin-bottom:1rem; background:white }
+.lab-jump a { flex:none; padding:.4rem .85rem; border-radius:2rem; background:var(--mint); font-size:.92rem }
+.lab-page [id], #feedback { scroll-margin-top:4rem }
+.lab-fold { margin-top:1.2rem; border:1px solid var(--frame); border-radius:18px; padding:.9rem 1.2rem }
+.lab-fold > summary { cursor:pointer; color:var(--teal) }
+.lab-fold > summary h2 { display:inline; font-size:1.35rem; color:var(--ink) }
+.lab-fold > summary span { margin-left:.5rem; font-size:.92rem }
+.lab-fold[open] > summary { margin-bottom:.8rem }
+.lab-fold[open] > summary span { display:none }
+.lab-fold .lab-stage { margin-top:1rem }
 @media screen {
   [data-step-inactive] { display:none }
 }
@@ -83,7 +94,7 @@
 .lab-fixes div { background:var(--labrow) }
 .lab-fixes .lab-illustration { max-height:12rem; margin-bottom:.75rem }
 .lab-fixes a { display:inline-block; margin-top:.5rem }
-.lab-challenges { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.lab-challenges { grid-template-columns:repeat(auto-fit,minmax(12rem,1fr)) }
 .lab-challenges strong { display:block; margin-bottom:.4rem }
 .lab-related a { font-size:1.15rem }
 .lab-related img { display:block; width:100%; aspect-ratio:1.6; object-fit:cover; border-radius:14px; margin-bottom:.6rem }

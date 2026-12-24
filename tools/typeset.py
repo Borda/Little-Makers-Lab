@@ -296,6 +296,27 @@ def footer(page: pymupdf.Page, project: dict) -> None:
     )
 
 
+# Opening width, result row height, panel inset in mm, supply row height and building picture width, tried in order until the lab fits.
+PAGE_FITS = (
+    ("1", "1.6", "2", "1.15", "1"),
+    (".94", "1.5", "1.8", "1.1", ".97"),
+    (".88", "1.4", "1.6", "1.05", ".94"),
+    (".82", "1.3", "1.4", "1", ".9"),
+)
+
+
+def _fit_pages(folder: Path, layout: str, body: str, fields: dict[str, str], expected: int) -> None:
+    """Shrink the opening a little when a longer translation or another font version needs one more line."""
+    for width, stretch, inset, supply, stage in PAGE_FITS:
+        fields.update(
+            opening_width=width, result_stretch=stretch, panel_inset=inset, supply_stretch=supply, stage_width=stage
+        )
+        _compile(folder, _fill_template(layout, body, fields))
+        with pymupdf.open(folder / "out/lab.pdf") as pdf:
+            if len(pdf) <= expected:
+                return
+
+
 def _compile(folder: Path, tex: str) -> None:
     """Resolve named TeX icons and translated emoji to the same local vector artwork."""
     for name, mark in MARKS.items():
@@ -879,5 +900,5 @@ def typeset(folder: Path, meta: dict, text: dict, labels: dict, project: dict, i
         raise ValueError("An extension needs its own illustration.")
     if layout == "guide":
         _check_guide_layout(body, text)
-    _compile(folder, _fill_template(layout, body, fields))
+    _fit_pages(folder, layout, body, fields, expected)
     _assemble_pdf(folder, body, expected, meta, text, labels, project)

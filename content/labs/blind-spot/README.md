@@ -19,6 +19,8 @@ Reused paper costs about CZK 0–5, and a household marker and ruler are reusabl
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
+
 - **v3.0** — Add a simpler start and a link to *Missing object on a tray*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 
 - **v2.0** — Add family play and discovery tasks to *Blind spot* and revise the trial instructions.
@@ -31,7 +33,7 @@ Reused paper costs about CZK 0–5, and a household marker and ruler are reusabl
 
 [^1]: Sensory Perception, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception>. "there are no photoreceptors at the very back of the eye, where the optic nerve begins." Fetched 2026-12-15.
 
-[^4]: Blind Spot, Exploratorium Science Snacks. <https://www.exploratorium.edu/snacks/blind-spot>. "The dot will disappear, and then reappear, as you bring the card toward your face." Fetched 2026-12-24.
+[^4]: Experiment: Blind Spot, American Academy of Ophthalmology. <https://www.aao.org/museum-eye-openers/experiment-blind-spot>. "bring the cards slowly towards their faces. At some point they should be aware that the dot has disappeared and then reappeared." Fetched 2026-12-24.
 
 [^5]: Central Processing, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing>. "The right peripheral visual field falls on the medial portion of the right retina" Fetched 2026-12-24.
 

@@ -28,11 +28,12 @@ The [Blender model](scripts/twig_buds.py) uses [illustrative dimensions](dimensi
 - On a horse chestnut the leaf scar looks like a horseshoe with bundle scars where the nails would go.[^4]
 - Vascular bundles contain xylem, which carries water to the leaves.[^5] The card calls them bundles of thin tubes.
 - Celery stalks also have tubes that carry water.[^6]
-- A horse chestnut leaf has 5–7 leaflets, so the older child can count them.[^7] Whether that number matches the dots is left open: unable to verify.
+- A horse chestnut leaf has 5–7 leaflets, so the older child can count them.[^7] The source says that 7 is usual and 5 occurs occasionally. Whether that number matches the dots is left open: unable to verify.
 - Postpone the trip in strong wind: unable to verify. The cited Czech fire service page returned HTTP 503 and could not be read. The rule is kept as a precaution.
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Leaves on a stem*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Buds on a twig* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Buds on a twig* and update the supporting notes.
@@ -51,4 +52,4 @@ The [Blender model](scripts/twig_buds.py) uses [illustrative dimensions](dimensi
 
 [^6]: Capillary Action, Science World. <https://www.scienceworld.ca/resource/capillary-action/>. "it has a lot of xylem tubes in the stalk, making for fast water uptake" Fetched 2026-12-24.
 
-[^7]: Horse chestnut, Woodland Trust. <https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/horse-chestnut/>. "The palmate leaves comprise 5–7 pointed, toothed leaflets spreading from a central stem." Fetched 2026-12-24.
+[^7]: Aesculus hippocastanum, Landscape Plants, Oregon State University. <https://landscapeplants.oregonstate.edu/plants/aesculus-hippocastanum>. "palmately compound, usually 7 but sometimes 5 leaflets" Fetched 2026-12-24.

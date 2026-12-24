@@ -20,9 +20,9 @@ Run `make model bristling-plastic-octopus` from the repository root. The model c
 
 ## 🔬 Checked science
 
-- Rubbing can leave one material negatively charged and the other positively charged.[^1] A wool cloth charges a sheet of plastic.[^2] The card says that the sock gave the arms the same kind of charge and does not name its sign. The source uses acrylic plastic, not a thin bag.
+- Rubbing can leave one material negatively charged and the other positively charged.[^1] A wool cloth charges a sheet of plastic.[^2] The card says that the sock gave the arms the same kind of charge and does not name its sign. The source rubs a sheet of hard clear plastic, such as Plexiglas, not a thin bag.
 - Like charges repel.[^3] Two pieces of tape with the same kind of charge repel each other.[^4]
-- An uncharged hand attracts charged tape, because an uncharged object attracts charged objects.[^5] The card says that the hand has no charge. The source says that this is usually true.
+- An uncharged hand attracts charged tape, because an uncharged object attracts charged objects.[^5] The card says that the hand has no charge. The source speaks of neutral objects in general and does not mention hands.
 - Hairs that carry the same charge repel each other and stand up.[^6]
 - Experiments with static electricity work best on dry days.[^7]
 
@@ -30,19 +30,20 @@ The dots in the explanation picture are a simplified model of the charge.
 
 ## 📝 Changelog
 
+- **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Plastic bag octopus* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^8]: Electroscope, Exploratorium. <https://www.exploratorium.edu/snacks/electroscope>. "charge leaks slowly off the tape into the air or along the surface of the tape" Fetched 2026-12-24.
+[^8]: Dance with Your Sweater!, Scientific American. <https://www.scientificamerican.com/article/dance-with-your-sweater/>. "As the bit's excess negative charge slowly drains away to the tabletop or the air, the bit again becomes neutral" Fetched 2026-12-24.
 
 [^1]: College Physics 2e, §18.1 Static Electricity and Charge, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge>. "will become negatively charged by close contact in rubbing, leaving the other material positively charged" Fetched 2026-12-24.
 
-[^2]: Electrical Fleas, Exploratorium. <https://www.exploratorium.edu/snacks/electrical-fleas>. "When you rub the plastic with the wool cloth, the cloth transfers negative charges to the plastic." Fetched 2026-12-24.
+[^2]: Dance with Your Sweater!, Scientific American. <https://www.scientificamerican.com/article/dance-with-your-sweater/>. "When you rub the plastic with the wool cloth, the wool transfers negative charges (electrons) to the plastic, making it negatively charged." Fetched 2026-12-24.
 
 [^3]: College Physics 2e, §18.1 Static Electricity and Charge, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge>. "Like charges repel, whereas unlike charges attract." Fetched 2026-12-24.
 
-[^4]: Electroscope, Exploratorium. <https://www.exploratorium.edu/snacks/electroscope>. "Since like charges repel, the pieces of tape repel each other." Fetched 2026-12-24.
+[^4]: Sticky Situation, Colorado School of Mines. <https://teacherprep.mines.edu/wp-content/uploads/sites/142/2019/11/stickysituation.pdf>. "Since both strips were pulled away from the table in the same way, they have like charges and like charges repel each other." Fetched 2026-12-24.
 
-[^5]: Electroscope, Exploratorium. <https://www.exploratorium.edu/snacks/electroscope>. "Your body is usually uncharged, unless you have acquired a charge—by walking across a carpet, for example. An uncharged object attracts charged objects." Fetched 2026-12-24.
+[^5]: College Physics 2e, §18.2 Conductors and Insulators, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators>. "Both positive and negative objects attract a neutral object by polarizing its molecules." Fetched 2026-12-24.
 
 [^6]: College Physics 2e, §18.1 Static Electricity and Charge, OpenStax. <https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge>. "The repulsion of these positive like charges causes the strands of hair to repel other strands of hair and to stand up." Fetched 2026-12-24.
 

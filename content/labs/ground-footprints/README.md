@@ -23,10 +23,11 @@ Run `make model ground-footprints` from the repository root. The model checks th
 
 ## 📝 Changelog
 
+- **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Where footprints stay* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [South Dakota State University Extension, Accounting for soil wetness](https://extension.sdstate.edu/accounting-soil-wetness-prior-conducting-farm-operations-minimize-compaction): "When loads are driven on a wet soil, they sink into the soil deeper, because the soil is not as strong." Fetched 2026-12-24.
 
 [^2]: [South Dakota State University Extension, Accounting for soil wetness](https://extension.sdstate.edu/accounting-soil-wetness-prior-conducting-farm-operations-minimize-compaction): "Soil particles do not form as strong of cohesion to each other when soil is wet compared to when it is dry." Fetched 2026-12-24.
 
-[^3]: [National Park Service, How dinosaur footprints form](https://home.nps.gov/dena/learn/nature/making-dino-prints.htm): "When dinosaurs walked through the mud they left footprints, just like you do on a muddy trail." Fetched 2026-12-24.
+[^3]: [National Park Service, How dinosaur footprints form](https://www.nps.gov/dena/learn/nature/making-dino-prints.htm): "When dinosaurs walked through the mud they left footprints, just like you do on a muddy trail." Fetched 2026-12-24.

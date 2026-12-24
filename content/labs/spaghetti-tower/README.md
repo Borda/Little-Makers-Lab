@@ -24,12 +24,13 @@ The [model](scripts/spaghetti_tower.py) uses the [dimensions in centimetres](dim
 
 - A slender strand under a squeezing load can suddenly bend sideways (buckle) once the load passes a critical value, so a leg can buckle before the clay lets go.[^1]
 - In a symmetric tripod with a centred load, each ideal compression leg carries one third of the vertical load. The force runs along the leg.[^4] The outward push is that vertical share times the tangent of the leg’s angle from vertical, so it increases as the leg slants. This model assumes straight legs, friction holding the feet and loading at the ends. Actual strand deflection and failure still require a physical trial.
-- A stepladder has a part that holds its front and back legs in the open position. The card asks the child to find it without climbing (page opened through WebFetch only, since the host rejects scripted downloads).[^5]
+- A stepladder has a part that holds its front and back legs in the open position. The card asks the child to find it without climbing.[^5]
 - Spaghetti can poke eyes and its snapped fragments can fly into them, so keep the ends and pieces away from faces.[^2]
 - Use only modelling clay made for children, and have children wash their hands after the task (page opened through WebFetch only, since the host rejects scripted downloads).[^3]
 
 ## 📝 Changelog
 
+- **v4.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v4.0** — Add a simpler start and a link to *Guyed straw mast*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Spaghetti tower* and revise the trial instructions.
 - Explain outward thrust in the ideal tripod model.
@@ -40,7 +41,7 @@ The [model](scripts/spaghetti_tower.py) uses the [dimensions in centimetres](dim
 
 [^4]: Statics, lecture 22, Two-force members, p. 264, Purdue University. <https://www.purdue.edu/freeform/statics/wp-content/uploads/sites/13/2019/10/Lecture_22_Filled.pdf#page=3>. "The forces acting on the member must be collinear and act along the line connecting the two points C and D" Fetched 2026-12-16.
 
-[^5]: 1910.23 Ladders, Occupational Safety and Health Administration. <https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.23>. "Each stepladder or combination ladder used in a stepladder mode is equipped with a metal spreader or locking device" Fetched 2026-12-23.
+[^5]: 29 CFR 1910.23 Ladders, Code of Federal Regulations, 2025 edition, U.S. Government Publishing Office. <https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xml/CFR-2025-title29-vol5-sec1910-23.xml>. "Each stepladder or combination ladder used in a stepladder mode is equipped with a metal spreader or locking device that securely holds" Fetched 2026-12-24.
 
 [^2]: Spaghetti towers, Royal Institution. <https://www.rigb.org/sites/default/files/attachments/spaghettitowers_infosheet_0_1.pdf>. "avoid poking it into a body part, especially the eyes, and be careful to avoid shooting fragments into eyes when snapping it." Fetched 2026-12-15.
 

@@ -18,6 +18,7 @@ Reusing a clean packet and household tools brings estimated consumables cost to 
 
 ## 📝 Changelog
 
+- **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Reinforced paper*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Starting a tear* and revise the trial instructions.
 - **v1.1** — Use a fine felt-tip pen, explain the notch in the reason, and add checked-science sources.
@@ -25,6 +26,6 @@ Reusing a clean packet and household tools brings estimated consumables cost to 
 
 [^1]: Chapter 8: Mechanical Failure, Colorado State University, slides 9–10. <https://www.engr.colostate.edu/laboratories/ceramics/wp-content/uploads/sites/29/2017/10/Callister_ch08_ZC.pdf#page=9>. "Stress concentration at tip of a micro-crack" Fetched 2026-12-24.
 
-[^3]: Bag made from high-strength heat-shrinkable film exhibiting directional tear, US patent 10,189,621 B2, column 6, United States Patent and Trademark Office. <https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10189621>. "the means for initiating tearing can be a V-shaped notch in the bag skirt" Fetched 2026-12-24.
+[^3]: Bag made from high-strength heat-shrinkable film exhibiting directional tear, US patent 10,189,621 B2, Google Patents. <https://patents.google.com/patent/US10189621B2/en>. "the means for initiating tearing can be a V-shaped notch in the bag skirt" Fetched 2026-12-24.
 
 [^2]: Plastic Film on Toys and Other Children's Products Can Pose Choking Hazard, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/s3fs-public/5220.pdf>. "remove all plastic film coverings on toys and other children’s products because they can pose a choking hazard to children." Fetched 2026-12-15.

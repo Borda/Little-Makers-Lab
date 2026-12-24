@@ -4,26 +4,16 @@ summary: Vyzkoušejte s dětmi pokusy z fyziky, přírody i matematiky. Vyberte 
 finder: Pokusy pro děti podle věku, času a materiálu
 find_hint: Zadejte název pokusu, kapitolu nebo třeba „papír“. Časový filtr počítá s delším odhadem.
 step_hint: Obrázkový postup, pomůcky a návod k tisku zdarma.
-responses: [Povedlo se, Upravili jsme postup, Nejasný krok, Nápad na vylepšení]
 discussion: Diskuse na GitHubu
 repo_stars: Počet hvězdiček
 repo_forks: Počet forků
-discuss: Najít související diskuse
-start_thread: Založit diskusi
-discussion_hint: Máte otázku nebo jiný nápad? Do příspěvku vložte odkaz na tuto stránku. Podle něj najdou diskusi i čtenáři druhé jazykové verze.
-privacy: Zprávu píše dospělý. Je veřejná. Vynechte jména a fotky dětí, adresy a údaje o škole.
-prompt: Co jste vyzkoušeli? Uveďte krok, použité pomůcky a výsledek.
 find: Najít pokus
 audience: Tipy pro společné tvoření
 sets: Výběry pokusů
 share: Sdílet
 copy: Kopírovat odkaz
 copied: Odkaz zkopírován
-poster: Obrázek ke sdílení
-feedback: Jak se vám pokus povedl?
-pending: Čeká na ověření s dětmi
 credits: Poděkování
-language: cs
 analytics_heading: Volitelné měření pro dospělé
 analytics_notice: S vaším souhlasem zjistíme, které návody čtete. K měření používáme
 analytics_settings: Nastavení soukromí
@@ -62,10 +52,7 @@ max_time: Nejvýš
 any_time: Bez omezení
 any_difficulty: Všechny
 clear_filters: Zrušit filtry
-selection: Ve výběru
-full_selection: V celém katalogu
 out_of: z
-catalogue: Celý katalog
 no_results: Zkus kratší slovo nebo zruš některý filtr.
 age_units: {4: roky}
 chapters: Kapitoly
@@ -74,16 +61,43 @@ compact: Stáhnout menší PDF s 3D obrázky
 illustrated: Stáhnout originál s 3D obrázky v plné kvalitě
 vector: Stáhnout vektorové PDF bez 3D obrázků
 print_guide: Jak si v počítači připravit ilustrovanou knihu pro tisk
-preview: Náhled
-chapter_pdf: Stáhnout PDF
-close: Zavřít
-samples: [Obálka, Mapa, První pokus]
 open: Otevřít kapitolu
 count: pokusů
-search: Hledat kapitolu
-empty: Zkus jiný název kapitoly.
-note: Každou kapitolu si můžeš stáhnout zvlášť jako ilustrované PDF.
 ages: Pro děti od 4 do 12 let
+ask: Co si dnes vyzkoušíme?
+surprise: 🎲 Vyber za mě
+shortcuts: {short-experiments: Do 20 minut, everyday-materials: Z věcí doma, outdoors: Venku}
+book_title: Kniha ke stažení
+chapters_count: kapitol
+download: Stáhnout knihu v PDF
+other_versions: Další verze a tisk
+more_filters: Další filtry
+show_more: Ukázat další
+filter_chapter: Filtrovat podle věku a času
+reveal: Otevři, až pokus vyzkoušíš
+step: krok
+stuck_here: Tady jsme se zasekli
+jump: {build: Postav, test: Vyzkoušej, fix: Když to nejde, why: Proč to tak je, more: Vylepši, feedback: Dej vědět}
+feedback_nav: Ukažte svůj výrobek
+feedback: Jak se vám pokus povedl?
+feedback_title: Vyrobili jste něco? Ukažte nám to!
+feedback_intro: Pošlete fotku nebo krátké video a napište, co se povedlo a kde to drhlo. Podle vašich zpráv návody opravujeme.
+responses:
+  - kind: show
+    label: Povedlo se
+    hint: Ukažte fotku nebo krátké video výrobku.
+  - kind: stuck
+    label: Něco nešlo
+    hint: Nejasný krok, chyba v návodu nebo díl, který nedržel.
+    prompt: "Který krok nešel? Co jste čekali a co se stalo? Co by pomohlo? Pomůže i fotka výrobku."
+  - kind: idea
+    label: Mám nápad
+    hint: Jednodušší postup, jiný materiál nebo nový pokus.
+    prompt: "Co byste změnili a proč? Zkoušeli jste to už?"
+form: Napsat bez účtu
+form_hint: Krátký formulář, stačí pár vět.
+form_url: ""
+privacy: Píše dospělý přes účet na GitHubu a zpráva je veřejná. Na záběru smí být výrobek a ruce. Obličeje, jména, hlas dětí, školu ani adresu neukazujte. Video pošlete bez zvuku.
 ---
 
 Postav si autíčko na gumičku, roztoč vodní kolo nebo prozkoumej hvězdy. Stačí pár věcí, které najdeš doma.

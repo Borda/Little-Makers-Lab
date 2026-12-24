@@ -25,13 +25,14 @@ Run `make model straw-rocket` from the repository root. The model checks the 0.2
 
 ## 📝 Changelog
 
+- **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Straw rocket launch* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: [Purdue Space Day, Straw Rockets](https://engineering.purdue.edu/PurdueSpaceDay/education/Straw%20Rockets.pdf): "since the rocket is sealed at the top by the nosecone, the air is deflected down and around the sides of the rocket." Fetched 2026-12-24.
+[^1]: [Purdue Space Day, Straw Rockets](https://engineering.purdue.edu/PurdueSpaceDay/about/education/Straw%20Rockets.pdf): "since the rocket is sealed at the top by the nosecone, the air is deflected down and around the sides of the rocket." Fetched 2026-12-24.
 
-[^2]: [Purdue Space Day, Straw Rockets](https://engineering.purdue.edu/PurdueSpaceDay/education/Straw%20Rockets.pdf): "since the rocket exerts a force on the air, the air must exert a force on the rocket." Fetched 2026-12-24.
+[^2]: [Purdue Space Day, Straw Rockets](https://engineering.purdue.edu/PurdueSpaceDay/about/education/Straw%20Rockets.pdf): "since the rocket exerts a force on the air, the air must exert a force on the rocket." Fetched 2026-12-24.
 
-[^3]: [Purdue Space Day, Straw Rockets](https://engineering.purdue.edu/PurdueSpaceDay/education/Straw%20Rockets.pdf): "So the rocket pushes the gases down, and the gases push the rocket up." Fetched 2026-12-24.
+[^3]: [Purdue Space Day, Straw Rockets](https://engineering.purdue.edu/PurdueSpaceDay/about/education/Straw%20Rockets.pdf): "So the rocket pushes the gases down, and the gases push the rocket up." Fetched 2026-12-24.
 
 [^4]: [NASA Glenn Research Center, Paper Rockets](https://www.grc.nasa.gov/WWW/K-12/rocket/TRCRocket/paper_rocket.html): "just fold over one end of the tube and seal it with tape." Fetched 2026-12-24.
 

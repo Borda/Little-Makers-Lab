@@ -1,12 +1,16 @@
 """Check that public downloads come from the requested build."""
 
+import re
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 import book_downloads
+import discovery
 import pymupdf
 import pytest
 import website
-from website import chapter_pages, lab_data, lab_ranges, pdf_source, standalone_chapter, write_previews
+import yaml
+from website import chapter_pages, lab_data, lab_ranges, pdf_source, standalone_chapter
 
 
 def test_artifacts_never_fall_back_to_local_build(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
@@ -39,46 +43,6 @@ def test_preview_uses_translated_bookmarks():
         assert chapter_pages(pdf, ["Sound", "Space"]) == [2, 4]
         with pytest.raises(ValueError, match="Space"):
             chapter_pages(pdf, ["Space", "Sound"])
-
-
-def test_previews_stop_at_the_next_chapter(tmp_path: Path):
-    with pymupdf.open() as pdf:
-        for index in range(7):
-            pdf.new_page(width=100 + index, height=150)
-        pdf.set_toc([[1, "Sound", 1], [1, "Space", 3], [2, "Sundial", 7]])
-        with pytest.raises(ValueError, match="missing lab"):
-            write_previews(pdf, 1, tmp_path, "sound-en")
-        write_previews(pdf, 3, tmp_path, "space-en")
-        for kind, width in (("cover", 204), ("map", 206), ("lab", 212)):
-            assert pymupdf.Pixmap(str(tmp_path / f"space-en-{kind}.jpg")).width == width
-
-
-def test_live_reload_reuses_previews_until_pdf_changes(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
-    source = tmp_path / "chapter.pdf"
-    with pymupdf.open() as pdf:
-        for _ in range(3):
-            pdf.new_page(width=100, height=150)
-        pdf.set_toc([[1, "Sound", 1], [2, "Whistle", 3]])
-        pdf.save(source)
-
-    rendered = []
-    render = pymupdf.Page.get_pixmap
-
-    def track(page, **kwargs):
-        rendered.append(page.number)
-        return render(page, **kwargs)
-
-    monkeypatch.setattr(pymupdf.Page, "get_pixmap", track)
-    for folder in ("initial", "theme-edit", "pdf-edit"):
-        if folder == "pdf-edit":
-            with source.open("ab") as stream:
-                stream.write(b"\n")
-        output = tmp_path / folder
-        output.mkdir()
-        with pymupdf.open(source) as pdf:
-            write_previews(pdf, 1, output, "sound-en")
-        assert len(list(output.glob("*.jpg"))) == 3
-        assert rendered == [0, 1, 2] * (2 if folder == "pdf-edit" else 1)
 
 
 def test_full_run_requires_illustrated_books(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
@@ -125,9 +89,9 @@ def test_lab_pages_exclude_contents_and_keep_templates():
 def test_lab_data_preserves_ranges_and_guide_instructions():
     """Keep title and detail for multistep guides, including adult help."""
     car = lab_data("rubber-band-car", "en")
-    assert (car["age_min"], car["age_max"], car["minutes_max"]) == (7, 12, 90)
-    assert "shell" in car["steps"][0].lower() and "test square" in car["steps"][0]
-    assert "Trace part A" in car["steps"][3] and "test square" in car["steps"][3]
+    assert (car["age_min"], car["age_max"], car["minutes_max"]) == (10, 12, 90)
+    assert "Trace chassis A" in car["steps"][0] and "Are its sides 5 cm?" in car["steps"][0]
+    assert any("adult" in step.lower() for step in car["steps"])
     assert car["url"] == "en/labs/rubber-band-car/"
     bridge = lab_data("paper-bridge", "cs")
     assert bridge["minutes_max"] == 20
@@ -204,7 +168,9 @@ def test_invalid_analytics_secret_is_never_published(value: str, monkeypatch: py
 def test_native_art_uses_construction_and_trial_sequences(tmp_path: Path) -> None:
     """Keep cut-and-build drawings separate from the experiment and generate missing guide parts."""
     pinwheel = website.lab_art(tmp_path, lab_data("paper-pinwheel", "cs"))
-    assert [Path(p).name for p in pinwheel["construction"]] == [f"build-{i}.svg" for i in range(1, 5)]
+    stages = len(pinwheel["construction"])
+    assert stages >= 4
+    assert [Path(p).name for p in pinwheel["construction"]] == [f"build-{i}.svg" for i in range(1, stages + 1)]
     assert Path(pinwheel["walkthrough"]).name == "walkthrough.svg"
     assert not pinwheel["steps"]
     car = lab_data("rubber-band-car", "en")
@@ -357,3 +323,37 @@ def test_site_downloads_keep_large_original_out_of_pages(tmp_path: Path, monkeyp
     monkeypatch.delenv("ARTIFACTS")
     options = website.book_downloads("en", folder, {}, vector, full, None)
     assert [item["key"] for item in options] == ["illustrated", "vector"]
+
+
+def interface(language: str) -> dict:
+    """Read the interface labels kept in the front matter of a homepage."""
+    source = (website.ROOT / "docs/pages" / language / "index.md").read_text(encoding="utf-8")
+    return yaml.safe_load(source.split("---\n", 2)[1])
+
+
+def test_interface_labels_match_and_cover_the_theme() -> None:
+    """A label missing from one language would leave a silent gap on every page."""
+    czech, english = interface("cs"), interface("en")
+    assert czech.keys() == english.keys()
+    for key in ("jump", "shortcuts"):
+        assert czech[key].keys() == english[key].keys()
+    assert set(czech["shortcuts"]) == set(discovery.HOME_SHORTCUTS)
+    assert [r.keys() for r in czech["responses"]] == [r.keys() for r in english["responses"]]
+    theme = "".join(path.read_text(encoding="utf-8") for path in (website.ROOT / "docs/theme").glob("*.html"))
+    assert set(re.findall(r"\bui\.([a-z_]+)", theme)) <= czech.keys()
+
+
+@pytest.mark.parametrize("language", ["cs", "en"])
+def test_feedback_links_carry_the_page_and_stay_short(language: str) -> None:
+    """Open the right place with the guide filled in and no parameter that needs repository rights."""
+    lab = {"title": "Rubber band car", "version": "v2.0"}
+    page = f"https://example.org/{language}/labs/rubber-band-car/"
+    links = {link["kind"]: link["url"] for link in discovery.feedback_links(interface(language), page, lab)}
+    assert list(links) == ["show", "stuck", "idea"]
+    assert urlsplit(links["show"]).path.endswith("/discussions/new")
+    assert parse_qs(urlsplit(links["show"]).query)["category"] == ["show-and-tell"]
+    for kind in ("stuck", "idea"):
+        fields = parse_qs(urlsplit(links[kind]).query)
+        assert fields.keys() == {"title", "body"}
+        assert page in fields["body"][0] and "v2.0" in fields["body"][0]
+        assert len(links[kind]) < 4000

@@ -37,7 +37,13 @@ def test_default_omits_editor(tmp_path: Path, platform: str) -> None:
     plan = preview(tmp_path, platform)
     assert "inkscape" not in " ".join(plan)
     assert "blender" in " ".join(plan)
-    assert plan[-1].endswith("--group test --group lint")
+    assert plan[-1].endswith("--group test --group docs --group lint")
+
+
+@pytest.mark.parametrize("platform", ["Darwin", "Linux"])
+def test_test_profile_installs_website_imports(tmp_path: Path, platform: str) -> None:
+    """The website tests import MkDocs, which a small test environment lacked in CI."""
+    assert preview(tmp_path, platform, "test")[-1].endswith("--group test --group docs")
 
 
 @pytest.mark.parametrize(

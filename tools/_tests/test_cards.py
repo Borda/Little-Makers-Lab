@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pymupdf
 import pytest
+import typeset
 import yaml
 from typeset import rgb
 
@@ -351,3 +352,23 @@ def test_long_build_links_every_stage_and_cutout(long_build: Path, tmp_path: Pat
             (2, "Předchozí kroky"): 1,
             (2, "Zpět k pokusu"): 0,
         }
+
+
+@pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
+@pytest.mark.parametrize("missing", [0, 25])
+def test_card_shrinks_only_when_it_overflows(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, missing: int) -> None:
+    """Print the opening at full size unless another font version or a longer translation takes its room."""
+    source = copy_lab("overflow-cup", tmp_path / "overflow-cup")
+    layout = source / "layout.tex"
+    layout.write_text(f"\\enlargethispage{{-{missing}pt}}\n" + layout.read_text(encoding="utf-8"), encoding="utf-8")
+    attempts: list[str] = []
+    compile_tex = typeset._compile
+
+    def record(folder: Path, tex: str) -> None:
+        attempts.append(tex)
+        compile_tex(folder, tex)
+
+    monkeypatch.setattr(typeset, "_compile", record)
+    render_card(source, tmp_path / "out")
+    assert r"\includegraphics[width=1\linewidth]" in attempts[0]
+    assert (len(attempts) > 1) == bool(missing)

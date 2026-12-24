@@ -3,6 +3,9 @@ for (const finder of document.querySelectorAll(".finder")) {
   const fields = form.elements;
   const count = finder.querySelector(".finder-count strong");
   const empty = finder.querySelector(".finder-count span");
+  const more = finder.querySelector("[data-more]");
+  const PAGE = 24;
+  let shown = PAGE;
   const normalize = text => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
   const words = input => normalize(input.value).split(/\s+/);
 
@@ -14,6 +17,8 @@ for (const finder of document.querySelectorAll(".finder")) {
     return { card, material: normalize(material), text: normalize([title, chapter, material, tools].join(" ")) };
   });
 
+  let matches = [];
+
   function filterLabs() {
     const query = words(fields.query);
     const materials = words(fields.material);
@@ -22,10 +27,10 @@ for (const finder of document.querySelectorAll(".finder")) {
     const age = Number(fields.age.value);
     const minutes = Number(fields.minutes.value);
     const difficulty = fields.difficulty.value;
-    let visible = 0;
+    matches = [];
     for (const { card, material, text } of cards) {
       const lab = card.dataset;
-      card.hidden = Boolean(
+      const rejected = Boolean(
         (chapter && chapter !== lab.chapter) ||
         (collection && !lab.collections.split(" ").includes(collection)) ||
         (age && (age < Number(lab.ageMin) || age > Number(lab.ageMax))) ||
@@ -34,19 +39,21 @@ for (const finder of document.querySelectorAll(".finder")) {
         !materials.every(word => material.includes(word)) ||
         !query.every(word => text.includes(word))
       );
-      if (!card.hidden) visible++;
+      if (!rejected) matches.push(card);
+      card.hidden = rejected || matches.length > shown;
     }
-    count.textContent = visible;
-    empty.hidden = visible > 0;
+    count.textContent = matches.length;
+    empty.hidden = matches.length > 0;
+    more.hidden = matches.length <= shown;
   }
 
   // The return link must work even after following several step anchors inside a guide.
   finder.addEventListener("click", event => {
     if (!event.target.closest(".finder-grid a")) return;
     const filters = Object.fromEntries(new FormData(form));
-    history.replaceState({ filters }, "");
+    history.replaceState({ filters, shown }, "");
     try {
-      sessionStorage.setItem(location.pathname, JSON.stringify(filters));
+      sessionStorage.setItem(location.pathname, JSON.stringify({ filters, shown }));
     } catch {
       // Browser Back still restores history state when storage is disabled.
     }
@@ -80,22 +87,27 @@ for (const finder of document.querySelectorAll(".finder")) {
     address.value = shared.href;
   }
 
-  if (catalogue) {
-    // Change just the selected dimension when following a shortcut from this gallery.
-    for (const link of document.querySelectorAll("[data-preset]")) {
-      link.addEventListener("click", event => {
-        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        for (const [name, value] of new URL(link.href).searchParams) fields.namedItem(name).value = value;
-        update();
-        finder.scrollIntoView();
-      });
-    }
+  // Every new selection starts with a short page again.
+  form.addEventListener("input", () => {
+    shown = PAGE;
+    update();
+  });
+  more.addEventListener("click", () => {
+    const first = matches[shown];
+    shown += PAGE;
+    update();
+    first.querySelector("a").focus();
+  });
+
+  function surprise() {
+    const card = matches[Math.floor(Math.random() * matches.length)];
+    if (card) card.querySelector("a").click();
   }
 
-  form.addEventListener("input", update);
+  form.querySelector("[data-surprise]").addEventListener("click", surprise);
   form.addEventListener("submit", event => event.preventDefault());
   form.addEventListener("reset", () => {
+    shown = PAGE;
     const url = new URL(location.href);
     if (url.hash === "#results") url.hash = "";
     history.replaceState(null, "", url);
@@ -104,24 +116,39 @@ for (const finder of document.querySelectorAll(".finder")) {
   window.addEventListener("pageshow", update);
 
   const params = new URLSearchParams(location.search);
-  let filters = history.state?.filters;
-  if (!filters && location.hash === "#results" && !params.size) {
+  let saved = history.state;
+  if (!saved?.filters && location.hash === "#results" && !params.size) {
     try {
-      filters = JSON.parse(sessionStorage.getItem(location.pathname));
+      saved = JSON.parse(sessionStorage.getItem(location.pathname));
       sessionStorage.removeItem(location.pathname);
     } catch {
       // A direct visit or blocked storage starts with the complete catalogue.
     }
   }
-  for (const [name, value] of Object.entries(filters || {})) {
+  for (const [name, value] of Object.entries(saved?.filters || {})) {
     if (fields.namedItem(name)) fields.namedItem(name).value = value;
   }
+  shown = saved?.shown || PAGE;
   if (catalogue) {
+    // The homepage form hands over free text once. The address then drops it, so shared links and
+    // visit counts never contain what somebody typed.
+    if (params.has("query")) {
+      fields.query.value = params.get("query");
+      const url = new URL(location.href);
+      url.searchParams.delete("query");
+      history.replaceState(null, "", url);
+    }
     for (const field of selects) {
       const value = params.get(field.name);
       if ([...field.options].some(option => option.value === value)) field.value = value;
     }
   }
   form.hidden = false;
+  form.querySelector("details").open = ["collection", "difficulty", "material"].some(name => fields[name].value);
   update();
+  if (location.hash === "#surprise") {
+    // Return from the surprise to the catalogue, never to another surprise.
+    history.replaceState(null, "", location.pathname + location.search);
+    surprise();
+  }
 }

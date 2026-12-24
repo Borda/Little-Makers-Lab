@@ -50,7 +50,7 @@
 
 [^4]: Voice centre page on the vocal folds, Weill Cornell Medicine. <https://voice.weill.cornell.edu/node/8>. "Voice is produced by vibration of the vocal folds." Fetched 2026-12-24.
 
-[^5]: Ladefoged, A Course in Phonetics, chapter 1, page 3, course copy at the University of Southern California. <https://sail.usc.edu/~lgoldste/General_Phonetics/Week1/Ladefoged_chap1.pdf>. "if you put your fingertips against your larynx." Fetched 2026-12-24.
+[^5]: Physics in Speech, University of New South Wales. <https://www.animations.physics.unsw.edu.au/jw/speech.html>. "You can put your fingers on your throat to determine whether vocal fold vibrate or not" Fetched 2026-12-24.
 
 [^6]: 17.1 Sound Waves, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves>. "A speaker produces a sound wave by oscillating a cone, causing vibrations of air molecules." Fetched 2026-12-24.
 

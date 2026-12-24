@@ -2,47 +2,10 @@
 part.alternative | default('') | e }} {% endfor %} {%- endmacro %}
 <div class="finder" id="results">
   {% if route == 'labs/' %}
-  <details>
-    <summary>{{ ui.audience }}</summary>
-    {% for slug in audiences %}
-    <details>
-      <summary>{{ edition.topics[slug].title | e }}</summary>
-      <p>{{ edition.topics[slug].intro | e }}</p>
-      {% for tip in edition.topics[slug].tips %}
-      <p>{{ tip | e }}</p>
-      {% endfor %}
-    </details>
-    {% endfor %}
-  </details>
-  {% endif %}
   <form role="search" hidden>
     <label class="finder-query">
       {{ ui.search_label | e }}
       <input type="search" name="query" placeholder="{{ ui.search_hint | e }}" />
-    </label>
-    {% if route == 'labs/' %}
-    <label>
-      {{ text.chapter }}
-      <select name="chapter">
-        <option value="">{{ ui.chapters }} · {{ ui.all_chapters | e }}</option>
-        {% for chapter in edition.cards %}
-        <option value="{{ chapter.slug | e }}">{{ chapter.title | e }}</option>
-        {% endfor %}
-      </select>
-    </label>
-    <label>
-      {{ ui.sets }}
-      <select name="collection">
-        <option value="">{{ ui.all_labs | e }}</option>
-        {% for slug in collections %}
-        <option value="{{ slug }}">{{ edition.topics[slug].title | e }}</option>
-        {% endfor %}
-      </select>
-    </label>
-    {% endif %}
-    <label class="finder-material">
-      {{ ui.material | e }}
-      <input type="search" name="material" placeholder="{{ ui.material_hint | e }}" />
     </label>
     <label>
       {{ ui.child_age | e }}
@@ -64,17 +27,47 @@ part.alternative | default('') | e }} {% endfor %} {%- endmacro %}
       </select>
     </label>
     <label>
-      {{ text.difficulty_heading | e }}
-      <select name="difficulty">
-        <option value="">{{ ui.any_difficulty | e }}</option>
-        {% for key, name in text.difficulty_names.items() %}
-        <option value="{{ key | e }}">{{ name | e }}</option>
+      {{ text.chapter }}
+      <select name="chapter">
+        <option value="">{{ ui.chapters }} · {{ ui.all_chapters | e }}</option>
+        {% for chapter in edition.cards %}
+        <option value="{{ chapter.slug | e }}">{{ chapter.title | e }}</option>
         {% endfor %}
       </select>
     </label>
-    <button type="reset">{{ ui.clear_filters | e }}</button>
+    <details class="finder-more">
+      <summary>{{ ui.more_filters | e }}</summary>
+      <div>
+        <label>
+          {{ ui.sets }}
+          <select name="collection">
+            <option value="">{{ ui.all_labs | e }}</option>
+            {% for slug in collections %}
+            <option value="{{ slug }}">{{ edition.topics[slug].title | e }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label>
+          {{ text.difficulty_heading | e }}
+          <select name="difficulty">
+            <option value="">{{ ui.any_difficulty | e }}</option>
+            {% for key, name in text.difficulty_names.items() %}
+            <option value="{{ key | e }}">{{ name | e }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label class="finder-material">
+          {{ ui.material | e }}
+          <input type="search" name="material" placeholder="{{ ui.material_hint | e }}" />
+        </label>
+      </div>
+    </details>
+    <div class="finder-actions">
+      <button type="button" data-surprise>{{ ui.surprise | e }}</button>
+      <button type="reset">{{ ui.clear_filters | e }}</button>
+    </div>
   </form>
-  {% if route == 'labs/' %} {% for slug in time_filters | list + collections | list %}
+  {% for slug in time_filters | list + collections | list %}
   <details hidden data-selection="{{ time_filters.get(slug, slug) }}">
     <summary>
       {{ edition.topics[slug].title | e }}{% if slug in time_filters %} · {{ time_filters[slug] }} min{% endif %}
@@ -84,14 +77,17 @@ part.alternative | default('') | e }} {% endfor %} {%- endmacro %}
     <p>{{ tip | e }}</p>
     {% endfor %}
   </details>
-  {% endfor %} {% endif %}
+  {% endfor %}
   <p class="finder-count" role="status" aria-atomic="true">
-    {% if card or key == 'community' %} {{ ui.selection | e }} {% else %} {{ ui.full_selection | e }} {% endif %}
-    <strong>{{ labs | length }}</strong> {{ ui.out_of | e }} {{ labs | length }} {% if card or key == 'community' %} ·
-    <a href="{{ base_url }}/{{ prefix }}labs/">{{ ui.catalogue | e }} ({{ edition.labs | length }})</a>
-    {% endif %}
-    <span {% if labs %}hidden{% endif %}> {{ ui.no_results | e }} </span>
+    <strong>{{ labs | length }}</strong> {{ ui.out_of | e }} {{ labs | length }} {{ ui.count | e }}
+    <span hidden> {{ ui.no_results | e }} </span>
   </p>
+  {% else %}
+  <p class="finder-count">
+    <strong>{{ labs | length }}</strong> {{ ui.count | e }} ·
+    <a href="{{ catalogue }}?chapter={{ card.slug }}#results">{{ ui.filter_chapter | e }}</a>
+  </p>
+  {% endif %}
   <ul class="finder-grid">
     {% for lab in labs %}
     <li
@@ -106,7 +102,7 @@ part.alternative | default('') | e }} {% endfor %} {%- endmacro %}
     >
       <a href="{{ base_url | e }}/{{ lab.url | e }}">
         <img loading="lazy" src="{{ base_url | e }}/{{ lab.image | e }}" alt="" />
-        <small>{{ lab.chapter_title | e }}</small>
+        {% if not card %}<small>{{ lab.chapter_title | e }}</small>{% endif %}
         <strong>{{ lab.title | e }}</strong>
         <div class="finder-details">
           <span>{{ lab.meta.age | e }} {{ text.years | e }}</span>
@@ -117,4 +113,19 @@ part.alternative | default('') | e }} {% endfor %} {%- endmacro %}
     </li>
     {% endfor %}
   </ul>
+  {% if route == 'labs/' %}
+  <button class="finder-next" type="button" data-more hidden>{{ ui.show_more | e }}</button>
+  <details>
+    <summary>{{ ui.audience }}</summary>
+    {% for slug in audiences %}
+    <details>
+      <summary>{{ edition.topics[slug].title | e }}</summary>
+      <p>{{ edition.topics[slug].intro | e }}</p>
+      {% for tip in edition.topics[slug].tips %}
+      <p>{{ tip | e }}</p>
+      {% endfor %}
+    </details>
+    {% endfor %}
+  </details>
+  {% endif %}
 </div>

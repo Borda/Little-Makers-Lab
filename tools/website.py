@@ -21,7 +21,7 @@ from book_downloads import REPOSITORY, book_urls
 from social_cards import write_card
 from typeset import age_range, styled_svg
 
-from build import CONTENT, ROOT, catalogue, languages, ordered_chapters, play_prompts, prepare, read
+from build import CONTENT, ROOT, catalogue, languages, next_title, ordered_chapters, play_prompts, prepare, read
 
 
 def analytics_settings() -> tuple[str, str]:
@@ -73,39 +73,6 @@ def chapter_pages(pdf: pymupdf.Document, titles: list[str]) -> list[int]:
     if [name for name, _ in starts[: len(titles)]] != titles:
         raise ValueError(f"{pdf.name}: expected chapter bookmarks {titles}")
     return [page for _, page in starts[: len(titles)]]
-
-
-# MkDocs cleans its temporary site on every edit. Keep only the latest JPEGs per chapter in memory.
-_previews: dict[str, tuple[tuple[str, int, int, int], dict[str, bytes]]] = {}
-
-
-def write_previews(pdf: pymupdf.Document, start: int, images: Path, stem: str) -> None:
-    """Render the opening spread and the first lab, skipping variable-length introductions."""
-    if pdf.name:
-        info = Path(pdf.name).stat()
-        key = (pdf.name, info.st_mtime_ns, info.st_size, start)
-        cached = _previews.get(stem)
-        if cached and cached[0] == key:
-            for filename, data in cached[1].items():
-                (images / filename).write_bytes(data)
-            return
-
-    # A missing lab must never borrow a sample from the following chapter.
-    for level, _, first_lab in pdf.get_toc():
-        if first_lab > start and level <= 2:
-            break
-    else:
-        raise ValueError(f"{stem}: missing lab bookmark")
-    if level != 2 or first_lab <= start + 1:
-        raise ValueError(f"{stem}: missing lab bookmark")
-    samples = {}
-    for kind, number in (("cover", start), ("map", start + 1), ("lab", first_lab)):
-        page = pdf[number - 1]
-        samples[f"{stem}-{kind}.jpg"] = page.get_pixmap(matrix=pymupdf.Matrix(2, 2)).tobytes("jpg", jpg_quality=88)
-    if pdf.name:
-        _previews[stem] = (key, samples)
-    for filename, data in samples.items():
-        (images / filename).write_bytes(data)
 
 
 def compact_book(language: str, original: Path) -> Path | None:
@@ -178,12 +145,14 @@ def lab_data(slug: str, language: str) -> dict:
     copy = read(folder / "langs" / f"{language}.yaml")
     ages = age_range(meta["age"])
     prefix = f"{language}/"
+    follow = meta.get("next")
     return {
         "slug": slug,
         "title": copy["title"],
         "text": copy,
         "meta": meta,
         "url": f"{prefix}labs/{slug}/",
+        "next": {"url": f"{prefix}labs/{follow}/", "title": next_title(folder, meta, language)} if follow else None,
         "image": f"images/lab-{slug}.jpg",
         "age_min": ages.start,
         "age_max": ages.stop - 1,
@@ -307,12 +276,10 @@ def chapter_cards(site, language, chapters, paths, labels, book, full):
                         if picture.width > 1000:
                             picture.shrink(1)
                         picture.save(site / card["image"], jpg_quality=90)
-                    write_previews(illustrated, 1, site / "images", f"{slug}-{language}")
                     card["labs"] = chapter_labs(
                         illustrated, 1, len(illustrated) + 1, chapter["labs"], card, language, site, labels
                     )
             else:
-                write_previews(pdf, page, site / "images", f"{slug}-{language}")
                 card["labs"] = chapter_labs(pdf, page, end, chapter["labs"], card, language, site, labels)
             card["share"] = f"images/share-chapter-{language}-{slug}.jpg"
             write_card(
@@ -409,15 +376,15 @@ def play_sheets(cards: list[dict], language: str, chapters: Path, output: Path, 
             prompts = play_prompts(source, [lab["slug"] for lab in card["labs"]])
             card["play_page"] = len(pdf) + 1
             toc.append([1, card["title"], card["play_page"]])
-            for index, lab in enumerate(card["labs"]):
+            for place, lab in zip(publication.play_places(len(card["labs"])), card["labs"], strict=True):
                 lab["play"] = prompts[lab["slug"]]
-                if index % publication.PLAYS_PER_PAGE == 0:
+                if place[1] == 0:
                     page = publication.play_page(pdf, card, labels, project)
                     publication.text(
                         page, (250, 804, 345, 820), str(len(pdf)), publication.SIZES["footer"], centre=True
                     )
                 lab["play_page"] = len(pdf)
-                bounds = publication.play_row(page, index, lab["title"], lab["meta"]["age"], lab["play"], labels)
+                bounds = publication.play_row(page, place, lab["title"], lab["meta"]["age"], lab["play"], labels)
                 uri = site_url.rstrip("/") + "/" + lab["url"]
                 page.insert_link({"kind": pymupdf.LINK_URI, "from": pymupdf.Rect(bounds), "uri": uri})
         pdf.set_toc(toc)

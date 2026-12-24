@@ -627,12 +627,13 @@ def _add_chapter(edition: _Edition, book: _Book, slug: str, chapter: dict) -> No
         for _ in range(math.ceil(len(refs) / publication.PLAYS_PER_PAGE)):
             publication.play_page(section, {"number": chapter["number"], "title": copy["title"]}, labels, project)
         toc, local_labs, last_pages = _insert_labs(edition, book, section, chapter, copy)
-        for index, (ref, (title, destination)) in enumerate(local_labs.items()):
+        places = publication.play_places(len(refs))
+        for place, (ref, (title, destination)) in zip(places, local_labs.items(), strict=True):
             # A live Page retains its old links during insert_pdf, losing the final sheet's rows.
-            sheet = play_start - 1 + index // publication.PLAYS_PER_PAGE
+            sheet = play_start - 1 + place[0]
             ages = book.ages[ref]
             age = f"{ages.start}–{ages.stop - 1}"
-            bounds = publication.play_row(section[sheet], index, title, age, prompts[ref], labels)
+            bounds = publication.play_row(section[sheet], place, title, age, prompts[ref], labels)
             publication.jump(section[sheet], bounds, destination)
         cover_art(section[0], local_labs, edition.chapter_covers[slug], edition.illustrated, edition.work)
         tiles = _map_tiles(edition.work, section, local_labs, last_pages, cases)
@@ -653,7 +654,9 @@ def _add_chapter(edition: _Edition, book: _Book, slug: str, chapter: dict) -> No
                 for ref in set(edition.book_cover).intersection(refs):
                     shutil.copyfile(MODELS / ref / "preview.png", parts / f"{ref}.png")
         if edition.scope != "chapter":
-            book.append_section(section, toc, chapter, tiles[0][3], chapter_ages)
+            # Saving compares every pair of objects. Merge repeated icons and fonts here, while the chapter is small.
+            with pymupdf.open(stream=section.tobytes(garbage=4, deflate=True)) as compact:
+                book.append_section(compact, toc, chapter, tiles[0][3], chapter_ages)
         if edition.scope != "illustrated":
             publication.finish(section, toc, project, labels)
             chapter_pdf = edition.work / f"chapter-{slug}.pdf"
