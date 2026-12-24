@@ -1,7 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linejoin="round">
-  <path fill="#F3A337" d="M5 36V46A27 12 0 0 0 59 46V36Z"/>
-  <ellipse cx="32" cy="36" rx="27" ry="12" fill="#FFE090"/>
-  <circle cx="18" cy="15" r="5" fill="#BFE8FE"/>
-  <circle cx="36" cy="8" r="4" fill="#BFE8FE"/>
-  <circle cx="49" cy="18" r="3" fill="#BFE8FE"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Fizzy tablet</title>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M9 5H55L50.5 55Q50 60 45 60H19Q14 60 13.5 55Z" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.7"/>
+    <path d="M11 18H53L48.6 54Q48.3 57.8 45 57.8H19Q15.7 57.8 15.4 54Z" fill="#BFE3F7"/>
+    <path d="M53 18L48.6 54Q48.3 57.8 45 57.8H38Q44.5 57 45.2 51L48 18Z" fill="#8FC8EC"/>
+    <path d="M11.6 18H52.4" fill="none" stroke="#1F4E86" stroke-width="1.7" stroke-linecap="butt"/>
+    <path d="M18 43V49A14 6 0 0 0 46 49V43Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.7"/>
+    <ellipse cx="32" cy="43" rx="14" ry="6" fill="#FFD978" stroke="#8A5A12" stroke-width="1.7"/>
+    <path d="M22 44.5L42 41.5" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+    <g fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.2">
+      <circle cx="24" cy="32" r="3.4"/>
+      <circle cx="36" cy="30" r="4"/>
+      <circle cx="29" cy="22.5" r="2.6"/>
+      <circle cx="42" cy="22.5" r="2.8"/>
+      <circle cx="21" cy="12" r="2.6"/>
+      <circle cx="35" cy="11" r="3.2"/>
+    </g>
+  </g>
 </svg>

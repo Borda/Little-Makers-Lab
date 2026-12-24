@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#FFDC5B" d="M9 36Q10 13 37 10Q54 0 55 17Q62 44 31 52Q10 62 9 47Q3 45 9 36Z"/>
-  <path fill="#84D197" d="M43 13Q23 19 18 5Q37 0 43 13Z"/>
-  <path fill="none" d="M17 36q1-9 10-13" stroke="white" stroke-width="5"/>
-  <path d="M37 39h1m4-8h1" stroke="#AB7232"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Lemon</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4.7 51.4C2.6 48 6.8 45.4 7.3 40.4C8.1 30.4 12.8 22.8 20.4 18C28.9 12.7 37.5 13.3 44 16.2C47.3 17.7 52.1 15.9 54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4Z" fill="#FFD84F"/>
+    <path d="M54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4C12.2 50.3 24.3 54.5 37.9 46C49.8 38.6 48.4 28.9 54.7 20.2Z" fill="#EDB233"/>
+    <path d="M4.7 51.4C2.6 48 6.8 45.4 7.3 40.4C8.1 30.4 12.8 22.8 20.4 18C28.9 12.7 37.5 13.3 44 16.2C47.3 17.7 52.1 15.9 54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4Z" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+    <path d="M14.4 37.7Q15.2 29.5 21 24.7" fill="none" stroke="#FFF4C9" stroke-width="2.8"/>
+    <path d="M53.5 19C44 23 34.5 18 31 6.5C41 2.5 52 7.5 53.5 19Z" fill="#3DB574"/>
+    <path d="M53.5 19C44 23 34.5 18 31 6.5Q40 14.5 53.5 19Z" fill="#2C935C"/>
+    <path d="M53.5 19C44 23 34.5 18 31 6.5C41 2.5 52 7.5 53.5 19Z" fill="none" stroke="#1F6B45" stroke-width="1.7"/>
+  </g>
 </svg>

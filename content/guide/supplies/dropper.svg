@@ -1,6 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#DBEDFF" d="m11 42 21-26 14 13-26 21-9 1Z"/>
-  <path d="M17 43 31 29" stroke="#159BDA" stroke-width="6"/>
-  <path fill="#FD9179" d="m30 18 7-6Q48-1 57 8t-6 19l-6 5Z"/>
-  <path d="m28 17 18 17M7 56v2" stroke-width="6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Dropper</title>
+  <g transform="translate(33 31) rotate(45) scale(.94)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-6.5 -8V13Q-6.5 17 -3.5 20.5L-2.2 30H2.2L3.5 20.5Q6.5 17 6.5 13V-8Z" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M-4.6 1H4.6V13Q4.6 16 1.8 19.6L.9 28.4H-.9L-1.8 19.6Q-4.6 16 -4.6 13Z" fill="#5FB4EE"/>
+    <path d="M1.6 1H4.6V13Q4.6 16 1.8 19.6L.9 28.4H.2L.6 19Q1.6 16 1.6 13Z" fill="#3F8FD0"/>
+    <path d="M-7 -11C-7 -17 -10.5 -19 -10.5 -26Q-10.5 -36 0 -36Q10.5 -36 10.5 -26C10.5 -19 7 -17 7 -11Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M3 -12C3.4 -18 8 -20 9.6 -26C9.6 -19.4 6.2 -17.4 6.1 -12Z" fill="#D95B46"/>
+    <path d="M-6 -23.5Q-6.4 -28.5 -3 -31" fill="none" stroke="#FF9C8C" stroke-width="2.6"/>
+    <rect x="-11" y="-13" width="22" height="6.5" rx="3" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.8"/>
+  </g>
+  <path d="M8.5 51.5Q12.3 56 12.3 58.1A3.8 3.8 0 0 1 4.7 58.1Q4.7 56 8.5 51.5Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7" stroke-linejoin="round"/>
 </svg>

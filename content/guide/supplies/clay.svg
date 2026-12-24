@@ -1,4 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#CA8455" d="M5 40Q7 24 20 22Q27 8 41 17Q49 21 50 30Q61 31 58 45Q53 53 24 51Q7 51 5 40Z"/>
-  <path d="M17 33q2-6 10-5m3-6q5-4 10 1" stroke="#FFE3AC" fill="none" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Modelling clay</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 42C3 32 9 27 16 26C18 16 27 12 35 14.5C43 17 45 23 47 28C54 30 58 36 56 43C54 50 45 51 30 51C14 51 5 50 4 42Z" fill="#CF8A58"/>
+    <path d="M47 28C54 30 58 36 56 43C54 50 45 51 30 51C20 51 12 50.5 8 48.5C28 49 48 48 47 28Z" fill="#B06D3F"/>
+    <path d="M4 42C3 32 9 27 16 26C18 16 27 12 35 14.5C43 17 45 23 47 28C54 30 58 36 56 43C54 50 45 51 30 51C14 51 5 50 4 42Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M16 26Q21 26.5 23.5 30M47 28Q42 28 39 31.5" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+    <path d="M23 21.5Q26 18.2 31 18.3" fill="none" stroke="#F7DDB5" stroke-width="2.4"/>
+    <circle cx="50" cy="47" r="10" fill="#CF8A58"/>
+    <path d="M58.2 41.3A10 10 0 0 1 41.8 52.7C50 54 57 49 58.2 41.3Z" fill="#B06D3F"/>
+    <circle cx="50" cy="47" r="10" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M44.6 45Q45.3 42.3 47.8 41.3" fill="none" stroke="#F7DDB5" stroke-width="2"/>
+  </g>
 </svg>

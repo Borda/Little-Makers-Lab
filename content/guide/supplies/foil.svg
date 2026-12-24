@@ -1,6 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#C5D8E6" d="M9 27 40 9l18 25-32 19Z"/>
-  <path d="M19 30 40 18m-16 21 20-12" fill="none" stroke="#fff" stroke-width="5"/>
-  <path fill="#A2B5CE" d="M8 16a7 7 0 0 1 11-2l18 25-11 10L7 25q-3-5 1-9Z"/>
-  <ellipse cx="32" cy="45" rx="7" ry="8" fill="#FFFAEF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Foil</title>
+  <path d="M20 14.5L38 7L41 12.5L44 14L46 19.5L50 22L51.5 27L56 30L58.5 36L41 43Z" fill="#D2E6F3"/>
+  <path d="M33 9L41 12.5L36 21L27 23Z" fill="#FFFFFF"/>
+  <path d="M36 21L50 22L46.5 33Z" fill="#A9C4D6"/>
+  <path d="M46.5 33L56 30L58.5 36L41 43L38 38Z" fill="#B9CFDD"/>
+  <path d="M27 23L36 21L46.5 33L38 38Z" fill="#EAF3F8"/>
+  <path d="M27 23L36 21L41 12.5M36 21L46.5 33L56 30" fill="none" stroke="#4A6273" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 14.5L38 7L41 12.5L44 14L46 19.5L50 22L51.5 27L56 30L58.5 36L41 43Z" fill="none" stroke="#4A6273" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M26.9 52.5L5.9 25.5A9 5 -38 0 1 20.1 14.5L41.1 41.5Z" fill="#C5D3DB"/>
+  <path d="M26.9 52.5L5.9 25.5Q5 23 6.5 20.5L31 50Z" fill="#9FB3BF"/>
+  <path d="M15.5 17.5L32 38.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M26.9 52.5L5.9 25.5A9 5 -38 0 1 20.1 14.5L41.1 41.5Z" fill="none" stroke="#4A6273" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M26.9 52.5A9 6.5 -38 0 1 41.1 41.5A9 6.5 -38 0 1 26.9 52.5Z" fill="#E8F0F4" stroke="#4A6273" stroke-width="1.7"/>
+  <path d="M29.6 50.4A5.6 4 -38 0 1 38.4 43.6A5.6 4 -38 0 1 29.6 50.4Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.7"/>
 </svg>

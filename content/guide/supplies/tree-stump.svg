@@ -1,6 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#af6e40" d="M12 17L9 42 4 54l15-3 10 8 9-6 21 3-7-15-1-24Z"/>
-  <ellipse cx="31.5" cy="17" rx="19.5" ry="12" fill="#ffda91"/>
-  <ellipse cx="32" cy="17" rx="12" ry="6.5" stroke="#a36236" stroke-width="2.5" fill="none"/>
-  <path d="M30 17h3M20 33l-2 10m12-5-1 12m13-19 2 14" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Tree stump</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12.5 17.5C13 29 12.5 37 10.5 43Q9 47.5 4.5 51Q3 53.5 6 54Q13 54.5 18 51.5Q21 52 23.5 56.5Q26 60 29 57.5Q32 53.5 36 53.5Q40 54 43 56.5Q46.5 58.5 48 55Q48.5 52.5 51 52.5Q55 53.5 58.5 53Q61 52 59.5 50Q54.5 46.5 53 42C51.5 36 51.2 28 51.5 17.5Z" fill="#B97B4C"/>
+    <path d="M51.5 20C51.2 29 51.5 36 53 42Q54.5 46.5 59.5 50Q61 52 58.5 53Q55 53.5 51 52.5Q48.5 52.5 48 55Q46.5 58.5 43 56.5Q41 55 39 54.2C44 47 44 36 43.5 25Z" fill="#99603A"/>
+    <path d="M12.5 17.5C13 29 12.5 37 10.5 43Q9 47.5 4.5 51Q3 53.5 6 54Q13 54.5 18 51.5Q21 52 23.5 56.5Q26 60 29 57.5Q32 53.5 36 53.5Q40 54 43 56.5Q46.5 58.5 48 55Q48.5 52.5 51 52.5Q55 53.5 58.5 53Q61 52 59.5 50Q54.5 46.5 53 42C51.5 36 51.2 28 51.5 17.5Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M20.5 33V42M29 36Q29.5 42 28 48M36.5 33V39M46.5 32Q46.3 40 48.5 45" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+    <ellipse cx="32" cy="17.5" rx="19.5" ry="11" fill="#F6D49C" stroke="#8F4A26" stroke-width="1.7"/>
+    <ellipse cx="31.7" cy="17.4" rx="13.3" ry="7.2" fill="none" stroke="#B97B4C" stroke-width="1.2"/>
+    <ellipse cx="31.4" cy="17.2" rx="7.2" ry="3.7" fill="none" stroke="#B97B4C" stroke-width="1.2"/>
+    <ellipse cx="31.2" cy="17.1" rx="1.6" ry="1" fill="#8F4A26"/>
+  </g>
 </svg>

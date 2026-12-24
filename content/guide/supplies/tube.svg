@@ -1,5 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M12 9v25a20 20 0 0 0 40 0V9" fill="none" stroke-width="14" stroke-linecap="butt"/>
-  <path d="M12 9v25a20 20 0 0 0 40 0V9" fill="none" stroke="#BCEDFA" stroke-width="8" stroke-linecap="butt"/>
-  <path d="M6 9h12m28 0h12M12 25v9a20 20 0 0 0 40 0v-9" fill="none" stroke="#1C62A4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Tube</title>
+  <g fill="none">
+    <path d="M9 57C28 51 51 43 51 26A18.5 18.5 0 0 0 14 26C14 43 36 51 55 57" stroke="#4A6273" stroke-width="13"/>
+    <path d="M9 57C28 51 51 43 51 26A18.5 18.5 0 0 0 14 26C14 43 36 51 55 57" stroke="#E6F2F8" stroke-width="9.6"/>
+    <path d="M9 57C28 51 51 43 51 26A18.5 18.5 0 0 0 14 26C14 43 36 51 55 57" stroke="#5FB4EE" stroke-width="5"/>
+    <path d="M14 26C14 43 36 51 55 57" stroke="#4A6273" stroke-width="13"/>
+    <path d="M14 25.3V26C14 43 36 51 55 57" stroke="#E6F2F8" stroke-width="9.6"/>
+    <path d="M14 24.6V26C14 43 36 51 55 57" stroke="#5FB4EE" stroke-width="5"/>
+    <path d="M13 20.5Q15.5 11.5 25 8" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="9" cy="57" rx="2.6" ry="5.6" transform="rotate(-17.5 9 57)" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.7"/>
+  <ellipse cx="55" cy="57" rx="2.6" ry="5.6" transform="rotate(17.5 55 57)" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.7"/>
 </svg>

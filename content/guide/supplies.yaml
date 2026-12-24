@@ -1,0 +1,157 @@
+# Czech word stems that decide the picture beside an item. The first matching word in an item wins.
+# Each entry is a regular expression that starts at a word. Add a stem here before using a new kind of item.
+phases/build: šídl|vrták
+actions/cut: nůžky|odizolovac
+actions/measure: odměr|vál?h|pásmo|pravítk|pravítek|(?:svinovací )?metr(?!ov)|úhloměr
+supplies/garlic-press: lis\w* na česnek
+supplies/drawing-compass: kružítk
+actions/tape: (?:krátk\w+ )?proužk\w+ (?:papírov\w+ )?pásk|pásk|pásek(?! s)|(?:papírov|lepic|malířsk|balic)\w* (?:lepic\w+ )?pás
+actions/glue: lepidl|(?:školní )?lepicí tyčink
+sections/clock: stopky|hodin(?:y|k)|minutk|budík|časovač
+supplies/pencil: tužk|tužek
+supplies/coloured-pencils: pastelk|pastelek
+supplies/crayon: voskovk
+supplies/pen: fix
+supplies/paper: proužk\w+ papíru|papírov\w+ pásy|sešit|karti(?:č|ck)|kartič|lístk|obál|filtr|ústřiž|(?:bílý |tmavý |půl )?list(?:u|y|ů)?(?!\w)(?! (?:salát|zelí|špenát))|papír(?!ov\w* (?:lepic|pás|kelím|sáč|brč|tr|kapes|utěr|ubrous|nýt|krabi))|čtvrt(?:ka|ky|ku)|šablon|list(?:y|ů)? (?:papír|A\d)|proužk\w*(?!\w)(?! (?:\w+ )?(?:pásk|karton|alobal))|pruh\w*(?!\w)(?! (?:\w+ )?(?:karton|alobal))
+supplies/cardboard: (?:pevn\w+ |lehk\w+ |prázdn\w+ |stejn\w+ )*(?:kartonov\w+ )?krabi|trubk|destič|karton|lepenk|krabic|krabič|podklad
+supplies/cardboard-tube: rulič|(?:čistá )?papírov\w+ trubič
+supplies/string: provázk|provázek|nit(?:ě|í)?(?!\w)|příz|šňůr|vln(?:a|y)(?!\w)|švihadl|lank
+supplies/cloth-strip: bavlněn\w+ (?:čtver|prouž)|bavlny|utěrk|látk|tkanin|stužk|plst|(?:čist\w+ )?odstřiž
+supplies/elastic: (?:látkov\w+ |ploch\w+ )gumič|gumič
+supplies/straw: brčk|brček|papírov\w+ brč
+supplies/skewer: špejl|tyč(?:k|e|(?!\w))|kolík|klacík
+supplies/toothpick: párát
+supplies/cup: odměr|podšál\w+, hrn|mlék|smetan|(?:čir\w+ )?(?:\w+ )?nádob|kelím|hrn(?:e)?k|sklenic|papírov\w+ kelím
+supplies/bowl: odměr|cední|čir\w+ nádob|misk|misek|mís(?:a|y)|lavor
+supplies/tray: hranat\w+ (?:plastov\w+ )?misk|vanič|pekáč|plech(?!ov)|tác|podnos
+supplies/plate: talíř|podšál
+supplies/spoon: lžíc|vařečk|metličk|odměr|lžic|lžič
+supplies/sprayer: (?:láhev|lahvičk\w*|lahev) s rozprašovač|rozprašovač
+supplies/bottle: plast z lahv|láhe?v|lahv|lahe?v
+supplies/bottle-cap: víč
+supplies/dropper: kapátk|stříkač
+supplies/water: sirup|konev|nálev|vod(?:a|y)(?!\w)
+supplies/books: knih|knížk
+supplies/blocks: krychl|pěnov\w+ kost|kamen|kamínk|domin|podložk|hranol|díl(?:y|ů)|figurk|kost(?:k|ek)
+supplies/ball: pěnov\w+ míč|měkk\w+ pěnov\w+ míč|míč|kulič
+supplies/clay: kulič\w+ plastelín|vajíč\w+ z plastelín|hroud|kámen|obláz(?:k|ek)|(?:vlhk\w+ )?(?:jemn\w+ )?hlín|plastelín|modelín
+supplies/magnet: magnet
+supplies/compass: (?:\w+ )?(?:půjčen\w+ )?kompas
+supplies/magnifier: lup(?:a|y|u)
+supplies/mirror: zrcát
+supplies/foil: alobal
+supplies/torch: baterk|svítiln
+supplies/battery: baterie|AA(?!\w)|(?:alkalick\w+ )?AA(?!\w)|držák na \d* ?AA
+supplies/paper-clip: (?:\w+ )?spon(?:k|ek)
+supplies/split-pin: rozevírac\w+ spoj|spojk|spojek|hřebí|šroub|matic|nýt|(?:papírov|rozevírac)\w+ nýt
+supplies/clothespin: kolíč
+supplies/goggles: (?:ochrann\w+ )?brýl
+supplies/thermometer: teploměr
+supplies/paintbrush: štět
+supplies/napkin: filtr|kávov|ubrous|kapesní|papírov\w+ (?:kapes|utěr|ubrous)
+supplies/towel: (?:\w+ )?ručník
+supplies/scarf: šál(?:a|y)
+supplies/foam: hadřík|karimat|pěnov\w+ (?!míč|kost)|pěny|tuh\w+ obalov\w+ pěn|houb|pěn(?:a|y)
+supplies/sock: punčoch|ponož
+supplies/comb: hřeb(?:en|ín)
+supplies/funnel: trychtýř
+supplies/table: sušák|stolič|stůl|stol
+supplies/coin: minc|mincí
+supplies/egg: vajíč|vajec|vejc
+supplies/toy-car: aut(?:o|a)(?!\w)|autíč|autíček
+supplies/trolley: vozík|vagón
+supplies/wooden-board: desk(?:a|y)(?!\w)|dílek|prkén|latěk|lať|lišt
+supplies/cutting-board: řezák|prkénko a nůž|nůž
+supplies/tube: hadic|hadič
+supplies/rice: rýž
+supplies/sand: písk|písek
+supplies/raisin: rozin
+supplies/spaghetti: těstovin|špaget
+supplies/cotton-bud: vatov
+supplies/lidded-box: dóz|(?:pevn\w+ |lehk\w+ |prázdn\w+ |průhledn\w+ |čir\w+ |vyšší )*(?:plastov\w+ |kartonov\w+ )?krabi
+supplies/cube: cukr|forma na led|kost(?:k|ek)\w* (?:ledu|cukru)|ledov|korál|(?:ledov\w+ )?tříšť|tříště|led(?:u)?(?!\w| \w*(?:lamp|baterk|svítil))
+supplies/clear-sheet: fóli|obal(?!ov)|plast(?:u)?(?!\w)|LCD|kalkulač|samolep|bublin|polarizač
+supplies/cling-film: sáč|potravinářsk\w+ fóli
+supplies/paper-bag: papírov\w+ tašk|sáč|batoh|zip sáč|(?:neprůhledn\w+ |tenk\w+ )*papírov\w+ sáč
+supplies/bulb-holder: (?:půjčen\w+ )?sada(?! past)|(?:půjčen\w+ )?stavebnic|kalkulač
+supplies/teddy: náklad|figurk|medvíd|plyšá
+supplies/herbs: bazalk|salát|zelí|semín|semen|lusk|mát|rozmarýn|špenát|okurk|kůr|suchého listu|papriky
+supplies/apple: jablk
+supplies/orange: pomeranč(?!ov)
+supplies/lemon: citron|mandarin
+supplies/paint: barv(?!\w*ch)|temper
+supplies/pan-lid: pokli|hrnec
+supplies/desk-lamp: (?:LED )?lampič|LED lamp
+supplies/tree-stump: kmen|(?:drsná )?kůra (?:strom|živ)|pařez|šišk|sloup
+supplies/hook-and-loop: ramínk|pásek s
+supplies/bean: fazol
+supplies/sweets: bonbon
+supplies/chocolate: čokolád
+supplies/fizzy-tablet: šumiv
+supplies/tin-can: plechovk
+supplies/cotton-wool: vat(?:a|y)(?!\w)
+supplies/cushion: polštář
+supplies/spool: (?:prázdn\w+ )?cív(?:k|ek)
+supplies/awl: šídl
+supplies/coat-hanger: ramínk
+supplies/drying-rack: sušák
+supplies/eraser: gum(?:a|y)(?!\w)
+supplies/bolt-and-nut: šroub|matic
+supplies/cooking-spoon: vařečk|kuchyňsk[áou]+ lžíc
+supplies/dowel: tyč(?:k|e|(?!\w))|kolík|klacík
+supplies/cutters: štípa|kleště
+supplies/phone: (?:chytr\w+ )?telefon
+supplies/washer: (?:velk\w+ )?podlož(?:k|ek)\w* pod mati|(?:kovov\w+ )?podlož(?:k|ek)\w* (?:na|pro) (?:šroub|matic)|(?:kovov\w+ )podlož
+supplies/craft-sticks: (?:ploch\w+ )?dřív(?:k|ek)|nanukov
+supplies/pom-pom: (?:měkk\w+ )?bambul
+supplies/carpet: kober
+supplies/sandpaper: smirk|brusn\w+ pap
+supplies/helmet: (?:cyklistick\w+ )?(?:přilb|helm)
+supplies/shoes: (?:pevn\w+ )?(?:zavřen\w+ )?bot(?:a|y|ou|ách)?(?!\w)
+supplies/balance-bike: odrážedl|(?:jízdní )?kolo(?!\w)|koloběžk
+supplies/brush: (?:zubní )?kartáč
+supplies/milk-carton: (?:hranat\w+ )?krabic\w* od mlék|karton\w* od (?:mlék|džus)
+supplies/cork: korek|korkov\w+ zátk
+supplies/hair-dryer: fén
+supplies/balloon: balón
+supplies/chair: židl
+supplies/suction-cup: přísav
+supplies/cd: CD(?!\w)|DVD
+supplies/feather: pírk|peř
+supplies/scales: (?:kuchyňsk\w+ )?váh|vážk
+supplies/push-pin: připínáč|špendlí
+supplies/measuring-jug: odměrk|džbán
+# The pictures below came with the last twelve chapters. An older picture for the same word stays valid.
+supplies/spring: (?:\w+ )*?pružin
+supplies/guitar: (?:\w+ )?(?:\w+ )?kytar
+supplies/potato: (?:\w+ )?brambor
+supplies/grater: struhadl
+supplies/sieve: (?:\w+ )*?sítk|(?:\w+ )*?síťk|cední
+supplies/powder: (?:\w+ )?škrob|(?:prášek|kypřic)|(?:jedl\w+ )sod|mouk
+supplies/detergent: jar(?:u|em)?(?!\w)|(?:\w+ )?prostředk\w* na nádob|saponát
+supplies/honey: (?:\w+ )?med(?:u|em)?(?!\w)
+supplies/leaves: (?:\w+ )?listí|suchého listu
+supplies/stones: (?:kamen|kamín|kámen|oblázk|štěrk)
+supplies/zip: zip(?:u|y|ů)?(?!\w)(?! sáč)
+supplies/hand-warmer: ohřívač
+supplies/led: (?:\w+ )?LED(?! \w*(?:lamp|baterk|svítil))
+supplies/multimeter: multimetr
+supplies/wire: (?:\w+ )*?drát
+supplies/whistle: (?:\w+ )?píšťal
+supplies/sunglasses: (?:polarizačn\w+ )?slunečn\w+ brýl|polarizačn\w+ brýl
+supplies/calculator: kalkulač
+supplies/screen: LCD|monitor|(?:\w+ )?obrazovk|notebook|počítač
+supplies/rucksack: batoh
+supplies/sticker: (?:\w+ )?samolep
+supplies/map: map(?:a|y|u)(?!\w)
+supplies/whisk: metl|metličk|vidličk
+supplies/door: (?:\w+ )?zárubn|dveř
+supplies/bubbles: (?:\w+ )*?bublifuk
+supplies/salt: (?:kuchyňsk\w+ )?sůl|(?:kuchyňsk\w+ )?sol(?:i|\W)|soli
+supplies/soap: (?:\w+ )?mýdl
+supplies/chalk: (?:\w+ )*?kříd(?!l)
+supplies/candle: (?:čajov\w+ )?svíč|(?:\w+ )?vosku
+supplies/hole-punch: děrovačk
+supplies/clip-lead: krokosvor|(?:\d+ )?vodič\w* s krokosvor
+supplies/zip-bag: (?:zip\w* )sáč|sáč\w+ (?:se zipem|na zip)
+supplies/oven-mitt: (?:\w+ )?chňapk

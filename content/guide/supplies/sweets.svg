@@ -1,6 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <ellipse cx="22" cy="21" rx="14" ry="11" fill="#ff775d"/>
-  <ellipse cx="44" cy="32" rx="14" ry="11" fill="#fdc650"/>
-  <ellipse cx="20" cy="46" rx="14" ry="11" fill="#45bfb4"/>
-  <path d="M15 19l5-3m17 14 5-3M13 44l5-3" stroke="#fff9ef"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Sweets</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.5 18.5C5.5 11.5 12.5 6 21.5 6C30.5 6 37.5 11.5 37.5 18.5C37.5 25.5 30.5 31 21.5 31C12.5 31 5.5 25.5 5.5 18.5Z" fill="#E84A3F"/>
+    <path d="M37.5 18.5C37.5 25.5 30.5 31 21.5 31C12.5 31 5.5 25.5 5.5 18.5C8.5 29.5 34.5 29.5 37.5 18.5Z" fill="#C5362C"/>
+    <path d="M5.5 18.5C5.5 11.5 12.5 6 21.5 6C30.5 6 37.5 11.5 37.5 18.5C37.5 25.5 30.5 31 21.5 31C12.5 31 5.5 25.5 5.5 18.5Z" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+    <path d="M12 15.5Q14 11.7 19 10.7" fill="none" stroke="#FF9C8C" stroke-width="2.4"/>
+    <path d="M29 32.5C29 25.5 36 20 45 20C54 20 61 25.5 61 32.5C61 39.5 54 45 45 45C36 45 29 39.5 29 32.5Z" fill="#FAC151"/>
+    <path d="M61 32.5C61 39.5 54 45 45 45C36 45 29 39.5 29 32.5C32 43.5 58 43.5 61 32.5Z" fill="#DE9F2F"/>
+    <path d="M29 32.5C29 25.5 36 20 45 20C54 20 61 25.5 61 32.5C61 39.5 54 45 45 45C36 45 29 39.5 29 32.5Z" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+    <path d="M35.5 29.5Q37.5 25.7 42.5 24.7" fill="none" stroke="#FFF4C9" stroke-width="2.4"/>
+    <path d="M4.5 46C4.5 39 11.5 33.5 20.5 33.5C29.5 33.5 36.5 39 36.5 46C36.5 53 29.5 58.5 20.5 58.5C11.5 58.5 4.5 53 4.5 46Z" fill="#45B8AC"/>
+    <path d="M36.5 46C36.5 53 29.5 58.5 20.5 58.5C11.5 58.5 4.5 53 4.5 46C7.5 57 33.5 57 36.5 46Z" fill="#2E968B"/>
+    <path d="M4.5 46C4.5 39 11.5 33.5 20.5 33.5C29.5 33.5 36.5 39 36.5 46C36.5 53 29.5 58.5 20.5 58.5C11.5 58.5 4.5 53 4.5 46Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+    <path d="M11 43Q13 39.2 18 38.2" fill="none" stroke="#B5EBE3" stroke-width="2.4"/>
+  </g>
 </svg>

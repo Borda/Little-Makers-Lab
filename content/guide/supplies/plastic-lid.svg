@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#34a69e" d="M5 26l31 11 23-16v8L37 46 5 35Z"/>
-  <path fill="#aff1e8" d="M5 26l21-16 33 11-22 17Z"/>
-  <path fill="none" stroke="#349a97" stroke-width="2.5" d="M16 24l11-8 22 7-13 9Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Plastic lid</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 44L54 37Q59.5 42.5 56.5 46.5Q52 52 44.5 52.5Q39 52.5 36 44Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.7"/>
+    <path d="M3 26V32C3 50.5 57 50.5 57 32V26Z" fill="#45B8AC"/>
+    <path d="M39 39V45.1C49 43.5 57 39 57 32V27Q53 36 39 39Z" fill="#2E968B"/>
+    <path d="M3 26V32C3 50.5 57 50.5 57 32V26" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+    <ellipse cx="30" cy="26" rx="27" ry="14" fill="#8FDACF" stroke="#0B5A55" stroke-width="1.7"/>
+    <ellipse cx="30" cy="26.5" rx="20" ry="9.5" fill="#B5EBE3" stroke="#0B5A55" stroke-width="1.2"/>
+    <path d="M16 25Q19 21 26 20" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+  </g>
 </svg>

@@ -1,6 +1,6 @@
 # 🧭 Get help with Little Makers Lab
 
-Adults can ask in Czech or English. GitHub posts are public. Keep children’s names, photos, schools, locations, contact details and completed worksheets private. Follow the [code of conduct](CODE_OF_CONDUCT.md).
+Adults can ask in Czech or English. GitHub posts are public. Photos and short silent videos of the build are welcome, and hands may show. Keep children’s faces, names, voices, schools, locations, contact details and completed worksheets private. Follow the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## 💬 Ask the community
 

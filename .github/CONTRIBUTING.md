@@ -8,7 +8,7 @@ One sentence about a real attempt can improve the next printout. Adults can writ
 2. Otherwise [report a trial](https://github.com/Borda/Little-Makers-Lab/issues/new?template=trial.md), [point out a confusing step](https://github.com/Borda/Little-Makers-Lab/issues/new?template=unclear.md) or [suggest an experiment](https://github.com/Borda/Little-Makers-Lab/issues/new?template=idea.md). GitHub requires an account to post.
 3. Include the activity link or title, language and printed version if available. Tell us where you paused or what changed between attempts. For a print problem, include the page number, edition and print scale.
 
-> **Only adults should post.** GitHub displays your account and message publicly. Keep reports about the experiment. Omit children's names, photos, voices, school, location, contact details and other identifying information. Keep personal notes and completed worksheets private.
+> **Only adults should post.** GitHub displays your account and message publicly. Keep reports about the experiment. Photos and short silent videos of the build are welcome, and hands may show. Omit children's faces, names, voices, school, location, contact details and other identifying information. Keep personal notes and completed worksheets private.
 
 For example, “On the one-sheet bridge, we folded the short sides first. An arrow on each long edge would have helped.” If a step seems unsafe, stop and describe the concern without repeating it.
 

@@ -1,5 +1,5 @@
-<!-- Adults only. Omit personal details, photos, completed worksheets and secrets. Write in Czech or English.
-Píše dospělý, česky nebo anglicky. Vynechte osobní údaje, fotografie, vyplněné pracovní listy a tajné údaje. -->
+<!-- Adults only. Omit personal details, photos of people, completed worksheets and secrets. Write in Czech or English.
+Píše dospělý, česky nebo anglicky. Vynechte osobní údaje, fotografie lidí, vyplněné pracovní listy a tajné údaje. -->
 
 ## 🛠️ Change / Změna
 

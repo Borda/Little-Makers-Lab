@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-  <g>
-    <path d="M4 23L51 8L51 16L56 20L54 27L60 34L14 51L14 44L8 40L10 34L5 31Z" fill="#ffda38"/>
-    <path d="M16 25L44 16" stroke="#fff4b0" stroke-width="5"/>
-    <path d="M19 43L49 32" stroke="#db8e13"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <g transform="translate(32 30) rotate(-18)">
+    <path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="#FFDA38"/>
+    <path d="M-23.4 9.8H23.4L27 13H-27Z" fill="#E9A92A"/>
+    <path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="none" stroke="#8A5A12"/>
+    <path fill="none" d="M-18 -7H12" stroke="#FFF4C9" stroke-width="3.4"/>
   </g>
 </svg>

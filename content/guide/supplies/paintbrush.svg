@@ -1,6 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#ffbc5f" d="M24 33L52 5q8-3 7 6L34 42Z"/>
-  <path fill="#b7d5e0" d="M20 31l9-8 12 12-9 9Z"/>
-  <path fill="#3ba89e" d="M22 32q-10 1-10 11T5 57Q31 61 32 42Z"/>
-  <path fill="none" d="M17 51l6-6" stroke="#bfeae3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Paintbrush</title>
+  <g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26.2 30.7C29.7 21.5 42.1 16.9 52.4 7.4Q55.6 5 57.3 6.7T56.6 11.6C47.1 21.9 42.5 34.3 33.3 37.8Z" fill="#E9BE85"/>
+    <path d="M30.9 35.4Q46.3 22.5 57.6 7.5Q58.5 9.2 56.6 11.6C47.1 21.9 42.5 34.3 33.3 37.8Z" fill="#D3A066"/>
+    <path d="M30.9 28.3Q35.1 22.7 41.3 19" fill="none" stroke="#F7DDB5"/>
+    <path d="M26.2 30.7C29.7 21.5 42.1 16.9 52.4 7.4Q55.6 5 57.3 6.7T56.6 11.6C47.1 21.9 42.5 34.3 33.3 37.8Z" fill="none" stroke="#8F4A26"/>
+    <path d="M5 59Q7.8 53.3 7.8 47.7Q8.2 39.6 17.4 36L28 46.6Q24.1 56.9 16 57.2Q10.3 57.2 5 59Z" fill="#45B8AC"/>
+    <path d="M5 59Q17.4 53.1 24.4 43.1L28 46.6Q24.1 56.9 16 57.2Q10.3 57.2 5 59Z" fill="#2E968B"/>
+    <path d="M10.9 46.6Q11.8 43.2 15.2 40.9" fill="none" stroke="#B5EBE3"/>
+    <path d="M5 59Q7.8 53.3 7.8 47.7Q8.2 39.6 17.4 36L28 46.6Q24.1 56.9 16 57.2Q10.3 57.2 5 59Z" fill="none" stroke="#0B5A55"/>
+    <path d="M16.3 36.4L27.1 28.7L35.3 36.9L27.6 47.7Z" fill="#D2E6F3"/>
+    <path d="M23.8 43.9L32.5 34.2L35.3 36.9L27.6 47.7Z" fill="#9FB3BF"/>
+    <path d="M19.6 34L30 44.4M23 31.7L32.3 41" fill="none" stroke="#4A6273" stroke-width="1.2"/>
+    <path d="M16.3 36.4L27.1 28.7L35.3 36.9L27.6 47.7Z" fill="none" stroke="#4A6273"/>
+  </g>
 </svg>

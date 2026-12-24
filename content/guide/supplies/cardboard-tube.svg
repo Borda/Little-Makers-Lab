@@ -1,6 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M6 39L30 10C37 1 64 17 57 30L34 56Z" fill="#EAC088"/>
-  <path d="M20 31L34 15" stroke="#FFF1D8"/>
-  <ellipse cx="20" cy="46" rx="16" ry="11" transform="rotate(32 20 46)" fill="#A86839"/>
-  <path d="M9 42Q14 37 24 43" stroke="#734526" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Cardboard tube</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9.8 35.8L36.3 9.3A13 7 45 0 1 54.7 27.7L28.2 54.2Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M27.9 47.1L53.9 21.1Q55.6 24.6 54.1 27.1L28 53.2Z" fill="#D3A066"/>
+    <path d="M21.8 23.8Q33.5 29 40.2 42.2" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+    <path d="M33 12.6Q44.7 17.8 51.4 31" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+    <ellipse cx="19" cy="45" rx="13" ry="7.5" transform="rotate(45 19 45)" fill="#F7DDB5" stroke="#8F4A26" stroke-width="1.7"/>
+    <ellipse cx="19" cy="45" rx="9.8" ry="5" transform="rotate(45 19 45)" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+  </g>
 </svg>

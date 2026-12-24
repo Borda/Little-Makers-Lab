@@ -10,6 +10,7 @@ These notes apply [the writing guide](../writing.md) to the English edition. Eng
 - Prefer verbs to noun phrases. Write *Measure the length*, not *Carry out a length measurement*.
 - Avoid idioms a young reader or a translator could misread, and inflated words such as *fascinating*, *crucial* or *journey*.
 - Keep emoji paired with the labels in `content/guide/langs/en.md`.
+- Use British names for everyday things and the sky, such as the Plough, a torch and a tap. Change a lab and the reading that links to it together.
 
 ## 🧩 Examples for each rule
 

@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#fffbed" d="M8 32q-3-10 5-12-1-8 8-7 6-10 13-4 9-5 12 6 10-1 10 16Z"/>
-  <path stroke="#b48e64" stroke-width="3" d="M21 21l3 2m4-8 4 2m7 4 3-2"/>
-  <path fill="#7ccabc" d="M4 28h56Q55 50 39 52v5H25v-5Q9 48 4 28Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Rice in a bowl</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 31C6.5 25 9.5 20.5 14 20C14 14.5 18.5 11.5 23 12.5C25.5 6.5 34.5 5 38.5 10C44 8.5 49 12.5 49 18C54.5 19 57.5 24.5 56 31Z" fill="#F4F8FA"/>
+    <path d="M56 31C57.5 24.5 54.5 19 49 18C52 22 52 27 48 31Z" fill="#D3E0E7"/>
+    <path d="M8 31C6.5 25 9.5 20.5 14 20C14 14.5 18.5 11.5 23 12.5C25.5 6.5 34.5 5 38.5 10C44 8.5 49 12.5 49 18C54.5 19 57.5 24.5 56 31Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+    <path d="M27.6 15.6C26.8 14.5 27.8 13.1 29.4 11.9C31 10.8 32.7 10.4 33.4 11.4C34.2 12.5 33.2 13.9 31.6 15.1C30 16.2 28.3 16.6 27.6 15.6Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.2"/>
+    <path d="M15.2 26.1C14.1 25.5 14.4 23.8 15.4 22.1C16.4 20.3 17.7 19.2 18.8 19.9C19.9 20.5 19.6 22.2 18.6 23.9C17.6 25.7 16.3 26.8 15.2 26.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.2"/>
+    <path d="M24.2 20.5C24.8 19.3 26.5 19.4 28.3 20.3C30.1 21.1 31.3 22.3 30.8 23.5C30.2 24.7 28.5 24.6 26.7 23.7C24.9 22.9 23.7 21.7 24.2 20.5Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.2"/>
+    <path d="M35.2 23C34.7 21.8 35.9 20.6 37.7 19.8C39.5 18.9 41.2 18.8 41.8 20C42.3 21.2 41.1 22.4 39.3 23.2C37.5 24.1 35.8 24.2 35.2 23Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.2"/>
+    <path d="M45.7 21.2C46.7 20.4 48.2 21.2 49.5 22.8C50.7 24.3 51.3 25.9 50.3 26.8C49.3 27.6 47.8 26.8 46.5 25.2C45.3 23.7 44.7 22.1 45.7 21.2Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.2"/>
+    <path d="M7 33C8 46 15 53 24 55L24 58.5L40 58.5L40 55C49 53 56 46 57 33Z" fill="#45B8AC"/>
+    <path d="M57 33C56 46 49 53 40 55L40 58.5L24 58.5L24 55Q21 54.3 18.5 53C36 53 47 46 49 33Z" fill="#2E968B"/>
+    <path d="M7 33C8 46 15 53 24 55L24 58.5L40 58.5L40 55C49 53 56 46 57 33Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+    <rect x="4.5" y="28.5" width="55" height="5.5" rx="2.7" fill="#6CCBC0" stroke="#0B5A55" stroke-width="1.7"/>
+    <path d="M13 39Q14.5 43.5 17.5 46.5" fill="none" stroke="#B5EBE3" stroke-width="2.2"/>
+  </g>
 </svg>

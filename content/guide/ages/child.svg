@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-  <g>
-    <path d="M10 31C0 28 1 44 11 43C15 64 49 64 53 43C63 44 64 28 54 31C54 6 10 6 10 31Z" fill="#FFD29C"/>
-    <path d="M10 31Q1 13 23 10Q19 5 15 6Q24 1 32 8C49 4 60 17 54 31Q45 27 42 17Q30 29 21 24L24 18Q20 27 10 31Z" fill="#975133"/>
-    <path d="M23 33v3M41 33v3M26 44Q32 51 38 44" fill="none"/>
-    <path d="M15 41h3M46 41h3" stroke="#E47C5C"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="8" cy="37.5" rx="5.4" ry="6.4" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+    <ellipse cx="56" cy="37.5" rx="5.4" ry="6.4" fill="#E6AB82" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M7.4 34.9Q5.0 35.7 5.8 39.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+    <path d="M56.6 34.9Q59.0 35.7 58.2 39.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+    <path d="M10.5 31V36C10.5 51 20 60 32 60S53.5 51 53.5 36V31C53.5 16 44 10 32 10S10.5 16 10.5 31Z" fill="#F2C09A"/>
+    <path d="M53.5 34V36C53.5 51 44 60 32 60Q27 60 22.6 57.8C39 57.5 49.5 49 53.5 34Z" fill="#E6AB82"/>
+    <path d="M10.5 31V36C10.5 51 20 60 32 60S53.5 51 53.5 36V31C53.5 16 44 10 32 10S10.5 16 10.5 31Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M15.5 43.5H18.5M45.5 43.5H48.5" fill="none" stroke="#F0887C" stroke-width="3"/>
+    <path d="M23 35V37.6M41 35V37.6" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M25.5 46Q32 52.5 38.5 46" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M10.5 33C4.5 20 10 11.8 22.5 10.8C21.5 8 18.8 6.4 15.5 6.6C21 2.4 28 3.4 32 7.8C48 4.8 59.5 16 53.5 33C48.5 30 44.5 25.5 42 18.5C36 25.2 28 27.6 21.5 25.6C23 23.6 24 21.4 24.3 19.2C22 25.5 17 30.8 10.5 33Z" fill="#A05A38"/>
+    <path d="M54.6 21C55.2 25 54.9 29 53.5 33C48.5 30 44.5 25.5 42 18.5C46 23 50.5 24.5 54.6 21Z" fill="#7F4227"/>
+    <path d="M10.5 33C4.5 20 10 11.8 22.5 10.8C21.5 8 18.8 6.4 15.5 6.6C21 2.4 28 3.4 32 7.8C48 4.8 59.5 16 53.5 33C48.5 30 44.5 25.5 42 18.5C36 25.2 28 27.6 21.5 25.6C23 23.6 24 21.4 24.3 19.2C22 25.5 17 30.8 10.5 33Z" fill="none" stroke="#5E2E18" stroke-width="1.7"/>
+    <path d="M16 17.5Q18.5 14.8 22.5 14.2" fill="none" stroke="#C98A62" stroke-width="1.7"/>
   </g>
 </svg>

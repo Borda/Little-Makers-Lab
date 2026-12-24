@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#6BCAC6" d="M5 31V19Q6 10 16 10h32q10 0 11 9v12h-7V19H12v12Z"/>
-  <path fill="#BAE7FF" d="M5 28q25-7 54 0v15Q57 54 45 53Q38 53 32 41Q26 53 19 53Q7 54 5 43Z"/>
-  <path d="M12 40l6-7m24 7 6-7" stroke-width="5" stroke="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Goggles</title>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8.5 31V23Q8.5 12.5 32 12.5T55.5 23V31" fill="none" stroke="#0B5A55" stroke-width="8.5"/>
+    <path d="M8.5 31V23Q8.5 12.5 32 12.5T55.5 23V31" fill="none" stroke="#2E968B" stroke-width="5.1"/>
+    <path d="M4 29Q4 24 9 23.2Q32 19.5 55 23.2Q60 24 60 29V41Q60 55 47 55Q39.5 55 36 48.5Q34 45 32 45T28 48.5Q24.5 55 17 55Q4 55 4 41Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.7"/>
+    <path d="M9 31.5Q9 28.4 12 27.9Q32 25 52 27.9Q55 28.4 55 31.5V40Q55 50 47 50Q42.5 50 40 45.5Q37 40 32 40T24 45.5Q21.5 50 17 50Q9 50 9 40Z" fill="#CDE9FB" stroke="#0B5A55" stroke-width="1.7"/>
+    <path d="M54.1 32V40Q54.1 49.1 47 49.1Q43.5 49.1 41 45.5Q52 46.5 54.1 32Z" fill="#A9D3EE"/>
+    <path d="M14 41L22 32M20 42L25 36.4" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  </g>
 </svg>

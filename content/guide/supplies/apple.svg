@@ -1,6 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#E96F53" d="M32 20C3 4-2 39 15 54Q22 61 32 56Q44 61 50 54C65 36 61 4 32 20Z"/>
-  <path fill="#7BD38D" d="M32 16Q12 18 13 5Q28 3 32 16Z"/>
-  <path d="M32 24Q32 10 41 6" fill="none"/>
-  <path d="M15 35q-1-8 6-10" stroke="white" fill="none" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Apple</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 20C26 14 7 13 6 31C5 45 15 60 25 60C28 60 30 58.5 32 58.5C34 58.5 36 60 39 60C49 60 59 45 58 31C57 13 38 14 32 20Z" fill="#E84A3F"/>
+    <path d="M58 31C59 45 49 60 39 60C36 60 34 58.5 32 58.5C30 58.5 28 60 25 60C42 56 54 48 58 31Z" fill="#C5362C"/>
+    <path d="M32 20C26 14 7 13 6 31C5 45 15 60 25 60C28 60 30 58.5 32 58.5C34 58.5 36 60 39 60C49 60 59 45 58 31C57 13 38 14 32 20Z" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+    <path d="M24.5 20.5Q32 26 39.5 20.5" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+    <path d="M30.8 22.5C31 15 32.5 9 36.5 4L40 5.8C36 11 34 16 33.6 22.5Q32.2 23.6 30.8 22.5Z" fill="#B9713F" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M31 15.5C22 18.5 13 14 11.5 4.5C21 2.5 29.5 6 31 15.5Z" fill="#3DB574"/>
+    <path d="M31 15.5C22 18.5 13 14 11.5 4.5Q19 12.5 31 15.5Z" fill="#2C935C"/>
+    <path d="M31 15.5C22 18.5 13 14 11.5 4.5C21 2.5 29.5 6 31 15.5Z" fill="none" stroke="#1F6B45" stroke-width="1.7"/>
+    <path d="M12.5 33Q12.5 25.5 18.5 23" fill="none" stroke="#FF9C8C" stroke-width="2.6"/>
+  </g>
 </svg>

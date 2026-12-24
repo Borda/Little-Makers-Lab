@@ -1,7 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#E75240" d="m23 25 16 32 15-7-13-32Z"/>
-  <path fill="#FFA17D" d="M22 18 7 50l17 6 13-27Z"/>
-  <path fill="#EF7953" d="M7 17Q26 4 57 16V29Q32 41 7 29Z"/>
-  <path fill="none" d="M8 20q23 10 48-1"/>
-  <path d="M14 39l12 5m14 4 10-5" stroke="#FFF2D1" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Scarf</title>
+  <path d="M24 24L12 48L25 54L38 28Z" fill="#E84A3F"/>
+  <path d="M34 36L25 54L21 52.2L30 33Z" fill="#C5362C"/>
+  <path d="M17.6 36.8L15 42L28 48L30.6 42.8Z" fill="#FFF4C9"/>
+  <path d="M12.6 48.5L10 54M16.8 50.4L14.4 56M20.8 52.2L18.4 58M24.6 53.8L22.4 59.4" fill="none" stroke="#9C2F22" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M24 24L12 48L25 54L38 28Z" fill="none" stroke="#9C2F22" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M33 25L36 53H51L48 22Z" fill="#F57D66"/>
+  <path d="M44.5 25L47 53H51L48 22Z" fill="#D95B46"/>
+  <path d="M34.6 40L35.2 46H50.2L49.7 40Z" fill="#FFF4C9"/>
+  <path d="M37 53V59M41.4 53V59M45.8 53V59M50.2 53V59" fill="none" stroke="#9C2F22" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M33 25L36 53H51L48 22Z" fill="none" stroke="#9C2F22" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M7 17C7 9 18 5 32 5S57 9 57 17S46 32 32 32S7 25 7 17Z" fill="#F57D66"/>
+  <path d="M56.8 18C56 26 45 32 32 32C24 32 16 29.6 11.5 26C25 30 47 28 56.8 18Z" fill="#D95B46"/>
+  <path d="M7 17C7 9 18 5 32 5S57 9 57 17S46 32 32 32S7 25 7 17Z" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+  <path d="M15 15C15 11 22 9 32 9S49 11 49 15S42 20.5 32 20.5S15 19 15 15Z" fill="#C5362C" stroke="#9C2F22" stroke-width="1.7"/>
+  <path d="M17 17.2C20 13.8 26 13 32 13S44 13.8 47 17.2C44 19.4 38 20.5 32 20.5S20 19.4 17 17.2Z" fill="#FFFFFF" stroke="#9C2F22" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M12 20.5Q14 23 18 24.4" fill="none" stroke="#FF9C8C" stroke-width="2.6" stroke-linecap="round"/>
 </svg>

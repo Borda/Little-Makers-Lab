@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#55BEF5" d="M32 5C29 15 11 27 11 39a21 21 0 0 0 42 0C53 27 37 15 32 5Z"/>
-  <path fill="none" stroke="#fff" stroke-width="5" d="M21 34Q16 44 26 49"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Water</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 5C29.5 15 11.5 26 11.5 39.5A20.5 20.5 0 0 0 52.5 39.5C52.5 26 34.5 15 32 5Z" fill="#5FB4EE"/>
+    <path d="M48.5 28C52 33 52.5 36 52.5 39.5A20.5 20.5 0 0 1 16.5 53C31 58.5 49 50 48.5 28Z" fill="#3F8FD0"/>
+    <path d="M32 5C29.5 15 11.5 26 11.5 39.5A20.5 20.5 0 0 0 52.5 39.5C52.5 26 34.5 15 32 5Z" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+    <path d="M18.8 38Q19.3 32.5 23.5 27.5" fill="none" stroke="#CDE9FB" stroke-width="3"/>
+  </g>
 </svg>

@@ -6,7 +6,7 @@ Families, teachers, makers and contributors of every background and experience l
 
 - Ask questions in Czech or English. Explain unfamiliar terms and give specific, kind feedback.
 - Challenge ideas respectfully. Harassment, discrimination, threats, sexual content, personal attacks and retaliation are unacceptable.
-- Only adults should post. Keep children’s names, photos, voices, schools, locations, contact details and completed worksheets private. Never ask a child to contact you.
+- Only adults should post. Photos and short silent videos of the build are welcome, and hands may show. Keep children’s faces, names, voices, schools, locations, contact details and completed worksheets private. Never ask a child to contact you.
 - Respect a decision to stop an activity. Never pressure someone to repeat a risky step for evidence.
 
 ## 🛡️ Report a concern

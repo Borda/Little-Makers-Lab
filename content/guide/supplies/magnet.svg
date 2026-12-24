@@ -1,6 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#344e63" d="M7 29v12a25 12 0 0 0 50 0V29Z"/>
-  <path fill="#d94748" d="M6 22v13a26 12 0 0 0 52 0V22Z"/>
-  <ellipse cx="32" cy="22" rx="26" ry="12" fill="#fc7462"/>
-  <path stroke="#fff1d2" fill="none" d="M16 21q6-5 17-5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Magnet</title>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8.5 36.5V56.5A5 5 0 0 0 18.5 56.5V45A3.2 3.2 0 0 0 12.1 45V54.5" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+    <path d="M24.5 38V50.5A5 5 0 0 0 34.5 50.5V39A3.2 3.2 0 0 0 28.1 39V48.5" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+    <g transform="translate(31 27) rotate(-26) scale(.92)" stroke-width="1.8">
+      <path d="M-27 -5L-20 -13H7L0 -5V11H-27Z" fill="#E84A3F" stroke="#9C2F22"/>
+      <path d="M-25.2 -5.8L-19.6 -12.1H5L-.5 -5.8Z" fill="#FF9C8C"/>
+      <path d="M-26.1 6.5H0V10.1H-26.1Z" fill="#C5362C"/>
+      <path d="M0 -5L7 -13H34V3L27 11H0Z" fill="#5FB4EE" stroke="#1F4E86"/>
+      <path d="M1.8 -5.8L7.4 -12.1H32L26.5 -5.8Z" fill="#CDE9FB"/>
+      <path d="M.9 6.5H27V10.1H.9Z" fill="#3F8FD0"/>
+      <path d="M27 -5L33.1 -12V2.6L27 9.7Z" fill="#3F8FD0"/>
+      <path d="M27 11V-5M27 -5L34 -13" fill="none" stroke="#1F4E86" stroke-width="1.2"/>
+    </g>
+  </g>
 </svg>

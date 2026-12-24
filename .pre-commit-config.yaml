@@ -37,14 +37,14 @@ repos:
     rev: v2.4.3
     hooks:
       - id: codespell
-        # Valid words: boot tread, a trough of low pressure, the Ore Mountains.
+        # Valid words: to and fro, boot tread, a trough of low pressure, the Ore Mountains.
         # Footnote source lines quote publishers word for word, typos and site names included.
         # The Czech fire service uses “rady” (advice) in its URL.
         args:
-          - --ignore-words-list=ore,tread,trough
+          - --ignore-words-list=fro,ore,tread,trough
           - '--ignore-regex=^\[\^[0-9]+\]:.*|https://www\.krizport\.cz/rady/chytre-blondynky-radi/'
         additional_dependencies: [tomli]
-        exclude: /langs/((outline|play)\.)?cs\.(yaml|md)$|/test\.csv$
+        exclude: /langs/((outline|play)\.)?cs\.(yaml|md)$|/test\.csv$|^content/guide/supplies\.yaml$
 
   - repo: https://github.com/PyCQA/docformatter
     rev: v1.7.8

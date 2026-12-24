@@ -8,7 +8,7 @@
 
 [Find an activity](https://borda.github.io/Little-Makers-Lab/en/labs/) by chapter, age, time, difficulty or supplies. The catalogue includes tips for families, teachers, clubs and home educators.
 
-A family workshop book for children who want to build and test their own ideas. Adults lend a hand with specific tasks. Predict what will happen, build something from everyday materials, then measure the result indoors or outside. Read the [field, water and fire guidance](content/guide/langs/en.md) before choosing a site. The [Czech outline](content/langs/outline.cs.md) and its [English translation](OUTLINE.md) contain 513 ideas across 20 chapters. Run `make list` to see the available guides. All 513 ideas now have guides. The selection target is at least 20 guides per chapter and at least 22 for Outdoor survival skills. The book includes 311 cards with a large illustrated assembly page, 192 compact cards, one bridge card with an extra challenge and 9 longer construction guides. The chapters also include 152 illustrated readings.
+A family workshop book for children who want to build and test their own ideas. Adults lend a hand with specific tasks. Predict what will happen, build something from everyday materials, then measure the result indoors or outside. Read the [field, water and fire guidance](content/guide/langs/en.md) before choosing a site. The [Czech outline](content/langs/outline.cs.md) and its [English translation](OUTLINE.md) contain 573 ideas across 20 chapters. Run `make list` to see the available guides. All 573 ideas now have guides. The selection target is at least 20 guides per chapter and at least 22 for Outdoor survival skills. The book includes 311 cards with a large illustrated assembly page, 192 compact cards, one bridge card with an extra challenge and 9 longer construction guides. The chapters also include 152 illustrated readings.
 
 > [!NOTE]
 > The guides are awaiting family trials. Every picture on a book or chapter cover opens a guide in that edition.
@@ -38,7 +38,7 @@ The peach panel below difficulty shows where an adult helps. Pack the materials 
 
 ### Pick a challenge
 
-The same three faces mark the cover and the columns in **Improve**. Follow 👶 **4–6** to observe, 🧒 **7–9** to measure and compare, or 🤓 **10–12** to change one thing and test a prediction. A younger child can try a short challenge even when the main build is for older children.
+The same three faces mark the cover and the columns in **Improve**. Follow 👶 **4–6** to observe, 🧒 **7–9** to measure and compare, or 🤓 **10–12** to change one thing and test a prediction. A guide prints challenges only for the ages on its cover. The age on the cover means a child can most likely do the whole activity alone, with an adult doing at most a fifth of the work. Each revised guide also offers an easier start and points to a related lab to try next.
 
 ### Navigate and print
 
@@ -71,7 +71,7 @@ Note what the child chose, whether they asked for another turn, what came loose 
 
 ## 🤝 Help improve a guide
 
-Adults can [ask questions and exchange ideas](https://github.com/Borda/Little-Makers-Lab/discussions) or [report a confusing step or request a feature](https://github.com/Borda/Little-Makers-Lab/issues/new/choose) in Czech or English. A single observation helps. Which fold was hard to follow? What changed when you tried it again? GitHub posts are public. Leave out names, photos, schools and other identifying details about children.
+Adults can [ask questions and exchange ideas](https://github.com/Borda/Little-Makers-Lab/discussions) or [report a confusing step or request a feature](https://github.com/Borda/Little-Makers-Lab/issues/new/choose) in Czech or English. A single observation helps. Which fold was hard to follow? What changed when you tried it again? Every online guide ends with **It worked**, **Something went wrong** and **I have an idea**, and each illustrated step has its own report link. GitHub posts are public. Photos and short silent videos of the build are welcome, and hands may show. Leave out children’s faces, names, voices, schools and other identifying details.
 
 See [support](.github/SUPPORT.md), [community standards](.github/CODE_OF_CONDUCT.md), [security reporting](.github/SECURITY.md) and [how to contribute](.github/CONTRIBUTING.md) for examples, translation and credit. The [sharing guide](docs/outreach.md) includes Czech and English invitations for families, teachers and clubs.
 
@@ -192,7 +192,7 @@ lychee --config lychee.toml --no-progress --cache=false --hidden . content/proje
 
 Each job starts with an empty cache. If the online check fails, CI waits two minutes and retries the same inputs with cached successes. This second pass allows one attempt per uncached URL with a 40-second timeout. Persistent errors, including timeouts and access denials, fail the job. A local success only confirms access from your network at that time. Verify the cited content and PDF page numbers separately.
 
-For [parallel authoring](docs/authoring.md#parallel-authoring), assign distinct lab directories. Reserve repository-wide lint and combined builds for the person integrating the finished labs.
+For [parallel authoring](docs/authoring.md#parallel-authoring), assign distinct lab directories. Reserve repository-wide lint and combined builds for the person integrating the finished labs. For many labs at once follow [Produce many labs well](docs/production.md).
 
 The [pinned hooks](.pre-commit-config.yaml) check YAML, XML including SVG, JSON, TOML, spelling, file hygiene, Python and Markdown. English spelling checks skip Czech content. The installer includes pre-commit. Two hooks use Python 3.11. Homebrew setup includes this interpreter. On Linux, ensure `python3.11` is on PATH for linting.
 
@@ -242,11 +242,22 @@ For a focused run, open **Actions → Build book → Run workflow**. Enter a lan
 
 ### Bilingual download site
 
+The PDF is the main product. The site is the way to it and a book to click through. Keep these rules when you change a page.
+
+- Give each page one job. The homepage helps the reader pick an experiment or download the book. A chapter page lists its experiments. A guide leads through the steps.
+- Show one main download. Put other editions under **Other versions and printing**.
+- Offer the common choices with one tap and put rare filters under **More filters**.
+- Keep the explanation folded until the child has tried the experiment. Links and printing open it.
+- End the homepage and every guide with the same short invitation to share a result, report a problem or suggest an idea.
+- Check each change at 390 and 1280 pixels, without JavaScript and on paper.
+
+To offer feedback without a GitHub account, set `form_url` in both [homepage files](docs/pages/). The button stays hidden while the value is empty.
+
 The header links to the GitHub repository. Each build on the upstream repository takes the star and fork counts from the GitHub event. Visitors make no extra requests to GitHub. Local builds and forks keep the link without displaying unverified counts.
 
-The [MkDocs site](mkdocs.yml) serves Czech at `/cs/` and English at `/en/`. At the root, a saved manual choice takes priority over the browser’s ordered language preferences. English is the fallback, including without JavaScript. No location lookup is used. A language-specific link always wins. The switcher keeps the current guide or chapter and selects the corresponding PDF. Older unprefixed Czech guide links redirect to `/cs/`. Edit the short introductions and interface text in [docs/pages](docs/pages/) and the shared layout in [docs/theme](docs/theme/). The [site builder](tools/website.py) reads the book palette, translated chapter titles and questions, then generates a cover, chapter map and first experiment preview for every chapter. Full workflow builds publish both languages, with a choice of illustrated or vector books and separate illustrated chapter PDFs. A local preview also works with just the vector books and Czech chapters. In that case English previews open the corresponding pages of the English book.
+The [MkDocs site](mkdocs.yml) serves Czech at `/cs/` and English at `/en/`. At the root, a saved manual choice takes priority over the browser’s ordered language preferences. English is the fallback, including without JavaScript. No location lookup is used. A language-specific link always wins. The switcher keeps the current guide or chapter and selects the corresponding PDF. Older unprefixed Czech guide links redirect to `/cs/`. Edit the short introductions and interface text in [docs/pages](docs/pages/) and the shared layout in [docs/theme](docs/theme/). The [site builder](tools/website.py) reads the book palette, translated chapter titles and questions, then generates a page for every chapter and guide. Full workflow builds publish both languages, with a choice of illustrated or vector books and separate illustrated chapter PDFs. A local preview also works with just the vector books and Czech chapters. In that case English chapter links open the corresponding pages of the English book.
 
-The [lab finder](https://borda.github.io/Little-Makers-Lab/en/labs/) works from the same age, duration and supply fields as the book. [Discovery hooks](tools/discovery.py) generate chapter and guide pages, [catalogue filters](docs/langs/), translated URLs, search metadata, linked breadcrumbs and social previews. Update both language files together. The quick and lesson shortcuts set the maximum time to 20 or 45 minutes. Themed links select a collection in the same catalogue. Shared links retain dropdown selections and omit free-text searches. Allow extra time for setup and cleanup. Budgets use the longer time estimate. Review age, adult help and preparation for the actual group.
+The [lab finder](https://borda.github.io/Little-Makers-Lab/en/labs/) works from the same age, duration and supply fields as the book. [Discovery hooks](tools/discovery.py) generate chapter and guide pages, [catalogue filters](docs/langs/), translated URLs, search metadata, linked breadcrumbs and social previews. Update both language files together. The quick and lesson shortcuts set the maximum time to 20 or 45 minutes. Themed links select a collection in the same catalogue. The homepage search hands its words to the finder, which removes them from the address. **Pick one for me** opens a random match. The finder shows 24 guides at a time. Shared links retain dropdown selections and omit free-text searches. Allow extra time for setup and cleanup. Budgets use the longer time estimate. Review age, adult help and preparation for the actual group.
 
 With both vector books and the Czech illustrated chapters already built, run the following from the repository root.
 
@@ -255,7 +266,7 @@ make install INSTALL_PROFILE=docs
 make docs-serve
 ```
 
-Open [the Czech site](http://127.0.0.1:8000/Little-Makers-Lab/) or [the English site](http://127.0.0.1:8000/Little-Makers-Lab/en/). MkDocs refreshes the browser when you save a page, theme file, shared translation, project settings or the book palette. Restart the server after rebuilding PDFs or changing guide or chapter metadata. The first build generates chapter previews and extracts printable sheets. Each guide uses the same SVG diagrams as the book, shared across languages. Readers can move through illustrated construction steps or show the whole sequence. Printing and browsing without JavaScript show all steps. Live reload keeps a temporary copy until the server stops. Stop it with Ctrl+C.
+Open [the Czech site](http://127.0.0.1:8000/Little-Makers-Lab/) or [the English site](http://127.0.0.1:8000/Little-Makers-Lab/en/). MkDocs refreshes the browser when you save a page, theme file, shared translation, project settings or the book palette. Restart the server after rebuilding PDFs or changing guide or chapter metadata. The first build extracts opening pictures and printable sheets. Each guide uses the same SVG diagrams as the book, shared across languages. Readers can move through illustrated construction steps or show the whole sequence. Printing and browsing without JavaScript show all steps. Live reload keeps a temporary copy until the server stops. Stop it with Ctrl+C.
 
 Use `make docs` for a strict static build in `build/site/`. The docs profile needs no Blender or TeX. To use extracted workflow artifacts instead, run `make docs ARTIFACTS=build/artifacts` with each artifact in its own named directory. Missing inputs stop the build.
 

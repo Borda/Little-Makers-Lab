@@ -19,18 +19,28 @@
 \newcommand{\footrulebar}{{\color{labgold}\hrule height 1pt}}
 
 % The first two lines clear the face. Longer prompts continue across the full cell.
+% A prompt on one line gets a deeper strut, so the face stays inside its panel.
+\newlength{\promptwidth}\newlength{\promptdepth}
 \newcommand{\ageprompt}[3]{%
-  \cellcolor[HTML]{#1}\hangafter=-2\hangindent=10.5mm\noindent
+  \settowidth\promptwidth{#3}\setlength\promptdepth{3.5mm}%
+  \ifdim\promptwidth<\dimexpr\linewidth-10.5mm\relax\setlength\promptdepth{6mm}\fi
+  \cellcolor[HTML]{#1}\hangafter=-2\hangindent=10.5mm
+  % A limited stretch fills the first line before it breaks.
+  \rightskip=0pt plus 25mm\hyphenpenalty=10000\noindent
   \llap{\raisebox{-3.6mm}[3.5mm][0pt]{\resizebox*{!}{8.5mm}{#2}}\hspace{2mm}}%
-  #3\rule[-3.5mm]{0pt}{3.5mm}}
+  #3\rule[-\promptdepth]{0pt}{\promptdepth}}
+% One line above the age columns lowers the bar. The space beside the heading names the next lab.
+\newcommand{\levelline}[2]{{\small\textbf{\color{labteal}#1} #2\par}}
+\newcommand{\withnext}[2]{\noindent\begin{minipage}[b]{.42\linewidth}#1\end{minipage}\hfill
+  \begin{minipage}[b]{.56\linewidth}\raggedleft #2\end{minipage}\par}
+% A guide adds a shared task here, across the full width.
+\newcommand{\agetask}{}
 \newcommand{\agechallenges}[1]{%
   % Keep the heading, optional task and all three cells together above the footer.
-  \par\vfill\nointerlineskip\vbox{#1%
+  \par\vfill\nointerlineskip\vbox{@@next_open@@#1@@next_line@@\agetask @@easier_line@@%
   \par\begingroup\setlength\tabcolsep{\panelpadding}\renewcommand\arraystretch{1.8}%
-  \begin{tabular}{*{3}{>{\raggedright\arraybackslash}p{\dimexpr\linewidth/3-2\tabcolsep}}}
-    \ageprompt{@@color0@@}{@@band0@@}{@@challenge0@@}&
-    \ageprompt{@@color1@@}{@@band1@@}{@@challenge1@@}&
-    \ageprompt{@@color2@@}{@@band2@@}{@@challenge2@@}
+  \begin{tabular}{*{@@age_columns@@}{>{\raggedright\arraybackslash}p{\dimexpr\linewidth/@@age_columns@@-2\tabcolsep}}}
+    @@age_prompts@@
   % Allow for small font metric differences without pushing the rule onto a new page.
   \end{tabular}\par\endgroup}\vskip\dimexpr\panelpadding\relax minus 1mm\relax}
 \newcommand{\alternative}[1]{\textcolor{labteal}{(#1)}}
@@ -69,3 +79,19 @@
     \cellcolor{labsun}#1 @@materials@@&
     \cellcolor{labmint}#1 @@tools@@
   \end{tabular}\par\endgroup\vspace{2mm minus 1mm}}
+
+% The two columns share row heights. A blank column separates the cards.
+\newlength{\diagnosiswidth}
+\newlength{\diagnosisleft}
+\newcommand{\symptom}[1]{\centerline{\raisebox{0pt}[27mm]{\includegraphics[height=24mm,width=.9\linewidth,keepaspectratio]{#1}}}\par\vspace{1mm}}
+\newcommand{\repairlink}[1]{\par\smallskip{\small\bfseries\color{labteal}\underline{@@step_link@@~#1}}}
+\newcommand{\diagnosispair}[5]{%
+  \par\begingroup\setlength\tabcolsep{\repairpadding}%
+  \setlength{\diagnosiswidth}{\dimexpr\linewidth-6\tabcolsep}%
+  \setlength{\diagnosisleft}{#1\diagnosiswidth}%
+  \renewcommand\arraystretch{1.75}%
+  \begin{tabular}{>{\raggedright\arraybackslash}p{\diagnosisleft}c>{\raggedright\arraybackslash}p{\dimexpr\diagnosiswidth-\diagnosisleft}}
+    \cellcolor{labsymptom}\textbf{\color{labcaution}#2}\rule[-\repairpadding]{0pt}{\repairpadding}&&\cellcolor{labsymptom}\textbf{\color{labcaution}#4}\rule[-\repairpadding]{0pt}{\repairpadding}\\
+    \cellcolor{labremedy}#3\rule[-\repairpadding]{0pt}{\repairpadding}&&\cellcolor{labremedy}#5\rule[-\repairpadding]{0pt}{\repairpadding}
+  \end{tabular}\par\endgroup\vspace{4mm}}
+\newcommand{\diagnosis}[2]{\stripe{labsymptom}{\textbf{#1}}\nointerlineskip\stripe{labremedy}{#2}\vspace{4mm}}

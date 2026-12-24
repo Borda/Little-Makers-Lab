@@ -90,7 +90,7 @@ Follow the bridge [metadata](../content/labs/paper-bridge/meta.yaml), [layout](.
 - Pair the translated label `gap` with a language-neutral `caption` in the metadata, such as `15 cm`. Set `comparison` to the SVG illustrating the difference between variants.
 - Put a numbered picture sequence in `drawings/walkthrough.svg` when the action needs its own illustration. The card places it beside the four written steps. Cards whose main activity includes any age from 4 to 6 require this file. For ages 7–9, offer a visual route with short cues. Reuse an existing illustration if it makes the action clear. See the [bridge picture sequence](../content/labs/paper-bridge/drawings/walkthrough.svg) and the [building step guide](brand/README.md#building-steps).
 
-Start with the Czech vector proof to catch long lines before rendering the opening. As a drafting guide, allow about 360 characters across the four steps, 100 for the explanation and 110 across the three challenges. These are typical lengths, not limits. Keep the two opening images at the same aspect ratio. If the base page overflows, inspect both columns first. The taller of the illustration and the facts panel sets the opening height. The taller supply list and the taller comparison column also determine their row heights. Shorten repeated phrases or simplify the experiment while preserving all precautions, measurements and essential steps. Keep shared type sizes and padding.
+Start with the Czech vector proof to catch long lines before rendering the opening. As a drafting guide, allow about 360 characters across the four steps, 100 for the explanation and 110 across the challenges. These are typical lengths, not limits. Keep the two opening images at the same aspect ratio. If the base page overflows, inspect both columns first. The taller of the illustration and the facts panel sets the opening height. The taller supply list and the taller comparison column also determine their row heights. Shorten repeated phrases or simplify the experiment while preserving all precautions, measurements and essential steps. Keep shared type sizes and padding.
 
 ### Picture guide
 
@@ -148,7 +148,23 @@ Follow [the writing guide](writing.md) for voice, explanations and curiosity. Ad
 > 🧑 Mark the centre of the wheel. Ask an adult to make the hole. Does the skewer fit snugly?
 
 - Fill `materials` with items used up or built in and `tools` with reusable equipment. Give each `item` an icon, quantity and name. Use `detail` for dimensions and `alternative` for a substitute. The template adds parentheses. When a guide needs a printed sheet, name it in the materials and instructions. Include each word form in the shared language file’s lowercase `sheet_terms`. Check the underlined links in the lab, chapter and book.
-- Write three `challenges` in [age group order](../content/project.yaml), without age labels. Ask the child to notice a change, compare measurements, then change one thing and test a prediction.
+- Key `challenges` by [age group](../content/project.yaml) as `young`, `child` and `teen`. Write one for each group in `age` and none for the others. Ask 4–6 to notice a change, 7–9 to compare measurements and 10–12 to change one thing and test a prediction. Older labs may still hold a plain list of three until they are revised.
+- Choose `age` as the ages at which a child can most likely do the whole activity alone. An adult does at most a tenth to a fifth of the work. The check counts the sentences in the Czech `steps` that hand the work to an adult and allows one in five. Do not hide adult work by leaving out its symbol.
+- Write `easier` as one simpler start, such as fewer pieces, a prepared part or a real job for a younger child. Write the challenges as steps up from there.
+- Walk through the build as the youngest child in the range. Where that child could hesitate or fail, add a clearer picture, a page of detailed `construction` stages or troubleshooting. A card takes `checks` in each language and a fault drawing for each in `troubleshooting`, printed after the last stage.
+- Close the gaps that reviewers kept finding in cards for the youngest:
+  - Name the row or column in every sentence that tells the child to draw or write.
+  - Put the guess before the action that tests it, in the steps and in the challenges.
+  - Name both runs of a challenge that changes one thing, and every condition that stays the same.
+  - Let each challenge bring a result the main test has not given. Say what to remove or reset first and where to start.
+  - With two settings in the main test, give the third row to one named challenge. That challenge says what to draw in it.
+  - Give the working amount or temperature when the result depends on it, not only an upper limit. Give the gap between repeated parts, in fingers for ages 4–6.
+  - Say who starts a timed run and when.
+  - Write each adult sentence as an instruction that makes sense without the README. Name the part in every stop rule.
+  - Read the title and the question together. Rename the lab before reserving its slug if the title answers the question.
+  - Look at every supply picture on the built page. The check reports a missing picture, never a wrong one.
+- Fill a sheet to cut out. Make the parts as large as the page allows while the model stays stable, solid and easy to handle. Keep the calibration square and remeasure the model after a change.
+- Set `next` in `meta.yaml` to one related lab and write `next` in each language as one short reason to go on. Link by a shared cause, tool or question. The lab must still work for a child who never opens the next one.
 
 Use the shared emoji in translations. For a fixed symbol in TeX, write `\labicon{phases/predict}` to use [the prediction drawing](../content/guide/phases/predict.svg). Each symbol has one SVG under `content/guide/<group>/` and one matching entry in [the emoji map](../tools/typeset.py). Link the SVG directly in Markdown. The builder prepares the vector PDF for XeLaTeX.
 
@@ -172,6 +188,7 @@ Run the [demonstration](#design-for-an-audience) from the printed page. Can the 
    - At the same zoom, place the new card beside the bridge card or the new construction page beside the corresponding car page. Compare the reading order, columns, type sizes, panel colours, padding, illustration scale, arrow styles and dimension labels. Allow text to reflow and spacing to adjust to the content.
    - When the design changes, follow the new part from the supplies through the model, opening image, steps, checks and any cutting sheet. For example, wheels made from caps need matching pictures and fitting instructions. Remove the unused cardboard wheel templates. Recheck the geometry and the experiment’s controls.
    - Compare each enlarged detail with the [car example](brand/README.md#reference-for-enlarged-details). At 100% in colour and greyscale, cover the text. Check that one joint stands out, the surrounding model is recognisable and both lines lead to the matching detail without covering the action.
+   - Check [every hand](brand/README.md#check-every-hand) with the words covered. Act out each hold with the real thing or a similar one. A clean automatic check does not replace this look.
    - For a family print trial, print cutting sheets at 100% and measure both sides of the 5 × 5 cm square before cutting.
 3. Follow the [blind feasibility check](../AGENTS.md#blind-feasibility-check). Give a fresh low-effort agent only anonymous illustrations and the youngest intended age first. Record the predicted actions before revealing the reader-facing instructions, supplies and safety directions. Keep author notes, the model and expected findings out of the brief. Ask them to walk through one build and fair test as the child with the help described. Record any missing supply, ambiguous action, unworkable measurement, undeclared adult intervention or unsafe condition and where it appears. Fix the issue in the source and repeat the affected check. A simulated walkthrough checks the instructions. Physical performance and a child’s actual experience require separate evidence.
 4. [Add the lab to its chapter](../README.md#assemble-a-chapter) after the standalone proofs pass. Record the edition, proof path, checks and unresolved limits once. Reuse valid lab and pilot proofs. Report pending print and family trials explicitly.
@@ -211,5 +228,7 @@ Record [first build and visibility](#first-build-and-visibility) separately. For
 Directory ownership in one checkout is a convention. For enforced separation, give workers separate writable workspaces with the same reviewed source snapshot, including pending files, and import only the assigned lab after review.
 
 ### Brief for a delegated lab
+
+For a wave of labs use one prepared brief and a start pack, as [Produce many labs well](production.md) describes. For a single new lab send this text.
 
 > Own only `content/labs/<slug>/` for the agreed experiment in chapter `<chapter>`. Read `AGENTS.md`, `docs/authoring.md`, `docs/brand/README.md` and the matching pilot. Name the question, closest existing lab, distinct learning goal, age range and page format before drafting. Choose what the child can demonstrate and explain. Check the reset and realistic setting through the standalone proofs. Return changed files, proof paths, checks, a reconstruction record, any reuse route, evidence, open questions and proposed chapter placement. Leave changes unstaged. The parent owns shared files, chapter integration and final checks.

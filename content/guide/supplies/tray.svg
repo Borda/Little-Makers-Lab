@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#81d4cf" d="M5 22h54l-5 25H10Z"/>
-  <path fill="#dcf6ef" d="M5 22l10-8h34l10 8-7 14H12Z"/>
-  <path fill="none" d="M14 30l5-8h26l5 8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Tray</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 25H5.5Q2.5 25 2.5 28V32Q2.5 35 5.5 35H10Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.7"/>
+    <path d="M54 25H58.5Q61.5 25 61.5 28V32Q61.5 35 58.5 35H54Z" fill="#2E968B" stroke="#0B5A55" stroke-width="1.7"/>
+    <path d="M6 41H58L55 50Q54 53 51 53H13Q10 53 9 50Z" fill="#2E968B" stroke="#0B5A55" stroke-width="1.7"/>
+    <path d="M16 14H48Q51.5 14 52.5 17L59 39.5Q60 43.5 56 43.5H8Q4 43.5 5 39.5L11.5 17Q12.5 14 16 14Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.7"/>
+    <path d="M17.5 17.5H46.5Q48.6 17.5 49.2 19.5L54.5 37.5Q55 39.5 53 39.5H11Q9 39.5 9.5 37.5L14.8 19.5Q15.4 17.5 17.5 17.5Z" fill="#2E968B" stroke="#0B5A55" stroke-width="1.2"/>
+    <path d="M20 24H44Q45.5 24 46 25.5L49.7 38.9H14.3L18 25.5Q18.5 24 20 24Z" fill="#B5EBE3"/>
+  </g>
 </svg>

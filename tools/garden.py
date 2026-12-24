@@ -71,13 +71,13 @@ def _tree(x, y, ground, scale, rng):
                 az = theta + (-1) ** j * rng.uniform(0.45, 1.6)
                 axis = Vector((cos(az), sin(az), rng.uniform(-0.57, 0.65))) * rng.uniform(4.5, 8.5)
                 side = Vector((-sin(az), cos(az), rng.uniform(-0.5, 0.5))) * 1.55
-                mid = start + axis * 0.48
-                ridge = mid + Vector((0, 0, 0.45))
+                # Two shoulders on each side round the blade between its stalk and its tip.
+                low, high = start + axis * 0.3, start + axis * 0.66
+                ridge = start + axis * 0.48 + Vector((0, 0, 0.45))
+                outline = (start, low + side * 0.92, high + side * 0.84, start + axis, high - side * 0.84)
                 n = len(vertices)
-                vertices.extend(
-                    (tree.location + scale * p) for p in (start, mid + side, start + axis, mid - side, ridge)
-                )
-                faces.extend([(n, n + 1, n + 2, n + 4), (n, n + 4, n + 2, n + 3)])
+                vertices.extend(tree.location + scale * p for p in (*outline, low - side * 0.92, ridge))
+                faces.extend([(n, n + 1, n + 2, n + 3, n + 6), (n, n + 6, n + 3, n + 4, n + 5)])
     _foliage("Apple leaves", vertices, faces, [(0.064, 0.20, 0.018), (0.15, 0.33, 0.025), (0.084, 0.26, 0.043)], rng)
 
 
@@ -88,17 +88,22 @@ def _lawn(ground, width, near, far, scale, rng):
     vertices, faces = [], []
     # Concentrate fine geometry in the strip visible over the rear edge of the tabletop.
     left, right = (-95, 34) if scale == 1 else (-width / 2, width / 2)
-    for _ in range(30000 if scale == 1 else 12000):
-        x, y = rng.uniform(left, right), rng.uniform(25, 255) if scale == 1 else rng.uniform(near, far)
+    # The added strip draws its own numbers, so the trees after it keep their established shape and shade.
+    beyond = Random(5)
+    tufts = [(rng, left, right)] * (30000 if scale == 1 else 12000)
+    if scale == 1:
+        tufts += [(beyond, right, 150)] * 27000
+    for source, start, end in tufts:
+        x, y = source.uniform(start, end), source.uniform(25, 255) if scale == 1 else source.uniform(near, far)
         for _ in range(4):
-            angle = rng.random() * tau
+            angle = source.random() * tau
             dx, dy = scale * cos(angle), scale * sin(angle)
             n = len(vertices)
             vertices.extend(
                 [
                     (x - 0.18 * dy, y + 0.18 * dx, ground),
                     (x + 0.18 * dy, y - 0.18 * dx, ground),
-                    (x + 2 * dx, y + 2 * dy, ground + rng.uniform(1.4, 4.3) * scale),
+                    (x + 2 * dx, y + 2 * dy, ground + source.uniform(1.4, 4.3) * scale),
                 ]
             )
             faces.append((n, n + 1, n + 2))

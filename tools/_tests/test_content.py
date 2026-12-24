@@ -297,8 +297,9 @@ def test_chapter_readings_keep_order_and_three_illustrated_cases(manifest: Path)
 def test_stage_drawings_and_cues(folder: Path) -> None:
     """Reject missing, repeated or blank stages and dropped adult cues across languages."""
     drawings = folder / "drawings"
-    stages = build.read(folder / "langs/cs.yaml")["construction"]
-    assert stages and len(stages) % 4 == 0
+    copy = build.read(folder / "langs/cs.yaml")
+    stages = copy["construction"]
+    assert stages and (len(stages) % 4 == 0 or "checks" in copy)
     files = [drawings / f"build-{i}.svg" for i in range(1, len(stages) + 1)]
     assert set(files) == set(drawings.glob("build-*.svg"))
     translations = [build.read(folder / f"langs/{lang}.yaml")["construction"] for lang in LANGUAGES[1:]]
@@ -342,3 +343,30 @@ def test_ticked_outline_entries_use_lab_titles(language: str, outline: str, chap
         assert sorted(map(str.casefold, ticked)) == sorted(title.replace("\xa0", " ").casefold() for title in titles), (
             chapter["number"]
         )
+
+
+def test_sentence_split_by_a_colon_stops_the_build() -> None:
+    """An unquoted colon must not reach the page as a piece of code."""
+    build.reject_split_sentences({"steps": ["Cut: slowly."], "tools": [{"name": "Scissors"}]}, "lab")
+    with pytest.raises(SystemExit, match="steps of lab"):
+        build.reject_split_sentences({"steps": ["Fold.", {"Cut": "slowly."}]}, "lab")
+
+
+@pytest.mark.parametrize("folder", ["labs", "chapters", "guide", "langs"])
+def test_yaml_keys_appear_once(folder):
+    """Report a key written twice at the start of a line, because the reader silently keeps only the last copy."""
+    repeated = []
+    for path in (build.ROOT / "content" / folder).rglob("*.yaml"):
+        keys = re.findall(r"^([\w/-]+):", path.read_text(encoding="utf-8"), re.MULTILINE)
+        repeated += [f"{path.relative_to(build.ROOT)}: {key}" for key in set(keys) if keys.count(key) > 1]
+    assert not repeated
+
+
+@pytest.mark.parametrize(
+    "folder", sorted(path.parent for path in build.LABS.glob("*/meta.yaml")), ids=lambda path: path.name
+)
+def test_changelog_starts_with_the_printed_version(folder: Path) -> None:
+    """Keep the lab history when the README is rewritten, and name the version that the page prints."""
+    history = (folder / "README.md").read_text(encoding="utf-8").split("## 📝 Changelog\n")
+    assert len(history) == 2, f"{folder.name} needs one changelog."
+    assert history[1].lstrip().startswith(f"- **{build.read(folder / 'meta.yaml')['version']}**")

@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#FFF2D4" d="M8 29C15 9 37 2 52 13C66 24 56 41 45 39C35 37 31 39 30 47C27 65 -2 57 8 29Z"/>
-  <path d="M26 36Q30 29 39 29" stroke="#A56035" stroke-width="5" fill="none"/>
-  <path d="M17 28Q23 18 34 16" stroke="#FFFFFF" stroke-width="5" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Bean</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.8 48.1C-0.3 36.7 7.6 23.9 21.9 16.3C36.2 8.7 51.2 9.3 57.3 20.8C62.3 30.3 58.2 38.6 51 41.2C44.8 43.3 41.3 39 35.6 42.1C29.8 45.1 31.4 50.4 26.2 54.4C20 58.9 10.8 57.7 5.8 48.1Z" fill="#FFF2D4"/>
+    <path d="M57.3 20.8C62.3 30.3 58.2 38.6 51 41.2C44.8 43.3 41.3 39 35.6 42.1C29.8 45.1 31.4 50.4 26.2 54.4C20 58.9 10.8 57.7 5.8 48.1C12.7 54.3 19.4 53.1 23.7 49.6C27.9 46.1 27.3 40.4 33 37.3C38.7 34.3 43.2 38 48.5 36.4C54.7 34.4 58.9 28.5 57.3 20.8Z" fill="#EBCF9C"/>
+    <path d="M5.8 48.1C-0.3 36.7 7.6 23.9 21.9 16.3C36.2 8.7 51.2 9.3 57.3 20.8C62.3 30.3 58.2 38.6 51 41.2C44.8 43.3 41.3 39 35.6 42.1C29.8 45.1 31.4 50.4 26.2 54.4C20 58.9 10.8 57.7 5.8 48.1Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M27.2 37.9C26 35.6 27.4 33.6 30.2 32.1C33.1 30.5 35.5 30.5 36.8 32.9C37.8 34.8 35.6 35.3 32.8 36.8C29.9 38.4 28.3 39.8 27.2 37.9Z" fill="#C98A5C" stroke="#8F4A26" stroke-width="1.2"/>
+    <path d="M10.3 38.4Q10.9 30.1 18.7 24.1" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+  </g>
 </svg>

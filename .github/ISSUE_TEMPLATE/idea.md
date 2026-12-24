@@ -4,9 +4,9 @@ about: Propose a new comparison or improvement / Navrhněte nové srovnání neb
 title: "[Idea] "
 ---
 
-Adults only. This post is public. Leave out names, photos, schools, locations and contact details. Reply in Czech or English.
+Adults only. This post is public. Photos and short silent videos of the build are welcome. Hands may show. Leave out faces, names, children’s voices, schools, locations and contact details. Reply in Czech or English.
 
-Píše dospělý. Příspěvek je veřejný. Vynechte jména, fotky, školy, místa a kontakty. Stačí odpovědět česky nebo anglicky.
+Píše dospělý. Příspěvek je veřejný. Fotky a krátká videa výrobku bez zvuku uvítáme, ruce být vidět smí. Vynechte obličeje, jména, hlas dětí, školy, místa a kontakty. Stačí odpovědět česky nebo anglicky.
 
 - What question could a child answer? / Na jakou otázku by dítě mohlo najít odpověď?
 - Which materials and adult help would it take? / Jaké pomůcky a pomoc dospělého by pokus vyžadoval?

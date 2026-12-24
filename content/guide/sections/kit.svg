@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <g>
-    <path d="M20 24V12Q20 8 24 8H40Q44 8 44 12V24" fill="none" stroke-width="6"/>
-    <rect x="6" y="19" width="52" height="36" rx="6" fill="#EF7953"/>
-    <path d="M6 32Q32 41 58 32V24Q58 19 52 19H12Q6 19 6 24Z" fill="#FFB569"/>
-    <rect x="26" y="30" width="12" height="13" rx="2" fill="#FFF1D8"/>
-    <path d="M14 25H25" stroke="white"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M19 20V12.5Q19 7 24.5 7H39.5Q45 7 45 12.5V20H39.5V14Q39.5 12.5 38 12.5H26Q24.5 12.5 24.5 14V20Z" fill="#4A6273" stroke="#153449"/>
+  <rect x="5" y="19" width="54" height="38" rx="6" fill="#F57D66" stroke="#9C2F22"/>
+  <path d="M55 33H58.1V51Q58.1 56.1 53 56.1H11Q7.5 56.1 6.4 52.5H51Q55 52.5 55 48.5Z" fill="#D95B46"/>
+  <path d="M5 25Q5 19 11 19H53Q59 19 59 25V33Q32 42 5 33Z" fill="#FFB569" stroke="#9C2F22"/>
+  <path d="M11 24H22" fill="none" stroke="#FFF4C9" stroke-width="2.4"/>
+  <rect x="26" y="31" width="12" height="13" rx="2.5" fill="#FAC151" stroke="#8A5A12"/>
+  <path d="M32 36V39.5" fill="none" stroke="#8A5A12" stroke-width="2.4"/>
 </svg>

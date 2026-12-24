@@ -1,7 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M26 43L24 55H40L38 43" fill="#99C4C4"/>
-  <rect x="3" y="7" width="58" height="39" rx="6" fill="#DCF2FF"/>
-  <path d="M15 34Q22 9 37 22L47 33M48 22V34H36" fill="none" stroke="#1C62A4" stroke-width="4"/>
-  <circle cx="15" cy="33" r="6" fill="#FAC151"/>
-  <path d="M17 56H47" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M26.5 45H37.5L39.5 56H24.5Z" fill="#C5D3DB" stroke="#4A6273"/>
+  <path d="M27.3 47.5H36.9L37.4 50H26.9Z" fill="#9FB3BF"/>
+  <rect x="16" y="54" width="32" height="5" rx="2.5" fill="#C5D3DB" stroke="#4A6273"/>
+  <rect x="3" y="6" width="58" height="42" rx="5" fill="#4A6273" stroke="#153449"/>
+  <rect x="7.5" y="10.5" width="49" height="33" rx="2" fill="#DCF2FF" stroke="#153449" stroke-width="1.2"/>
+  <path d="M16.5 30Q19.5 15 31 15Q41.5 15 45.3 25.5L50.3 23.7L47.5 38L35.5 29L40.5 27.2Q37.5 20 31 20Q24 20 21.5 30Z" fill="#5FB4EE" stroke="#1F4E86"/>
+  <circle cx="18.5" cy="33" r="6" fill="#FAC151" stroke="#8A5A12"/>
+  <path d="M23.5 32A5.1 5.1 0 0 1 16.5 37.7A7.5 7.5 0 0 0 23.5 32Z" fill="#DE9F2F"/>
 </svg>

@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <g stroke="#153449" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 5V8M11 10L15 14M5 27H9M9 43L13 40M53 10L49 14M59 27H55M55 43L51 40" stroke="#ff9a19"/>
-    <path d="M24 46C24 40 15 39 15 29A17 17 0 0 1 49 29C49 39 40 40 40 46Z" fill="#ffe452"/>
-    <path d="M22 25Q23 20 29 19" fill="none" stroke="#fffde1"/>
-    <path d="M24 46H40V53L36 58H28L24 53Z" fill="#8cc7ed"/>
-    <path d="M25 52H39" stroke-width="3"/>
-    <g fill="#153449" stroke="none">
-      <circle cx="25" cy="30" r="2.4"/>
-      <circle cx="39" cy="30" r="2.4"/>
-    </g>
-    <path d="M28 34Q32 39 36 34" stroke-width="3" fill="none"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 3.5V6.5M12 10L14.8 12.8M4.5 28H8.5M9 45L12.4 43M52 10L49.2 12.8M59.5 28H55.5M55 45L51.6 43" fill="none" stroke="#F59A1E" stroke-width="3"/>
+    <path d="M24.5 47.5V52.5Q24.5 55 26.5 56.3L29 58.8Q30 60 32 60Q34 60 35 58.8L37.5 56.3Q39.5 55 39.5 52.5V47.5Z" fill="#C5D3DB"/>
+    <path d="M35 47.5H39.5V52.5Q39.5 55 37.5 56.3L35 58.8Q34 60 32 60Q35 56 35 47.5Z" fill="#9FB3BF"/>
+    <path d="M24.5 47.5V52.5Q24.5 55 26.5 56.3L29 58.8Q30 60 32 60Q34 60 35 58.8L37.5 56.3Q39.5 55 39.5 52.5V47.5Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+    <path d="M25 51.8H39M27 56H37" fill="none" stroke="#4A6273" stroke-width="1.2"/>
+    <path d="M24.5 47.5C24.5 40.5 14.5 38.5 14.5 28A17.5 17.5 0 0 1 49.5 28C49.5 38.5 39.5 40.5 39.5 47.5Z" fill="#FFDA4F"/>
+    <path d="M49.5 28C49.5 38.5 39.5 40.5 39.5 47.5H34.5C34.5 38.5 45.5 38 49.5 28Z" fill="#F0B832"/>
+    <path d="M24.5 47.5C24.5 40.5 14.5 38.5 14.5 28A17.5 17.5 0 0 1 49.5 28C49.5 38.5 39.5 40.5 39.5 47.5Z" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+    <path d="M19.5 24.5Q21 17.5 27.5 15.4" fill="none" stroke="#FFF4C9" stroke-width="2.4"/>
+    <ellipse cx="25.5" cy="29" rx="2" ry="2.4" fill="#153449"/>
+    <ellipse cx="38.5" cy="29" rx="2" ry="2.4" fill="#153449"/>
+    <path d="M27.5 34.5Q32 39 36.5 34.5" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
   </g>
 </svg>

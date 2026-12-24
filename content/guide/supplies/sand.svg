@@ -1,4 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#f3c66e" d="M4 51Q14 45 21 29Q31 10 43 30Q49 44 60 51Z"/>
-  <path d="M19 44h1m8-11h1m8 7h1m7 6h1m-15-1h1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Sand</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 53.5Q3 51 7 49.5C14 46 18 37 23.5 28Q31.5 15.5 40 27C45.5 36 50 46 57 49.5Q61 51 60 53.5Q59.5 55 57 55H7Q4.5 55 4 53.5Z" fill="#F6CB74"/>
+    <path d="M36.5 22.8Q38.3 24.3 40 27C45.5 36 50 46 57 49.5Q61 51 60 53.5Q59.5 55 57 55H33C46 53 43 36 36.5 22.8Z" fill="#E3A94A"/>
+    <path d="M4 53.5Q3 51 7 49.5C14 46 18 37 23.5 28Q31.5 15.5 40 27C45.5 36 50 46 57 49.5Q61 51 60 53.5Q59.5 55 57 55H7Q4.5 55 4 53.5Z" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+    <circle cx="29" cy="29" r="1.1" fill="#8A5A12"/>
+    <circle cx="35.5" cy="34" r="1.1" fill="#8A5A12"/>
+    <circle cx="24" cy="38" r="1.1" fill="#8A5A12"/>
+    <circle cx="31" cy="42" r="1.1" fill="#8A5A12"/>
+    <circle cx="18.5" cy="47.5" r="1.1" fill="#8A5A12"/>
+    <circle cx="39.5" cy="44" r="1.1" fill="#8A5A12"/>
+    <circle cx="27" cy="50" r="1.1" fill="#8A5A12"/>
+    <circle cx="28" cy="35" r="1.1" fill="#FFF4C9"/>
+    <circle cx="21.5" cy="43.5" r="1.1" fill="#FFF4C9"/>
+    <circle cx="33" cy="48" r="1.1" fill="#FFF4C9"/>
+  </g>
 </svg>

@@ -24,6 +24,8 @@ REPO = "https://github.com/Borda/Little-Makers-Lab"
 AUDIENCES = ("parents", "teachers", "clubs", "homeschooling")
 TIME_FILTERS = {"short-experiments": 20, "one-lesson": 45}
 COLLECTIONS = ("family-play", "everyday-materials", "outdoors", "recycled-materials")
+#: Selections offered as one-tap choices on the homepage.
+HOME_SHORTCUTS = ("short-experiments", "everyday-materials", "outdoors")
 SHORTCUTS = (*AUDIENCES, *TIME_FILTERS, *COLLECTIONS)
 
 
@@ -89,19 +91,15 @@ def on_env(env, *, config, files):
                     encoding="utf-8",
                 )
                 continue
-            selection = []
-            if slug == "community":
-                selection = [lab for lab in labs.values() if "children" not in lab["meta"]["verification"]]
-            topic.update(url=f"{prefix}{slug}/", labs=selection)
+            topic["url"] = f"{prefix}{slug}/"
         for slug, title in [
             ("home", ui["headline"]),
             ("labs", ui["finder"]),
             *((key, t["title"]) for key, t in topics.items() if key not in SHORTCUTS),
         ]:
-            choices = topics.get(slug, {}).get("labs") or [labs["rubber-band-car"]]
             write_card(
                 site / f"images/share-{lang}-page-{slug}.jpg",
-                site / choices[0]["image"],
+                site / labs["rubber-band-car"]["image"],
                 title,
                 ui["ages"],
                 edition["labels"]["book_name"],
@@ -128,15 +126,21 @@ def on_env(env, *, config, files):
     return env
 
 
-def feedback_links(lab: dict, ui: dict, canonical: str) -> list[tuple[str, str]]:
-    """Prepare public issue drafts without submitting feedback or identifying a visitor."""
+def feedback_links(ui: dict, canonical: str, lab: dict | None = None) -> list[dict[str, str]]:
+    """Prepare public drafts without submitting feedback or identifying a visitor.
+
+    Results go to the discussion for sharing. Problems and ideas open an issue with the page and version filled in.
+    """
     links = []
-    for label in ui["responses"]:
-        fields = {
-            "title": f"{lab['title']} — {label}",
-            "body": f"{canonical} ({lab['version']})\n\n{ui['privacy']}\n\n{ui['prompt']}",
-        }
-        links.append((label, REPO + "/issues/new?" + urlencode(fields)))
+    for reply in ui["responses"]:
+        title = f"{lab['title']} — {reply['label']}" if lab else reply["label"]
+        if reply["kind"] == "show":
+            url = REPO + "/discussions/new?" + urlencode({"category": "show-and-tell", "title": title})
+        else:
+            page = f"{canonical} ({lab['version']})" if lab else canonical
+            body = f"{page}\n\n{reply['prompt']}\n\n{ui['privacy']}"
+            url = REPO + "/issues/new?" + urlencode({"title": title, "body": body})
+        links.append({**reply, "url": url})
     return links
 
 
@@ -177,7 +181,6 @@ def on_page_context(context, *, page, config, nav):
         }
         if str(meta["minutes"]).isdigit():
             resource["totalTime"] = f"PT{meta['minutes']}M"
-        context["feedback"] = feedback_links(lab, ui, canonical)
     elif route.startswith("chapters/"):
         card = edition["by_slug"][key]
         title, description, share, labs = card["title"], card["question"], card["share"], card["labs"]
@@ -185,7 +188,7 @@ def on_page_context(context, *, page, config, nav):
         title, description, labs = ui["finder"], ui["find_hint"], list(edition["labs"].values())
     elif route:
         topic = edition["topics"][key]
-        title, description, labs = topic["title"], topic["intro"], topic["labs"]
+        title, description = topic["title"], topic["intro"]
     else:
         resource = {
             "@type": "Book",
@@ -216,8 +219,16 @@ def on_page_context(context, *, page, config, nav):
                 ],
             }
         )
+    neighbours = [None, None]
+    if card:
+        around = [None, *edition["cards"], None]
+        place = around.index(card)
+        neighbours = [around[place - 1], around[place + 1]]
     context.update(
         router=router,
+        feedback=feedback_links(ui, canonical, lab),
+        neighbours=neighbours,
+        shortcuts=HOME_SHORTCUTS,
         lang=lang,
         prefix=prefix,
         route=route,
@@ -233,10 +244,6 @@ def on_page_context(context, *, page, config, nav):
         graph={"@context": "https://schema.org", "@graph": graph},
         crumbs=crumbs,
         repo=REPO,
-        discussion_search="https://github.com/search?"
-        + urlencode(
-            {"type": "discussions", "q": f'repo:{REPO.removeprefix("https://github.com/")} "{route.rstrip("/")}"'}
-        ),
         audiences=AUDIENCES,
         collections=COLLECTIONS,
         time_filters=TIME_FILTERS,

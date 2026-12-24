@@ -4,9 +4,9 @@ about: Website, PDF or build problem / Chyba webu, PDF nebo sestavení
 title: "[Bug] "
 ---
 
-Adults only. Reply in Czech or English. Omit personal details, photos, credentials and private logs. For vulnerabilities, follow the [security policy](https://github.com/Borda/Little-Makers-Lab/security/policy).
+Adults only. Reply in Czech or English. Omit personal details, faces, credentials and private logs. A screenshot of the problem helps. For vulnerabilities, follow the [security policy](https://github.com/Borda/Little-Makers-Lab/security/policy).
 
-Píše dospělý, česky nebo anglicky. Vynechte osobní údaje, fotky, přihlašovací údaje a soukromé záznamy. U zranitelností postupujte podle [bezpečnostních pokynů](https://github.com/Borda/Little-Makers-Lab/security/policy).
+Píše dospělý, česky nebo anglicky. Snímek chyby pomůže. Vynechte osobní údaje, obličeje, přihlašovací údaje a soukromé záznamy. U zranitelností postupujte podle [bezpečnostních pokynů](https://github.com/Borda/Little-Makers-Lab/security/policy).
 
 - Which page, file or command? / Která stránka, soubor nebo příkaz?
 - What steps led to the problem? / Jak jste k chybě došli?

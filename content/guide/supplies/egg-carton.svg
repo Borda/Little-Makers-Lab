@@ -1,9 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="4" y="12" width="56" height="40" rx="7" fill="#e3d3ae"/>
-  <circle cx="17" cy="24" r="6.500" fill="#bda877"/>
-  <circle cx="32" cy="24" r="6.500" fill="#bda877"/>
-  <circle cx="47" cy="24" r="6.500" fill="#bda877"/>
-  <circle cx="17" cy="40" r="6.500" fill="#bda877"/>
-  <circle cx="32" cy="40" r="6.500" fill="#bda877"/>
-  <circle cx="47" cy="40" r="6.500" fill="#bda877"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Egg carton</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 31L11 11Q11.4 7 15.5 7H48.5Q52.6 7 53 11L55 31Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M15 29L16.5 14Q16.7 12 19 12H45Q47.3 12 47.5 14L49 29Z" fill="#D3A066"/>
+    <path d="M6 44H58L56 55Q55.4 58 52 58H46Q42.5 58 41 54.5Q39.5 58 36 58H28Q24.5 58 23 54.5Q21.5 58 18 58H12Q8.6 58 8 55Z" fill="#E9BE85"/>
+    <path d="M41 44H58L56 55Q55.4 58 52 58H46Q42.5 58 41 54.5Z" fill="#D3A066"/>
+    <path d="M6 44H58L56 55Q55.4 58 52 58H46Q42.5 58 41 54.5Q39.5 58 36 58H28Q24.5 58 23 54.5Q21.5 58 18 58H12Q8.6 58 8 55Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M9 29H55L60 42.5Q60.5 46 57 46H7Q3.5 46 4 42.5Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="1.7"/>
+    <ellipse cx="18" cy="33" rx="5.5" ry="2.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+    <ellipse cx="32" cy="33" rx="5.5" ry="2.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+    <ellipse cx="46" cy="33" rx="5.5" ry="2.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+    <ellipse cx="15" cy="40.5" rx="7" ry="3.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+    <ellipse cx="32" cy="40.5" rx="7" ry="3.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+    <ellipse cx="49" cy="40.5" rx="7" ry="3.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+  </g>
 </svg>

@@ -10,6 +10,8 @@ Used by: tools/build.py for both the illustrated and vector editions.
 
 import html
 import re
+from functools import cache
+from itertools import product
 from pathlib import Path
 
 import pymupdf as pdf
@@ -20,7 +22,24 @@ INK = "#" + COLORS["ink"]
 TEAL = "#" + COLORS["teal"]
 LINE_HEIGHT = 1.16
 PLAYS_PER_PAGE = 5
+OPENING_PAGES = 3
+#: Column widths tried for the everyday cases, in points.
+CASE_WIDTHS = range(138, 200, 12)
+#: Title and gaps around the panels of one reading, and the smallest useful answer box, in points.
+READING_GAPS, ANSWER_MINIMUM = 53, 100
+#: Widths of the 1000 × 360 pictures beside or above the explanation, in points.
+PICTURES = {"compact": 241, "roomy": 292, "large": 506}
+#: Top of the first reading on a page, lower below the invitation of the chapter.
+READING_TOP = {False: 66.0, True: 99.0}
+#: Lowest edge of the panels above the footer.
+PAGE_END = 798
 A4 = (595.276, 841.89)
+
+
+def _joined(copy: str) -> str:
+    """Keep a one-letter word with the next one, as Czech typesetting requires, and a number with its unit."""
+    joined = re.sub(r"(?<!\w)([^\W\d_]) (?=\w)", "\\1\u00a0", copy)
+    return re.sub(r"(?<=\d) (?=(?:[cmk]?m|ml|l|g|kg|s|h|°C|V|hPa|min|minut\w*|sekund\w*|seconds?)\b)", "\u00a0", joined)
 
 
 def text(page, bounds, copy, size, colour=INK, *, bold=True, centre=False):
@@ -29,17 +48,26 @@ def text(page, bounds, copy, size, colour=INK, *, bold=True, centre=False):
         f"body{{font-family:sans-serif;font-size:{size}pt;line-height:{LINE_HEIGHT};margin:0;"
         f"color:{colour};font-weight:{'bold' if bold else 'normal'};text-align:{'center' if centre else 'left'}}}"
     )
-    spare, _ = page.insert_htmlbox(bounds, html.escape(copy), css=css, scale_low=1)
+    spare, _ = page.insert_htmlbox(bounds, html.escape(_joined(copy)), css=css, scale_low=1)
     if spare < 0:
         raise ValueError(f"Text does not fit at {size} pt on page {page.number + 1}: {copy}")
     return spare
 
 
-def svg(page, bounds, source: Path | bytes):
-    """Keep the original vector artwork when placing a drawing or an icon."""
+def svg(page, bounds, source: Path | bytes, *, trim: bool = False):
+    """Keep the original vector artwork when placing a drawing or an icon.
+
+    Trim the empty margin of a drawing where a small picture needs its full width.
+    """
     data = source if isinstance(source, bytes) else source.read_bytes()
     with pdf.open("svg", styled_svg(data)) as drawing, pdf.open("pdf", drawing.convert_to_pdf()) as vector:
-        page.show_pdf_page(pdf.Rect(bounds), vector, 0)
+        clip = pdf.Rect(vector[0].rect)
+        if trim:
+            ink = pdf.EMPTY_RECT()
+            for _, box in vector[0].get_bboxlog():
+                ink |= pdf.Rect(box) & clip
+            clip = ink + (-2, -2, 2, 2) & clip if not ink.is_empty else clip
+        page.show_pdf_page(pdf.Rect(bounds), vector, 0, clip=clip)
 
 
 def jump(page, bounds, number):
@@ -160,6 +188,63 @@ def cover(page, project, labels, ages, chapter=None):
     footer(page, project)
 
 
+def _opening_page(doc, index: int, copy: dict, project: dict):
+    """Give a page for the adult reader its heading and one leading thought."""
+    page = doc[index]
+    text(page, (44, 34, 551, 72), copy["title"], SIZES["contents_title"])
+    page.draw_line((44, 74), (550, 74), color=rgb("gold"), width=3)
+    text(page, (44, 84, 551, 142), copy["lead"], SIZES["heading"], TEAL)
+    footer(page, project)
+    return page
+
+
+def _icon_row(page, bounds, icon: str, title: str, copy: str, fill: str) -> None:
+    """Set a shared symbol beside a short heading and its explanation."""
+    left, top, right, bottom = bounds
+    page.draw_rect(bounds, fill=rgb(fill), color=None, radius=0.12)
+    middle = (top + bottom) / 2
+    svg(page, (left + 10, middle - 24, left + 58, middle + 24), ART / f"{icon}.svg")
+    text(page, (left + 70, top + 10, right - 10, top + 32), title, SIZES["heading"])
+    text(page, (left + 70, top + 33, right - 10, bottom - 4), copy, SIZES["explanation"], bold=False)
+
+
+def _pairs(page, top: float, pairs: list, height: float, fill: str) -> None:
+    """Set short named statements in two columns."""
+    for index, (title, copy) in enumerate(pairs):
+        x, y = 44 + index % 2 * 258, top + index // 2 * (height + 8)
+        page.draw_rect((x, y, x + 249, y + height), fill=rgb(fill), color=None, radius=0.1)
+        text(page, (x + 12, y + 9, x + 239, y + 30), title, SIZES["label"], TEAL)
+        text(page, (x + 12, y + 30, x + 239, y + height - 4), copy, SIZES["explanation"], bold=False)
+
+
+def opening(doc, first: int, copy: dict, project: dict) -> None:
+    """Tell the family why the book exists, what it stands on and how to begin, before the first chapter."""
+    why, principles, start = copy["why"], copy["principles"], copy["start"]
+    page = _opening_page(doc, first, why, project)
+    for index, part in enumerate(why["parts"]):
+        top = 146 + index * 102
+        _icon_row(
+            page, (44, top, 551, top + 95), part["icon"], part["title"], part["text"], ("sun", "mint", "sky")[index]
+        )
+    text(page, (44, 458, 551, 486), why["gains_title"], SIZES["story"])
+    _pairs(page, 494, why["gains"], 90, "everyday")
+    page = _opening_page(doc, first + 1, principles, project)
+    for index, item in enumerate(principles["items"]):
+        top = 128 + index * 110
+        _icon_row(
+            page, (44, top, 551, top + 100), item["icon"], item["title"], item["text"], ("mint", "sun")[index % 2]
+        )
+    page = _opening_page(doc, first + 2, start, project)
+    text(page, (44, 138, 551, 165), start["steps_title"], SIZES["story"])
+    for index, (icon, title, note) in enumerate(start["steps"]):
+        top = 172 + index * 60
+        svg(page, (48, top, 92, top + 44), ART / f"{icon}.svg")
+        text(page, (104, top + 3, 551, top + 24), title, SIZES["heading"])
+        text(page, (104, top + 24, 551, top + 48), note, SIZES["explanation"], bold=False)
+    text(page, (44, 482, 551, 508), start["adult_title"], SIZES["story"])
+    _pairs(page, 520, start["adult"], 122, "tip")
+
+
 def collage(page, pictures, *, book=False):
     """Layer two rows of snapshots while keeping the clickable regions separate."""
     count = len(pictures)
@@ -205,12 +290,22 @@ def _map_face(page, bounds, height: float, wide: bool, name: str, drawing: Path)
         svg(page, (x + 7, y + 6, x + 143, y + height - 38), map_art(drawing))
         text(page, (x + 5, y + height - 35, x + 145, y + height - 2), name, SIZES["caption"], centre=True)
     else:
-        width = min(61, height)
-        svg(page, (x + 4, y + 4, x + width, y + height - 4), map_art(drawing))
-        size = SIZES["cover_caption" if height >= 55 else "navigation"]
-        lines = 3 * LINE_HEIGHT * size
-        line = y + (height - lines) / 2
-        text(page, (x + width + 4, line, x + 155, line + lines + 2), name, size)
+        # The picture leads the card. The name takes a narrow column beside it.
+        svg(page, (x + 4, y + 3, x + 90, y + height - 3), map_art(drawing), trim=True)
+        size = _name_size(name, 61, height - 4, SIZES["cover_caption" if height >= 55 else "navigation"])
+        used = _height(name, 62, size, bold=True)
+        text(page, (x + 94, y + (height - used) / 2, x + 156, y + height + 2), name, size, centre=True)
+
+
+def _name_size(name: str, width: float, height: float, size: float) -> float:
+    """Keep the shared type size and reduce it only for a name that does not fit its column."""
+    font = pdf.Font("hebo")
+    while size > 6.5:
+        longest = max(font.text_length(word, fontsize=size) for word in _joined(name).split(" "))
+        if longest <= width and _height(name, width + 1, size, bold=True) <= height:
+            break
+        size -= 0.5
+    return size
 
 
 def chapter_map(page, title, tiles, labels, project, play_start):
@@ -289,32 +384,147 @@ def chapter_map(page, title, tiles, labels, project, play_start):
     page.parent.reload_page(page)
 
 
-def _reading_pages(topics: list[str], lessons: dict) -> list[list[str]]:
-    """Group the readings into pages and give each transfer question a page of its own."""
-    # A transfer question needs room for a sketch. Keep the other readings in pairs.
+def _question(lesson: dict) -> str | None:
+    """Return the prompt of a reading, if it has one worth a space for an answer."""
+    return lesson.get("check") or lesson.get("sketch")
+
+
+def _reading_pages(lessons: dict, rows: dict, last_end: float) -> list[list[str]]:
+    """Pair neighbouring readings while their texts fit.
+
+    Give a transfer question its own page.
+    """
     batches: list[list[str]] = []
-    for topic in topics:
-        if lessons[topic].get("check") or not batches or len(batches[-1]) == 2 or lessons[batches[-1][0]].get("check"):
+    final = list(lessons)[-1]
+    for topic, lesson in lessons.items():
+        end = last_end if topic == final else PAGE_END
+        previous = batches[-1] if batches else []
+        alone = len(previous) != 1 or "check" in lesson or "check" in lessons[previous[0]]
+        if not alone:
+            pair = [previous[0], topic]
+            alone = _spare_height([rows[key] for key in pair], len(batches) == 1, end) < 0
+        if alone:
             batches.append([topic])
         else:
-            batches[-1].append(topic)
+            previous.append(topic)
     return batches
 
 
-def _everyday_cases(page, row: float, bottom: float, cases: dict, chapter: dict, large: bool) -> list[tuple]:
+def _printed_questions(lessons: dict, topics: list[str], spare: float) -> list[str]:
+    """Keep the questions that get a box large enough for an answer and drop the others."""
+    asked = [topic for topic in topics if _question(lessons[topic])]
+    while asked and spare < len(asked) * ANSWER_MINIMUM:
+        asked.pop(0)
+    return asked
+
+
+def _spare_height(rows: list[tuple], first: bool, end: float) -> float:
+    """Return the height that the text of a page leaves for its answer boxes."""
+    used = sum(sum(heights[:2]) + READING_GAPS for heights in rows) + 14 * (len(rows) - 1)
+    return end - READING_TOP[first] - used
+
+
+@cache
+def _height(copy: str, width: float, size: float, *, bold: bool = False) -> float:
+    """Measure wrapped text on a scratch page, so that a panel can end just below it."""
+    with pdf.open() as scratch:
+        page = scratch.new_page(width=A4[0], height=A4[1])
+        return A4[1] - text(page, (0, 0, width, A4[1]), copy, size, bold=bold)
+
+
+def _case_heading(key: str, name: str, chapter: dict) -> str:
+    """Mark a case that opens a lab of this chapter."""
+    return f"→ {name}" if key in chapter["labs"] else name
+
+
+def _case_widths(lesson: dict, chapter: dict, label: float) -> tuple[float, tuple[int, ...]]:
+    """Give a longer case a wider column, so that the shared panel height leaves little empty space."""
+    heights = [
+        {
+            width: _height(_case_heading(key, name, chapter), width - 20, label, bold=True)
+            + _height(copy, width - 20, SIZES["prompt"])
+            + 24
+            for width in CASE_WIDTHS
+        }
+        for key, (name, copy) in lesson["cases"].items()
+    ]
+    choices = [widths for widths in product(CASE_WIDTHS, repeat=len(heights)) if sum(widths) == 486]
+    # Among equally low rows prefer the most even columns.
+    return min(
+        (max(column[width] for column, width in zip(heights, widths, strict=True)), max(widths) - min(widths), widths)
+        for widths in choices
+    )[::2]
+
+
+def _reading_rows(lesson: dict, chapter: dict, picture: int) -> tuple[float, float, tuple[int, ...]]:
+    """Return the heights of the explanation and of the cases with the widths of the case columns."""
+    large = picture == PICTURES["large"]
+    cases, widths = _case_widths(lesson, chapter, SIZES["label" if large else "prompt"])
+    height = picture * 0.36
+    if large:
+        return height + 14 + _height(lesson["principle"], 506, SIZES["explanation"]) + 44, cases, widths
+    return max(height, _height(lesson["principle"], 493 - picture, SIZES["prompt"])), cases, widths
+
+
+def _everyday_cases(page, row: float, rows: tuple, cases: dict, chapter: dict, large: bool) -> list[tuple]:
     """Draw the everyday cases of a reading and return the ones that open a lab in this chapter."""
     links = []
-    for i, (key, (name, body)) in enumerate(cases.items()):
-        x = 44 + 172 * i
-        bounds = (x, row, x + 162, bottom)
-        page.draw_rect(bounds, color=None, fill=rgb("everyday"), radius=0.1)
+    x, bottom = 44.0, row + rows[1]
+    for (key, (name, body)), width in zip(cases.items(), rows[2], strict=True):
+        bounds = (x, row, x + width, bottom)
+        page.draw_rect(bounds, color=None, fill=rgb("everyday"), radius=9 / min(width, rows[1]))
         linked = key in chapter["labs"]
-        heading = f"→ {name}" if linked else name
         size = SIZES["label" if large else "prompt"]
-        spare = text(page, (x + 10, row + 10, x + 152, row + 50), heading, size, TEAL if linked else INK)
-        text(page, (x + 10, row + 56 - spare, x + 152, bottom - 8), body, SIZES["prompt"], bold=False)
+        heading = _case_heading(key, name, chapter)
+        right = x + width - 10
+        spare = text(page, (x + 10, row + 8, right, row + 58), heading, size, TEAL if linked else INK)
+        text(page, (x + 10, row + 62 - spare, right, bottom - 5), body, SIZES["prompt"], bold=False)
         if linked:
             links.append((page.number, bounds, key))
+        x += width + 10
+    return links
+
+
+def _answer_box(page, top: float, bottom: float, question: str, large: bool) -> None:
+    """Frame an unruled space for a drawing or an answer, with the question at its top."""
+    page.draw_rect((44, top, 550, bottom), color=rgb("sketch"), width=1, radius=min(0.5, 9 / (bottom - top)))
+    size = SIZES["label" if large else "caption"]
+    svg(page, (53, top + 7, 53 + size + 3, top + 10 + size), ART / "supplies/pencil.svg")
+    text(page, (74, top + 7, 541, bottom), question, size, TEAL)
+
+
+def _reading(
+    page,
+    top: float,
+    answer: float,
+    rows: tuple,
+    lesson: dict,
+    source: Path,
+    chapter: dict,
+    labels,
+    picture: int,
+    air: float,
+) -> list:
+    """Stack a question, its cause and three cases, then an answer box where the reading asks for one."""
+    large = picture == PICTURES["large"]
+    text(page, (44, top, 550, top + 32), lesson["title"], SIZES["story"])
+    row = top + 36
+    explanation, cases, _ = rows
+    height = picture * 0.36
+    svg(page, (44, row, 44 + picture, row + height), source)
+    if large:
+        text(page, (44, row + 196, 550, row + explanation - 40), lesson["principle"], SIZES["explanation"], bold=False)
+        heading = row + explanation - 30
+        text(page, (44, heading, 550, heading + 26), labels["everyday_heading"], SIZES["heading"], TEAL)
+    else:
+        bounds = (57 + picture, row - 1, 550, row + explanation + 1)
+        text(page, bounds, lesson["principle"], SIZES["prompt"], bold=False)
+    row += explanation + 9 + air
+    links = _everyday_cases(page, row, rows, lesson["cases"], chapter, large)
+    question = _question(lesson)
+    if question and answer:
+        top = row + cases + 8
+        _answer_box(page, top, top + answer, question, large or "check" in lesson)
     return links
 
 
@@ -351,46 +561,49 @@ def introduction(doc, chapter, copy, labels, project, drawings: Path):
         raise ValueError(f"{copy['title']} needs 2–20 illustrated lessons.")
     links = []
     topics = list(lessons)
-    batches = _reading_pages(topics, lessons)
+    compact = {topic: _reading_rows(lesson, chapter, PICTURES["compact"]) for topic, lesson in lessons.items()}
+    # The last page keeps a line free for the link to a lab in another chapter.
+    last_end = 744 if "related_lab" in chapter else PAGE_END
+    batches = _reading_pages(lessons, compact, last_end)
     for index, pair in enumerate(batches):
         page = doc.new_page(width=A4[0], height=A4[1])
         title = f"{labels['chapter']} {chapter['number']:02}   /   {copy['title']}"
         text(page, (44, 29, 553, 54), title, SIZES["label"], TEAL)
         page.draw_line((44, 54), (550, 54), color=rgb("gold"), width=3)
-        single = len(pair) == 1
         opening = index == 0
         if opening:
             text(page, (44, 61, 550, 95), copy["invitation"], SIZES["prompt"], bold=False)
-        for position, topic in enumerate(pair):
+        end = last_end if topics[-1] in pair else PAGE_END
+        large = len(pair) == 1
+        picture = PICTURES["large" if large else "compact"]
+        rows = [_reading_rows(lessons[topic], chapter, picture) for topic in pair]
+        spare = _spare_height(rows, opening, end)
+        if large and spare < ANSWER_MINIMUM and _question(lessons[pair[0]]):
+            # A long text leaves room for its answer only beside a smaller picture.
+            large, picture = False, PICTURES["compact"]
+            rows = [_reading_rows(lessons[topic], chapter, picture) for topic in pair]
+            spare = _spare_height(rows, opening, end)
+        if spare < 0:
+            raise ValueError(f"Text does not fit on page {page.number + 1}: {', '.join(pair)}")
+        asked = _printed_questions(lessons, pair, spare)
+        if not asked and not large:
+            # Without a question, larger pictures use the space.
+            roomy = [_reading_rows(lessons[topic], chapter, PICTURES["roomy"]) for topic in pair]
+            if _spare_height(roomy, opening, end) >= 0:
+                picture, rows = PICTURES["roomy"], roomy
+                spare = _spare_height(rows, opening, end)
+        answer = spare / len(asked) if asked else 0
+        # Without a question, spread the parts of the page instead.
+        air = 0 if asked else min(24, spare / 5)
+        gap = 14 + (0 if asked else min(96, spare - 2 * air))
+        top = READING_TOP[opening]
+        for topic, heights in zip(pair, rows, strict=True):
             source = drawings / f"{topic}.svg"
             if source.resolve().parent != drawings.resolve() or not source.is_file():
                 raise ValueError(f"Missing chapter illustration for {topic} in {drawings}.")
-            lesson = lessons[topic]
-            top = (99 if opening else 70) + 354 * position
-            if position:
-                page.draw_line((44, top - 10), (550, top - 10), color=rgb("frame"), width=1)
-            text(page, (44, top, 550, top + 32), lesson["title"], SIZES["story"])
-            check = lesson.get("check")
-            if check:
-                svg(page, (44, top + 36, 285, top + 165), source)
-                text(page, (298, top + 36, 550, top + 166), lesson["principle"], SIZES["prompt"], bold=False)
-                row = top + 176
-            elif single:
-                svg(page, (44, top + 39, 550, 306), source)
-                text(page, (44, 331, 550, 427), lesson["principle"], SIZES["explanation"], bold=False)
-                text(page, (44, 434, 550, 465), labels["everyday_heading"], SIZES["heading"], TEAL)
-                row = 474
-            else:
-                # The illustration and the explanation share a row, preserving the full set of examples.
-                svg(page, (44, top + 35, 285, top + 157), source)
-                text(page, (298, top + 36, 550, top + 158), lesson["principle"], SIZES["prompt"], bold=False)
-                row = top + 165
-            bottom = row + (246 if single and not check else 170)
-            links.extend(_everyday_cases(page, row, bottom, lesson["cases"], chapter, single and not check))
-            if check:
-                spare = text(page, (44, bottom + 19, 550, bottom + 114), check, SIZES["heading"], TEAL)
-                end = 744 if topic == topics[-1] and "related_lab" in chapter else 785
-                page.draw_rect((44, bottom + 128 - spare, 550, end), color=rgb("sketch"), width=1, radius=0.07)
+            box = answer if topic in asked else 0
+            links.extend(_reading(page, top, box, heights, lessons[topic], source, chapter, labels, picture, air))
+            top += READING_GAPS + sum(heights[:2]) + box + air + gap
         footer(page, project)
     return links
 

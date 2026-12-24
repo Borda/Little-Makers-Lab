@@ -1,4 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#EA896D" d="M25 7h26v34c0 6-3 10-13 13L20 59C6 62 1 43 14 38l11-4Z"/>
-  <path fill="#FFDC89" d="M22 5h31v10H22Zm29 28q-16-2-15 21c13-2 17-11 15-21ZM13 39q11 6 8 20C9 63 1 47 13 39Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Sock</title>
+  <path d="M27 14H50V36Q52 48 43 51.5L25 58.5Q11 62 8 51.5Q6.5 43 15 39.5L23 36Q27 34 27 29Z" fill="#F57D66"/>
+  <path d="M44.5 15H50V36L44 38Z" fill="#D95B46"/>
+  <path d="M22.5 52.5L37 47L38 53.4L25 58.5Z" fill="#D95B46"/>
+  <path d="M50.1 34Q36 34.5 38 53.4L43 51.5Q52 48 50.1 34Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M15 39.5Q26 46 25 58.5Q11 62 8 51.5Q6.5 43 15 39.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M13 45.5Q12 47 12.2 49" fill="none" stroke="#FFF4C9" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M31.5 20V28" fill="none" stroke="#FF9C8C" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M38 53.4L25 58.5M15 39.5L23 36Q27 34 27 29V14H50V34" fill="none" stroke="#9C2F22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="24" y="5" width="29" height="11" rx="3" fill="#FAC151"/>
+  <path d="M49 5H50Q53 5 53 8V13Q53 16 50 16H49Z" fill="#DE9F2F"/>
+  <path d="M30 8.5V12.5M35.5 8.5V12.5M41 8.5V12.5M46.5 8.5V12.5" fill="none" stroke="#8A5A12" stroke-width="1.2" stroke-linecap="round"/>
+  <rect x="24" y="5" width="29" height="11" rx="3" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
 </svg>

@@ -1,13 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <g stroke="#153449" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M20 35Q8 37 5 59Q27 56 29 44Z" fill="#ff8f2d"/>
-    <path d="M20 39Q14 42 11 53Q22 50 25 44Z" fill="#ffed62" stroke="none"/>
-    <path d="M30 19Q11 18 5 36L21 33M45 34Q46 53 28 59L31 43" fill="#ff6273"/>
-    <path d="M16 33Q26 6 59 5Q58 38 31 48Z" fill="#e1f7ff"/>
-    <path d="M38 10Q48 5 59 5Q59 16 54 26Z" fill="#ff6273"/>
-    <path d="M22 29L35 42" stroke="#66c9ef" stroke-width="5"/>
-    <circle cx="37" cy="27" r="7" fill="#3ec7ee"/>
-    <circle cx="35" cy="25" r="2" fill="white" stroke="none"/>
-    <path d="M15 4L17 9L22 11L17 13L15 18L13 13L8 11L13 9Z" fill="#ffb02e" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(32 32) rotate(45)">
+    <path d="M-6 14Q-8.5 24 0 36Q8.5 24 6 14Z" fill="#F68D3C" stroke="#9C2F22"/>
+    <path d="M-3.2 15Q-4.2 22 0 29Q4.2 22 3.2 15Z" fill="#FFE27A"/>
+    <path d="M-10.5 -5Q-21 1 -19.5 18Q-14 11.5 -7 10.5Z" fill="#F0604F" stroke="#9C2F22"/>
+    <path d="M10.5 -5Q21 1 19.5 18Q14 11.5 7 10.5Z" fill="#F0604F" stroke="#9C2F22"/>
+    <path d="M13 -1.9Q19.2 4 18.7 15.2Q14.5 9 13 -1.9Z" fill="#C5362C"/>
+    <path d="M-6 10.5H6V15H-6Z" fill="#9FB3BF" stroke="#4A6273"/>
+    <path d="M0 -37Q12 -26 11 -8Q10.5 2 7 11H-7Q-10.5 2 -11 -8Q-12 -26 0 -37Z" fill="#F4F8FA" stroke="#4A6273"/>
+    <path d="M9.4 -19Q10.3 -14 10.1 -8Q9.6 2 6.4 10.1H1.5Q7.5 -3 6.5 -18Z" fill="#C3D5E0"/>
+    <path d="M0 -37Q7.2 -30.4 9.7 -21.3Q0 -17.5 -9.7 -21.3Q-7.2 -30.4 0 -37Z" fill="#F0604F" stroke="#9C2F22"/>
+    <path d="M2.2 -33.5Q6.8 -28.3 8.6 -21.9Q6.5 -21.2 4.5 -20.9Q4.8 -27 2.2 -33.5Z" fill="#C5362C"/>
+    <circle cx="0" cy="-8" r="5.6" fill="#5FB4EE" stroke="#1F4E86"/>
+    <circle cx="-2" cy="-8.4" r="1.6" fill="#FFFFFF"/>
   </g>
+  <path d="M12.5 5.0Q14.2 10.8 20.0 12.5Q14.2 14.2 12.5 20.0Q10.8 14.2 5.0 12.5Q10.8 10.8 12.5 5.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
 </svg>

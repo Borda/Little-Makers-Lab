@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="m39 39 17 17" stroke-width="12"/>
-  <path d="m41 41 15 15" stroke="#F0B04B" stroke-width="6"/>
-  <circle cx="26" cy="26" r="21" fill="#57C7BC"/><circle cx="26" cy="26" r="15" fill="#E3F0FF"/>
-  <path d="M17 25q1-7 8-8" fill="none" stroke="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Magnifier</title>
+  <g transform="rotate(-45 25 25) translate(25 25)" stroke-linejoin="round">
+    <path d="M-3 20H3V29H-3Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.7"/>
+    <path d="M-5 28Q-5 26 -3 26H3Q5 26 5 28L5.8 44Q5.8 49 0 49Q-5.8 49 -5.8 44Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
+    <path d="M-4.1 28Q-4.1 26.9 -3 26.9H-1.6L-1.8 45Q-1.6 47 0 48.1Q-4.9 48 -4.9 44Z" fill="#DE9F2F"/>
+  </g>
+  <circle cx="25" cy="25" r="21" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.7"/>
+  <path d="M44.9 27.5A20 20 0 0 1 10 38.4A24 24 0 0 0 44.9 27.5Z" fill="#2E968B"/>
+  <circle cx="25" cy="25" r="15.5" fill="#D9EEF8" stroke="#0B5A55" stroke-width="1.7"/>
+  <path d="M15.5 25Q16 17 23.5 15.3" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
 </svg>

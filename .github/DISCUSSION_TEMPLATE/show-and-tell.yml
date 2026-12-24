@@ -2,8 +2,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Adults only. This discussion is public. Leave out names, photos, schools, locations and contact details.
-        Píše dospělý. Diskuse je veřejná. Vynechte jména, fotky, školy, místa a kontakty.
+        Adults only. This discussion is public. Photos and short silent videos of the build are welcome. Hands may show. Leave out faces, names, children’s voices, schools, locations and contact details.
+        Píše dospělý. Diskuse je veřejná. Fotky a krátká videa výrobku bez zvuku uvítáme, ruce být vidět smí. Vynechte obličeje, jména, hlas dětí, školy, místa a kontakty.
   - type: input
     id: guide
     attributes:
@@ -15,7 +15,7 @@ body:
     id: observation
     attributes:
       label: What happened? / Co se stalo?
-      description: What worked and what did you change? / Co se povedlo a co jste změnili?
+      description: What worked, what did not and what did you change? Drag a photo or a short video here. / Co se povedlo, co nešlo a co jste změnili? Fotku nebo krátké video přetáhněte sem.
     validations:
       required: true
   - type: textarea

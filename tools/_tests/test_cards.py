@@ -1,11 +1,13 @@
 """Exercise the real illustrated-step path, including the final size in a vector card."""
 
+import math
 import shutil
 from itertools import pairwise
 from pathlib import Path
 
 import pymupdf
 import pytest
+import yaml
 from typeset import rgb
 
 import build
@@ -24,14 +26,32 @@ def render_card(source: Path, work: Path) -> Path:
 
 @pytest.fixture
 def card(tmp_path: Path) -> Path:
-    """Copy the pilot, leaving the author's original drawings untouched."""
-    return shutil.copytree(build.LABS / "ruler-seesaw", tmp_path / "pilot")
+    """Copy the pilot as a plain one-page card, leaving the author's original untouched."""
+    folder = shutil.copytree(build.LABS / "ruler-seesaw", tmp_path / "pilot")
+    for path in (folder / "drawings").glob("build-*.svg"):
+        path.unlink()
+    for path in (folder / "meta.yaml", *(folder / "langs").glob("*.yaml")):
+        data = build.read(path)
+        for key in ("next", "easier", "construction", "troubleshooting", "checks"):
+            data.pop(key, None)
+        path.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
+    return folder
+
+
+def copy_lab(slug: str, target: Path) -> Path:
+    """Copy a real lab without its trail, because the next lab does not exist beside the copy."""
+    folder = shutil.copytree(build.LABS / slug, target)
+    for path in (folder / "meta.yaml", *(folder / "langs").glob("*.yaml")):
+        data = build.read(path)
+        data.pop("next", None)
+        path.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
+    return folder
 
 
 @pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
 def test_english_overflow_card_has_room_for_font_variation(tmp_path: Path) -> None:
     """Keep the challenges and footer on the opening when typesetting takes five extra points."""
-    source = shutil.copytree(build.LABS / "overflow-cup", tmp_path / "overflow-cup")
+    source = copy_lab("overflow-cup", tmp_path / "overflow-cup")
     layout = source / "layout.tex"
     layout.write_text("\\enlargethispage{-5pt}\n" + layout.read_text(encoding="utf-8"), encoding="utf-8")
     labels = build.read(build.CONTENT / "langs/en.yaml")
@@ -40,8 +60,8 @@ def test_english_overflow_card_has_room_for_font_variation(tmp_path: Path) -> No
     work = tmp_path / "out"
     work.mkdir()
     with pymupdf.open(build.render_lab(source, work, "en", labels, project, False)) as doc:
-        assert len(doc) == 2
-        prompt = build.read(source / "langs/en.yaml")["challenges"][-1]
+        challenges = build.read(source / "langs/en.yaml")["challenges"]
+        prompt = list(challenges.values() if isinstance(challenges, dict) else challenges)[-1]
         last_line = doc[0].search_for(prompt)[-1]
         footer = doc[0].search_for(project["credit"])[0]
         assert any(
@@ -106,15 +126,18 @@ def test_construction_route(tmp_path: Path) -> None:
     """A child can reach the illustrated stages and street template and return to the trial."""
     source = build.LABS / "cardboard-snowplough"
     with pymupdf.open(render_card(source, tmp_path / "out")) as doc:
-        assert len(doc) == 3
-        assert doc.get_toc()[1:] == [[2, "Stavba krok za krokem", 2], [2, "Sněhová služba", 3]]
-        for sheet in (1, 2):
+        text = build.read(source / "langs/cs.yaml")
+        stages = math.ceil(len(text["construction"]) / 4)
+        assert len(doc) == stages + 2
+        assert doc.get_toc()[1][1].startswith("Stavba krok za krokem")
+        assert doc.get_toc()[-1] == [2, text["craft_title"], len(doc)]
+        for sheet in (1, len(doc) - 1):
             assert any(link.get("page") == sheet for link in doc[0].get_links())
             assert any(link.get("page") == 0 and link["from"].y0 > 35 for link in doc[sheet].get_links())
-        assert not doc[2].get_image_info()
+        assert not doc[-1].get_image_info()
         page = doc[1]
         assert not page.get_image_info()
-        for heading, _ in build.read(source / "langs/cs.yaml")["construction"]:
+        for heading, _ in text["construction"][:4]:
             assert page.search_for(heading)
         assert (
             len({d["rect"].y0 // 170 for d in page.get_drawings() if d["rect"].x1 < 300 and d["rect"].width > 45}) >= 4
@@ -148,7 +171,7 @@ def test_box_roles_have_distinct_fills() -> None:
 
 def test_missing_stage_blocks_construction(tmp_path: Path) -> None:
     """A guide cannot silently lose the axle bearing operation."""
-    source = shutil.copytree(build.LABS / "water-wheel", tmp_path / "wheel")
+    source = copy_lab("water-wheel", tmp_path / "wheel")
     (source / "drawings/build-3.svg").unlink()
     with pytest.raises(SystemExit, match=r"build-3\.svg"):
         render_card(source, tmp_path / "out")
@@ -169,29 +192,27 @@ def test_reuse_keeps_base_construction_and_extension(tmp_path: Path, add_cutout:
     for dimension in ("axle_length", "axle_diameter", "straw_inner", "inset", "wheel_diameter"):
         assert reuse[dimension] == original[dimension]
     if add_cutout:
-        source = shutil.copytree(source, tmp_path / "conversion")
+        source = copy_lab("rocking-axle", tmp_path / "conversion")
         shutil.copyfile(donor / "drawings/craft.svg", source / "drawings/craft.svg")
         with (source / "meta.yaml").open("a", encoding="utf-8") as lab:
             lab.write("\ncraft: drawings/craft.svg\n")
         with (source / "langs/cs.yaml").open("a", encoding="utf-8") as translation:
             translation.write("\ncraft_link: Šablona\ncraft_title: Kapota\ncraft_hint: Přehni papír.\n")
     with pymupdf.open(render_card(source, tmp_path / "out")) as doc:
-        assert len(doc) == (4 if add_cutout else 3)
-        assert [row[2] for row in doc.get_toc()] == list(range(1, len(doc) + 1))
-        assert doc[2].search_for(build.read(donor / "langs/cs.yaml")["title"])
-        assert doc[1].search_for("Překvapení")
-        assert doc[1].search_for("Tip")
-        routes = [{1, 2}, {0, 2}, {0}]
+        stages = math.ceil(len(build.read(source / "langs/cs.yaml")["construction"]) / 4)
+        conversion = stages + 1
+        assert len(doc) == conversion + 1 + add_cutout
+        assert doc[conversion].search_for(build.read(donor / "langs/cs.yaml")["title"])
+        assert any(page.search_for("Tip") for page in doc.pages(1, conversion))
+        routes = [{1, conversion}, *({0} for _ in range(len(doc) - 1))]
         if add_cutout:
             extension = doc[0].search_for("Vylepšení")[-1]
             cutout = doc[0].search_for("Šablona")[-1]
             assert cutout.x0 - extension.x1 >= 4
             assert sum(link["from"].intersects(cutout) for link in doc[0].get_links()) == 1
-            routes[0].add(3)
-            routes[1].add(3)
-            routes.append({0})
+            routes[0].add(conversion + 1)
         for page, targets in zip(doc, routes, strict=True):
-            assert {link["page"] for link in page.get_links() if link["kind"] == pymupdf.LINK_GOTO} == targets
+            assert targets <= {link["page"] for link in page.get_links() if link["kind"] == pymupdf.LINK_GOTO}
 
 
 @pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
@@ -201,13 +222,14 @@ def test_optional_cutout(tmp_path: Path) -> None:
     path = render_card(source, tmp_path / "work")
     with pymupdf.open(path) as guide, pymupdf.open(path.with_stem("paper-helicopter-template")) as sheet:
         assert len(sheet) == 1
-        assert len(guide) == 3
-        assert guide.get_toc()[1:] == [
-            [2, build.read(build.CONTENT / "langs/cs.yaml")["construction_title"], 2],
-            [2, build.read(source / "langs/cs.yaml")["craft_title"], 3],
-        ]
-        for page, targets in zip(guide, ({1, 2}, {0}, {0}), strict=True):
-            assert {link["page"] for link in page.get_links() if link["kind"] == pymupdf.LINK_GOTO} == targets
+        text = build.read(source / "langs/cs.yaml")
+        assert len(guide) == math.ceil(len(text["construction"]) / 4) + 2
+        toc = guide.get_toc()
+        assert toc[1][1].startswith(build.read(build.CONTENT / "langs/cs.yaml")["construction_title"])
+        assert toc[-1] == [2, text["craft_title"], len(guide)]
+        routes = [{1, len(guide) - 1}, *({0} for _ in range(len(guide) - 1))]
+        for page, targets in zip(guide, routes, strict=True):
+            assert targets <= {link["page"] for link in page.get_links() if link["kind"] == pymupdf.LINK_GOTO}
         for page in [sheet[0], guide[-1]]:
             assert "100 %" in page.get_text()
             assert any(
@@ -218,20 +240,21 @@ def test_optional_cutout(tmp_path: Path) -> None:
 
 @pytest.mark.skipif(TEX_MISSING, reason="Rendering a real card requires XeLaTeX")
 @pytest.mark.parametrize(
-    ("slug", "index", "word", "target"),
+    ("slug", "index", "word"),
     [
-        pytest.param("black-white-spinner", 0, "šablona", 2, id="disc-supply"),
-        pytest.param("black-white-spinner", 0, "šablony", 2, id="disc-cutting"),
-        pytest.param("paper-flexagon", 0, "šablona", 2, id="strip-supply"),
-        pytest.param("paper-flexagon", 1, "šablony", 2, id="strip-construction"),
+        pytest.param("black-white-spinner", 0, "Šablona kotouče", id="disc-supply"),
+        pytest.param("black-white-spinner", 1, "šablony", id="disc-construction"),
+        pytest.param("paper-flexagon", 0, "1 šablona", id="strip-supply"),
+        pytest.param("paper-flexagon", 1, "šablony", id="strip-construction"),
     ],
 )
-def test_card_template_mentions(tmp_path: Path, slug: str, index: int, word: str, target: int) -> None:
-    """Make the supply and cutting instructions link directly to the full-size sheet."""
+def test_card_template_mentions(tmp_path: Path, slug: str, index: int, word: str) -> None:
+    """Make the supply and cutting instructions link directly to the full-size sheet at the end."""
     with pymupdf.open(render_card(build.LABS / slug, tmp_path / "work")) as guide:
         page = guide[index]
         (bounds,) = page.search_for(word)
-        assert any(link.get("page") == target and link["from"].intersects(bounds) for link in page.get_links())
+        links = [link for link in page.get_links() if link["from"].intersects(bounds)]
+        assert any(link.get("page") == len(guide) - 1 for link in links)
 
 
 @pytest.mark.skipif(TEX_MISSING, reason="Rendering the full guide requires XeLaTeX")
@@ -265,24 +288,37 @@ def test_car_keeps_both_print_routes(tmp_path: Path) -> None:
 def test_flexagon_folds_print_with_gaps(tmp_path: Path) -> None:
     """Distinguish every internal fold from the solid cutting outline on the printed strip."""
     with pymupdf.open(render_card(build.LABS / "paper-flexagon", tmp_path / "out")) as guide:
-        # Sample along each 28 mm diagonal at 10 pixels per mm, away from the outer edges.
-        sheet = guide[-1].get_pixmap(dpi=254, colorspace=pymupdf.csGRAY)
-        for index in range(9):
-            start = 420 + 140 * index
-            ink = []
-            for offset in range(10, 131):
-                y = 767.5 + 242.5 * (offset / 140 if index % 2 == 0 else 1 - offset / 140)
-                ink.append(sheet.pixel(start + offset, round(y))[0] < 180)
-            assert sum(a != b for a, b in pairwise(ink)) >= 6, index
+        page = guide[-1]
+        # The outline of the strip runs through all twelve corners. A fold joins two that are not neighbours on it.
+        (strip,) = [shape["items"] for shape in page.get_drawings() if len(shape["items"]) == 12]
+        corners = [line[1] for line in strip]
+        side = abs(corners[1] - corners[0])
+        folds = [
+            (corners[i], corners[j])
+            for i in range(12)
+            for j in range(i + 2, 12)
+            if (i, j) != (0, 11) and abs(abs(corners[j] - corners[i]) - side) < 1
+        ]
+        assert len(folds) == 9
+        sheet = page.get_pixmap(dpi=254, colorspace=pymupdf.csGRAY)
+        for a, b in folds:
+            points = [(a + (b - a) * (step / 200)) * (254 / 72) for step in range(15, 186)]
+            ink = [sheet.pixel(round(point.x), round(point.y))[0] < 180 for point in points]
+            assert sum(x != y for x, y in pairwise(ink)) >= 6, (a, b)
 
 
 @pytest.fixture
 def long_build(tmp_path: Path) -> Path:
     """Add a second group of illustrated steps to a card with a printable sheet."""
-    source = shutil.copytree(build.LABS / "cardboard-snowplough", tmp_path / "long-build")
-    path = source / "langs/cs.yaml"
-    extra = "".join(f"  - [Kontrola {i}, Zkontroluj značku {i}.]\n" for i in range(5, 9))
-    path.write_text(path.read_text(encoding="utf-8").replace("craft_title:", extra + "craft_title:"), encoding="utf-8")
+    source = copy_lab("cardboard-snowplough", tmp_path / "long-build")
+    for path, keys in ((source / "langs/cs.yaml", ("checks",)), (source / "meta.yaml", ("troubleshooting",))):
+        data = build.read(path)
+        for key in keys:
+            data.pop(key, None)
+        if "construction" in data:
+            extra = [[f"Kontrola {i}", f"Zkontroluj značku {i}."] for i in range(5, 9)]
+            data["construction"] = data["construction"][:4] + extra
+        path.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
     drawings = source / "drawings"
     for i in range(5, 9):
         shutil.copyfile(drawings / f"build-{i - 4}.svg", drawings / f"build-{i}.svg")

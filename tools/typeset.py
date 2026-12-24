@@ -12,6 +12,7 @@ Used by: tools/build.py for standalone activities, chapters and complete edition
 """
 
 import html
+import math
 import os
 import re
 import subprocess
@@ -107,6 +108,10 @@ MARKS = {
     "supplies/chocolate": "🍫",
     "supplies/bowl": "🥣",
     "supplies/crayon": "🖍️",
+    "supplies/coloured-pencils": "🌈",
+    "supplies/coin": "🪙",
+    "supplies/egg": "🐣",
+    "supplies/toy-car": "🚗",
     "supplies/funnel": "🔽",
     "supplies/plastic-lid": "⬜",
     "supplies/battery": "🔋",
@@ -118,6 +123,12 @@ MARKS = {
     "supplies/split-pin": "🔩",
     "supplies/paper-bag": "🛍️",
     "supplies/wooden-board": "🟫",
+    "supplies/compass": "🧭",
+    "supplies/drawing-compass": "📐",
+    "supplies/clip-lead": "🔌",
+    "supplies/zip-bag": "👝",
+    "supplies/oven-mitt": "🧤",
+    "supplies/towel": "🛀",
     "supplies/scarf": "🧣",
     "supplies/bottle": "🍼",
     "supplies/pen": "🖊️",
@@ -162,6 +173,69 @@ MARKS = {
     "supplies/pencil": "✏️",
     "supplies/cup": "🥛",
     "supplies/cardboard-tube": "🧻",
+    "supplies/spool": "🪡",
+    "supplies/awl": "🪛",
+    "supplies/coat-hanger": "👕",
+    "supplies/drying-rack": "🧺",
+    "supplies/eraser": "🩹",
+    "supplies/bolt-and-nut": "⚙️",
+    "supplies/cooking-spoon": "🥘",
+    "supplies/dowel": "🥖",
+    "supplies/cutters": "🗜️",
+    "supplies/phone": "📱",
+    "supplies/washer": "🔘",
+    "supplies/craft-sticks": "🍢",
+    "supplies/pom-pom": "🧿",
+    "supplies/carpet": "🟥",
+    "supplies/sandpaper": "🟧",
+    "supplies/helmet": "🪖",
+    "supplies/shoes": "👟",
+    "supplies/balance-bike": "🚲",
+    "supplies/brush": "🪥",
+    "supplies/milk-carton": "🧃",
+    "supplies/cork": "🍾",
+    "supplies/hair-dryer": "💨",
+    "supplies/balloon": "🎈",
+    "supplies/chair": "💺",
+    "supplies/suction-cup": "🪠",
+    "supplies/garlic-press": "🧄",
+    "supplies/orange": "🍊",
+    "supplies/sprayer": "🚿",
+    "supplies/cd": "💿",
+    "supplies/feather": "🪶",
+    "supplies/salt": "🧂",
+    "supplies/soap": "🧼",
+    "supplies/chalk": "🤍",
+    "supplies/candle": "🕯️",
+    "supplies/hole-punch": "🕳️",
+    "supplies/spring": "🪗",
+    "supplies/guitar": "🎸",
+    "supplies/potato": "🥔",
+    "supplies/grater": "🧀",
+    "supplies/sieve": "🥅",
+    "supplies/powder": "🥡",
+    "supplies/detergent": "🫙",
+    "supplies/honey": "🍯",
+    "supplies/leaves": "🍂",
+    "supplies/stones": "🪨",
+    "supplies/zip": "🤐",
+    "supplies/hand-warmer": "♨️",
+    "supplies/led": "🔴",
+    "supplies/multimeter": "📟",
+    "supplies/wire": "〰️",
+    "supplies/whistle": "📣",
+    "supplies/sunglasses": "🕶️",
+    "supplies/calculator": "🔢",
+    "supplies/screen": "💻",
+    "supplies/rucksack": "🎒",
+    "supplies/sticker": "⭐",
+    "supplies/map": "🗺️",
+    "supplies/whisk": "🍴",
+    "supplies/door": "🚪",
+    "supplies/bubbles": "🫧",
+    "supplies/scales": "⚖️",
+    "supplies/push-pin": "📌",
+    "supplies/measuring-jug": "🫗",
     "markers/concept": "⚪",
     "markers/geometry": "🔵",
     "markers/digital": "🟣",
@@ -497,8 +571,13 @@ def _common_fields(folder: Path, meta: dict, text: dict, labels: dict, project: 
 def _age_fields(meta: dict, text: dict, project: dict) -> tuple[dict[str, str], range]:
     """Mark the age groups of the main activity and pair each group with its challenge."""
     fields: dict[str, str] = {}
-    if len(project["age_groups"]) != 3 or len(text["challenges"]) != 3:
-        raise ValueError("Provide one challenge for each of the three age groups.")
+    groups = {group["icon"]: group for group in project["age_groups"]}
+    challenges = text["challenges"]
+    if isinstance(challenges, list):
+        # Labs that still fail the ages rule in tools/artwork.py print one prompt for every group.
+        challenges = dict(zip(groups, challenges, strict=True))
+    if not challenges or not set(challenges) <= set(groups):
+        raise ValueError(f"Name each challenge after an age group: {', '.join(groups)}.")
     ages = age_range(meta.get("age"))
     fields["age_icons"] = "".join(
         MARKS["ages/" + group["icon"]]
@@ -507,10 +586,28 @@ def _age_fields(meta: dict, text: dict, project: dict) -> tuple[dict[str, str], 
     )
     if not fields["age_icons"]:
         raise ValueError("The suggested ages fall outside every age group in the book.")
-    for i, (group, prompt) in enumerate(zip(project["age_groups"], text["challenges"], strict=True)):
-        fields[f"band{i}"] = MARKS["ages/" + group["icon"]]
-        fields[f"color{i}"] = group["color"]
-        fields[f"challenge{i}"] = _escape(prompt)
+    fields["age_columns"] = str(len(challenges))
+    fields["age_prompts"] = "&\n    ".join(
+        rf"\ageprompt{{{groups[icon]['color']}}}{{{MARKS['ages/' + icon]}}}{{{_escape(prompt)}}}"
+        for icon, prompt in challenges.items()
+    )
+    # A family without the next lab still has a complete activity, so both lines stay optional here.
+    # The rule named trail in tools/artwork.py asks for them.
+    fields["easier_line"] = (
+        rf"\levelline{{{_escape(text['easier_label'])}}}{{{_escape(text['easier'])}}}\vspace{{1mm}}"
+        if text.get("easier")
+        else ""
+    )
+    # The level lines need the room that a guide otherwise gives to its last drawing.
+    levels = bool(text.get("easier") or text.get("next_title"))
+    fields["principle_height"] = "30mm" if levels else "39mm"
+    fields["next_open"] = r"\withnext{" if text.get("next_title") else ""
+    fields["next_line"] = (
+        rf"}}{{\levelline{{{_escape(text['next_label'])} {_escape(text['next_title'])}}}"
+        rf"{{\par {_escape(text['next'])}}}}}"
+        if text.get("next_title")
+        else ""
+    )
     return fields, ages
 
 
@@ -530,11 +627,19 @@ def _card_fields(folder: Path, text: dict, ages: range, project: dict) -> dict[s
     return fields
 
 
+def _construction_pages(text: dict) -> int:
+    """Count the pages that hold up to four construction stages each."""
+    return math.ceil(len(text.get("construction", [])) / 4)
+
+
 def _add_construction(folder: Path, meta: dict, text: dict, fields: dict[str, str], body: str) -> str:
     """Group illustrated stages in fours before any optional extension."""
     stages = text.get("construction")
-    if meta["layout"] != "card" or not isinstance(stages, list) or not stages or len(stages) % 4:
-        raise ValueError("Provide complete groups of four construction stages on a card.")
+    if meta["layout"] != "card" or not isinstance(stages, list) or not stages:
+        raise ValueError("Provide a list of construction stages on a card.")
+    # Troubleshooting fills the space that a shorter last page leaves.
+    if len(stages) % 4 and not (len(stages) % 4 > 1 and "checks" in text):
+        raise ValueError("Fill the last construction page with four stages, or with two or three and troubleshooting.")
     for i, stage in enumerate(stages, 1):
         if not isinstance(stage, list) or len(stage) != 2 or not all(isinstance(v, str) and v.strip() for v in stage):
             raise ValueError(f"Construction stage {i} needs a heading and instruction.")
@@ -554,11 +659,17 @@ def _add_construction(folder: Path, meta: dict, text: dict, fields: dict[str, st
     fields["how"] = r"🛠️ \underline{" + fields["construction_link"] + "}"
     template = (TEMPLATES / "construction.tex").read_text(encoding="utf-8")
     pages = []
-    count = len(stages) // 4
+    fixes = ""
+    if "checks" in text:
+        if any("step" in hint for hint in meta["troubleshooting"]):
+            raise ValueError("Leave out step in the troubleshooting of a card.")
+        panels = "\n".join(_troubleshooting(folder, meta, text, 0))
+        fixes = r"\vfill\head{" + fields["fix_heading"] + "}" + panels
+    count = _construction_pages(text)
     for number in range(1, count + 1):
         steps = "\n".join(
             rf"\buildstage{{{i}}}{{@@build_image{i}@@}}{{@@build_title{i}@@}}{{@@build_text{i}@@}}"
-            for i in range(4 * number - 3, 4 * number + 1)
+            for i in range(4 * number - 3, min(4 * number, len(stages)) + 1)
         )
         links = ["construction_return"]
         if number > 1:
@@ -571,6 +682,7 @@ def _add_construction(folder: Path, meta: dict, text: dict, fields: dict[str, st
             template.replace("@@build_stages@@", steps)
             .replace("@@build_heading@@", heading)
             .replace("@@build_navigation@@", navigation)
+            .replace("@@build_fixes@@", fixes if number == count else "")
         )
     construction = "\n".join(pages)
     if "extension" in meta:
@@ -625,7 +737,7 @@ def _card_bookmarks(doc: pymupdf.Document, meta: dict, text: dict, labels: dict,
     """Bookmark the card with its optional construction and extension pages."""
     entries = [[1, text["title"], 1]]
     if "construction" in text:
-        count = len(text["construction"]) // 4
+        count = _construction_pages(text)
         for number in range(1, count + 1):
             title = labels["construction_title"] + (f" {number}/{count}" if count > 1 else "")
             entries.append([2, title, number + 1])
@@ -702,7 +814,9 @@ def _assemble_pdf(folder: Path, body: str, expected: int, meta: dict, text: dict
         for page in doc:
             footer(page, project)
         if "construction" in text:
-            _link_construction(doc, labels, len(text["construction"]) // 4)
+            _link_construction(doc, labels, _construction_pages(text))
+            if "checks" in text:
+                _check_fault_drawings(doc[_construction_pages(text)], len(meta["troubleshooting"]))
         if layout == "card" and expected > 1:
             _card_bookmarks(doc, meta, text, labels, expected)
         if layout == "guide":
@@ -743,7 +857,7 @@ def typeset(folder: Path, meta: dict, text: dict, labels: dict, project: dict, i
     fields["imagepath"] = "out/lab.png" if illustrated else _illustration(folder, meta["image"], "cover")
     if "comparison" in meta:
         fields["comparison"] = _illustration(folder, meta["comparison"], "comparison")
-    age_fields, ages = _age_fields(meta, text, project)
+    age_fields, ages = _age_fields(meta, labels | text, project)
     fields.update(age_fields)
     if layout == "card":
         fields.update(_card_fields(folder, text, ages, project))
@@ -757,7 +871,7 @@ def typeset(folder: Path, meta: dict, text: dict, labels: dict, project: dict, i
     body = (folder / "layout.tex").read_text(encoding="utf-8")
     if "construction" in text or any((folder / "drawings").glob("build-*.svg")):
         body = _add_construction(folder, meta, text, fields, body)
-        expected += len(text["construction"]) // 4
+        expected += _construction_pages(text)
     if "extension" in meta:
         body = _add_extension(folder, meta, fields, body)
         expected += 1

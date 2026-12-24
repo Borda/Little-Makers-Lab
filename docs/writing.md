@@ -45,7 +45,7 @@ Curiosity grows from a gap the child can feel between what they know and what th
 - **Do not give away the answer.** The title, the opening picture and the question must not reveal the result.
 - **Ask open questions.** A yes-or-no question invites a shrug; a where, how far or which question invites a guess. Invite the child's own questions with an open prompt (Jirout 2020).
 - **Predict, observe, explain.** The youngest point to or draw a guess. Older children write a guess and a reason. After the test, the child compares the result with the guess (Predict–Observe–Explain).
-- **Keep exploration open.** Steps that read as the only way make children stop looking for other ways (Bonawitz and colleagues 2011). The three `challenges` reopen the question: notice a change, compare a measurement, then change one thing and test a new guess.
+- **Keep exploration open.** Steps that read as the only way make children stop looking for other ways (Bonawitz and colleagues 2011). The `challenges` reopen the question for each age in the range: 4–6 notices a change, 7–9 compares a measurement, 10–12 changes one thing and tests a new guess.
 - **Show the science outside.** One real-world case per lab or per reading case shows that the cause matters beyond the table.
 
 ## 🛠️ Steps a young child can follow
@@ -69,7 +69,14 @@ A reading goes from question to principle to three everyday cases. Children aged
 - Each case names a familiar situation and links it back to the principle in words. Its title must match its text.
 - Key a case by a local lab slug when the lab shows the same cause. A key that is not a slug does not link.
 - End a case with a question when it invites a test at home.
-- A `sketch` or `check` asks the child to draw or predict something new, not to copy the text.
+- Add a `sketch` only for a question worth answering: a prediction, a new situation or a design of the child's own. Leave it out when the child would copy the picture. A reading needs neither prompt. The one exception is a reading alone on a page, where a question fills the large space.
+- A `sketch` and a `check` print at the top of an unruled answer box. The box of a `sketch` takes the space left on the page. The build leaves the `sketch` out when that space is too small, so never put a fact or a step only there. A `check` gets a page of its own with a large box.
+- Cover the picture and read the prompt. If the picture already answers it, change one condition. Turn the thing over, add a part or move it.
+- Keep the answer of every linked lab for the lab. Compare the principle, the picture with its numbers and all three cases with the lab's `question` and `reason`. Turn a sentence that tells the result into a question.
+- Read the lab before writing its case. Keep the same setup, the same position of the parts and the same question.
+- Let each case repeat the cause of its principle. A case that only fits the topic belongs in another reading.
+- Write the word for an adult in a reading. The page font has no emoji, so 🧑 would print as a gap.
+- Check the length in every language. `make test` typesets each reading and names the text that does not fit.
 
 ## 🔁 Worked examples
 
@@ -94,7 +101,8 @@ Read each changed text aloud before the build.
 - [ ] Each step ends with something the child can see or check.
 - [ ] Adult steps start with 🧑 and hand back to the child.
 - [ ] An analogy says where it stops.
-- [ ] The three challenges notice, compare, then change one thing.
+- [ ] Each age group in the range has its own challenge, and no other group does.
+- [ ] The child makes a choice that can change the result, and a real object nearby shows the same cause.
 - [ ] The text follows its language notes, including gender-neutral questions.
 - [ ] Each translation says the same thing in the same plain register.
 - [ ] Both Czech editions build without overflow.

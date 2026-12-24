@@ -195,6 +195,15 @@ def render_views(source: Path, *, preview: bool = False) -> Path:
     return target
 
 
+def reject_split_sentences(text: dict, name: str) -> None:
+    """Stop when an unquoted colon turned a sentence of a list into a mapping, which would print as code."""
+    for key, value in text.items():
+        if key in {"materials", "tools"} or not isinstance(value, list):
+            continue
+        if broken := next((item for item in value if isinstance(item, dict)), None):
+            raise SystemExit(f"Quote the sentence with a colon in {key} of {name}: {broken}")
+
+
 def render_lab(
     source: Path, work: Path, language: str, labels: dict, project: dict, illustrated: bool, *, preview: bool = False
 ) -> Path:
@@ -207,9 +216,12 @@ def render_lab(
     title = text.get("title")
     if not isinstance(title, str) or sum(any(char.isalpha() for char in word) for word in title.split()) < 2:
         raise SystemExit(f"Use at least two words for the {language} title of {source.name}.")
+    reject_split_sentences(text, f"{source.name} ({language})")
     print(f"Building {source.name} ({language})", flush=True)
     folder = work / source.name
     meta = read(source / "meta.yaml")
+    if "next" in meta:
+        text["next_title"] = next_title(source, meta, language)
     prepare(source, folder, meta)
     try:
         if illustrated:
@@ -222,6 +234,34 @@ def render_lab(
     if template.exists():
         template.replace(work / f"{source.name}-template.pdf")
     return target
+
+
+def next_title(source: Path, meta: dict, language: str) -> str:
+    """Read the title of the lab that continues this one."""
+    follow = source.parent / meta["next"]
+    if follow == source or not (follow / "meta.yaml").is_file():
+        raise SystemExit(f"{source.name} needs another existing lab as next: {meta['next']}")
+    title: str = read(follow / f"langs/{language}.yaml")["title"]
+    return title
+
+
+def link_next(pdf: pymupdf.Document, labs: dict[str, Path], openings: dict[str, int], label: str) -> None:
+    """Point the line about the next lab at its opening, when this publication contains it."""
+    starts = sorted(set(openings.values()))
+    for ref, first in openings.items():
+        target = openings.get(read(labs[ref] / "meta.yaml").get("next", ""))
+        if target is None:
+            continue
+        end = next((start for start in starts if start > first), len(pdf) + 1)
+        for number in range(first - 1, end - 1):
+            page = pdf[number]
+            found = [box for box in page.search_for(label) if box.y0 > page.rect.height / 2]
+            if found:
+                publication.jump(page, (44, found[-1].y0 - 2, 551, found[-1].y1 + 2), target)
+                pdf.reload_page(page)
+                break
+        else:
+            raise ValueError(f"{ref} does not print the line about its next lab.")
 
 
 def cover_labs(guides, selection) -> list[str]:
@@ -598,6 +638,9 @@ def _add_chapter(edition: _Edition, book: _Book, slug: str, chapter: dict) -> No
         tiles = _map_tiles(edition.work, section, local_labs, last_pages, cases)
         publication.chapter_map(section[1], copy["title"], tiles, labels, project, play_start)
         _link_cases(section, cases, local_labs)
+        if edition.scope == "chapter":
+            openings = {ref: page for ref, (_, page) in local_labs.items()}
+            link_next(section, edition.labs, openings, labels["next_label"])
         if parts:
             # Save lossless book inputs before compressing the standalone chapter.
             # Both book downloads need the original renders to avoid a second JPEG pass.
@@ -629,6 +672,7 @@ def _finish_book(edition: _Edition, book: _Book) -> None:
     else:
         cover_art(pdf[0], book.destinations, edition.book_cover, edition.illustrated, edition.work, book=True)
     publication.book_map(pdf[1], book.cards, labels, project)
+    publication.opening(pdf, 2, labels["opening"], project)
     for page_index, target in book.related:
         if target in book.destinations:
             title, page_number = book.destinations[target]
@@ -641,6 +685,7 @@ def _finish_book(edition: _Edition, book: _Book) -> None:
                 publication.TEAL,
             )
             publication.jump(pdf[page_index], bounds, page_number)
+    link_next(pdf, edition.labs, {ref: page for ref, (_, page) in book.destinations.items()}, labels["next_label"])
     publication.finish(pdf, book.bookmarks, project, labels)
     pdf.save(edition.work / "book.pdf", garbage=4, deflate=True)
 
@@ -693,8 +738,9 @@ def build(scope: str, name: str | None, language: str, work: Path, illustrated: 
     with pymupdf.open() as pdf:
         book = _Book(pdf)
         if scope != "chapter":
-            pdf.new_page(width=publication.A4[0], height=publication.A4[1])
-            pdf.new_page(width=publication.A4[0], height=publication.A4[1])
+            # Reserve the cover, the map and the opening, so every chapter lands on its final page.
+            for _ in range(2 + publication.OPENING_PAGES):
+                pdf.new_page(width=publication.A4[0], height=publication.A4[1])
         for slug, chapter in selected:
             _add_chapter(edition, book, slug, chapter)
         if scope != "chapter":

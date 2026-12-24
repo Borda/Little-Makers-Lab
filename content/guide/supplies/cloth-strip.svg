@@ -1,5 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M8 16L27 6L53 40L31 57L6 26Z" fill="#55D6C1"/>
-  <path d="M8 16Q35 36 42 13L58 42Q52 62 31 57Z" fill="#56B6E9"/>
-  <path d="M16 27L34 50Q47 52 51 42" stroke="#FFFAEF" stroke-width="3" stroke-dasharray="4 6" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cloth strip</title>
+  <path d="M58 28Q50 48 25 59L25.5 54.5L20.5 54L21.5 49.5L16.5 48.5L17.5 44.5L12 43Q34 37 44 26L58 11Z" fill="#CDE9FB"/>
+  <path d="M34.1 34L44 26L58 28Q55.6 34 51.7 39.2Q42 39 34.1 34Z" fill="#8FC8EF"/>
+  <path d="M58 28Q50 48 25 59L25.5 54.5L20.5 54L21.5 49.5L16.5 48.5L17.5 44.5L12 43Q34 37 44 26L58 11Z" fill="none" stroke="#1F4E86" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M6 11Q20 4 33 9.5Q47 15 58 10V28Q47 34 33 29Q20 24 6 31L9.5 27.7L5.5 24.3L9.5 21L5.5 17.7L9.5 14.3Z" fill="#5FB4EE"/>
+  <path d="M58 10V28Q47 34 33 29Q26 26.3 19 26.6Q34 24 43 26.5Q53 26 53 12Z" fill="#3F8FD0"/>
+  <circle cx="16" cy="13" r="2.2" fill="#FFFFFF"/>
+  <circle cx="17.5" cy="21.5" r="2.2" fill="#FFFFFF"/>
+  <circle cx="26" cy="16" r="2.2" fill="#FFFFFF"/>
+  <circle cx="35" cy="16.5" r="2.2" fill="#FFFFFF"/>
+  <circle cx="32" cy="23.5" r="2.2" fill="#FFFFFF"/>
+  <circle cx="45" cy="19" r="2.2" fill="#FFFFFF"/>
+  <path d="M6 11Q20 4 33 9.5Q47 15 58 10V28Q47 34 33 29Q20 24 6 31L9.5 27.7L5.5 24.3L9.5 21L5.5 17.7L9.5 14.3Z" fill="none" stroke="#1F4E86" stroke-width="1.7" stroke-linejoin="round"/>
 </svg>

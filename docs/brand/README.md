@@ -30,17 +30,19 @@ Change the shared source and rebuild. Keep each lab’s `layout.tex` to section 
 
 Page two of the book is a one-page grid in chapter order. Each card links to its chapter cover. Give the first experiment’s vector drawing and the localized chapter title priority. Leave room for a two-line heading above a compact strip of three age counts. Repeat the three counts on that chapter’s cover with the same faces and colours. Show the ranges in a shared key. Check counts against the main activity ages, including zero and overlapping ranges.
 
-Place one vector map between each chapter cover and its first reading. Fit every activity on this page by adjusting card height and artwork. On the right of each linked card stack age faces and range, clock and duration, and the five-segment difficulty bar. Give every face and clock the same size within a map, regardless of how many faces appear. Centre the entire icon-and-value group in its panel. Read across each row. Group by difficulty from easiest to hardest, then by time. Preserve chapter order for ties. Verify all local links in the standalone chapter and the whole book. Keep the final contents in reading order.
+Place one vector map between each chapter cover and its first reading. Fit every activity on this page by adjusting card height and artwork. Let the picture lead each linked card. It takes the left third, without the empty margin of the drawing. Set the name in a narrow column beside it, centred both ways, and reduce the type only for a name that does not fit. On the right stack age faces and range, clock and duration, and the five-segment difficulty bar. Give every face and clock the same size within a map, regardless of how many faces appear. Centre the entire icon-and-value group in its panel. Read across each row. Group by difficulty from easiest to hardest, then by time. Preserve chapter order for ties. Verify all local links in the standalone chapter and the whole book. Keep the final contents in reading order.
 
 Use transparent artwork on map cards. Keep water, shadow, night sky or another surface only when it explains the experiment or preserves essential contrast. For a decorative backdrop needed on the lab page or cover collage, mark each self-closing SVG rectangle or path with `data-map="hide"`. Check the thumbnail against the card colour and keep all meaningful parts visible.
 
 ### Chapter introduction
 
-Start with an `invitation` that a child might ask on the way to school or while playing. Connect several experiments or fields through a shared idea. For example, a melting ice cream on a bike ride can lead to hills, wheels, insulation and travel time. Follow with 2–20 illustrated readings. Pair short topics on A4. Place each question above an illustration and a short explanation, followed by three everyday examples. A final unpaired reading uses a full-width image.
+Start with an `invitation` that a child might ask on the way to school or while playing. Connect several experiments or fields through a shared idea. For example, a melting ice cream on a bike ride can lead to hills, wheels, insulation and travel time. Follow with 2–20 illustrated readings. Pair short topics on A4. Place each question above an illustration and a short explanation, followed by three everyday examples. A reading that stands alone uses a full-width image.
 
-Choose a few useful links. The map already lists every experiment. Reserve the optional `check` for a question that reveals understanding, such as predicting the direction and number of turns of a second gear. Show enough information to reason from the picture. The reading then gets its own page with a generous unruled area below the prompt. Leave other pages free of writing boxes.
+Choose a few useful links. The map already lists every experiment. Reserve the optional `check` for a question that reveals understanding, such as predicting the direction and number of turns of a second gear. Show enough information to reason from the picture. The reading then gets its own page with a generous unruled area below the prompt. Another reading may carry a `sketch` in a smaller answer box when the question is a good one. A box under every reading would tire the child.
 
-In [Vehicles and transport](../../content/chapters/vehicles/langs/en.yaml), the ordered `lessons` keys match editable, language-neutral artwork such as `drawings/energy.svg` in the chapter directory. Use a 1000 × 360 viewBox. Put Czech copy in `langs/cs.yaml` and English in `langs/en.yaml`. Keep lesson and case keys in the same order across translations.
+Panels end just below their longest text. A longer case gets a wider column, so the three cases stay level without empty space inside. `tools/publication.py` hands all the space left on the page to the answer boxes, with the question at the top of each box. A box lower than 100 pt is too small to draw in, so the build drops a `sketch` that would get one. Of two sketches on a page it keeps the later one if only one fits. A reading alone on its page leads with a full-width picture. A pair without a question gets larger pictures and its parts spread over the page. Never stretch a panel to fill a page. `make test` checks this in both languages.
+
+In [Vehicles and transport](../../content/chapters/vehicles/langs/en.yaml), the ordered `lessons` keys match editable, language-neutral artwork such as `drawings/energy.svg` in the chapter directory. Use a 1000 × 360 viewBox. A paired picture prints at about a quarter of that width, so give its labels a `font-size` of at least 42. `make test` rejects a label under 10 pt. Put Czech copy in `langs/cs.yaml` and English in `langs/en.yaml`. Keep lesson and case keys in the same order across translations.
 
 Each lesson has a `title`, a `principle` and three `cases`. State the cause in the principle and link each case back to it, as the [writing guide](../writing.md#-chapter-readings) shows. Give each case a short heading and one or two sentences. Use a local lab slug as its key to make the entire example clickable. The teal arrow marks that link. Other examples stand on their own. Check each Czech pair and the last page at print size. Shorten text that overflows and preserve shared type sizes. Proof English pages when producing that edition.
 
@@ -52,11 +54,11 @@ Follow the title to the local activity in a chapter or book, and to its web guid
 
 ### Comparison card
 
-Follow the [bridge card](../../content/labs/paper-bridge/layout.tex) for a short comparison. Fit the opening, supplies, four numbered steps and a comparison drawing on one A4 page. For a card that serves any age from 4 to 6, put the picture sequence in `drawings/walkthrough.svg`. The card prints it to the left of the steps. Use it at other ages when it helps the reader follow the sequence. Put the results table beside the explanation and finish with three challenges.
+Follow the [bridge card](../../content/labs/paper-bridge/layout.tex) for a short comparison. Fit the opening, supplies, four numbered steps and a comparison drawing on one A4 page. For a card that serves any age from 4 to 6, put the picture sequence in `drawings/walkthrough.svg`. The card prints it to the left of the steps, at 43% of the text width. Keep the written steps to about ten printed lines so the card stays on one page. Use it at other ages when it helps the reader follow the sequence. Put the results table beside the explanation and finish with the age challenges.
 
 On a card with a picture guide, keep the first attempt short. Place four illustrated steps on each following construction page. Continue step numbers across pages and show the page position beside the heading. Keep the return to the experiment visible alongside links to adjacent construction pages. Essential safety and preparation belong before the action they govern.
 
-For a challenge with additional parts or skills, follow the [extension instructions](../authoring.md#optional-illustrated-extension). Keep the original three age challenges. Add a full-width diagram, the extra preparation, three actions, a fair test and a blank space to record the result on a separate page.
+For a challenge with additional parts or skills, follow the [extension instructions](../authoring.md#optional-illustrated-extension). Keep the original age challenges. Add a full-width diagram, the extra preparation, three actions, a fair test and a blank space to record the result on a separate page.
 
 ### Construction guide
 
@@ -100,7 +102,7 @@ Give each supply an icon, a bold name, quantity, dimensions that affect fit and 
 
 ![Young](../../content/guide/ages/young.svg) ![Child](../../content/guide/ages/child.svg) ![Teen](../../content/guide/ages/teen.svg)
 
-Anchor **Improve** just above the footer on the card and the guide’s explanation page. Keep the heading, optional task and three equal-width columns together. Put the face in the top left of its column. Wrap the first two lines beside the face with a 2 mm gap, then use the full column width. Keep the numbers on the cover and lab opening. The age, order, icon and background colour come from [project settings](../../content/project.yaml) and also appear on covers. Write just the challenge in each translation. Reserve rose, lime and lavender for age groups throughout the book. Draw a round face with a high forehead and a curl, then a schoolchild with a full fringe, then a longer face with glasses. Keep the age differences clear in greyscale.
+Anchor **Improve** just above the footer on the card and the guide’s explanation page. Keep the heading, the easier start and the equal-width columns together. Set the next lab beside the heading on the right, with its title on the first line and the reason on the second. Print one column for each age group in the range, so a guide for 7–12 has two. Put the face in the top left of its column. Wrap the first two lines beside the face with a 2 mm gap, then use the full column width. Keep the numbers on the cover and lab opening. The age, order, icon and background colour come from [project settings](../../content/project.yaml) and also appear on covers. Write just the challenge in each translation. Reserve rose, lime and lavender for age groups throughout the book. Draw a round face with a high forehead and a curl, then a schoolchild with a full fringe, then a longer face with glasses. Keep the age differences clear in greyscale.
 
 | 👶 4–6 years · Rose                                    | 🧒 7–9 years · Lime                                         | 🤓 10–12 years · Lavender                                                                  |
 | ------------------------------------------------------ | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -176,6 +178,148 @@ Make the action easy to spot at thumbnail size. Use a few scale cues such as flo
 Reserve realistic renders for book, chapter and lab openings. Use SVGs throughout the vector edition. A static render cannot establish motion, load capacity or usability.
 
 For water scenes, show a moulded plastic vessel with a readable rim, wall thickness and supporting surface. Separate the waterline from the rim with reflections, transmitted colour and a visible contact edge. Preserve dyed layers and cloudy samples. Keep deliberate test materials recognizable. Verify that a child can locate the surface, submerged part and outlet in the printed view.
+
+### Shared hands, tools and numbers
+
+Take hands and tools from [hands](../../content/guide/hands/), [actions](../../content/guide/actions/) and [supplies](../../content/guide/supplies/). Take a flat ruler, a clear cup, a probe thermometer, a stopwatch, a pouring jug, an ice cube one red or blue coloured pencil and a brush with a long handle from [scene](../../content/guide/scene/). Scene symbols appear in pictures only, never beside a supply. Choose the hand by what it does: write, point, pinch, open pinch, grip, open grab, hold an edge, press, push, cut, hold or open palm. The hands are traced from a posed three-dimensional hand of the [MakeHuman project](https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md), whose bundled models are released under CC0 1.0, and painted in the shared style. To change a hand, pose the model again. Never redraw one by eye. Its `data-anchor` marks the fingertip or blade tip that must touch the object. The build keeps every copy identical to its source.
+
+#### Place each hand where a real hand would be
+
+A picture of a hand is an instruction. The child copies what they see, so the hand must do the job in the drawing as it would on the table. These principles hold for every new drawing and for every revision of a finished lab.
+
+01. **Start from the job.** Pick up the real thing, or a similar one, and act out the step. Name what the hand does: push, lift, hold still, press, turn, guide or show. The job chooses the hand. Remove a hand that does nothing.
+02. **Show the action, not only the hand.** A still hand near a thing can mean put, press, pick up or wipe. Show how the thing moves with an arrow, and show what changes: wet and dry, open and closed, before and after. A movement there and back has an arrow with two heads. See the sponge in `content/labs/overflow-cup/drawings/build-4.svg`.
+03. **Touch where the force acts.** Push from behind the movement, lift at two opposite sides or from below, and carry by the handle when there is one. A pinch belongs to a thing that two fingertips really carry, such as a thread, a pin, a seed or a coin. A thing with some weight or width rests in the whole hand. Fingers cannot close on the middle of a wide face.
+04. **Hold the whole thing.** The thumb and the fingers lie on opposite sides with the thing between them. Every finger rests on the thing or is hidden behind it. No finger begins in the middle of a surface.
+05. **Follow the shape.** Turn the hand with a tilted thing. Match its width at the place of contact, its taper and its curves.
+06. **Respect front and back.** The thing hides what is behind it, and the hand hides what it covers. Behind a wide thing, most of the hand is out of sight.
+07. **Give the hand a possible arm.** The arm comes from a free side, with a straight and comfortable wrist. It never passes through the table, a wall or the thing.
+08. **Keep one real size.** Scale the hand by the real size of the thing and keep that scale through the lab. An enlarged detail enlarges the hand and the thing together.
+09. **Leave the evidence in view.** The hand never covers the joint, mark, scale, number or arrow that the step is about.
+10. **Agree with the words.** The hand does what the step says. The same action has the same hand, side and direction in the steps, the walkthrough and the opening picture. A step for two hands shows two hands.
+11. **Ask for a missing pose.** When no shared hand can do the job, add one to the shared set. Never force a wrong one into place.
+
+The same principles apply to tools. A blade meets the cutting line, a pencil touches the paper with its tip, and a spoon is held by its handle.
+
+Choose the hand and its contact from this table.
+
+| The child                                       | Hand                                          | Contact                                                                                                      |
+| ----------------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| slides a block, book or box                     | `hands/push`                                  | the side behind the movement, never the middle of the face                                                   |
+| slides something small or flat, such as a coin  | `hands/point`, turned                         | the edge behind the movement                                                                                 |
+| lifts, sets down or holds a wide thing          | `hands/span`                                  | thumb and fingers on two opposite sides                                                                      |
+| holds a thread, pin, seed, coin or bead         | `hands/pinch`                                 | the thin part itself                                                                                         |
+| holds a board, tray, book, ruler or stiff sheet | `hands/edge`, the thing, `hands/edge-front`   | the edge nearest the arm, with the thumb on top and the fingers underneath                                   |
+| writes, draws or paints                         | `hands/write`, the tool, `hands/write-front`  | the tip of the tool on the paper; the tool leans back into the web of the thumb                              |
+| holds a glass, cup, can or bottle               | `hands/grab`, the thing, `hands/grab-front`   | an open hand behind the thing: only the fingertips on the far side and the thumb show                        |
+| holds a handle, stick or thin tube              | `hands/grip`, the thing, `hands/grip-fingers` | the fingers close round the thing                                                                            |
+| pushes the plunger of a syringe                 | `hands/plunge`                                | two fingers hook in front of the flange and the thumb pushes the end of the plunger                          |
+| holds up a thumb to measure or sight            | `hands/thumb-up`                              | the tip of the thumb, with the sleeve over the end of the forearm                                            |
+| cuts with scissors                              | `hands/cut`                                   | the thumb goes through the upper loop, two fingers through the lower one, and the blades point along the cut |
+| presses down or keeps something from sliding    | `hands/press`                                 | the top, with the arm above the thing                                                                        |
+| carries something from below                    | `hands/hold`                                  | the underside                                                                                                |
+| sticks down a small piece of tape or a sticker  | `hands/point`                                 | the piece itself, with at least half of it in view                                                           |
+| creases a fold                                  | `hands/point`, with a two-headed arrow        | the fold line, with the arrow along it                                                                       |
+| turns a disc or wheel                           | `hands/point`, with an arrow along the rim    | the rim, never the centre                                                                                    |
+| squeezes the bulb of a dropper                  | `hands/pinch`, with two short arrows inwards  | both sides of the bulb                                                                                       |
+
+- **Direction.** The arrow starts at the thing and points away from a pushing hand and towards a pulling hand. A hand in front of the movement would stop it.
+- **Arm.** Turn or mirror the hand until its arm enters from a free side, usually the nearest edge of the picture. The arm never runs through the table, the wall or the thing. Two hands of one child enter from the same side or from the left and right, never from opposite ends.
+- **Size.** Change the scale evenly. The open pinch suits a thing about 45 units wide at scale 1. A thing much wider needs two hands or a push.
+- **Order.** Draw the thing first and the open pinch over it, so that the fingertips cover its edges.
+- **Fingers in front of a wide thing.** When the fingers should show instead of the thumb, draw `hands/grip`, the thing and `hands/grip-fingers`, and give the two layers different places. At scale 1, the contact point of `hands/grip` lies 10 units inside the edge nearest the arm, and that of `hands/grip-fingers` lies 24 units inside the far edge, so that the knuckles bend round that edge. This suits a thing 35 to 60 units wide. A thinner thing keeps one transform for both layers.
+- **The thing passes through the hand.** A fist drawn on top of a cup or stick only covers it. Always draw the back layer, the thing and the front layer, also for a thread or a thin stick. When a cup pours, the arm meets its side, never its base.
+- **Syringe.** The contact point of `hands/plunge` is the outer face of the plunger disc. The flange stands 23.5 units before it at scale 1, right behind the two fingers, so choose the scale by that distance. The hand pushes to the left as drawn. It suits a plunger pulled out by about 4 cm. With a longer plunger, one hand holds the barrel with `hands/grip` and the other pushes with `hands/push`. The fingers cover the end of the scale, so show a reading in a second picture without the hand.
+- **Writing.** The contact point of `hands/write` is the tip of the tool on the paper. Draw the tool at 0.8 of the scale of the hand and turn it by 3 degrees less, because the symbols lean by 45 degrees and the hand holds them at 48. A thicker brush sits further forward in the fingers. The automatic check reports a pinch near the tip of a pencil, pen, crayon or brush.
+- **Scissors.** The contact point of `hands/cut` lies between the tips of the blades, at the same place as in `actions/cut`, so one can replace the other. Put it on the cut line and turn the blades along the line, never across the edge being cut. The uncut material lies ahead of the tips. Let the arm enter from outside the part and mirror the hand when it would cover a number, a mark or the adult sign. Use the bare `actions/cut` only as a sign in a list of parts, on a cutting sheet or where the scissors touch nothing. The blades have a straight cutting edge and only their back is curved.
+- **Tilted or tapered thing.** Turn both layers of the hand by the same angle as the thing, so that the arm meets its side squarely. Put the contact point on the real slanted edge, below the rim, and keep the thumb off the opening. See `content/labs/water-vortex/drawings/build-3.svg`.
+- **All four fingers on the thing.** Every knuckle lies on the outer edge of the thing, the little finger too. On a bottle neck, make the hand smaller or move it until no finger starts on the widening shoulder. A finger that begins in the middle of a surface seems to float.
+- **Behind a wide thing.** The palm and most of the fingers are hidden by a glass or bottle. Draw `hands/grab`, then the thing, then `hands/grab-front` with the same transform. The contact point is the edge of the thing nearest the arm, where the root of the thumb crosses it. Choose the scale by the real size of the hand: a child's palm is about 6 to 7 cm across, which is 40 units at scale 1. The fingertips show beyond a thing up to about 45 units wide. Behind a wider thing they stay hidden, and only the thumb and the wrist show. A closed fist in front of a wide thing is wrong.
+
+##### Faults to look for
+
+| In the picture                                                                   | Principle | Repair                                                                |
+| -------------------------------------------------------------------------------- | --------- | --------------------------------------------------------------------- |
+| a flat hand rests on a thing and nothing shows what happens                      | 1, 2      | the hold that does the job, an arrow and the changed state            |
+| a fist lies on a cup, glass or bottle                                            | 4, 6      | open grab behind the thing with the thumb in front                    |
+| a pinch in the middle of a block, box or sheet                                   | 3         | open pinch over two sides, or a pinch moved to the edge               |
+| a flat hand on top although the thing slides sideways                            | 1, 3      | push from behind the movement                                         |
+| a hand on the side of a bucket or pan that has a handle                          | 3         | grip round the handle                                                 |
+| a pencil or brush hangs from the fingertips                                      | 1         | the writing hand, with the tool resting in the web of the thumb       |
+| a pinch holds a tube, stick, board, box, cup or book                             | 4         | grip, edge, open pinch or open grab, by the shape of the thing        |
+| an upright hand on a tilted thing                                                | 5         | turn both layers with the thing                                       |
+| a hand larger than the thing in one step, tiny in the next                       | 8         | one scale from the real palm width                                    |
+| fingers over the mark, scale or joint                                            | 9         | move or mirror the hand                                               |
+| a hand beside the thing, touching nothing                                        | 1, 3      | move the contact point onto the thing, or remove the hand             |
+| a tool, jug, ruler or lifted part works or stands by itself                      | 1, 10     | add the hand that holds it, in small and fault pictures too           |
+| a step for two hands shows one, or a part is pulled while nothing holds the body | 10        | draw the second hand                                                  |
+| a held thread, string or tube ends at the fingertips                             | 4         | let it run on past the hand to its real end                           |
+| a movement arrow is blue, far from the moving thing or hidden by the hand        | 2         | teal arrow that starts beside the moving thing, with its head in view |
+| a turning arrow lies in the wrong plane or on the far side of the wheel          | 2         | start it at the fingertip and follow the rim                          |
+| an enlarged part beside a hand of normal size                                    | 8         | enlarge the hand and the thing together                               |
+| a pinch on tape that already lies flat                                           | 3         | press on the tape, with half of it in view                            |
+| a pencil or blade in the air beside its line                                     | 3         | move the tip or the open blades onto the line                         |
+| a part fixed in one step is missing in the next picture                          | 10        | keep the state of the assembly                                        |
+| a finger could point or tap                                                      | 2         | add a short arrow for the tap                                         |
+| the small picture shows an arrow, the large step a hand                          | 1, 10     | show the same hand beside the arrow                                   |
+| the arm lies where water, a car or the lifted part will go                       | 9         | bring the arm from the side that stays free                           |
+| in a view from above, the arm comes from the far side of the table               | 7         | let the arm enter from below, left or right, where the child sits     |
+| a hand inside a glass or box is drawn in front of its wall                       | 4         | back rim, thing, hand, then front wall and front rim                  |
+| a hand presses where no tape, glue or clip is drawn                              | 3         | draw the fastener beside the fingers                                  |
+| a carried thing is held at its leading end                                       | 3         | hold it at the end away from the target                               |
+| two things in one view follow different scales                                   | 8         | give the view the scale of its longest marked length                  |
+| the picture shows the action and its result at once                              | 10        | draw the part just before its place, its target empty                 |
+| two actions that follow each other share one panel                               | 2, 10     | show the first action, or split the panel                             |
+| the result picture looks the same as the one before                              | 2         | show the part or change that the step has just added                  |
+| liquid slopes with a tilted jug, or a drop falls sideways                        | 2         | level surface that touches the spout, drops fall straight down        |
+| 4 × beside a liquid                                                              | 2         | put the spoon or cup that is counted beside the number                |
+| a thing at the mouth of a face seen from the front                               | 4, 7      | show the head in profile, with the thing at the lips                  |
+| the child’s own arm enters from outside the body                                 | 7         | start the arm at the body and match the thumb to that arm             |
+| a loose ruler or template while the other hand draws                             | 10        | add the hand that holds it down                                       |
+| a spoon, straw or stick crosses the wall of its cup                              | 4         | let it leave through the opening                                      |
+| goggles float beside a bare face after they were put on                          | 10        | draw them worn                                                        |
+| a fault picture has an arrow for the remedy                                      | 2         | show only the fault                                                   |
+
+##### Check every hand
+
+`tools/artwork.py check` finds a missing layer and a fist on a thing that is too wide. It cannot judge a natural hold. Look at every hand in the lab at print size with the words covered, and answer five questions.
+
+1. What does this hand do? Say it in one verb from the picture alone, then compare it with the verb in the step. Two possible verbs mean that the action is not shown.
+2. Would the thing move, stay or lift as intended if a child held it exactly like this?
+3. Where is each finger and the thumb? Does any begin or end in the middle of a surface?
+4. Where is the rest of the arm, and is the wrist comfortable?
+5. Can you still see what the step is about?
+
+A hand at real size sometimes hides the joint or the mark. Then draw it as large as the evidence allows, at least half of its real size, and give all hands in that view one size. A close crop hides a hand that is too small, so judge the size on the whole drawing.
+
+One "no" or "I cannot tell" means a repair. Then compare the step with the walkthrough and the opening picture.
+
+#### Shared drawing style
+
+Every shared symbol looks as if one person drew it.
+
+- **Line.** Draw one even line, 1.7 wide in a 64-unit box, with round caps and joins. Use 1.2 for fine detail.
+- **Line colour.** Outline each part in a darker shade of its own colour. Choose it from the table.
+- **Shade.** Light comes from the top left. Give each main part one flat, soft shade along its lower right edge. Give a shiny part one small highlight.
+- **Paint.** Use plain shapes with six-digit colours. The PDF converter drops gradients, filters, clips, masks, transparency and dashes.
+
+| Part                       | Line      |
+| -------------------------- | --------- |
+| Skin, wood, cardboard      | `#8F4A26` |
+| Yellow, gold, straw        | `#8A5A12` |
+| Red, orange, pink          | `#9C2F22` |
+| Green                      | `#1F6B45` |
+| Teal                       | `#0B5A55` |
+| Blue                       | `#1F4E86` |
+| Purple                     | `#5A3A94` |
+| White, clear, metal, paper | `#4A6273` |
+| Black, rubber, graphite    | `#153449` |
+
+#### Real proportions and numbers
+
+Draw everyday objects in their real proportions. Compare the outline with `dimensions.yaml` before drawing it. A hen's egg is 1.3 times as long as it is wide. Drawn twice as long, it reads as a potato.
+
+A number in a picture answers “how long”, “how many” or “which part”. Give a length its unit and a line with two ends. Use × for a count. Leave out a number that needs the text to explain it.
 
 ### Building steps
 

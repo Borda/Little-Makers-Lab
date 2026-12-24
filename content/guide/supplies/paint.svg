@@ -1,8 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="7" y="13" width="31" height="38" rx="8" fill="#ffca4f"/>
-  <rect x="6" y="9" width="33" height="10" rx="3" fill="#f3f5ff"/>
-  <path d="M8 32q8-10 15 0t14 0v9q0 10-10 10H17q-10 0-10-10Z" fill="#f39135"/>
-  <rect x="29" y="25" width="29" height="33" rx="7" fill="#62beee"/>
-  <rect x="28" y="21" width="31" height="10" rx="3" fill="#e1f3ff"/>
-  <path d="M30 43q7-9 14 0t13 0v6q0 9-9 9h-9q-9 0-9-9Z" fill="#4083ce"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Paint</title>
+  <g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 13V41Q5 47 20.5 47T36 41V13Z" fill="#F4F8FA"/>
+    <path d="M28 14H36V41Q36 45 28 46.5Z" fill="#D3E0E7"/>
+    <path d="M5 13V41Q5 47 20.5 47T36 41V13Z" fill="none" stroke="#4A6273"/>
+    <ellipse cx="20.5" cy="13" rx="15.5" ry="6" fill="#F4F8FA" stroke="#4A6273"/>
+    <path d="M8 13.5Q8 9.5 20.5 9.5T33 13.5Q33 16 28 17.2Q24 18 23.5 20.5V25Q23.5 27.5 21 27.5T18.5 25V22Q18.5 20 16.5 20T14.5 22V32Q14.5 34.5 12 34.5T9.5 32V19Q9.5 17 8.6 15.6Q8 14.6 8 13.5Z" fill="#FAC151" stroke="#8A5A12"/>
+    <path d="M28 30V52Q28 59 43.5 59T59 52V30Z" fill="#F4F8FA"/>
+    <path d="M51 31H59V52Q59 56.5 51 58.2Z" fill="#D3E0E7"/>
+    <path d="M28 30V52Q28 59 43.5 59T59 52V30Z" fill="none" stroke="#4A6273"/>
+    <ellipse cx="43.5" cy="30" rx="15.5" ry="6" fill="#F4F8FA" stroke="#4A6273"/>
+    <path d="M31 30.5Q31 26.5 43.5 26.5T56 30.5Q56 33 51 34.2Q47 35 46.5 37.5V42Q46.5 44.5 44 44.5T41.5 42V39Q41.5 37 39.5 37T37.5 39V49Q37.5 51.5 35 51.5T32.5 49V36Q32.5 34 31.6 32.6Q31 31.6 31 30.5Z" fill="#5FB4EE" stroke="#1F4E86"/>
+  </g>
 </svg>

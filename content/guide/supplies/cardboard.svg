@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <g>
-    <path d="M4 35L22 12H60L42 35Z" fill="#F3CF96"/>
-    <path d="M4 35H42V50H4Z" fill="#FFF1D8"/>
-    <path d="M42 35L60 12V27L42 50Z" fill="#BA7D42"/>
-    <path d="M7 46Q10 32 13 42T19 42T25 42T31 42T37 42L39 46" fill="none" stroke="#905126" stroke-width="3"/>
-    <path d="M24 18H42" stroke="#FFF1D8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Cardboard</title>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M43 37L60 13V24L43 49Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M4 37L21 13H60L43 37Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M4 37H43V49H4Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M5 43Q7.3 33.5 9.6 43T14.2 43T18.8 43T23.4 43T28 43T32.6 43T37.2 43T42 43" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M16.5 24.5L22 17H31" fill="none" stroke="#F7DDB5" stroke-width="2.2"/>
   </g>
 </svg>

@@ -4,9 +4,9 @@ about: Improve the website, book or tools / Vylepšení webu, knihy nebo nástro
 title: "[Feature] "
 ---
 
-Adults only. This post is public. Leave out names, photos, schools, locations and contact details. Reply in Czech or English.
+Adults only. This post is public. Photos and short silent videos of the build are welcome. Hands may show. Leave out faces, names, children’s voices, schools, locations and contact details. Reply in Czech or English.
 
-Píše dospělý. Příspěvek je veřejný. Vynechte jména, fotky, školy, místa a kontakty. Stačí odpovědět česky nebo anglicky.
+Píše dospělý. Příspěvek je veřejný. Fotky a krátká videa výrobku bez zvuku uvítáme, ruce být vidět smí. Vynechte obličeje, jména, hlas dětí, školy, místa a kontakty. Stačí odpovědět česky nebo anglicky.
 
 - Who needs this and what are they trying to do? / Komu by funkce pomohla a s čím?
 - What gets in the way today? / Co vám dnes překáží?

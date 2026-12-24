@@ -1,6 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#ffc65c" d="M26 16h11l1 21 15 14-7 6-16-18Z"/>
-  <path fill="#ffdb83" d="M25 16h10l-2 23-15 18-7-6 14-16Z"/>
-  <ellipse cx="31" cy="15" rx="17" ry="10" fill="#ffb747"/>
-  <path d="M22 14q4-4 10-4" stroke="#fff4cc"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Split pin</title>
+  <g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27.9 18.8L31.9 17.7L36 28.3L54.6 47.4L55.7 52.9L50.4 51.5L32.7 34.1Z" fill="#DE9F2F" stroke="#8A5A12"/>
+    <path d="M23.8 20L29.2 18.5L32.9 31.1L29.2 57.6L25.3 62.6L22.8 57.5L26.7 31.9Z" fill="#FAC151" stroke="#8A5A12"/>
+    <path d="M27.8 24.7L29.6 31.1L26.5 54.9" fill="none" stroke="#FFF4C9"/>
+    <path d="M9 21.3Q11 28.1 29 22.9Q47.1 17.7 45.2 11Q40.5 1.5 24.2 6.2Q8 10.9 9 21.3Z" fill="#FAC151" stroke="#8A5A12"/>
+    <path d="M10.5 22.3Q19.1 22.3 28.1 19.8Q39.9 16.4 41.7 8.5Q43.7 9.9 44.3 11.2Q45.6 17.2 28.8 22Q13.9 26.3 10.5 22.3Z" fill="#DE9F2F"/>
+    <path d="M14 16.5Q16.2 12.4 21.6 10.5" fill="none" stroke="#FFF4C9" stroke-width="2.2"/>
+  </g>
 </svg>

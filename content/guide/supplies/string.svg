@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <circle cx="27" cy="31" r="22" fill="#FDAC86"/>
-  <path fill="none" d="M10 19q22 1 36 21M15 14q21 2 34 19M5 33q15-9 24-7M9 42q9-9 27-10M15 49q6-8 19-9M25 51q8-11 19-12M39 49c7 13 13-7 20 1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Ball of string</title>
+  <g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 49Q42 59 49 54.5T60 55" fill="none" stroke="#9C2F22" stroke-width="5.4"/>
+    <path d="M34 49Q42 59 49 54.5T60 55" fill="none" stroke="#FDAC86" stroke-width="2"/>
+    <circle cx="27" cy="28" r="22.5" fill="#FDAC86" stroke="#9C2F22"/>
+    <path d="M48.5 29.9A21.6 21.6 0 0 1 14.6 45.7Q41 43 48.5 29.9Z" fill="#F08A68"/>
+    <path d="M4.7 24.9Q27 24 34 49.4M6.3 19.2Q33 21 39.9 46.4M9.3 14.1Q38 17.5 44.7 41.9M13.5 10Q42 14.5 48 36.1" fill="none" stroke="#9C2F22" stroke-width="1.5"/>
+    <path d="M18.6 7.1Q43 10.5 49.5 29.2" fill="none" stroke="#9C2F22" stroke-width="1.5"/>
+    <path d="M4.7 31.1Q12 28.5 20.5 34.5M6.4 37.2Q15 34.5 24.5 39M10 42.8Q19.5 40.5 28 43.5M15.4 47.3Q25 46 31.3 48" fill="none" stroke="#9C2F22" stroke-width="1.5"/>
+  </g>
 </svg>
