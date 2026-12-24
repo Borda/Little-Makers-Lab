@@ -1,36 +1,36 @@
 title: Vozidla a doprava
 question: Jak se celá třída dostane na výlet, když se nevejde do jednoho autobusu?
 preview: Na obrázku také vidíš plachtové auto a kola různých velikostí.
-invitation: Vezeš zmrzlinu přes kopec a most. Jak ji dostaneš domů dřív, než roztaje?
+invitation: Koloběžka se rozjede po jednom odrazu. Autobus zabrzdí a tvoje tělo jede dál. Na ledu se kolo jen protáčí. Co dá vozidlo do pohybu a co ho zastaví?
 lessons:
   energy:
-    title: Kde se vzala energie na rozjezd?
-    principle: Ema couvne autíčkem k čáře. Tím napne gumičku a uloží do ní energii. Když autíčko pustí, část té energie se změní v pohyb.
+    title: Proč se autíčko rozjede samo?
+    principle: Ema couvne autíčkem k čáře. Zadní osa se přitom otáčí a navíjí na sebe gumičku. Gumička se napne a uloží energii. Když Ema autíčko pustí, gumička se stáhne, roztočí osu a auto vyrazí.
     cases:
       rubber-band-car:
         - Autíčko na gumičku
         - Gumička pod autem se zkracuje a roztáčí zadní osu. Dvě otočky ji natáhnou víc. Dojede auto dvakrát dál?
-      cable-car:
-        - Lanovka
-        - Zvednout kabinku do horní stanice stojí námahu. Cestou dolů ji pak pohání gravitace.
+      sledge:
+        - Sáňky na kopci
+        - Když táhneš sáňky nahoru, dáváš jim energii. Nahoře si sedneš a gravitace ti ji cestou dolů vrátí jako jízdu.
       sail-car:
         - Plachtové auto
-        - Vítr je proudící vzduch. Narazí do plachty a postrčí ji. Část energie větru tak rozjede auto.
-    sketch: Nakresli, odkud se kabinka rozjede sama.
+        - Vítr je proudící vzduch. Narazí do plachty a předá jí část své energie. Jak plachtu natočíš, aby auto dojelo co nejdál?
+    sketch: Nakresli dva kopce. Ze kterého se sáňky rozjedou rychleji?
   motion:
-    title: Proč auto jede i s volnou gumičkou?
+    title: Proč auto jede dál, i když ho nic netáhne?
     principle: Gumička už netáhne, a auto přesto jede dál. Jedoucí věc jede, dokud ji něco nezbrzdí. Co brzdí auto? Tření v osách a odpor vzduchu. Čím rychleji jede, tím dál dojede, než zastaví. Tomu, že věc sama jede dál, říkáme setrvačnost.
     cases:
       teddy-seat-belt:
         - Medvídek ve vozíku
-        - Vozík se zarazí o polštář. Medvídek letí dál, pokud ho spolu s vozíkem nezastaví pásek.
+        - Polštář zastaví vozík, ale medvídka nic nedrží. Jak daleko se posune? A jak daleko s pásem?
       balance-bike-stop:
         - Brzdění na odrážedle
-        - Boty se třou o zem a berou odrážedlu rychlost. Čím rychleji jedeš, tím dál dojedeš, než zastavíš.
-      felt-brake:
+        - Boty se třou o zem a berou odrážedlu rychlost. Kde zastavíš dřív, na asfaltu, nebo na trávě?
+      bike-brakes:
         - Brzdy na kole
-        - Špalíky se třou o ráfek jako plsť o kolo autíčka. Tření kolo zpomalí a ráfek se trochu zahřeje.
-    sketch: Nakresli, kam se při brzdění pohne míč.
+        - Zmáčkneš brzdu a špalíky se třou o ráfek. Tření kolo zpomalí a ráfek se trochu zahřeje.
+    sketch: Nakresli míč na podlaze autobusu. Kam se pohne, když autobus zabrzdí?
   drive:
     title: Jak pedály roztočí zadní kolo?
     principle: Nohou tlačíš na pedál. Velké ozubené kolo u pedálů táhne řetěz. Ten zabírá do zubů malého kolečka vzadu a roztočí s ním zadní kolo.
@@ -43,10 +43,9 @@ lessons:
         - Když šlapeš, řetěz táhne zadní kolo. Z kopce nešlapeš a kolo se točí volně dál, rychleji než pedály.
       wheel-size:
         - Dvě jízdní kola
-        - Při jedné otáčce bez prokluzu ujede kolo délku svého obvodu. O kolik dál dojede velké kolo než malé?
-    sketch: Nakresli, kudy putuje řetěz od pedálů.
+        - Řetěz otočí zadní kolo jednou dokola. Plášť se přitom kousek po kousku dotkne cesty celým obvodem. Jak daleko dojede velké kolo a jak daleko malé?
   paddle:
-    title: Jak se loďka odrazí od vody?
+    title: Jak se loďka rozjede po vodě?
     principle: Lopatka se zapře do vody a odhrne ji dozadu. Voda přitom tlačí lopatku stejně silně dopředu, a tak loďka pluje dopředu.
     cases:
       paddle-boat:
@@ -59,74 +58,70 @@ lessons:
         - Ploutve
         - Ploutve odhrnou při plavání víc vody dozadu než bosá chodidla. Voda tě proto posune silněji dopředu.
     sketch: Nakresli, kam se točí kolo loďky, která couvá.
+  grip:
+    title: Proč se kolo na místě protáčí?
+    principle: Šlapeš a zadní kolo tlačí zem dozadu. Na pevné cestě plášť díky tření neklouže. Zem ho zatlačí dopředu a jedeš. Bláto se ale odhrne dozadu, a tak se plášť nemá oč opřít a ty se skoro nehneš.
+    cases:
+      rubber-tyres:
+        - Gumové pneumatiky
+        - Gumička na víčku je jako pneumatika a opře se o desku jinak než hladký plast. Při které jízdě ze svahu se kolo otočí víc, s gumičkou, nebo bez ní?
+      puddle:
+        - Kaluž na silnici
+        - V rychlé jízdě se mezi pneumatiku a silnici může dostat voda. Guma se pak cesty nedotýká a nemá se oč opřít. Proto řidič v dešti zpomalí.
+      grit:
+        - Písek na ledu
+        - Zrnka písku vyčnívají nad hladký led. Podrážka se o ně zachytí a tolik neklouže.
   direction:
-    title: Co tě vede do zatáčky?
-    principle: Cesta se stáčí kolem stromu. Kam by jelo auto bez zatáčení? V zatáčce tlačí cesta na pneumatiky i do strany, směrem dovnitř zatáčky.
+    title: Proč auto zahne, když otočíš volantem?
+    principle: Volant natočí přední kola šikmo. Pneumatiky se opřou o cestu a cesta je tlačí do strany, směrem dovnitř zatáčky. Proto auto zahne. Bez zatáčení by jelo rovně ke stromu.
     cases:
       steering-axle:
         - Přední náprava
-        - Natočená kolečka vozíku se opřou o zem šikmo. Zem zatlačí do strany a vozík zatočí.
-      cardboard-snowplough:
-        - Sněžný pluh
-        - Pluh jede rovně, ale šikmá radlice tlačí sníh i do strany. Proto u kraje cesty roste val.
+        - Natočená kolečka autíčka se opřou o zem šikmo a zem je tlačí do strany. Kudy autíčko pojede, když nápravu natočíš víc?
       raft-rudder:
         - Lodička s kormidlem
-        - Natočené kormidlo odkloní proud vody. Voda na oplátku odstrčí záď lodičky na opačnou stranu.
-    sketch: Nakresli, kam by auto jelo bez zatáčení.
+        - Tady do strany netlačí cesta, ale voda. Proudí podél lodičky a opře se do šikmého kormidla i se zádí. Kam se stočí příď?
+      icy-bend:
+        - Zatáčka na ledu
+        - Hladký led zatlačí pneumatiky do strany jen málo. Auto pak jede skoro rovně, i když má kola natočená. Proto řidič před zatáčkou zpomalí.
   reversing:
     title: Proč se přívěs při couvání stáčí?
-    principle: Přívěs visí na oji, která se v kloubu u auta může natočit. Když auto jede dopředu, oj přívěs táhne a ten se srovná za autem. Když auto couvá, oj přívěs tlačí. Malá odchylka se tak zvětšuje.
+    principle: Přívěs drží na tyči zvané oj, která se u auta může natočit. Když auto jede dopředu, oj přívěs táhne a srovná ho za auto. Když auto couvá, šikmá oj tlačí přívěs i do strany. Malá odchylka se tak zvětšuje.
     cases:
       trailer-reversing:
         - Couvání s přívěsem
         - Couvající auto tlačí na oj. Posuň tečku na přívěsu o 1 cm vedle čáry. Jak daleko od čáry bude po couvání?
       bending-train:
         - Vláček do zatáčky
-        - Vozy spojuje očko z provázku, a tak se mohou natočit jako přívěs na oji. V zatáčce se jejich rohy přiblíží. Delší očko jim dá místo, aby se nedotkly.
+        - Vozy spojuje očko z provázku, a tak se mohou natočit jako přívěs na oji. V zatáčce se jejich vnitřní rohy přiblíží. Jak dlouhé očko jim nechá dost místa?
       truck:
         - Kamion s návěsem
         - Řidič couvá pomalu a pořád opravuje volant. Malou odchylku srovná dřív, než se návěs zalomí.
-    sketch: Nakresli, jak se přívěs srovná, když auto zase jede dopředu.
-  grip:
-    title: Proč se kolo na místě protáčí?
-    principle: Na pevné cestě se zadní kolo díky tření opře o zem. V blátě se může stát, že plášť odhrne bláto dozadu a ty se skoro nehneš.
-    cases:
-      rubber-tyres:
-        - Gumové pneumatiky
-        - Guma se k desce lepí a drží na ní. Kolo se pak po svahu valí a neklouže.
-      shoes:
-        - Boty v tělocvičně
-        - Když se na podrážku nalepí prach, bota se o podlahu netře čistou gumou. Hůř zabírá.
-      grit:
-        - Písek na ledu
-        - Zrnka písku vyčnívají nad hladký led. Podrážka se o ně zachytí a tolik neklouže.
-    sketch: Nakresli stopu kola, které v blátě klouže.
+    sketch: Nakresli, kde bude přívěs, když auto couvne ještě kousek.
   transport:
     title: Kolikrát pojede autobus?
-    principle: Na zastávce čeká dvanáct dětí. Minibus má šest míst pro cestující. Odveze první skupinku a vrátí se pro druhou. Kolikrát pojede plný a kolikrát prázdný?
+    principle: Na zastávce čeká dvanáct dětí, ale minibus má jen šest míst. Víc dětí se najednou nevejde, a tak odveze první skupinku a vrátí se pro druhou. Kolikrát pojede plný a kolikrát prázdný?
     cases:
       bus-capacity:
         - Školní výlet
         - V každém okně minibusu sedí jedno dítě. Kolik jízd s dětmi by bylo potřeba, kdyby byla volná jen čtyři místa?
-      transfer-timetable:
-        - Cesta s přestupem
-        - Přímý spoj jede 20 minut. S přestupem strávíš v autobusech 15 minut a 8 minut čekáš. Kterou cestou přijedeš dřív?
       parcel-loading:
         - Balíky v dodávce
-        - Řidička naloží balík pro první zastávku až nakonec. Hned u dveří ho najde, aniž by musela vyndat ostatní.
-    sketch: Nakresli cestu tam a prázdný autobus zpět.
+        - Do dodávky se vejdou balíky pro tři zastávky, a tak stačí jedna jízda. Který balík naložíš jako poslední, aby ostatním nestál v cestě?
+      shopping:
+        - Nákup z auta
+        - V autě je šest tašek a najednou uneseš dvě. Kolikrát půjdeš domů s nákupem a kolikrát zpátky s prázdnýma rukama?
   wheel-contact:
     title: Kdy se kolečko odlepí od země?
-    principle: Vozík na rovné desce stojí na čtyřech kolech. Desku pomalu nakloníš. Představ si, že z oranžové tečky visí nit se závažím. Tečka označuje těžiště vozíku. Když míří až za spodní kola, vozík se překlápí.
+    principle: Tíha táhne vozík rovně dolů, jako by z oranžové tečky visela nit se závažím. Té tečce říkáme těžiště. Dokud nit míří mezi kola, kola vozík podepřou. Když míří až za spodní kolo, tíha vozík překlopí a horní kolo se zvedne.
     cases:
-      rail-wheels:
-        - Vlak na kolejích
-        - Kola vlaku jsou uvnitř kolejí širší. Když dvojkolí uhne doleva, levé kolo ujede za otáčku víc. Dvojkolí se tak stočí zpátky doprostřed.
-      rocking-axle:
-        - Kámen na cestě
-        - Výkyvná náprava se může naklonit podle cesty. Pomůže udržet obě kola na nerovném povrchu.
       hillside-cart:
         - Kufr na střeše
-        - Náklad vysoko nad koly zvedne těžiště. Na stejném svahu se pak vozík snáz překlopí.
-    sketch: Kam ukáže nit s kufrem na podlaze?
-    check: Nakresli oba vozíky na stejném svahu. Spusť z každé oranžové tečky svislici. Která míří mimo kola?
+        - Kufr dáš na podlahu, nebo na střechu. Tečka se posune za ním. Se kterým nákladem se vozík na svahu překlopí dřív?
+      rocking-axle:
+        - Kámen na cestě
+        - Auto najede jedním kolem na kámen a nakloní se. Tečka se posune ke druhé straně. Kolik kol se teď ještě něčeho dotýká?
+      wide-stance:
+        - Rozkročení v tramvaji
+        - Tramvaj sebou škubne a ty se nakloníš. Když se rozkročíš, chodidla jsou dál od sebe. Nit z tvého těžiště pak snáz zůstane mezi nimi.
+    check: Nakresli na stejném svahu nízký a vysoký vozík. U každého vyznač těžiště a spusť z něj nit. Který se překlopí dřív?

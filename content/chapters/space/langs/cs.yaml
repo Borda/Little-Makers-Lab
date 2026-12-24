@@ -8,14 +8,13 @@ lessons:
     cases:
       day-and-night:
         - Ráno u okna
-        - Otáčením Země se tvoje město zase dostane na osvětlenou stranu. Nad východním obzorem se objeví Slunce.
+        - Země se celou noc otáčí a veze tvoje město zpátky ke světlu. Slunce pak vyjde nad východním obzorem. Jak otočíš míč ve světle baterky, aby na něm začalo ráno?
       pencil-sundial:
         - Sluneční hodiny
-        - Jak se Země otáčí, dopadá na tužku světlo z jiného směru. Stín se během dne posouvá od značky ke značce.
+        - Jak se Země otáčí, dopadá na tužku světlo z jiného směru, a tak se její stín posouvá. Jak daleko dojde jeho špička za půl hodiny?
       picnic:
         - Deka pod stromem
         - Země se od rána pootočila, a tak odpoledne svítí Slunce z jiné strany. Stín stromu se může z deky přesunout až za ni.
-    sketch: Označ na Zemi, kde se právě rozednívá.
   phases:
     title: Proč Měsíc dorůstá?
     principle: Včera úzký srpek, dnes o kousek širší. Slunce osvětluje polovinu Měsíce. Jak Měsíc obíhá kolem Země, mění se, kolik z té světlé poloviny vidíš.
@@ -25,28 +24,28 @@ lessons:
         - Při novu se Měsíc někdy dostane přesně mezi Slunce a Zemi. Kam na Zemi pak dopadne jeho stín?
       moon-phases:
         - První čtvrť
-        - Po čtvrtině oběhu od novu vidíš osvětlenou polovinu měsíčního kotouče. Druhá polovina zůstává ve tmě.
+        - Od novu urazil Měsíc čtvrtinu cesty kolem Země. Je v místě 2. Dej tam míček a rozsviť lampu místo Slunce. Jaký tvar patří do prázdného kroužku 2?
       full-moon:
         - Úplněk
         - Když je Měsíc na obloze naproti Slunci, ukazuje nám celou osvětlenou tvář. Vidíš kulatý kotouč.
-    sketch: Nakresli Měsíc mezi první čtvrtí a úplňkem.
-  starlight:
-    title: Proč hvězdy svítí různě jasně?
-    principle: Slunce je hvězda jako ty na noční obloze, jen je k nám mnohem blíž. Světlo se od hvězdy rozbíhá do všech stran. Čím dál doletí, tím větší plochu osvítí, a do tvého oka ho dopadne méně. Proto vzdálené hvězdy vidíš jen jako slabé tečky.
+    sketch: Nakresli, jak se tvar Měsíce změní, až bude putovat dál za úplněk.
+  changing-viewpoint:
+    title: Co se změní, když obejdeš lampu?
+    principle: Uprostřed pokoje svítí lampa. Díváš se na ni z jedné strany a vidíš za ní okno. Obejdeš ji a najednou je za ní skříň. Lampa stojí pořád stejně. Změnilo se jen místo, odkud se díváš, a tak lampu vidíš proti jiné části pokoje. Čím je věc blíž, tím víc se proti pozadí posune, když se pohneš.
     cases:
-      star-brightness:
-        - Skvrna od baterky
-        - Posviť na papír. Vzdaluj ho od baterky. Když se světelná skvrna zvětší, na každý čtvereček zbude méně světla.
-      beam:
-        - Čtyři políčka
-        - Na obrázku dopadá stejný svazek paprsků ve dvojnásobné vzdálenosti na čtyřikrát větší plochu.
-      tilted-seasons:
-        - Léto a zima
-        - V létě dopadají polední paprsky strmě a zahřejí malou plochu. V zimě se stejné světlo rozlije šikmo na větší plochu a hřeje méně. Blíž ke Slunci přitom v létě nejsme.
-    sketch: Nakresli, kam paprsky poletí dál.
+      moon-from-a-car:
+        - Měsíc jede s autem
+        - Z auta se zdá, že s tebou Měsíc jede. Stromy u silnice ubíhají, protože jsou blízko. Měsíc je tak daleko, že se pohled na něj skoro nezmění.
+      pencil-parallax:
+        - Tužka u okna
+        - Každé oko se dívá na tužku trochu odjinud. Zavři jedno, pak druhé, a tužka před pozadím poskočí. Kam ji dáš, aby skočila nejdál?
+      lunar-rotation:
+        - Cesta kolem židle
+        - Obcházej židli a stále se na ni dívej. Za ní uvidíš pokaždé jinou část pokoje. Kolikrát za jedno kolo budeš čelem i ke dveřím?
+    check: Nakresli lampu mezi dvě děti. Za jedním je okno, za druhým skříň. Kdo uvidí za lampou okno?
   star-patterns:
     title: Jsou hvězdy v souhvězdí u sebe?
-    principle: Z okna vidíš dva stromy zdánlivě vedle sebe. Venku zjistíš, že jeden roste o hodně dál. Také hvězdy v souhvězdí mohou být od nás různě daleko. Ze Země vidíme jejich obrazec tak, jak se nám z našeho místa promítá na oblohu.
+    principle: Z okna vidíš dva stromy zdánlivě vedle sebe. Venku zjistíš, že jeden roste o hodně dál. Také hvězdy v souhvězdí mohou být od nás různě daleko. Ze Země se ale na ně díváš skoro stejným směrem, a tak ti na obloze připadají u sebe.
     cases:
       trees-from-a-window:
         - Stromy za oknem
@@ -58,31 +57,29 @@ lessons:
         - Hvězdy na nitích
         - Zavěs papírové kuličky různě daleko za sebe. Zepředu tvoří souhvězdí. Posuň hlavu doleva. Které kuličky si vymění místo? Která je doopravdy nejblíž?
     sketch: Nakresli, jaký obrazec podle tebe uvidíš z boku.
-  changing-viewpoint:
-    title: Co se změní, když obejdeš lampu?
-    principle: Uprostřed pokoje svítí lampa. Díváš se na ni z jedné strany a vidíš za ní okno. Obejdeš ji a najednou je za ní skříň. Lampa stojí pořád stejně. Změnilo se jen místo, odkud se díváš, a tak lampu vidíš proti jiné části pokoje. Čím je věc blíž, tím víc se proti pozadí posune, když se pohneš.
+  starlight:
+    title: Proč hvězdy svítí různě jasně?
+    principle: Slunce je hvězda jako ty na noční obloze, jen je k nám mnohem blíž. Světlo se od hvězdy rozbíhá do všech stran. Čím dál doletí, tím větší plochu osvítí, a do tvého oka ho dopadne méně. Proto vzdálené hvězdy vidíš jen jako slabé tečky. Některé hvězdy navíc samy svítí silněji.
     cases:
-      moon-from-a-car:
-        - Měsíc jede s autem
-        - Z auta se zdá, že s tebou Měsíc jede. Stromy u silnice ubíhají, protože jsou blízko. Měsíc je tak daleko, že se pohled na něj skoro nezmění.
-      pencil-parallax:
-        - Tužka u okna
-        - Každé oko vidí tužku trochu odjinud. Čím blíž ji držíš, tím víc se vůči vzdálenému pozadí zdánlivě posune.
-      lunar-rotation:
-        - Cesta kolem židle
-        - Když se při obcházení stále díváš na židli, otočíš se i kolem sebe. Měsíc nám podobně ukazuje stejnou stranu.
-    sketch: Co uvidíš za lampou po půl okruhu?
-    check: Nakresli lampu mezi dvě děti. Za jedním je okno, za druhým skříň. Kdo uvidí za lampou okno?
+      star-brightness:
+        - Skvrna od baterky
+        - Světlo z baterky se cestou k papíru rozbíhá jako světlo hvězdy. Posviť na papír zblízka a pak z větší výšky. Kdy bude skvrna nejjasnější?
+      car-headlights:
+        - Auto v noci
+        - Světla dalekého auta vypadají slabě. Jak se auto blíží, rozběhne se jejich světlo cestou k tobě míň. Do oka ti ho dopadne víc, a proto vypadají jasnější.
+      tilted-seasons:
+        - Léto a zima
+        - Rozlité světlo hřeje méně. V létě dopadají polední paprsky strmě, v zimě šikmo. Blíž ke Slunci v létě nejsme. Jak posvítíš na míč, aby byla skvrna co nejmenší?
   gravity:
     title: Proč Měsíc nespadne na Zemi?
     principle: Představ si, že kolem ruky krouží míček na provázku. Provázek ho táhne k ruce, a míček přesto krouží. Země stejně táhne k sobě Měsíc, jen bez provázku. Měsíc ale letí rychle bokem, a tak ho tah jen stáčí do kruhu. Pořád k Zemi padá a pořád ji míjí.
     cases:
       gravity-well:
         - Kulička v jamce
-        - Svah látky stáčí kuličku k pomeranči. Rychleji šťouchnutá stihne víc kol, než ji látka zabrzdí. Měsíc ve vesmíru nic nebrzdí, a tak obíhá dál.
+        - Svah látky stáčí kuličku k pomeranči, a tak krouží. Látka ji ale brzdí. Měsíc ve vesmíru nic nebrzdí, a tak obíhá dál. Kolik kol stihne kulička po slabém a po silném šťouchnutí?
       binary-stars:
         - Tanec dvojhvězdy
-        - Dvě hvězdy se navzájem přitahují a obě letí bokem. Proto obíhají kolem společného bodu. Těžší hvězda opisuje menší kruh.
+        - Dvě hvězdy se navzájem přitahují a obě letí bokem. Proto obíhají kolem společného bodu. Která opíše větší kruh, když je jedna těžší?
       carousel:
         - Řetízkový kolotoč
         - Řetěz táhne sedačku ke středu, a tak sedačka letí v kruhu. Kdyby řetěz povolil, sedačka by vyrazila ve směru, kterým právě letěla, a zároveň by padala dolů.
@@ -93,11 +90,11 @@ lessons:
     cases:
       sky-map:
         - Mapa oblohy
-        - Otoč mapou kolem Polárky ve směru zdánlivého pohybu hvězd. Hvězdy blízko ní opisují malé kruhy a nikdy nezajdou za obzor.
+        - Otáčej mapou kolem Polárky, jako se ti zdánlivě točí obloha. Které hvězdy zajdou za obzor a které zůstanou vidět celou noc?
       swivel-chair:
         - Na otáčecí židli
         - Když se točíš na otáčecí židli, zdá se ti, že pokoj běží kolem tebe opačným směrem. Točíš se ale ty.
       star-trails:
         - Hvězdné oblouky
-        - Fotoaparát na stativu nechá závěrku otevřenou celou hodinu. Země se s ním mezitím pootočí, a tak každá hvězda nakreslí oblouk kolem Polárky.
+        - Fotoaparát na stativu nechá závěrku dlouho otevřenou. Země se s ním mezitím pootočí, a tak každá hvězda nakreslí oblouk kolem Polárky.
     sketch: Nakresli, kde bude Velký vůz za půl otáčky oblohy.

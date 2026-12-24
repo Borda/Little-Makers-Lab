@@ -4,20 +4,20 @@
     <g id="guide" stroke="#153449" stroke-linejoin="round" stroke-width="5">
       <rect x="16" y="46" width="468" height="252" rx="8" fill="#fae2bd"/>
       <path d="M214 98H484V134H214ZM214 210H484V246H214Z" fill="#52b9a7"/>
-      <circle cx="124" cy="172" r="54" fill="none" stroke="#246377" stroke-dasharray="9 7" stroke-width="4"/>
+      <path d="M178.0 172.0L177.2 181.1M175.3 189.0L171.6 197.4M167.3 204.3L161.2 211.1M154.9 216.3L147.0 220.9M139.4 223.8L130.4 225.6M122.3 226.0L113.2 224.9M105.4 222.7L97.1 218.8M90.4 214.2L83.7 208.0M78.8 201.5L74.4 193.4M71.8 185.8L70.2 176.7M70.1 168.6L71.5 159.6M73.9 151.8L78.0 143.6M82.8 137.1L89.3 130.6M95.9 125.9L104.1 121.8M111.9 119.4L120.9 118.1M129.1 118.2L138.1 119.9M145.8 122.6L153.8 127.0M160.2 131.9L166.5 138.6M171.0 145.4L174.8 153.7M177.0 161.5L178.0 170.6" fill="none" stroke="#246377" stroke-width="4"/>
       <rect x="43" y="154" width="162" height="36" rx="2" fill="#ff815b"/>
       <circle cx="124" cy="172" r="8" fill="#ffcc5e"/>
       <path d="M349 272H457M349 258V286M457 258V286" stroke="#2073b5"/>
       <path fill="#2073b5" stroke="none" d="M349 272l19-9v18ZM457 272l-19 9v-18Z"/>
-      <path d="M49 105Q124 30 189 94" fill="none" stroke="#176fb3" stroke-width="9" stroke-linecap="round"/>
-      <path fill="#176fb3" stroke="none" d="M200 106l-38-9 20-23Z"/>
+      <path d="M49 105Q124 30 189 94" fill="none" stroke="#066E69" stroke-width="9" stroke-linecap="round"/>
+      <path fill="#066E69" stroke="none" d="M200 106l-38-9 20-23Z"/>
     </g>
     <g id="link" stroke="#153449" stroke-width="4">
       <rect x="153" y="136" width="126" height="72" rx="3" fill="#72b9f4"/>
       <rect x="-18" y="154" width="216" height="36" rx="3" fill="#ffd175"/>
       <circle cy="172" r="9" fill="#fff3cd"/>
       <circle cx="180" cy="172" r="9" fill="#fff3cd"/>
-      <path d="M279 212V255" stroke="#2073b5" stroke-dasharray="7 6"/>
+      <path d="M279 212V255" stroke="#2073b5"/>
     </g>
   </defs>
   <rect x="4" y="12" width="992" height="336" rx="32" fill="#e5f4fc"/>

@@ -1,6 +1,6 @@
 room-plan:
   family: Vyber místo pro postel. Spočítej volná pole mezi ní a stolem. Po posunu postele podle návodu je spočítej znovu. Kdy je místa víc?
-  discovery: Ze stejné polohy posuň postel jednou o 2 mm a jednou o 4 mm. Porovnej počet volných polí ke stolu.
+  discovery: Ze stejné polohy posuň postel jednou o 1 pole a jednou o 2 pole. Porovnej počet volných polí ke stolu.
 constant-perimeter:
   family: Vyber výběh pro králíka. Zkus ze stejného provázku udělat výběh s více políčky uvnitř. Který vyhraje?
   discovery: Ze stejného provázku udělej obdélníky široké 1 a 2 políčka. Kolik polí navíc má širší výběh?
@@ -9,7 +9,7 @@ tile-pattern:
   discovery: Nech stejnou trojici, ale začni druhým dílkem a poslední přidej na konec. Jak se změní dílek na 11. místě?
 measuring-pi:
   family: Vyber víčko a vyznač na proužku, kam podle tebe dosáhne jedna otočka. Obtoč proužek kolem víčka. Jak daleko je čárka od tipu?
-  discovery: Na stejném víčku porovnej těsný a volný proužek. O kolik se změní vypočtený poměr obvodu k průměru?
+  discovery: Na stejném víčku porovnej těsný a volný proužek. O kolik milimetrů se změní krátký kousek na konci?
 tangram-cat:
   family: Vyber kočičí pózu. Tipni její výšku. Slož ji ze všech sedmi dílků bez překryvu. Jak vysoká je podle pravítka?
   discovery: Otoč jednu hotovou kočku o čtvrt otáčky bez posunu dílků. Porovnej novou výšku s původní šířkou.
@@ -23,7 +23,7 @@ palm-area:
   family: Tipni, kolik celých polí se vejde do obrysu tvé dlaně. Označ každé celé pole. Jak se počet liší od tipu?
   discovery: Na témže obrysu počítej krajní políčka nejdřív po půlkách a pak po čtvrtinách. O kolik se změní odhad?
 clay-sections:
-  family: Vyber řez pro razítko. Nakresli tvar, který čekáš. Až dospělý rozřízne váleček, obkresli řez. Jak se tvary liší?
+  family: Vyber čáru B nebo C. Každý nakreslí tvar, který čeká. Až dospělý rozřízne váleček, obkresli řez. Jak se tvary liší?
   discovery: Dospělý udělá stejně šikmé řezy dvěma stejnými válečky, jednou středem a jednou u konce. Porovnej obrysy.
 box-volume:
   family: Vyber, kolik vrstev zásilek naložíš. Tipni počet kostek. Postav stejně velké vrstvy a zkontroluj součet.
@@ -35,14 +35,14 @@ mobius-strip:
   family: Představ si čáru jako dráhu pro vláček. Vyber smyčku a doma předveď, kdy se vláček vrátí na tečku.
   discovery: Přidej k jedné půlotáčce ještě jednu. Jak se změní počet průchodů přes spoj při jízdě středem pásu?
 two-focus-ellipse:
-  family: Vyber rozestup fixů. Tipni rozdíl délky a šířky dráhy. Dospělý drží oba fixy svisle. Nakresli ovál a změř ho v obou směrech.
-  discovery: Se stejnou smyčkou zkus rozestupy fixů 2 a 5 cm. Změř, o kolik je každý ovál delší než širší.
+  family: Vyber rozestup fixů. Tipni rozdíl délky a šířky dráhy. Pomocník drží oba fixy svisle. Nakresli ovál po půlkách a změř ho v obou směrech.
+  discovery: Se stejnou smyčkou zkus rozestup fixů 4 cm. Tipni a změř, o kolik se liší délka oválu podél čáry a napříč.
 gapless-mosaic:
   family: Navrhni podlahu pro domeček. Otoč trojúhelníky podle sebe a ukaž, kde podlaha prosvítá.
-  discovery: Zakryj dva čtverce čtyřmi trojúhelníky. Otoč jen jeden a spočítej, kolik čtverců zůstane celých zakrytých.
+  discovery: Zakryj dvě pole čtyřmi trojúhelníky. Otoč jen jeden a spočítej, kolik polí zůstane celých zakrytých.
 snowflake-symmetry:
-  family: Vyber přehyb, kde podle tebe odraz doplní vločku. Dospělý tam podrží zrcátko. Které zářezy na sebe navazují?
-  discovery: Na stejné vločce s dospělým srovnej odraz na přehybu a mimo něj. Které zářezy v odrazu navazují?
+  family: Vyber čáru přes střed, kde podle tebe odraz doplní vločku. Postav tam zrcátko. Které zářezy na sebe navazují?
+  discovery: Na stejné vločce srovnej odraz na přehybu a mimo něj. Najdeš osu i tam, kde žádný přehyb není?
 box-ant:
   family: Vyber dvojici stěn pro mravence. Tipni nejkratší trasu mezi značkami. Změř ji na rozložených stěnách a porovnej s další trasou.
   discovery: Na stejné dvojici stěn změř přímou cestu a cestu s oklikou přes roh. O kolik je oklika delší?
@@ -60,13 +60,13 @@ triangle-angles:
   discovery: Přeskup stejné tři rohy a znovu přilož pravítko. Jak se změní krajní hrana, když vyměníš pořadí barev?
 one-stroke-drawing:
   family: Vyber start v domečku. Projdi prstem každou čáru právě jednou. Kde skončíš? Když uvázneš, zkus jiný start.
-  discovery: Na kopii vynech spodní čáru a zkus svůj původní start. Kde teď prst skončí nebo uvázne?
+  discovery: Na spodní čáru polož fazoli předem, ta už neplatí. Zkus svůj původní start. Kde teď prst skončí nebo uvázne?
 picture-without-stretching:
   family: Vyber mřížku pro plakát s kulatým míčem. Nakresli míč podle návodu. Jsou šířka a výška stejné?
   discovery: Nech políčko široké 1 cm a jeho výšku zdvojnásob. O kolik se změní stoupání čáry na 2 cm?
 circle-centre:
   family: Dej na kruh tečku tam, kde bys postavil střed kolotoče. Doma ukaž, jak blízko byl tvůj tip.
-  discovery: Porovnej přesný přehyb s vychýleným na stejné kopii. U kterých bodů se změní mezera od hrotu kružítka?
+  discovery: Porovnej přesný přehyb s vychýleným na dvou stejných kruzích. Ke kterým bodům se změní vzdálenost od křížku?
 arm-reach-map:
   family: Vyber cíl pro doručení vzkazu. Dosáhne tam špička ramene s přelepeným loktem? Odlep pásku a zkus stejný cíl znovu.
   discovery: Na mapu přikresli cíl. Zkus ho se zajištěným i volným loktem bez posunu ramene. V které poloze špička dosáhne?
@@ -77,5 +77,14 @@ paper-flexagon:
   family: Vyber, kde papír podle návodu sevřeš. Při odporu povol. Otevře se střed a objeví se nová plocha?
   discovery: Začni ze stejné plochy a změň jen místo sevření. Který pokus otevře střed a kterou plochu ukáže?
 walk-through-card:
-  family: Vyber oko a tipni nejširšího cestujícího, který projde. Zkoušej kartičky od nejmenší, naplocho a bez tahu. Vyšel tip?
-  discovery: Se stejnými kartičkami porovnej A a B. O kolik se liší šířka největší kartičky, která projde naplocho?
+  family: Vyberte plyšáka a tipněte, kterým okem projde. Opatrně ho provlékněte okem A i B. Vyšel tip?
+  discovery: Natáhni oka A a B a změř je. O kolik centimetrů se jejich délky liší?
+circling-paper-cup:
+  family: "Rozsaďte plyšáky kolem kelímku. Každý si jednoho vybere a tipne si, jak kelímek položit, aby k němu dojel. Komu se to povede?"
+  discovery: "Postrkuj ležící kelímek pořád dál, i když se zastaví. Kam až tě dovede?"
+six-cup-flower:
+  family: "Postavte každý svou květinu. Jeden vybere pro druhého prostředek: kelímek, ruličku, nebo misku. Všichni tipnou počet lístků a pak stavějí."
+  discovery: "Najdi doma jinou skupinu stejných kulatých věcí, třeba talíře. Kolik se jich vejde těsně kolem jedné?"
+rolling-print-tube:
+  family: "Zahrajte si na stopaře. Jeden tajně překutálí jeden z válečků po hladké cestě, ostatní podle stop poznají, který to byl."
+  discovery: "Najdi doma jinou kulatou věc se vzorkem na boku a převal ji po modelíně. Kde se vzorek vrátí?"

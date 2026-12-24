@@ -4,22 +4,22 @@
 
 - principle: Each ball in a mixed bag has the same chance of being picked blind.[^1] When every ball is equally likely, the chance of a colour is the number of balls of that colour divided by all the balls, so three yellow and one blue make yellow three times as likely.[^2] "About three times as often" is the long-run share: the more draws, the closer the counted shares come to it.[^3]
 - case names: Slips of the same size that are well mixed are equally likely to be picked.[^1] Simplified: "no slip is easier to find by touch" is a property of the activity, not of a source.
-- case fortune-wheel: A three-quarter field covers three of four equal directions, so it is hit three times as often as the quarter.[^2] Simplified: this assumes the clip stops in each direction with equal chance, and no source about spinners was opened.
-- case colour-draw: Putting the card back means the draws are independent, so the chances do not change.[^4][^5]
-
-## 🔬 paths
-
-- principle: Two dice give 36 equally likely ordered pairs.[^7] Seven can be made by six pairs and twelve only by 6 + 6, so seven is more likely.[^6][^8][^9]
-- case dice-sums: Counting the pairs for 2, 7 and 12 gives 1, 6 and 1 ways.[^8][^9] In a short series another total can still win, because the counted shares only approach the expected ones as the repeats grow.[^3]
-- case galton-board: With 4 rows there are 2^4 = 16 equally likely paths, and the five bins get 1, 4, 6, 4 and 1 of them.[^10][^11][^12] With few balls luck decides.[^13] Simplified: this is the ideal board with fair, independent turns, and the cardboard board only approaches it.
-- case coins: Two coins have four outcomes, HH, TH, HT and TT, and one head and one tail is the two outcomes HT and TH.[^14][^15]
+- case fortune-wheel: A three-quarter field covers three of four equal directions and the narrow one covers the fourth.[^2] Simplified: this assumes the clip stops in each direction with equal chance, and no source about spinners was opened.
+- case colour-draw: Putting the card back means the draws are independent, so every draw starts from the same choice.[^4][^5]
 
 ## 🔬 combinations
 
 - principle: When one choice is followed by another, the numbers of ways multiply, so two shirts with two pairs of trousers make 2 × 2 = 4 outfits.[^16][^17]
-- case ice-cream: Three flavours and two holders make 3 × 2 = 6 orders.[^16][^17]
+- case ice-cream: Four flavours and two holders make 4 × 2 = 8 orders.[^16][^17]
 - case flag: Three colours for the top and then two remaining colours for the bottom make 3 × 2 = 6 flags.[^17][^18]
-- case paper-wardrobe: Each shirt goes with each pair of trousers, so a fourth shirt adds two outfits and 4 × 2 = 8 in all.[^16][^17]
+- case paper-wardrobe: Each shirt goes with both pairs of trousers, so three shirts make 3 × 2 = 6 outfits and a fourth adds two more.[^16][^17]
+
+## 🔬 paths
+
+- principle: Tossing a large and a small coin, like a dime and a nickel, has four outcomes, and two of them show one head and one tail.[^14][^15] Heads and tails are equally likely on a fair coin.[^37] Two outcomes of four against one of four makes the mixed result twice as likely.[^2] "About twice as often" is the long-run share.[^3] The star stands for heads and the number for tails.
+- case dice-sums: Two dice give 36 equally likely ordered pairs.[^7] A total with more pairs is more likely, and only 1 + 1 makes two.[^6][^8]
+- case galton-board: At every peg the ball goes left or right, and the number of paths differs from bin to bin.[^10][^11][^12] With few balls luck decides.[^13] Simplified: this is the ideal board with fair, independent turns, and the cardboard board only approaches it.
+- case rock-paper-scissors: Three signs for one player and three for the other make 3 × 3 = 9 pairs.[^17] Three of them are the same sign twice, and the other six split equally between the players, by listing the pairs. Simplified: real players rarely choose at random, and no source about the game was opened.
 
 ## 🔬 place-value
 
@@ -33,7 +33,7 @@
 - principle: To estimate a large count, count one small part and multiply by the number of such parts.[^26] Multiplication is repeated addition, so three plates of five make 3 × 5 = 15.[^27] Simplified: the guess holds only when the counted part looks like the rest.
 - case block-chart: A sample that is too small may be unreliable, so an estimate from three votes can miss.[^28]
 - case windows: One floor counted and the other floors alike make the total by multiplication, as in counting one square and multiplying.[^26][^27]
-- case estimating-quantities: Ten ones are bundled into one ten, so counting caps in tens and adding the leftovers is the same bundling.[^19]
+- case estimating-quantities: One layer counted and multiplied by the number of layers gives the estimate, as with one square.[^26] Ten ones are bundled into one ten, so counting caps in tens and adding the leftovers is the same bundling.[^19] Simplified: loose caps do not lie in even layers, so the product is only a guess.
 
 ## 🔬 mean-and-median
 
@@ -44,10 +44,10 @@
 
 ## 🔬 equal-parts
 
-- principle: A fraction represents parts of a whole,[^32] and 4 of 8 equal slices cover half a pizza.[^36] The diagram compares pizzas of the same size. If one pizza is larger, its half covers more area even though both shares are one half.
-- case equal-strength-juice: One spoon in 4 of water and 2 in 8 are equal fractions, so they have the same value.[^35] Simplified: that equal shares of syrup taste the same follows from the equal fraction, and no source about taste was opened.
-- case envelope-unknown: 14 − 2 = 12 cards are in the envelopes, and 12 ÷ 3 = 4 each. This is plain arithmetic on the numbers in the card.
-- case paper-pizza: Two quarters and four eighths of the same pizza have the same value.[^35][^36] Cutting each quarter in two doubles the number of pieces without changing the amount of pizza.
+- principle: A fraction represents parts of a whole,[^32] and any thing can be the whole that is cut into equal parts.[^38] Fractions can be compared only when they refer to a whole of the same size,[^39] so half of a larger pizza is the larger amount.
+- case half-glass: Half of a glass that holds more is more water, by the same reasoning.[^38][^39] This is arithmetic: half of 4 dl is 2 dl and half of 2 dl is 1 dl.
+- case teddy-picnic-shares: 8 ÷ 2 = 4 and 8 ÷ 4 = 2, so more sharers get smaller equal shares. This is plain arithmetic on the numbers in the case.
+- case paper-pizza: Cutting each quarter in two doubles the number of pieces without changing the amount of pizza, so four eighths cover half.[^35][^36]
 
 [^1]: 3.1 Terminology, Introductory Statistics 2e, OpenStax (Rice University). <https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology>. "Equally likely means that each outcome of an experiment occurs with equal probability." Fetched 2026-12-15.
 
@@ -59,13 +59,23 @@
 
 [^5]: 3.2 Independent and Mutually Exclusive Events, Introductory Statistics 2e, OpenStax (Rice University). <https://openstax.org/books/introductory-statistics-2e/pages/3-2-independent-and-mutually-exclusive-events>. "The outcome of the first roll does not change the probability for the outcome of the second roll." Fetched 2026-12-15.
 
+[^16]: 9.5 Counting Principles, College Algebra 2e, OpenStax (Rice University). <https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles>. "there are a total of 12 possible choices of one each" Fetched 2026-12-15.
+
+[^17]: 7.1 The Fundamental Counting Principle, Data and Chance, Prince George's Community College (LibreTexts). <https://math.libretexts.org/Courses/Prince_Georges_Community_College/MAT_1160:_Data_and_Chance/07:_Counting_Techniques/7.01:_The_Fundamental_Counting_Principle>. "This principle extends to any number of consecutive events by multiplying the number of outcomes for each event." Fetched 2026-12-15.
+
+[^18]: 9.5 Counting Principles, College Algebra 2e, OpenStax (Rice University). <https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles>. "ways after the first event has occurred" Fetched 2026-12-15.
+
+[^14]: 3.1 Terminology, Introductory Statistics 2e, OpenStax (Rice University). <https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology>. "the sample space is { HH , TH , HT , TT }" Fetched 2026-12-15.
+
+[^15]: 3.1 Terminology, Introductory Statistics 2e, OpenStax (Rice University). <https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology>. "There are two outcomes that meet this condition { HT , TH }" Fetched 2026-12-15.
+
+[^37]: 3.1 Terminology, Introductory Statistics 2e, OpenStax (Rice University). <https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology>. "If you toss a fair coin, a Head (H) and a Tail (T) are equally likely to occur." Fetched 2026-12-24.
+
 [^7]: 7.5 Basic Concepts of Probability, Contemporary Mathematics, OpenStax (Rice University). <https://openstax.org/books/contemporary-mathematics/pages/7-5-basic-concepts-of-probability>. "each of the 36 ordered pairs in the table represent an equally likely outcome." Fetched 2026-12-15.
 
 [^6]: 7.5 Basic Concepts of Probability, Contemporary Mathematics, OpenStax (Rice University). <https://openstax.org/books/contemporary-mathematics/pages/7-5-basic-concepts-of-probability>. "When you roll two dice, some outcomes (like rolling a sum of seven) are more likely than others (rolling a sum of twelve)." Fetched 2026-12-15.
 
 [^8]: Two Dice, NRICH (University of Cambridge). <https://nrich.maths.org/problems/two-dice>. "$7$ (A=$1$ and B=$6$; A=$2$ and B=$5$; A=$3$ and B=$4$; A=$4$ and B=$3$; A=$5$ and B=$2$; A=$6$ and B=$1$)" Fetched 2026-12-15.
-
-[^9]: Two Dice, NRICH (University of Cambridge). <https://nrich.maths.org/problems/two-dice>. "$12$ (A=$6$ and B=$6$)" Fetched 2026-12-15.
 
 [^10]: Galton Board, Science Playground, Bhaktapur. <https://science-playground.com/exhibits/ma-galton-board>. "At every peg a ball goes left or right, like a coin toss." Fetched 2026-12-15.
 
@@ -74,16 +84,6 @@
 [^12]: Galton Board, Science Playground, Bhaktapur. <https://science-playground.com/exhibits/ma-galton-board>. "the five columns get 1, 4, 6, 4 and 1 of them" Fetched 2026-12-15.
 
 [^13]: Galton Board, Science Playground, Bhaktapur. <https://science-playground.com/exhibits/ma-galton-board>. "with so few, luck decides." Fetched 2026-12-15.
-
-[^14]: 3.1 Terminology, Introductory Statistics 2e, OpenStax (Rice University). <https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology>. "the sample space is { HH , TH , HT , TT }" Fetched 2026-12-15.
-
-[^15]: 3.1 Terminology, Introductory Statistics 2e, OpenStax (Rice University). <https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology>. "There are two outcomes that meet this condition { HT , TH }" Fetched 2026-12-15.
-
-[^16]: 9.5 Counting Principles, College Algebra 2e, OpenStax (Rice University). <https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles>. "there are a total of 12 possible choices of one each" Fetched 2026-12-15.
-
-[^17]: 7.1 The Fundamental Counting Principle, Data and Chance, Prince George's Community College (LibreTexts). <https://math.libretexts.org/Courses/Prince_Georges_Community_College/MAT_1160:_Data_and_Chance/07:_Counting_Techniques/7.01:_The_Fundamental_Counting_Principle>. "This principle extends to any number of consecutive events by multiplying the number of outcomes for each event." Fetched 2026-12-15.
-
-[^18]: 9.5 Counting Principles, College Algebra 2e, OpenStax (Rice University). <https://openstax.org/books/college-algebra-2e/pages/9-5-counting-principles>. "ways after the first event has occurred" Fetched 2026-12-15.
 
 [^20]: 4.1 Hindu-Arabic Positional System, Contemporary Mathematics, OpenStax (Rice University). <https://openstax.org/books/contemporary-mathematics/pages/4-1-hindu-arabic-positional-system>. "uses the digits 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9, and also employs place value based on powers of 10" Fetched 2026-12-15.
 
@@ -111,6 +111,10 @@
 
 [^32]: 4.1 Visualize Fractions, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions>. "A fraction is a way to represent parts of a whole." Fetched 2026-12-15.
 
-[^36]: 4.1 Visualize Fractions, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions>. "shows a second pizza of the same size, cut into eight pieces" Fetched 2026-12-15.
+[^38]: 3.4 The Whole as a Unit, Conceptual Mathematics in Society, Northern Illinois University (LibreTexts). <https://math.libretexts.org/Courses/Northern_Illinois_University/Conceptual_Mathematics_in_Society/03:_Fractions/3.04:_The_Whole_as_a_Unit-_Fraction_Comparison_and_Arithmetic_Sequences>. "we can take anything, cut it into equal-sized pieces, and talk about fractions of that whole." Fetched 2026-12-24.
+
+[^39]: Grade 3, Unit 5, Lesson 14: How Do You Compare Fractions?, Illustrative Mathematics (Kendall Hunt). <https://im.kendallhunt.com/k5/teachers/grade-3/unit-5/lesson-14/preparation.html>. "They also learn that comparisons are valid only when the fractions being compared refer to the same size whole." Fetched 2026-12-24.
 
 [^35]: 4.1 Visualize Fractions, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions>. "Equivalent fractions are fractions that have the same value." Fetched 2026-12-15.
+
+[^36]: 4.1 Visualize Fractions, Prealgebra 2e, OpenStax (Rice University). <https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions>. "shows a second pizza of the same size, cut into eight pieces" Fetched 2026-12-15.

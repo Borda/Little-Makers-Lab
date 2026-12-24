@@ -22,6 +22,7 @@
   <use xlink:href="#cabin" x="904" y="130"/>
   <use xlink:href="#cart" transform="translate(204 212) rotate(-38)"/>
   <use xlink:href="#cart" transform="translate(676 210) rotate(-28)"/>
-  <path d="M441 146V298H327M943 146V298H829" fill="none" stroke="#1770b0" stroke-width="5" stroke-dasharray="11 8"/>
-  <path d="M426 149H456M928 149H958" stroke="#1770b0" stroke-width="5"/>
+  <path d="M441 137V301M427 137H455M427 301H455M943 137V301M929 137H957M929 301H957" fill="none" stroke="#1770b0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M-134 -28H-68M-84 -41L-68 -28L-84 -15" transform="translate(204 212) rotate(-38)" fill="none" stroke="#066E69" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-118 -28H-68M-84 -41L-68 -28L-84 -15" transform="translate(676 210) rotate(-28)" fill="none" stroke="#066E69" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

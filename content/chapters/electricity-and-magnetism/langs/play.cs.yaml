@@ -5,7 +5,7 @@ lemon-battery:
   family: Vyber počet citronů pro světelný signál. Dívej se z boku a v zápisu zakroužkuj každý tým, který se rozzáří.
   discovery: Ze zápisu najdi nejmenší počet citronů, u kterého ze stejného místa vidíš záři. Který řádek tě o tom přesvědčí?
 static-comb:
-  family: Vyber značku, u které čekáš skok. Dospělý drží kartonek. Po zkoušce udělej u značky tečku, pokud papírek vyskočil.
+  family: Vyber rysku, u které čekáš skok. Kdo chce, tipne si taky. Po zkoušce udělej u rysky tečku, pokud papírek vyskočil.
   discovery: Zachovej výšku, kde papírek vyskočil. S novými stejně velkými papírky porovnej tři pokusy po jednom a po pěti tazích hřebenem.
 magnetic-sorter:
   family: Vyber první exponát. Tipni pole ANO či NE. Po zkoušce ho polož do pole podle toho, jestli ho magnet celý zvedl.
@@ -17,8 +17,8 @@ magnetic-maze:
   family: Vyber cestu pro první zásilku. Veď sponku magnetem. Zapiš ano za dojezd bez dotyku čáry. Pak vyber další cestu.
   discovery: U jedné cesty porovnej pomalý průjezd s krátkou pauzou před zatáčkou a bez ní. Kde se sponka častěji dotkne čáry?
 clip-chain:
-  family: Vyber odstup pro svůj tip. Dospělý drží magnet. Až uplynou dvě sekundy, spočítej sponky pod tou, kterou držíš.
-  discovery: Se stejným výchozím řetízkem zopakuj s dospělým jednu vzdálenost třikrát. Zůstane po dvou sekundách pokaždé stejný počet?
+  family: Vyber čáru pro svůj tip. Kamarád ať si vybere jinou. Odtáhni řetízek k čáře a po dvou sekundách spočítejte sponky pod tou, kterou držíš.
+  discovery: Se stejným výchozím řetízkem vyzkoušej jednu čáru třikrát. Zůstane po dvou sekundách pokaždé stejný počet?
 magnetic-train:
   family: Vyber stanici u drženého vozu. Tipni, zda se druhý vůz přiblíží. Dospělý drží první. Po puštění druhého zakresli jeho pohyb.
   discovery: Najdi dvojici zkoušek, v níž se otočí jen jeden magnet. Jak se liší první pohyb při stejné mezeře?
@@ -38,16 +38,16 @@ electric-quiz:
   family: Vyber téma kvízu. Zkus jednu odpověď. Dospělý zkouší spoj sondami. Bez sady najdi odpověď po čáře na rubu.
   discovery: Na papíře změň jen jeden spoj na rubu. Které páry otázky a odpovědi se teď dají projít tužkou?
 series-bulbs:
-  family: Vyber nákres pro světelný signál. Prověř cestu tužkou. Když dospělý zkouší obvod, sleduj obě žárovky.
-  discovery: Porovnej nákresy B a C. Ukaž místo, kde tužka v každém zastaví, a porovnej oba zápisy o světle.
+  family: Jeden je proud a jede prstem po cestě. Druhý vybírá, kterou papírovou žárovku před jízdou vyndá. Kde se proud zastaví?
+  discovery: Porovnej B a C. Ukaž místo, kde prst v každém zastavil, a vysvětli, proč nezáleží na tom, která žárovka chybí.
 solar-electricity:
-  family: Vyber, kolik článku zakryješ pro svůj tip. Po čekání se ze stejného místa podívej, jestli přečteš osmičku.
-  discovery: Ve stejném světle pomalu zakrývej a potom odkrývej článek. Kdy číslici přestaneš číst a kdy ji zase přečteš?
+  family: Vyber, kolik článku zakryješ pro svůj tip. Pomalu napočítej do pěti a ze stejného místa se podívej, jestli přečteš osmičku.
+  discovery: Ve stejném světle pomalu zakrývej článek. Kdy číslici přestaneš číst? Článek odkryj, znovu zadej osmičku a porovnej druhý pokus.
 current-compass:
-  family: Ukaž rukou, kam se podle tebe stočí špička. Dospělý zapíná sadu. Nakresli šipku pro směr, který opravdu vidíš.
-  discovery: Srovnej tři šipky ze zápisu. Které dvě jsou nejpodobnější a která ukazuje změnu při zapnutí?
+  family: Ukaž rukou, kam se podle tebe střelka stočí. Kamarád připne svorky. Pak si role vyměňte.
+  discovery: Srovnej tři šipky v tabulce. Co se změnilo, když si svorky vyměnily místo? Co zůstalo stejné?
 electric-car:
-  family: Vyber si jízdu pro svůj tip na nejkratší čas. Dospělý pouští auto, ty zastav stopky na cílové čáře. Porovnej časy.
+  family: Vyber si jízdu pro svůj tip na nejkratší čas. Jeden auto zapne, druhý měří stopkami. Porovnejte časy.
   discovery: Najdi rozdíl mezi dvěma jízdami s novými bateriemi. Je rozdíl proti jízdě se slabšími větší než tenhle rozdíl?
 model-lighting:
   family: Vyber, kdo bydlí v kuchyni a kdo v pokoji. Předveď, kdo má v každé poloze světlo.
@@ -71,5 +71,14 @@ bending-water-stream:
   family: Hraj si na kreslíře řeky. Načrtni její trasu tak, jak ji vidíš před třením a po něm.
   discovery: Vedle sebe polož zápis před třením, po tření a po návratu k nule. Které dva záznamy ti pomohou odlišit vliv hřebenu od posunu proudu?
 hand-cranked-dynamo:
-  family: Vyber tempo, při kterém čekáš jasnější pódium. Dospělý měří čas. Porovnej jas terče při obou tempech.
-  discovery: Při stejné vzdálenosti srovnej zápisy po zastavení z obou rychlostí. Jak se liší od zápisů během otáčení?
+  family: Někdo sleduje jen terč a ke klice se otočí zády. Zatoč pomalu, nebo rychle. Pozná tempo podle světla?
+  discovery: Posuň svítilnu na 15 cm od terče a zopakuj obě tempa. Co se změní na jasu a velikosti světlé skvrny?
+bumpy-fridge-magnets:
+  family: "Zavři oči a kamarád natočí zvířátko hlavou dopředu, nebo do strany. Táhni ho po cestě a jen podle prstu řekni, kam se dívá."
+  discovery: "Natoč zvířátko jen o kousíček šikmo. Kolik natočení stačí, aby jízdu poznal i prst?"
+bristling-plastic-octopus:
+  family: "Hrajte na mořské divadlo. Jeden zvedá pohlazenou chobotnici, ostatní k ní po jednom přibližují různé věci a předem hádají, co chapadla udělají."
+  discovery: "Vyrob s dospělým druhou stejnou chobotnici a pohlaď ji bavlněným tričkem místo ponožky. V čem se ty dvě liší?"
+bristly-magnet-bottle:
+  family: "Dejte ježkovi jméno. Jeden drží lahev, druhý ho koncem magnetu zboku vede podle povelů ostatních: nahoru, dolů, k víčku."
+  discovery: "Zatřes lahví a polož ji na magnet bez posouvání. Pak ji třikrát posuň. Čím se oba ježci liší?"

@@ -1,24 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
-  <defs>
-    <g id="tail">
-      <path d="M-45 0H45V186H-45Z" fill="#F4774A"/>
-      <path d="M-43 139H43M-43 160H43" stroke="#FFE28A" stroke-width="12"/>
-      <path d="M-38 190V213M-19 190V213M0 190V213M19 190V213M38 190V213" stroke="#B8472E" stroke-width="10"/>
-    </g>
-    <g id="strand">
-      <path d="M0 14C44 72 65 -81 120 -20S193 22 230 -3Q273 -43 308 10" stroke="#CB5535" stroke-width="21"/>
-      <path d="M0 14C44 72 65 -81 120 -20S193 22 230 -3Q273 -43 308 10" stroke="#FC9761" stroke-width="12"/>
-      <path d="M12 6l-9 -17M32 9l18 11m14 -39 -16 -12m84 32 -10 15m55 8 2 14m11 -25 -4 -24m60 -4 -1 -17m44 26 -6 15" stroke="#C45030" stroke-width="4"/>
-    </g>
-  </defs>
-  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
-  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" stroke-linecap="round" stroke-linejoin="round">
+  <title>Air pockets between woollen fibres slow the heat from the body</title>
+  <rect x="0" y="0" width="1000" height="360" rx="28" fill="#EFF6F9"/>
+  <g stroke="#153449" stroke-width="5" fill="none">
     <ellipse cx="273" cy="320" rx="211" ry="17" fill="#AEC9D1" stroke="none"/>
     <g transform="translate(202 105) rotate(19)">
-      <use xlink:href="#tail"/>
+    <path d="M-45 0H45V186H-45Z" fill="#F4774A"/>
+    <path d="M-43 139H43M-43 160H43" stroke="#FFE28A" stroke-width="12"/>
+    <path d="M-38 190V213M-19 190V213M0 190V213M19 190V213M38 190V213" stroke="#B8472E" stroke-width="10"/>
     </g>
     <g transform="translate(326 91) rotate(-23)">
-      <use xlink:href="#tail"/>
+    <path d="M-45 0H45V186H-45Z" fill="#F4774A"/>
+    <path d="M-43 139H43M-43 160H43" stroke="#FFE28A" stroke-width="12"/>
+    <path d="M-38 190V213M-19 190V213M0 190V213M19 190V213M38 190V213" stroke="#B8472E" stroke-width="10"/>
     </g>
     <path d="M75 98C75 5 454 -9 454 91L433 168L87 143Z" fill="#C44832"/>
     <ellipse cx="266" cy="92" rx="144" ry="38" fill="#9E3F32"/>
@@ -29,10 +22,29 @@
     <path d="M447 79L627 35M445 166L627 325" stroke="#1C62A4" stroke-width="4"/>
     <circle cx="414" cy="122" r="52" stroke="#FFFFFF" stroke-width="16"/>
     <circle cx="414" cy="122" r="52" stroke="#1C62A4" stroke-width="9"/>
-    <rect x="578" y="34" width="374" height="292" rx="48" fill="#F7FDFF" stroke="#1C62A4" stroke-width="6"/>
-    <use xlink:href="#strand" x="610" y="96"/>
-    <use xlink:href="#strand" transform="translate(920 180) scale(-1 1)"/>
-    <use xlink:href="#strand" x="610" y="265"/>
-    <path d="M670 118q20 -12 40 -8m69 23q18 9 43 -2M746 241q28 -2 39 -16m53 13q16 4 41 -18" stroke="#66B9DD" stroke-width="7"/>
   </g>
+  <rect x="578" y="34" width="394" height="292" rx="40" fill="#F7FDFF"/>
+  <path d="M618 34H640V326H618Q578 326 578 286V74Q578 34 618 34Z" fill="#F2C09A"/>
+  <path d="M640 34V326" fill="none" stroke="#8F4A26" stroke-width="5"/>
+  <path d="M664 72Q694 38 724 72T784 72T844 72" fill="none" stroke="#9C2F22" stroke-width="19"/>
+  <path d="M664 72Q694 38 724 72T784 72T844 72" fill="none" stroke="#F4774A" stroke-width="11"/>
+  <path d="M664 146Q694 112 724 146T784 146T844 146" fill="none" stroke="#9C2F22" stroke-width="19"/>
+  <path d="M664 146Q694 112 724 146T784 146T844 146" fill="none" stroke="#F4774A" stroke-width="11"/>
+  <path d="M664 220Q694 186 724 220T784 220T844 220" fill="none" stroke="#9C2F22" stroke-width="19"/>
+  <path d="M664 220Q694 186 724 220T784 220T844 220" fill="none" stroke="#F4774A" stroke-width="11"/>
+  <path d="M664 294Q694 260 724 294T784 294T844 294" fill="none" stroke="#9C2F22" stroke-width="19"/>
+  <path d="M664 294Q694 260 724 294T784 294T844 294" fill="none" stroke="#F4774A" stroke-width="11"/>
+  <circle cx="694" cy="104" r="13" fill="#D8F0FB" stroke="#4A90C2" stroke-width="4"/>
+  <circle cx="754" cy="118" r="13" fill="#D8F0FB" stroke="#4A90C2" stroke-width="4"/>
+  <circle cx="812" cy="104" r="13" fill="#D8F0FB" stroke="#4A90C2" stroke-width="4"/>
+  <circle cx="694" cy="252" r="13" fill="#D8F0FB" stroke="#4A90C2" stroke-width="4"/>
+  <circle cx="754" cy="266" r="13" fill="#D8F0FB" stroke="#4A90C2" stroke-width="4"/>
+  <circle cx="812" cy="252" r="13" fill="#D8F0FB" stroke="#4A90C2" stroke-width="4"/>
+  <path d="M596 183L686 183M656.5 162.8L686 183L656.5 203.2" fill="none" stroke="#E8603C" stroke-width="17"/>
+  <path d="M720 183L776 183M758.7 171.1L776 183L758.7 194.9" fill="none" stroke="#E8603C" stroke-width="10"/>
+  <path d="M808 183L850 183M841.3 177.1L850 183L841.3 188.9" fill="none" stroke="#E8603C" stroke-width="5"/>
+  <path d="M891.0 90.0L939.0 90.0M903.0 69.2L927.0 110.8M927.0 69.2L903.0 110.8" fill="none" stroke="#1C62A4" stroke-width="5"/>
+  <path d="M911.0 183.0L959.0 183.0M923.0 162.2L947.0 203.8M947.0 162.2L923.0 203.8" fill="none" stroke="#1C62A4" stroke-width="5"/>
+  <path d="M891.0 276.0L939.0 276.0M903.0 255.2L927.0 296.8M927.0 255.2L903.0 296.8" fill="none" stroke="#1C62A4" stroke-width="5"/>
+  <rect x="578" y="34" width="394" height="292" rx="40" fill="none" stroke="#1C62A4" stroke-width="6"/>
 </svg>

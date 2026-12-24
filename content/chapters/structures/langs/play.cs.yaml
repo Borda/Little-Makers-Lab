@@ -5,8 +5,8 @@ triangle-brace:
   family: "Vyber směr, kterým zadní stěnu jemně posuneš. Zkus to bez pásky a s páskou. Kdy se stěna pohne?"
   discovery: "Přelep jedinou pásku na druhou úhlopříčku. Zkus oba směry stejně jemně. Změní se směr, ve kterém rám povolí?"
 sand-tunnel:
-  family: "Vyber vjezd pro svůj vlak. Nakresli ho před vytažením trubky a po pěti vteřinách bez ní. Kde se změnil?"
-  discovery: "Vyber dva časy pozorování po vytažení trubky. U stejného tunelu porovnej výšku vjezdu a zkus totéž u dalšího."
+  family: "Vyber vjezd pro svůj vlak. Nakresli ho před vytažením ruličky a po pěti vteřinách bez ní. Kde se změnil?"
+  discovery: "Vyber dva časy pozorování po vytažení ruličky. U stejného tunelu porovnej výšku vjezdu a zkus totéž u dalšího."
 roof-tiles:
   family: "Vyber, jak položíš tašky, aby pod střechou nepršelo. S dospělým udělej zkoušku kapkami. Jak vypadá papír pod taškami?"
   discovery: "S dospělým při stejném spoji změň jen výšku podložení tácu. Po stejné dávce kapek porovnej mokré skvrny na nových papírech."
@@ -23,8 +23,8 @@ block-arch:
   family: "Vyber klín, který se podle tebe pohne první. Vysuň podpěru a sleduj celý oblouk. Vyšel tip?"
   discovery: "Tipni, zda na rychlosti vysunutí záleží. Se stejným obloukem porovnej dvě pomalá tempa a sleduj první pohyb."
 staggered-wall:
-  family: "Vyber zídku pro svoje domky. Posuň dolní kostku jen ke značce. Kolik domků spadne z horní řady?"
-  discovery: "Pokaždé zídku obnov. Při stejném posunu zkus místo levé dolní kostky pravou. Kde nahoře začne pohyb?"
+  family: "Vyber zídku a ukaž kostky, které se podle tebe pohnou. Zatlač tečku jen k zadní čáře. Kolik kostek uhnulo?"
+  discovery: "Pokaždé zídku srovnej. Při stejném posunu zkus místo levé dolní kostky pravou. Které kostky uhnou teď?"
 sand-foundation:
   family: "Vyber základ pro věž. Nakresli, jaký otisk čekáš. Přilož základ podle návodu a porovnej otisk s kresbou."
   discovery: "Polož tentýž základ na 5 a pak na 10 s. Písek před každou zkouškou stejně urovnej. O kolik milimetrů se otisky liší?"
@@ -38,8 +38,8 @@ cantilever-balcony:
   family: "Vyber nejdelší balkon, který podle tebe udrží figurku a neklesne o víc než 1 cm. Ověř ho podle návodu."
   discovery: "Na stejném přesahu zkus stejnou figurku na kraji a blíž ke knihám. Po 3 s porovnej pokles konce kartonu."
 suspension-bridge:
-  family: "Vyber, jak moc máš podle návodu napnout provázky. Tipni pokles lávky. S dospělým ho změř po položení kostky."
-  discovery: "Změř pokles bez kostky i s ní při stejném napnutí. U dalšího napnutí zjisti, o kolik se tyto dva poklesy liší."
+  family: "Vyber si tečky na provázcích. Každý tipne, jak vysoko nad stolem bude lávka s kostkou. Pak výšku změřte."
+  discovery: "Změř výšku lávky bez kostky i s ní při stejných tečkách. U dalších teček zjisti, jestli kostka udělá stejný rozdíl."
 tent-roof:
   family: "Vyber roh jako cíl míčku. Polož míček doprostřed bez strčení. Kam se za 5 s dostane?"
   discovery: "Stejný roh sniž dvakrát o různé hodnoty. Porovnej, kam dojede stejný míček po 5 s ze stejného středu."
@@ -50,20 +50,20 @@ expansion-joint:
   family: "Vyber mezeru, při které podle tebe zůstane silnice rovná. Posuň knihu podle návodu. Objeví se hrb?"
   discovery: "Při stejné mezeře zkus dvě pomalá tempa. Použij neohnuté pruhy a porovnej posun knihy při prvním vyboulení."
 door-stop:
-  family: "Vyber značku pro zarážku. Otevři dveře až k ní. Projde figurka mezerou?"
-  discovery: "Najdi dvě sousední polohy zarážky, při kterých stejná figurka jednou projde a jednou ne. Změř oba průchody."
+  family: "Vyber tečku pro zarážku. Otevři dveře až k ní. Projde robot mezi dveřmi a sloupkem?"
+  discovery: "Najdi dvě sousední polohy zarážky, při kterých stejný robot jednou projde a jednou ne. Změř oba průchody."
 lift-bridge:
   family: "Vyber most bez kuličky nebo s kuličkou podle návodu. Tipni počet sponek. Kolik jich potřebuješ, aby loď projela?"
-  discovery: "Posuň stejnou kuličku o kousek k ose. Se stejnou loďkou a od spuštěného mostu porovnej počet potřebných sponek."
+  discovery: "Posuň stejnou kuličku o kousek ke špejli. Se stejnou loďkou a od spuštěného mostu porovnej počet potřebných sponek."
 cardboard-dome:
-  family: "Vyber hranu, která se podle tebe pohne. Polož kostku doprostřed podle návodu. Co hrana udělá?"
-  discovery: "Nejdřív změř nezatížený vršek a pak ho změř s toutéž kostkou při každém ze tří pokusů. Vrací se po odlehčení pokaždé na stejnou výšku?"
+  family: "Vyber roh u stolu, který se podle tebe rozevře první. Přidávejte kostky podle návodu. Který roh to byl?"
+  discovery: "Změř výšku prázdného vršku. Pak ji změř pod dvěma kostkami s 0, 2 a 4 slepenými rohy. Kdy vršek klesne nejmíň?"
 earthquake-table:
-  family: "Tipni, která věž se bude víc kývat. S dospělým posuň desku podle návodu. Sleduj oba vršky vůči jejich patkám."
-  discovery: "S dospělým změň jen tempo pěti posunů o 4 cm. Sleduj stejnou věž vůči patce. Kdy vršek víc kmitá?"
+  family: "Každý si vyberte jednu věž a tipněte si, která se rozkýve víc. Jeden posouvá desku od značky ke značce, druhý sleduje vršky. Pak se vyměňte."
+  discovery: "Přilep na vršek vyšší věže minci. Posouvej desku stejně daleko a stejným tempem jako předtím. Jak se výkyv změní?"
 truss-tower:
-  family: "Tipni, která sponka ujede dál. S dospělým natáhni gumičku podle návodu. Změř, jak daleko se sponky posunuly."
-  discovery: "S dospělým táhni stejně daleko jako v návodu, ale v opačném směru. Změř posuny A a B. Platí stejné pořadí?"
+  family: "Tipni, kam sponka ujede. Dospělý drží gumičku nad křížkem. Označ tečkou start i cíl a změř, jak jsou daleko."
+  discovery: "Nech ve věži jen jeden provázek. Na které stěně udrží střechu nejlíp? Tipni si a zkus to stejným tahem ke křížku."
 tied-arch-bridge:
   family: "Vyber most s provázkem nebo bez něj. Polož kostku doprostřed. Změř, o kolik se změnil rozestup patek."
   discovery: "S táhlem porovnej kostku uprostřed a trochu stranou. Vracíš-li patky ke značkám, změní se jejich rozestup?"
@@ -71,11 +71,20 @@ teddys-chair:
   family: "Vyber, jestli dáš plyšákovi sedadlo s mřížkou, nebo bez ní. Posaď ho na obrys. O kolik sedák klesne?"
   discovery: "Posuň stejného plyšáka od obrysu k opěradlu. Se stejnou mřížkou změř pokles sedáku v obou polohách."
 folded-plate-roof:
-  family: "Vyber střechu s čely nebo bez nich. Polož krabičku podle návodu. O kolik ryska klesne?"
-  discovery: "Porovnej střechu jen s levým a jen s pravým čelem. Krabičku polož vždy stejně a změř pokles téže rysky."
+  family: "Vyber střechu s čely nebo bez nich. Polož krabičku a přidávej mince podle návodu. O kolik mm klesne?"
+  discovery: "Nech přilepené jen jedno čelo. Polož krabičku s mincemi nejdřív k němu a pak k otevřenému konci. Kde klesne víc?"
 box-section-jib:
-  family: "Vyber slepený nebo otevřený výložník. Tipni, který konec brčka klesne. S dospělým připni kolíček a zkontroluj brčko."
-  discovery: "Se slepeným výložníkem připni tentýž kolíček stejně daleko od středu na druhé straně. S dospělým porovnej směr a velikost zkroucení."
+  family: "Vyber rameno s volnými, nebo se slepenými okraji. Tipni, který konec brčka klesne. Připni kolíček na značku a změř výšku konce."
+  discovery: "Se slepenými okraji připni tentýž kolíček 9 cm od středu na druhé straně. Který konec klesne teď a o kolik milimetrů?"
 table-on-strings:
   family: "Tipni, u kterého nastavení se pravý kraj zvedne výš. Zvedej ho jen do napnutí pravého provázku. Kdy je výš?"
   discovery: "Při stejném nastavení místo pravého lehce zvedni levý kraj, dokud se nenapne provázek. O kolik se změní výška proti pravému kraji?"
+folded-paper-wall:
+  family: "Každý ohne jednu čtvrtku po svém a postaví ji jako zeď. Střídejte se ve foukání ze stejného místa. Čí zeď zůstane stát nejdéle?"
+  discovery: "Otoč napůl otevřenou zeď ohybem od sebe a foukni znovu. Chová se stejně?"
+paper-cup-stage:
+  family: "Uspořádejte koncert pro plyšáky. Jeden postaví pod prkénko pódium z rovných kelímků, druhý na něj posadí kapelu a všichni zpívají."
+  discovery: "Najdi doma tři věci, které stojí na víc nohách. Která jich má nejvíc a co těžkého nese?"
+buried-post:
+  family: "Hrajte na stráž hradu. Každý zatlačí svou ruličku, jak hluboko chce. Čí strážce zůstane po třech kutáleních stát?"
+  discovery: "Zatlač ruličku do suchého písku a pak stejně hluboko do vlhkého. Kde se po ráně nakloní víc?"

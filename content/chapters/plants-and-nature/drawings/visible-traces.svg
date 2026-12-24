@@ -2,26 +2,32 @@
   <rect width="1000" height="360" rx="28" fill="#FFF2D1"/>
   <g stroke="#153449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
     <g transform="translate(67 35)">
-    <path d="M0 271Q10 1 381 5Q368 285 0 271Z" fill="#85C65B" stroke="#153449"/>
-    <path d="M-20 288L381 5M101 196l10 -101M101 196l105 16M208 125l9 -68M208 125l90 7" fill="none" stroke="#466239"/>
+    <path d="M0 271Q10 1 381 5Q377 89 341 147A26 26 0 0 0 311 185A24 24 0 0 0 275 214A21 21 0 0 0 238 235Q147 277 0 271Z" fill="#85C65B" stroke="#153449"/>
+    <path d="M-20 288L381 5M70 226l6 -86M70 226l92 18M262 88l-6 -56M262 88l70 4" fill="none" stroke="#466239"/>
     </g>
-    <circle cx="168" cy="178" r="21" fill="#85C65B"/>
-    <circle cx="202" cy="192" r="21" fill="#85C65B"/>
-    <circle cx="236" cy="193" r="21" fill="#85C65B"/>
-    <circle cx="270" cy="180" r="21" fill="#85C65B"/>
-    <circle cx="304" cy="165" r="21" fill="#85C65B"/>
-    <circle cx="338" cy="162" r="21" fill="#85C65B"/>
+    <g stroke="#5F9E3F">
+      <path d="M196 211v10M208 211v10M230 212v10M242 212v10M264 199v10M276 199v10M298 184v10M310 184v10" fill="none"/>
+      <circle cx="168" cy="178" r="21" fill="#85C65B"/>
+      <circle cx="202" cy="192" r="21" fill="#85C65B"/>
+      <circle cx="236" cy="193" r="21" fill="#85C65B"/>
+      <circle cx="270" cy="180" r="21" fill="#85C65B"/>
+      <circle cx="304" cy="165" r="21" fill="#85C65B"/>
+      <circle cx="338" cy="162" r="21" fill="#85C65B"/>
+    </g>
     <circle cx="345" cy="159" r="5" fill="#153449"/>
     <g transform="translate(555 35)">
-    <path d="M0 271Q10 1 381 5Q368 285 0 271Z" fill="#E6A15B" stroke="#153449"/>
-    <path d="M-20 288L381 5M101 196l10 -101M101 196l105 16M208 125l9 -68M208 125l90 7" fill="none" stroke="#466239"/>
+    <path d="M0 271Q10 1 381 5Q377 89 341 147A26 26 0 0 0 311 185A24 24 0 0 0 275 214A21 21 0 0 0 238 235Q147 277 0 271Z" fill="#E6A15B" stroke="#153449"/>
+    <path d="M-20 288L381 5M70 226l6 -86M70 226l92 18M262 88l-6 -56M262 88l70 4" fill="none" stroke="#466239"/>
     </g>
-    <circle cx="656" cy="178" r="21" fill="#85C65B"/>
-    <circle cx="690" cy="192" r="21" fill="#85C65B"/>
-    <circle cx="724" cy="193" r="21" fill="#85C65B"/>
-    <circle cx="758" cy="180" r="21" fill="#85C65B"/>
-    <circle cx="792" cy="165" r="21" fill="#85C65B"/>
-    <circle cx="826" cy="162" r="21" fill="#85C65B"/>
+    <g stroke="#1F6B45">
+      <path d="M684 211v10M696 211v10M718 212v10M730 212v10M752 199v10M764 199v10M786 184v10M798 184v10" fill="none"/>
+      <circle cx="656" cy="178" r="21" fill="#85C65B"/>
+      <circle cx="690" cy="192" r="21" fill="#85C65B"/>
+      <circle cx="724" cy="193" r="21" fill="#85C65B"/>
+      <circle cx="758" cy="180" r="21" fill="#85C65B"/>
+      <circle cx="792" cy="165" r="21" fill="#85C65B"/>
+      <circle cx="826" cy="162" r="21" fill="#85C65B"/>
+    </g>
     <circle cx="833" cy="159" r="5" fill="#153449"/>
   </g>
 </svg>

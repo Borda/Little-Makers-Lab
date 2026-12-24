@@ -12,7 +12,9 @@
     <path d="M0 -42V-24" stroke-width="9"/>
     <circle r="13" fill="#FFFFFF"/>
   </g>
-  <path d="M245 243A173 173 0 0 1 270 78M238 82L270 78 274 111" fill="none" stroke="#1C62A4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="114" y="195" font-size="54" font-family="Noto Sans, sans-serif" font-weight="bold" fill="#153449">16</text>
-  <text x="732" y="195" font-size="54" font-family="Noto Sans, sans-serif" font-weight="bold" fill="#153449">8</text>
+  <path d="M245 243A173 173 0 0 1 270 78M238 82L270 78 274 111" fill="none" stroke="#066E69" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text data-role="count" x="54" y="195" font-size="50" font-family="Noto Sans, sans-serif" font-weight="bold" fill="#153449">16×</text>
+  <path d="M158 196L164 160H182L188 196Z" fill="#FFD06B" stroke="#153449" stroke-width="4" stroke-linejoin="round"/>
+  <text data-role="count" x="720" y="195" font-size="50" font-family="Noto Sans, sans-serif" font-weight="bold" fill="#153449">8×</text>
+  <path d="M794 196L800 160H818L824 196Z" fill="#59C9BA" stroke="#153449" stroke-width="4" stroke-linejoin="round"/>
 </svg>

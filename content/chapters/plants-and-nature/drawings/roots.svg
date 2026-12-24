@@ -11,6 +11,9 @@
     <path d="M3 204Q134 188 249 207T489 204T739 204T997 203" stroke="#795330"/>
     <path d="M57 231L115 228M283 235H311M681 236H739M863 246H903M49 318H103M923 326H950M396 317H408M603 308L632 310" stroke="#F2C696" stroke-width="8"/>
     <path d="M40 266H59M207 327H234M688 332H725M933 267H957M149 260H170M842 320H871M414 231H425M579 222H596" stroke="#9D6849" stroke-width="6"/>
+    <circle cx="70" cy="66" r="28" fill="#FAC151" stroke="#8A5A12" stroke-width="4"/>
+    <path d="M108 66L121 66M97 93L106 102M70 104L70 117M43 93L34 102M32 66L19 66M43 39L34 30M70 28L70 15M97 39L106 30" stroke="#D9952B" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <g transform="translate(74 50) scale(.85)">
     <g stroke="#70482D" stroke-width="17">
       <path id="roots" d="M495 189Q486 277 506 336M489 219Q423 270 334 263T201 293M494 238Q562 243 626 273T825 283M386 262L337 305L301 312M663 284Q696 285 751 312M490 260Q455 286 446 310M576 257L586 298"/>
       <use xlink:href="#roots" stroke="#FFEDBF" stroke-width="10"/>
@@ -25,9 +28,20 @@
     <use xlink:href="#water" x="146" y="289"/>
     <use xlink:href="#water" x="879" y="286"/>
     <use xlink:href="#water" x="540" y="316"/>
-    <g stroke="#1C62A4" stroke-width="8">
+    <g stroke="#FFFFFF" stroke-width="16">
       <path d="M195 278Q249 244 322 249L303 233M322 249L302 263M825 269Q750 282 675 266L692 285M675 266L697 255"/>
       <path d="M497 302Q477 247 496 192L477 206M496 192L507 214M491 163Q446 124 389 100L399 122M389 100L411 91M511 117Q534 84 594 76L574 62M594 76L579 93"/>
     </g>
+    <g stroke="#066E69" stroke-width="8">
+      <path d="M195 278Q249 244 322 249L303 233M322 249L302 263M825 269Q750 282 675 266L692 285M675 266L697 255"/>
+      <path d="M497 302Q477 247 496 192L477 206M496 192L507 214M491 163Q446 124 389 100L399 122M389 100L411 91M511 117Q534 84 594 76L574 62M594 76L579 93"/>
+    </g>
+    </g>
+    <path d="M205 92q-9 -10 0 -20t0 -20t0 -18m-9 11l9 -13l10 11" stroke="#066E69" stroke-width="6"/>
+    <path d="M290 84q-9 -10 0 -20t0 -20t0 -18m-9 11l9 -13l10 11" stroke="#066E69" stroke-width="6"/>
+    <path d="M375 100q-9 -10 0 -20t0 -20t0 -18m-9 11l9 -13l10 11" stroke="#066E69" stroke-width="6"/>
+    <path d="M650 90q-9 -10 0 -20t0 -20t0 -18m-9 11l9 -13l10 11" stroke="#066E69" stroke-width="6"/>
+    <path d="M735 84q-9 -10 0 -20t0 -20t0 -18m-9 11l9 -13l10 11" stroke="#066E69" stroke-width="6"/>
+    <path d="M815 76q-9 -10 0 -20t0 -20t0 -18m-9 11l9 -13l10 11" stroke="#066E69" stroke-width="6"/>
   </g>
 </svg>

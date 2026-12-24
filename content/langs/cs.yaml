@@ -62,3 +62,72 @@ play_discovery: Co objevíš dál?
 play_hint: Drž se návodu. S čím má pomoct dospělý, nech na něm. Hraješ bez spoluhráče? Porovnej výsledek se svým tipem.
 play_print: Listy pro celou kapitolu
 play_guess: Můj tip
+easier_label: "Snazší začátek:"
+next_label: "Dál zkus:"
+fix_heading: 🛠️ Když to nejde
+opening:
+  why:
+    title: Proč tahle kniha
+    lead: Děti se ptají proč desetkrát denně. Tahle kniha jim neodpovídá hned. Dá jim do ruky karton, provázek a otázku a nechá je na to přijít.
+    parts:
+      - icon: phases/predict
+        title: Co chceme
+        text: Aby dítě po pokusu vstalo od stolu a začalo stejnou věc hledat venku. Na skluzavce, na kole, v kuchyni nebo v kaluži.
+      - icon: phases/build
+        title: Co kniha nabízí
+        text: Krátké pokusy z věcí, které doma nejspíš máte. Z mnoha zůstane hračka nebo přístroj, který jde předvést a znovu rozjet.
+      - icon: phases/understand
+        title: Co kniha není
+        text: Není to učebnice ani test. Špatný tip je dobrý začátek. Teprve když věc dopadne jinak, je na co se ptát.
+    gains_title: Co si z ní dítě může odnést
+    gains:
+      - [Zvídavost, "Všimne si věci, kolem které dřív prošlo, a zeptá se proč."]
+      - [Šikovné ruce, "Měří, stříhá, lepí a hned vidí, jestli to drží."]
+      - [Vlastní úsudek, "Tipne si, vyzkouší to a opraví svůj tip podle toho, co vidělo."]
+      - [Trpělivost, "Když to napoprvé nejde, najde proč a zkusí to znovu."]
+      - [Radost z předvádění, Ukáže pokus kamarádovi nebo babičce a vysvětlí ho po svém.]
+      - [Společný čas, "Půl hodiny u stolu, u které má každý co dělat."]
+  principles:
+    title: Na čem stavíme
+    lead: Šest zásad rozhoduje o každém pokusu v knize.
+    items:
+      - icon: phases/predict
+        title: Hra probouzí zvědavost
+        text: Pokus začíná překvapením nebo výzvou. Dítě si něco samo zvolí a na konci mu zůstane nová otázka.
+      - icon: phases/understand
+        title: Proč ukáže skutečný svět
+        text: Dítě příčinu vidí, cítí nebo změří. Potom ji najde v opravdové věci poblízku. Slova jen pojmenují, co už zná.
+      - icon: phases/build
+        title: Tvoří dítě
+        text: Samo tipuje, staví, zkouší a vysvětluje. Dospělý bere jen to, co je nebezpečné.
+      - icon: actions/measure
+        title: Obrázek je návod
+        text: Každá ruka, nástroj, díl i číslo má jeden význam. Postup má být jasný, i když dítě ještě neumí číst.
+      - icon: ages/child
+        title: Věk je slib
+        text: Uvedený věk říká, kdy to dítě nejspíš zvládne samo. Dospělý pomůže nejvýš s pětinou práce.
+      - icon: phases/improve
+        title: Jeden pokus vede k dalšímu
+        text: Začít jde snáz i těžší cestou. Na konci čeká příbuzný pokus. Každý ale funguje i sám.
+  start:
+    title: Jak začít
+    lead: Nemusíte jít od první strany. Nechte dítě vybrat obrázek, který ho zaujme.
+    steps_title: Každý pokus má pět částí
+    steps:
+      - [phases/predict, Odhadni, "Nejdřív tip, potom stavba. Tip si zapište."]
+      - [phases/build, Postav, Obrázky vedou krok za krokem.]
+      - [phases/test, Vyzkoušej, Mění se jen jedna věc. Výsledek patří do tabulky.]
+      - [phases/understand, Pochop, "Vraťte se k tipu a najděte stejnou věc kolem sebe."]
+      - [phases/improve, Vylepši, "Snazší začátek, těžší úkoly a pokus, který navazuje."]
+    adult_title: Vaše role
+    adult:
+      - [Ptejte se, "Místo vysvětlení zkuste: Co myslíš, že se stane? Podle čeho to poznáš?"]
+      - [Nechte chybu být, "Když to neběží, nechte dítě chvíli hledat. Pomůže i část Když to nejde."]
+      - [
+          Hlídejte bezpečí,
+          "Oheň, řezání, horká voda a voda v přírodě jsou vaše práce. Místo pro dospělé u pokusu čtěte vždy předem.",
+        ]
+      - [
+          Čtěte razítka,
+          "Barevné razítko znamená hotové ověření, šedé ještě čeká. Kde razítko dětí chybí, budete mezi prvními.",
+        ]

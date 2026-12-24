@@ -46,7 +46,8 @@
     <use xlink:href="#unit" x="50" y="131"/>
     <use xlink:href="#unit" x="320" y="131"/>
     <use xlink:href="#unit" x="590" y="131"/>
-    <rect x="863" y="134" width="84" height="84" rx="8" stroke-dasharray="9 9" fill="#FFFFFF"/>
+    <rect x="863" y="134" width="84" height="84" rx="8" stroke="none" fill="#FFFFFF"/>
+    <path d="M863 134L871.8 134M885.4 134L894.2 134M907.8 134L916.6 134M930.2 134L939 134M947 139.6L947 148.4M947 162L947 170.8M947 184.4L947 193.2M947 206.8L947 215.6M935.8 218L927 218M913.4 218L904.6 218M891 218L882.2 218M868.6 218L863 218L863 214.8M863 201.2L863 192.4M863 178.8L863 170M863 156.4L863 147.6" fill="none"/>
     <path d="M890 163C890 144 920 144 920 162C920 175 905 173 905 185" stroke-width="9"/>
     <circle cx="905" cy="200" r="5" fill="#153449" stroke="none"/>
     <rect x="47" y="120" width="276" height="112" rx="15" stroke="#FFFFFF" stroke-width="15"/>

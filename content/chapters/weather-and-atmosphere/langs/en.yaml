@@ -1,7 +1,20 @@
 title: Weather and atmosphere
 question: Why is it raining beyond the hill but sunny here?
-invitation: You walk to school along a dry road. Yet water drips from the bus that has just pulled in. Where has it been?
+invitation: Your shoes are wet this morning, yet it never rained. The playground puddle is gone by the afternoon. Lightning flashes and thunder comes later. What is going on in the air?
 lessons:
+  evaporation:
+    title: Where did the puddle go?
+    principle: After the rain a puddle shines on the playground, but by the afternoon it is dry there. The Sun warms the water, so it turns into vapour. Vapour is invisible and mixes with the air. Wind carries it away and brings drier air, so the puddle goes even sooner.
+    cases:
+      vanishing-water-pictures:
+        - A fish made of water
+        - Use water to paint two fish the same on the paving, one in the sun and one in the shade. How many minutes longer will one last?
+      drying-wind:
+        - Paper in the wind
+        - Brush the same wet stripe onto two sheets of paper. Fan one with card for 2 minutes. How many millimetres of stripe will be left on each?
+      wet-hair:
+        - Wet hair
+        - A hair dryer blows warm air at your hair. The heat turns water into vapour and the moving air carries it away. So hair dries faster under the dryer.
   condensation:
     title: Who watered the grass last night?
     principle: It never rained, yet your shoes are wet this morning. On a clear night the grass gives off heat to the sky and gets colder than the air. Vapour from the air turns into dew on the cold blades.
@@ -10,18 +23,19 @@ lessons:
         - Table on the lawn
         - The tabletop hides a patch of night sky from the grass. Where will you find more dew in the morning, on the open grass or under the table?
       frost-patterns:
-        - White car window
-        - After a freezing night the car window is white. The glass is below 0 °C, so vapour freezes straight into frost on it.
-      cloud-tracing:
-        - Cloud by the window
-        - High above the ground the air cools and its vapour turns into cloud droplets. How will the cloud's shape change in a few minutes?
+        - Mug of ice
+        - Vapour from the air settles on a mug of ice too. What will change on its wall when you add salt to the ice?
+      breath-mirror:
+        - Breath on a mirror
+        - Breathe on a mirror. Vapour from your warm breath meets the cold glass and turns into tiny droplets. Where do they go after a while?
+    sketch: Draw a car after a clear night. Where will the dew be?
   cold-valley:
     title: Why is the valley frosty, the hill warmer?
     principle: On a clear, calm night the grass gives off heat to the sky and cools the air above it too. Cold air is heavier, so it stays near the ground and gathers in the valley. There is more of it there, so frost comes sooner than on the hill. Wind stirs the air and the difference disappears.
     cases:
       ground-level-cold:
         - Thermometers on a pole
-        - One thermometer hangs by the grass and the other at 150 cm. Which will show fewer °C on a calm morning? After you measure, explain why cold air stays low.
+        - One thermometer hangs by the grass and the other at 100 cm. Which will show fewer °C on a calm morning? And what will wind do to them?
       grass:
         - White grass
         - A thermometer 2 m up shows above 0 °C, yet the grass is white. The blades are colder than the air, so vapour freezes into frost on them.
@@ -30,11 +44,11 @@ lessons:
         - Cold air gathers in the lowest parts of a valley. Where in the valley would you plant a vineyard so spring frost harms it less?
   swelling:
     title: Why does a wet pine cone close?
-    principle: After the rain you find a closed cone under a pine tree. When a scale soaks up water, it changes shape. The scale bends towards the centre of the cone. It opens again as it dries.
+    principle: After the rain you find a closed cone under a pine tree. The outer layer of a scale soaks up water and stretches more than the inner one. So the scale bends towards the centre of the cone and the gap closes. As it dries, it opens again.
     cases:
       damp-pinecone:
-        - Cone under a pine
-        - Look at the gaps between the scales. How do they differ between a wet cone and a dry one?
+        - A cone in water
+        - With an adult, put a cone under water in a bowl and choose three gaps between its scales. How many of them will close in 15 minutes?
       paper:
         - A drop on paper
         - The wet spot expands more than the dry paper around it. The paper can ripple around the drop.
@@ -42,44 +56,46 @@ lessons:
         - A wooden gate
         - After rainy days a wooden gate can stick. Damp wood swells and leaves less space in the frame.
   mountain-rain:
-    title: Where did the rain go?
+    title: Where did the rain behind the hill go?
     principle: Wind pushes moist air up a slope. Higher up, less air presses on it, so it spreads out and cools. Vapour turns into drops and rain falls on the slope. Beyond the ridge the air sinks and warms. Little water is left in it, so less rain falls there.
     cases:
       rain-shadow:
-        - Dry behind the hills
-        - It rains less behind the hills than in front of them. Moist air leaves its water on the windward side of the hills.
-      wind-vane:
-        - Vane on a cottage
-        - A vane on the roof shows where the wind comes from. So on which side of the mountains will more rain fall?
-      rain-gauge:
-        - Two gardens
-        - Gardeners on one side of the hills water more often. How many millimetres will a rain gauge show in each garden over the summer?
+        - When the wind turns
+        - Yesterday the wind blew at the mountain from the left, today it blows from the right. Where will the rain move and where will it stay dry now?
+      weather-fronts:
+        - A slope made of air
+        - Cold air is heavier, so it lies along the ground like a slope. Warm air climbs it and cools. After the same distance, where will it be higher, on a steep slope or a gentle one?
+      cloud-cap:
+        - Cloud on a hill
+        - A cloud hangs over the hill, though the sun shines next to it. Wind pushes air up the slope there. The air rises and cools, and its vapour turns into droplets.
+    sketch: Draw two mountains, one behind the other. Where will the least rain fall?
+  cloud-window:
+    title: Does every cloud bring rain?
+    principle: A cloud shades the playground, yet not a drop falls. Tiny droplets are so small that they stay in the cloud. Rain starts only when many small droplets merge into a big one. A small drop evaporates in dry air on the way down.
+    cases:
+      window-drop-race:
+        - Race on a tray
+        - You spray tiny drops onto a tray leaning on a wall. First you always aim at the same spot, then at a new place each time. Where will a drop start to run sooner?
+      cold-lid-cloud:
+        - Drops under the lid
+        - Under a cold lid, vapour from lukewarm water turns into drops. When will they grow bigger, with ice on the lid or without ice?
+      fog:
+        - Walking through fog
+        - Fog is really a cloud at ground level. You walk to school through it, yet it does not rain. Its droplets are so small that they float in the air.
   gusts:
     title: Why is it calmer behind a fence?
     principle: Wind flips the pages at the gate, but by the hedge you can read in peace. Branches and leaves slow the air down. The denser the hedge, the more the wind drops just behind it. Farther away the wind picks up again.
     cases:
       windbreak-gap:
-        - Flags behind the hedge
-        - Look at the flags in the picture. Where do they fly and where do they hang? Far behind the hedge the wind picks up again.
+        - Solid fence and gaps
+        - One fence is solid, the other has gaps. Fan them with card. Behind which one will a paper strip fly above the mark more times?
       cup-anemometer:
-        - School roof
-        - Spinning cups can reveal even a brief gust. How could you compare two breaks of the same length?
-      drying-wind:
-        - Washing line
-        - Water vapour builds up around a wet shirt. A breeze carries it away and brings fresh air to the fabric.
-  cloud-window:
-    title: Does every cloud bring rain?
-    principle: A cloud shades the playground, yet not a drop falls. Tiny droplets are so small that they stay in the cloud. Rain starts only when many small droplets merge into a big one. A small drop evaporates in dry air on the way down.
-    cases:
-      cloud-cover:
-        - Blue windows
-        - Small clouds on a fine day drop nothing, because their tiny droplets are so small that they stay in the cloud. How many dots of sky in the picture do they cover?
-      cold-lid-cloud:
-        - Drops under the lid
-        - Under a cold lid, vapour from lukewarm water turns into tiny drops. They join into bigger ones, as in a cloud. Where under the lid will you find the biggest drop?
-      weather-fronts:
-        - Blanket of cloud
-        - At a warm front, warmer air slides up over cooler air. If it cools enough as it rises, a band of cloud forms.
+        - Cups in the wind
+        - Wind spins a cross with cups on it. How many times a minute will it turn in the middle of the playground, and how many just behind a hedge?
+      bus-stop:
+        - At the bus stop
+        - It is windy and you are waiting for the bus. The wall of the shelter stands in the wind's way, so the air has to go around it. That is why it blows less behind the wall.
+    sketch: Draw where you would sit with a book on a windy playground.
   pressure:
     title: What do the lines on a weather map show?
     principle: Each line on the map joins places with the same air pressure. Where the pressure rises towards the centre, there is a high. Its air sinks, so the sky is often clear. Where the pressure falls towards the centre, there is a low. Its air rises and cools, and vapour turns into cloud.
@@ -94,18 +110,19 @@ lessons:
         - Map in the forecast
         - A low is moving towards Czechia. Its air rises and cools. What weather do you expect at the weekend?
   timeline:
-    title: How can you check a forecast?
-    principle: The morning forecast said rain. The park stayed dry, but it rained in the evening. A forecast estimates where the rain will move. A shower can miss the park by a little or come later. Score it only when the place and time both fit.
+    title: Why is the forecast sometimes wrong?
+    principle: This morning they said rain, yet the playground is dry. A computer uses measurements to work out where the cloud will move. But a small error at the start grows with time, so the cloud can miss the playground. That is why a forecast for tomorrow comes true more often than one for next week.
     cases:
       tilted-rain:
-        - Moving band
-        - Two radar pictures show the same rain band a little farther along. In the next one it could fade or get stronger.
+        - Cloud on two maps
+        - On the 14:00 map it is raining in town C, on the 14:10 map a little farther on. Where will it rain at 14:20?
       weather-forecast:
-        - Football match
-        - Kick-off is at three. Which helps more, a forecast for the whole day or one for the hour from three to four?
-      records:
-        - Class calendar
-        - Draw a weather symbol at the same time each day. How will everyone agree when to count a day as rainy?
+        - Three forecasts
+        - Forecasts A, B and C estimate the temperature for three days. How many times will each be wrong by no more than 2 °C?
+      trip:
+        - Saturday trip
+        - Monday's forecast promises rain on Saturday. Why is it worth looking at it again on Friday evening?
+    sketch: Draw all the places where the cloud could be tomorrow.
   thunder:
     title: Why does thunder come after the lightning?
     principle: Lightning and thunder start at the same moment. Light reaches you almost at once, but sound travels only about 1 km in 3 seconds. So the thunder arrives later. The later you hear the thunder, the farther away that lightning was. During a storm, stay indoors.
@@ -119,3 +136,4 @@ lessons:
       hammer:
         - Hammer on a building site
         - On a distant building site the hammer lands and the bang comes a moment later. What happens to the gap when you walk closer?
+    sketch: Draw a storm whose thunder takes 6 seconds to arrive.

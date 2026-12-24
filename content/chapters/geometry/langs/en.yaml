@@ -1,35 +1,35 @@
 title: Geometry and mathematics
 question: How can scale and repeating patterns help you plan a room?
-invitation: You are wrapping a gift. How can you find how much paper to use and where to fold before you cut?
+invitation: You wrap a gift, move a desk and run across a playground. How can you tell in advance how much paper is enough, what fits under the window and which way is shorter?
 lessons:
   scale:
     title: Will the desk fit under the window?
-    principle: Each centimetre on your room plan stands for 50 cm in real life. You divide every length by the same number, so shapes and gaps keep their proportions. What fits on the plan fits on the floor of the room. That is why people try out furniture on paper first. Compare the height of the desk with the windowsill separately.
+    principle: Each centimetre on your room plan stands for 20 cm in real life. You divide every length by twenty, so the room and the desk shrink in the same way. A top 120 cm long measures 6 cm on the plan. What fits on the plan also fits on the floor of the room. Compare the height of the desk with the windowsill separately.
     cases:
       room-plan:
-        - Paper desk
-        - The real top measures 120 × 60 cm. Divide both lengths by fifty. The top on the plan measures 2.4 × 1.2 cm.
-      string-compass:
-        - A round pond
-        - You trace a pond with a string stretched from a peg in the middle. On a plan where 1 cm stands for 50 cm, a 6 cm string is enough. How long is the string in the garden?
-      measuring-pi:
-        - Toy train wheels
-        - A toy wheel is a real wheel made smaller. Make a wheel ten times smaller and both its diameter and its rim get ten times shorter. How many of its diameters fit around the small wheel?
-    sketch: Draw space for a chair on the plan.
+        - A bed on the plan
+        - You slide a paper bed instead of the real one. Half a centimetre on the plan is 10 cm in the room. How far can you slide the bed before it bumps into the desk?
+      picture-without-stretching:
+        - From photo to poster
+        - You stretch a photo to twice its width and leave the height. What happens to a round ball in it? How do you change the height to keep it round?
+      town-map:
+        - Town map
+        - On the map, 1 cm stands for 100 m in real life. You measure 4 cm from home to the playground. So the playground is 400 m away in a straight line.
+    sketch: Where on the plan will a chair go? Draw it to the same scale.
   area:
     title: Same fence, bigger garden?
-    principle: Matt moved the fence corners, but the fence is still 16 units long. Count the squares inside to find the garden's area. In a narrow garden the long sides run close together, leaving only a strip. With a fence of 16 units, a 4 × 4 square garden holds the most squares.
+    principle: Matt moved the fence corners, but the fence is still 16 units long. Count the squares inside to find the garden's area. In a narrow garden the long sides run close together, leaving only a strip. Move those sides a little further apart and more squares fit between them.
     cases:
       palm-area:
         - Handprint
         - The outline of a hand has no straight sides. The whole squares inside are easy to count. Two halves at the edge make one whole square. How many squares does your palm cover?
       constant-perimeter:
         - Rabbit run
-        - A run of three rows of five has 15 squares. That is three squares more than a run of two rows of six, even though both fences are the same length.
-      tangram-cat:
-        - A cat from a square
-        - Use all seven pieces to make a cat without gaps or overlaps. Does the area change? What about the perimeter?
-    sketch: Draw a square with a perimeter of 16 units.
+        - A 2 × 6 run has 12 squares and a 3 × 5 run has 15. Both have a fence of 16 units. Can you find a run with the same fence that holds even more?
+      hallway:
+        - A narrow hallway
+        - A hallway and a room can have walls of the same length all the way round. But in the hallway the opposite walls are close together, so it leaves less space to play.
+    sketch: Draw another garden with a fence of 16 units.
   patterns:
     title: Which tile is missing?
     principle: In the hallway, two teal tiles follow each orange one. The tiler lays the same group of three over and over. Once you find it, you know which tile lies under the mat too.
@@ -45,22 +45,21 @@ lessons:
         - After Sunday comes Monday again. A week is a group of seven days that repeats over and over. Today is Monday. Which day will it be in ten days?
     sketch: Draw your own pattern and hide one piece.
   right-angles:
-    title: How can you check a corner?
-    principle: You want a rectangular garden bed. How do you make a square corner without a set square? Pull a loop of string into a triangle with sides of 3, 4 and 5 equal units. If the corner were sharper, the ends of the shorter sides would be closer than 5 units. If it were wider, they would be further apart. So 5 units fit only a right angle.
+    title: How can you tell a corner is not crooked?
+    principle: Fold a sheet of paper. The straight fold is half a turn. Now fold it again so that its two parts lie on top of each other. Half a turn is split in two, so the new corner is a quarter turn. It is called a right angle. Hold it against the corner of a table. If both edges match, the table is not crooked.
     cases:
-      paper-corner:
-        - Notebook set square
-        - Fold a page in half. Fold the crease again so its two parts lie on top of each other. A straight line is half a turn, and you halved it. That is a right angle, a quarter turn.
       string-triangle:
-        - By the fence
-        - Measure four units along the fence and three out into the garden from the corner. Where should the last peg go to put the ends five units apart?
+        - A corner from string
+        - A loop of string has 12 equal units. You pull it tight into a triangle. How do you share them between three sides so that one corner fits a corner of paper?
       gapless-mosaic:
         - Gapless mosaic
-        - Squares touch along whole edges. Four corners meet at one point, and four right angles make a full turn, so no gap is left. What stays between coins?
-    sketch: Draw two garden beds with right angles.
+        - There is a full turn around one point. When the corners of the pieces fill it, no gap is left. How many corners of a square do you need? Which other shapes can do that?
+      bookshelf:
+        - Books on a shelf
+        - A book and a shelf both have right angles. So the book stands straight and touches the next book along its whole side. What do the books do when the shelf is crooked?
   symmetry:
     title: Where is the mirror in a snowflake?
-    principle: Fold a sheet of paper. 🧑 Ask an adult to cut a notch. The scissors go through both layers at once, so both sides of the fold get the same shape. When you unfold it, one side is a mirror image of the other. So the fold is a mirror line. Stand a small mirror on it and you see the whole shape.
+    principle: Fold a sheet of paper and ask an adult to cut a notch at the fold. The scissors go through both layers at once, so both sides of the fold get the same shape. When you unfold it, one side is a mirror image of the other. So the fold is a mirror line. Stand a small mirror on it and you see the whole shape.
     cases:
       snowflake-symmetry:
         - Paper snowflake
@@ -74,44 +73,56 @@ lessons:
     sketch: Draw half a butterfly and complete the other half along the fold.
   shortcuts:
     title: Which way is the shortcut?
-    principle: An ant crawls over a box from one dot to another, across an edge. Unfold both faces and they lie flat on paper. Now draw a straight line between the dots. It is the shortest way between two points, so it shows the shortest path over this edge. Compare all three options. So a lawn's diagonal beats the pavement round it.
+    principle: Stretch a string between two places. While it is wavy, there is more of it than you need. Tighten it as far as it goes. The shortest piece is left, and it is straight. So the shortest path is straight. An ant on a box crawls over an edge. Unfold both faces flat and you can draw its shortcut with a ruler too.
     cases:
       box-ant:
         - Ant on a box
-        - Unfold two faces side by side and join the dots with a ruler. Why is the straight line shorter than the path over the corner?
+        - You can crawl to the cross over a short edge or over a long one. Each time, unfold two faces side by side and draw a straight line. Which one is shorter?
       nearest-well:
         - The nearest well
         - Each house picks the well with the shortest straight line to it. Where does the border between two wells run?
       path:
         - A path in the park
-        - The pavement goes round the lawn and turns a right angle at the corner. The diagonal across the grass goes straight from place to place. Why is it shorter?
-    sketch: Draw the shortest path from the door to the table.
-  counting-dimensions:
-    title: How many cubes fit under the lid?
-    principle: In the picture, three rows of four cubes lie on the bottom of a box. That layer has twelve cubes. Put three more rows of four on top and each full layer has twelve. The base has not changed, but there are twice as many cubes. Count one layer and multiply by the number of layers. How many in three layers?
+        - The pavement goes round the lawn and turns at the corner. The path across the grass runs from place to place as straight as a tight string. So it is shorter.
+  circles:
+    title: Why are wheels round?
+    principle: A wheel turns around its centre. The rim is the same distance from the centre all the way round. So the centre stays at the same height as it rolls, and the cart runs smoothly. A square wheel has corners further from the centre than its sides. So each corner would lift the cart and then let it drop again.
     cases:
-      box-volume:
-        - Storage box
-        - A warehouse worker does not count every box. They count one layer on the pallet and multiply it by the number of layers.
-      ice:
-        - Ice cubes
-        - A tray has three rows of four hollows. How many cubes do you get from two full trays?
-      bricks:
-        - A wall of blocks
-        - You build a wall layer by layer. Why does a wall with layers twice as long have twice as many blocks?
-    sketch: Draw another layer of cubes.
-    check: A box has two layers of twelve cubes, as in the picture. Take a row of four cubes off the top layer. Draw the new shape. How many cubes remain in total?
+      string-compass:
+        - String compass
+        - A tight string keeps the pencil the same distance from the centre all the time, so it draws a circle. How does the circle change when you make the string half as long?
+      rolling-print-tube:
+        - Printing roller
+        - A roller turns around its centre like a wheel too. Its foot makes one print on every turn. Which roller leaves more prints on a path of the same length, a thin one or a thick one?
+      microwave:
+        - Microwave plate
+        - The plate turns around its centre. The rim is the same distance from the centre all the way round, so it never bumps into the wall. What would happen with a square plate?
+    sketch: Draw how the centre of a triangular wheel moves.
   solids:
     title: How does a box fit on paper?
-    principle: A box has length, width and height, but paper has only length and width. So a single view shows just part of a solid. A net shows all the faces side by side, a cut shows only where the knife went, and a view shows only the side you see.
+    principle: Paper is flat, but a box is not. From the front you see only the front face and the others hide. With an adult, cut the box along some of its edges and fold the faces down onto the table. Now they all lie side by side, so you see the whole box at once. A shape unfolded like this is called a net.
     cases:
       cube-nets:
         - Cube net
         - A cube has six faces and every face is a square. Four in a row go round the sides. Where do you add the other two so they cover the bottom and the lid when you fold it?
-      clay-sections:
-        - Cutting a clay roll
-        - A thread cuts a roll of modelling clay. Try a cut straight across and a cut at a slant. Each shows a different shape. The cut shows only where the thread went.
       side-view:
         - A block building
-        - From above you see where the towers stand, but not how tall they are. How many views do you need so someone else can build the same thing from them?
+        - Build steps from blocks and draw them only from above. What can a friend not tell from the drawing? Which other view will help them build the same thing?
+      tea-box:
+        - A tea box
+        - Unstick an empty box and lay it on the table. The faces stay together in one flat piece and none of them hides. Can you find the bottom and the lid?
     sketch: Draw a mug from above, from the front and from the side.
+  counting-dimensions:
+    title: How many cubes fit under the lid?
+    principle: The picture shows three rows of four cubes, which makes twelve cubes. That is what one layer on the bottom of a box looks like. The next layer stands exactly on the first, so it has twelve cubes too. Just count one layer and multiply it by the number of layers. How many cubes are there in three layers?
+    cases:
+      box-volume:
+        - A full box
+        - Cover the bottom of a box with one layer of cubes. How many layers fit up to the rim? Guess how many cubes will fill the box.
+      ice:
+        - Ice cubes
+        - A tray has three rows of four hollows. How many cubes do you get from two full trays?
+      pallet:
+        - A pallet in a warehouse
+        - A warehouse worker does not count every box. They count one layer on the pallet and multiply it by the number of layers.
+    check: A box has two layers of twelve cubes, as in the picture. Take a row of four cubes off the top layer. Draw the new shape. How many cubes remain in total?

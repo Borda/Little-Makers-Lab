@@ -27,11 +27,14 @@
       <path d="M0 282H489V332Q489 360 461 360H28Q0 360 0 332Z" stroke="none" fill="#F5D4A1"/>
       <path d="M6.5 291H482.5" stroke="#FFEDC4" stroke-width="13"/>
       <path d="M2.5 282H486.5" stroke="#86582E"/>
-      <path d="M38 321H94M100 338H117M141 305H175M228 332H281M361 316H429M310 341H328M59 304H71" stroke="#C89254" stroke-width="6"/>
+      <path d="M22 308H44M30 338H62M228 332H281M361 316H429M310 341H328M59 304H71" stroke="#C89254" stroke-width="6"/>
       <path d="M395 275L381 251M408 275L406 240M420 275L436 255" stroke="#47897E" stroke-width="7"/>
       <use xlink:href="#driven-wheel"/>
       <path d="M345 171H455L428 144M455 171L428 198" stroke="#066E69" stroke-width="14"/>
       <path d="M173 282H195" stroke-width="7"/>
+      <!-- The wheel pushes the ground back and the ground pushes the wheel forward. -->
+      <path d="M168 322H92M112 306L92 322L112 338" stroke="#1C62A4" stroke-width="9"/>
+      <path d="M252 262H326M306 246L326 262L306 278" stroke="#BC3B25" stroke-width="9"/>
     </g>
     <g transform="translate(511 0)">
       <path d="M0 280Q24 265 48 276T103 277Q155 293 215 281T320 277Q351 295 409 278T489 279V332Q489 360 461 360H28Q0 360 0 332Z" fill="#B98460" stroke="none"/>
@@ -39,8 +42,9 @@
       <path d="M2.5 280Q24 264 48 276L81 287Q90 276 59 259Q81 253 111 272Q103 253 87 243Q116 239 138 268Q157 279 182 276T218 271Q246 254 259 274T295 279Q307 270 322 277Q352 295 409 278T486.5 279V312H2Z" fill="#B98460" stroke="none"/>
       <path d="M2.5 280Q24 264 48 276L81 287Q90 276 59 259Q81 253 111 272Q103 253 87 243Q116 239 138 268Q157 279 182 276T218 271Q246 254 259 274T295 279Q307 270 322 277Q352 295 409 278T486.5 279" stroke="#744528"/>
       <path d="M46 239Q28 237 25 225Q29 209 46 239ZM86 233Q73 229 75 218Q84 211 86 233ZM49 254Q26 255 31 246Q37 240 49 254Z" fill="#B98460" stroke="#744528" stroke-width="3"/>
-      <path d="M34 306Q51 301 75 307M168 300Q194 303 221 293M265 320Q305 311 335 321M399 298Q438 289 453 296M85 331Q123 324 142 331" stroke="#F6CE9F" stroke-width="6"/>
-      <path d="M107 299Q126 305 140 300M195 334Q223 326 236 331M370 340Q396 332 417 336" stroke="#916047" stroke-width="5"/>
+      <path d="M265 320Q305 311 335 321M399 298Q438 289 453 296" stroke="#F6CE9F" stroke-width="6"/>
+      <path d="M195 334Q223 326 236 331M370 340Q396 332 417 336" stroke="#916047" stroke-width="5"/>
+      <path d="M168 322H92M112 306L92 322L112 338" stroke="#1C62A4" stroke-width="9"/>
       <path d="M37 161Q43 101 87 66M101 55Q112 46 128 40" stroke="#47897E" stroke-width="6"/>
     </g>
   </g>

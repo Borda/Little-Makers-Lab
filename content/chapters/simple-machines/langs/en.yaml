@@ -4,14 +4,14 @@ invitation: You turn a door handle, ride a seesaw and raise a flag up a pole. Wh
 lessons:
   leverage:
     title: How can one block balance two?
-    principle: A block far from the pivot turns the seesaw harder than the same block close to it. So one block balances two when it sits twice as far away. The farther from the pivot you push, the less force you need.
+    principle: A block far from the pivot turns the seesaw harder than the same block close to it. So one block balances two when it sits farther away. The farther from the pivot you push, the less force you need.
     cases:
       door:
         - Classroom door
         - The handle is far from the hinges. A push here turns the door more easily than a push near the hinges.
-      hanger-balance:
-        - Coat hanger scales
-        - Both cups hang the same distance from the hook. So the heavier cup turns the hanger harder and dips. How many coloured pencils balance the eraser?
+      dough-worm-press:
+        - Modelling dough press
+        - A garlic press handle turns about a hinge. You push with one finger. Where will you get longer dough worms, near the cup or at the end?
       ruler-seesaw:
         - Ruler seesaw
         - Two blocks sit 3 cm left of the pencil. Where on the right will one block keep the ruler level? And where, if you move the two blocks to 4 cm?
@@ -25,28 +25,26 @@ lessons:
         - Fit a 4, 8 and 12 cm disc over the cap. On which rim do the fewest fingers turn it?
       well-winch:
         - Well winch
-        - Your hand on the crank goes round a big circle, the pencil with the string only a small one. So the cup comes up easily, but you turn for longer.
+        - Your hand on the crank goes round a big circle, the pencil with the string only a small one. So the cup comes up easily. How many times will you turn the crank to raise it 12 cm?
       steering:
         - Steering wheel
         - Hands hold the wheel far from the shaft in the middle. So even a small push turns the car's wheels.
-    sketch: Draw a disc that lets a single finger turn the cap.
   ramps:
     title: Why does a hill path zigzag?
     principle: You are pulling a cart uphill. A longer path to the same height has a gentler slope. With each step you lift the cart only a little, so less force is enough. You pay with a longer walk.
     cases:
       loading-ramp:
-        - Moving house
-        - Both ramps take a box to the same height. Which ramp makes the rubber band stretch more as you pull?
+        - Ramp to a van
+        - A wardrobe on wheels climbs as high up a long ramp as up a short one. Which ramp needs a gentler push, and which one takes fewer steps?
       path:
         - Mountain path
         - A trail winds from side to side across a steep hillside. With each step you climb a smaller distance upwards.
       cardboard-wedge:
-        - A doorstop
-        - A wedge is a tiny ramp. The farther you push it under a door, the thicker the part beneath it. When the door moves, it presses the wedge into the floor. So the wedge holds.
-    sketch: Draw a gentler path to the same cabin.
+        - Wedge under a book
+        - A wedge is a tiny ramp. You push it under a book and the book's edge rides up. How far will the book rise if you push the wedge twice as deep?
   screw:
     title: Why does a nut travel when you only turn it?
-    principle: A thread is a sloping ramp wound round a bolt. Each full turn moves the nut one thread along it. Your hand goes round a long circle while the nut moves only a little, so a screw presses with great force.
+    principle: A thread is a sloping ramp wound round a bolt. Each full turn moves the nut one thread along it. Your hand goes round a long circle and the nut moves only a little, so a screw presses with great force.
     cases:
       moving-nut:
         - Travelling nut
@@ -71,10 +69,9 @@ lessons:
       corner-cable:
         - Cable round a corner
         - A fixed straw guides the cord round the corner like a pulley. You pull sideways and the gate rises. Does it move as far as your hand?
-    sketch: Draw arrows to show how each rope end moves.
   friction:
     title: When does friction help or hinder?
-    principle: Surfaces that press together and slide rub against each other, and this slows them. The harder they press, the more they hold. Marbles roll instead of sliding, so they rub very little.
+    principle: You slide a box across the floor. Tiny bumps on both surfaces catch on each other, and this slows the box. The harder the surfaces press together, the more they hold. Marbles roll instead of sliding, so they rub very little.
     cases:
       turning-tray:
         - Marble turntable
@@ -82,12 +79,12 @@ lessons:
       spoon-friction:
         - String and spoon
         - Each wrap adds another place where the taut string presses against the handle. With how many wraps can you hold the cup with the gentlest pull?
-      climbing-figure:
-        - Climbing figure
-        - A tight cord presses against its slanted straw, so it grips. The other straw slides along its slack cord. Which straw grips as you pull?
+      ice:
+        - Shoes on ice
+        - Your sole rubs against the pavement, so your foot does not slide away. On ice there is little friction, so you slip easily. Here more friction would help you.
     sketch: Draw how a heavy crate could be moved more easily.
   crank:
-    title: How can a crank move a slider?
+    title: How does turning become sliding?
     principle: Turn the crank and its pin traces a circle. A rod links the pin to a piston in a straight guide. Each turn pushes it out once and pulls it back once.
     cases:
       piston-crank:
@@ -99,7 +96,6 @@ lessons:
       train:
         - Steam locomotive
         - Here it works in reverse. Steam moves the piston back and forth. A rod and pin make the wheel turn.
-    sketch: Mark the places where the piston turns back.
   turning-points:
     title: How does a wheel lift a rod?
     principle: The orange wheel turns around an axle away from its centre. So its edge is sometimes close to the axle and sometimes far away. Where the edge is farther out, it lifts the rod resting on it. A wheel like this is called a cam.
@@ -127,7 +123,7 @@ lessons:
       dryer:
         - Clothes in a dryer
         - A belt runs from the motor around the drum. The drum turns and the clothes tumble inside.
-    sketch: Draw arrows to show how both reels turn.
+    sketch: Cross the band into an 8. Draw which way the small reel turns now.
   meshing-gears:
     title: Which way will the next gear turn?
     principle: In a hand whisk the teeth of one gear fit the gaps in the next. As three teeth pass the meeting point on one gear, three teeth pass on the other. The gears turn in opposite directions.
@@ -137,7 +133,7 @@ lessons:
         - A big gear drives a small one. The small gear has fewer teeth, so it turns several times per turn of the handle.
       clock:
         - Clock
-        - In a clock a small gear can drive a larger one. The large gear turns only part of the way round for each turn of the small gear.
+        - In a clock a small gear can drive a larger one. When the small one turns once, the large one turns only part of the way round.
       gear-direction:
         - One more gear
         - Put a third gear between two others. Each meeting of teeth reverses the direction. Which way do the end gears turn now?

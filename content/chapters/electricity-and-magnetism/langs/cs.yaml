@@ -1,54 +1,52 @@
 title: Elektřina a magnetismus
 question: Co se uvnitř baterky změní jedním cvaknutím?
-invitation: Dvířka lednice drží zavřená a uvnitř zhasne světlo. Jaké dva triky se tu potkaly?
+invitation: Přivřeš lednici a dvířka se sama přitáhnou. Cvakneš baterkou a je světlo. Sundáš čepici a vlasy trčí. Co tu táhne, tlačí a teče, i když nic nevidíš?
 lessons:
   circuit:
     title: Co rozsvítí žárovku?
     principle: Ve stanu hledáš ponožky a cvakneš baterkou. Vypínač přitiskne k sobě dva kovové plíšky. Vznikne souvislá cesta od jednoho pólu baterie přes žárovku k druhému. Proud po ní teče a žárovka svítí.
     cases:
-      peg-switch:
+      doorbell:
         - Zvonek u dveří
         - Stiskem tlačítka spojíš dva kovové kontakty. U jednoduchého zvonku pak proud teče, jen dokud tlačítko držíš.
+      peg-switch:
+        - Vypínač z kolíčku
+        - Pružina tiskne na čelistech kolíčku dva alobaly k sobě. Pak stiskneš držadla. Co se stane s cestou proudu a co se žárovkou?
       conductivity-tester:
-        - Kabel ke sluchátkům
-        - Kovový drátek uvnitř vede proud. Plast kolem něj proud vede špatně, a tak od sebe odděluje sousední drátky.
-      electric-quiz:
-        - Drátěná hra
-        - Vedeš kovové očko podél zahnutého drátu. Když se drátu dotkneš, uzavřeš cestu proudu a bzučák zazní.
-    sketch: Vyznač, kde vypínač přeruší cestu proudu.
+        - Zkoušečka na lžičky
+        - V cestě proudu je mezera. Přes mezeru položíš kovovou lžičku, pak plastovou. Která cestu uzavře?
   series:
     title: Proč zhasne jen jedna lampa?
     principle: Zhasneš v kuchyni, ale v pokoji dál svítí. Každé světlo v bytě má svou větev, vlastní cestu pro proud. Vypínač přeruší jen svou větev, a tak proud dál teče ostatními. Světla za sebou na jediné cestě ale zhasnou všechna, protože jedna mezera přeruší celou cestu.
     cases:
-      series-bulbs:
+      christmas-lights:
         - Starý vánoční řetěz
         - Žárovičky byly za sebou na jediné cestě. Když jedna praskla, zhasl celý řetěz.
       model-lighting:
-        - Světla v bytě
-        - Vypínač v kuchyni přeruší jen kuchyňskou větev. Proud dál teče do pokoje a tam světlo svítí.
-      one-way-lights:
-        - Světýlko na kole
-        - LED pustí proud jen jedním směrem. Na obrázku otoč LED. Proud teď neprojde. Na jediné cestě je mezera, a tak světýlko nesvítí. Baterie vkládej vždy podle značek.
+        - Domeček z papíru
+        - Kuchyň i pokoj mají na papíře svou větev. V kuchyni cestu přerušíš. Kudy teď dojede prst od + k −?
+      stair-light:
+        - Světlo na schodišti
+        - Jedna lampa má vypínač dole i nahoře. Dole rozsvítíš. Co pak udělá s cestou proudu vypínač nahoře?
     sketch: Dokresli vypínač, který zhasne jen jednu žárovku.
   cells:
     title: Co žene proud po drátě?
-    principle: Proud sám nepoteče, něco ho musí postrčit. V citronu se zinek z hřebíku pomalu rozpouští v kyselé šťávě a ta změna žene proud. V tužkové baterii se také spotřebovává zinek. Ve slunečním článku žene proud světlo. Slabší postrčení pustí menší proud, a tak světlo nebo motorek zeslábne.
+    principle: Vložíš do větráčku baterii a vrtulka se roztočí. Proud sám nepoteče, něco ho musí tlačit. V tužkové baterii se pomalu spotřebovává zinek a ta změna tlačí proud drátem. Ve slunečním článku ho tlačí světlo. Slabší tlak pustí menší proud, a tak se vrtulka točí pomaleji.
     cases:
-      lemon-battery:
+      remote:
         - Baterie v ovladači
-        - Dva články leží v ovladači za sebou. Jejich postrčení se sečtou, když je plus jednoho spojené s minusem druhého. Proto je vkládáš podle značek + a −.
-      solar-electricity:
-        - Lampička na zahradě
-        - Ve dne světlo v článku žene proud do akumulátoru. Ve stínu dostane světla méně, a tak večer svítí kratší dobu.
-      electric-car:
-        - Autíčko se starou baterií
-        - Vybitá baterie žene do motorku menší proud. Autíčko jede pomaleji. Jak dlouho vydrží nová?
-    sketch: Nakresli, co postrčí proud v tvé oblíbené hračce.
+        - Dva články leží v ovladači za sebou. Jejich tlaky se sečtou, když je plus jednoho spojené s minusem druhého. Proto je vkládáš podle značek + a −.
+      lemon-battery:
+        - Baterie z citronu
+        - Kyselá šťáva pomalu rozpouští zinek z hřebíku. I tahle změna tlačí proud. Kolik citronů v řadě rozsvítí červenou LED?
+      hand-cranked-dynamo:
+        - Svítilna na kliku
+        - Klika točí magnetem u cívky z drátu. Pohyb magnetu tlačí proud přes žárovku. Co udělá světlo, když zrychlíš?
   safety:
     title: Proč baterie ano a zásuvka nikdy?
     principle: Proud projde i tělem. Jak velký, záleží na tom, jak silně ho něco tlačí. Dvě tužkové baterie tlačí slabě, a tak kůží projde tak malý proud, že ho ani neucítíš. Zásuvka tlačí mnohokrát silněji. Její proud by tělem mohl projít a vážně tě zranit. Proto do zásuvky nikdy nic nestrkej.
     cases:
-      conductivity-tester:
+      lamp-cable:
         - Kabel od lampičky
         - Plast kolem drátů proud nevede a drží silný proud zásuvky uvnitř. Natržený kabel nechytej a ukaž ho dospělému.
       bath:
@@ -60,57 +58,56 @@ lessons:
     sketch: Nakresli tři věci na baterie a tři, které se zapojují do zásuvky.
   charge:
     title: Co přitáhne papír bez lepidla?
-    principle: Sundáš si čepici a vlasy se zvednou. Při dotyku a oddělení dvou materiálů se mezi nimi mohou přesunout drobné částice zvané elektrony. Oba materiály se tím nabijí.
+    principle: Češeš se a vlasy letí za hřebenem. Třením přejdou drobné částice zvané elektrony z jednoho na druhé. Hřeben a vlasy tak mají opačný náboj a opačné náboje se přitahují. I v papírku má hřeben co táhnout. Opačné náboje se v něm posunou blíž k hřebenu, a tak hřeben papírek přitáhne.
     cases:
-      static-comb:
-        - Hřeben ve vlasech
-        - Nabitý hřeben může přitáhnout i nenabitý papírek. V papíru se maličko posunou kladné a záporné náboje.
-      charged-pendulum:
+      hat-hair:
         - Účes po čepici
-        - Dva vlasy se stejným druhem náboje se od sebe odstrkují. Proto můžou trčet každý na jinou stranu.
-      wrap:
-        - Fólie na svačinu
-        - Při odvíjení z role se může tenká fólie nabít. Pak se přitiskne na prsty a těžko se narovnává.
-    sketch: Nakresli dráhu papírku k hřebenu.
+        - Čepice se o vlasy třela a všechny mají stejný náboj. Stejné náboje se odstrkují. Proto trčí každý vlas jinam.
+      static-comb:
+        - Hřeben a papírky
+        - Pročeš suché vlasy a spusť hřeben nad papírek. Z jaké výšky k němu papírek vyskočí?
+      bristling-plastic-octopus:
+        - Chobotnice ze sáčku
+        - Pohladíš ji ponožkou a chapadla se nabijí. Co udělají, když ji zvedneš? A co, když k nim přiblížíš ruku?
+    sketch: Nakresli dva nabité vlasy a šipkami ukaž, kam se pohnou.
+  magnetic-poles:
+    title: Proč se dva magnety někdy odstrčí?
+    principle: Dva vagónky s magnety se přiblíží a cvak, drží. Jeden otočíš a už se nechtějí spojit. Každý magnet má dva různé konce, póly. Různé póly se přitahují a stejné odstrkují. Otočením se k sobě dostaly stejné póly, a proto se vagónky odtlačí.
+    cases:
+      compass:
+        - Kompas na výletě
+        - Střelka kompasu je malý magnet. Země se chová jako obří magnet a střelku natočí. Proto poznáš, kde je sever.
+      pole-map:
+        - Kompas u magnetu
+        - Velký magnet zblízka natočí střelku kompasu. Obejdi ho s kompasem. Kam ukáže červený konec u každého pólu?
+      bumpy-fridge-magnets:
+        - Magnetky na projížďce
+        - V tmavé straně ohebné magnetky se střídají proužky obou pólů. Jak po sobě dvě magnetky pojedou, když jednu otočíš do strany?
+    sketch: Nakresli vláček ze tří vagónků. Jak natočíš magnety, aby držel pohromadě?
   magnets:
     title: Co se přichytí k magnetu?
-    principle: Sponky poskočí k magnetu ještě před dotykem. V železe je spousta drobounkých magnetků. Magnet je natočí stejným směrem, a proto železo přitáhne. Většina oceli je hlavně ze železa. V hliníku a v některých nerezových lžičkách se nic takového nenatočí.
+    principle: Hřebík poskočí k magnetu ještě před dotykem. V železe je spousta drobounkých magnetků a každý míří jinam. Velký magnet je natočí stejným směrem, opačným pólem k sobě. Proto železo přitáhne. Ocel je hlavně ze železa. V některých kovech se takhle nic nenatočí.
     cases:
-      magnetic-maze:
+      fridge:
         - Obrázek na lednici
         - Magnet přitahuje ocelová dvířka i přes papír. Přitiskne k nim obrázek a tření ho udrží na místě.
       magnetic-sorter:
-        - Alobal a sponka
-        - Alobal je také kovový, ale je z hliníku. Obyčejný magnet ho na rozdíl od ocelové sponky nezvedne.
-      clip-chain:
-        - Sponky na stole
-        - Blízko pólu se drobné magnetky v ocelové sponce natočí. Sponka se sama stane magnetem a přitáhne další. Kolik sponek udrží řetízek?
-    sketch: Nakresli, co zvedne magnet z hromádky kovů.
-  magnetic-poles:
-    title: Proč se dva magnety někdy odstrčí?
-    principle: Dva vagónky se k sobě přiblíží. Cvak! Otočíš jeden a už se nechtějí spojit. Každý magnet má dva póly. Stejné póly se odpuzují a různé se přitahují. Na obrázku mají stejné póly stejnou barvu.
-    cases:
-      compass-north:
-        - Kompas na výletě
-        - Střelka kompasu je malý magnet. Země se chová jako obří magnet, a proto se střelka natočí koncem N k severu.
-      pole-map:
-        - Střelka u magnetu
-        - Přilož kompas k tyčovému magnetu. U pólu S míří konec N střelky k magnetu, u pólu N od něj. Tak poznáš, kde je který pól.
-      magnetic-train:
-        - Vláček na koberci
-        - Dva stejné póly proti sobě mohou rozjet lehký vagónek, ještě než se ho druhý dotkne.
-    sketch: Otoč jeden vagónek. Kam teď pojedou?
+        - Magnetická třídírna
+        - Sponka, alobal, mince i klíč jsou z kovu. Ve kterých se magnetky natočí, takže je magnet zvedne?
+      bristly-magnet-bottle:
+        - Ježek v lahvi
+        - V lahvi jsou kousky chlupatého drátku s ocelí uvnitř. Magnet z nich udělá malé magnety. Kde vyroste ježkovi nejvíc bodlin?
+    sketch: Nakresli hromádku věcí z kuchyně a zakroužkuj, co magnet zvedne.
   electromagnet:
-    title: Může drát fungovat jako magnet?
-    principle: 🧑 Dospělý vede vodič jištěné sady těsně nad kompasem podél střelky a zapne proud. Střelka se pootočí, i když se jí drát nedotýká. Proud v drátu kolem sebe vytváří magnetické pole, a tak střelku stočí. Navineš drát do cívky a pole všech závitů se sečtou. Vypneš proud a pole zmizí.
+    title: Jak jeřáb zvedne auto bez háku?
+    principle: Jeřáb na šrotišti spustí na auto železný kotouč. Kolem železa je navinutý drát, cívka. Proud v drátu kolem sebe vytváří magnetické pole, a tak je z cívky a železa silný magnet. Přitáhne ocelové auto. Jeřábník proud vypne, pole zmizí a auto spadne.
     cases:
-      current-compass:
-        - Střelka u kabelu
-        - Vodič vede těsně nad střelkou podél ní. Když drátem teče proud, střelka se může odchýlit. Po vypnutí se vrátí k severu.
+      fan-motor:
+        - Motorek ve větráčku
+        - V motorku je cívka mezi magnety. Proud z ní udělá magnet, magnety ji roztočí a s ní i vrtulku.
       nail-electromagnet:
-        - Jeřáb na šrot
-        - Velký elektromagnet je cívka z drátu kolem železa. Zvedne i staré auto. Jeřábník vypne proud a auto spadne.
-      reversing-motor:
-        - Motorek v hračce
-        - V motorku je cívka mezi magnety. Proud z ní udělá magnet a magnety ji roztočí. 🧑 Dospělý po vypnutí prohodí přívody a motorek se točí opačně.
-    sketch: Nakresli, kam se otočí střelka, když proud poteče opačně.
+        - Jeřáb z hřebíku
+        - Oviň hřebík drátem. Dospělý pustí proud. Kolik sponek zvedneš s 10 závity a kolik s 20?
+      current-compass:
+        - Proud a střelka
+        - Střelka kompasu je malý magnet. Nad ní vede drát bez proudu. Co střelka udělá, když jím proud poteče?

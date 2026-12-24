@@ -1,7 +1,20 @@
 title: Počasí a atmosféra
 question: Proč za kopcem prší a tady svítí slunce?
-invitation: Jdeš ráno do školy po suché silnici. Z autobusu, který právě přijel, ale kape voda. Kudy jel?
+invitation: Ráno máš mokré boty, i když nepršelo. Kaluž na hřišti do odpoledne zmizí. Blýskne se a hrom přijde až za chvíli. Co se to ve vzduchu děje?
 lessons:
+  evaporation:
+    title: Kam zmizela kaluž?
+    principle: Po dešti se na hřišti leskne kaluž, odpoledne je tam sucho. Slunce vodu hřeje, a tak se mění v páru. Pára je neviditelná a mísí se se vzduchem. Vítr ji odnáší a přivádí sušší vzduch, proto kaluž zmizí ještě dřív.
+    cases:
+      vanishing-water-pictures:
+        - Rybka z vody
+        - Namaluj na dlažbu vodou dvě stejné rybky, jednu na slunci a druhou ve stínu. O kolik minut vydrží jedna déle?
+      drying-wind:
+        - Papír ve větru
+        - Na dva papíry natři stejný mokrý proužek. Na jeden 2 minuty mávej kartonem. Kolik milimetrů proužku na každém zbude?
+      wet-hair:
+        - Mokré vlasy
+        - Fén fouká na vlasy teplý vzduch. Teplo mění vodu v páru a proud vzduchu ji odnáší. Proto vlasy pod fénem uschnou rychleji.
   condensation:
     title: Kdo v noci zalil trávu?
     principle: Nepršelo, a přece máš ráno mokré boty. Za jasné noci tráva vydává teplo k obloze a vychladne víc než vzduch. Na studeném stéble se pára ze vzduchu srazí v kapičky rosy.
@@ -10,18 +23,19 @@ lessons:
         - Stůl na trávníku
         - Deska stolu zakryje trávě kus noční oblohy. Kde ráno najdeš víc rosy, na volné trávě, nebo pod stolem?
       frost-patterns:
-        - Bílé okno auta
-        - Po mrazivé noci je okno auta bílé. Sklo je pod nulou, a tak na něm pára rovnou zmrzne v jinovatku.
-      cloud-tracing:
-        - Mrak za oknem
-        - Vysoko nad zemí vzduch vychladne a pára se srazí v kapičky mraku. Jak se za pár minut změní jeho tvar?
+        - Hrnek s ledem
+        - Pára ze vzduchu se usadí i na hrnku s ledem. Co se na jeho stěně změní, když k ledu přidáš sůl?
+      breath-mirror:
+        - Dech na zrcadle
+        - Dýchni na zrcadlo. Pára z teplého dechu narazí na studené sklo a srazí se v drobné kapičky. Kam za chvíli zmizí?
+    sketch: Nakresli auto po jasné noci. Kde bude rosa?
   cold-valley:
     title: Proč je v údolí mráz a na kopci tepleji?
     principle: Za jasné a klidné noci tráva vydává teplo k obloze a chladí i vzduch nad sebou. Studený vzduch je těžší, proto zůstane u země a sbírá se v údolí. Je ho tam nejvíc, a tak tam ráno mrzne dřív než na kopci. Vítr vzduch promíchá a rozdíl zmizí.
     cases:
       ground-level-cold:
         - Teploměry na tyči
-        - Jeden teploměr visí u trávy, druhý ve výšce 150 cm. Který ukáže za klidného rána méně °C? Po měření vysvětli, proč se studený vzduch drží dole.
+        - Jeden teploměr visí u trávy, druhý ve výšce 100 cm. Který ukáže za klidného rána méně °C? A co s nimi udělá vítr?
       grass:
         - Bílá tráva
         - Teploměr ve výšce 2 m ukazuje nad nulou, a tráva je přesto bílá. Stébla jsou studenější než vzduch, a tak na nich pára zmrzne v jinovatku.
@@ -30,11 +44,11 @@ lessons:
         - Studený vzduch se hromadí v nejnižších částech údolí. Kam v údolí zasadíš vinohrad, aby ho jarní mráz poškodil míň?
   swelling:
     title: Proč se mokrá šiška zavře?
-    principle: Po dešti najdeš pod borovicí zavřenou šišku. Když šupina nasákne vodu, změní tvar. Šupina se ohne k ose šišky. Když zase vyschne, odklopí se.
+    principle: Po dešti najdeš pod borovicí zavřenou šišku. Vnější vrstva šupiny nasákne vodu a natáhne se víc než vnitřní. Proto se šupina ohne ke středu šišky a mezera se zavře. Když vyschne, zase se odklopí.
     cases:
       damp-pinecone:
-        - Šiška pod borovicí
-        - Podívej se na mezery mezi šupinami. Jak se liší u mokré a suché šišky?
+        - Šiška ve vodě
+        - S dospělým ponoř šišku do misky s vodou a vyber si tři mezery mezi šupinami. Kolik z nich se zavře za 15 minut?
       paper:
         - Papír pod kapkou
         - Mokré místo se roztáhne víc než okolní suchý papír. Kolem kapky se papír může zvlnit.
@@ -46,40 +60,42 @@ lessons:
     principle: Vítr žene vlhký vzduch do svahu. Nahoře na něj tlačí méně vzduchu, a tak se roztáhne a ochladí. Pára se srazí v kapky a na svahu prší. Za hřebenem vzduch klesá a ohřívá se. Vody v něm zbylo málo, proto tam prší méně.
     cases:
       rain-shadow:
-        - Sucho za horami
-        - Za horami prší méně než před nimi. Vlhký vzduch nechá vodu na návětrné straně hor.
-      wind-vane:
-        - Korouhev na chatě
-        - Korouhev na střeše ukáže, odkud fouká. Na které straně hor tedy bude pršet víc?
-      rain-gauge:
-        - Dvě zahrady
-        - Na jedné straně hor se zalévá častěji. Kolik milimetrů ukáže za léto srážkoměr v každé zahradě?
+        - Když se vítr otočí
+        - Včera foukalo na horu zleva, dnes fouká zprava. Kam se přestěhuje déšť a kde teď zůstane sucho?
+      weather-fronts:
+        - Svah ze vzduchu
+        - Studený vzduch je těžší, a tak leží při zemi jako svah. Teplý vzduch po něm stoupá a chladne. Kde bude po stejném kusu cesty výš, na strmém svahu, nebo na mírném?
+      cloud-cap:
+        - Mrak na kopci
+        - Nad kopcem visí mrak, i když vedle svítí slunce. Vítr tam žene vzduch do svahu. Vzduch stoupá, chladne a pára se srazí v kapičky.
+    sketch: Nakresli dvě hory za sebou. Kde bude pršet nejméně?
+  cloud-window:
+    title: Znamená mrak vždycky déšť?
+    principle: Mrak zakryje hřiště stínem, a přece nekape. Drobné kapičky jsou tak malé, že se v mraku udrží. Déšť začne, až se z mnoha malých kapek slije velká. Malá kapka se v suchém vzduchu cestou vypaří.
+    cases:
+      window-drop-race:
+        - Závod na plechu
+        - Na opřený plech stříkáš drobné kapky. Jednou míříš pořád na stejné místo, podruhé pokaždé jinam. Kde se kapka rozjede dřív?
+      cold-lid-cloud:
+        - Kapky pod pokličkou
+        - Pod studenou pokličkou se pára z vlažné vody sráží v kapky. Kdy narostou větší, s ledem na pokličce, nebo bez ledu?
+      fog:
+        - Cesta mlhou
+        - Mlha je vlastně mrak u země. Jdeš jím do školy, a přece neprší. Jeho kapičky jsou tak malé, že se vznášejí ve vzduchu.
   gusts:
     title: Proč za plotem tolik nefouká?
     principle: U branky ti vítr obrací stránky, u živého plotu můžeš v klidu číst. Větve a lístky vzduch brzdí. Čím hustší plot, tím víc vítr zeslábne hned za ním. Dál od plotu vítr zase zesílí.
     cases:
       windbreak-gap:
-        - Vlaječky za keři
-        - Prohlédni si vlaječky na obrázku. Kde vlají a kde visí? Daleko za keři vítr zase sílí.
+        - Plný plot a mezery
+        - Jeden plot je plný, druhý má mezery. Mávej na ně kartonem. Za kterým vyletí papírový proužek nad značku víckrát?
       cup-anemometer:
-        - Na střeše školy
-        - Otáčející se misky prozradí i krátký poryv větru. Jak porovnáš dvě stejně dlouhé přestávky?
-      drying-wind:
-        - Prádlo na šňůře
-        - U mokrého trička se hromadí vodní pára. Vánek ji odnáší a na její místo přivádí další vzduch.
-  cloud-window:
-    title: Znamená mrak vždycky déšť?
-    principle: Mrak zakryje hřiště stínem, a přece nekape. Drobné kapičky jsou tak malé, že se v mraku udrží. Déšť začne, až se z mnoha malých kapek slije velká. Malá kapka se v suchém vzduchu cestou vypaří.
-    cases:
-      cloud-cover:
-        - Modrá okénka
-        - Z malých obláčků za hezkého dne nekape. Jejich drobné kapičky jsou tak malé, že se v oblačku udrží. Kolik teček oblohy na obrázku zakrývají?
-      cold-lid-cloud:
-        - Kapky pod pokličkou
-        - Pod studenou pokličkou se pára z vlažné vody srazí v drobné kapičky. Ty se slévají ve větší, jako v mraku. Kde pod pokličkou najdeš největší kapku?
-      weather-fronts:
-        - Peřina oblaků
-        - Na teplé frontě se teplejší vzduch nasouvá nad chladnější. Když při stoupání dost vychladne, vzniká pás oblačnosti.
+        - Kelímky ve větru
+        - Vítr roztáčí kříž s kelímky. Kolikrát se za minutu otočí uprostřed hřiště a kolikrát hned za živým plotem?
+      bus-stop:
+        - Na zastávce
+        - Fouká a ty čekáš na autobus. Stěna zastávky stojí větru v cestě, a tak ji vzduch musí obejít. Za stěnou proto fouká méně.
+    sketch: Nakresli, kam si na větrném hřišti sedneš s knihou.
   pressure:
     title: Co ukazují čáry na mapě počasí?
     principle: Čára na mapě spojuje místa se stejným tlakem vzduchu. Kde tlak ke středu roste, je tlaková výše. Vzduch v ní klesá, proto bývá jasno. Kde tlak ke středu klesá, je tlaková níže. Vzduch v ní stoupá, chladne a pára se srazí v mraky.
@@ -94,18 +110,19 @@ lessons:
         - Mapa v předpovědi
         - K Česku se blíží tlaková níže. Vzduch v ní stoupá a chladne. Jaké počasí čekáš na víkend?
   timeline:
-    title: Jak se dá zkontrolovat předpověď?
-    principle: Ráno hlásili déšť. Na hřišti bylo sucho, ale večer pršelo. Předpověď odhaduje, kam se déšť posune. Přeháňka ale může hřiště o kus minout nebo přijít později. Bod dej, jen když sedí místo i čas.
+    title: Proč předpověď někdy nevyjde?
+    principle: Ráno hlásili déšť, a na hřišti je sucho. Počítač počítá z měření, kam se mrak posune. Malá chyba na začátku ale časem naroste, a tak může mrak hřiště minout. Proto předpověď na zítra vyjde častěji než předpověď na příští týden.
     cases:
       tilted-rain:
-        - Pohyblivý pás
-        - Na dvou obrázcích radaru najdeš stejný pás srážek o kus dál. Na třetím může zeslábnout nebo zesílit.
+        - Mrak na dvou mapách
+        - Na mapě ve 14:00 prší ve městě C, na mapě ve 14:10 už o kus dál. Kde bude pršet ve 14:20?
       weather-forecast:
-        - Fotbalový zápas
-        - Zápas začíná ve tři. Který údaj se ti hodí víc, počasí za celý den, nebo počasí mezi třetí a čtvrtou?
-      records:
-        - Třídní kalendář
-        - Značku pro počasí kresli každý den ve stejnou dobu. Podle čeho se s kamarády shodnete, že už prší?
+        - Tři předpovědi
+        - Předpovědi A, B a C odhadují teplotu na tři dny. Kolikrát se každá splete nejvýš o 2 °C?
+      trip:
+        - Výlet v sobotu
+        - Předpověď z pondělí slibuje na sobotu déšť. Proč se vyplatí podívat se na ni znovu v pátek večer?
+    sketch: Nakresli, kde všude může být mrak zítra.
   thunder:
     title: Proč hrom přijde až po blesku?
     principle: Blesk a hrom vzniknou ve stejné chvíli. Světlo k tobě doletí skoro hned, ale zvuk urazí jen asi 1 km za 3 sekundy. Proto hrom přijde později. Čím později uslyšíš hrom, tím dál byl tento blesk. Při bouřce zůstaň uvnitř.
@@ -119,3 +136,4 @@ lessons:
       hammer:
         - Kladivo na stavbě
         - Na vzdálené stavbě kladivo dopadne a rána zazní až chvilku potom. Co se stane s prodlevou, když půjdeš blíž?
+    sketch: Nakresli bouřku, od které hrom letí 6 sekund.

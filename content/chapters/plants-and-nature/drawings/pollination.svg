@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
   <rect width="1000" height="360" rx="28" fill="#E0F5EF"/>
   <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M0 300Q250 286 500 300T1000 298V332Q1000 360 972 360H28Q0 360 0 332Z" stroke="none" fill="#A9D98C"/>
-    <path d="M170 210Q160 260 176 330M720 220Q730 270 714 330" stroke="#3E8A4E" stroke-width="10"/>
-    <path d="M168 270Q120 250 100 264Q130 292 168 270ZM724 282Q770 258 794 272Q762 300 724 282Z" fill="#7ECB6D"/>
+    <path d="M0 300Q100 300 170 210M610 360Q700 312 720 220M1000 84Q966 92 940 128" stroke="#58351F" stroke-width="20"/>
+    <path d="M0 300Q100 300 170 210M610 360Q700 312 720 220M1000 84Q966 92 940 128" stroke="#A86841" stroke-width="11"/>
+    <path d="M128 270Q176 256 204 278Q168 304 128 270ZM706 284Q752 262 784 280Q746 312 706 284Z" fill="#7ECB6D"/>
     <g transform="translate(170 170)">
       <ellipse cx="0" cy="-46" rx="28" ry="42" transform="rotate(0)" fill="#FFFFFF"/>
       <ellipse cx="0" cy="-46" rx="28" ry="42" transform="rotate(72)" fill="#FFFFFF"/>
@@ -59,9 +59,9 @@
       <circle cx="7" cy="6" r="6" fill="#F6C445" stroke-width="2.5"/>
       <circle cx="0" cy="0" r="6" fill="#F6C445" stroke-width="2.5"/>
     </g>
-    <path d="M220 110Q300 40 410 92" stroke="#1C62A4" stroke-width="6" stroke-dasharray="14 12"/>
-    <path d="M590 110Q670 70 704 128" stroke="#1C62A4" stroke-width="6" stroke-dasharray="14 12"/>
-    <path d="M686 104L704 128M684 119L704 128L701 106" stroke="#1C62A4" stroke-width="8"/>
+    <path d="M220.0 110.0L230.9 101.1M242.6 93.1L254.9 86.0M268.0 80.0L281.5 75.4M295.3 72.2L309.4 70.3M323.9 69.9L338.2 70.7M352.3 72.7L366.2 75.8M379.8 79.8L393.1 84.7M406.2 90.2L410.0 92.0" stroke="#066E69" stroke-width="6"/>
+    <path d="M590.0 110.0L602.9 104.1M616.2 99.1L629.8 95.5M643.8 93.8L657.9 94.4M671.5 98.1L683.9 105.0M694.4 114.6L702.8 126.0" stroke="#066E69" stroke-width="6"/>
+    <path d="M686 104L704 128M684 119L704 128L701 106" stroke="#066E69" stroke-width="8"/>
     <g transform="translate(500 120) scale(-1 1)">
       <ellipse cx="-6" cy="-36" rx="24" ry="16" transform="rotate(-20 -6 -36)" fill="#D8F1FB"/>
       <ellipse cx="18" cy="-34" rx="22" ry="14" transform="rotate(15 18 -34)" fill="#D8F1FB"/>
@@ -78,7 +78,7 @@
       <circle cx="20" cy="16" r="5" fill="#F6C445" stroke-width="2"/>
       <circle cx="40" cy="8" r="5" fill="#F6C445" stroke-width="2"/>
     </g>
-    <path d="M806 196L858 196M839 207L858 196L839 185" stroke="#1C62A4" stroke-width="8"/>
+    <path d="M806 196L858 196M839 207L858 196L839 185" stroke="#066E69" stroke-width="8"/>
     <path d="M928 152Q932 132 944 124" stroke="#70482D" stroke-width="7"/>
     <path d="M934 140Q960 120 978 134Q956 152 934 140Z" fill="#7ECB6D"/>
     <circle cx="928" cy="204" r="54" fill="#E2483A"/>

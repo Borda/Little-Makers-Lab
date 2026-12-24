@@ -60,19 +60,19 @@ bending-train:
   discovery: Nech stejné očko. Porovnej spojení na přímce a v pravém úhlu. O kolik blíž k lokomotivě musí vagón přijet, aby očko dosáhlo?
 tipping-truck:
   family: Vymysli zakázku pro sklápěčku. Ohlas vysypání nákladu, až se guma poprvé pohne.
-  discovery: Použij stejnou gumu na stejném obrysu. Zkus ji nejdřív jednou a pak druhou stranou dolů. V jaké výšce se pokaždé dá do pohybu?
+  discovery: Polož stejnou gumu vždy ke stejné čáře. Zkus ji nejdřív jednou a pak druhou stranou dolů. V jaké výšce se pokaždé dá do pohybu?
 surface-race:
   family: Pojmenuj závodní tratě podle povrchu. Nech někoho vybrat, kde by postavil cílovou čáru.
   discovery: Na každém povrchu si najdi nejkratší a nejdelší jízdu ze stejného startu. Překrývají se naměřené vzdálenosti?
 wheel-gauge-stand:
-  family: Jsi mechanik. Vyber, komu ukážeš místo, kde kolo projde nejblíž ukazateli.
+  family: Jsi mechanik. Vyber, komu ukážeš místo, kde kolo projde nejblíž stolu.
   discovery: Se stejným otvorem otoč kolem jednou tam a jednou zpět. Kde se pokaždé objeví nejužší mezera a kolik měří?
 crawler-tractor:
-  family: Vyber si místo, kde se má značka na pásu zastavit. Posuň traktor o 1 cm. Kam se značka dostala?
-  discovery: Nech značku nahoře. Změř její posun, když traktor popojede o 1 a o 2 cm. O kolik se liší dráha značky?
+  family: Vyber si místo, kde se má vlaječka na pásu zastavit. Posuň traktor o 1 cm. Kam se vlaječka dostala?
+  discovery: Nech vlaječku nahoře. Změř její posun, když traktor popojede o 1 a o 2 cm. O kolik se liší dráha vlaječky?
 vibration-walker:
   family: Pojmenuj chodce a ukaž, kam ho zveš na návštěvu na tácu.
-  discovery: Nech stejnou polohu spodního kartáče a stejný start. Po třech pětisekundových jízdách porovnej koncové značky. Které jsou si nejblíž? Dospělý vypne kartáček u okraje.
+  discovery: Nech stejnou polohu spodního kartáče a stejný start. Po třech pětisekundových jízdách porovnej koncové značky. Které jsou si nejblíž? U okraje kartáček vypni.
 spool-on-string:
   family: Ukaž, kam chceš cívku poslat. Vyber sklon provázku a zatáhni. Kterým směrem se cívka vydala nejdřív?
   discovery: Zkus dva blízké sklony tahu kolem místa, kde se mění směr. Začni se stejnou polohou cívky a provázku. Kdy se značka vydá na druhou stranu?
@@ -82,3 +82,12 @@ cornering-wheels:
 box-chassis:
   family: Vymysli, co autíčko veze, a ukaž, na které straně čáry podle tebe zastaví.
   discovery: Vyber jedno rozmístění kol. Při třech startech ze stejného místa zapiš odchylku u značky 30 cm. Jak daleko jsou od sebe nejmenší a největší odchylka?
+box-on-rollers:
+  family: "Dovezte medvídka na výlet přes pokoj. Jeden pomalu tlačí a hlásí stanice, druhý po zastavení nosí volnou ruličku zezadu dopředu."
+  discovery: "Najdi doma tři věci s kolečky. Co by se při posunutí dřelo o zem, kdyby se kolečka přestala točit?"
+wet-wheel-tracks:
+  family: "Jeden se otočí zády, druhý projede louží rovně, kolem medvídka nebo jako had. Pozná první jen podle mokrých stop, kudy se jelo?"
+  discovery: "Projdi louží v botách a obejdi medvídka. Čím se tvoje stopy liší od stop odrážedla?"
+heavy-truck-bump:
+  family: "Každý vybere jeden náklad do korby, třeba ponožku nebo mýdlo. Kdo uhodne, který odsune krabici nejdál?"
+  discovery: "Dej do krabice plyšáka místo řidiče a pošli do ní naložený náklaďák. Kam se plyšák při nárazu pohne?"

@@ -8,7 +8,7 @@ estimating-quantities:
   family: Tipni počet víček. Poskládej je po deseti do dvou řad po pěti. Přičti zbytek. O kolik se výsledek liší od tipu?
   discovery: Ze stejné dávky odeber deset víček. Kolik celých řad po pěti ubude a která víčka zůstanou bokem?
 pendulum-clock:
-  family: Tipni, při které délce provázku proběhne deset návratů nejrychleji. Počítej návraty. Dospělý změří čas podle návodu.
+  family: Tipni, při které délce provázku proběhne deset návratů nejrychleji. Jeden pouští kuličku a počítá návraty, druhý měří čas.
   discovery: Se stejnou délkou provázku a stejným puštěním změř pět a deset zhoupnutí. Jak se časy liší?
 envelope-unknown:
   family: Jsi hostitel hádanky. Vyber počet pro každou obálku a nech někoho doma tipnout z celkového čísla.
@@ -47,7 +47,7 @@ paper-doubling:
   family: Vyber počet přehybů a tipni počet dílků. Přelož proužek podle návodu. Po rozložení spočítej i krajní dílky.
   discovery: Na stejném proužku zkus po dvou přeloženích ještě jedno. Po rozložení porovnej počty dílků a přehybů.
 galton-board:
-  family: Vyber stanici, kde podle tebe skončí nejvíc jízd. Pouštěj kuličku ze značky bez strčení. Je tvoje stanice po 10 jízdách v čele?
+  family: Vyber přihrádku, kde podle tebe skončí nejvíc jízd. Pouštěj kuličku ze značky bez strčení. Vede tvoje přihrádka po 10 jízdách?
   discovery: Nech stejný sklon i start a zopakuj 30 jízd. Porovnej čárky v obou krajních přihrádkách mezi koly.
 bead-abacus:
   family: Vyber v návodu číslo pro pokladnu. Tipni, která šňůrka se změní po přidání jedné jednotky. Doplň korálek. Co se stalo?
@@ -68,5 +68,14 @@ dice-without-champion:
   family: Vyber kostku jako svého závodníka. Doma ukaž, proti které získá v tabulce víc výher.
   discovery: Změň jen jednu devítku na trojku. Která políčka v souboji A a B změní vítěze a kolik jich je?
 two-ticking-clocks:
-  family: Vyber proužek B nebo C k hodinám A. Tipni čas společného tiknutí. Srovnej nuly. Kde se poprvé za nulou potkají dvě zvýrazněné rysky?
+  family: Vyber proužek B nebo C k hodinám A. Tipni čas společného tiknutí. Srovnej nuly. Kde se za nulou poprvé spojí dvě barevné čáry?
   discovery: Nech A beze změny. Srovnej první společný tik s druhým proužkem po 5 a pak po 8 sekundách.
+sock-pair-draw:
+  family: "Hrajte na ranní oblékání potmě. Každý ukáže na prstech, kolik ponožek vytáhne, a pak je poslepu vytáhne. Kdo má pár a nejméně ponožek?"
+  discovery: "Kolik ponožek dvou barev musíš vytáhnout, aby z nich byly jistě dva celé páry? Tipni a zkoušej to se všemi šesti."
+tossed-cup-landing:
+  family: "Každý si vybere jednu řadu: stojí, leží, nebo je dnem vzhůru. Házejte po jednom kelímku. Čí řada bude nejdelší?"
+  discovery: "Najdi doma jinou lehkou věc, která se nerozbije, a vyhoď ji desetkrát. Kolika způsoby umí dopadnout?"
+teddy-picnic-shares:
+  family: "Zahrajte si na hostinu, každý je jeden host. Vezměte hrst kostek a tipněte, kolik jich po spravedlivém rozdání zbude. Pak rozdávejte po jedné dokola."
+  discovery: "Zkoušej různé počty dortíků od 1 do 8. Který vyjde beze zbytku pro 2 i pro 3 plyšáky?"

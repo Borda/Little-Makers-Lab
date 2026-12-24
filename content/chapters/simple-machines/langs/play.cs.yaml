@@ -8,8 +8,8 @@ piston-crank:
   family: Představ si, že píst pumpuje vzduch do papírového draka. Vyber zvuk pro chvíli, kdy píst dojede ke kraji.
   discovery: Sleduj píst po čtvrtinách otáčky u otvoru A. Ve které čtvrtině urazí nejdelší kus? Ověř to při další otáčce od stejné značky.
 loading-ramp:
-  family: Rozhodni, co krabička veze. Hádejte, na které rampě první pohyb překvapí vašeho měřiče.
-  discovery: Vyber dvě délky rampy. Zkus je v opačném pořadí, se stejnou výškou knih a stejným nákladem. Jak se liší délka gumičky při rozjezdu od prvního měření?
+  family: Rozhodni, co autíčko stěhuje. Každý si tipne počet mincí. Pak se při vhazování střídejte. Čí mince autíčko rozjede?
+  discovery: Vyber dvě délky rampy. Zkus je v opačném pořadí, se stejnou výškou knih a stejným nákladem. Vyjde stejný počet mincí jako poprvé?
 reel-drive:
   family: Vyber čárku na malé cívce. Kam dojde po jedné otočce velké? Ukaž místo předem a pak ho porovnej s čárkou.
   discovery: S dospělým nech gumičku ve stejných žlábcích. Porovnej jednu pomalou a jednu ještě pomalejší otočku velké cívky. Kam pokaždé dojde čárka na malé cívce?
@@ -30,7 +30,7 @@ movable-pulley:
   discovery: Zvedni dno o 5 cm oběma způsoby. Odhadni, jestli stejný poměr tahů vyjde i při zdvihu o 3 cm. Porovnej dráhu praporku.
 scissor-lift:
   family: Představ si plošinu jako jeviště. Vyber, u které čáry ohlásíš začátek představení.
-  discovery: Vyber jednu rozteč. Dospělý změří výšku prázdné plošiny, když k rozteči přijedeš z každé strany. O kolik se měření liší?
+  discovery: Vyber jednu rozteč. Změř výšku prázdné plošiny, když k rozteči přijedeš z každé strany. O kolik se měření liší?
 rotating-crane:
   family: Vyber jedno ze tří míst pro krabičku. Dospělý drží věž. Tipni, jestli se kostka trefí. Počkej, až se přestane houpat, a spusť ji.
   discovery: Nech krabičku ve vzdálenosti, kde se trefíš. Otoč rameno z druhé strany. Počkej, až kostka přestane houpat. Kam dopadne teď?
@@ -56,8 +56,8 @@ gear-direction:
   family: Ukaž prstem, kam se má otočit poslední kolo. Kterým směrem roztočíš první? Sleduj čárky.
   discovery: Nech všechna tři kola na místě. Pomalu otoč prvním kolem na jednu stranu a pak na druhou. Ve kterém směru se rozjede každá čárka?
 sliding-shelf:
-  family: Představ si polici v obchodě pro obry. Vyber čáru, u které podle tebe dosáhne nejníž.
-  discovery: U každé čáry odečti výšku předního kraje od výšky zadního. Při kterém vysunutí jsou si kraje výškou nejblíž?
+  family: Polička je výtah pro figurku. Vyber, kdo pojede a na kterém patře podle tebe vystoupí vzpřímeně.
+  discovery: Na každém patře změř výšku předního a zadního kraje poličky. Na kterém patře jsou si nejblíž?
 laundry-pulley:
   family: Ponožka nese zprávu. Vymysli ji a řekni ji nahlas, až ponožka přijede k tobě.
   discovery: Zkus tah za stejný konec o 2 a 3 cm. Pokaždé začni se stejně připnutou ponožkou. O kolik dál dojede kolíček při delším tahu?
@@ -66,7 +66,7 @@ cone-rolling-uphill:
   discovery: U stejné rozteče pravítek pusť kužel nejprve z jedné značky a pak z druhé. Bez postrčení. Kdy je první směr stejný?
 crank-wiper:
   family: Ukaž prstem místo na okně, kam podle tebe stěrač dosáhne jen s jedním nastavením. Který pohyb tě překvapí?
-  discovery: Nech nýt ve stejném otvoru. Otoč kotoučem od značky tam a poté opačně. Porovnej oba krajní úhly stěrače v každém směru.
+  discovery: Nech rozevírací nýt ve stejném otvoru. Otoč kotoučem od značky tam a poté opačně. Porovnej oba krajní úhly stěrače v každém směru.
 bottle-cap-clutch:
   family: Vyber si jednu rysku jako závodníka. Nech někoho tipnout, u kterého dílku zastaví.
   discovery: Srovnej rysky a zkus půlotáčku opačným směrem se stejným počtem podložek. Kolik dílků ujde spodní ryska na každou stranu?
@@ -77,14 +77,23 @@ reaching-grabber:
   family: Představ si kelímek jako trofej. Vyber, na které značce podle tebe vyjde první uchopení.
   discovery: Nech kelímek na stejné značce. Po každém pokusu otevři čelisti a vrať se na start. Které ze tří uchopení vydrží bez zmáčknutí kelímku?
 hanging-hammer:
-  family: Stůj stranou a vyber značku, u které podle tebe kladívko vydrží. Dospělý ho pustí a ty odpočítáš tři sekundy.
-  discovery: Vyber dvě vyzkoušené délky opory. Ať je dospělý zopakuje v opačném pořadí se smyčkou na stejné rysce. Ze strany sleduj, kdy pravítko vydrží tři sekundy.
+  family: Vyber značku, u které podle tebe kladívko vydrží. Pomalu ho pusť a nech někoho odpočítat tři sekundy.
+  discovery: Vyber dvě vyzkoušené délky opory. Zopakuj je v opačném pořadí se smyčkou na stejné rysce. Ze strany sleduj, kdy pravítko vydrží tři sekundy.
 chain-over-rim:
   family: Zastav video tam, kde čekáš nejvyšší oblouk. Vrať se o snímek a pak se podívej o snímek dál. Kde je vrchol nejvýš?
   discovery: Nech dospělého zopakovat obě výšky misky se stejným složením řetízku. Najdi vrcholy na videu. U které výšky misky jsou si nejblíž?
 walking-linkage:
   family: Vyber, komu kartonová noha patří. Zkus tužkou ve vzduchu napodobit krok podle spojených teček.
-  discovery: Nech jeden pásek a vyber dvě sousední tečky, které leží daleko od sebe. Odhadni polohu špičky v půlce mezi jejich otočkami. Ověř ji na papíře.
+  discovery: Nech nýt v jednom otvoru a vyber dvě sousední tečky, které leží daleko od sebe. Odhadni polohu špičky v půlce mezi jejich otočkami. Ověř ji na papíře.
 stick-catapult:
-  family: Na videu najdi poslední snímek, kdy se bambule dotýká dřívka. Co vidíš mezi nimi na dalším snímku?
-  discovery: Na videu ze stejného nastavení najdi okamžik, kdy se dřívko dotkne dorazu. Kde je v tu chvíli bambule v každém záběru?
+  family: Polož na podlahu papírový ostrov. Každý ukáže, kam bambule doletí, a teprve pak ji vystřel.
+  discovery: Nech svazek na stejné čáře a vystřel pětkrát. Jak daleko od sebe leží nejkratší a nejdelší dolet?
+dough-worm-press:
+  family: "Každý vytlačí jeden účes na modelínovou hlavu. Ostatní hádají, na kterou samolepku přitom prst tlačil."
+  discovery: "Tlač pořád na modrou, ale jednou počítej do dvou a podruhé do deseti. Jak se změní žížaly?"
+spinner-paint-rays:
+  family: "Uspořádejte závod barev. Každý si vybere svou barvu a před otevřením víka prstem ukáže, kam až dojede."
+  discovery: "Kápni na nový talířek jednu kapku blízko středu a druhou blíž k okraji. Zavři víko a zatoč. Která urazí delší kus?"
+jumping-toy-lever:
+  family: "Uspořádejte skokanské závody. Každý vybere svého plyšáka, ostatní po skoku zvednou ruku tam, kam podle nich vyletěl."
+  discovery: "Dej ručník doprostřed mezi modrou a červenou čáru. Jak vysoko plyšák vyletí teď?"

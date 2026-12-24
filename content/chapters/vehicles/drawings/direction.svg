@@ -18,10 +18,10 @@
     <use xlink:href="#road" stroke="#F7FCFF" stroke-width="126" stroke-linecap="butt"/>
     <use xlink:href="#road" stroke="#CCDDE8" stroke-width="115" stroke-linecap="butt"/>
     <use xlink:href="#road" stroke="white" stroke-width="8" stroke-dasharray="34 23"/>
-    <path d="M276 250H454M421 226L454 250L421 274" stroke="#9A5A38" stroke-width="9" stroke-dasharray="12 15"/>
-    <path d="M314 200Q398 139 498 110L479 143M498 110L461 94M741 91H893L853 61M893 91L853 121" stroke="#066E69" stroke-width="14"/>
-    <path d="M235 163L203 74L190 113M203 74L239 95" stroke="#BC3B25" stroke-width="13"/>
-    <g transform="translate(217 245) rotate(-17)" stroke="#153449" stroke-width="6">
+    <g transform="translate(170 246) rotate(-7)"><path d="M110.0 0.0L125.8 0.0M142.8 0.0L158.7 0.0M175.7 0.0L191.5 0.0M208.5 0.0L224.3 0.0M241.3 0.0L257.2 0.0M274.2 0.0L290.0 0.0M262 -24L292 0L262 24" stroke="#9A5A38" stroke-width="9"/></g>
+    <path d="M288 206Q398 139 498 110L479 143M498 110L461 94M741 91H893L853 61M893 91L853 121" stroke="#066E69" stroke-width="14"/>
+    <path d="M203 166L167 82L156 122M167 82L204 101" stroke="#BC3B25" stroke-width="13"/>
+    <g transform="translate(170 246) rotate(-7)" stroke="#153449" stroke-width="6">
       <path d="M-58-47V47M46-47L75 47" stroke-width="9"/>
       <use xlink:href="#wheel" x="-58" y="-48"/><use xlink:href="#wheel" x="-58" y="48"/>
       <use xlink:href="#wheel" transform="translate(46 -48) rotate(-17)"/><use xlink:href="#wheel" transform="translate(75 48) rotate(-17)"/>

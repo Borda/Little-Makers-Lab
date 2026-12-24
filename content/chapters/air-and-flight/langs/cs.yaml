@@ -1,21 +1,89 @@
 title: Vzduch a létání
 question: Jak může vzduch něco přibrzdit nebo rozjet?
-invitation: Vítr odnese semínko, nafoukne plachtu a udrží draka nad loukou. Jak můžeš poznat, kudy proudí neviditelný vzduch?
+invitation: Vítr odnese semínko, nafoukne plachtu a udrží draka nad loukou. Vzduch přitom nikdo nevidí. Jak poznáš, že kolem tebe je a do něčeho tlačí?
 lessons:
+  trapped-air:
+    title: Co se schovává v prázdném kelímku?
+    principle: Ve vaně ponoříš kelímek dnem vzhůru. Vzduch uvnitř nemá kudy ven. Voda vzduch trochu stlačí, ale až ke dnu obráceného kelímku se nedostane. Jakmile kelímek nakloníš, vzduch uniká v bublinách. Na jeho místo se hrne voda.
+    cases:
+      dry-tissue:
+        - Suchý kapesník pod vodou
+        - Vmáčkni kapesník na dno kelímku. S dospělým ho ponoř dnem vzhůru, pak na boku. Kdy zůstane suchý?
+      vented-funnel:
+        - Trychtýř v lahvi
+        - Plastelína utěsní hrdlo lahve kolem trychtýře. Vedle něj vede dovnitř brčko. Co udělá voda v trychtýři, když brčko zakryješ prstem?
+      bottle:
+        - Bublající láhev
+        - Naliješ si vodu z lahve a ona zabublá. Na místo vody, která vyteče, se hrdlem derou dovnitř bubliny vzduchu.
+  pushing-air:
+    title: Co drží přísavku na skle?
+    principle: Přitiskneš přísavku na okno a vytlačíš zpod ní vzduch. Zespodu na ni už skoro nic netlačí, ale zvenku ji vzduch tiskne ke sklu. Jakmile pod okraj vnikne vzduch, tlačí i zespodu, a přísavka povolí.
+    cases:
+      straw:
+        - Prst na brčku
+        - Ucpi brčko v pití prstem a vytáhni ho. Prst zastaví vzduch shora, ale zespodu vzduch pořád tlačí. Pití proto z brčka nevyteče.
+      suction-cup:
+        - Přísavka s ouškem
+        - Uprostřed má přísavka úchyt a na kraji ouško. Odlepí se, když pod ni pustíš vzduch. Za co ji odlepíš snáz?
+      paper-curtains:
+        - Papírové záclony
+        - Dva pruhy papíru visí vedle sebe. Klidný vzduch na ně tlačí z obou stran stejně. Co udělá mezera, když do ní shora foukneš?
+    sketch: Nakresli přísavku na hrbolaté zdi. Kudy pod ni vnikne vzduch?
+  airflow:
+    title: Kam míří větrný rukáv?
+    principle: U letiště visí na stožáru látkový rukáv. Vítr vletí širokým otvorem dovnitř a napne látku. Úzkým koncem vyletí ven. Proto úzký konec ukazuje, kam vítr fouká.
+    cases:
+      paper-pinwheel:
+        - Papírový větrník
+        - Listy větrníku jsou zahnuté, a tak na ně vzduch tlačí i do strany. Foukni do středu, šikmo a z boku. Odkud ho roztočíš nejrychleji?
+      windsock:
+        - Bezvětří na letišti
+        - Když vítr utichne, vzduch už látku nenapíná. Úzký konec rukávu proto sklesne k zemi.
+      one-way-flap:
+        - Jednosměrná klapka
+        - Papír visí přes otvor v kartonu a drží jen nahoře. Vzduch na něj může tlačit zepředu i zezadu. Z které strany ho fouknutím otevřeš?
   drag:
     title: Co brzdí padák?
     principle: Medvídkovi se nad hlavou otevře padák. Široká látka musí při pádu odhrnout spoustu vzduchu. Vzduch tlačí proti ní a tím pád brzdí.
     cases:
-      toy-parachute:
-        - List papíru
-        - Plochý list klesá pomalu. Zmačkaný do kuličky má v cestě méně vzduchu, a tak padá rychleji.
-      ring-plane:
+      running-newspaper:
+        - Běžící noviny
+        - V běhu narážíš do vzduchu jako padák při pádu. Přitiskni si noviny na bříško, rozběhni se a rozpaž. Co noviny udělají?
+      shuttlecock:
         - Badmintonový míček
         - Vpředu je těžká korková špička, vzadu široká sukénka. Vzduch brzdí sukénku víc, a tak se míček za letu otočí špičkou vpřed.
       paper-helicopter:
         - Papírová helikoptéra
-        - Vzduch při pádu tlačí na šikmé listy vrtulky. Roztáčí je a zároveň zpomaluje jejich pád.
+        - Vzduch při pádu tlačí na šikmé listy a brzdí je. Zároveň do nich strká do strany. Co helikoptéra udělá, když ohyby listů prohodíš?
     sketch: Nakresli, jak padá list a kulička z papíru.
+  lift:
+    title: Proč kluzák nespadne hned dolů?
+    principle: Hodíš papírový kluzák a on klouže daleko. Křídlo je vpředu o kousek výš, a tak při letu odklání vzduch dolů. Vzduch proto tlačí křídlo nahoru. Kluzák pak klesá jen pomalu.
+    cases:
+      hand:
+        - Dlaň ve vodě
+        - Ve vaně táhni dlaň vodou a natoč ji trochu nahoru. Dlaň odkloní vodu dolů, a tak ji voda zvedne. Když ji natočíš dolů, voda ji stlačí dolů.
+      weighted-glider:
+        - Kluzák s posuvnou zátěží
+        - Kulička plastelíny na jiném místě nakloní kluzák jinak. Tím se změní, kam křídlo posílá vzduch. S kuličkou na které značce doletí nejdál?
+      short-kite:
+        - Drak na krátké šňůrce
+        - Šňůrka drží draka šikmo, a tak drak odklání vítr dolů. Jiná dírka ho nakloní jinak. Na které vydrží ve vzduchu nejdéle?
+    sketch: Nakresli křídlo nakloněné špičkou dolů. Kam odkloní vzduch?
+  thrust:
+    title: Proč pustěný balónek uletí?
+    principle: Pustíš nafouknutý balónek a on frčí pokojem. Balónek tlačí vzduch ven dozadu. Vzduch proto tlačí balónek dopředu. Dokud vzduch proudí ven, tlačí balónek dopředu.
+    cases:
+      hose:
+        - Stříkající hadice
+        - Hadice tlačí vodu ven dopředu. Voda proto tlačí hadici dozadu, a tak hadice v ruce cukne.
+      propeller:
+        - Vrtule letadla
+        - Šikmé listy vrtule hrnou vzduch dozadu jako veslo vodu. Vzduch proto tlačí vrtuli i s letadlem dopředu.
+      balloon-rocket:
+        - Balónková raketa
+        - Balónek jede na brčku po provázku. Ve větším je víc vzduchu, který může vytlačit dozadu. Kam dojede balónek široký 15 cm a kam 25 cm?
+    sketch: Otvor balónku míří nahoru. Nakresli, kam poletí.
   wake:
     title: Proč za rohem víří listí?
     principle: Vítr žene listí podél domu. U ostrého rohu vzduch nestihne zahnout. Odtrhne se od zdi a hned za rohem se stáčí do vírů. Listy pak na chvíli zamíří i zpátky k domu.
@@ -24,80 +92,9 @@ lessons:
         - Dvě stužky u sloupku
         - Stužka před sloupkem ukazuje směr větru. Za sloupkem vzduch víří, a tak se stužka může třepotat i do stran.
       wall:
-        - Závětří za zdí
+        - Vítr za zdí
         - Za zdí se vzduch od zdi odtrhne a víří. U okraje zdi proto můžeš cítit nárazy.
-      street-corner:
-        - Listí u domu
-        - Sleduj listy za rohem. Některé chvíli krouží, než je vítr zase odnese dál.
-    sketch: Nakresli, kam podle tebe zamíří stužka za sloupkem.
-  lift:
-    title: Proč kluzák nespadne hned dolů?
-    principle: Hodíš papírový kluzák a on klouže daleko. Šikmé křídlo při letu odklání vzduch dolů. Vzduch proto tlačí křídlo nahoru. Když je zátěž na správném místě, kluzák letí rovně a klesá pomalu.
-    cases:
-      paper-wing:
-        - Dlaň ve vodě
-        - Ve vaně táhni dlaň vodou a natoč ji trochu nahoru. Dlaň odkloní vodu dolů, a tak ji voda zvedne. Natočíš ji dolů a voda ji stáhne.
-      weighted-glider:
-        - Papírová vlaštovka
-        - Těžká špička skloní vlaštovce nos, a tak se střemhlav potopí. Těžký ocas jí nos zvedne tolik, že zpomalí a spadne.
-      short-kite:
-        - Drak na louce
-        - Šňůrka drží draka šikmo proti větru. Drak odkloní vítr dolů, a tak ho vítr tlačí nahoru.
-    sketch: Nakresli křídlo nakloněné špičkou dolů. Kam odkloní vzduch?
-  thrust:
-    title: Proč pustěný balónek uletí?
-    principle: Pustíš nafouknutý balónek a on frčí pokojem. Balónek tlačí vzduch ven dozadu. Vzduch proto tlačí balónek dopředu. Dokud vzduch proudí ven, tlačí balónek dopředu.
-    cases:
-      balloon-rocket:
-        - Stříkající hadice
-        - Hadice tlačí vodu ven dopředu. Voda proto tlačí hadici dozadu, a tak hadice v ruce cukne.
-      crank-propeller:
-        - Vrtule letadla
-        - Šikmé listy vrtule hrnou vzduch dozadu jako veslo vodu. Vzduch proto tlačí vrtuli i s letadlem dopředu.
-      folded-fan:
-        - Mávání vějířem
-        - Vějíř odtlačí vzduch a ten tlačí vějíř zpátky proti ruce. Cítíš to víc s tuhým vějířem, nebo s měkkým?
-    sketch: Otvor balónku míří nahoru. Nakresli, kam poletí.
-  trapped-air:
-    title: Co se schovává v prázdném kelímku?
-    principle: Ve vaně ponoříš kelímek dnem vzhůru. Vzduch uvnitř nemá kudy ven. Voda vzduch trochu stlačí, ale až ke dnu obráceného kelímku se nedostane. Jakmile kelímek nakloníš, vzduch uniká v bublinách. Na jeho místo se hrne voda.
-    cases:
-      dry-tissue:
-        - Potápěčský zvon
-        - Představ si velký zvon dnem vzhůru spuštěný pod vodu. Vzduch z něj nemůže ven, a tak voda vystoupá jen kousek dovnitř.
-      vented-funnel:
-        - Trychtýř v lahvi
-        - Když plastelína utěsní hrdlo, vzduch v lahvi nemůže ven a voda v trychtýři stojí. Brčko vedle trychtýře pustí vzduch ven.
-      bottle:
-        - Bublající láhev
-        - Slyšíš při nalévání vody z lahve zabublání? To se hrdlem dovnitř derou bubliny vzduchu.
-    sketch: Nakresli bubliny při naklonění na druhou stranu.
-  pushing-air:
-    title: Co drží přísavku na skle?
-    principle: Přitiskneš přísavku na okno a vytlačíš zpod ní vzduch. Zespodu na přísavku už skoro nic netlačí, ale zvenku ji tlačí vzduch a drží ji na skle. Co se stane, když pod okraj vnikne vzduch?
-    cases:
-      straw:
-        - Prst na brčku
-        - Ucpi brčko v pití prstem a vytáhni ho. Prst zastaví vzduch shora, ale zespodu vzduch pořád tlačí. Pití proto z brčka nevyteče.
-      suction-cup:
-        - Háček na dlaždici
-        - Hladký povrch pod okrajem dobře těsní. Přes hrbolatou spáru může pod přísavku proudit vzduch.
-      paper-curtains:
-        - Dva závěsy
-        - Rychlý proud mezi pruhy odnáší vzduch pryč. Zvenku pak vzduch tlačí víc, a tak se pruhy k sobě přiblíží.
-    sketch: Kudy se vzduch dostane zpátky? Přidej šipku.
-  airflow:
-    title: Kam míří větrný rukáv?
-    principle: U letiště se zvedl pruh látky. Vítr fouká do širokého otvoru rukávu a napíná látku. Kam ukazuje úzký konec, tam vzduch proudí dál.
-    cases:
-      paper-pinwheel:
-        - Papírový větrník
-        - Lopatky jsou šikmé. Vítr do nich proto tlačí i do strany a větrník se roztočí.
-      windsock:
-        - Bezvětří na letišti
-        - Když vítr utichne, vzduch už látku nenapíná. Úzký konec rukávu proto sklesne k zemi.
-      one-way-flap:
-        - Mřížka ve zdi
-        - Když větrák vyfukuje vzduch ven, zvedne lehkou klapku. Vítr zvenku ji naopak přitiskne k rámu.
-    sketch: Nakresli rukáv, až se vítr obrátí.
-    check: Nakresli zeď z boku s otvorem. Na pravé straně zdi visí přes otvor klapka, přilepená jen nahoře. Vítr fouká nejdřív zleva, pak zprava. Kdy se otvor uzavře?
+      air-wake:
+        - Vír za překážkou
+        - Vítr z vějíře obtéká plechovku. Za plechovkou visí nitka. Kam se nakloní? A kam, když plechovku odebereš?
+    check: Nakresli dům shora a vítr zleva. Přidej jeden list před domem a po jednom za oběma pravými rohy. Kam který list zamíří?

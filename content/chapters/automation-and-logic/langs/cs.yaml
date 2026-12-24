@@ -1,48 +1,47 @@
 title: Automatizace a logika
 question: Co spustí otevírání dveří u obchodu?
-invitation: Na přechodu zmáčkneš tlačítko a čekáš na zelenou. Jaká pravidla bys semaforu vymyslel?
+invitation: Dveře v obchodě se samy otevřou. Semafor přepne na zelenou. Nádržka na záchodě přestane napouštět. Kdo jim řekl, že je ta správná chvíle?
 lessons:
   conditions:
     title: Kdo otevře dveře, když máš plné ruce?
-    principle: Neseš nákup a blížíš se ke dveřím a ony se samy otevřou. Dveře se otevřou, až když je splněná podmínka. Někdy stačí splnit jednu z více podmínek – to je „nebo“. Jindy musí platit všechny najednou – to je „a zároveň“.
+    principle: Neseš nákup ke dveřím obchodu. Čidlo nad nimi tě zaznamená, a proto se samy otevřou. „Někdo přichází“ je jejich podmínka. Někdy stačí jedna z více podmínek – to je „nebo“. Jindy musí platit všechny najednou – to je „a zároveň“.
     cases:
       paper-lock:
         - Lampa na zahradě
-        - Tahle lampa čeká na dvě věci. Rozsvítí se, jen když je tma a zároveň čidlo zachytí pohyb.
+        - Tahle lampa čeká na dvě věci. Rozsvítí se, jen když je tma a zároveň čidlo zachytí pohyb. Co udělá ve dne?
       tap:
-        - Kohoutek na ruce
-        - Voda teče, jen když máš ruce pod kohoutkem. Když je odtáhneš, přestane téct.
+        - Kohoutek s čidlem
+        - Voda teče, jen když čidlo zachytí ruce pod kohoutkem. Když je odtáhneš, přestane téct.
       ticket-rule:
         - Vstup do zoo
         - U pokladny tě pustí dál, když máš vstupenku nebo průkazku. Stačí jedna z nich. Kdy zůstane branka zavřená?
-    sketch: Nakresli, kdy se lampa večer rozsvítí.
   sequence:
     title: Proč robot minul hvězdu?
-    principle: Robot se má po třech krocích otočit doleva a popojet o dvě políčka. Každý povel začíná tam, kde skončil ten předchozí. Když robot zatočí už po druhém kroku, všechny další kroky vedou jinam. Stejné povely v jiném pořadí dají jinou cestu.
+    principle: "Robot má šest karet: tři kroky, otočku doleva a dva kroky. Každý povel začíná tam, kde skončil ten předchozí. Když robot zatočí už po druhém kroku, všechny další kroky vedou jinam. Stejné povely v jiném pořadí dají jinou cestu."
     cases:
-      domino-chain:
-        - Řada domina
-        - Každá padající kostka strčí do další, proto padají popořadě. Co když bude mezera větší než výška kostky?
-      program-drum:
+      sock-shoe-order:
+        - Ponožka a bota
+        - Na jedné kartě je ponožka, na druhé bota. Obouváš se podle karet, jednu po druhé. Co uvidíš na špičce nohy, když karty prohodíš?
+      music-box:
         - Hrací strojek
         - Na válečku jsou výstupky. Při otáčení každý brnkne na jeden zoubek kovového hřebínku. Pořadí výstupků proto určuje pořadí tónů.
       paper-robot:
         - Robot u křížku
-        - Robot plní karty jednu po druhé. Zastaví u karty, která by ho poslala na křížek. Vyměň právě ji.
-    sketch: Nakresli trasu s odbočkou o krok dřív.
+        - Robot plní karty jednu po druhé a před křížkem se zastaví. Kterou kartu vyměníš, aby dojel k cíli?
+    sketch: Nakresli, kam robot dojede, když zatočí hned po prvním kroku.
   memory:
     title: Jak semafor ví, co rozsvítit dál?
-    principle: V papírovém semaforu ukazuje šipka na kartu, která právě svítí. Každý krok ji posune o kartu dál po kruhu, a proto semafor ví, co rozsvítit potom. Mezi kroky šipka stojí a nic nezapomene. Tomu se říká paměť.
+    principle: "Semafor si uloží, co právě svítí. Pravidlo podle toho vybere, co se rozsvítí potom. Na papírovém kole to vidíš: šipka stojí u jednoho světla, dokud ji neposuneš o jedno dál. Takovému uložení se říká paměť."
     cases:
       traffic-lights:
-        - Semafor na křižovatce
-        - Na semaforu znamená červená stůj, zelená jeď, když je volno, žlutá stůj před čárou. Šipka v papírovém semaforu si pamatuje, kde stojí. Co svítí po červené?
-      traffic-counter:
-        - Turniket u bazénu
-        - Každý průchod pootočí kolečko o zub. Západka ho podrží, a tak číslo zůstane i bez dalších lidí.
+        - Papírový semafor
+        - Červená znamená stůj, zelená jeď, když je volno, žlutá stůj před čárou. Které světlo svítí, ti ukáže šipka. Kam skočí, když tlačítko podržíš?
+      pen:
+        - Cvakací propiska
+        - Stiskneš ji a hrot vyjede. Stiskneš ji stejně podruhé a hrot zajede. Propiska totiž drží, jestli je hrot venku, nebo uvnitř.
       maze-search:
         - Čárky v bludišti
-        - Každý prošlý úsek označíš čárkou. Čárka si pamatuje, kudy už cesta vedla. Proto slepou uličku nezkusíš dvakrát.
+        - Každý prošlý úsek označíš čárkou. Čárka si pamatuje, kudy už cesta vedla. Kudy půjdeš dál, když se vrátíš na rozcestí?
     sketch: Nakresli, co semafor rozsvítí za dva kroky.
   sorting-questions:
     title: Jak roztřídit hromadu knoflíků?
@@ -50,39 +49,38 @@ lessons:
     cases:
       mystery-object:
         - Hádání hraček
-        - Na otázku „Má kolečka?“ odpovíš ano nebo ne. Odpověď vyřadí část hraček a pošle tě k další otázce.
-      binary-search:
+        - Na otázku „Má kolečka?“ odpovíš ano nebo ne. Odpověď vyřadí část hraček. Na co se zeptáš potom, aby jich zbylo co nejméně?
+      book-page:
         - Hledání v knize
         - Hledáš stránku 60 a otevřeš knihu na stránce 40. Stránka 60 leží dál, proto hledáš jen v zadní části. Kolikrát knihu otevřeš?
-      diameter-sorter:
-        - Síto na písek
-        - Malá zrnka projdou otvorem, velké kamínky zůstanou nahoře. Velikost otvoru určuje hranici.
-    sketch: Vyber dva knoflíky dvěma otázkami.
+      rolling-sorter:
+        - Třídicí kopec
+        - "I kopec dává otázku: Kutálí se to? Co se kutálí, sjede dolů, ostatní zůstane nahoře. Kam přijde rulička, když ji položíš, a kam, když ji postavíš?"
+    sketch: Přikresli knoflíky se dvěma a se čtyřmi dírkami. Jeden z nich vyber třemi otázkami.
   routing:
     title: Kdo rozhodne, kam pojede vlak?
     principle: Před nádražím se kolej větví. Pohyblivá část výhybky navede kola na jednu ze dvou kolejí. Vlak přijíždí pokaždé stejnou cestou. Dál jede podle toho, jak je výhybka nastavená.
     cases:
       marble-diverter:
-        - Vlak na rozcestí
-        - Výhybka může poslat vlak k nástupišti, nebo na vedlejší kolej. Sleduj, která kolej na ni právě navazuje.
+        - Kuličková výhybka
+        - I kulička přijíždí pokaždé stejnou cestou. Na rozcestí čeká jazýček, který můžeš přestavit. Kam ji pošle?
       shower:
         - Sprcha u vany
         - Přepínač na baterii zavře jednu cestu a otevře druhou. Voda proto teče buď do vany, nebo do sprchy.
       luggage:
         - Kufry na letišti
         - Na pásu posune pohyblivé rameno kufr na odbočku. Kufr proto dojede k vozíku pro správné letadlo.
-    sketch: Nakresli, kam vlak odbočí po přestavení výhybky.
+    sketch: Nakresli trať se dvěma výhybkami. Do kolika stanic může vlak dojet?
   feedback:
     title: Proč nádržka na záchodě nepřeteče?
-    principle: Voda v nádržce nadnáší plovák. Když hladina dosáhne určité výšky, ventil se zavře a voda už nepřitéká. Tak nádržka nepřeteče. Po spláchnutí hladina klesne, plovák s ní a ventil se znovu otevře.
+    principle: Voda v nádržce nadnáší plovák, a proto ho stoupající hladina zvedá. V určité výšce se tím zavře ventil. Voda už nepřitéká a nádržka nepřeteče. Po spláchnutí hladina klesne, plovák s ní a ventil se znovu otevře.
     cases:
       float-regulator:
         - Plovák u žlábku
-        - Při nízké hladině visí levý konec žlábku dole a voda teče do levé misky. Hladina tam stoupne a zvedne plovák, a voda proto teče doprava.
+        - Voda teče žlábkem do levé misky, kde plave plovák. Hladina stoupá a zvedá plovák i s koncem žlábku. Kam poteče další voda?
       fridge:
         - Lednička
         - Čidlo hlídá teplotu. Když se uvnitř oteplí, zapne chlazení. Když je dost zima, zase ho vypne.
-      bike:
-        - Jízda na kole
-        - Cítíš náklon doleva, a proto stočíš řídítka doleva. Kola vjedou zpět pod kolo a to se narovná.
-    sketch: Nakresli, kde je plovák, když přitéká nejvíc vody.
+      ball-keeper-tray:
+        - Hlídač míčku
+        - Oči hlásí, kam se míček po tácu kutálí. Ruce podle toho nakloní tác zpátky. Kam míček dojede, když oči zavřeš?

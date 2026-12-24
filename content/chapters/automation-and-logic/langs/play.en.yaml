@@ -41,8 +41,8 @@ mail-queue:
   family: Give the letters family recipients and announce who gets their post first.
   discovery: Swap only the first two incoming letters and repeat both rules. Which two delivery positions do those letters swap?
 closing-door:
-  family: Imagine what’s behind the door and announce whether the whole opening vanishes as it closes.
-  discovery: Compare times for two coin counts from the same starting point. Is the difference larger than the spread of repeated times?
+  family: Hide a small toy in the box and announce whether the whole opening vanishes as the door closes.
+  discovery: Compare the numbers of coins in the pouch for two loads. Is the difference larger than the spread of repeated tries?
 traffic-lights:
   family: Be the voice of the paper crossing and announce which lights are on.
   discovery: From card 1, compare one press with two shorter presses that take the same total time. How does the final card change when the arrow waits for each release?
@@ -68,11 +68,20 @@ tilt-counter:
   family: Play the referee and clap for each point as you read the cards.
   discovery: Compare two rows with the same number of tilted cards, together in one row and separated by a flat card in the other. What happens to the score?
 replaying-excavator:
-  family: Find the first row where the holes differ. Point to the part of the digger you expect to change. Check by playing back from A0 and B0.
-  discovery: Find the first row in your records where the bucket positions differed. What is different on the strips at that row?
+  family: Find the first row where the holes on strips I and II differ. Point to the joint of the excavator that will move differently there. Check with a run. Start with A and B at 7 ml.
+  discovery: Run strip I and then strip II without the ball. At which row does the bucket first move differently? What is different on the strips there?
 two-lever-digger:
   family: Imagine what the digger would tip out on a building site. Point to its destination in the drawing.
   discovery: Compare the records for each lever on its own and then both together. Which movement of the bucket towards the side target is missing from your record?
 rung-climber:
   family: Pick a rung for the climber to reach in five turns. Which hole will you choose? Compare the actual rung with your target.
-  discovery: Compare your records for both holes after five turns. Which setting slipped more often, and did it still get further?
+  discovery: Divide both final numbers by five. How many rungs does one turn add with the inner hole, and how many with the outer one?
+rolling-sorter:
+  family: "Play at being a sorting machine. One person hands over toys bigger than a fist, the others first point to the hill or to the box."
+  discovery: "Find a thing at home that the hill sometimes lets go and sometimes keeps. How do you have to turn it?"
+sock-shoe-order:
+  family: "Play at being a dressing machine. One person secretly picks the order of the cards, another obeys sitting down. The others look at the toes and guess which card came first."
+  discovery: "Add a card with a hat. Where can you put it so that your foot always turns out the same?"
+ball-keeper-tray:
+  family: "One person closes their eyes and holds the tray, the other whispers which way to tilt it. Can you bring the animal home together? Then swap roles."
+  discovery: "Close your eyes and tilt the tray slowly. Can you tell from the sound and from your hands which rim the ball is at? Point there and look."

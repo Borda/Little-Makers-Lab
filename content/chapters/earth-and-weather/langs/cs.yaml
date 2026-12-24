@@ -9,25 +9,40 @@ lessons:
       pavement:
         - Šikmý chodník
         - Chodník se mírně svažuje k trávníku. Dešťová voda tak steče do trávy, kde může prosáknout do půdy.
-      river-model:
-        - Zatáčka potoka
-        - V zatáčce proud tlačí na vnější břeh a odnáší z něj hlínu. U vnitřního břehu zpomalí a nechá tam písek. Kde bude mělčina?
       drain:
         - Mřížka u obrubníku
         - Voda stéká k nízko položené mřížce. Kdyby její otvory ucpaly listy, kde se podle tebe udělá louže?
+      watershed-ridge:
+        - Krajina z alobalu
+        - Vytlač do zmačkaného alobalu dolík a kapej do něj vodu. Kudy voda přeteče, až se dolík naplní?
+    sketch: Nakresli, kudy voda poteče, až se dolík naplní.
   layers:
     title: Co se skrývá pod trávou?
-    principle: Po trávníku chodíš pořád po stejné zelené vrstvě. Co leží pod kořínky? Úzký vrták vytáhne váleček zeminy. Ukáže, jak se vrstvy v místě vrtu střídají. Nová vrstva se usazuje navrch, proto bývají spodní vrstvy starší.
+    principle: Když se potok vylije na louku, teče pomaleji a nechá na ní bahno. Další povodeň přidá novou vrstvu navrch. Proto bývají spodní vrstvy starší. Úzký vrták z nich vytáhne váleček. Vrstvy v něm leží ve stejném pořadí.
     cases:
+      laundry:
+        - Koš na prádlo
+        - Vespod leží ponožky z pondělí, navrchu dnešní tričko. Každý den přibyla nová vrstva. Kam sáhneš pro úterní tričko?
       geological-core:
-        - Hlína ze záhonu
-        - Na povrchu záhonu vidíš jen vršek půdy. Váleček půdy může pod tmavou hlínou ukázat třeba světlejší jíl.
+        - Váleček ze země
+        - Shora vidíš jen vršek země. Z plastelínového modelu vytáhneš brčkem váleček. Kam budeš vrtat, když hledáš schovanou zelenou?
       fossil-record:
         - Mušle ve dvou lomech
-        - Ve dvou vzdálených lomech je stejná zkamenělá mušle. Ten druh žil jen krátce, takže obě vrstvy nejspíš vznikly přibližně ve stejné době.
-      spinning-eggs:
-        - Vajíčko bez rozbití
-        - K jádru Země žádný vrták nedosáhne. Z vln zemětřesení vědci poznali, že vnější část jádra je tekutá a vnitřní pevná. Jak se pozná syrové vajíčko bez rozbití?
+        - Ve dvou vzdálených lomech je stejná zkamenělá mušle. Ten druh žil jen krátce. Co ti mušle prozradí o stáří obou vrstev?
+    sketch: Nakresli, co přidá další povodeň.
+  plates:
+    title: Proč se pod nohama hýbe zem?
+    principle: Zemský povrch není z jednoho kusu. Skládá se z obrovských desek, které se pomalu posouvají. Kde se desky rozestupují, vyplní mezeru nová hornina. Když se desky zaseknou a pak škubnou, zem se zatřese.
+    cases:
+      cupboard:
+        - Těžká skříňka
+        - Tlačíš do skříňky a ona drží, protože ji brzdí tření. Přitlačíš víc a najednou poskočí. Tak škubnou i zaseknuté desky.
+      seafloor-spreading:
+        - Šev uprostřed oceánu
+        - Uprostřed oceánu se desky rozestupují. Z hloubky vystupuje horká hornina a v mezeře tuhne v nové dno. Kde potom leží nejstarší dno?
+      drifting-continents:
+        - Puzzle na glóbu
+        - Desky od sebe odnesly Afriku a Jižní Ameriku. Najdi na glóbu jejich břehy. Která místa k sobě pasují?
   folds:
     title: Kdo zohýbal pruhy ve skále?
     principle: Z okna vlaku zahlédneš skálu s pruhy jako vlny. Obří desky zemského povrchu se pomalu posouvají a tlačí na horniny ze stran. Hluboko v zemi je horko a hornina je silně stlačená, proto se vrstvy ohnou a nepraskají. Takovému ohybu říkáme vrása.
@@ -36,57 +51,47 @@ lessons:
         - Kobereček
         - Přisuň oba konce koberečku k sobě. Kam se vejde všechna látka? Uprostřed se zvedne do vlny.
       fault-road:
-        - Přetržená silnice
-        - U povrchu je hornina křehká. Když desky popojedou, skála praskne a zem se zatřese. Silnice přes zlom se roztrhne.
+        - Silnice přes zlom
+        - U povrchu je hornina křehká. Když desky popojedou, skála praskne a zem se zatřese. O kolik se minou konce silnice, která vede přes prasklinu?
       rock-folds:
         - Pruhovaná skála
-        - Sleduj prstem nejsvětlejší vrstvu na obrázku. I v ohybu ji z obou stran provázejí stejné vrstvy.
-  plates:
-    title: Proč se pod nohama hýbe zem?
-    principle: Zemský povrch není z jednoho kusu. Skládá se z obrovských desek, které se pomalu posouvají. Kde se desky rozestupují, vyplní mezeru nová hornina. Když se desky zaseknou a pak škubnou, zem se zatřese.
-    cases:
-      seafloor-spreading:
-        - Šev uprostřed oceánu
-        - Uprostřed oceánu se desky rozestupují. Z hloubky vystupuje horká hornina a v mezeře tuhne v nové dno.
-      drifting-continents:
-        - Puzzle na glóbu
-        - Desky od sebe odnesly Afriku a Jižní Ameriku. Najdi na glóbu jejich břehy. Pasují k sobě?
-      homemade-seismograph:
-        - Vlnky na papíře
-        - Když desky škubnou, zem se zatřese. Těžký hrot seismografu zůstane skoro na místě, a tak papír pod ním zapíše vlnky.
+        - Na obrázku zvlnil tlak ze stran všechny vrstvy najednou. Stlač ze stran vrstvy z plastelíny. Jak vysoko vystoupí ta žlutá?
+    sketch: Nakresli stejné vrstvy, než je něco stlačilo.
   soil-and-rain:
-    title: Proč má kaluž po dešti hnědou barvu?
-    principle: Déšť bubnuje do holé hlíny. Dopady kapek uvolní drobná zrnka. Část vody se vsákne, zbytek teče z kopce a bere zrnka s sebou. V klidné louži zrnka klesají ke dnu. Nejjemnější klesají velmi pomalu, a tak louže zůstane hnědá nejdéle.
+    title: Proč má louže po dešti hnědou barvu?
+    principle: Déšť bubnuje do holé hlíny. Dopady kapek uvolní drobná zrnka. Část vody se vsákne, zbytek teče z kopce a bere zrnka s sebou. V klidné louži zrnka klesají ke dnu. Nejjemnější klesají velmi pomalu, a tak louže zůstane dlouho hnědá.
     cases:
+      wall:
+        - Flíčky na zdi
+        - Po lijáku má zeď těsně nad holým záhonem hnědé flíčky. Kapky při dopadu rozstříkly zrnka hlíny do všech stran, i na zeď.
       soil-erosion:
         - Záhon pod listím
-        - Kapky dopadají na vrstvu listí, ne na holou hlínu, takže vyrazí méně zrnek. Listí a kořeny zpomalují vodu, která stéká. Ze kterého záhonu voda odnese víc?
-      soil-permeability:
-        - Cesta po dešti
-        - Na písčité cestě voda rychle zmizí, na jílovité zůstane louže. V jílu jsou póry špatně propojené, a tak jím voda proniká hůř.
+        - Jeden svah je holý, druhý celý zakrývá listí. Na oba prší stejně. Ze kterého odnese voda víc hlíny a proč?
       sediment-jar:
-        - Kalná louže
-        - V klidné vodě klesne těžký písek dřív. Jemný jíl voda brzdí, a tak se snáší ke dnu velmi pomalu.
+        - Louže v dóze
+        - Protřepej v zavřené dóze vodu s pískem a hlínou. Pak ji nech stát. Co uvidíš na dně jako první a jak bude voda vypadat za 10 minut?
+    sketch: Nakresli stejný svah porostlý trávou. Co se změní na louži?
   divide:
     title: Na kterou stranu se skutálí kapka?
-    principle: Dvě kapky dopadnou těsně vedle sebe na hřeben kopce. Každá steče po svahu, na který dopadla, a tak může skončit v jiné řece. Hranici mezi územími, která odvádějí vodu do různých toků, říkáme rozvodí.
+    principle: Dvě kapky dopadnou těsně vedle sebe na hřeben kopce. Každá steče po svahu, na který dopadla, a tak může skončit v jiné řece. Hřebeni, který takhle rozděluje vodu, říkáme rozvodí.
     cases:
       watershed-ridge:
         - Dvě strany střechy
-        - Kapka na jedné straně hřebene steče do okapu na ulici. Kam se dostane kapka na druhé straně?
+        - Střecha dělí déšť jako hřeben kopce. Postav takový hřbet z alobalu. Kam doběhnou kapky z obou jeho stran?
       track:
         - Stezka v sedle
         - Z nízkého místa mezi vrcholy vidíš dvě údolí. Voda může odtékat do obou, podle toho, kam přesně spadne.
       contour-map:
         - Čáry na mapě
-        - Vrstevnice spojuje místa ve stejné výšce. Voda teče z kopce, a tak napříč vrstevnicemi. Kde jsou blízko u sebe, je svah strmější a voda teče rychleji.
+        - Vrstevnice spojuje místa ve stejné výšce. Voda teče z kopce, a tak napříč vrstevnicemi. Podle čeho na mapě poznáš prudký svah?
+    sketch: Nakresli kopec, který rozdělí vodu na tři strany.
   travellers:
     title: Kde se kamínku ztratily rohy?
     principle: Na cestě pod skálou má kámen ostré hrany. V potoce najdeš i hladké oblázky. Proud kutálí kameny po dně a při nárazech se z nich odlamují nejdřív vyčnívající rohy. Kámen se tak cestou zmenšuje a zakulacuje.
     cases:
       pebble-rounding:
-        - Kamenné kuličky
-        - Vyčnívající rohy narážejí do okolí jako první. Který kousek křídy by se asi zakulatil nejrychleji?
+        - Křída v dóze
+        - Třeseš zavřenou dózou s kousky křídy. Rohy trčí ven, a tak často narazí jako první. Kolik ostrých rohů křídě zbude po 100 pohybech?
       river-bed:
         - Oblázky u řeky
         - Proti proudu bývají kameny větší a hranatější, níž po proudu menší a oblejší. Které urazily delší cestu?
@@ -95,14 +100,15 @@ lessons:
         - Vlny převalují střep v písku. Nárazy z něj mohou obrousit ostré hrany jako z kamene, a tak zbude hladké sklíčko.
   wind:
     title: Kam odnese vítr popel a písek?
-    principle: Na pláži ti vítr nafouká písek do bot. Nejmenší zrnka vítr vznáší ve vzduchu a odnese je daleko, písek jen přeskakuje po zemi. Kde vítr zeslábne, zrnka dopadnou a hromadí se.
+    principle: Na pláži ti vítr nafouká písek do bot. Nejmenší zrnka vítr udrží ve vzduchu a odnese je daleko, písek jen přeskakuje po zemi. Kde vítr zeslábne, zrnka dopadnou a hromadí se.
     cases:
       volcanic-ash:
         - Popel po výbuchu
-        - Popel padá z velké výšky dlouho. Vítr ho mezitím odnáší, a tak zasype vesnice v pásu po větru. Na kterou stranu od sopky?
+        - Popel padá z velké výšky dlouho a vítr ho mezitím odnáší. Které vesnice kolem sopky zasype?
       sand-dunes:
-        - Duna za trsem trávy
-        - Trs trávy drží písek na místě, a tak se za ním písek hromadí a roste malá duna.
+        - Trs trávy na pláži
+        - Trs trávy stojí větru v cestě a zpomalí ho. Kde kolem trsu se usadí nejvíc písku? Zkus to s hranolkem a papírky.
       snow:
-        - Závěj za plotem
-        - Vítr nese sníh k plotu. Sleduj, kam sníh padá a kde roste závěj.
+        - Závěj u plotu
+        - Vítr nese sníh k plotu. Plot vítr zpomalí, a tak část sněhu dopadne. Sleduj, na které straně roste závěj.
+    sketch: Nakresli, kam dopadne popel, když se vítr otočí.

@@ -1,9 +1,23 @@
 title: Heat and energy
 question: How does a scarf keep you warm without making any heat?
-invitation: Rubbing warms your hands, a sled slows down on snow and an ice cube sits on a metal tray and a wooden one. Where did the energy go, and which way does heat travel?
+invitation: A metal railing feels cold, a feather flutters above a heater and a ball bounces lower and lower in the playground. Where does the heat go, and where did the motion go?
 lessons:
+  melting:
+    title: Why does metal feel colder than wood?
+    principle: A metal bench and a wooden bench stand in the shade all morning and are equally cold. Your hand is warmer, so heat flows from it into them. Metal quickly carries the heat away, so your hand cools fast. Wood carries heat poorly, so mainly the spot under your hand warms up.
+    cases:
+      softening-chocolate:
+        - Chocolate in a bowl
+        - A bowl with a shaving of chocolate stands in water. Heat from the water passes through the metal bottom to the shaving. How warm must the water be for it to spread?
+      spoon:
+        - A spoon in tea
+        - Metal carries heat from hot tea faster than wood. So a metal spoon soon feels warm in your fingers. How warm will a wooden skewer get?
+      melting-ice:
+        - Ice on two trays
+        - A metal tray chills your hand more than a wooden one. Put the same ice cube on each. Where will a puddle appear first?
+    sketch: Draw a frying pan with a handle that does not burn you.
   insulation:
-    title: What hides in a woolly scarf?
+    title: What hides between the fibres of a scarf?
     principle: It is freezing. You wrap a woolly scarf round your neck. Pockets of air stay between the fibres. Air carries heat poorly, and in the pockets it cannot flow away. So your body loses heat more slowly.
     cases:
       duvet:
@@ -14,75 +28,74 @@ lessons:
         - A thin layer of air is shut in between the two panes. Air carries heat poorly, so heat leaves the room more slowly.
       homemade-thermos:
         - Scarf on a bottle
-        - A scarf round a bottle traps air. Room heat reaches the iced water more slowly, so the ice lasts longer.
-    sketch: Draw where air gets trapped in a scarf.
-  melting:
-    title: Where does an ice cube melt first?
-    principle: Metal and wood have been in the same room all morning. Metal feels colder because it draws heat from your hand faster. It can pass heat to ice quickly too.
-    cases:
-      softening-chocolate:
-        - Chocolate in a bowl
-        - In a lukewarm water bath, heat travels through the metal bowl to the chocolate. A thin shaving can soften.
-      spoon:
-        - A spoon in tea
-        - Metal carries heat from hot tea faster than wood. So a metal spoon soon feels warm in your fingers. How warm will a wooden spoon get?
-      melting-ice:
-        - Ice on metal
-        - Metal brings heat to ice faster than wood at the same temperature. A puddle appears sooner on the metal.
-    sketch: Draw both puddles after five minutes.
+        - You wrap a scarf full of air pockets round a bottle of iced water. The room is warm. What will the scarf do to the water?
   convection:
-    title: Why does warm air rise above a radiator?
-    principle: In winter you hold a feather above the heater and it flutters by itself. The radiator warms the air around it. Warm air is lighter than the same amount of cold air, so it rises. Cooler air flows in below to take its place, so the air in the room goes round and round. Water flows the same way.
+    title: Why does a feather flutter above a heater?
+    principle: A heater warms the air around it. Warmed air takes up more room, so it is lighter than an equally big piece of cold air. So it rises and stirs the feather on its way. Cooler air flows in below to take its place, and it warms up too. The air in the room goes round and round. Water flows the same way.
     cases:
       radiator-spiral:
-        - A spiral above a bowl
-        - Lukewarm water warms the air above the bowl. The warm air rises and pushes on the coils, so the spiral turns.
+        - A paper spiral
+        - A paper spiral hangs above a bowl of water. Warm air pushes on the strip from below and turns it. Above which water will it turn more times?
       water-convection:
         - An ice cube in a cup
-        - Water from the melting cube is colder, and so heavier, than the lukewarm water around it. The blue streak sinks to the bottom.
-      shimmering-air:
-        - Warm paving
-        - Warm air rises above paving heated by the sun and mixes with cooler air. Light bends in it, so the outline behind the paving wobbles.
-    sketch: Draw arrows to show where the air flows in a room with a heater.
+        - Cold water runs off a blue ice cube. The water in the cup is warmer. Which way will the blue streak go?
+      hot-air-balloon:
+        - A hot-air balloon
+        - A burner heats the air inside the balloon. That air is then lighter than the cold air around it, so it lifts the balloon, basket and all.
+    sketch: You open the fridge door. Draw an arrow to show where the cold air will go.
   hidden-heat:
     title: Where does the heat hide when ice melts?
-    principle: Honey from the fridge flows lazily. Heat sets the tiny particles of honey moving, so they slide past each other more easily. In ice, heat first frees the particles from the solid cube, so the temperature stays put while the ice melts. When a liquid sets, the particles hold on to each other again and give the hidden heat back.
+    principle: An ice cube melts in your palm and your hand feels icy. Heat from your hand goes into the ice. There it frees tiny particles that hold tightly together. So the melting ice does not warm up, it just turns into water. When water freezes, the particles grab hold again and give the hidden heat back.
     cases:
       ice-thermometer:
         - Crushed ice
-        - While ice floats in the water, heat from the room melts it. So the thermometer shows nearly 0 °C. When will it start to rise?
-      honey-race:
-        - Honey from the fridge
-        - Heat sets the honey particles moving, so they slide past each other more easily. Lukewarm honey runs further than cold honey.
+        - Ice floats in a drink and heat from the room flows in. What is the heat used for first? Watch the thermometer until the last piece is gone.
+      spring-snow:
+        - Snow in spring
+        - The air is already warm, but a heap of snow still lies by the road. It needs a lot of heat to melt, so it disappears slowly.
       click-hand-warmer:
         - A click hand warmer
-        - Click the disc and the liquid in the warmer turns into crystals. The particles hold on to each other and give off heat, so the warmer gets warm.
+        - Click the disc and the liquid in the warmer sets into crystals. The particles hold on to each other and give off heat. Which corner will change last?
     sketch: Draw the thermometer in a glass where the last piece of ice has just melted.
-  height-and-energy:
-    title: How high will the ball roll?
-    principle: On the playground you slide down from the top and pick up speed. The higher you lift a thing, the more energy its position gives it. Going down, it turns into energy of motion, which can carry a ball up the opposite slope. But rubbing and air slow the ball and turn some energy into heat. So the ball never rolls as high as it started.
+  sunlight:
+    title: Why is a black T-shirt hotter in the sun?
+    principle: The sun shines on a black T-shirt and a white one equally. Its light carries energy. Black cloth absorbs most of the light, which means it keeps it. The energy stays in the cloth and warms it. White cloth reflects most of the light away, so it warms up less.
     cases:
-      playground-slide:
-        - A playground slide
-        - Think about going down a slide. Where were you moving fastest? Try to remember where the slide began to slow you down.
+      asphalt:
+        - Black asphalt
+        - In summer, black asphalt is often hotter than the grey pavement beside it. That is because it absorbs more sunlight.
+      solar-heater:
+        - Water in the sun
+        - Black paper round a bottle absorbs light and passes the heat to the water. By how many degrees will the water warm up in the sun, and by how many in the shade?
+      solar-oven-box:
+        - A solar oven
+        - Foil sends light onto black paper in a box. How many minutes will chocolate take to soften inside, and how many beside the box?
+    check: Two equal ice cubes lie in the sun, one on black paper and the other on white. Draw both puddles after ten minutes. Why do they look like that?
+  height-and-energy:
+    title: Where does the speed on a slide come from?
+    principle: You climb the ladder and lift your whole body. The higher you are, the more energy your position gives you. As you slide down, you lose height and its energy turns into energy of motion. So you speed up. But the slide rubs and slows you, and turns some of the energy into heat.
+    cases:
+      bike-hill:
+        - A bike going downhill
+        - Uphill you pedal and lift both yourself and the bike. Downhill, height turns into speed, so you roll even without pedalling.
       swing:
         - A swing
         - At the top of a swing you stop for a moment; at the bottom you move fastest. Why do you swing lower and lower when nobody pushes?
       uphill-track:
         - A ball on a track
-        - Release the same ball without a push, first lower and then higher. Compare how far up the other side of the track it rolls.
-    sketch: Predict and mark how high the ball rolls from each start.
+        - Release a ball on a curved track. It speeds up downhill and then rolls up the opposite slope. How high will it get?
+    sketch: Behind the slide, draw a little hill that you could still get over.
   energy-transfer:
-    title: Where does each bounce go?
-    principle: A ball briefly changes shape when it lands. As it springs back, it rises. Some energy warms the ball and floor, and sound carries some away. The energy does not vanish; it just moves somewhere else. How high will the third bounce be?
+    title: Why doesn't a ball bounce back to your hand?
+    principle: You drop a ball and the ground squashes it for a moment. Then it springs back into shape and shoots up. But some energy warms the ball and the floor, and sound carries some away; that is the thump. Less is left for the bounce. The energy does not vanish, it just moves somewhere else.
     cases:
       rebound-energy:
-        - Gym mat
-        - A soft mat gives way when the ball lands. A ball often bounces lower on it than on a firm floor.
+        - A bouncing ball
+        - Each landing takes another bit of the ball's energy of motion. How high will the first, second and third bounces be? Mark your guess.
       friction-heat:
         - Cold hands
-        - Tiny bumps in your skin catch on each other and jiggle. The energy of motion turns into heat where your palms rub.
-      ball-transfer:
+        - When you rub your palms, tiny bumps in the skin catch on each other. There the energy of motion turns into heat. How long must you rub before you notice?
+      billiards:
         - Billiards
         - A white ball with no spin hits an equally heavy ball standing still, head-on and centre to centre. It almost stops and the other rolls away. Its energy of motion passed to the other ball.
     sketch: Predict and draw two more bounces.

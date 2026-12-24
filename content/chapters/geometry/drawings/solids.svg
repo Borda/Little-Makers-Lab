@@ -1,45 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
-  <defs>
-    <g id="cube">
-      <rect width="50" height="50" fill="#53CFC1"/>
-      <path d="M0 0L20 -15H70L50 0Z" fill="#BAF0DC"/>
-      <path d="M50 0L70 -15V35L50 50Z" fill="#349B90"/>
-    </g>
-  </defs>
-  <rect width="320" height="360" rx="28" fill="#FFF1D8"/>
-  <rect x="340" width="320" height="360" rx="28" fill="#E3F0FF"/>
-  <rect x="680" width="320" height="360" rx="28" fill="#E0F5EF"/>
-  <g stroke="#153449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="30" y="150" width="240" height="60" fill="#FFD16C"/>
-    <rect x="90" y="90" width="60" height="60" fill="#FFEAB3"/>
-    <rect x="90" y="210" width="60" height="60" fill="#FFEAB3"/>
-    <path d="M90 150V210M150 150V210M210 150V210M90 150H150M90 210H150" stroke-width="3" stroke-dasharray="8 8" fill="none"/>
-    <path d="M210 70L230 55H280L260 70Z" fill="#FFEAB3"/>
-    <rect x="210" y="70" width="50" height="50" fill="#FFD16C"/>
-    <path d="M260 70L280 55V105L260 120Z" fill="#D9A36C"/>
-    <path d="M180 120Q190 90 200 85" fill="none"/>
-    <path d="M370 130H520V230H370" fill="#FFB98C"/>
-    <ellipse cx="370" cy="180" rx="22" ry="50" fill="#FFB98C"/>
-    <ellipse cx="520" cy="180" rx="22" ry="50" fill="#FFD8BC"/>
-  </g>
-  <path d="M430 112V248" stroke="#1C62A4" stroke-width="6" stroke-dasharray="12 8" stroke-linecap="round"/>
-  <path d="M466 112L500 248" stroke="#E2572B" stroke-width="6" stroke-dasharray="12 8" stroke-linecap="round"/>
-  <circle cx="605" cy="95" r="40" fill="#FFB98C" stroke="#1C62A4" stroke-width="6"/>
-  <ellipse cx="605" cy="252" rx="40" ry="62" fill="#FFB98C" stroke="#E2572B" stroke-width="6"/>
-  <g stroke="#153449" stroke-width="5" stroke-linejoin="round">
-    <use xlink:href="#cube" x="700" y="270"/>
-    <use xlink:href="#cube" x="750" y="270"/>
-    <use xlink:href="#cube" x="750" y="220"/>
-    <use xlink:href="#cube" x="800" y="270"/>
-    <use xlink:href="#cube" x="800" y="220"/>
-    <use xlink:href="#cube" x="800" y="170"/>
-    <path d="M872 250H888" fill="none" stroke-linecap="round"/>
-    <path d="M880 240L892 250L880 260" fill="none" stroke-linecap="round"/>
-    <rect x="900" y="264" width="26" height="26" fill="#53CFC1" stroke-width="3"/>
-    <rect x="926" y="264" width="26" height="26" fill="#53CFC1" stroke-width="3"/>
-    <rect x="926" y="238" width="26" height="26" fill="#53CFC1" stroke-width="3"/>
-    <rect x="952" y="264" width="26" height="26" fill="#53CFC1" stroke-width="3"/>
-    <rect x="952" y="238" width="26" height="26" fill="#53CFC1" stroke-width="3"/>
-    <rect x="952" y="212" width="26" height="26" fill="#53CFC1" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" stroke-linecap="round" stroke-linejoin="round">
+  <title>A front view shows one face, an unfolded box shows all six</title>
+  <rect x="0" y="0" width="400" height="360" rx="28" fill="#E3F0FF"/>
+  <rect x="420" y="0" width="580" height="360" rx="28" fill="#FFF1D8"/>
+  <rect x="38" y="150" width="120" height="84" rx="0" fill="#53CFC1" stroke="#153449" stroke-width="5"/>
+  <path d="M38 150L90 118.8H210L158 150Z" fill="#FFD16C" stroke="#153449" stroke-width="5"/>
+  <path d="M158 150L210 118.8V202.8L158 234Z" fill="#F08A6B" stroke="#153449" stroke-width="5"/>
+  <path d="M222 180L262 180M248 170.4L262 180L248 189.6" fill="none" stroke="#066E69" stroke-width="7"/>
+  <rect x="270" y="90" width="118" height="180" rx="4" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
+  <rect x="280" y="146" width="98" height="69" rx="0" fill="#53CFC1" stroke="#153449" stroke-width="5"/>
+  <rect x="445" y="150" width="120" height="84" rx="0" fill="#53CFC1" stroke="#153449" stroke-width="5"/>
+  <path d="M445 150L497 118.8H617L565 150Z" fill="#FFD16C" stroke="#153449" stroke-width="5"/>
+  <path d="M565 150L617 118.8V202.8L565 234Z" fill="#F08A6B" stroke="#153449" stroke-width="5"/>
+  <path d="M632 176L680 176M666 166.4L680 176L666 185.6" fill="none" stroke="#066E69" stroke-width="7"/>
+  <g transform="translate(60 0)">
+    <rect x="690" y="128" width="120" height="84" rx="0" fill="#53CFC1" stroke="#153449" stroke-width="5"/>
+    <rect x="690" y="76" width="120" height="52" rx="0" fill="#FFD16C" stroke="#153449" stroke-width="5"/>
+    <rect x="690" y="212" width="120" height="52" rx="0" fill="#FFD16C" stroke="#153449" stroke-width="5"/>
+    <rect x="690" y="264" width="120" height="80" rx="0" fill="#53CFC1" stroke="#153449" stroke-width="5"/>
+    <rect x="638" y="128" width="52" height="84" rx="0" fill="#F08A6B" stroke="#153449" stroke-width="5"/>
+    <rect x="810" y="128" width="52" height="84" rx="0" fill="#F08A6B" stroke="#153449" stroke-width="5"/>
   </g>
 </svg>

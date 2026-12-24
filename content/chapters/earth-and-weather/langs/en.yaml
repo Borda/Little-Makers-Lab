@@ -9,25 +9,40 @@ lessons:
       pavement:
         - Sloping pavement
         - The pavement slopes gently towards the lawn. Rainwater runs onto the grass where it can soak into the soil.
-      river-model:
-        - Bend in a stream
-        - At a bend the current presses on the outer bank and carries soil away. By the inner bank it slows and drops sand. Where is the shallow part?
       drain:
         - Grating by the kerb
         - Water runs down to a low grating. If leaves blocked the holes, where do you think a puddle would form?
+      watershed-ridge:
+        - Foil landscape
+        - Press a dip into crumpled foil and drip water into it. Where will the water spill over once the dip is full?
+    sketch: Draw where the water will run once the dip is full.
   layers:
     title: What is hiding under the grass?
-    principle: You walk across the same green lawn every day. What lies under the roots? A narrow drill pulls out a cylinder of soil. It shows how the layers follow each other at that spot. Each new layer settles on top, so the lower layers are usually older.
+    principle: When a stream spills onto a meadow, it flows more slowly and leaves mud there. The next flood adds a new layer on top. So the lower layers are usually older. A narrow drill pulls out a cylinder. The layers lie in it in the same order.
     cases:
+      laundry:
+        - Laundry basket
+        - Monday's socks lie at the bottom and today's T-shirt on top. Each day added a new layer. Where will you reach for Tuesday's T-shirt?
       geological-core:
-        - Soil from a flower bed
-        - You see only the top of the soil in a flower bed. A core may reveal lighter clay under the dark soil.
+        - A core from the ground
+        - From above you see only the top of the ground. A straw pulls a core out of a modelling clay model. Where will you drill to find the hidden green?
       fossil-record:
         - Shells in two quarries
-        - Two distant quarries hold the same fossil shell. That species lived only briefly, so both layers probably formed at about the same time.
-      spinning-eggs:
-        - An egg left whole
-        - No drill reaches the Earth's core. Earthquake waves show that its outer part is liquid and its inner part solid. How can you tell a raw egg without cracking it?
+        - Two distant quarries hold the same fossil shell. That species lived only briefly. What does the shell tell you about the age of both layers?
+    sketch: Draw what the next flood will add.
+  plates:
+    title: Why does the ground move under your feet?
+    principle: The Earth's surface is not one piece. It is made of huge plates that slowly shift. Where plates move apart, new rock fills the gap. When plates stick and then jerk, the ground shakes.
+    cases:
+      cupboard:
+        - A heavy cupboard
+        - You push a cupboard and it stays put, because friction holds it. You push harder and suddenly it jumps. Stuck plates jerk in the same way.
+      seafloor-spreading:
+        - A seam in the ocean
+        - In the middle of the ocean, plates move apart. Hot rock rises from deep below and hardens in the gap into new seafloor. So where is the oldest seafloor?
+      drifting-continents:
+        - A jigsaw on the globe
+        - The plates carried Africa and South America apart. Find their coasts on a globe. Which places fit together?
   folds:
     title: Who bent the stripes in the cliff?
     principle: From the train you spot wavy stripes in a cliff. The huge plates of the Earth's surface slowly shift and push on rocks from the sides. Deep underground it is hot and the rock is squeezed hard, so the layers bend instead of cracking. We call each bend a fold.
@@ -36,57 +51,47 @@ lessons:
         - A small rug
         - Push the two ends of a rug towards each other. Where can all the fabric go? It rises into a hump in the middle.
       fault-road:
-        - Broken road
-        - Near the surface, rock is brittle. When plates jerk, the rock cracks and the ground shakes. A road across the fault tears apart.
+        - Road across a fault
+        - Near the surface, rock is brittle. When plates jerk, the rock cracks and the ground shakes. How far apart will the ends of a road across the crack be?
       rock-folds:
         - A striped cliff
-        - Trace the palest layer with your finger. The same layers follow it on either side, even round the bends.
-  plates:
-    title: Why does the ground move under your feet?
-    principle: The Earth's surface is not one piece. It is made of huge plates that slowly shift. Where plates move apart, new rock fills the gap. When plates stick and then jerk, the ground shakes.
-    cases:
-      seafloor-spreading:
-        - A seam in the ocean
-        - In the middle of the ocean, plates move apart. Hot rock rises from deep below and hardens in the gap into new seafloor.
-      drifting-continents:
-        - A jigsaw on the globe
-        - The plates carried Africa and South America apart. Find their coasts on a globe. Do they fit together?
-      homemade-seismograph:
-        - Wiggles on paper
-        - When plates jerk, the ground shakes. The heavy tip of a seismograph stays almost still, so the paper under it records wiggles.
+        - In the picture a push from the sides bent all the layers at once. Squeeze layers of modelling clay from the sides. How high will the yellow one rise?
+    sketch: Draw the same layers before anything squeezed them.
   soil-and-rain:
     title: Why does a puddle turn brown?
-    principle: Rain beats on bare soil. Drops loosen tiny grains. Some water soaks in and the rest flows downhill carrying grains. In a still puddle the grains sink. The finest sink very slowly, so the puddle stays brown the longest.
+    principle: Rain beats on bare soil. Drops loosen tiny grains. Some water soaks in and the rest flows downhill carrying grains. In a still puddle the grains sink. The finest sink very slowly, so the puddle stays brown for a long time.
     cases:
+      wall:
+        - Specks on a wall
+        - After a downpour, a wall just above a bare flower bed has brown specks. As the drops hit, they splashed grains of soil in all directions, even onto the wall.
       soil-erosion:
-        - Mulched bed
-        - Drops land on a layer of leaves, not on bare soil, so fewer grains are knocked loose. Leaves and roots slow the water running over the ground. Which bed will lose more soil?
-      soil-permeability:
-        - Wet path
-        - On a sandy path rain soon soaks away, but a puddle stays on clay. Clay pores are poorly connected, so water gets through poorly.
+        - A bed under leaves
+        - One slope is bare and leaves cover all of the other. The same rain falls on both. Which will lose more soil to the water, and why?
       sediment-jar:
-        - Muddy puddle
-        - In still water, heavy sand sinks first. Water brakes fine clay, so it drifts down very slowly.
+        - A puddle in a jar
+        - Shake water with sand and soil in a closed jar. Then let it stand. What will you see on the bottom first, and how will the water look after 10 minutes?
+    sketch: Draw the same slope covered with grass. What changes in the puddle?
   divide:
     title: Which way will the drop roll?
-    principle: Two drops fall side by side on a ridge. Each runs down the slope it landed on, so they may end up in different rivers. A drainage divide separates land that drains towards one stream from land that drains towards another.
+    principle: Two drops fall side by side on a ridge. Each runs down the slope it landed on, so they may end up in different rivers. A ridge that splits water like this is called a drainage divide.
     cases:
       watershed-ridge:
-        - Roof ridge
-        - Rain runs down one side into the gutter by the street. Where will a drop on the other side go?
+        - Two sides of a roof
+        - A roof splits the rain like the ridge of a hill. Build a ridge like that from foil. Where will drops from its two sides run?
       track:
         - Mountain pass
         - You can see two valleys from the dip between two peaks. A raindrop can run into either valley, depending on where it lands.
       contour-map:
         - Lines on a map
-        - A contour line joins places at the same height. Water runs downhill, so across the lines. Where they crowd together the slope is steeper and it flows faster.
+        - A contour line joins places at the same height. Water runs downhill, so across the contour lines. How can you spot a steep slope on a map?
+    sketch: Draw a hill that splits water three ways.
   travellers:
     title: Where did the corners go?
     principle: A stone below a cliff has sharp edges. In a stream you find smooth pebbles too. The current rolls stones along the bed, and each collision chips off the corners that stick out first. So the stone gets smaller and rounder on its way.
     cases:
       pebble-rounding:
-        - Rolling stones
-        - Corners stick out, so they often hit first. Which piece of chalk do you think would round off fastest?
+        - Chalk in a jar
+        - You shake a closed jar with pieces of chalk. Corners stick out, so they often hit first. How many sharp corners will the chalk have left after 100 shakes?
       river-bed:
         - Pebbles by a river
         - Upstream the stones are bigger and more angular, downstream smaller and rounder. Which travelled further?
@@ -99,10 +104,11 @@ lessons:
     cases:
       volcanic-ash:
         - Ash after an eruption
-        - Ash falls from high up for a long time. Meanwhile the wind carries it, so it covers villages in a band downwind. Which side of the volcano?
+        - Ash falls from high up for a long time and meanwhile the wind carries it. Which villages around the volcano will it cover?
       sand-dunes:
-        - Dune behind a tuft of grass
-        - A tuft of grass holds sand in place, so sand piles up behind it and a small dune grows.
+        - A tuft of grass on the beach
+        - A tuft of grass stands in the wind's way and slows it. Where around the tuft will the most sand settle? Try it with a block and bits of paper.
       snow:
-        - Drift behind a fence
-        - Wind carries snow towards a fence. Watch where the snow lands and where a drift grows.
+        - Drift by a fence
+        - Wind carries snow towards a fence. The fence slows the wind, so some of the snow drops. Watch on which side a drift grows.
+    sketch: Draw where the ash will land when the wind turns.

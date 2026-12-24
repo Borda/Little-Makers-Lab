@@ -11,17 +11,17 @@
     </g>
   </defs>
   <rect x="2" y="2" width="996" height="356" rx="38" fill="#EFF6E7"/>
-  <ellipse cx="273" cy="320" rx="120" ry="15" fill="#D8E9CC"/>
-  <ellipse cx="736" cy="320" rx="99" ry="15" fill="#D8E9CC"/>
-  <g transform="translate(143 89)" stroke="#A15C17" stroke-width="5" stroke-linecap="round">
+  <ellipse cx="170" cy="320" rx="120" ry="15" fill="#D8E9CC"/>
+  <ellipse cx="650" cy="320" rx="99" ry="15" fill="#D8E9CC"/>
+  <g transform="translate(64 66)" stroke="#A15C17" stroke-width="5" stroke-linecap="round">
     <circle r="26" fill="#F9C660"/>
     <path d="M0 -49V-39M0 39V49M-49 0H-39M39 0H49M-35 -35L-28 -28M-35 35L-28 28M35 -35L28 -28M35 35L28 28" fill="none"/>
   </g>
-  <path d="M820 86H915C939 86 939 53 917 53C914 25 873 23 862 47C844 35 825 44 823 57C801 54 798 86 820 86Z" fill="#C5E0EB" stroke="#286885" stroke-width="5"/>
-  <use xlink:href="#drop" transform="translate(846 124) scale(.65)"/>
-  <use xlink:href="#drop" transform="translate(887 135) scale(.82)"/>
-  <use xlink:href="#drop" transform="translate(916 114) scale(.5)"/>
-  <g transform="translate(273 41)">
+  <path transform="translate(36 -18)" d="M820 86H915C939 86 939 53 917 53C914 25 873 23 862 47C844 35 825 44 823 57C801 54 798 86 820 86Z" fill="#C5E0EB" stroke="#286885" stroke-width="5"/>
+  <use xlink:href="#drop" transform="translate(896 96) scale(.65)"/>
+  <use xlink:href="#drop" transform="translate(926 112) scale(.82)"/>
+  <use xlink:href="#drop" transform="translate(956 94) scale(.5)"/>
+  <g transform="translate(170 41)">
     <path d="M0 243V273" stroke="#573726" stroke-width="15" stroke-linecap="round"/>
     <path d="M0 13C-42 41 -64 146 -60 197C-56 239 -36 257 0 257C36 257 56 239 60 197C64 146 42 41 0 13Z" fill="#754630" stroke="#573726" stroke-width="5"/>
     <use xlink:href="#open-scale" transform="translate(4 60) scale(.48) rotate(-13)"/>
@@ -39,8 +39,7 @@
     <use xlink:href="#open-scale" transform="translate(-22 139) rotate(-23) scale(.7)"/>
     <use xlink:href="#open-scale" transform="translate(20 102) scale(-.6 .6) rotate(-28)"/>
   </g>
-  <path d="M443 167H553L530 148M553 167L530 186M557 209H447L470 190M447 209L470 228" fill="none" stroke="#287F72" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <g transform="translate(736 41)">
+  <g transform="translate(650 41)">
     <path d="M0 242V273" stroke="#573726" stroke-width="15" stroke-linecap="round"/>
     <path d="M0 13C-38 33 -64 120 -64 181C-64 231 -37 257 0 257C37 257 64 231 64 181C64 120 38 33 0 13Z" fill="#754630" stroke="#573726" stroke-width="5"/>
     <use xlink:href="#closed-scale" x="-14" y="230"/>
@@ -60,6 +59,31 @@
     <use xlink:href="#closed-scale" transform="translate(-14 57) scale(.68)"/>
     <use xlink:href="#closed-scale" transform="translate(11 43) scale(-.45 .45)"/>
   </g>
-  <use xlink:href="#drop" transform="translate(798 208) scale(.55)"/>
-  <use xlink:href="#drop" transform="translate(680 248) scale(.65)"/>
+  <use xlink:href="#drop" transform="translate(712 208) scale(.55)"/>
+  <use xlink:href="#drop" transform="translate(594 248) scale(.65)"/>
+  <g>
+    <path d="M241 214L324 128M241 258L322 284" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <circle cx="222" cy="236" r="34" fill="none" stroke="#1C62A4" stroke-width="4"/>
+    <path d="M714 184L800 126M714 236L812 290" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <circle cx="696" cy="210" r="34" fill="none" stroke="#1C62A4" stroke-width="4"/>
+    <path d="M348 268C376 236 404 196 424 134" fill="none" stroke="#573726" stroke-width="22"/>
+    <path d="M348 268C376 236 404 196 424 134" fill="none" stroke="#8A5636" stroke-width="15"/>
+    <path d="M330 262C358 230 386 190 406 128" fill="none" stroke="#573726" stroke-width="20"/>
+    <path d="M330 262C358 230 386 190 406 128" fill="none" stroke="#E8B681" stroke-width="13"/>
+    <path d="M843 277C867 232 867 176 836 122" fill="none" stroke="#573726" stroke-width="22"/>
+    <path d="M843 277C867 232 867 176 836 122" fill="none" stroke="#5FB4DC" stroke-width="15"/>
+    <path d="M824 272C846 230 846 182 818 134" fill="none" stroke="#573726" stroke-width="20"/>
+    <path d="M824 272C846 230 846 182 818 134" fill="none" stroke="#E8B681" stroke-width="13"/>
+    <g transform="translate(892 160) scale(0.7)">
+      <path d="M0 -22C-6 -11 -15 0 -15 9C-15 29 15 29 15 9C15 0 6 -11 0 -22Z" fill="#6FC5E8" stroke="#286885" stroke-width="4"/>
+    </g>
+    <g transform="translate(898 208) scale(0.7)">
+      <path d="M0 -22C-6 -11 -15 0 -15 9C-15 29 15 29 15 9C15 0 6 -11 0 -22Z" fill="#6FC5E8" stroke="#286885" stroke-width="4"/>
+    </g>
+    <g transform="translate(884 256) scale(0.7)">
+      <path d="M0 -22C-6 -11 -15 0 -15 9C-15 29 15 29 15 9C15 0 6 -11 0 -22Z" fill="#6FC5E8" stroke="#286885" stroke-width="4"/>
+    </g>
+    <path d="M466 190L546 190M531.1 179.8L546 190L531.1 200.2" fill="none" stroke="#066E69" stroke-width="7"/>
+    <path d="M546 232L466 232M480.9 242.2L466 232L480.9 221.8" fill="none" stroke="#066E69" stroke-width="7"/>
+  </g>
 </svg>

@@ -1,31 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
-  <defs>
-    <!-- A printed round character, shown at two apparent sizes. -->
-    <path id="letter" d="M0 -15C9 -15 14 -9 14 0S9 15 0 15-14 9-14 0-9 -15 0 -15Z" fill="none" stroke="#153449" stroke-width="6"/>
-  </defs>
-  <rect width="1000" height="360" rx="28" fill="#e5f4fc"/>
-  <rect x="36" y="29" width="390" height="302" rx="20" fill="#f3fbff"/>
-  <rect x="542" y="29" width="422" height="302" rx="20" fill="#fff3d4"/>
-  <g stroke="#153449" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Side view. The clear film is supported a short distance above the paper. -->
-    <rect x="73" y="254" width="316" height="21" rx="4" fill="#fff1d2" stroke-width="4"/>
-    <path d="M173 253h26m20 0h26m20 0h26" fill="none" stroke-width="5"/>
-    <path d="M99 254v-36m264 36v-36" fill="none" stroke="#668797" stroke-width="14"/>
-    <rect x="79" y="208" width="304" height="11" rx="5" fill="#b9e8f4" stroke="#2073a4" stroke-width="4"/>
-    <path d="M149 208C167 198 174 154 231 154S295 198 313 208Z" fill="#99d9fa" stroke="#2073a4" stroke-width="5"/>
-    <path d="M186 184q20-18 45-18" fill="none" stroke="#fff" stroke-width="7"/>
-    <path d="M189 94q42-42 84 0-42 42-84 0Z" fill="#fff" stroke-width="4"/>
-    <circle cx="231" cy="94" r="14" fill="#397f9a" stroke-width="4"/>
-    <circle cx="231" cy="94" r="5" fill="#153449" stroke="none"/>
-    <path d="M231 120v18m-8-9 8 9 8-9" fill="none" stroke="#2073a4" stroke-width="5"/>
-    <path d="M454 180h57m-20-17 20 17-20 17" fill="none" stroke="#2073a4" stroke-width="7"/>
-    <!-- View through the drop. Only the middle three characters are covered. -->
-    <circle cx="753" cy="180" r="118" fill="#c6eaff" stroke="#2073a4" stroke-width="6"/>
-    <path d="M674 127q27-39 69-49" fill="none" stroke="#fff" stroke-width="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <!-- Left: the round drop bends light from the letter's edges, so the eye sees a wider letter. Right: the view from above. -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="30" y="24" width="440" height="312" rx="20" fill="#FFFFFF"/>
+    <rect x="560" y="24" width="410" height="312" rx="20" fill="#FFF3D4"/>
+    <rect x="70" y="296" width="360" height="20" rx="4" fill="#FFF1D2" stroke="#4A6273" stroke-width="4"/>
+    <path d="M94 294V240M406 294V240" fill="none" stroke="#668797" stroke-width="14"/>
+    <rect x="76" y="228" width="348" height="11" rx="5" fill="#B9E8F4" stroke="#2073A4" stroke-width="4"/>
+    <path d="M150 228Q168 160 250 156Q332 160 350 228Z" fill="#99D9FA" stroke="#2073A4" stroke-width="5"/>
+    <path d="M214 168L210 181M207 192L203 206M199 217L195 230M192 241L188 255M184 266L180 279" fill="none" stroke="#2073A4" stroke-width="4"/>
+    <path d="M207 290L214 168L242 78" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+    <path d="M207 290L214 168L242 78" fill="none" stroke="#BD4816" stroke-width="5"/>
+    <path d="M234 130L229 118L219 126" fill="none" stroke="#BD4816" stroke-width="5"/>
+    <path d="M286 168L290 181M293 192L297 206M301 217L305 230M308 241L312 255M316 266L320 279" fill="none" stroke="#2073A4" stroke-width="4"/>
+    <path d="M293 290L286 168L258 78" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+    <path d="M293 290L286 168L258 78" fill="none" stroke="#BD4816" stroke-width="5"/>
+    <path d="M281 126L271 118L266 130" fill="none" stroke="#BD4816" stroke-width="5"/>
+    <path d="M177 294H323" fill="none" stroke="#7DB9DD" stroke-width="12"/>
+    <path d="M207 294H293" fill="none" stroke="#153449" stroke-width="12"/>
+    <g transform="translate(250 66) scale(1.0)">
+      <path d="M-42 0Q0 -40 42 0Q0 40 -42 0Z" fill="#FFFFFF" stroke="#153449" stroke-width="5"/>
+      <circle r="14" fill="#53CFC1" stroke="#153449" stroke-width="4"/>
+      <circle r="5" fill="#153449"/>
+    </g>
+    <path d="M486 180H540M522 162L540 180L522 198" fill="none" stroke="#2073A4" stroke-width="7"/>
+    <circle cx="765" cy="180" r="92" fill="#C6EAFF" stroke="#2073A4" stroke-width="6"/>
+    <path d="M702 136Q722 108 754 102" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+    <path transform="translate(618 180) scale(1.7)" d="M0 -15C9 -15 14 -9 14 0S9 15 0 15S-14 9 -14 0S-9 -15 0 -15Z" fill="none" stroke="#153449" stroke-width="6"/>
+    <path transform="translate(765 180) scale(2.9)" d="M0 -15C9 -15 14 -9 14 0S9 15 0 15S-14 9 -14 0S-9 -15 0 -15Z" fill="none" stroke="#153449" stroke-width="6"/>
+    <path transform="translate(912 180) scale(1.7)" d="M0 -15C9 -15 14 -9 14 0S9 15 0 15S-14 9 -14 0S-9 -15 0 -15Z" fill="none" stroke="#153449" stroke-width="6"/>
   </g>
-  <use xlink:href="#letter" transform="translate(589 180)"/>
-  <use xlink:href="#letter" transform="translate(686 180) scale(1.7)"/>
-  <use xlink:href="#letter" transform="translate(753 180) scale(1.7)"/>
-  <use xlink:href="#letter" transform="translate(820 180) scale(1.7)"/>
-  <use xlink:href="#letter" transform="translate(917 180)"/>
 </svg>

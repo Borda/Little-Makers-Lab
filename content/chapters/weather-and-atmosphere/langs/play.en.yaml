@@ -1,5 +1,5 @@
 cup-anemometer:
-  family: Choose a place for a wind race. Guess where the mark will make more laps in a minute. Count its returns in a sheltered spot and an open one.
+  family: Choose a place for a wind race. Guess where the red cup will make more laps in a minute. Count its returns in a sheltered spot and an open one.
   discovery: Compare the open spot with both sheltered counts. Is the difference between spots larger than the difference between repeat counts?
 wind-vane:
   family: Guess where the arrow will point after you fan from the left. Fan and check your guess. Reset the arrow and try again from the right.
@@ -11,8 +11,8 @@ cloud-tracing:
   family: Choose a cloud and draw where you expect it in five minutes. From the same spot, trace its real outline then. Keep your eyes off the Sun.
   discovery: Compare the shift against the roof during the first two minutes and the next three. Sketch both arrows if you can recognise the cloud.
 tilted-rain:
-  family: Pick a town to visit. Cover the last map and guess whether the rain band will reach it. Uncover the map and find the town and the band.
-  discovery: Sketch the rain outline one step beyond the third map, using the same shift as between the first two. Which towns get wet next on your drawing?
+  family: Each of you picks one town for a trip. Use the 14:00 map to guess who will get rain. Then turn over the other two maps and compare your guesses.
+  discovery: Draw your own map with towns. Slide the paper cloud over it twice, just as far and in the same direction. Which towns get wet on your drawing?
 garden-dew:
   family: Pick two spots on the map the same distance from the table edge. Where do you expect drops? In the morning, check from a dry spot with an adult.
   discovery: Pair spots the same distance from the table edge. Where does the drop mark change when you compare cover alone?
@@ -20,8 +20,8 @@ damp-pinecone:
   family: Pick three gaps by the wool on each pine cone. Guess which cone will have more open gaps after the wait. Count them again.
   discovery: For each cone, compare how many gaps changed in the first and second 15 minutes. When was the difference larger?
 cloud-cover:
-  family: Pick the picture where you expect most cloud. Count the dots in white on each picture. Which picture has the most?
-  discovery: On one picture, count just the cloud-edge dots again using the opposite rule. How much can the total change?
+  family: Pick the sky where you expect the most to be hidden. Count the dots in white in all three. Which sky has the most?
+  discovery: In sky A, count every square that holds even a scrap of cloud instead of the dots. How much does the total change?
 pressure-map:
   family: Pick a route from the map edge to the centre. Guess whether numbers will rise or fall. Follow the lines and check their order.
   discovery: Head to the centre of one map from another direction. Which numbers do you cross, and how does their order compare with the first route?
@@ -29,19 +29,19 @@ weather-fronts:
   family: Pick a mark and guess which wedge will take the arrow higher there. Move the arrow tip to that mark on both wedges. Measure the heights.
   discovery: Compare the heights at the same marks on both wedges. Where is the difference greatest?
 rain-shadow:
-  family: Choose a village. Guess which side the wind must come from for rain there in the model. Compare your village’s tokens after both routes.
+  family: Choose a village at A or at B. Guess which side the wind must come from for rain there in the model. Compare your village’s tokens after both routes.
   discovery: On the same mountain, compare travel from A and from B. Which side got rain tokens when the direction changed?
 rain-streaks:
-  family: Choose a direction to slide the strip and draw where you think the marks will go. After the adult adds the drops, compare your arrow with the marks.
-  discovery: On the left-shift and right-shift strips, measure the first and last marks from the fold. Which part of the reading reverses and which stays the same size?
+  family: Choose a direction to slide the strip and draw where you think the marks will go. One of you drips, the other slides. Then compare your arrow with the marks.
+  discovery: On the second and third strips, measure how far each mark is from the crease. What reverses and what stays the same size?
 windbreak-gap:
   family: Choose a fence for the garden. Fan the same way at each fence and count how often the strip lifts behind it. Which has fewer lifts?
   discovery: Compare the fences in each pair. Check whether the same order repeats in all three pairs with the same wafts.
 drying-wind:
-  family: Choose a sail to fan with an adult. Guess which sail will have the smaller patch. Measure both patches.
-  discovery: Compare the three records with the breeze aimed at alternate sides. Does the smaller patch follow the table position or the wafting?
+  family: Choose together which paper to fan. Everyone guesses how many millimetres of the wet stripe will be left. Then measure both stripes.
+  discovery: Compare the three trials with the wind aimed at alternate papers. Does the stripe length depend on the place on the table or on the fanning?
 cold-lid-cloud:
-  family: Pick a picture for the lid with ice. When an adult lifts it, look underneath. Which picture looks most like those drops?
+  family: Pick a picture for the lid with ice. When one of you lifts it, look underneath. Which picture looks most like those drops?
   discovery: Compare the first and last readings without ice with the reading with ice. Is the difference between the two without ice smaller than the change after cooling?
 ground-level-cold:
   family: Guess whether it will be warmer by the grass or higher up in the morning. Read both thermometers and compare the numbers with your guess.
@@ -53,17 +53,26 @@ snow-water:
   family: Pick loose or packed crushed ice as your favourite. Once it melts, measure both levels. Which cup has more water?
   discovery: Compare the water-level differences in all pairs that started at the same crushed-ice height. Is the higher level always on the same side?
 thunder-distance:
-  family: Choose an example and guess how many kilometres it gives. Put thunder at the time in the picture. Count the spaces from lightning.
+  family: "One player secretly picks a storm and taps it: lightning, dots, clap. The other counts with eyes closed, then slides thunder above that number and says the kilometres."
   discovery: Move only the thunder card by one division on the paper line. How many seconds and kilometres does the model’s reading change?
 weather-forecast:
   family: Pick the forecast you think will score most points. Uncover the measurements and count the points. Did your pick win?
   discovery: Keep the 2 °C limit and leave out just the middle day. Does the forecast ranking change? Show which points made the difference.
 fog-visibility:
   family: Pick a house and guess through how many layers of paper fog you can still see it. Add layers and watch its roof and walls.
-  discovery: In both rounds find the first layer where two houses of the same size differ in visibility. How do their drawings differ?
+  discovery: Find the first layer under which you can see one roof but not another. How do the drawings of those two houses differ?
 temperature-inversion:
   family: Pick a graph and guess between which heights the air warms. Follow the line up from the bottom. Where does it go right as it rises?
   discovery: With the same axes, compare two sections that span the same height. Where does the line swing further right, and how many degrees is that?
 cloud-in-bottle:
   family: Choose a stripe to watch. Guess when it will look clearest after you let go. Compare the notes for a dry bottle and one with water.
   discovery: Compare the records just after releasing the dry bottle and the bottle with water. Where did stripe visibility change with the same squeeze?
+garden-spray-rainbow:
+  family: "One person sprays and the others hunt for the rainbow. Whoever sees it calls out and points to it. Then swap. Does everyone point to the same place?"
+  discovery: "Find red and violet in the drops. Which is higher? Next time you see a rainbow after rain, compare the order of the colours."
+vanishing-water-pictures:
+  family: "One person paints an animal with water on sunny paving and the others guess. Can they name it before it vanishes?"
+  discovery: "Paint the same fish in the morning and again in the afternoon. When does it last longer in the sun?"
+window-drop-race:
+  family: "Each player picks one toy. Take turns with one spray each and commentate on the race as if on television. Then swap toys."
+  discovery: "Find another place at home or outdoors where drops hold on and then run. What happened just before?"

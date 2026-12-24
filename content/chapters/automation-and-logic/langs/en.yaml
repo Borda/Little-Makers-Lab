@@ -1,88 +1,86 @@
 title: Automation and logic
 question: What makes the doors open at a shop?
-invitation: You press the crossing button and wait for green. What rules would you give the lights?
+invitation: Shop doors open by themselves. Traffic lights change to green. The toilet cistern stops filling. Who told them it was the right moment?
 lessons:
   conditions:
-    title: Who opens the doors for you?
-    principle: You approach the doors carrying bags and they open by themselves. The doors open only when their condition is met. Sometimes one of several conditions is enough – that is “or”. Sometimes they must all be true at once – that is “and”.
+    title: Who opens the doors when your hands are full?
+    principle: You carry your shopping to the shop doors. A sensor above them picks you up, so they open by themselves. “Someone is coming” is their condition. Sometimes one of several conditions is enough – that is “or”. Sometimes they must all be true at once – that is “and”.
     cases:
       paper-lock:
         - Garden light
-        - This lamp waits for two things. It comes on only when it is dark and a sensor picks up movement.
+        - This lamp waits for two things. It comes on only when it is dark and a sensor picks up movement. What does it do in the daytime?
       tap:
-        - Hands under a tap
-        - Water runs only while your hands are under the tap. Take them away and it stops.
+        - Tap with a sensor
+        - Water runs only while a sensor picks up hands under the tap. Take them away and it stops.
       ticket-rule:
         - Entering the zoo
         - At the gate they let you in if you have a ticket or a pass. Either one is enough. When does the gate stay shut?
-    sketch: Draw when the garden light will come on.
   sequence:
     title: Why did the robot miss the star?
-    principle: The robot must turn left after three steps and move two squares. Each command starts where the one before it ended. If the robot turns after just two steps, every later step leads somewhere else. The same commands in another order make another path.
+    principle: "The robot has six cards: three steps, a left turn and two steps. Each command starts where the one before it ended. If the robot turns after just two steps, every later step leads somewhere else. The same commands in another order make another path."
     cases:
-      domino-chain:
-        - A line of dominoes
-        - Each falling domino tips the next one over, so they fall in order. What if a gap is wider than a domino is tall?
-      program-drum:
+      sock-shoe-order:
+        - Sock and shoe
+        - One card shows a sock, the other a shoe. You dress your foot by the cards, one after the other. What will you see on your toes if you swap the cards?
+      music-box:
         - Music box
         - The drum has small pins. As it turns, each pin plucks one tooth of a metal comb. So the order of the pins sets the order of the notes.
       paper-robot:
         - Robot at the cross
-        - The robot follows the cards one by one. It stops at the card that would send it onto the cross. Swap just that one.
-    sketch: Draw the path with the turn one step early.
+        - The robot follows the cards one by one and stops before the cross. Which card will you swap so that it reaches the goal?
+    sketch: Draw where the robot ends up if it turns left after the very first step.
   memory:
     title: How do traffic lights know what comes next?
-    principle: In the paper traffic lights, an arrow points at the card that is lit. Each step moves it one card on round a circle, so the lights know what to show next. Between steps the arrow stays put and forgets nothing. That is called memory.
+    principle: "Traffic lights store what is lit now. A rule uses that to choose what lights up next. You can see it on a paper wheel: the arrow stays at one light until you move it on by one. Storing something like this is called memory."
     cases:
       traffic-lights:
-        - Lights at a junction
-        - Red means stop, green means go if clear, amber means stop at the line. The arrow in the paper lights remembers where it is. What comes on after red?
-      traffic-counter:
-        - Turnstile at the pool
-        - Each person who passes turns a wheel by one tooth. A catch holds it, so the number stays when nobody passes.
+        - Paper traffic lights
+        - Red means stop, green means go if clear, amber means stop at the line. An arrow shows you which light is on. Where will it jump if you hold the button down?
+      pen:
+        - Click pen
+        - You press it and the tip comes out. You press it the same way again and the tip goes in. That is because the pen keeps track of whether the tip is out or in.
       maze-search:
         - Marks in a maze
-        - Mark each stretch of path you walk. The marks remember where your route has been. So you never try a dead end twice.
+        - Mark each stretch of path you walk. The marks remember where your route has been. Which way will you go when you come back to a junction?
     sketch: Draw what the lights will show two steps from now.
   sorting-questions:
     title: How can you sort a pile of buttons?
-    principle: You need a big yellow button. Each question splits the pile in two, and you keep searching in only one part. First keep only yellow buttons and then pick the big ones. Will you get the same set if you pick big ones first and then yellow ones?
+    principle: You tip out a box and look for a big yellow button. Each question splits the pile in two, and you keep searching in only one part. First keep only yellow buttons and then pick the big ones. Will you get the same set if you pick big ones first and then yellow ones?
     cases:
       mystery-object:
         - Guess the toy
-        - Does it have wheels? A yes or no answer rules out some toys and sends you to the next question.
-      binary-search:
+        - Does it have wheels? You answer yes or no. The answer rules out some of the toys. What will you ask next to leave as few as you can?
+      book-page:
         - Finding a page
         - You want page 60 and open the book at page 40. Page 60 lies further on, so you search only the back part. How many times will you open the book?
-      diameter-sorter:
-        - Sand sieve
-        - Small grains pass through a hole. Big stones stay on top. Hole size sets the boundary.
-    sketch: Pick out two buttons with two questions.
+      rolling-sorter:
+        - The sorting hill
+        - "A hill asks a question too: does it roll? Things that roll go down, the rest stay at the top. Where will a cardboard tube go if you lay it down, and where if you stand it up?"
+    sketch: Add buttons with two holes and with four. Pick out one with three questions.
   routing:
     title: What decides where the train goes?
     principle: Before the station, one track splits in two. A moving part of the track switch guides the wheels onto one branch. The train comes in along the same route each time. Where it goes next depends on the switch setting.
     cases:
       marble-diverter:
-        - Train at a junction
-        - The switch can send a train to the platform or onto a siding. Look to see which track it connects to.
+        - Marble switch
+        - A marble comes in along the same route each time too. At the fork waits a tongue that you can move. Where will it send the marble?
       shower:
         - Shower over a bath
         - A switch on the tap closes one route and opens the other. So the water flows either into the bath or through the shower head.
       luggage:
         - Suitcases at the airport
         - On the belt, a moving arm pushes a suitcase onto a side belt. So the suitcase reaches the trolley for the right plane.
-    sketch: Draw where the train will go when the switch moves.
+    sketch: Draw a railway with two switches. How many stations can the train reach?
   feedback:
     title: Why doesn't the toilet cistern overflow?
-    principle: Water in the cistern lifts a float. When the water reaches a certain level, the valve shuts and no more water flows in. So the tank does not overflow. After a flush the level drops, the float drops with it and the valve opens again.
+    principle: A float sits on the water in the cistern, so the rising water lifts it. At a certain height this shuts the valve. No more water flows in and the cistern does not overflow. After a flush the level drops, the float drops with it and the valve opens again.
     cases:
       float-regulator:
         - Float by the trough
-        - When the water is low, the left end of the trough hangs down and water runs into the left bowl. The level there rises and lifts the float, so the water runs right.
+        - Water runs along the trough into the left bowl, where the float sits. The water rises and lifts the float and the end of the trough. Where will the next water run?
       fridge:
         - Fridge
         - A sensor checks the temperature. When it gets warmer inside, it switches the cooling on. When it is cold enough, it switches it off.
-      bike:
-        - Riding a bike
-        - You feel the bike lean left, so you steer left. The wheels run back under the bike and it straightens up.
-    sketch: Draw where the float is when the most water flows in.
+      ball-keeper-tray:
+        - The ball keeper
+        - Your eyes report where the ball is rolling on the tray. Your hands use that to tilt the tray back. Where will the ball go if you close your eyes?

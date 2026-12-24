@@ -6,116 +6,135 @@ lessons:
     title: How can the view help you turn the map?
     principle: At the junction the tower is on your left and the pond is on your right. Turn your map until the landmarks match the view in front of you. Now every direction on paper points the same way as on the ground, so the path on the map shows you the real way. Where does it lead?
     cases:
-      landmark-map:
+      zoo:
         - Zoo map
         - Find the entrance and the building in front of you. Turn the map to match them and the path on your left will be easier to spot.
-      bearing-crossing:
-        - View from the tower
-        - On the map you are in line with a tower and an oak. That still leaves many possible spots. Will a second pair of landmarks help?
-      landmark-sketch:
-        - Hills from a train
-        - From a moving train you see one hill hide another. A little farther along you can see sky between them again.
+      landmark-map:
+        - Line to the goal
+        - Lines run from a dot on the paper to two landmarks and to a goal. Turn the paper and match only the two landmark lines. How exactly will the third line point to the goal?
+      compass-route:
+        - Compass rose route
+        - The compass rose shows the directions and always lies the same way. Turn only the grid and walk the same route again. Which square will you end on?
+    sketch: Draw a map of your room as you see it from the door.
   detour:
-    title: Is it really that close?
-    principle: The lookout tower is in sight, but a deep valley lies in between. Trace the marked path down to the bridge and back up. Every bend turns the path away from the straight line, so it adds extra metres. How much longer is it than a straight line?
+    title: Why aren't we there yet?
+    principle: You can already see the lookout tower, but a river runs in front of you. Trace the path to the bridge and then round the bends to the tower. Every bend turns the path away from the straight line, so it adds extra metres. How much longer than the straight line do you think the path is?
     cases:
+      fence:
+        - Playground behind a fence
+        - You can see the playground just behind the fence. But the gate is at the end of the street. You walk there and then back again, so you walk much farther.
       trail-bends:
-        - River bends
-        - A ruler between the start and finish misses every bend. A soft thread can follow the twists of the path on a map.
-      pace-distance:
-        - Walk to school
-        - Everyone takes a different number of steps along the same pavement. Whose step length will you use when you count your own steps?
+        - Winding trail
+        - One big bend leads to the goal, or three small ones. Lay a string along each trail. Which way will you walk more metres?
       trail-schedule:
         - Bus home
-        - A longer path takes longer, and the clock keeps ticking at snack time. Plan breaks, extra time and a shorter way back with an adult in case the weather changes.
+        - A longer path takes longer, and the clock keeps ticking at snack time. With an adult, plan extra time and a shorter way back in case the weather turns. How long a break will fit?
   backpack:
     title: Why does a pack pull backwards?
     principle: A pack hangs behind your back, so it pulls you backwards. Put a heavy bottle next to your back, then in the outer pocket. The bottle weighs the same. The farther it is from your back, the harder it turns you backwards, and you have to lean further forward. That is why heavy things are packed close to your back.
     cases:
-      bottle:
-        - Bottle in a pack
-        - On a hike, move the same bottle from next to your back to the outer pocket. When do you have to lean further forward?
+      pack-balance:
+        - Backpack lever
+        - A ruler on a marker pen is the pack and a block is the bottle. Move it from 3 cm to 9 cm from the pen. How many blocks on the other side will lift it now?
       piggyback:
         - Friend on your back
         - When you carry a friend on your back, they hold on close. What do you feel when they suddenly lean back?
       door:
         - Door handle
-        - A handle far from the hinges makes the door easy to turn. This time a long lever helps you.
+        - A handle far from the hinges makes the door easy to open. This time a long lever helps you.
+    sketch: Draw a pack and colour in the place for the heaviest thing.
   grip:
     title: Why do boots have a tread?
-    principle: On a slope a smooth sole usually slides away sooner than a boot with a deep tread. Up close, the ground is bumpy. The lugs of the tread fit between them and brace against them, so the boot slips less. Even a boot with a tread can slip. A smooth sole has nothing to brace against, so it slips. What will your sole brace against?
+    principle: Up close, the ground has tiny bumps. The lugs of the tread fit between them and brace against them, so the boot slips less. A smooth sole rests only on the tips. It has nothing to brace against, so on a slope it usually slides away sooner. But even a boot with a tread can slip. What will your sole brace against?
     cases:
       boot-grip:
         - Sole on a ramp
-        - One pad has strips, the other is smooth. The strips can fit between the ribs of the ramp. Which pad slides first as you raise the ramp?
+        - One sole has strips, the other is smooth. The strips can fit between the ribs of the ramp. At what ramp height will each of them slide down?
       studs:
         - Football boots
         - The studs of football boots dig into the grass and brace against it. What do they do on a smooth sports hall floor?
       mud:
         - Mud in the tread
         - When mud fills the gaps in the tread, the sole is almost smooth again. What happens on the next slope?
+  laces:
+    title: Why does a shoelace come undone as you run?
+    principle: A tight bow presses the lace against itself. The pressed parts rub against each other, and that holds them back. But at every step the shoe stamps and the knot loosens a little. Then the lace rubs less. The flying ends pull it out bit by bit, and the bow is gone.
+    cases:
+      gift-bow:
+        - Bow on a present
+        - A present lies still. Nothing bangs the knot and the ends of the bow do not fly about. How long will it stay tied?
+      lashed-tripod:
+        - Lashed tripod
+        - A cord presses three sticks together, so they rub against each other. How far will a leg slide with 2 turns of cord, and how far with 6?
+      hitch-on-stick:
+        - Knot on a stick
+        - You throw a cord over a stick, turn it round, or tie it. A sock with an apple hangs on the end. How many pegs will hold it each time?
   shelter:
     title: Where will a puddle form on a tarp?
-    principle: It rains at a tent show. Drops slide off one roof, while the other sags like a bowl. Water always runs downhill. It runs off a sloping tarp, but in a dip it stops and collects. Is there a downhill path for the water on your tarp?
+    principle: It rains at a tent show. Drops slide straight off one roof, while the other sags under the water like a bowl. Water always runs downhill. It runs off a sloping tarp, but in a dip it stops and collects. Which way can water run off your tarp?
     cases:
-      tarp-slope:
+      pram-hood:
         - Pushchair hood
         - Drops run down the curve to the edge. Where would a dip have to form for water to stay on top?
-      tent-bracing:
-        - Side cord
-        - A cord can pull but cannot push. When the wind pushes the roof to the right, which cord holds it – the left one or the right one?
-      rain-catcher:
-        - Under the gutter
-        - Two matching tubs stand in the rain. One catches water from the roof as well. Which will fill first?
+      tarp-slope:
+        - Sloping tarp
+        - Drip water onto a gently sloping tarp and then onto a steeper one. After how many drops will the water run over the edge?
+      dry-pack:
+        - Rolled bag
+        - The opening of a bag points up and drops fall into it. A fold turns it downwards. How many folds will keep the tissue inside dry?
+    sketch: Draw a tarp where no puddle can form.
   layers:
     title: Why sit on a mat?
-    principle: You sit on a stone wall and soon feel cold. The stone carries heat away from your body quickly. A foam mat is full of tiny air bubbles. Air carries heat poorly, so heat escapes through them only slowly. Wet clothes keep you less warm, because water carries heat much better than air.
+    principle: You sit on a stone wall and soon feel cold. The stone carries heat away from your body quickly. A foam mat is full of tiny air bubbles. Air carries heat poorly, so heat escapes through them only slowly. That is why the wall feels less cold through a mat.
     cases:
       wet-sock-warmth:
         - Wet sock
-        - In a wet sock, there is water between the fibres instead of air. In which sock does a bottle of warm water cool down first?
+        - In a dry sock there is air between the fibres, in a wet one there is water. In which one will a bottle of warm water stay warm longer?
       tent-floor:
         - Tent floor
         - A mat between a sleeping bag and cold ground slows the loss of heat. What happens when the mat is squeezed very flat?
       two-shirts:
         - Two T-shirts
-        - Put on two thin T-shirts, one over the other. Where does air stay between them to keep you warm?
+        - Put on two thin T-shirts, one over the other. Air stays between them and lets heat through only slowly. How many layers do you wear in winter?
   water:
-    title: How can you keep things dry?
-    principle: Water runs downhill and creeps through every gap. A barrier stops only what cannot fit through its gaps. When you roll the top of a bag several times, each fold turns the water's path, so drops cannot reach the opening. A cloth filter catches soil, but invisible germs stay in the water. What will your barrier let through?
+    title: Why not drink clear water from a stream?
+    principle: Cloudy water runs through cloth like a sieve. Big grains of soil do not fit into the gaps, so they get stuck in the cloth. Germs are so small that you cannot see them. They pass through the gaps with the water, so they can be even in water that looks clean. Boiling kills them. Do not drink stream water.
     cases:
-      dry-pack:
-        - Dry socks
-        - You put spare socks in a bag and roll its top several times. Where could water get in?
-      map-case:
-        - Map in a sleeve
-        - The sleeve keeps drops off the map, but light passes. A drop of water on it bends the light. Through which sleeve is the path clearer, wet crumpled or smooth?
+      pasta:
+        - Pasta in a colander
+        - Water runs through the holes, but pasta does not fit into them. What happens to small grains of rice when the colander has big holes?
       muddy-water:
-        - Stream water
-        - A filter catches soil, so the water clears. Germs stay in the water, and only boiling kills them. Never drink stream water, even when it looks clear.
+        - Cloudy water
+        - Equally cloudy water runs through paper, through cloth and with no filter. In which one will you see the cross best? Do not drink the water, even when it is clear.
+      camp-kettle:
+        - Camp kettle
+        - An adult first strains the cloudy water and then boils it. The cloth catches soil, boiling kills germs. Why is straining alone not enough?
+    sketch: Draw a sieve that holds back peas and lets rice through.
   fire:
     title: Why does a flame go out in the wind?
-    principle: A strong stream of air blows the flame off the wick, so the flame can go out. Stones stop the stream and the air flies over them. Behind them is shelter from the wind, so the flame burns steadily there. An adult always lights and puts out a fire. Where is the sheltered side of a campfire?
+    principle: The heat of a candle flame turns wax into an invisible vapour, and the vapour burns. A strong wind cools the vapour and blows it apart. Then too little of it is left above the wick, so the flame goes out. An adult always lights and puts out a fire. What will you put in the way of the wind?
     cases:
       campfire-windbreak:
         - Ring of stones
         - An adult lights a candle in a metal dish. What does the flame do in a cool stream from a hair dryer with a ring of stones around it, and without one?
       match:
         - Match in a hand
-        - An adult shields a burning match with one hand. The hand stops the stream of air like the ring of stones. Which side does the hand have to go?
+        - An adult shields a burning match with one hand. The hand stops the stream of air. Which side does the hand have to go?
       cake-candles:
         - Birthday candles
-        - 🧑 An adult blows at the candles and sends a fast stream of air at them. It blows the flames off the wicks. Watch which candles go out first.
+        - An adult blows at the candles. The fast stream of air blows apart the hot vapour above the wicks. Which candles go out first?
+    sketch: Draw a campfire and show the wind with arrows. Mark the sheltered place.
   messages:
     title: How can you tell a message is over?
-    principle: Pretend you and a friend have two camps at home. A signal is an agreed change your friend can see or hear, such as a flag's position or the length of a flash. Agree in advance how long a pause ends a message. You raise a blue flag twice. How can your friend tell it is two messages instead of one long one?
+    principle: Pretend you and a friend have two camps at home. You raise a blue flag, lower it and raise it again. The gap separates the two raises, so your friend can tell there are two messages. Without the gap they would see one long one. So agree in advance how long a gap ends a message.
     cases:
-      signal-flags:
-        - Flags on a boat
-        - Position matters too. Raise one flag and lower the other in front of a mirror. What does someone opposite see?
+      traffic-light:
+        - Traffic light
+        - A red light does not stop a car by itself. Drivers have agreed that it means stop, so they stop. What would happen if everyone understood it differently?
       light-code:
-        - Under the table
-        - Send a short and a long light signal onto a wall. Now swap their order. Can your friend tell the two messages apart?
+        - Light alphabet
+        - A short light is a dot, a long one is a dash. You both have the same key. How many of three secret letters will your friend read?
       whistle-signal:
         - Whistle round the corner
-        - Round a corner your friend cannot see a flag or a light. Sound still gets round the corner, because it bends around it. Which will your friend hear better, your call or a whistle?
+        - Round the corner your friend cannot see the flag. But sound bends round the corner. How many of 3 calls and 3 whistles will they hear?
+    sketch: Invent and draw a sign for the message “the snack is ready”.

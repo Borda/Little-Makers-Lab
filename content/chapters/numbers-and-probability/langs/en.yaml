@@ -1,6 +1,6 @@
 title: Numbers and probability
-question: Can you tell which colour has a better chance?
-invitation: A crowd waits at a bus stop. You can estimate at a glance how many people are there. But who gets a window seat? Can you work out chance too?
+question: How can you tell in advance which colour has a better chance?
+invitation: A crowd waits at a bus stop, coins jingle in your pocket and half a pizza is left. What can you count exactly, what can you only estimate and what is up to chance?
 lessons:
   chance:
     title: Which colour will you pick?
@@ -11,39 +11,39 @@ lessons:
         - Each name goes on one slip. The slips are the same size, so no slip is easier to find by touch. Mix them and pick without looking. Everyone has the same chance.
       fortune-wheel:
         - Wheel of fortune
-        - The wide sector is three quarters of the wheel. More directions point to it than to the narrow quarter, so the clip stops there about three times as often.
+        - The wide sector is three quarters of the wheel, the narrow one a quarter. More directions point to the wide one. In 20 spins, how often will the clip stop in the narrow one?
       colour-draw:
         - Card back in the bag
-        - Put the card back and mix again. The bag holds the same choice and does not remember earlier draws, so the chances stay the same.
+        - The bag holds two cards of each colour. You always put the card back and mix, so the choice is the same again. Which colour will lead after ten draws?
     sketch: Draw a bag with equal chances for both colours.
-  paths:
-    title: Which sum has the best chance?
-    principle: Roll a red die and a blue die. You can make twelve only as 6 + 6. You can make seven with six pairs, 1 + 6, 2 + 5, 3 + 4, 4 + 3, 5 + 2 and 6 + 1. Every pair has the same chance. But six paths lead to seven, so seven has the best chance.
-    cases:
-      dice-sums:
-        - Two dice
-        - Count how many pairs make 2, 7 and 12. The most paths lead to seven. In a short set of rolls, another total can still win. Which one won for you?
-      galton-board:
-        - Marble between the caps
-        - At each cap the marble goes left or right. One path leads to an edge bin and six lead to the middle one. Where will the marble finish most often?
-      coins:
-        - Two coins
-        - Toss two coins. Two heads can land in only one way. Heads and tails can land in two ways, because the head can be on either coin. Which comes up more often?
-    sketch: Draw every pair that makes eight.
   combinations:
     title: How many outfits can you make?
     principle: You have two shirts and two pairs of trousers. Each shirt goes with either pair. So each shirt makes two outfits, and two shirts make two times two, which is four different outfits.
     cases:
       ice-cream:
         - At the ice cream shop
-        - Three flavours, each in a cup or a cone. That gives you six different ways to order one scoop.
+        - There are four flavours, each in a cup or a cone. Each flavour gives two choices, so you can order one scoop in eight ways.
       flag:
         - Two-stripe flag
-        - Pick one of three colours for the top. The bottom must be different, leaving two choices. That makes six flags.
+        - Pick one of three colours for the top. The bottom must be different, so each top colour leaves two choices. How many different flags can you make?
       paper-wardrobe:
         - A doll’s wardrobe
-        - The doll has three shirts and two pairs of trousers. Add a fourth shirt. It goes with both pairs, so you get two more outfits at once.
-    sketch: Draw every outfit with the blue trousers.
+        - The doll has three shirts and two pairs of trousers. Each shirt goes with both pairs. How many outfits can you make? And how many more with a fourth shirt?
+    sketch: Add a third pair of trousers. Draw the outfits it adds.
+  paths:
+    title: What do two coins show most often?
+    principle: A large coin and a small coin each have a star on one side and a number on the other. Toss both. Two stars can land in one way. A star with a number can land in two, because the star can be on the large coin or the small one. Each of the four ways has the same chance, so a star with a number lands about twice as often as two stars.
+    cases:
+      dice-sums:
+        - Two dice
+        - Only one pair makes two, 1 + 1. The more pairs make the same total, the more often it comes up. Which total do you think will win?
+      galton-board:
+        - Marble between the caps
+        - At each cap the marble goes left or right. Trace the paths with your finger. Which bin do most of them lead to? Where will the marble finish most often?
+      rock-paper-scissors:
+        - Rock, paper, scissors
+        - Two players can show nine different pairs. In three of them both show the same, and that is a draw. If you both choose at random, in how many of the nine do you win?
+    sketch: Add a third coin. Draw every way to get exactly one star.
   place-value:
     title: Why does ten come after nine?
     principle: Each cord on the abacus holds ten beads, and the beads above the line show the number. Add one more to nine units. Ten units are worth the same as one ten, so you push them back down and raise one bead on the left. Each place is worth ten times the place to its right, so the digits 0 to 9 are enough.
@@ -69,12 +69,11 @@ lessons:
         - Windows in a building
         - You count eight windows on one floor. The other four floors look the same, so there are probably about five times eight. How many are there really?
       estimating-quantities:
-        - Groups of ten
-        - Estimate how many caps are in the cup. Then group them in tens and add the leftovers. How far off were you?
-    sketch: Draw a fourth plate to make twenty strawberries in all.
+        - Caps in a cup
+        - About how many caps are in one layer, and how many layers? Multiply for your estimate. Then group the caps in tens and add the rest. How far off was it?
   mean-and-median:
-    title: What can one unusual result change?
-    principle: Five baskets hold 1, 2, 3, 4 and 5 pine cones. The middle basket holds 3, the median, the gold bar. Share the cones equally and each gets 3. That is the mean, the blue line. Add five cones to the fullest basket. The middle one still holds 3. But the mean goes up by one, because the five cones are shared among five baskets.
+    title: What does one overfull basket change?
+    principle: Five baskets hold 1, 2, 3, 4 and 5 pine cones. The middle, gold basket holds 3. That is the median. Share the cones equally and each basket gets 3 too. That is the mean, the blue line. Add five cones to the fullest basket. The middle one still holds 3. But the mean rises by one, because five baskets share the five cones.
     cases:
       middle-value:
         - Five jumps
@@ -85,19 +84,18 @@ lessons:
       sharing:
         - A piece for everyone
         - Five bowls hold different numbers of apple pieces. Share them out equally and each bowl gets the mean of the original counts.
-    sketch: Add five cones to the emptiest basket instead. Draw where the gold bar and the blue line end up.
+    sketch: Add five cones to the emptiest basket instead. Draw the middle basket and the line.
   equal-parts:
-    title: Is a half always the same size?
-    principle: Cut a pizza into eight equal slices. Four of them cover half. But a half is always half of some whole. A large pizza has more dough than a small one, so its half is bigger too. So first ask what the whole is.
+    title: Which half of a pizza is bigger?
+    principle: You cut a small pizza and a large one into two equal parts. Each part is half of its own pizza. But the large pizza is a bigger whole, so its half is bigger too. Before you compare parts, ask what they are parts of.
     cases:
-      equal-strength-juice:
-        - Juice from syrup
-        - One spoon of syrup to four of water tastes the same as two to eight. In both, the syrup is one fifth of the whole mix. How much water goes with three spoons?
-      envelope-unknown:
-        - Three envelopes
-        - Three envelopes hold equal numbers of cards, and two cards lie loose. There are 14 in all, so 12 are in the envelopes. How many are in one envelope?
+      half-glass:
+        - Half a glass
+        - A small glass and a large one are both half full. The large one holds more water, because more fits into it in all. Which half will you finish first?
+      teddy-picnic-shares:
+        - Picnic for teddies
+        - The whole is eight cakes. When more teddies share, each share is smaller. How many cakes does each of two teddies get, and each of four?
       paper-pizza:
         - Pizza on a plate
-        - Two quarters and four eighths of the same pizza cover the same part of the plate. There are more eighths, but each is half the size. How many eighths make three quarters?
-    sketch: Colour half of each pizza.
+        - Cut each quarter of a pizza in half and you have eighths. There are twice as many pieces, but each is half the size. How many eighths cover half a pizza?
     check: Emma gets two eighths of a small pizza and Ben a quarter of a large one. Draw the slices. Do they get the same amount?

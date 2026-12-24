@@ -5,14 +5,14 @@ damped-bell:
   family: "Tipni, při kterém ťuknutí tón rychleji zmizí. Dospělý drží pokličku. Zlehka ťukni s prstem na okraji a bez něj. Poslechni si rozdíl."
   discovery: "Dospělý drží pokličku. Ťukej stejně jemně do téhož místa. Stejně lehce se dotkni jednou okraje a podruhé kovu blíž k uchu pokličky. Kde tón dozní dřív?"
 vibration-isolation:
-  family: "Vyber, kdy čekáš silnější signál. Nech prst na stole. Dospělý podloží krabičku houbičkou. Porovnej signál předtím a potom."
+  family: "Vyber, kdy čekáš silnější signál. Nech prst na stole. Volnou rukou podlož krabičku houbičkou. Porovnej signál předtím a potom."
   discovery: "Při stejné podložce zkus prst stejně daleko od krátké a od dlouhé strany. Na stejném místě stejně ťukni. Kde ucítíš silnější chvění?"
 paper-kazoo:
   family: "Vyber polohu dírky, při které čekáš bzukot. Tiše broukej stejný tón. Zakryj dírku a zase ji odkryj. Kdy slyšíš bzukot?"
   discovery: "Při stejné poloze prstu zkus dva pohodlné tóny. Tiše broukej stejně dlouho. Bzučí trubička u obou stejně zřetelně?"
 rice-drum:
-  family: "Vyber zrnko pro skokanské finále. Tipni, při kterém ťuknutí vyskočí výš. Po obou lehkých ťuknutích porovnej nejvyšší skoky."
-  discovery: "Přesuň zrnka ze středu o kousek stranou. Z místa na fólii ťukni stejně jemně. Zopakuj a porovnej nejvyšší skoky."
+  family: "keep"
+  discovery: "Přesuň zrnka ze středu o kousek stranou. Ťukni stejně jemně na tečku. Zopakuj a porovnej nejvyšší skoky."
 wall-echo:
   family: "S dospělým vyber značku, kde čekáš ozvěnu. Třikrát tam tleskni podle návodu. Kolikrát se tlesknutí ozve dvakrát?"
   discovery: "S dospělým najdi místo mezi dvěma značkami. Třikrát tleskni stejně jako dřív. Porovnej počty dvojích tlesknutí."
@@ -20,8 +20,8 @@ rubber-band-guitar:
   family: "Vyber gumičku pro nejhlubší tón znělky. V brýlích zlehka brnkni na každou zvlášť. Která patří na začátek znělky?"
   discovery: "V brýlích zlehka brnkni na tutéž gumičku u středu a pak blíž k okraji krabičky. Srovnej výšku tónu po třech dvojicích."
 cup-telephone:
-  family: "Zvol tajné heslo pro rodinnou výpravu. Když nemáš posluchače, vyber první heslo na příště a tipni si, kdy mu porozumí."
-  discovery: "Ať parťák říká podobně dlouhá slova stejně tiše. Porovnej napnutý a jen trochu povolený provázek. V každé poloze sečti správná slova."
+  family: "Zvol tři tajná slova pro rodinnou výpravu. Když nemáš posluchače, vyber první slovo na příště a tipni si, kdy mu porozumí."
+  discovery: "Ať parťák šeptá podobně dlouhá slova stejně tiše. Porovnej napnutý a jen trochu prověšený provázek. V každé poloze sečti správná slova."
 water-xylophone:
   family: "Vyber skleničku pro hluboký tón, který otevře bránu. Zlehka ťukni do všech tří a poslechni si, která zní nejhlouběji."
   discovery: "S dospělým vyměň vodu mezi dvěma stejnými skleničkami. Ťukni stejně na stejném místě každé z nich. Sleduj, jestli se prohodí i tóny."
@@ -41,13 +41,13 @@ comb-siren:
   family: "Vyber tah pro souvislý signál k odjezdu. Táhni kartičku zlehka. Porovnej, u kterého z tahů ještě slyšíš jednotlivá cvaknutí."
   discovery: "Zkus dva tahy rychlostí blízko hranice mezi cvaky a tónem. Začínej u téhož zubu a tlač stejně. Kdy vydrží tón až do konce?"
 spring-wave:
-  family: "Tipni, co udělá značka uprostřed. Dospělý drží druhý konec. Pošli shluk podle návodu. Co udělá značka, když ji shluk mine?"
+  family: "Tipni, co udělá závit s páskou. Dospělý drží druhý konec. Pošli shluk podle návodu. Kde páska skončí, když ji shluk mine?"
   discovery: "Při stejné vzdálenosti konců zkus shluk z menšího a většího počtu závitů. Sleduj, o kolik se pohne označený závit."
 rope-nodes:
   family: "Vyber počet oblouků, při kterém čekáš klidnou stužku. Pozoruj ji při třech tempech. Při kterém se hýbe nejmíň?"
   discovery: "Při stejném postoji a stejném pohybu ruky zkus dvě blízká tempa. Spočítej oblouky a porovnej pohyb stužky."
 forest-sounds:
-  family: "Vyber značku pro známý zvuk. Zakresli ji na mapu tam, odkud ho slyšíš. Kolik značek máš po poslechu nejblíž středu?"
+  family: "Vyber značku pro známý zvuk. Zakresli ji na mapu tam, odkud ho slyšíš. Kolik značek máš po poslechu v malém kruhu?"
   discovery: "Vyber zvuk, který se ozývá pořád z téhož místa. Na stejné cestě se s dospělým otoč na druhou stranu. Porovnej, kam ho dvakrát zakreslíš."
 straw-flute:
   family: "Vyber brčko pro nejnižší tón pozdravu. Jemně foukni přes okraj každého brčka. Zapiš, který tón je nejníž."
@@ -62,17 +62,26 @@ corner-whisper:
   family: "Vymysli dvě tajná slova pro výpravu. Když jsi bez posluchače, ulož je na příště a tipni si, kdy je uslyší."
   discovery: "S dospělým zkus dvě míry ohnutí bez zmáčknutí hadice. Nech oba stejně daleko od otvorů. Sečti správné odpovědi při stejném šepotu."
 coat-hanger-bells:
-  family: "Tipni, při kterém ťuknutí uslyšíš jasnější zvonění. Dospělý dvakrát lehce ťukne. Uši nech volné. Porovnej zvuky."
-  discovery: "Dospělý ťuká stejně. S prsty vedle uší porovnej dotyk kůže na jedné a na obou stranách. Ve kterém uchu vnímáš výraznější změnu?"
+  family: "Vymysli, co tvoje zvony ohlašují. Půjč je někomu z rodiny. Ať si zavře uši podle návodu a popíše, co slyší. Shodnete se?"
+  discovery: "Zavři nejdřív jen jedno ucho a pak obě. Ťukej stejně lehce. Do kolika napočítáš pokaždé?"
 singing-string:
   family: "Vyber tón, po kterém podle tebe odpoví volná struna. Po zpěvu ztichni a poslouchej. Zazněla po obou tónech stejně?"
   discovery: "U stejného tónu zkus dva krátké časy zpěvu. Zachovej místo i sílu hlasu. Ve třech dvojicích zaznamenej, kdy se struna ozve."
 bottle-whistle:
-  family: "Vyber polohu kartičky pro čistý lodní signál. Foukej jemně podle návodu a porovnej oba tóny. Kdy tón nezazní?"
-  discovery: "Přisuň kartičku jen do poloviny běžné polohy. Foukej stejně jemně. Zařaď tón mezi otevřené a zakryté hrdlo, nebo zapiš pomlčku."
+  family: "Vyberte si každý vlastní lahev. Houkněte bez kartičky a hned s ní. Čí lahev změní tón nejvíc?"
+  discovery: "Zavěs stejnou kartičku na větší nebo menší lahev. Změní se tón stejným směrem? Když lahev jen syčí, zapiš pomlčku."
 pulsing-voices:
-  family: "Vyber zkoušku, ve které čekáš slyšitelné zášlehy motoru. Při poslechu spočítej zesílení podle návodu. Která zkouška měla nejvíc?"
+  family: "Vyber řádek tabulky, ve kterém čekáš nejvíc zesílení. Poslouchej 5 s a za každé udělej čárku. Který řádek měl nejvíc?"
   discovery: "Počítej 5 s ze stejné židle. Při stejném tónu A zkus dva blízké tóny B. Který dá víc zesílení, když oba tóny vydrží stálé?"
 nut-in-balloon:
-  family: "Tipni rytmus pro pomalou a rychlou jízdu kartonové matice. Při každém novém dotyku rohu tiše klepni. Porovnej časy."
-  discovery: "Zopakuj dvě různá tempa ze stejné startovní hrany. Změř časy po třetím i šestém klepnutí. Kde se jízdy začnou lišit?"
+  family: "Jeden překlápí kartonovou matici, druhý se dívá jinam a počítá klepnutí. Pozná, kdy matice jela rychle? Pak si role vyměňte."
+  discovery: "Nakresli cíl do poloviny dráhy a tipni počet klepnutí. Jeď pomalu a pak rychle. Co se změnilo a co zůstalo stejné?"
+clucking-cup:
+  family: "Jeden se otočí zády a druhý kelímkem zahraje zvíře. Kdo ho pozná jen podle sluchu? Pak si vyměňte role."
+  discovery: "Střídej krátké škubání a dlouhé tahy. Jakou zvířecí písničku z nich složíš?"
+humming-throat:
+  family: "Hrajte na hádanku. Jeden si tajně vybere zvíře, položí si prsty na svůj krk a udělá jeho zvuk. Ostatní hádají zvíře i to, jestli se krk chvěje."
+  discovery: "Zpívej jeden dlouhý tón. Druhou rukou se zlehka dotkni rtů, nosu a hrudníku. Kde všude chvění najdeš?"
+table-listening:
+  family: "Nikdo neklepe, jeden má ucho na stole a zavřené oči, druhý potichu škrábe nehtem jako zvíře, které si vybere. Uhodneš, které zvíře to je?"
+  discovery: "Polož ucho na polštář a zaškrábej na něj nehtem, pak to stejně potichu zkus na dřevěné podlaze. Kde slyšíš myšku líp?"

@@ -4,7 +4,7 @@
 
 - principle: A longer lever arm gives a larger turning effect, so a block far from the pivot turns the seesaw harder than the same block near it.[^2] The seesaw balances when both sides give an equal turning effect, so the lighter rider sits farther out.[^3] The "one block balances two at twice the distance" rule is the ideal case: a light, even ruler with the pivot at its centre. The sources state the qualitative rule, and the 2:1 ratio follows from turning effect = force × distance.
 - case door: Pushing far from the hinges opens a door more easily than pushing close to them.[^1]
-- case hanger-balance: Two equal distances from the hook make the heavier cup give the larger turning effect, so the hanger dips on that side.[^2] Simplified: a real hanger also has its own weight and an uneven centre.
+- case dough-worm-press: The turning effect of a push grows with its distance from the hinge.[^2] The question about the dough belongs to the lab.
 - case ruler-seesaw: Equal turning effect on both sides decides where the single block sits.[^3] Simplified: the ruler is treated as weightless and evenly balanced.
 
 ## 🔬 wheel-axle
@@ -19,7 +19,7 @@
 - principle: A ramp reduces the force by increasing the distance over which the force acts, so a longer path to the same height needs less force.[^7][^8]
 - case loading-ramp: A longer ramp to the same height needs a smaller pull and a longer path.[^7][^8]
 - case path: Switchbacks can keep a trail at a gentle grade as it winds across a hillside.[^9]
-- case cardboard-wedge: A wedge is two inclined planes back to back.[^10] Friction grows with the force pressing surfaces together, which is why a pressed wedge grips.[^11] Simplified: the "pressing" part is the general friction rule. No source describes a door wedge specifically.
+- case cardboard-wedge: A wedge is two inclined planes back to back.[^10] The question about the height belongs to the lab.
 
 ## 🔬 screw
 
@@ -37,10 +37,10 @@
 
 ## 🔬 friction
 
-- principle: Friction opposes relative motion between surfaces in contact[^19] and grows with the force pressing them together.[^11] Rolling friction is typically much less than kinetic (sliding) friction.[^20]
+- principle: Friction opposes relative motion between surfaces in contact.[^19] It arises in part because the surfaces are rough[^34] and grows with the force pressing them together.[^11] Rolling friction is typically much less than kinetic (sliding) friction.[^20] Simplified: attraction between the molecules of the two surfaces also causes friction; the card names only the tiny bumps.
 - case turning-tray: Marbles under the tray replace sliding with rolling, which gives much less friction.[^20]
 - case spoon-friction: More wraps of a rope or string around a rod raise the friction force greatly.[^21] Simplified: the source is a rope-rescue conference paper, and the effect is exponential in the wrap angle, not a fixed gain per wrap.
-- case climbing-figure: unable to verify the specific grip of a tight cord on a slanted straw. The general rule that friction grows with the pressing force is sourced in the principle.
+- case ice: Friction between the ground and the feet lets people walk, and ice is slippery.[^35]
 
 ## 🔬 crank
 
@@ -90,8 +90,6 @@
 
 [^10]: Physics, §9.3 Simple Machines, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "A wedge is simply two inclined planes back to back." Fetched 2026-12-15.
 
-[^11]: College Physics 2e, §5.1 Friction, OpenStax. <https://openstax.org/books/college-physics-2e/pages/5-1-friction>. "friction is proportional to the normal force" Fetched 2026-12-15.
-
 [^12]: 25.5 Wedge and Screws, General Physics I, Prince George's Community College via Physics LibreTexts. <https://phys.libretexts.org/Courses/Prince_Georges_Community_College/General_Physics_I:_Classical_Mechanics/25:_Simple_Machines/25.05:_Wedge_and_Screws>. "The screw is essentially an inclined plane wound around cylinder." Fetched 2026-12-15.
 
 [^13]: Physics, §9.3 Simple Machines, OpenStax. <https://openstax.org/books/physics/pages/9-3-simple-machines>. "For a screw, the input distance is the circumference of the circle over which the force is applied" Fetched 2026-12-15.
@@ -108,9 +106,15 @@
 
 [^19]: College Physics 2e, §5.1 Friction, OpenStax. <https://openstax.org/books/college-physics-2e/pages/5-1-friction>. "Friction is a force that opposes relative motion between surfaces in contact." Fetched 2026-12-15.
 
+[^34]: College Physics 2e, §5.1 Friction, OpenStax. <https://openstax.org/books/college-physics-2e/pages/5-1-friction>. "Friction arises in part because of the roughness of the surfaces in contact" Fetched 2026-12-24.
+
+[^11]: College Physics 2e, §5.1 Friction, OpenStax. <https://openstax.org/books/college-physics-2e/pages/5-1-friction>. "friction is proportional to the normal force" Fetched 2026-12-15.
+
 [^20]: 20.5 The Coefficient of Friction, General Physics I, Prince George's Community College via Physics LibreTexts. <https://phys.libretexts.org/Courses/Prince_Georges_Community_College/General_Physics_I:_Classical_Mechanics/20:__Friction/20.05:_The_Coefficient_of_Friction>. "The coefficient of rolling friction is typically much less than the coefficient of kinetic friction" Fetched 2026-12-15.
 
 [^21]: The Mechanics of Friction in Rope Rescue, S. W. Attaway, International Technical Rescue Symposium paper hosted by MIT. <https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf>. "the number of wraps will dramatically increase the frictional force" Fetched 2026-12-15.
+
+[^35]: College Physics 2e, §5.1 Friction, OpenStax. <https://openstax.org/books/college-physics-2e/pages/5-1-friction>. "allows us to move (which you have discovered if you have ever tried to walk on ice)." Fetched 2026-12-24.
 
 [^22]: Design and Analysis of an Oscillating Mechanism for Applications in a Bone Saw, Sara DeVore, Tufts University, p. 12 and Fig. 11. <https://dl.tufts.edu/concern/pdfs/w9505b77k>. "converts rotary motion to linear oscillating motion" Fetched 2026-12-20.
 

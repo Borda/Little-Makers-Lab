@@ -16,15 +16,19 @@
   <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
   <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <circle cx="885" cy="75" r="44" stroke="none" fill="#FFD167"/>
-    <path d="M42 102Q44 77 78 79C81 32 148 25 158 76Q199 69 208 102ZM386 81Q386 61 410 62C416 22 482 22 486 62Q518 60 523 81Z" stroke="none" fill="#FFFFFF"/>
-    <path d="M0 218H1000V332Q1000 360 972 360H28Q0 360 0 332Z" fill="#B2E6FA" stroke="none"/>
+    <g transform="translate(0 -40)">
+    <path transform="translate(0 14)" d="M42 102Q44 77 78 79C81 32 148 25 158 76Q199 69 208 102ZM386 81Q386 61 410 62C416 22 482 22 486 62Q518 60 523 81Z" stroke="none" fill="#FFFFFF"/>
+    <path d="M0 218H1000V372Q1000 400 972 400H28Q0 400 0 372Z" fill="#B2E6FA" stroke="none"/>
     <use xlink:href="#boat" x="48" y="125"/>
     <use xlink:href="#crate" x="587" y="85"/>
     <use xlink:href="#crate" x="678" y="85"/>
     <use xlink:href="#crate" x="769" y="85"/>
     <use xlink:href="#boat" x="528" y="175"/>
-    <path d="M0 218H1000V332Q1000 360 972 360H28Q0 360 0 332Z" fill="#4BADD8" fill-opacity=".51" stroke="none"/>
+    <path d="M0 218H1000V372Q1000 400 972 400H28Q0 400 0 372Z" fill="#4BADD8" fill-opacity=".51" stroke="none"/>
+    <path d="M255 296L255 253M239.5 271.4L255 253L270.5 271.4" fill="none" stroke="#066E69" stroke-width="12"/>
+    <path d="M735 386L735 303M719.5 321.4L735 303L750.5 321.4" fill="none" stroke="#066E69" stroke-width="12"/>
     <path d="M0 218H1000" stroke="#155B85" stroke-width="6"/>
-    <path d="M31 266h100m30 30h77m41 -25h30m54 45h147m-82 -64h88m195 74h71m118 -69h55m-85 45h58" stroke="#E4FAFF" stroke-width="8"/>
+    <path d="M31 286h100m-60 60h77m230 -76h60m40 60h66m370 20h58m-64 -70h45" stroke="#E4FAFF" stroke-width="8"/>
+    </g>
   </g>
 </svg>

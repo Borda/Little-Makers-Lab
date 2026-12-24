@@ -23,8 +23,8 @@ block-arch:
   family: "Choose the wedge you think will move first. Slide out the support and watch the whole arch. Was your guess right?"
   discovery: "Guess whether the speed of pulling matters. Compare two slow speeds with the same arch and watch for the first movement."
 staggered-wall:
-  family: "Choose a wall for your houses. Push the bottom block only as far as the mark. How many houses fall from the top row?"
-  discovery: "Rebuild the wall each time. Push the bottom right block instead of the left one by the same amount. Where does movement start at the top?"
+  family: "Choose a wall and point to the blocks you think will move. Push the dot only as far as the back line. How many blocks moved?"
+  discovery: "Line the wall up each time. Push the bottom right block instead of the left one by the same amount. Which blocks move now?"
 sand-foundation:
   family: "Choose a base for your tower. Draw the print you expect. Set the base down as shown in the guide and compare the print with your drawing."
   discovery: "Place the same foundation down for 5 and then 10 seconds. Level the sand the same way before each trial. How many millimetres apart are the depths?"
@@ -32,38 +32,38 @@ uneven-stool:
   family: "Choose a dot on the seat. Press it gently, first without the bump and then with it. When does the seat rock?"
   discovery: "With four legs, move the same bump under the other back leg. Press the same dots in the same way. Watch which leg lifts."
 guyed-mast:
-  family: "Choose an anchor and draw an arrow for the way you think the mast will lean. Release the elastic band with an adult. Which way did it lean?"
+  family: "Choose an anchor and draw an arrow for the way you think the mast will lean. Loosen the hair tie with an adult. Which way did it lean?"
   discovery: "With an adult, release and reattach the same anchor three times. Start with the mast upright and compare the directions you draw."
 cantilever-balcony:
   family: "Choose the longest balcony you think can hold the figure and drop by no more than 1 cm. Test it as shown in the guide."
   discovery: "Keep the same overhang. Try the same figure at the edge and closer to the books. After 3 seconds, compare how far the end of the card drops."
 suspension-bridge:
-  family: "Choose one of the cord settings in the guide. Guess how far the footbridge will dip. Measure it with an adult after placing the block."
-  discovery: "Measure the drop with and without the block at the same rope tension. At another tension, find how much those two drops differ."
+  family: "Choose a pair of dots on the strings. Everyone guesses how high above the table the deck will hang with the block. Then measure it."
+  discovery: "Measure the deck height with and without the block at the same dots. At the next dots, find out whether the block makes the same difference."
 tent-roof:
   family: "Pick a corner as the ball’s target. Set the ball in the middle without a push. Where does it get to in 5 s?"
   discovery: "Lower the same corner by two different amounts. Compare where the same ball reaches after 5 seconds from the same centre point."
 retaining-wall:
-  family: "Choose a footing for your wall. Pour equal scoops as in the guide. How many can the wall hold before it moves or you reach 12?"
-  discovery: "Keep the same foot and start with an empty bowl. Pour at the centre in one trial and beside it in the other. Compare the number of measures at the first movement, up to 12."
+  family: "Choose a foot for your wall. Pour equal scoops as in the guide. How many can the wall hold before it moves or you reach 12?"
+  discovery: "Keep the same foot and start with an empty tray. Pour at the middle in one trial and beside it in the other. Compare the number of scoops at the first movement, up to 12."
 expansion-joint:
   family: "Choose a gap you think will keep the road flat. Move the book as shown in the guide. Does a hump appear?"
   discovery: "Try two slow speeds with the same gap. Use unbent strips and compare how far the book moves before the first bulge."
 door-stop:
-  family: "Choose a mark for the doorstop. Open the door until it touches the stop. Can the figure fit through the gap?"
-  discovery: "Find two nearby positions of the stop where the same figure gets through once and gets stuck once. Measure both openings."
+  family: "Choose a dot for the doorstop. Open the door until it touches the stop. Can the robot fit between the door and the post?"
+  discovery: "Find two nearby positions of the stop where the same robot gets through once and gets stuck once. Measure both openings."
 lift-bridge:
   family: "Choose the bridge without a ball or with one as in the guide. Guess the number of clips. How many let the boat pass?"
-  discovery: "Move the same ball a little closer to the axle. With the same boat and starting with the bridge down, compare the number of paper clips you need."
+  discovery: "Move the same ball a little closer to the skewer. With the same boat and starting with the bridge down, compare the number of paper clips you need."
 cardboard-dome:
-  family: "Choose the edge you think will move. Set a block in the middle as shown in the guide. What does the edge do?"
-  discovery: "Measure the top before loading it. Then measure with the same block in each of the three trials. Does it return to the same height every time you lift the block off?"
+  family: "Choose the corner at the table you think will open first. Add blocks as shown in the guide. Which corner was it?"
+  discovery: "Measure the height of the empty top. Then measure it under two blocks with 0, 2 and 4 taped corners. When does the top sink least?"
 earthquake-table:
-  family: "Guess which tower will sway more. Slide the board with an adult as shown in the guide. Watch both tops against their bases."
-  discovery: "With an adult, change only the pace of the five 4 cm movements. Watch the same tower against its foot. When does its top swing more?"
+  family: "Each choose one tower and guess which will sway more. One of you slides the board from mark to mark, the other watches the tips. Then swap."
+  discovery: "Tape a coin to the tip of the taller tower. Slide the board just as far and at the same pace as before. How does the sway change?"
 truss-tower:
-  family: "Guess which paper clip will move farther. Stretch the elastic band with an adult as shown in the guide. Measure how far the clips moved."
-  discovery: "With an adult, pull as far as the guide shows in the opposite direction. Measure the movements for A and B. Are they still in the same order?"
+  family: "Guess where the paper clip will go. An adult holds the band above the cross. Dot the start and the finish and measure how far apart they are."
+  discovery: "Leave only one string in the tower. On which wall does it hold the roof best? Guess and test it with the same pull to the cross."
 tied-arch-bridge:
   family: "Choose the bridge with or without string. Put the block in the middle. Measure how much the gap between the feet changes."
   discovery: "With the tie in place, compare the block in the middle and a little to one side. If you reset the feet to their marks, does the gap change?"
@@ -71,11 +71,20 @@ teddys-chair:
   family: "Choose a seat with or without the grid for your soft toy. Sit it on the outline. How far does the seat drop?"
   discovery: "Move the same soft toy from the outline towards the backrest. Keep the same grid in place and measure how far the seat drops in each position."
 folded-plate-roof:
-  family: "Choose the roof with or without end panels. Place the little box as shown in the guide. How far does the mark drop?"
-  discovery: "Compare the roof with just the left end panel and just the right one. Place the same box in the same spot and measure the drop of the same mark."
+  family: "Choose the roof with or without end panels. Put the box on and add coins as shown in the guide. How many mm does it sink?"
+  discovery: "Leave just one end panel taped on. Put the box with the coins near it first and then near the open end. Where does it sink more?"
 box-section-jib:
-  family: "Choose the glued or open jib. Guess which end of the straw will drop. Attach the peg with an adult and check the straw."
-  discovery: "With the jib taped shut, attach the same peg as far from the centre on the other side. With an adult, compare the direction and amount of twist."
+  family: "Choose the arm with free edges or with taped edges. Guess which end of the straw will drop. Clip the peg on the mark and measure the height of that end."
+  discovery: "With the edges taped, clip the same peg 9 cm from the middle on the other side. Which end drops now, and by how many millimetres?"
 table-on-strings:
   family: "Guess which setting lets the right edge rise higher. Lift it only until the right-hand string is taut. When is it higher?"
   discovery: "Keep the same set-up. Gently lift the left edge instead of the right until the string tightens. How much does its height differ from the right edge?"
+folded-paper-wall:
+  family: "Everyone bends one card their own way and stands it up as a wall. Take turns blowing from the same spot. Whose wall stays standing longest?"
+  discovery: "Turn the half-open wall so that the fold points away from you and blow again. Does it behave the same way?"
+paper-cup-stage:
+  family: "Hold a concert for soft toys. One person builds a stage of undamaged cups under the board, another seats the band on it and everyone sings."
+  discovery: "Find three things at home that stand on several legs. Which has the most, and what heavy thing does it carry?"
+buried-post:
+  family: "Play castle guards. Everyone pushes in a tube as deep as they like. Whose guard is still standing after three rolls?"
+  discovery: "Push a tube into dry sand, then just as deep into damp sand. Where does it lean more after a hit?"

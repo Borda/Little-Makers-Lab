@@ -1,41 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
-  <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
-  <g stroke="#153449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="245" cy="180" r="104" fill="#FFD16C"/>
-    <circle cx="245" cy="180" r="91" fill="#FFEAB3"/>
-    <circle cx="310" cy="207" r="11" fill="#F27C56"/>
-    <path d="M245 180l104 0" fill="none" stroke="#153449"/>
-    <circle cx="272" cy="245" r="11" fill="#F27C56"/>
-    <path d="M245 180l74 74" fill="none" stroke="#153449"/>
-    <circle cx="218" cy="245" r="11" fill="#F27C56"/>
-    <path d="M245 180l0 104" fill="none" stroke="#153449"/>
-    <circle cx="180" cy="207" r="11" fill="#F27C56"/>
-    <path d="M245 180l-74 74" fill="none" stroke="#153449"/>
-    <circle cx="180" cy="153" r="11" fill="#F27C56"/>
-    <path d="M245 180l-104 0" fill="none" stroke="#153449"/>
-    <circle cx="218" cy="115" r="11" fill="#F27C56"/>
-    <path d="M245 180l-74 -74" fill="none" stroke="#153449"/>
-    <circle cx="272" cy="115" r="11" fill="#F27C56"/>
-    <path d="M245 180l0 -104" fill="none" stroke="#153449"/>
-    <circle cx="310" cy="153" r="11" fill="#F27C56"/>
-    <path d="M245 180l74 -74" fill="none" stroke="#153449"/>
-    <circle cx="702" cy="180" r="149" fill="#FFD16C"/>
-    <circle cx="702" cy="180" r="136" fill="#FFEAB3"/>
-    <circle cx="796" cy="219" r="16" fill="#F27C56"/>
-    <path d="M702 180l149 0" fill="none" stroke="#153449"/>
-    <circle cx="741" cy="274" r="16" fill="#F27C56"/>
-    <path d="M702 180l105 105" fill="none" stroke="#153449"/>
-    <circle cx="663" cy="274" r="16" fill="#F27C56"/>
-    <path d="M702 180l0 149" fill="none" stroke="#153449"/>
-    <circle cx="608" cy="219" r="16" fill="#F27C56"/>
-    <path d="M702 180l-105 105" fill="none" stroke="#153449"/>
-    <circle cx="608" cy="141" r="16" fill="#F27C56"/>
-    <path d="M702 180l-149 0" fill="none" stroke="#153449"/>
-    <circle cx="663" cy="86" r="16" fill="#F27C56"/>
-    <path d="M702 180l-105 -105" fill="none" stroke="#153449"/>
-    <circle cx="741" cy="86" r="16" fill="#F27C56"/>
-    <path d="M702 180l0 -149" fill="none" stroke="#153449"/>
-    <circle cx="796" cy="141" r="16" fill="#F27C56"/>
-    <path d="M702 180l105 -105" fill="none" stroke="#153449"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="0" y="0" width="1000" height="360" rx="28" fill="#E3F0FF"/>
+  <g transform="translate(255 204)">
+    <g transform="translate(-16 0)">
+      <path d="M0 -100A100 100 0 0 0 0 100Z" fill="#E9A94B" stroke="#153449" stroke-width="5"/>
+      <path d="M0 -87.0A87.0 87.0 0 0 0 0 87.0Z" fill="#FFEAB3" stroke="#153449" stroke-width="3"/>
+      <circle cx="-30" cy="-66" r="8.5" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="-64" cy="-34" r="8.5" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="-64" cy="34" r="8.5" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="-30" cy="66" r="8.5" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <text data-role="part" x="-34" y="15" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="50">½</text>
+    </g>
+    <g transform="translate(16 0)">
+      <path d="M0 -100A100 100 0 0 1 0 100Z" fill="#E9A94B" stroke="#153449" stroke-width="5"/>
+      <path d="M0 -87.0A87.0 87.0 0 0 1 0 87.0Z" fill="#FFEAB3" stroke="#153449" stroke-width="3"/>
+      <circle cx="30" cy="-66" r="8.5" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="64" cy="-34" r="8.5" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="64" cy="34" r="8.5" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="30" cy="66" r="8.5" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <text data-role="part" x="34" y="15" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="50">½</text>
+    </g>
+  </g>
+  <g transform="translate(690 180)">
+    <g transform="translate(-16 0)">
+      <path d="M0 -156A156 156 0 0 0 0 156Z" fill="#E9A94B" stroke="#153449" stroke-width="5"/>
+      <path d="M0 -135.72A135.72 135.72 0 0 0 0 135.72Z" fill="#FFEAB3" stroke="#153449" stroke-width="3"/>
+      <circle cx="-46.8" cy="-102.96" r="13.26" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="-99.84" cy="-53.04" r="13.26" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="-99.84" cy="53.04" r="13.26" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="-46.8" cy="102.96" r="13.26" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <text data-role="part" x="-53.04" y="23.4" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="78">½</text>
+    </g>
+    <g transform="translate(16 0)">
+      <path d="M0 -156A156 156 0 0 1 0 156Z" fill="#E9A94B" stroke="#153449" stroke-width="5"/>
+      <path d="M0 -135.72A135.72 135.72 0 0 1 0 135.72Z" fill="#FFEAB3" stroke="#153449" stroke-width="3"/>
+      <circle cx="46.8" cy="-102.96" r="13.26" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="99.84" cy="-53.04" r="13.26" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="99.84" cy="53.04" r="13.26" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <circle cx="46.8" cy="102.96" r="13.26" fill="#F27C56" stroke="#153449" stroke-width="3"/>
+      <text data-role="part" x="53.04" y="23.4" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="78">½</text>
+    </g>
   </g>
 </svg>

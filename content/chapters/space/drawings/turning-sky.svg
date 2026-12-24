@@ -1,43 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
-  <defs>
-    <path id="head" d="M0 0L-18 -10L-18 10Z" fill="#A7CEE6"/>
-    <path id="star" d="M0 -14Q2 -2 14 0Q2 2 0 14Q-2 2 -14 0Q-2 -2 0 -14Z" fill="#FFF0A3"/>
-    <g id="dot">
-      <circle r="8" fill="#FFE48B"/>
-      <circle r="3" fill="#FFF8D6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" stroke-linecap="round" stroke-linejoin="round">
+  <title>Earth turns, so the stars seem to circle the pole star</title>
+  <rect x="4" y="4" width="626" height="352" rx="29" fill="#173653"/>
+  <rect x="666" y="4" width="330" height="352" rx="29" fill="#173653"/>
+  <circle cx="50" cy="60" r="4" fill="#9EC6EA"/>
+  <circle cx="70" cy="210" r="3" fill="#9EC6EA"/>
+  <circle cx="590" cy="50" r="4" fill="#9EC6EA"/>
+  <circle cx="585" cy="230" r="3" fill="#9EC6EA"/>
+  <circle cx="40" cy="130" r="3" fill="#9EC6EA"/>
+  <circle cx="560" cy="130" r="3" fill="#9EC6EA"/>
+  <circle cx="700" cy="60" r="3" fill="#9EC6EA"/>
+  <circle cx="965" cy="70" r="4" fill="#9EC6EA"/>
+  <circle cx="960" cy="320" r="3" fill="#9EC6EA"/>
+  <circle cx="700" cy="320" r="4" fill="#9EC6EA"/>
+  <circle cx="310" cy="140" r="60" fill="none" stroke="#A7CEE6" stroke-width="3"/>
+  <circle cx="310" cy="140" r="110" fill="none" stroke="#A7CEE6" stroke-width="3"/>
+  <path d="M205.9 12A165 165 0 1 0 414.1 12" fill="none" stroke="#A7CEE6" stroke-width="3"/>
+  <path d="M143.5 12A210 210 0 1 0 476.5 12" fill="none" stroke="#A7CEE6" stroke-width="3"/>
+  <g transform="translate(370 130) rotate(-90)">
+    <path d="M0 0L-18 -10L-18 10Z" fill="#A7CEE6"/>
+  </g>
+  <g transform="translate(420 130) rotate(-90)">
+    <path d="M0 0L-18 -10L-18 10Z" fill="#A7CEE6"/>
+  </g>
+  <g transform="translate(475 130) rotate(-90)">
+    <path d="M0 0L-18 -10L-18 10Z" fill="#A7CEE6"/>
+  </g>
+  <g transform="translate(520 130) rotate(-90)">
+    <path d="M0 0L-18 -10L-18 10Z" fill="#A7CEE6"/>
+  </g>
+  <g transform="translate(310 140)">
+    <path d="M0 -21Q3 -3 21 0Q3 3 0 21Q-3 3 -21 0Q-3 -3 0 -21Z" fill="#FFF0A3"/>
+  </g>
+  <path d="M182 186L202 202L224 186L204 168Z" fill="none" stroke="#FFE48B" stroke-width="3"/>
+  <path d="M204 168L220 140L230 112L238 84" fill="none" stroke="#FFE48B" stroke-width="3"/>
+  <circle cx="182" cy="186" r="8" fill="#FFE48B"/>
+  <circle cx="202" cy="202" r="8" fill="#FFE48B"/>
+  <circle cx="224" cy="186" r="8" fill="#FFE48B"/>
+  <circle cx="204" cy="168" r="8" fill="#FFE48B"/>
+  <circle cx="220" cy="140" r="8" fill="#FFE48B"/>
+  <circle cx="230" cy="112" r="8" fill="#FFE48B"/>
+  <circle cx="238" cy="84" r="8" fill="#FFE48B"/>
+  <circle cx="113" cy="68" r="8" fill="#FFE48B"/>
+  <circle cx="145" cy="140" r="8" fill="#FFE48B"/>
+  <path d="M4 300H630V327Q630 356 601 356H33Q4 356 4 327Z" fill="#1F4A3A"/>
+  <path d="M4 300H630" fill="none" stroke="#5DBB7A" stroke-width="4"/>
+  <g transform="translate(310 300)">
+    <circle cx="0" cy="-38" r="12" fill="#EAF7FF"/>
+    <path d="M-16 0V-12Q-16 -24 0 -24Q16 -24 16 -12V0Z" fill="#EAF7FF"/>
+  </g>
+  <g transform="translate(815 232) rotate(18.7)">
+    <path d="M0.0 -112.0L0.0 -120.0M0.0 -128.0L0.0 -136.0M0.0 -144.0L0.0 -152.0M0.0 -160.0L0.0 -168.0" fill="none" stroke="#98F1E5" stroke-width="4" stroke-linecap="butt"/>
+    <path d="M0 -104V100" fill="none" stroke="#98F1E5" stroke-width="6"/>
+    <path d="M-98 -14A100 30 0 0 1 -72 -22M72 -22A100 30 0 0 1 98 -14" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  </g>
+  <g transform="translate(815 232) scale(1.34483)">
+    <circle cx="0" cy="0" r="58" fill="#3E8ED0" stroke="#8BC4EA" stroke-width="4"/>
+    <path d="M-36 -30Q-14 -44 6 -28Q-4 -6 -28 -4Q-44 -14 -36 -30Z" fill="#5DBB7A"/>
+    <path d="M12 10Q40 4 46 24Q32 46 12 40Q2 24 12 10Z" fill="#5DBB7A"/>
+  </g>
+  <g transform="translate(815 232) rotate(18.7)">
+    <path d="M-98 -14A100 30 0 0 0 94 8" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+    <path d="M88 12L99 -2M76.11 5.203L99 -2L97.42 21.95" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+    <g transform="translate(0 0) rotate(-48)">
+      <g transform="translate(0 -78) scale(0.9)">
+        <circle cx="0" cy="-38" r="12" fill="#EAF7FF"/>
+        <path d="M-16 0V-12Q-16 -24 0 -24Q16 -24 16 -12V0Z" fill="#EAF7FF"/>
+      </g>
     </g>
-  </defs>
-  <rect x="4" y="4" width="992" height="352" rx="29" fill="#173653"/>
-  <g fill="#9EC6EA">
-    <circle cx="70" cy="60" r="4"/><circle cx="160" cy="210" r="3"/><circle cx="230" cy="40" r="3"/>
-    <circle cx="790" cy="50" r="4"/><circle cx="880" cy="190" r="3"/><circle cx="940" cy="80" r="3"/>
-    <circle cx="110" cy="130" r="3"/><circle cx="850" cy="260" r="4"/>
   </g>
-  <!-- Every star circles the pole star. The outer circles stop at the panel top and dip below the horizon. -->
-  <g fill="none" stroke="#A7CEE6" stroke-width="3" stroke-dasharray="8 8">
-    <circle cx="500" cy="140" r="60"/>
-    <circle cx="500" cy="140" r="110"/>
-    <path d="M395.9 12A165 165 0 1 0 604.1 12"/>
-    <path d="M333.5 12A210 210 0 1 0 666.5 12"/>
+  <g transform="translate(878 46)">
+    <path d="M0 -21Q3 -3 21 0Q3 3 0 21Q-3 3 -21 0Q-3 -3 0 -21Z" fill="#FFF0A3"/>
   </g>
-  <use xlink:href="#head" transform="translate(560 130) rotate(-90)"/>
-  <use xlink:href="#head" transform="translate(610 130) rotate(-90)"/>
-  <use xlink:href="#head" transform="translate(665 130) rotate(-90)"/>
-  <use xlink:href="#head" transform="translate(710 130) rotate(-90)"/>
-  <use xlink:href="#star" transform="translate(500 140) scale(1.5)"/>
-  <path d="M372 186L392 202L414 186L394 168Z" fill="none" stroke="#FFE48B" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M394 168L410 140L420 112L428 84" fill="none" stroke="#FFE48B" stroke-width="3" stroke-linejoin="round"/>
-  <use xlink:href="#dot" x="372" y="186"/>
-  <use xlink:href="#dot" x="392" y="202"/>
-  <use xlink:href="#dot" x="414" y="186"/>
-  <use xlink:href="#dot" x="394" y="168"/>
-  <use xlink:href="#dot" x="410" y="140"/>
-  <use xlink:href="#dot" x="420" y="112"/>
-  <use xlink:href="#dot" x="428" y="84"/>
-  <use xlink:href="#dot" x="303" y="68"/>
-  <use xlink:href="#dot" x="335" y="140"/>
-  <path d="M4 300H996V327Q996 356 967 356H33Q4 356 4 327Z" fill="#1F4A3A"/>
-  <path d="M4 300H996" fill="none" stroke="#5DBB7A" stroke-width="4"/>
-  <circle cx="500" cy="262" r="12" fill="#EAF7FF"/>
-  <path d="M484 300V288Q484 276 500 276Q516 276 516 288V300Z" fill="#EAF7FF"/>
 </svg>

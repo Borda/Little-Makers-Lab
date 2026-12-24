@@ -20,7 +20,7 @@
   <rect x="4" y="12" width="992" height="336" rx="35" fill="#e1f4ff"/>
   <path fill="#b4df9b" d="M4 227Q85 154 210 215T542 229T996 184V300H4Z"/>
   <path fill="#83a6b8" d="M4 265H996V313Q996 348 961 348H39Q4 348 4 313Z"/>
-  <path stroke="#fff" stroke-dasharray="54 38" stroke-width="8" d="M54 326H950"/>
+  <path d="M54.00 326.00L108.86 326.00M147.46 326.00L202.32 326.00M240.92 326.00L295.78 326.00M334.38 326.00L389.24 326.00M427.84 326.00L482.70 326.00M521.30 326.00L576.16 326.00M614.76 326.00L669.62 326.00M708.22 326.00L763.08 326.00M801.68 326.00L856.54 326.00M895.14 326.00L950.00 326.00" fill="none" stroke-linecap="butt" stroke="#fff" stroke-width="8"/>
   <g stroke="#153449" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
     <path d="M60 262V58H277V262M40 104H296L267 51H69Z" fill="#b1ddec"/>
     <path d="M40 104H296L267 51H69Z" fill="#12998c"/>
@@ -31,11 +31,15 @@
     <path d="M756 104Q771 104 782 128L808 184H756Z" fill="#96dbea"/>
     <use xlink:href="#row" x="397" y="136"/>
     <use xlink:href="#row" x="580" y="136"/>
+    <g transform="translate(774 146) scale(.68)">
+      <use xlink:href="#child" fill="#1F4E86"/>
+      <path d="M-20 3Q-17 -17 1 -16Q17 -15 19 2L24 6H-20Z" fill="#1F4E86"/>
+    </g>
     <path d="M427 100V194M488 100V194M549 100V194M610 100V194M671 100V194"/>
     <path stroke="#d85139" stroke-width="12" d="M351 217H809"/>
     <path d="M339 250H865V267H339Z" fill="#4d7083"/>
     <use xlink:href="#tyre" x="437" y="254"/>
     <use xlink:href="#tyre" x="755" y="254"/>
-    <path d="M864 131H919V106L974 153 919 201V176H864Z" fill="#2183c7"/>
+    <path d="M864 131H919V106L974 153 919 201V176H864Z" fill="#066E69"/>
   </g>
 </svg>

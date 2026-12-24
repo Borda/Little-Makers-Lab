@@ -11,17 +11,17 @@ sunlit-leaf-discs:
   family: Vyber čas pro tip. Uhádneš, ve které sklenici bude v tu chvíli plavat víc koleček? Porovnej počty z obou sklenic.
   discovery: Při stejné poloze lampy porovnej první a druhou čtvrthodinu. Kdy přibylo víc plovoucích koleček?
 twig-buds:
-  family: Vyber pupen, který vidíš ze země. Nakresli šipku tam, kde čekáš jizvu po listu. Při pozorování porovnej šipku s jizvou.
+  family: Každý si vyberte jeden pupen. Potají zapište, kolik teček čekáte v jizvě pod ním. Pak je spočítejte a porovnejte s tipy.
   discovery: Porovnej stejnou větévku ze dvou bezpečných míst na zemi. Které jizvy poznáš z obou míst?
 bird-beaks:
   family: Vyber kolíček nebo lžíci jako vítězný zobák. Po stejně dlouhém lovu spočítej červíky v misce. Porovnej úlovky.
   discovery: Rozlož ve druhém kole stejné červíky dál od sebe. Zachovej čas i ruku. Kterému zobáku se víc změní úlovek?
 leaf-prints:
-  family: Vyber otisk do výstavy. Zakryj popisek a vyzvi doma někoho, aby podle žilek poznal stranu listu.
+  family: Vyber otisk do výstavy. Zakryj slunce a měsíc a vyzvi doma někoho, aby podle žilek poznal stranu listu.
   discovery: Na stejné straně listu porovnej otisk s jednou a dvěma stejně tenkými vrstvami barvy. Který ukáže víc bočních žilek?
 flower-pollination:
   family: Vyber květ, kam podle tebe ještě doletí barva. Po cestě štětce spočítej žluté stopy. Je stopa i na tvém květu?
-  discovery: Zachovej velikost kapky i květů. Jednu trasu projdi obráceně od druhého konce. Najdeš poslední stopu stejně daleko od startu?
+  discovery: Nakresli na nový papír ještě jednu řadu stejných květů. Stejně velkou kapku dej na druhý konec a leť obráceně. Najdeš poslední stopu stejně daleko od startu?
 animal-camouflage:
   family: Vyber barvu, která podle tebe lépe splyne s listy. Zkontroluj v zápisu barvy prvních tří nalezených housenek.
   discovery: Dávej housenky jednou doprostřed listů a podruhé k okrajům. Ze stejného místa hledejte první tři. Jaké byly barvy?
@@ -30,13 +30,13 @@ leaf-key:
   discovery: Použij stejný klíč na velké a malé listy stejné známé bylinky. Který znak funguje u obou?
 floating-seeds:
   family: Vyber semena, která podle tebe zůstanou na hladině nejčastěji. Po pěti minutách v každé misce spočítej, kolik jich plave.
-  discovery: U stejné pětice porovnej počet na hladině hned po položení a po pěti minutách. Změnil se i u další pětice téhož druhu?
+  discovery: U stejné pětice porovnej počet na hladině hned po potopení a po pěti minutách. Změnil se i u další pětice téhož druhu?
 pea-pod:
   family: Tipni, kolik hrášků se veze v lusku. Po otevření je spočítej a najdi krátkou stopku, která jeden hrášek drží.
   discovery: Se stejnou lupou prohlédni stejné spoje shora a z boku. Z kterého směru jich rozlišíš víc?
 cabbage-veins:
   family: Vyber si větev na listu a nakresli, kam podle tebe modrá doputuje. Druhý den kresbu ukaž doma vedle listu.
-  discovery: Porovnej stejné místo na obou listech po hodině a po dni. Kdy podle kresby rozeznáš obarvený list poprvé?
+  discovery: Porovnej stejné místo na obou listech po hodině a po dni. Kdy poprvé rozeznáš obarvený list?
 food-web:
   family: Zahraj sově průvodce po síti. Vyber jí cestu od trávy a nech doma někoho ukázat jinou.
   discovery: Odeber nejdřív saranče a pak v novém kole myš. Vždy odeber i jejich spoje. Po kterém zásahu zbude víc cest od trávy k sově?
@@ -51,7 +51,7 @@ bird-nest:
   discovery: S dospělým nakloň stejné hnízdo nad tácem. Polož vajíčko jednou napříč a jednou podélně. Pozoruj, kdy se začne kutálet.
 insect-walk:
   family: Vyber trojici nohou, na kterých podle tebe brouk stojí rovně. Pusť ho na rovném stole a sleduj, jestli se nakloní.
-  discovery: Nech dole trojici B. Posuň jen jedno chodidlo dál od těla. Jak se změní naklonění brouka při puštění?
+  discovery: Nech dole tři oranžové nohy. Posuň jen jedno chodidlo dál od těla. Jak se změní naklonění brouka při puštění?
 web-threads:
   family: Vyber rameno a tipni, jestli na uzlu ucítíš jeho chvění. Lehce zatáhni a pusť. S parťákem můžeš číslo ramene hádat.
   discovery: Na stejném rameni srovnej lehký tah u uzlu a u okraje. Při kterém je chvění pod prstem zřetelnější?
@@ -73,3 +73,12 @@ animal-tracks:
 crawling-caterpillar:
   family: Vyber cíl pro hlavu housenky. Po třech krocích změř její posun od startu. Kam došla vůči cíli?
   discovery: Ze stejných značek porovnej vzdálenost po jednom a po třech krocích. Jsou tři kroky stejně dlouhé, když měříš každý zvlášť?
+fuzzy-sock-walk:
+  family: "Zatímco se ostatní nedívají, projdi s čistou ponožkou jednu ze dvou tráv. Stáhni ji za špičku na papír. Kdo podle ní uhodne, kudy vedla tvoje cesta?"
+  discovery: "Najdi lupou semínko, které drží na ponožce nejpevněji. Nakresli, čím se drží. Má háček, osten, nebo něco jiného?"
+scented-leaf-rub:
+  family: "Zavři oči. Kamarád ti přidrží u nosu nový, nebo promnutý lístek bazalky. Hádej, který to je, a pak si role vyměňte."
+  discovery: "Promni jeden lístek bazalky a nech ho ležet na stole. Přičichni k němu hned a potom znovu po večeři. Co se změnilo?"
+bark-rubbing:
+  family: "Zahrajte si na detektivy. Každý tajně otiskne jeden kmen a obrázky zamíchá. Kdo k nim najde správné stromy?"
+  discovery: "Otiskni jeden kmen z různých stran. Najdeš na něm místo, které má jiný kabát?"

@@ -1,9 +1,9 @@
 title: Voda a hydraulika
 question: Jak poznáš zvenku, kolik vody zbývá v sudu?
-invitation: Kapka putuje z mraku do řeky a pak do kohoutku. Co ji cestou může zvednout do kopce?
+invitation: Ve sklenici voda šplouchá, na šňůře visí v kapkách a z kohoutku teče i v patře. Co ji tam nahoru dostalo?
 lessons:
   pressure:
-    title: Proč jsou hladiny stejně vysoko?
+    title: Jak hadička ukáže, kolik vody je v sudu?
     principle: Do sudu nevidíš, ale dole je k němu připojená průhledná hadička. Vyšší sloupec vody tlačí dole víc, a tak voda teče do hadičky, dokud se hladiny nevyrovnají. Hladina v hadičce proto ukáže, kolik vody v sudu zbývá.
     cases:
       watering-can:
@@ -11,25 +11,23 @@ lessons:
         - V hubici stojí voda stejně vysoko jako v konvi. Při naklonění klesne konec hubice pod hladinu a voda vyteče.
       connected-vessels:
         - Dva sudy na zahradě
-        - Když jsou sudy dole spojené trubkou, stačí odebírat vodu z jednoho. Hladina klesá v obou.
+        - Sudy jsou dole spojené trubkou. Naber vodu jen z jednoho. Co udělá hladina v druhém?
       lock:
         - Plavební komora
         - Voda proudí do komory z vyššího úseku řeky. Když se hladiny vyrovnají, mohou se otevřít horní vrata.
-    sketch: Nakresli hladiny po zalití záhonu.
   buoyancy:
     title: Proč loď s nákladem klesne níž?
-    principle: Do člunu přibyl náklad. Člun se ponoří hlouběji a vytlačí víc vody. Voda ho pak nadnáší větší silou. Té říkáme vztlak.
+    principle: Do člunu přibyl náklad. Člun se ponoří hlouběji a odtlačí stranou víc vody. Voda ho pak zespodu tlačí nahoru silněji, a tak unese i náklad. Té síle říkáme vztlak.
     cases:
       foil-boat:
         - Lodička z alobalu
-        - Vysoké boky udrží vodu venku. Lodička tak může vytlačit hodně vody, i když je z tenké fólie.
-      overflow-cup:
+        - Vysoké boky udrží vodu venku. Lodička tak odtlačí hodně vody, i když je z tenké fólie. Kolik mincí uveze?
+      bottle-push-back:
+        - Láhev pod vodou
+        - Zatlač zavřenou prázdnou láhev pod hladinu. Odstrčí vodu a voda tlačí láhev zpátky nahoru. Co ucítí dlaně u malé a co u velké?
+      bath:
         - Hladina ve vaně
         - Vlezeš do vany a hladina stoupne. Tělo vytlačí vodu stranou a ta tě nadnáší, proto se ve vodě cítíš lehčí.
-      ice:
-        - Led v limonádě
-        - Kostka ledu je lehčí než stejný objem limonády. Stačí tedy, aby se ponořila jen část kostky.
-    sketch: Vyznač, kam sahá voda na prázdném člunu.
   sloshing:
     title: Proč voda šplouchne dopředu?
     principle: Neseš sklenici vody a najednou se zastavíš. Sklenice se zastaví s tebou, ale voda se ještě chvíli pohybuje dál. Tomu říkáme setrvačnost. U přední stěny se voda zvedne a pak se vlna vrátí.
@@ -39,63 +37,63 @@ lessons:
         - Když vykročíš, kbelík se dá do pohybu. Voda za ním zprvu zaostává a zvedne se vzadu.
       tank-baffle:
         - Cisterna s vodou
-        - Při brzdění část vody narazí na přepážku. K přední stěně se tak nahrne méně vody.
+        - Řidič zabrzdí, ale voda v nádrži se valí dál. Do cesty jí stojí přepážky. Jak dlouho by se houpala bez nich?
       juice:
         - Džus v autě
         - Auto zahne doleva. Džus v kelímku se ještě chvíli pohybuje rovně, takže se zvedne vpravo.
-    sketch: Nakresli hladinu v kbelíku při prvním kroku.
   adhesion:
-    title: Proč se voda drží na niti?
+    title: Proč kapka nespadne ze šňůry?
     principle: Po dešti visí pod šňůrou na prádlo kapky. Voda se přichytí ke šňůře a její částečky se drží i navzájem, a tak kapka nespadne. Ve vláknech papíru táhne přichycená voda další vodu úzkými mezerami i nahoru do kopce.
     cases:
       wet-string:
         - Voda na niti
         - Voda se drží niti i vody na ní, a tak sjede po šikmé niti. Kde se od nitě odtrhnou kapky?
-      water-climb:
+      sugar:
         - Kostka cukru v čaji
         - Ponoř roh kostky do čaje. Voda se drží zrnek a úzkými mezerami táhne čaj až nahoru.
       floating-clip:
         - Sponka na hladině
-        - Částečky vody se na hladině drží pohromadě jako tenká blána. Sponka položená naplocho ji jen prohne.
-    sketch: Nakresli, kudy asi poteče voda po odebrání nitě.
+        - Částečky vody se na hladině drží pohromadě jako tenká blána. Polož na ni sponku naplocho. Kde sponka skončí?
+    sketch: Nakresli, co se stane, když se dvě kapky na šňůře potkají.
   uphill:
     title: Jak se voda dostane do kopce?
-    principle: Řeka teče vždy z kopce, protože vodu táhne Země dolů. Vodu může něco vytáhnout, vytlačit nebo vynést nahoru. Táhnout ji umějí tenká vlákna a trubičky, ke kterým se přichytí, nebo voda, která jinde padá dolů. Vytlačit ji umí tlak, třeba píst stříkačky. Nést ji umí stroj, kterým točíš.
+    principle: Řeka teče z kopce, protože vodu táhne Země dolů. Nahoru ji musí něco vytáhnout, vytlačit nebo vynést. Papír ji vytáhne úzkými mezerami mezi vlákny. Píst stříkačky na vodu tlačí, a tak ji vytlačí hadičkou. Šroub ji nese v závitech, když jím točíš.
     cases:
       archimedes-screw:
         - Šnek v čistírně
-        - Šnek v čistírně je velký šroub. Voda v každém závitu steče do nejnižšího místa. Když se šnek točí, závity se posouvají nahoru a kapsy vody jedou s nimi.
-      siphon-flow:
-        - Splachovací záchod
-        - Voda stéká odpadní trubkou a rozjede sifon. Voda padá k výtoku a táhne za sebou další vodu z mísy, dokud se do trubky nedostane vzduch.
+        - Šnek je velký šroub. Voda v každém závitu steče do nejnižšího místa. Když se šnek točí, nese ji nahoru. Co udělá voda, když šnekem otočíš obráceně?
+      upstairs-tap:
+        - Kohoutek v patře
+        - Voda čeká v nádrži na kopci nad domy. Tlačí na vodu v trubkách, a tak ji vytlačí až ke kohoutku v patře.
       trees:
         - Voda ve stromu
         - Voda stoupá z kořenů tenkými trubičkami až do listů. Listy ji odpařují a táhnou tak za sebou další vodu.
+    sketch: Nakresli, jak dostaneš vodu z kbelíku na stůl.
   hydraulics:
-    title: Proč se píst pohne, když zmáčkneš ten druhý?
+    title: Proč jeden píst pohne druhým?
     principle: Zmáčkneš stříkačku plnou vody a na druhém konci hadičky vyjede píst. Vodu skoro nejde stlačit, a tak vytlačená voda musí jinam. Teče hadičkou a vysune druhý píst. Vzduch se stlačit dá. Bublina by se nejdřív zmáčkla, a proto se stříkačky plní bez bublin.
     cases:
       hydraulic-lift:
         - Zvedák v dílně
-        - Zvedák tlačí olej do válce. Olej se nestlačí, a tak píst zvedne auto.
-      hydraulic-hand:
+        - Zvedák tlačí olej do válce. Olej skoro nejde stlačit, a tak píst zvedne auto. Postav si vodní zvedák. O kolik mm zvedne 1 ml vody plošinu?
+      digger:
         - Bagr
-        - Čerpadlo tlačí olej do válce. Olej se nestlačí, a tak vysune píst a ten zvedne rameno bagru.
+        - Čerpadlo tlačí olej do válce. Olej skoro nejde stlačit, a tak vysune píst a ten zvedne rameno bagru.
       dropper-submarine:
         - Ponorka v láhvi
-        - Stiskneš láhev. Voda se nestlačí, ale bublina v kapátku ano. Do kapátka vteče voda, kapátko ztěžkne a klesne.
+        - Stiskneš láhev. Vodu skoro nestlačíš, ale bublinu v kapátku ano. Co vteče na její místo a kam ponorka popluje?
+    sketch: Nakresli oba písty, když za druhý zatáhneš nahoru.
   water-pressure:
     title: Proč poslední kapky tak dlouho trvají?
-    principle: V nádrži u zahradní sprchy ubývá vody. Nad výtokem je stále nižší sloupec vody. Ten u otvoru tlačí slaběji, a tak voda vytéká pomaleji. Co se stane s proudem, když nádrž znovu naplníš?
+    principle: Nádrž na zahradě má dole kohoutek a vody v ní ubývá. Sloupec vody nad kohoutkem je stále nižší. U otvoru proto tlačí slaběji, a tak voda vytéká pomaleji. Co se stane s proudem, když nádrž znovu naplníš?
     cases:
       water-clock:
-        - Sud u okapu
-        - Z plného sudu teče voda spodním kohoutkem rychleji než z téměř prázdného.
+        - Hodiny z vody
+        - Voda odtéká dírkou a hladina na stupnici ukazuje čas. Sloupec vody nad dírkou se zkracuje. Ve které minutě klesne hladina nejvíc?
       bottle-jets:
         - Láhev se třemi dírkami
-        - Z dolní dírky stříká voda nejrychleji. Nad ní je nejvyšší sloupec vody, a tak tam tlačí nejvíc.
+        - Nad každou dírkou stojí jinak vysoký sloupec vody, a tak na ni voda jinak tlačí. Který proud dostříkne nejdál?
       pool:
         - Potápění v bazénu
         - Čím hlouběji se ponoříš, tím víc ti voda tlačí na uši. Nad tebou je víc vody.
-    sketch: Kam až dostříkne voda z obou nádrží? Dokresli proudy.
-    check: Oba kohoutky otevřeš stejně. Dokresli proudy a označ, který dopadne dál. Co rozhoduje?
+    check: Oba kohoutky otevřeš stejně. Nakresli obě nádrže a proud z každé. Který dopadne dál a co o tom rozhoduje?

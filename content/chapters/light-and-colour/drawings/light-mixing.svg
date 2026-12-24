@@ -3,7 +3,8 @@
   <rect x="30" y="30" width="440" height="300" rx="20" fill="#33465C"/>
   <rect x="530" y="30" width="440" height="300" rx="20" fill="#FFF3D4"/>
   <g stroke="#153449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
-    <!-- Lights: red, green and blue torches meet on one wall spot, which looks white. -->
+    <!-- Lights: red, green and blue torches meet on one wall spot, which looks white. They lie on a table. -->
+    <path d="M88 232H412L452 322H48Z" fill="#8A6B52" stroke="none"/>
     <path d="M133 262L199 146L227 168Z" fill="#F05A5A" stroke="none"/>
     <path d="M250 254L232 172H268Z" fill="#45C46A" stroke="none"/>
     <path d="M367 262L301 146L273 168Z" fill="#4F7FF0" stroke="none"/>

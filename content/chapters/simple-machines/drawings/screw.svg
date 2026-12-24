@@ -4,23 +4,19 @@
     <path d="M60 290H270V110Z" fill="#FFF7E6"/>
     <path d="M60 290L270 110" stroke="#F47A49" stroke-width="10"/>
     <path d="M60 290L270 110" stroke="#153449" stroke-width="3"/>
-    <path d="M290 150Q330 105 365 150M347 128l18 22 -26 4" stroke="#1C62A4"/>
+    <path d="M290 150Q330 105 365 150M347 128l18 22 -26 4" stroke="#066E69"/>
     <rect x="380" y="150" width="500" height="60" fill="#C9D9E2"/>
     <path d="M390 158H870" stroke="#FFFFFF" stroke-width="4"/>
     <path d="M400 150l24 60M440 150l24 60M480 150l24 60M520 150l24 60M560 150l24 60M600 150l24 60M640 150l24 60M680 150l24 60M720 150l24 60M760 150l24 60M800 150l24 60M840 150l24 60" stroke="#F47A49" stroke-width="6"/>
     <rect x="880" y="105" width="60" height="150" rx="8" fill="#96B1BD"/>
     <path d="M892 118V242" stroke="#DCE7EE" stroke-width="5"/>
-    <rect x="520" y="118" width="60" height="124" rx="6" fill="#1CB3A6" stroke-dasharray="10 10" opacity="0.35"/>
+    <rect x="520" y="118" width="60" height="124" rx="6" stroke="#8CA3AF"/>
     <rect x="560" y="118" width="60" height="124" rx="6" fill="#1CB3A6"/>
     <path d="M560 160H620M560 200H620" stroke="#066E69" stroke-width="4"/>
     <circle cx="590" cy="131" r="6" fill="#FFFFFF" stroke-width="3"/>
     <path d="M522 104Q590 52 658 104M640 82l18 22 -28 2" stroke="#FFFFFF" stroke-width="15"/>
     <path d="M522 104Q590 52 658 104M640 82l18 22 -28 2" stroke="#066E69" stroke-width="8"/>
     <path d="M520 262v34M560 262v34M520 279H560" stroke="#1C62A4"/>
-    <path d="M538 270l20 9 -20 9" stroke="#1C62A4"/>
   </g>
-  <g fill="#153449" font-size="48">
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="590" y="52">1</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="540" y="340">1</text>
-  </g>
+  <text data-role="count" x="590" y="52" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="48">1×</text>
 </svg>

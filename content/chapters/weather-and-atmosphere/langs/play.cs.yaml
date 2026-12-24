@@ -1,5 +1,5 @@
 cup-anemometer:
-  family: Vyber místo pro větrný závod. Tipni, kde značka udělá víc kol za minutu. Spočítej její návraty v závětří a na volném místě.
+  family: Vyber místo pro větrný závod. Tipni, kde červený kelímek udělá víc kol za minutu. Spočítej jeho návraty v závětří a na volném místě.
   discovery: Porovnej volné místo s oběma měřeními v závětří. Převyšuje rozdíl mezi místy rozdíl mezi opakováními?
 wind-vane:
   family: Tipni, kam šipka ukáže po mávání zleva. Mávni a porovnej směr s tipem. Vrať šipku na start a zkus totéž zprava.
@@ -11,8 +11,8 @@ cloud-tracing:
   family: Vyber mrak a zakresli tip, kde bude za pět minut. Ze stejného místa pak obkresli skutečný obrys. Do Slunce se nedívej.
   discovery: Srovnej posun vůči střeše za první dvě minuty a následující tři. Načrtni obě šipky, pokud mrak poznáš.
 tilted-rain:
-  family: Vyber město pro výlet. Zakryj poslední mapu a tipni, jestli tam pás deště dojde. Odkryj mapu a najdi město i pás.
-  discovery: Na další mapce posuň obrys deště o stejný kus jako mezi prvními dvěma mapami. Která další města podle nákresu zmoknou?
+  family: Vyberte si každý jedno město na výlet. Podle mapy 14:00 tipněte, komu bude pršet. Pak otočte další dvě mapy a porovnejte tipy.
+  discovery: Nakresli vlastní mapu s městy. Posuň po ní papírový mrak dvakrát stejně daleko a stejným směrem. Která města podle nákresu zmoknou?
 garden-dew:
   family: Vyber na mapce dvě místa stejně daleko od hrany stolu. Kde čekáš kapky? Ráno s dospělým ze suchého místa ověř tip.
   discovery: Spáruj body ve stejné vzdálenosti od hrany stolu. Kde se značka kapky mění, když porovnáš jen zakrytí?
@@ -20,8 +20,8 @@ damp-pinecone:
   family: Vyber tři mezery u vlny na každé šišce. Tipni, která šiška jich po čekání bude mít víc otevřených. Znovu je spočítej.
   discovery: Srovnej u obou šišek, kolik mezer se změnilo v prvních a v druhých 15 minutách. Kdy byl rozdíl větší?
 cloud-cover:
-  family: Vyber obrázek, kde čekáš nejvíc mraků. Spočítej tečky v bílém na všech obrázcích. Který obrázek jich má nejvíc?
-  discovery: Na jedné mapě přepočítej jen tečky na okraji mraků s opačným pravidlem. O kolik se může změnit celkový součet?
+  family: Vyber oblohu, kde čekáš nejvíc zakrytého nebe. Spočítej tečky v bílém na všech třech. Která jich má nejvíc?
+  discovery: Na obloze A spočítej místo teček všechny čtverečky, kam sahá aspoň kousek mraku. O kolik se součet změní?
 pressure-map:
   family: Vyber cestu od okraje do středu mapky. Tipni, jestli čísla porostou, nebo klesnou. Sleduj čáry a ověř pořadí čísel.
   discovery: Na jedné mapce zamiř do středu jiným směrem. Která čísla protneš a v jakém pořadí oproti první cestě?
@@ -29,19 +29,19 @@ weather-fronts:
   family: Vyber rysku a tipni, na kterém klínu tam bude šipka výš. Posuň hrot k rysce na obou klínech. Změř výšky.
   discovery: Srovnej výšky na stejných ryskách obou klínů. Kde je jejich rozdíl největší?
 rain-shadow:
-  family: Vyber vesnici a tipni, z které strany musí vítr přijít, aby tam v modelu pršelo. Po obou cestách porovnej žetony u své vesnice.
+  family: Vyber si vesnici u A, nebo u B. Tipni, z které strany musí vítr přijít, aby tam v modelu pršelo. Po obou cestách porovnej žetony u své vesnice.
   discovery: Na stejné hoře porovnej cestu od A a od B. Kde podle žetonů pršelo při změně směru?
 rain-streaks:
-  family: Vyber směr posunu proužku a nakresli tip na směr stop. Po kapkách od dospělého porovnej svou šipku se stopami.
-  discovery: Na proužcích s posunem vlevo a vpravo změř první a poslední stopu od přehybu. Který údaj se obrátí a který zůstane stejně velký?
+  family: Vyber směr posunu proužku a nakresli tip na směr stop. Jeden kape, druhý posouvá. Potom porovnej svou šipku se stopami.
+  discovery: Na druhém a třetím proužku změř vzdálenost každé stopy od přehybu. Co se obrátí a co zůstane stejně velké?
 windbreak-gap:
   family: Vyber plot pro zahrádku. Při stejném mávání spočítej zvednutí proužku za oběma ploty. Který jich má míň?
   discovery: V každé dvojici srovnej oba ploty. Ve všech třech dvojicích najdi, jestli se při stejném mávání opakuje stejné pořadí.
 drying-wind:
-  family: Vyber plachtu, kterou budeš s dospělým ovívat. Tipni, na které plachtě zůstane menší skvrna. Změř obě skvrny.
-  discovery: Porovnej trojici záznamů, když vítr mířil střídavě na jinou stranu. Sleduje menší skvrna místo na stole, nebo ovívání?
+  family: Vyberte společně papír, který budete ovívat. Každý tipne, kolik milimetrů mokrého proužku zbude. Pak oba proužky změřte.
+  discovery: Porovnej tři pokusy, ve kterých vítr mířil střídavě na jiný papír. Závisí délka proužku na místě na stole, nebo na ovívání?
 cold-lid-cloud:
-  family: Vyber obrázek pro pokličku s ledem. Až ji dospělý zvedne, podívej se zespodu. Který obrázek nejlíp odpovídá kapkám?
+  family: Vyber obrázek pro pokličku s ledem. Až ji jeden z vás zvedne, podívejte se zespodu. Který obrázek nejlíp odpovídá kapkám?
   discovery: Porovnej první a poslední zápis bez ledu se zápisem s ledem. Je jejich rozdíl menší než rozdíl po ochlazení?
 ground-level-cold:
   family: Tipni, jestli bude ráno tepleji u trávy, nebo výš. Až oba teploměry odečteš, porovnej čísla s tipem.
@@ -53,17 +53,26 @@ snow-water:
   family: Vyber sypkou nebo stlačenou tříšť jako favorita. Po roztání změř obě hladiny. Který kelímek má víc vody?
   discovery: U stejné výšky tříště porovnej rozdíly hladin ve všech dvojicích. Má vyšší hladinu pokaždé stejná strana?
 thunder-distance:
-  family: Vyber příklad a tipni, kolik kilometrů vyjde. Polož hrom na čas podle obrázku. Pak spočítej dílky od blesku.
+  family: "Jeden potají vybere bouřku a vyťuká ji: blesk, tečky, tlesk. Druhý se zavřenýma očima počítá. Pak posune hrom nad své číslo a řekne kilometry."
   discovery: Na papírové ose přesuň jen lístek hromu o jeden dílek. O kolik sekund a kilometrů se změní odečet modelu?
 weather-forecast:
   family: Vyber předpověď, která podle tebe získá nejvíc bodů. Odkryj měření a spočítej body. Vyhrál tvůj tip?
   discovery: Nech hranici 2 °C a vynech jen prostřední den. Změní se pořadí předpovědí? Ukaž, které body ho změnily.
 fog-visibility:
   family: Vyber dům a tipni, přes kolik vrstev papírové mlhy ho ještě poznáš. Přidávej vrstvy a sleduj jeho střechu i stěny.
-  discovery: V obou kolech vyhledej první vrstvu, kdy se dva stejně velké domky liší v čitelnosti. Čím se jejich kresby liší?
+  discovery: Najdi první vrstvu, pod kterou jednu střechu vidíš a jinou ne. Čím se kresby těch dvou domků liší?
 temperature-inversion:
   family: Vyber graf a tipni, mezi kterými výškami se vzduch otepluje. Sleduj čáru zdola. Kde při stoupání uhne doprava?
   discovery: Při stejných osách porovnej dva úseky se stejnou výškou. Kde čára uhne víc doprava a kolika stupňům to odpovídá?
 cloud-in-bottle:
   family: Vyber pruh, který budeš sledovat. Tipni, kdy ho po puštění uvidíš nejostřeji. Porovnej záznamy pro suchou lahev a lahev s vodou.
   discovery: Porovnej záznamy těsně po puštění suché lahve a lahve s vodou. Kde se při stejném stisku změnila čitelnost pruhů?
+garden-spray-rainbow:
+  family: "Jeden stříká, ostatní hledají duhu. Kdo ji uvidí, zavolá a ukáže na ni. Pak se vyměňte. Ukazují všichni na stejné místo?"
+  discovery: "Najdi v kapkách červenou a fialovou. Která je výš? Až příště uvidíš duhu po dešti, porovnej pořadí barev."
+vanishing-water-pictures:
+  family: "Jeden maluje vodou zvíře na dlažbu na slunci, ostatní hádají. Uhodnou ho dřív, než zmizí?"
+  discovery: "Namaluj stejnou rybku ráno a pak znovu odpoledne. Kdy ti na slunci vydrží déle?"
+window-drop-race:
+  family: "Každý si vybere jednu hračku. Střídejte se po jednom stříknutí a komentujte závod jako v televizi. Pak si hračky vyměňte."
+  discovery: "Najdi doma nebo venku další místo, kde kapky drží a pak se rozjedou. Co se stalo těsně předtím?"

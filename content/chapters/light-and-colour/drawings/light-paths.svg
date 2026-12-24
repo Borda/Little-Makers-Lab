@@ -1,24 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
   <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
-  <g stroke="#153449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
-    <g transform="translate(0 0)">
-    <path d="M36 146L88 299H300L348 146" fill="#FFFFFF" stroke="#153449"/>
-    <path d="M26 143h23m285 0h24" fill="none" stroke="#153449"/>
-    <rect x="118" y="275" width="68" height="17" rx="5" fill="#FFD16C"/>
-    <path d="M417 85Q456 47 497 85Q456 123 417 85Z" fill="#FFFFFF" stroke="#153449"/>
-    <circle cx="456" cy="85" r="14" fill="#53CFC1"/>
-    <circle cx="456" cy="85" r="5" fill="#153449"/>
-    <path d="M152 275L345 154" fill="none" stroke="#BD4816"/>
+  <!-- Empty bowl: the rim stops the straight ray. With water the ray bends at the surface and passes over the rim. -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="14" y="24" width="482" height="312" rx="20" fill="#F3FBFF"/>
+    <path d="M40 146L92 299H304L352 146" fill="#FFFFFF" stroke="#153449" stroke-width="5"/>
+    <path d="M28 143H51M340 143H364" fill="none" stroke="#153449" stroke-width="7"/>
+    <rect x="122" y="280" width="68" height="15" rx="5" fill="#FFD16C" stroke="#8A5A12" stroke-width="4"/>
+    <path d="M156 278L338 161" fill="none" stroke="#FFFFFF" stroke-width="11"/>
+    <path d="M156 278L338 161" fill="none" stroke="#BD4816" stroke-width="6"/>
+    <path d="M251 228L256 214L241 212" fill="none" stroke="#BD4816" stroke-width="6"/>
+    <path d="M332 147L352 173M355 150L329 170" fill="none" stroke="#BD4816" stroke-width="6"/>
+    <g transform="translate(446 88) scale(1.0)">
+      <path d="M-42 0Q0 -40 42 0Q0 40 -42 0Z" fill="#FFFFFF" stroke="#153449" stroke-width="5"/>
+      <circle r="14" fill="#53CFC1" stroke="#153449" stroke-width="4"/>
+      <circle r="5" fill="#153449"/>
     </g>
-    <g transform="translate(490 0)">
-    <path d="M36 146L88 299H300L348 146" fill="#FFFFFF" stroke="#153449"/>
-    <path d="M55 191H330L297 295H92Z" fill="#90DDF0" stroke="#449CD2"/>
-    <path d="M26 143h23m285 0h24" fill="none" stroke="#153449"/>
-    <rect x="118" y="275" width="68" height="17" rx="5" fill="#FFD16C"/>
-    <path d="M417 85Q456 47 497 85Q456 123 417 85Z" fill="#FFFFFF" stroke="#153449"/>
-    <circle cx="456" cy="85" r="14" fill="#53CFC1"/>
-    <circle cx="456" cy="85" r="5" fill="#153449"/>
-    <path d="M152 275L231 191L456 85" fill="none" stroke="#BD4816"/>
+    <rect x="504" y="24" width="482" height="312" rx="20" fill="#F3FBFF"/>
+    <path d="M530 146L582 299H794L842 146" fill="#FFFFFF" stroke="#153449" stroke-width="5"/>
+    <path d="M547 191H826L792 296H584Z" fill="#90DDF0" stroke="#449CD2" stroke-width="4"/>
+    <path d="M518 143H541M830 143H854" fill="none" stroke="#153449" stroke-width="7"/>
+    <rect x="612" y="280" width="68" height="15" rx="5" fill="#FFD16C" stroke="#8A5A12" stroke-width="4"/>
+    <path d="M646 278L725 191L930 94" fill="none" stroke="#FFFFFF" stroke-width="11"/>
+    <path d="M646 278L725 191L930 94" fill="none" stroke="#BD4816" stroke-width="6"/>
+    <path d="M780 176L786 162L772 158" fill="none" stroke="#BD4816" stroke-width="6"/>
+    <g transform="translate(936 88) scale(1.0)">
+      <path d="M-42 0Q0 -40 42 0Q0 40 -42 0Z" fill="#FFFFFF" stroke="#153449" stroke-width="5"/>
+      <circle r="14" fill="#53CFC1" stroke="#153449" stroke-width="4"/>
+      <circle r="5" fill="#153449"/>
     </g>
   </g>
 </svg>

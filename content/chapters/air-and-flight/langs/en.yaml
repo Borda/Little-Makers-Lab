@@ -1,21 +1,89 @@
 title: Air and flight
 question: How can air slow things down or set them moving?
-invitation: Wind carries a seed, fills a sail and holds a kite above the meadow. How can you trace the path of invisible air?
+invitation: Wind carries a seed, fills a sail and holds a kite above the meadow. Yet nobody can see the air. How can you tell that it is all around you, pushing on things?
 lessons:
+  trapped-air:
+    title: What’s hiding in an empty cup?
+    principle: In the bath, you push an upside-down cup under water. The air inside has no way out. The water squeezes the air a little, but it cannot reach the base of the upside-down cup. As you tilt the cup, air escapes in bubbles. Water rushes in to take its place.
+    cases:
+      dry-tissue:
+        - Dry tissue under water
+        - Press a tissue into the bottom of a cup. With an adult, dip it upside down, then on its side. When will it stay dry?
+      vented-funnel:
+        - Funnel in a bottle
+        - Modelling clay seals the bottle’s neck around a funnel. A straw beside it leads inside. What will the water in the funnel do when your finger covers the straw?
+      bottle:
+        - Glugging bottle
+        - You pour water from a bottle and it glugs. Bubbles of air push in through the neck to take the place of the water that flows out.
+  pushing-air:
+    title: What holds a suction cup against glass?
+    principle: Press a suction cup on a window and you push the air out from under it. Almost nothing pushes on it from below now, but the air outside presses it onto the glass. Once air gets in under the rim, it pushes from below too, and the cup lets go.
+    cases:
+      straw:
+        - Finger on a straw
+        - Block a straw in your drink with a finger and lift it out. Your finger stops the air pushing from above, but air still pushes up from below. The drink stays in the straw.
+      suction-cup:
+        - Suction cup with a tab
+        - The suction cup has a grip in the middle and a tab at the edge. It comes off when you let air in under it. Which one frees it more easily?
+      paper-curtains:
+        - Paper curtains
+        - Two paper strips hang side by side. Still air pushes on both sides of them equally. What will the gap do when you blow into it from above?
+    sketch: Draw a suction cup on a bumpy wall. Where will air get in under it?
+  airflow:
+    title: Which way does a windsock point?
+    principle: A cloth windsock hangs from a pole at the airfield. Wind flies in through the wide opening and stretches the cloth. It flies out through the narrow end. So the narrow end shows where the wind is blowing.
+    cases:
+      paper-pinwheel:
+        - Paper pinwheel
+        - The pinwheel’s blades are curved, so air pushes them sideways too. Blow at the middle, at a slant and from the side. From where can you spin it fastest?
+      windsock:
+        - No wind at the airfield
+        - When the wind dies down, air stops holding the cloth out. The narrow end of the windsock droops.
+      one-way-flap:
+        - One-way flap
+        - Paper hangs over an opening in card, held only at the top. Air can push on it from the front or from behind. Blowing from which side opens it?
   drag:
     title: What slows a parachute down?
     principle: A parachute opens above Teddy. The wide canopy has to push a lot of air aside as it falls. The air pushes back and slows the fall.
     cases:
-      toy-parachute:
-        - Sheet of paper
-        - A flat sheet drifts down slowly. Scrunched into a ball, it has less air to push aside and falls faster.
-      ring-plane:
+      running-newspaper:
+        - Running newspaper
+        - When you run, you bump into the air like a falling parachute. Press a newspaper to your tummy, start running and open your arms. What will the newspaper do?
+      shuttlecock:
         - Shuttlecock
         - The heavy cork tip sits at the front and the wide skirt at the back. Air holds the skirt back more, so the shuttlecock turns to fly tip first.
       paper-helicopter:
         - Paper helicopter
-        - As it falls, air pushes against the sloping blades. This makes them spin and slows their fall.
+        - As it falls, air pushes on the sloping blades and slows them. It also pushes them sideways. What will the helicopter do if you swap the folds of the blades?
     sketch: Draw a sheet and a ball of paper falling.
+  lift:
+    title: Why doesn’t a glider drop straight down?
+    principle: You throw a paper glider and it glides a long way. Its wing is a little higher at the front, so it turns the air downwards as it flies. So the air pushes the wing up. The glider then sinks only slowly.
+    cases:
+      hand:
+        - Hand in the water
+        - In the bath, pull your hand through the water, tilted up a little. Your hand turns the water down, so the water lifts it. If you tilt it down, the water pushes it down.
+      weighted-glider:
+        - Glider with sliding weight
+        - A ball of modelling clay in a different place tilts the glider differently. That changes where the wing sends the air. With the ball on which mark does it fly farthest?
+      short-kite:
+        - Short-string kite
+        - The string holds the kite at a slant, so the kite turns the wind down. Another hole tilts it differently. At which one will it stay in the air longest?
+    sketch: Draw a wing tilted with its front edge down. Where does it turn the air?
+  thrust:
+    title: Why does a balloon fly off when you let go?
+    principle: You let go of a blown-up balloon and it whizzes round the room. The balloon pushes air out backwards. So the air pushes the balloon forwards. As long as air rushes out, it keeps pushing the balloon forwards.
+    cases:
+      hose:
+        - Spraying hose
+        - The hose pushes water out forwards. So the water pushes the hose backwards, and the hose jerks in your hand.
+      propeller:
+        - Aeroplane propeller
+        - The sloping blades sweep air backwards, like an oar sweeps water. So the air pushes the propeller and the plane forwards.
+      balloon-rocket:
+        - Balloon rocket
+        - A balloon rides along a string on a straw. A bigger one holds more air to push out backwards. How far will a 15 cm wide balloon go, and a 25 cm one?
+    sketch: The balloon’s neck points up. Draw where it will fly.
   wake:
     title: Why do leaves swirl round a corner?
     principle: The wind sweeps leaves past a house. At the sharp corner, the air cannot turn fast enough. It breaks away from the wall and swirls just behind the corner. Leaves may even head back towards the house for a moment.
@@ -24,80 +92,9 @@ lessons:
         - Two ribbons by a post
         - A ribbon in front of the post shows which way the wind blows. Behind it the air swirls, so a ribbon can flutter sideways.
       wall:
-        - Shelter behind a wall
+        - Wind behind a wall
         - Behind a wall the air breaks away from the wall and swirls, so you may feel gusts near its edge.
-      street-corner:
-        - Leaves by a house
-        - Watch the leaves just round the corner. Some circle for a moment before the wind carries them off again.
-    sketch: Draw where you think a ribbon behind the post will point.
-  lift:
-    title: Why doesn’t a glider drop straight down?
-    principle: You throw a paper glider and it glides a long way. The sloping wing turns the air downwards as it flies. So the air pushes the wing up. With the weight in the right place, the glider flies straight and sinks slowly.
-    cases:
-      paper-wing:
-        - Hand in the water
-        - In the bath, pull your hand through the water, tilted up a little. Your hand turns the water down, so the water lifts it. Tilt it down and the water pulls it down.
-      weighted-glider:
-        - Paper dart
-        - A heavy tip tips the dart’s nose down, so it dives. A heavy tail lifts the nose so far that the dart slows down and drops.
-      short-kite:
-        - Kite over a meadow
-        - The string holds the kite at a slant against the wind. The kite turns the wind down, so the wind pushes it up.
-    sketch: Draw a wing tilted with its front edge down. Where does it turn the air?
-  thrust:
-    title: Why does a balloon fly off when you let go?
-    principle: You let go of a blown-up balloon and it whizzes round the room. The balloon pushes air out backwards. So the air pushes the balloon forwards. As long as air rushes out, it keeps pushing the balloon forwards.
-    cases:
-      balloon-rocket:
-        - Spraying hose
-        - The hose pushes water out forwards. So the water pushes the hose backwards, and the hose jerks in your hand.
-      crank-propeller:
-        - Aeroplane propeller
-        - The sloping blades sweep air backwards, like an oar sweeps water. So the air pushes the propeller and the plane forwards.
-      folded-fan:
-        - Waving a fan
-        - The fan pushes air away, and the air pushes the fan back against your hand. Do you feel it more with a stiff fan or a floppy one?
-    sketch: The balloon’s neck points up. Draw where it will fly.
-  trapped-air:
-    title: What’s hiding in an empty cup?
-    principle: In the bath, you push an upside-down cup under water. The air inside has no way out. The water squeezes the air a little, but it cannot reach the base of the upside-down cup. As you tilt the cup, air escapes in bubbles. Water rushes in to take its place.
-    cases:
-      dry-tissue:
-        - Diving bell
-        - Picture a big bell, open side down, lowered under water. The air cannot get out, so the water rises only a little way inside.
-      vented-funnel:
-        - Funnel in a bottle
-        - When clay seals the neck, the air in the bottle cannot get out and the water in the funnel stops. A straw beside the funnel lets the air escape.
-      bottle:
-        - Glugging bottle
-        - Hear that glug as you pour water from a bottle? That’s air bubbling in through the neck.
-    sketch: Draw the bubbles if the cup tips the other way.
-  pushing-air:
-    title: What holds a suction cup against glass?
-    principle: Press a suction cup on glass and you push the air out from under it. Almost nothing pushes back from below, but the air outside pushes the cup onto the glass. What if air leaks under the rim?
-    cases:
-      straw:
-        - Finger on a straw
-        - Block a straw in your drink with a finger and lift it out. Your finger stops the air pushing from above, but air still pushes up from below. The drink stays in the straw.
-      suction-cup:
-        - Tile hook
-        - The rim seals well on a smooth tile. Air may leak in through a rough joint.
-      paper-curtains:
-        - Two curtains
-        - The fast jet between the strips carries air away. Air outside then pushes harder, so the strips move closer together.
-    sketch: Where can air get back in? Add an arrow.
-  airflow:
-    title: Which way does a windsock point?
-    principle: A strip of cloth lifts at the airfield. Wind blows into the wide end of the windsock and stretches it out. The narrow end points where the air is going.
-    cases:
-      paper-pinwheel:
-        - Paper pinwheel
-        - The blades are set at an angle. Wind pushes them sideways as well as backwards, so the pinwheel spins.
-      windsock:
-        - A calm day
-        - When the wind dies down, air stops holding the cloth out. The narrow end of the windsock droops.
-      one-way-flap:
-        - A wall vent
-        - Air blowing out from a fan lifts a light flap. Wind blowing in from outside presses the flap against its frame.
-    sketch: Draw the windsock when the wind reverses.
-    check: Draw a wall from the side with an opening. On the right side of the wall, a flap hangs over the opening, taped only at the top. Wind blows from the left, then from the right. When does the opening shut?
+      air-wake:
+        - Swirling air behind an obstacle
+        - Wind from a fan flows round a can. A thread hangs behind the can. Which way will it lean? And which way if you take the can away?
+    check: Draw a house from above, with the wind blowing from the left. Add one leaf in front of the house and one behind each right-hand corner. Which way will each leaf go?

@@ -1,6 +1,6 @@
 title: Light and colour
 question: How can you turn a tiny rabbit into a giant on the wall?
-invitation: You see yourself and the toys behind a shop window. Which paths did the light take?
+invitation: You see yourself and toys in a shop window, a glowing torch beam in fog and your shadow on the grass. Which paths did the light take?
 lessons:
   shadows:
     title: When do the rabbit’s ears grow?
@@ -8,14 +8,55 @@ lessons:
     cases:
       shadow-theatre:
         - Shadow theatre
-        - Turn a teddy sideways. When its ear shadows overlap, you see one ear.
-      growing-shadow:
+        - A teddy on the stage blocks the light and its shadow lands on the screen. How many ears will the audience see when you turn the teddy sideways?
+      projector:
         - Shadow at a projector
-        - Pass close by a projector and your shadow covers most of the screen. At the screen it is barely bigger than you.
+        - Pass close by a projector and you catch many rays. Your shadow covers most of the screen. At the screen it would be barely bigger than you.
       pinhole-camera:
         - Gap in the curtains
-        - Light through a gap paints a stripe on the opposite wall. What if the light passes through just a tiny hole?
+        - Light flies straight through the gap, so you see only a stripe on the opposite wall. What will you see if the light passes through just a tiny hole?
     sketch: Draw the shadow with the puppet near the wall.
+  reflection:
+    title: How can light turn a corner?
+    principle: You cannot see the flower behind a fence. But its light also flies above the fence and hits a slanted mirror. That reflects it down. A second slanted mirror reflects it to your eye, so you see the flower.
+    cases:
+      dancing-light-spot:
+        - Dancing spot on the wall
+        - Smooth foil reflects torchlight to one place on the wall. Tilt it and the spot dances. What will crumpled foil do to it?
+      spoon-mirror:
+        - Shiny spoon
+        - The hollow side of a spoon reflects rays together until they cross. What happens to your reflection? Compare both sides.
+      shop-window:
+        - Shop window
+        - Glass passes some light and reflects some, so you see toys and yourself. When the shop lights go off, your reflection stands out.
+    sketch: Draw how you use a mirror to send torchlight under the bed.
+  light-paths:
+    title: How can you see a hidden coin again?
+    principle: The rim of a bowl hides a coin from you. When you add water, light from the coin bends at the surface. Some rays now pass over the rim to your eye, so you see the coin again.
+    cases:
+      coin-refraction:
+        - Coin in a bowl
+        - Add water a little at a time and keep your head still. Which part of the coin shows first?
+      pool-floor:
+        - Pool floor
+        - Light from the tiles bends at the surface. So from above, the floor looks closer than it really is. Go into water only with an adult, as it is deeper than it looks.
+      light-guide:
+        - Glowing ruler
+        - Light inside the ruler hits the smooth wall at such a slant that it does not bend out but reflects back inside. It travels the same way in an optical fibre. Where will it leave the ruler?
+    check: From where can you see the coin even in an empty bowl? Draw the bowl and a straight line from the coin just over the rim. Where will you put the eye?
+  magnification:
+    title: What does a drop do to a letter?
+    principle: You look at small print through a drop of water on clear film. The drop has a round surface, which bends light from the letter’s edges. It reaches your eye from a greater width, as if the letter were bigger.
+    cases:
+      droplet-lens:
+        - Letter under a drop
+        - Look from above through one drop. Then add a second drop to it. How does the letter change?
+      reading-magnifier:
+        - Small print on a packet
+        - The glass of a magnifier is rounded like the drop. It bends light from the letters, so you can read even the smallest line on the packet.
+      bug-viewer:
+        - Insect in a bug viewer
+        - The lens in the lid bends light from a beetle’s leg, like the drop. Your eye sees a bigger leg and picks out tiny joints. What can you tell from the side without the lens?
   scattering:
     title: Why can you see a torch beam in fog?
     principle: On a clear night you hardly see a torch beam from the side. The light goes straight on, not towards your eyes. In fog, tiny water droplets scatter it every way. Some reaches you, so you see the whole beam.
@@ -25,68 +66,24 @@ lessons:
         - In clear water the beam looks faint from the side. Bits of milk scatter light sideways like droplets in fog. How does the path change when you add more drops?
       translucent-window:
         - Frosted bathroom glass
-        - Each spot of frosted glass gets light from a patch of the thing behind it. The further away it is, the bigger the patch. So only a hand on the glass shows.
+        - Rough glass scatters light sideways like fog. Put your hand on the back of it and slowly move it away. When can you no longer make out your fingers?
       sky:
         - Blue sky
         - Air scatters blue sunlight more than red. So blue light reaches you from all over the sky. At sunset the blue is scattered away on the long trip and a red sun is left.
-    sketch: Draw how light gets from a droplet to your eye.
-  reflection:
-    title: How can light turn a corner?
-    principle: You cannot see over a fence. A periscope's top mirror reflects light down and the lower one sends it to your eyes. So you see past the fence.
-    cases:
-      mirror-butterfly:
-        - Mirror butterfly
-        - A drawing of one wing gains a second wing in the mirror. Each spot looks as far behind the mirror as it is in front.
-      spoon-mirror:
-        - Shiny spoon
-        - The hollow side of a spoon reflects rays together until they cross. What happens to your reflection? Compare both sides.
-      ghost-box:
-        - Shop window
-        - Glass passes some light and reflects some, so you see toys and yourself. Shop lights off, and your reflection stands out.
-    sketch: Draw arrows to show how light reaches the eye.
-  magnification:
-    title: What does a drop do to a letter?
-    principle: Hold clear film with a drop of water over small print. The drop is thicker in the middle and bends light. Close enough, it works as a magnifier and the letters look bigger.
-    cases:
-      droplet-lens:
-        - Letter under a drop
-        - Look at the same letter under the drop and beside it. Where does it look bigger?
-      reading-magnifier:
-        - Small print on a packet
-        - Like the drop, a magnifier is thick in the middle. It bends rays from a letter's edges so they spread wider. The letter looks bigger.
-      bug-viewer:
-        - Insect in a bug viewer
-        - The lens in the lid bends the rays from a beetle’s leg, like the drop. You see a bigger leg and tiny joints. What shows through the side without the lens?
-    sketch: Draw the same letter under the drop and beside it.
-  light-paths:
-    title: How can you see a hidden coin again?
-    principle: A bowl hides a coin behind its rim. Add water and the light from the coin changes direction as it passes from water into air. Some rays can now reach your eye over the rim.
-    cases:
-      coin-refraction:
-        - Pool floor
-        - Light from the tiles bends at the surface. From above, the floor looks closer.
-      straw:
-        - Straw in a glass
-        - A straw in tea looks broken at the surface. Light from its lower part bends there, so you see it in the wrong place.
-      light-guide:
-        - Glowing ruler
-        - Light inside the ruler hits the smooth wall so slantwise it cannot get out. It reflects back and runs to the end, as in optical fibres.
-    sketch: Mark where the ray bends.
-    check: Draw the eye lower down. Will it see the coin over the rim of the empty bowl? Try a straight line from eye to coin.
+    sketch: Draw what you see from the side when a car switches on its lights in fog.
   pigments:
     title: Where did the green come from?
-    principle: Stir a drop of blue paint into yellow. Yellow absorbs mostly blue light, and cyan-like blue absorbs mostly red. Both let some green light bounce back. In the mix, green can be what is left most, so it bounces off the paper into your eyes.
+    principle: Drop blue into yellow paint and it turns green. White light is a mix of colours. Yellow absorbs mostly its blue light, and cyan-like blue mostly its red. Both send back green, so green is what reaches your eye most from the mix.
     cases:
       colour-mixing:
         - Painting grass
-        - Grass can look different in sunshine and shade. Mix several greens and decide which to paint where.
+        - Grass has different shades in sunshine and in shade. Each drop of blue absorbs another bit of light. How many drops will you use for sunny grass and how many for shade?
       colour-filters:
         - Tinted glasses
         - Red lenses let mostly red light through and absorb the other colours. How does white paper look then? And coloured lines?
       felt-pens:
         - Overlapping felt pens
         - Draw over a blue line with a yellow felt pen. Each layer absorbs some light and mostly green is left. So colours on paper get darker with every layer.
-    sketch: Draw three leaves in different shades of green.
   light-mixing:
     title: What happens when coloured lights meet?
     principle: Shine coloured torches at the same spot on a white wall. The wall sends light from every torch to your eyes, so the lights add and the spot brightens. In the right balance, red, green and blue light can look white together. Paints absorb light, so their mix gets darker.

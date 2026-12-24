@@ -1,41 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="506pt" height="182pt" viewBox="0 0 1000 360">
-  <defs>
-    <g id="peg" stroke="#573721" stroke-width="4">
-      <path d="M-17 -11V0a17 10 0 0 0 34 0V-11" fill="#BF8557"/>
-      <ellipse cy="-11" rx="17" ry="11" fill="#FFD38E"/>
-    </g>
-    <circle id="mark" r="8" fill="#FFFAEF" stroke="#153449" stroke-width="4"/>
-    <g id="sprout" stroke="#18594B" stroke-width="4" fill="#86C951" stroke-linejoin="round">
-      <path d="M0 0Q-34 0 -31 -27Q-4 -28 0 0Q0 -32 26 -36Q32 -8 0 0Z"/>
-    </g>
-  </defs>
-  <rect x="3" y="3" width="994" height="354" rx="28" fill="#E4F4CF"/>
-  <g transform="translate(40 43) rotate(-6 110 130)" stroke="#153449" stroke-width="5" stroke-linejoin="round">
-    <rect x="8" y="8" width="217" height="266" rx="8" fill="#FAC151"/>
-    <rect width="217" height="266" rx="8" fill="#FFFAEF"/>
-    <path d="M31 0V266M57 55H185M57 93H185M57 131H185M57 169H185" stroke="#80B6CF"/>
-    <path d="M153 266V202H217" fill="none" stroke="#1C62A4" stroke-width="9"/>
-    <path d="M-6 28H16M-6 72H16M-6 116H16M-6 160H16M-6 204H16M-6 248H16" stroke-linecap="round" stroke-width="10"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" stroke-linecap="round" stroke-linejoin="round">
+  <title>A twice-folded paper corner tests a table corner</title>
+  <rect x="0" y="0" width="560" height="360" rx="28" fill="#FFF1D8"/>
+  <rect x="580" y="0" width="420" height="360" rx="28" fill="#E4F4CF"/>
+  <rect x="28" y="90" width="128" height="180" rx="0" fill="#FFFAEF" stroke="#153449" stroke-width="5"/>
+  <path d="M20.0 180.0L32.9 180.0M41.9 180.0L54.7 180.0M63.7 180.0L76.6 180.0M85.6 180.0L98.4 180.0M107.4 180.0L120.3 180.0M129.3 180.0L142.1 180.0M151.1 180.0L164.0 180.0" fill="none" stroke="#1C62A4" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M92 252L92 200M85.79 209.1L92 200L98.21 209.1" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M172 180L212 180M198.8 171L212 180L198.8 189" fill="none" stroke="#066E69" stroke-width="7"/>
+  <path d="M240 90H360V180H240Z" fill="#D1D8ED" stroke="#153449" stroke-width="5"/>
+  <path d="M234 96H354V186H234Z" fill="#FFFAEF" stroke="#153449" stroke-width="5"/>
+  <path d="M294.0 88.0L294.0 102.0M294.0 111.0L294.0 125.0M294.0 134.0L294.0 148.0M294.0 157.0L294.0 171.0M294.0 180.0L294.0 194.0" fill="none" stroke="#1C62A4" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M260 186A34 34 0 0 1 328 186" fill="none" stroke="#1C62A4" stroke-width="6"/>
+  <path d="M248 122L282 122M272.9 115.8L282 122L272.9 128.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M372 180L412 180M398.8 171L412 180L398.8 189" fill="none" stroke="#066E69" stroke-width="7"/>
+  <path d="M452 78H524V174H452Z" fill="#D1D8ED" stroke="#153449" stroke-width="5"/>
+  <path d="M446 84H518V180H446Z" fill="#D1D8ED" stroke="#153449" stroke-width="5"/>
+  <path d="M440 90H512V186H440Z" fill="#FFFAEF" stroke="#153449" stroke-width="5"/>
+  <path d="M440 152A34 34 0 0 1 474 186" fill="none" stroke="#1C62A4" stroke-width="6"/>
+  <path d="M610 262H775V72L610.0 72.0Z" fill="#ECA45C" stroke="#153449" stroke-width="5"/>
+  <rect x="610" y="150" width="84" height="112" rx="0" fill="#FFFAEF" stroke="#153449" stroke-width="4"/>
+  <path d="M638 262V234H610" fill="none" stroke="#1C62A4" stroke-width="6"/>
+  <g data-symbol="actions/check" transform="translate(690 312) scale(0.95 0.95)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 5H46C53.2 5 59 10.8 59 18V46C59 53.2 53.2 59 46 59H18C10.8 59 5 53.2 5 46V18C5 10.8 10.8 5 18 5Z" fill="#3DB574" stroke="#1F6B45"/>
+<path d="M58.1 22V46C58.1 52.7 52.7 58.1 46 58.1H20Q41 56.5 48.7 48.7Q56.5 41 58.1 22Z" fill="#2C935C"/>
+<path d="M11.5 22V19Q11.5 11.5 19 11.5H25" fill="none" stroke="#A9E5C3" stroke-width="2.6"/>
+<path d="M17.5 33.5L27.5 43.5L47 21.5" fill="none" stroke="#FFFFFF" stroke-width="7.5"/>
+</g>
+<!-- end actions/check -->
   </g>
-  <rect x="370" y="60" width="320" height="240" rx="6" fill="#EBC593"/>
-  <use xlink:href="#sprout" x="555" y="126"/><use xlink:href="#sprout" x="639" y="126"/><use xlink:href="#sprout" x="639" y="212"/>
-  <path d="M370 60V300H690Z" stroke="#153449" stroke-width="14" fill="#FFF1D8" stroke-linejoin="round"/>
-  <path d="M370 60V300H690Z" stroke="#ED9732" stroke-width="6" fill="none"/>
-  <path d="M370 264H406V300" fill="none" stroke="#1C62A4" stroke-width="7"/>
-  <use xlink:href="#peg" x="370" y="60"/><use xlink:href="#peg" x="370" y="300"/><use xlink:href="#peg" x="690" y="300"/>
-  <use xlink:href="#mark" x="370" y="140"/><use xlink:href="#mark" x="370" y="220"/>
-  <use xlink:href="#mark" x="450" y="300"/><use xlink:href="#mark" x="530" y="300"/><use xlink:href="#mark" x="610" y="300"/>
-  <use xlink:href="#mark" x="434" y="108"/><use xlink:href="#mark" x="498" y="156"/><use xlink:href="#mark" x="562" y="204"/><use xlink:href="#mark" x="626" y="252"/>
-  <g fill="#153449" font-size="40">
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="329" y="194">3</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="530" y="344">4</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" x="494" y="216">5</text>
-  </g>
-  <g stroke="#153449" stroke-width="5">
-    <rect x="750" y="72" width="108" height="108" fill="#FFFAEF"/>
-    <rect x="858" y="72" width="108" height="108" fill="#66C8B2"/>
-    <rect x="750" y="180" width="108" height="108" fill="#66C8B2"/>
-    <rect x="858" y="180" width="108" height="108" fill="#FFFAEF"/>
-    <rect x="824" y="146" width="68" height="68" fill="none" stroke="#1C62A4" stroke-width="7"/>
-  </g>
+  <path d="M810 262H975V72L856.0 77.6Z" fill="#ECA45C" stroke="#153449" stroke-width="5"/>
+  <rect x="810" y="150" width="84" height="112" rx="0" fill="#FFFAEF" stroke="#153449" stroke-width="4"/>
+  <path d="M838 262V234H810" fill="none" stroke="#1C62A4" stroke-width="6"/>
+  <path d="M800 292L832 324M832 292L800 324" fill="none" stroke="#BC3B25" stroke-width="8"/>
 </svg>

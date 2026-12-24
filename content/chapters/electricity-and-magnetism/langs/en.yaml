@@ -1,56 +1,54 @@
 title: Electricity and magnetism
 question: What changes inside a torch with one click?
-invitation: The fridge door stays shut and the light goes out. Which two tricks work together here?
+invitation: The fridge door pulls itself shut. You click a torch and it lights. You take off a hat and your hair stands up. What unseen things pull, push and flow here?
 lessons:
   circuit:
     title: What lights up the bulb?
     principle: You hunt for socks in your tent and click the torch on. The switch presses two metal strips together. That makes an unbroken path from one end of the battery through the bulb to the other. Current flows along it and the bulb lights.
     cases:
-      peg-switch:
+      doorbell:
         - Doorbell
         - Pressing the button joins two metal contacts. In a simple bell the current flows only while you hold it down.
+      peg-switch:
+        - Clothes-peg switch
+        - The spring presses two strips of foil together in the jaws of a peg. Then you squeeze the handles. What happens to the path for the current, and to the bulb?
       conductivity-tester:
-        - Headphone cable
-        - The metal wire inside carries current. The plastic around it is a poor conductor, so it keeps nearby wires apart.
-      electric-quiz:
-        - Buzz-wire game
-        - You guide a metal loop along a bent wire. If you touch the wire, you close the path for the current and the buzzer sounds.
-    sketch: Mark where the switch breaks the circuit.
+        - Spoon tester
+        - There is a gap in the path for the current. You lay a metal spoon across the gap, then a plastic one. Which one closes the path?
   series:
     title: Why does only one lamp go out?
     principle: You switch off the kitchen light, but the bedroom stays lit. Each light in a flat has its own branch, its own path for the current. A switch breaks only its own branch, so current keeps flowing through the others. Lights in a row on a single path all go out, though, because one gap breaks the whole path.
     cases:
-      series-bulbs:
+      christmas-lights:
         - Old Christmas lights
         - The little bulbs sat in a row on a single path. When one burnt out, the whole string went dark.
       model-lighting:
-        - Lights at home
-        - The kitchen switch breaks only the kitchen branch. Current still flows to the bedroom, and the light there stays on.
-      one-way-lights:
-        - Bike light
-        - An LED lets current through one way only. In the picture, turn the LED round and no current passes. The single path has a gap, so the light stays dark. Fit batteries by their marks.
+        - Paper house
+        - On paper, the kitchen and the bedroom each have their own branch. You break the path in the kitchen. Which way can your finger now get from + to −?
+      stair-light:
+        - Light on the stairs
+        - One lamp has a switch downstairs and another upstairs. You switch it on downstairs. What will the upstairs switch then do to the path of the current?
     sketch: Draw a switch that turns off only one bulb.
   cells:
     title: What drives current along a wire?
-    principle: Current will not flow on its own; something must push it. In a lemon, zinc from the nail slowly dissolves in the sour juice, and that change drives the current. An AA battery also uses up zinc. In a solar cell, light drives the current. A weaker push lets less current through, so a light or motor gets weaker.
+    principle: You put a battery in a hand fan and the blades spin. Current will not flow on its own; something must push it. In an AA battery, zinc is slowly used up, and that change pushes the current along the wire. In a solar cell, light pushes it. A weaker push lets less current through, so the blades spin more slowly.
     cases:
-      lemon-battery:
+      remote:
         - Batteries in a remote
         - Two cells sit in a row in the remote. Their pushes add up when the plus of one is joined to the minus of the other. That is why you fit them by the + and − marks.
-      solar-electricity:
-        - Garden lamp
-        - In the daytime, light on the cell drives current into a battery. In the shade it gets less light, so it shines for less time at night.
-      electric-car:
-        - Car with an old battery
-        - A worn battery drives less current into the motor. The car runs more slowly. How long will a new one last?
-    sketch: Draw what pushes the current in your favourite toy.
+      lemon-battery:
+        - Lemon battery
+        - Sour juice slowly dissolves zinc from a nail. This change pushes current too. How many lemons in a row will light a red LED?
+      hand-cranked-dynamo:
+        - Wind-up torch
+        - The crank turns a magnet beside a coil of wire. The moving magnet pushes current through the bulb. What will the light do when you speed up?
   safety:
     title: Why batteries yes, but sockets never?
-    principle: Current can pass through your body too. How much depends on how hard something pushes it. Two AA batteries push gently, so your skin lets through too little current to feel. A socket pushes many times harder, so its current could pass through you and hurt you badly. Never push anything into a socket.
+    principle: Current can pass through your body too. How much depends on how hard something pushes it. Two AA batteries push gently, so your skin lets through too little current to feel. A socket pushes many times harder, so its current could pass through you and hurt you badly. So never push anything into a socket.
     cases:
-      conductivity-tester:
+      lamp-cable:
         - Lamp cable
-        - The plastic round the wires does not conduct, so it keeps the strong current from the socket inside. Do not hold a torn cable; show it to an adult.
+        - The plastic round the wires does not conduct, so it keeps the strong current from the socket inside. Do not touch a torn cable; show it to an adult.
       bath:
         - Hairdryer by the bath
         - Current passes through wet skin more easily than through dry skin. That is why a hairdryer or charger does not belong by the bath.
@@ -60,57 +58,56 @@ lessons:
     sketch: Draw three things that run on batteries and three that plug into a socket.
   charge:
     title: What lifts paper without glue?
-    principle: You take off a hat and your hair stands up. When two materials touch and separate, tiny particles called electrons can move from one to the other, leaving them charged.
+    principle: You comb your hair and it flies after the comb. Rubbing moves tiny particles called electrons from one to the other. So the comb and the hair have opposite charges, and opposite charges attract. The comb can pull a scrap of paper too. The opposite charges in it shift closer to the comb, so the comb pulls it up.
     cases:
-      static-comb:
-        - Combing your hair
-        - A charged comb can attract uncharged paper. The positive and negative charges in the paper shift slightly apart.
-      charged-pendulum:
+      hat-hair:
         - Hat hair
-        - Strands of hair with the same kind of charge push each other away. They can stick out in different directions.
-      wrap:
-        - Wrapping lunch
-        - Thin cling film can become charged as it comes off the roll. It clings to your fingers and is hard to smooth out.
-    sketch: Draw the path a scrap takes to the comb.
+        - The hat rubbed against your hair, so every strand has the same charge. Like charges push each other away. That is why each hair sticks out a different way.
+      static-comb:
+        - Comb and paper scraps
+        - Comb dry hair, then lower the comb over a scrap of paper. From what height will the scrap jump up to it?
+      bristling-plastic-octopus:
+        - Plastic-bag octopus
+        - You stroke it with a sock and its tentacles become charged. What will they do when you lift it? And when you bring your hand close?
+    sketch: Draw two charged hairs and use arrows to show which way they will move.
+  magnetic-poles:
+    title: Why do magnets sometimes push apart?
+    principle: Two carriages with magnets come close and click together. You turn one round and they will not couple. Every magnet has two different ends, called poles. Unlike poles attract and like poles push apart. Turning the carriage brought like poles together, so the carriages push apart.
+    cases:
+      compass:
+        - Compass on a hike
+        - A compass needle is a small magnet. The Earth acts like a giant magnet and turns the needle. That is how you can tell where north is.
+      pole-map:
+        - Compass by a magnet
+        - Up close, a big magnet turns the compass needle. Go round it with a compass. Where will the red end point at each pole?
+      bumpy-fridge-magnets:
+        - Fridge magnets go for a ride
+        - The dark side of a bendy magnet has stripes of both poles, one after the other. How will two magnets slide over each other when you turn one sideways?
+    sketch: Draw a train of three carriages. How will you turn the magnets so it holds together?
   magnets:
     title: What sticks to a magnet?
-    principle: Paper clips jump to the magnet before it touches them. Iron is full of tiny magnets. The magnet turns them all the same way, so it pulls the iron. Most steel is mainly iron. In aluminium and in some stainless spoons nothing lines up like that.
+    principle: A nail jumps to the magnet before it touches it. Iron is full of tiny magnets, each pointing its own way. The big magnet turns them all the same way, with the opposite pole towards it. So it pulls the iron. Steel is mainly iron. In some metals nothing lines up like this.
     cases:
-      magnetic-maze:
+      fridge:
         - Art on the fridge
         - A magnet pulls on the steel door through paper. It presses the picture against the door and friction holds it up.
       magnetic-sorter:
-        - Foil and a paper clip
-        - Foil is metal too, but it is made of aluminium. An ordinary magnet can lift a steel clip but cannot lift the foil.
-      clip-chain:
-        - Clips on a desk
-        - Near a pole the tiny magnets in a steel clip line up. The clip becomes a magnet itself and pulls the next one. How many clips will the chain hold?
-    sketch: Draw what a magnet lifts from a pile of metal.
-  magnetic-poles:
-    title: Why do magnets sometimes push apart?
-    principle: Two carriages roll together. Click! Turn one around and they will not couple. Each magnet has two poles. Like poles repel and unlike poles attract. In the picture like poles have matching colours.
-    cases:
-      compass-north:
-        - Compass on a hike
-        - A compass needle is a small magnet. The Earth acts like a giant magnet, so the needle's N end turns to the north.
-      pole-map:
-        - Needle by a magnet
-        - Hold a compass near a bar magnet. At the S pole the needle’s N end points towards the magnet, at the N pole away from it. That shows you which pole is which.
-      magnetic-train:
-        - Toy railway
-        - Two matching poles facing each other can set a light carriage rolling even before the other touches it.
-    sketch: Turn one carriage. Which way will they roll?
+        - Magnetic sorter
+        - A paper clip, foil, a coin and a key are all metal. In which of them will the tiny magnets line up, so that the magnet lifts it?
+      bristly-magnet-bottle:
+        - Hedgehog in a bottle
+        - The bottle holds bits of pipe cleaner with steel inside. The magnet turns them into small magnets. Where will the hedgehog grow the most spines?
+    sketch: Draw a pile of things from the kitchen and circle what a magnet will lift.
   electromagnet:
-    title: Can a wire work like a magnet?
-    principle: 🧑 An adult holds a kit wire just above a compass, along the needle, and switches on the current. The needle turns, though the wire does not touch it. Current in the wire makes a magnetic field, so it turns the needle. Wind the wire into a coil and the fields of all the turns add up. Switch off the current and the field disappears.
+    title: How does a crane lift a car without a hook?
+    principle: A scrapyard crane lowers an iron disc onto a car. Wire is wound round the iron in a coil. Current in the wire makes a magnetic field around it, so the coil and the iron become a strong magnet. It pulls up the steel car. The driver switches off the current, the field disappears and the car drops.
     cases:
-      current-compass:
-        - Needle by a cable
-        - The wire runs just above the needle, along it. When current flows through the wire, the needle may swing away. When you switch off, it turns back to the north.
+      fan-motor:
+        - Motor in a hand fan
+        - The motor has a coil between magnets. Current makes the coil a magnet, the magnets spin it, and the blades spin with it.
       nail-electromagnet:
-        - Scrapyard crane
-        - A big electromagnet is a coil of wire round iron. It can lift a whole old car. The crane driver switches off the current and the car drops.
-      reversing-motor:
-        - Motor in a toy
-        - A motor has a coil between magnets. Current makes the coil a magnet, and the magnets spin it. 🧑 An adult switches off, swaps the leads, and it spins the other way.
-    sketch: Draw where the needle turns when the current flows the other way.
+        - Crane made from a nail
+        - Wind wire round a nail. An adult switches on the current. How many clips will you lift with 10 turns and how many with 20?
+      current-compass:
+        - Current and needle
+        - A compass needle is a small magnet. Above it runs a wire with no current. What will the needle do when current flows through the wire?

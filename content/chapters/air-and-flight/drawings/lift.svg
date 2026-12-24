@@ -3,17 +3,18 @@
     <path id="cloud" d="M0 57Q4 28 43 33C54 -15 120 -12 130 30Q164 22 179 57Z" fill="#FFFFFF" stroke="none"/>
   </defs>
   <rect width="1000" height="360" rx="28" fill="#E3F0FF"/>
-  <use xlink:href="#cloud" x="60" y="270"/>
-  <use xlink:href="#cloud" x="790" y="30"/>
+  <use xlink:href="#cloud" x="60" y="282"/>
+  <use xlink:href="#cloud" x="800" y="26"/>
+  <g stroke="#4A6273" stroke-width="5" stroke-linejoin="round">
+    <path d="M270 130L716 146L664 194Z" fill="#DCE6EE"/>
+    <path d="M270 130L664 194L668 256Z" fill="#B9C9D6"/>
+    <path d="M270 130L664 194L560 262Z" fill="#FFFFFF"/>
+  </g>
   <g fill="none" stroke="#1C62A4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M40 70H260Q500 60 660 130Q730 165 800 215"/>
-    <path d="M771 212L800 215L788 189"/>
-    <path d="M40 240H260Q520 245 700 270Q760 280 820 310"/>
-    <path d="M791 311L820 310L804 286"/>
+    <path d="M40 60H300Q640 62 760 120Q850 164 910 232"/>
+    <path d="M904 201L910 232L881 221"/>
+    <path d="M40 180H210Q380 206 520 288Q580 322 660 336"/>
+    <path d="M636 316L660 336L630 346"/>
   </g>
-  <g stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M300 168Q480 140 700 225Q480 172 300 180Z" fill="#FFFBEF"/>
-    <circle cx="306" cy="174" r="13" fill="#8BAFBF"/>
-  </g>
-  <path d="M500 166V92l-18 21m18 -21 18 21" fill="none" stroke="#066E69" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M500 160V32l-20 24m20 -24 20 24" fill="none" stroke="#066E69" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

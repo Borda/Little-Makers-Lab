@@ -1,35 +1,61 @@
 title: Zvuky a vibrace
 question: Co se chvěje, když slyšíš zvuk, a jak ho můžeš ztišit?
-invitation: Slyšíš kroky za dveřmi a cítíš je v podlaze. Co se od bot dostalo až k tobě?
+invitation: Struna drnčí, komár píská u ucha, za dveřmi jdou kroky. Co z nich dorazí až k tobě?
 lessons:
   vibration:
     title: Proč struna vypadá rozmazaně?
-    principle: Brnkneš a struna se tak rychle chvěje sem a tam, že ji vidíš rozmazaně. Rozkmitá i tělo kytary a od něj se vzduchem šíří zvuk až k tobě. Čím rychleji se struna chvěje, tím vyšší tón slyšíš.
+    principle: Brnkneš a struna se chvěje sem a tam tak rychle, že ji vidíš rozmazaně. Při každém kmitu strčí do vzduchu kolem sebe. Tyhle nárazy vzduch donese až k uchu, a proto slyšíš tón.
     cases:
+      humming-throat:
+        - Bzučení v krku
+        - Když zpíváš, taky se musí něco chvět. Polož prsty na krk. Bzuč jako včela a pak syč jako had. Kdy něco ucítíš?
+      loudspeaker:
+        - Reproduktor
+        - Kulatá blána reproduktoru kmitá dopředu a dozadu a strká do vzduchu. Když hraje, ucítíš její chvění prsty.
       rice-drum:
-        - Bubínek
-        - Po úderu se blána rozkmitá. Zrnka rýže položená na bláně proto na chvilku vyskočí do vzduchu.
-      vibrating-ruler:
-        - Pravítko na stole
-        - Krátký konec přečnívající přes hranu se chvěje rychleji než dlouhý. Proto uslyšíš vyšší tón.
-      rubber-band-guitar:
-        - Kytara z krabičky
-        - Při brnknutí na gumičku zahlédneš chvění. Tón závisí na tom, jak je gumička dlouhá, těžká a napnutá.
-    sketch: Nakresli dvě krajní polohy struny.
+        - Bubínek s rýží
+        - Napnutá fólie kmitá jako blána bubnu. Zrnka rýže na ní ti to ukážou. Kam ťukneš, aby vyskočila nejvýš?
+  sound-travel:
+    title: Jak se klepání dostane až k uchu?
+    principle: Někdo zaťuká na dveře. Dřevo se zachvěje a strčí do vzduchu v pokoji. Stlačený vzduch strčí do dalšího, a tak stlačení doběhne až k tvému uchu. Stejně k tobě dojdou kroky za dveřmi, vzduchem i podlahou.
+    cases:
+      cup-telephone:
+        - Telefon z kelímků
+        - Mluvíš do kelímku a jeho dno se chvěje. Napnutý provázek přenese chvění až na dno druhého kelímku. Co uslyšíš, když provázek povolíš?
+      spring-wave:
+        - Pružina na podlaze
+        - Šťouchni do konce pružiny. Stlačené závity strčí do dalších, stejně jako to dělá vzduch. Kam se vydá jeden označený závit?
+      window-rain:
+        - Déšť na parapetu
+        - Každá kapka krátce rozkmitá plech. Chvění může projít i rámem okna, a tak slyšíš déšť i za zavřeným oknem.
   pitch:
     title: Proč komár píská a čmelák bručí?
     principle: Komár mávne křídly za vteřinu mnohem víckrát než čmelák. Každé mávnutí strčí do vzduchu, a proto k uchu běží nárazy hustěji a tón zní výš. Ucho slyší nárazy jako tón až od asi dvaceti za vteřinu.
     cases:
       comb-siren:
         - Hřeben a proužek
-        - Táhni proužkem po zubech hřebenu. Každý zub cvakne. Jak rychle musíš táhnout, aby se cvaky slily v tón?
+        - Táhni proužkem po zubech hřebenu. Každý zub cvakne. Při rychlejším tahu běží cvaky hustěji. Jak zazní pomalý a jak bleskový tah?
       straw-flute:
         - Píšťala z brčka
-        - Foukáš přes okraj brčka a vzduch uvnitř se chvěje. Kratší sloupec vzduchu kmitá rychleji. Které brčko proto zapíská nejvýš?
-      water-xylophone:
-        - Sklenice s vodou
-        - Ťukneš lžičkou a sklo se chvěje. Voda u stěny kmitá s ním a zatěžuje ho. Zatížené sklo kmitá pomaleji. Zní plnější sklenice výš, nebo hlouběji?
+        - "Foukáš přes okraj brčka a vzduch uvnitř se chvěje. V každém brčku jinak rychle. Které zapíská nejvýš: dlouhé, nebo krátké?"
+      guitar-string:
+        - Prst na struně
+        - Kytarista přitiskne strunu ke krku kytary. Chvěje se pak jen její kratší část, a to rychleji. Proto tón zní výš.
     sketch: Nakresli čárkami cvaky hřebenu při pomalém a při rychlém tahu.
+  louder:
+    title: Proč má kytara tak velké břicho?
+    principle: Tenká struna strčí jen do trochy vzduchu, a tak je sama skoro potichu. Její chvění ale přejde na velkou přední desku kytary. Deska strčí do spousty vzduchu naráz, a proto slyšíš tón silněji.
+    cases:
+      clucking-cup:
+        - Kdákající kelímek
+        - "Vlhká utěrka drhne o provázek a ten se chvěje. Kelímek se chvěje s ním a strčí do víc vzduchu. Který tah zakdáká: krátký, nebo dlouhý?"
+      resonance-box:
+        - Pravítko a krabička
+        - Nasaď si brýle a brnkni na pravítko ve vzduchu. Pak ho lehce opři o víko krabičky a brnkni znovu. Kdy strčí do víc vzduchu?
+      phone-table:
+        - Telefon na stole
+        - V ruce telefon vibruje potichu. Na stole se s ním chvěje celá deska. Ta strčí do víc vzduchu, a proto telefon bručí hlasitěji.
+    sketch: Nakresli vlastní nástroj, který bude hrát nahlas. Která jeho část bude velká?
   echoes:
     title: Kdo ti odpoví z druhé strany hřiště?
     principle: Tleskneš a za chvilku slyšíš další tlesknutí. Je to ozvěna. Zvuk potřebuje čas, aby doletěl ke vzdálené zdi, odrazil se a vrátil se k tobě.
@@ -42,33 +68,17 @@ lessons:
         - Kmitej švihadlem přivázaným ke sloupku. Vlna doběhne ke sloupku a odrazí se zpátky jako tlesknutí od zdi. Kde se švihadlo skoro nehýbe?
       wall-echo:
         - Zeď na hřišti
-        - Na hřišti zaslechneš po tlesknutí ještě jedno. Když popojdeš ke zdi, má zvuk kratší cestu. Uslyšíš ho zvlášť?
-    sketch: Nakresli cestu tlesknutí tam a zpátky.
+        - Tleskáš pořád blíž ke zdi, a zvuk má čím dál kratší cestu tam a zpátky. Odkud ještě uslyšíš dvě tlesknutí?
   damping:
-    title: Jak utišíš chvění?
-    principle: Brnkni na konec pravítka, který vyčnívá přes stůl. Teď se ho lehce dotkni. Při každém zhoupnutí mu prst odebere část energie a tón rychle zanikne.
+    title: Jak umlčíš drnčící pravítko?
+    principle: Brnkni na konec pravítka, který vyčnívá přes stůl. Teď se ho lehce dotkni. Prst ho při každém kmitu přibrzdí a vezme mu kus pohybu. Kmity se zmenšují, a zvuk proto rychle zmizí.
     cases:
-      paper-kazoo:
-        - Bzučení v trubičce
-        - Když do trubičky broukáš, rozechvěješ papír na konci. Zkus se ho lehce dotknout. Co teď slyšíš?
-      vibration-isolation:
-        - Podložka na stole
-        - Ťukneš na krabičku a chvění běží až do stolu. Měkká houbička pod krabičkou se stlačuje a část chvění pohltí. Ucítíš pak ve stole slabší chvění?
       damped-bell:
-        - Zvonek na kole
-        - Po úderu se kovový zvonek chvěje a zvoní. Prst mu při každém kmitu vezme kus pohybu, a zvonek proto rychle ztichne.
-    sketch: Nakresli, jak se pohyb pravítka zmenšuje.
-  sound-travel:
-    title: Jak se klepání dostane až k uchu?
-    principle: Někdo zaťuká na dveře. Dřevo se zachvěje a strčí do vzduchu v pokoji. Stlačený vzduch strčí do dalšího, a tak stlačení doběhne až k tvému uchu. Stejně k tobě dojdou kroky za dveřmi, vzduchem i podlahou.
-    cases:
-      cup-telephone:
-        - Telefon z kelímků
-        - Mluvíš do kelímku a jeho dno se chvěje. Napnutý provázek přenese chvění až na dno druhého kelímku. Co uslyšíš, když provázek povolíš?
-      spring-wave:
-        - Pružina na podlaze
-        - Šťouchni do konce pružiny. Závity se nahrnou k sobě a shluk běží až na druhý konec. Stejně vzduchem k uchu běží vlna stlačení.
-      rain-stick:
-        - Déšť na parapetu
-        - Každá kapka krátce rozkmitá plech. Chvění může projít i rámem okna, a tak slyšíš déšť i za zavřeným oknem.
-    sketch: Nakresli cestu zvuku od dveří k uchu.
+        - Zvonící poklička
+        - Dospělý drží pokličku na provázku. Zlehka na ni ťukni a počítej, než ztichne. Do kolika napočítáš, když na okraj přiložíš prst?
+      quiet-box:
+        - Budík v krabici
+        - "Tikání k tobě nese vzduch. I vzduchu jde vzít kus pohybu. Kdy budík v krabici tiká nejslaběji: bez víka, s víkem, nebo s ručníkem?"
+      cymbal:
+        - Bubeník a činel
+        - Po úderu se činel chvěje a dlouho zní. Bubeník ho chytí prsty. Ty mu vezmou pohyb, a činel proto rychle ztichne.

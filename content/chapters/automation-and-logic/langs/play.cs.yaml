@@ -41,8 +41,8 @@ mail-queue:
   family: Přiřaď dopisům domácí adresáty a oznamuj, kdo dostane poštu jako první.
   discovery: Prohoď jen první dva příchozí dopisy a zopakuj obě pravidla. Která dvě místa v doručených řadách si dopisy vymění?
 closing-door:
-  family: Vymysli, co je za dvířky, a při zavírání ohlas, jestli otvor zmizel celý.
-  discovery: Porovnej časy při dvou počtech mincí se stejným startem. Je rozdíl mezi nimi větší než rozdíl mezi opakováními?
+  family: Schovej do krabice malou hračku a při zavírání ohlas, jestli otvor zmizel celý.
+  discovery: Porovnej počty mincí v sáčku pro dva náklady. Je rozdíl mezi nimi větší než rozdíl mezi opakováními?
 traffic-lights:
   family: Buď hlasem papírové křižovatky a oznamuj, která světla zrovna svítí.
   discovery: Od karty 1 porovnej stejně dlouhý jeden stisk a dva kratší stisky. Jak se liší konečná karta, když šipka čeká na každé puštění?
@@ -68,11 +68,20 @@ tilt-counter:
   family: Při čtení karet hraj rozhodčího a tleskni za každý bod.
   discovery: Porovnej dvě řady se stejným počtem šikmých karet, jednou vedle sebe a jednou oddělených rovnou kartou. Co se stane s počtem bodů?
 replaying-excavator:
-  family: Najdi na páscích první řádek, kde se dírky liší. Ukaž, co se má změnit na bagru. Ověř to při přehrávání od A0 a B0.
-  discovery: V zápisech obou pásků najdi první řádek, kde se lopata ocitla jinde. Co se tam liší na pásku?
+  family: Najdi na páscích I a II první řádek, kde se dírky liší. Ukaž, který kloub bagru se tam pohne jinak. Ověř to při jízdě. Začni s A i B na 7 ml.
+  discovery: Pusť pásek I a potom pásek II bez kuličky. U kterého řádku se lopata poprvé pohne jinak? Co se tam liší na pásku?
 two-lever-digger:
   family: Představ si, co by bagr na stavbě vyklápěl. Na nákresu ukaž jeho cíl.
   discovery: Srovnej záznamy pro každou páku zvlášť a obě spolu. Který pohyb lopaty vedle terče v zápisu chybí?
 rung-climber:
-  family: Vyber příčku, kam by měl lezec za pět otoček dojít. Který otvor zvolíš? Porovnej cíl se skutečnou příčkou.
-  discovery: Porovnej zápisy pro oba otvory při pěti otočkách. Které nastavení má víc skluzů a doputovalo dál i přesto?
+  family: Vyber příčku, kam by měl lezec za pět otoček dojít. Kterou díru zvolíš? Porovnej cíl se skutečnou příčkou.
+  discovery: Vyděl obě výsledná čísla pěti. Kolik příček přidá jedna otočka s vnitřní dírou a kolik s vnější?
+rolling-sorter:
+  family: "Zahrajte si na třídicí stroj. Jeden podává hračky větší než pěst, ostatní předem ukážou na kopec, nebo na krabici."
+  discovery: "Najdi doma věc, kterou kopec jednou pustí a jednou si nechá. Jak ji musíš otočit?"
+sock-shoe-order:
+  family: "Zahrajte si na oblékací stroj. Jeden potají vybere pořadí karet, druhý vsedě poslechne. Ostatní podle špičky uhodnou, která karta byla první."
+  discovery: "Přidej kartu s čepicí. Kam všude ji můžeš dát, aby noha dopadla pořád stejně?"
+ball-keeper-tray:
+  family: "Jeden má zavřené oči a drží tác, druhý mu šeptá, kam ho naklonit. Dovedete spolu zvířátko domů? Pak si role vyměňte."
+  discovery: "Zavři oči a nakláněj tác pomalu. Poznáš podle zvuku a podle rukou, u kterého okraje míček je? Ukaž tam a podívej se."

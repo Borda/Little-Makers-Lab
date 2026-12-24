@@ -1,6 +1,6 @@
 title: Světlo a barvy
 question: Jak z malého králíka uděláš na zdi obra?
-invitation: Ve výloze vidíš sebe i hračky za sklem. Jakými cestami se k tobě světlo dostalo?
+invitation: Ve výloze vidíš sebe i hračky, v mlze zářící pruh baterky a na trávě svůj stín. Jakými cestami světlo letělo?
 lessons:
   shadows:
     title: Kdy králíkovi narostou uši?
@@ -8,14 +8,55 @@ lessons:
     cases:
       shadow-theatre:
         - Stínové divadlo
-        - Otoč medvídka bokem. Když se stíny uší překryjí, divák uvidí jen jedno ucho.
-      growing-shadow:
+        - Medvídek na jevišti zastaví světlo a na plátně vznikne jeho stín. Kolik uší uvidí divák, když medvídka otočíš bokem?
+      projector:
         - Stín u projektoru
-        - Projdeš těsně před projektorem a tvůj stín zakryje skoro celé plátno. U plátna by byl jen o trochu větší než ty.
+        - Projdeš těsně před projektorem a zachytíš hodně paprsků. Tvůj stín zakryje skoro celé plátno. U plátna by byl jen o trochu větší než ty.
       pinhole-camera:
         - Mezera v závěsu
-        - Proužek světla dopadne přes škvíru na protější stěnu. Co uvidíš, když světlo projde jen malou dírkou?
+        - Světlo letí škvírou rovně, a tak na protější stěně vidíš jen proužek. Co uvidíš, když světlo projde jen malou dírkou?
     sketch: Nakresli stín loutky těsně u zdi.
+  reflection:
+    title: Jak světlo zahne za roh?
+    principle: Květinu za plotem nevidíš. Světlo od ní ale letí i nad plotem, až narazí na šikmé zrcátko. To ho odrazí dolů. Druhé šikmé zrcátko ho odrazí k tvému oku, a proto květinu uvidíš.
+    cases:
+      dancing-light-spot:
+        - Prasátko na zdi
+        - Hladký alobal odrazí světlo baterky na jedno místo zdi. Nakláněj ho a prasátko tančí. Co s ním udělá zmačkaný alobal?
+      spoon-mirror:
+        - Lesklá lžíce
+        - Dutá strana lžíce odráží paprsky k sobě, až se překříží. Co se pak stane s tvým obrazem? Porovnej obě strany lžíce.
+      shop-window:
+        - Výloha obchodu
+        - Sklo část světla propustí a část odrazí. Proto ve výloze vidíš hračky i sebe. Když v obchodě zhasnou, tvůj odraz vynikne.
+    sketch: Nakresli, jak zrcátkem pošleš světlo baterky pod postel.
+  light-paths:
+    title: Jak můžeš znovu uvidět schovanou minci?
+    principle: Minci v misce ti zakrývá okraj. Když přiliješ vodu, světlo od mince se na hladině ohne. Některé paprsky teď projdou nad okrajem až do tvého oka, a proto minci zase uvidíš.
+    cases:
+      coin-refraction:
+        - Mince v misce
+        - Přilévej vodu po troškách a nehýbej hlavou. Která část mince se ukáže první?
+      pool-floor:
+        - Dno bazénu
+        - Světlo od dlaždic se na hladině ohne. Shora se ti proto dno zdá blíž, než opravdu je. Do vody jdi jen s dospělým, je hlubší, než vypadá.
+      light-guide:
+        - Svítící pravítko
+        - Světlo v pravítku narazí na hladkou stěnu tak šikmo, že se neohne ven, ale odrazí se dovnitř. Stejně putuje optickým vláknem. Kde z pravítka vyjde ven?
+    check: Odkud uvidíš minci i v prázdné misce? Nakresli misku a od mince veď rovnou čáru těsně nad okrajem. Kam dáš oko?
+  magnification:
+    title: Co udělá kapka s písmenem?
+    principle: Na drobný tisk se díváš přes kapku vody na fólii. Kapka má oblý povrch, a ten ohne světlo od okrajů písmene. Do oka přijde z větší šířky, jako by písmeno bylo větší.
+    cases:
+      droplet-lens:
+        - Písmeno pod kapkou
+        - Dívej se shora přes jednu kapku. Pak do ní kápni druhou. Jak se písmeno změní?
+      reading-magnifier:
+        - Drobné písmo na obalu
+        - Sklo lupy je oblé jako kapka. Ohne světlo od písmen, a tak přečteš i nejmenší řádek na obalu.
+      bug-viewer:
+        - Hmyz pod lupou
+        - Lupa ve víčku kelímku ohne světlo od nohy brouka stejně jako kapka. Oko pak vidí nohu větší a rozezná drobné články. Co poznáš ze strany bez lupy?
   scattering:
     title: Proč je v mlze vidět paprsek baterky?
     principle: Za jasné noci paprsek baterky z boku skoro nevidíš. Světlo letí rovně dál a do očí ti nemíří. V mlze ho drobné kapičky vody rozhodí do všech stran. Část doletí i k tobě, a tak vidíš celou dráhu paprsku.
@@ -25,68 +66,24 @@ lessons:
         - V čisté vodě je paprsek z boku slabý. Částečky mléka rozhazují světlo do stran jako kapičky v mlze. Jak se dráha změní, když přidáš víc kapek?
       translucent-window:
         - Matné sklo v koupelně
-        - Každé místo matného skla dostane světlo z celého kousku věci za ním. Čím dál věc je, tím větší kousek se slije. Proto poznáš jen dlaň na skle.
+        - Drsné sklo rozhazuje světlo do stran jako mlha. Polož na ně zezadu dlaň a pomalu ji oddaluj. Kdy už prsty nepoznáš?
       sky:
         - Modrá obloha
         - Vzduch rozhazuje modré světlo ze slunce víc než červené. Proto k tobě modré přilétá z celé oblohy. Při západu se modré cestou rozhází a zbude rudé slunce.
-    sketch: Nakresli, kudy letí světlo od kapičky do tvého oka.
-  reflection:
-    title: Jak světlo zahne za roh?
-    principle: Přes plot nevidíš. V periskopu se světlo odrazí od horního zrcátka dolů. Druhé zrcátko ho pošle do tvých očí a ty uvidíš i za plot.
-    cases:
-      mirror-butterfly:
-        - Motýl u zrcátka
-        - K obrázku jednoho křídla přibude v zrcátku druhé. Každá tečka se zdá stejně daleko za zrcátkem jako před ním.
-      spoon-mirror:
-        - Lesklá lžíce
-        - Dutá strana lžíce odráží paprsky k sobě, až se překříží. Co se pak stane s tvým obrazem? Porovnej obě strany lžíce.
-      ghost-box:
-        - Výloha obchodu
-        - Sklo část světla propustí a část odrazí. Proto ve výloze vidíš hračky i sebe. Když v obchodě zhasnou, tvůj odraz vynikne.
-    sketch: Šipkami ukaž cestu světla do oka.
-  magnification:
-    title: Co udělá kapka s písmenem?
-    principle: Nad drobný tisk dáš fólii s kapkou vody. Kapka je uprostřed silnější než u kraje a mění směr světla. Když je tisk dost blízko, kapka funguje jako lupa a písmena vypadají větší.
-    cases:
-      droplet-lens:
-        - Písmeno pod kapkou
-        - Podívej se na stejné písmeno pod kapkou a vedle ní. Kde se ti zdá větší?
-      reading-magnifier:
-        - Drobné písmo na obalu
-        - Lupa je jako kapka uprostřed silnější. Paprsky od krajů písmene ohne tak, že ti do oka přijdou víc rozevřené. Písmeno pak vypadá větší.
-      bug-viewer:
-        - Hmyz pod lupou
-        - Lupa ve víčku kelímku ohne paprsky od nohy brouka stejně jako kapka. Oko pak vidí nohu větší a rozezná drobné články. Co poznáš ze strany bez lupy?
-    sketch: Nakresli stejné písmeno pod kapkou i vedle ní.
-  light-paths:
-    title: Jak můžeš znovu uvidět schovanou minci?
-    principle: V misce je mince. Za okrajem ji nevidíš. Když přiliješ vodu, světlo od mince při přechodu z vody do vzduchu změní směr. Některé paprsky teď přes okraj doletí až do tvého oka.
-    cases:
-      coin-refraction:
-        - Dno bazénu
-        - Paprsky od dlaždic se na hladině lámou. Když se díváš shora, dno se ti zdá blíž.
-      straw:
-        - Brčko ve sklenici
-        - Brčko v čaji vypadá u hladiny zlomené. Světlo od spodní části se na hladině láme, a proto ji vidíš jinde, než opravdu je.
-      light-guide:
-        - Svítící pravítko
-        - Světlo v pravítku narazí na hladkou stěnu tak šikmo, že ven neprojde. Odrazí se dovnitř a běží až na konec. Tak putuje světlo i v optických vláknech.
-    sketch: Vyznač, kde se paprsek láme.
-    check: Přikresli do obrázku oko níž. Uvidí minci přes okraj prázdné misky? Zkus spojit oko s mincí rovnou čarou.
+    sketch: Nakresli, co uvidíš z boku, když auto v mlze rozsvítí světla.
   pigments:
     title: Kde se v barvě vzala zelená?
-    principle: Ve žluté temperě rozmícháš kapku modré. Žlutá pohltí hlavně modré světlo, azurová modrá hlavně červené. Obě barvy nechají část zeleného světla odrazit. Ve směsi ho může zbýt nejvíc, a tak se od papíru vrátí do tvých očí.
+    principle: Do žluté tempery kápneš modrou a barva zezelená. Bílé světlo je směs barev. Žlutá z něj pohltí hlavně modré světlo, azurová modrá hlavně červené. Zelené vracejí obě, a tak ho od směsi doletí do oka nejvíc.
     cases:
       colour-mixing:
         - Tráva na obrázku
-        - Na slunci a ve stínu má tráva různé odstíny. Namíchej si několik zelených a vyber, která se hodí kam.
+        - Na slunci a ve stínu má tráva různé odstíny. Každá kapka modré pohltí další kus světla. Kolik kapek dáš do trávy na slunci a kolik do stínu?
       colour-filters:
         - Barevné brýle
         - Červená skla brýlí propustí hlavně červené světlo a ostatní barvy pohltí. Jak pak vypadá bílý papír? A barevné čáry?
       felt-pens:
         - Fixy přes sebe
         - Přejeď žlutou fixou přes modrou čáru. Každá vrstva pohltí část světla a zbude hlavně zelené. Proto barvy na papíře s každou další vrstvou tmavnou.
-    sketch: Nakresli tři listy v různých odstínech zelené.
   light-mixing:
     title: Co se stane, když se potkají barevná světla?
     principle: Posvítíš barevnými baterkami na stejné místo bílé zdi. Zeď vrací do očí světlo všech baterek, a tak se světla sčítají a skvrna zjasní. Ve správném poměru mohou červené, zelené a modré světlo vypadat dohromady bíle. Barvy na paletě světlo pohlcují, proto jejich směs tmavne.

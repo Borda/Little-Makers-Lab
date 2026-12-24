@@ -62,3 +62,75 @@ play_discovery: What else can you discover?
 play_hint: Follow the guide with the adult help it calls for. Playing on your own? Compare the result with your prediction.
 play_print: Sheets for this chapter
 play_guess: My guess
+easier_label: "Easier start:"
+next_label: "Try next:"
+fix_heading: 🛠️ If it does not work
+opening:
+  why:
+    title: Why this book
+    lead: Children ask why ten times a day. This book does not answer straight away. It hands them cardboard, string and a question and lets them find out.
+    parts:
+      - icon: phases/predict
+        title: What we want
+        text: A child who gets up from the table after an experiment and starts looking for the same thing outside. On a slide, on a bike, in the kitchen or in a puddle.
+      - icon: phases/build
+        title: What the book offers
+        text: Short experiments with things you probably have at home. Many leave a toy or an instrument to show off and set going again.
+      - icon: phases/understand
+        title: What the book is not
+        text: It is not a textbook or a test. A wrong guess is a good start. Only when something turns out differently is there something to ask.
+    gains_title: What a child can take from it
+    gains:
+      - [Curiosity, They notice a thing they used to walk past and ask why.]
+      - [Skilful hands, "They measure, cut and glue and see at once whether it holds."]
+      - [Their own judgement, "They guess, try it out and correct the guess by what they saw."]
+      - [Patience, "When it fails the first time, they find out why and try again."]
+      - [Joy in showing, They show the experiment to a friend or a grandparent and explain it their own way.]
+      - [Time together, Half an hour at the table where everyone has something to do.]
+  principles:
+    title: What we build on
+    lead: Six principles decide every experiment in the book.
+    items:
+      - icon: phases/predict
+        title: Play sparks curiosity
+        text: An experiment starts with a surprise or a challenge. The child makes a choice of their own and is left with a new question.
+      - icon: phases/understand
+        title: The real world answers why
+        text: The child sees, feels or measures the cause. Then they find it in a real thing nearby. Words only name what they already know.
+      - icon: phases/build
+        title: The child is the maker
+        text: They guess, build, test and explain. An adult takes only what is dangerous.
+      - icon: actions/measure
+        title: The picture is the instruction
+        text: Every hand, tool, part and number means one thing. The steps should be clear even to a child who cannot read yet.
+      - icon: ages/child
+        title: The age is a promise
+        text: The age says when a child can most likely do it alone. An adult helps with a fifth of the work at most.
+      - icon: phases/improve
+        title: One experiment leads to the next
+        text: You can start the easier or the harder way. A related experiment waits at the end. Yet each one works on its own.
+  start:
+    title: How to begin
+    lead: You need not start at page one. Let your child choose a picture that catches their eye.
+    steps_title: Every experiment has five parts
+    steps:
+      - [phases/predict, Predict, "First the guess, then the build. Write the guess down."]
+      - [phases/build, Build, Pictures lead the way step by step.]
+      - [phases/test, Test, Only one thing changes. The result goes in the table.]
+      - [phases/understand, Understand, Go back to the guess and find the same thing around you.]
+      - [phases/improve, Improve, "An easier start, harder tasks and the experiment that follows."]
+    adult_title: Your part
+    adult:
+      - [Ask, "Instead of explaining, try: What do you think will happen? How will you tell?"]
+      - [
+          Let mistakes be,
+          "When it does not work, let your child search for a while. The part If it does not work helps too.",
+        ]
+      - [
+          Keep it safe,
+          "Fire, cutting, hot water and open water are your job. Always read the box for adults beforehand.",
+        ]
+      - [
+          Read the stamps,
+          "A coloured stamp means a finished check, a grey one is still waiting. Where the children stamp is missing, you will be among the first.",
+        ]
