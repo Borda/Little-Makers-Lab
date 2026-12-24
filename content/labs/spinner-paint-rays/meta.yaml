@@ -1,0 +1,14 @@
+version: v1.0
+model: spinner-paint-rays
+views:
+  preview: { position: [2, -28, 78], target: [2, 0, 3], scale: 74, size: [1440, 690] }
+  lab: { position: [2, -28, 78], target: [2, 0, 3], scale: 74, size: [1440, 690] }
+minutes: 25
+age: 4–12
+next: balance-bike-stop
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 15 cm
+comparison: drawings/comparison.svg

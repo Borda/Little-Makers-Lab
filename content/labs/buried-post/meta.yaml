@@ -1,0 +1,14 @@
+version: v1.0
+model: buried-post
+views:
+  preview: { position: [0, -92, 62], target: [0, 0, 6], scale: 100, size: [1440, 690] }
+  lab: { position: [0, -92, 62], target: [0, 0, 6], scale: 100, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: guyed-mast
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 / 13 cm
+comparison: drawings/depths.svg

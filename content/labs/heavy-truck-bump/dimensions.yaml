@@ -1,0 +1,18 @@
+# Centimetres. The foot of the board lies at zero and the truck drives towards positive x.
+board: [40, 20, 0.5]
+books: [14, 22, 6]
+board_on_books: 1.5
+# Rear axle measured along the board from its upper end.
+rear_axle_from_top: 4
+truck_length: 22
+truck_width: 10
+axle_spacing: 14
+rear_overhang: 4
+wheel: [2.0, 1.8]
+chassis_bottom: 1.9
+bed_floor: 4.2
+bed_height: 4.5
+bed_inside: [13, 9]
+bag: [12, 8, 2.4]
+tape_from_foot: 25
+box: [14, 22, 9]

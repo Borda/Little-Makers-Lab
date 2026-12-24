@@ -1,0 +1,14 @@
+version: v1.0
+model: newspaper-tear-direction
+views:
+  preview: { position: [5, -62, 72], target: [5, 0, 0], scale: 79, size: [1440, 690] }
+  lab: { position: [5, -62, 72], target: [5, 0, 0], scale: 79, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: diagonal-fabric
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 28 × 28 cm
+comparison: drawings/fibres.svg

@@ -1,0 +1,14 @@
+version: v1.0
+model: stork-stand
+views:
+  preview: { position: [40, -430, 105], target: [22, 0, 58], scale: 300, size: [1440, 630] }
+  lab: { position: [40, -430, 105], target: [22, 0, 58], scale: 300, size: [1440, 630] }
+minutes: 10
+age: 4–12
+next: mirrored-hands
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: "10"
+comparison: drawings/signals.svg

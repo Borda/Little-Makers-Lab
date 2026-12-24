@@ -1,0 +1,14 @@
+version: v1.0
+model: scented-leaf-rub
+views:
+  preview: { position: [-8, -52, 56], target: [3, 0, 10], scale: 44, size: [1440, 800] }
+  lab: { position: [-8, -52, 56], target: [3, 0, 10], scale: 46, size: [1440, 700] }
+minutes: 10
+age: 4–12
+next: mandarin-sections
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/scent-hairs.svg

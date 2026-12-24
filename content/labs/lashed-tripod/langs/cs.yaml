@@ -1,0 +1,72 @@
+title: Svázaná trojnožka
+question: 🔮 Odhadni – Kam až odjede zadní noha se 2 obtočeními šňůry? A se 6?
+materials:
+  - item: 🧶 Měkká šňůra
+    detail: 200 cm a 40 cm, tlustá 5 mm
+  - item: 🧦 Ponožka a 🥔 3 brambory
+    detail: asi 400 g
+  - item: 🟨 Lepicí páska
+tools:
+  - item: 🪵 3 tupé klacky či tyče
+    detail: 40 cm, tlusté 15 mm
+  - item: 📚 Těžká kniha
+    detail: dlouhá aspoň 24 cm
+  - item: 📏 Pravítko 30 cm, ✂️ nůžky a ✏️ tužka
+steps:
+  - Zavaž brambory do ponožky. Propleť klacky 2 obtočeními šňůry a konce svaž na mašli.
+  - Na hladké podlaze opři přední nohy o knihu. Zadní postav těsně za pásku, 30 cm od knihy.
+  - Zapiš všechny tipy. Zavěs ponožku, podepři ji dlaní a dlaň pomalu spusť. ✅ Změř mm od pásky k zadní noze a zapiš je.
+  - Sundej ponožku a trojnožku polož. Přidej 2 obtočení, zavaž a zkus to znovu. Pak přidej ještě 2.
+rows: [Obtočení, Můj tip (mm), Posun (mm)]
+variants: ["2", "4", "6"]
+reason: Vyšel ti tip? Ponožka tlačí nohy od sebe. Každé obtočení tiskne šňůru a klacky k sobě. Víc se o sebe třou, a tak nohy drží líp. Stejně drží pastelky, když je gumičkou ovineš vícekrát.
+help: Nařežte klacky, ustřihněte šňůry a konce šňůr oviňte páskou. Buďte poblízku. Šňůra nesmí na krk ani tělo. Na trojnožku se nikdo nevěší. Nepatří nad oheň.
+easier: Zkus jen 2 obtočení a ukaž, kam noha dojela.
+next: Stojan máš! Teď nakloň plachtu a počítej kapky.
+challenges:
+  child: O kolik mm se liší posun se 2 a 4 obtočeními? A se 4 a 6?
+  teen: Uvaž znovu 2 obtočení. Zbytkem šňůry je v obou mezerách mezi klacky 2× oviň shora dolů. Tipni posun a měř.
+how: 🛠️ Svaž trojnožku
+why: 💡 Pochop obtočení
+test: 🧪 Změř posun
+improve: 🚀 Vylepši trojnožku
+gap: Od knihy k pásce
+construction:
+  - [
+      "Zavaž ponožku",
+      "Dej do ponožky 3 brambory. Kratší šňůru ovaž nad nimi kolem ponožky a utáhni ji na dva uzly. Oba volné konce svaž dvěma uzly k sobě. Vznikne poutko.",
+    ]
+  - [
+      "Polož klacky a krátký konec",
+      "Srovnej horní konce klacků podle knihy. Delší šňůru polož na první klacek tak, aby 25 cm vedlo dolů. To je krátký konec. Ohni ji 2 cm pod vrškem doprava a ohyb přidrž palcem. Knihu pak odlož.",
+    ]
+  - ["Veď šňůru tam", "Dlouhý konec veď přes první klacek, pod druhým a přes třetí. Klacky nech ležet těsně u sebe."]
+  - [
+      "Veď šňůru zpátky",
+      "Obtoč třetí klacek. Pak veď konec pod třetím, přes druhý a pod prvním. Tam a zpátky je 1 obtočení. Přitáhni šňůru, ať leží rovně, ale netahej plnou silou.",
+    ]
+  - [
+      "Přidej druhé obtočení a zavaž",
+      "Veď šňůru znovu tam a zpátky, těsně pod prvním obtočením a přes krátký konec. Oba konce svaž na uzel a mašli jako tkaničku. Dlouhý zbytek šňůry nech volně ležet stranou od nohou.",
+    ]
+  - [
+      "Postav trojnožku",
+      "Přilep pásku na hladkou podlahu. Její vzdálenější okraj je 30 cm od knihy. Drž vršek a prostřední klacek odtáhni dozadu těsně za pásku. Krajní nohy opři o knihu, 20 cm od sebe.",
+    ]
+  - [
+      "Zavěs ponožku a spusť dlaň",
+      "Navlékni poutko shora na prostřední klacek, až sedne na obtočení. Ponožka visí mezi předními nohami. Podepři ji dlaní, pusť vršek a dlaň pomalu spusť. ⏳ Počkej, než napočítáš do pěti.",
+    ]
+  - [
+      "Změř posun a přidej obtočení",
+      "Nulu pravítka přilož k okraji pásky u zadní nohy. Zapiš mm k bližšímu okraji nohy. Nepohnula se? Zapiš 0. Leží ponožka na zemi? Změř to i tak. Pak ponožku sundej, trojnožku polož a srovnej klacky. Rozvaž mašli, přidej 2 stejná obtočení a zavaž. Zadní nohu vrať těsně za pásku. Nakonec šňůry ukliď.",
+    ]
+checks:
+  - [
+      "Šňůra jde přes dva klacky po sobě",
+      "Vrať dlouhý konec o jeden klacek. Pak ho veď střídavě pod klackem a přes klacek.",
+    ]
+  - [
+      "Přední nohy stojí dál od knihy",
+      "Sundej ponožku. Přisuň knihu až k předním nohám a zadní nohu vrať těsně za pásku.",
+    ]

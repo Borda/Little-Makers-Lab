@@ -1,0 +1,14 @@
+version: v1.0
+model: three-water-bowls
+views:
+  preview: { position: [0, -72, 50], target: [0, 3, 8], scale: 84, size: [1440, 690] }
+  lab: { position: [0, -72, 50], target: [0, 3, 8], scale: 84, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: mixing-water
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/temperatures.svg

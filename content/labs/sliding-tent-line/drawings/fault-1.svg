@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Gaps between the turns</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(-62 0) scale(1.35)">
+    <path d="M40 84H360" fill="none" stroke="#4E2A73" stroke-width="16"/>
+    <path d="M40 84H360" fill="none" stroke="#A57BD0" stroke-width="12.8"/>
+    <path d="M40 134H184C216 134 228 124 224 104L211 66" fill="none" stroke="#4E2A73" stroke-width="16"/>
+    <path d="M40 134H184C216 134 228 124 224 104L211 66" fill="none" stroke="#A57BD0" stroke-width="12.8"/>
+    <path d="M135 102L122 66" fill="none" stroke="#4E2A73" stroke-width="16"/>
+    <path d="M135 102L122 66" fill="none" stroke="#A57BD0" stroke-width="12.8"/>
+    <path d="M290 102L236 62C228 50 234 40 236 20" fill="none" stroke="#4E2A73" stroke-width="16"/>
+    <path d="M290 102L236 62C228 50 234 40 236 20" fill="none" stroke="#A57BD0" stroke-width="12.8"/>
+    <g transform="translate(236 20) rotate(-90)">
+      <rect x="-27.2" y="-8.96" width="27.2" height="17.92" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+    </g>
+    <path d="M104 106L278 62" fill="none" stroke="#4E2A73" stroke-width="16"/>
+    <path d="M104 106L278 62" fill="none" stroke="#A57BD0" stroke-width="12.8"/>
+    <circle cx="180" cy="84" r="40" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  </g>
+</svg>

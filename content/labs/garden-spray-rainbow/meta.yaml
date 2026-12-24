@@ -1,0 +1,14 @@
+version: v1.0
+model: garden-spray-rainbow
+views:
+  preview: { position: [72, -400, 175], target: [72, 0, 55], scale: 330, size: [1440, 630] }
+  lab: { position: [72, -400, 175], target: [72, 0, 55], scale: 330, size: [1440, 630] }
+minutes: 15
+age: 4–12
+next: disc-spectrum
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: "2 ×"
+comparison: drawings/drop.svg

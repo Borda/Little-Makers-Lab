@@ -1,0 +1,16 @@
+# Centimetres. A round soft bottle of about 1 litre without its cap.
+bottle_radius: 4.2
+height: 28
+neck_radius: 1.35
+ring_radius: 1.7
+ring_drop: 2
+neck_height: 2.4
+shoulder: 7.9
+wall: 0.05
+# The hat is a quarter circle cut from a square of this side, rolled edge to edge.
+paper: 10
+paper_thickness: 0.01
+paper_grams_per_square_metre: 80
+min_clearance: 0.3
+crayon: [9, 0.5]
+crayon_place: [15, -4]

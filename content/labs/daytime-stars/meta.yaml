@@ -1,0 +1,14 @@
+version: v1.0
+model: daytime-stars
+views:
+  preview: { position: [-62, -78, 58], target: [-7, 0, 7.5], scale: 86, size: [1440, 690] }
+  lab: { position: [-62, -78, 58], target: [-7, 0, 7.5], scale: 86, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: star-brightness
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 cm
+comparison: drawings/compare.svg

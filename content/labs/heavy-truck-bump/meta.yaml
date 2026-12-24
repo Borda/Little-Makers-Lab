@@ -1,0 +1,14 @@
+version: v1.0
+model: heavy-truck-bump
+views:
+  preview: { position: [34, -118, 72], target: [-2, 0, 3], scale: 110, size: [1440, 690] }
+  lab: { position: [34, -118, 72], target: [-2, 0, 3], scale: 110, size: [1440, 690] }
+minutes: 20
+age: 4–12
+next: teddy-seat-belt
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 6 cm
+comparison: drawings/comparison.svg

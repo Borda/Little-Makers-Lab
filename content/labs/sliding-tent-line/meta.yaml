@@ -1,0 +1,17 @@
+version: v1.0
+model: sliding-tent-line
+views:
+  preview: { position: [26, -52, 46], target: [23, 0, 2], scale: 58, size: [1440, 880] }
+  lab: { position: [30, -52, 40], target: [25, 0, 3], scale: 62, size: [1440, 600] }
+minutes: 30
+age: 10–12
+next: lashed-tripod
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/pull.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

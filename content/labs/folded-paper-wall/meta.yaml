@@ -1,0 +1,14 @@
+version: v1.0
+model: folded-paper-wall
+views:
+  preview: { position: [0, -90, 42], target: [0, 2, 6.2], scale: 58, size: [1440, 620] }
+  lab: { position: [0, -90, 42], target: [0, 2, 6.2], scale: 58, size: [1440, 620] }
+minutes: 10
+age: 4–12
+next: paper-bridge
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 15 cm
+comparison: drawings/support.svg

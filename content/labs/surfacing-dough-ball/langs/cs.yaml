@@ -1,0 +1,55 @@
+title: Těsto na výtahu
+question: 🔮 Odhadni – Dvě kuličky těsta skočí do vlažné vody. Kde bude každá po 20 minutách?
+materials:
+  - item: 🥡 Hladká mouka
+    detail: 300 g, 🧊 3 lžičky cukru
+  - item: 🥡 Droždí (prášek)
+    detail: 2 sáčky, ⭐ samolepka
+  - item: 💧 Voda v odměrce
+    detail: vlažná, studená
+tools:
+  - item: 🥛 2 čiré kelímky
+    detail: plast 500 ml, šířka 8 cm
+  - item: 🥣 2 misky, 🥄 2 lžíce, 2 lžičky
+  - item: 🍽️ Tác, 📏 pravítko, ✏️ tužka, 🕒 stopky
+steps:
+  - Do prvního řádku nakresli tipy. Šipka nahoru je hladina, šipka dolů dno.
+  - Lžící spusť každou kuličku do jejího kelímku. ✅ Leží obě na dně?
+  - ⏳ Zapni stopky. Po 10 minutách nakresli šipky do druhého řádku.
+  - Po 20 minutách nakresli šipky do posledního řádku. Těsto vyhoď do koše a umyj si ruce.
+rows: [Kdy, S hvězdou, Bez hvězdy]
+variants: [můj tip, po 10 min, po 20 min]
+reason: Droždí je živé. V teple dělá v těstě bublinky plynu. Nafouklé těsto je lehčí než stejně velký kus vody, proto vyplave. Vyšel ti tip? Stejné bublinky nadýchají chleba.
+help: "Zkontrolujte vodu, nejvýš 38 °C. Buďte vedle. Syrové těsto není k jídlu ani na hraní. Po práci umyjte ruce i stůl. Ne při alergii na pšenici. Výzvy ukončete po 30 min."
+easier: Uválej jen kuličku s droždím a hlídej ji.
+next: Co udělají bublinky s rozinkou?
+challenges:
+  child: Novou kuličku s droždím dej do vlažné vody, druhou do studené. O kolik minut se cesty liší?
+  teen: Jedna nová kulička má lžičku droždí, druhá půl. Tipni, o kolik minut se liší cesta nahoru, a změř to.
+how: 🛠️ Potop kuličky
+why: 💡 Pochop výtah
+test: 🧪 Porovnej kuličky
+improve: 🚀 Vylepši pokus
+gap: Kulička má napříč
+construction:
+  - [
+      "Probuď droždí",
+      "🧑 Dospělý zkontroluje, že je voda jen vlažná. Dej do každé misky 2 lžíce vody a půl lžičky cukru. Do jedné přidej lžičku droždí. Každou zamíchej čistou lžičkou. ⏳ Počkej 10 minut a zatím připrav kelímky.",
+    ]
+  - [
+      "Připrav kelímky",
+      "Postav kelímky na tác. Na jeden nalep hvězdu, ten je pro droždí. Přilož pravítko a nalij do obou vlažnou vodu do výšky 8 cm. Pak nakresli tipy z kroku 1.",
+    ]
+  - [
+      "Dvě stejné kuličky",
+      "Umyj si ruce. Do každé misky přidej 5 lžic mouky a prohněť ji, nejdřív těsto bez droždí. Pevně uválej dvě stejné kuličky, široké 5 cm. Obal je v mouce. Tu s droždím polož k hvězdě. Umyj si ruce a kuličky hned potop.",
+    ]
+checks:
+  - [
+      "Kulička plave hned na začátku",
+      "Je v ní už moc bublinek. Vylov ji lžící. Pevně ji promáčkni, znovu uválej a hned potop.",
+    ]
+  - [
+      "Obě leží na dně i po 20 minutách",
+      "Droždí je asi staré, nebo voda vychladla. Otevři nový sáček. Vyměň vodu za vlažnou a zkus to znovu.",
+    ]

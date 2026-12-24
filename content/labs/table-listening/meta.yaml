@@ -1,0 +1,14 @@
+version: v1.0
+model: table-listening
+views:
+  preview: { position: [0, -76, 26], target: [0, 0, 5], scale: 76, size: [1440, 690] }
+  lab: { position: [0, -76, 26], target: [0, 0, 5], scale: 76, size: [1440, 600] }
+minutes: 10
+age: 4–12
+next: quiet-box
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 cm
+comparison: drawings/paths.svg

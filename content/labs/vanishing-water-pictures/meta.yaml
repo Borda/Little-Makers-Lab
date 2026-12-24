@@ -1,0 +1,14 @@
+version: v1.0
+model: vanishing-water-pictures
+views:
+  preview: { position: [8, -105, 80], target: [8, 4, 5], scale: 158, size: [1440, 690] }
+  lab: { position: [8, -105, 80], target: [8, 4, 5], scale: 158, size: [1440, 690] }
+minutes: 20
+age: 4–12
+next: drying-wind
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 cm
+comparison: drawings/vapour.svg

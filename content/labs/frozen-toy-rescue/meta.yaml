@@ -1,0 +1,14 @@
+version: v1.0
+model: frozen-toy-rescue
+views:
+  preview: { position: [0, -35, 62], target: [0, 0, 2.5], scale: 57, size: [1440, 690] }
+  lab: { position: [0, -35, 62], target: [0, 0, 2.5], scale: 57, size: [1440, 690] }
+minutes: 20
+age: 4–12
+next: salt-ice
+difficulty: easy
+verification: geometry
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/heat.svg
+layout: card

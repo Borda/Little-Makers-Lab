@@ -1,0 +1,69 @@
+title: Posuvné lanko stanu
+question: 🔮 Odhadni – Jak daleko odjede stan od uzlu, když zatáhneš?
+materials:
+  - item: 🧶 Měkké lanko
+    detail: 150 cm, tlusté 5 mm
+  - item: 📦 Tenký karton
+    detail: 20 × 8 cm
+  - item: 🟨 Papírová páska
+tools:
+  - item: 🪑 Těžký stůl s nohama
+  - item: 🧷 1 dřevěný kolíček
+  - item: 📏 Pravítko 30 cm, ✂️ nůžky a ✏️ tužka
+steps:
+  - Slož stan na lanku. Konec s páskou veď kolem nohy stolu zpátky ke stanu.
+  - Zapiš tipy pro A, B i C. Pro A obtoč konec jednou kolem lanka u stanu a připni na něj kolíček.
+  - Chyť lanko za stanem. Pomalu táhni od stolu a počítej do pěti. Při mezeře 20 cm zastav. ✅ Změř mezeru mezi uzlem a stanem.
+  - Uvaž celý uzel. Pro B zatáhni stejně. Pro C drž lanko za stanem, sun uzel ke stolu a změř mezeru.
+rows: [Zkouška, Můj tip (cm), Mezera (cm)]
+variants: ["A · 1 otočka, táhni", "B · Uzel, táhni", "C · Uzel, posuň"]
+reason: Vyšel ti tip? Když táhneš za lanko, smyčka utáhne otočky. Ty lanko sevřou a třou se o něj. Víc otoček svírá víc. Když posouváš uzel, nic otočky neutahuje, a tak kloužou. Proto jím napneš lanko u stanu.
+help: Ustřihněte lanko, konec oviňte páskou a buďte poblízku. Lanko nesmí na krk ani na tělo. Nikdo se na něj nevěší.
+easier: Zkus jen A. Obtoč konec, připni kolíček a zatáhni.
+next: Lanko už napneš. Teď provázkem svaž tři klacky.
+challenges:
+  teen: Uvaž B jen s jednou otočkou před šikmým kusem. Přisuň uzel ke stanu, tipni mezeru, zatáhni a změř ji.
+how: 🛠️ Uvaž stan
+why: 💡 Pochop sevření
+test: 🧪 Změř mezeru
+improve: 🚀 Vylepši uzel
+gap: Od nohy stolu k uzlu
+construction:
+  - [
+      "Slož stan",
+      "Narýsuj na karton pruh 20 × 8 cm a vystřihni ho. Čáry nakresli 6, 12 a 18 cm od kraje. Pruh podle nich přehni pokaždé na stejnou stranu a zase rozevři.",
+    ]
+  - [
+      "Přilep lanko",
+      "Polož lanko přes prostřední široké pole. Za kartonem nech 35 cm lanka, to je konec bez pásky. Lanko přilep u obou okrajů kartonu. Pak zvedni obě strany do stanu, úzký proužek přehni přes druhou stranu a přelep.",
+    ]
+  - [
+      "Veď lanko kolem nohy stolu",
+      "Polož stan na zem 22 cm od nohy stolu. Konec s páskou veď vzadu za nohou, obtoč ji a vrať se vpředu ke stanu. Lanko je na zemi a stůl se nehýbe.",
+    ]
+  - [
+      "A – jedna otočka",
+      "Těsně u stanu polož konec s páskou přes lanko. Podvlékni ho pod lankem zpátky směrem k tobě, dovnitř smyčky. Smyčka jde od uzlu kolem nohy stolu. Hned u otočky připni na konec kolíček, aby se nevyvlékl. Zbytek konce nech volně ležet.",
+    ]
+  - [
+      "Zatáhni a změř",
+      "Chyť lanko za stanem a pomalu táhni od stolu. ⏳ Počítej do pěti. Je mezera 20 cm? Zastav a zapiš 20+. Pravítko přilož nulou k uzlu a odečti cm k bližšímu okraji stanu.",
+    ]
+  - [
+      "B – druhá otočka",
+      "Sundej kolíček a první otočku přisuň ke stanu. Obtoč konec ještě jednou stejným směrem. Druhá otočka leží hned vedle první, blíž ke stolu. Konec zase vyjde uvnitř smyčky.",
+    ]
+  - [
+      "Veď konec šikmo",
+      "Polož konec šikmo přes obě otočky směrem ke stanu. Tam ho veď přes lanko a pod lankem zpátky směrem k tobě.",
+    ]
+  - [
+      "Prostrč a utáhni",
+      "Prostrč konec zdola pod šikmým kusem a táhni ho nahoru, až se otočky dotýkají. Přisuň uzel ke stanu. Zatáhni a změř jako u A. Pak uzel vrať ke stanu a zkus C. Druhou rukou ho sun ke stolu, než napočítáš do pěti. Lanko nikdy nedávej na krk a nakonec ho ukliď.",
+    ]
+checks:
+  - [
+      "Mezi otočkami jsou mezery",
+      "Přisuň otočky těsně k sobě. Táhni za konec s páskou, až se dotýkají. Pak zkoušku zopakuj.",
+    ]
+  - ["Konec leží přes šikmý kus", "Vytáhni konec zpátky. Prostrč ho zdola pod šikmým kusem lanka a uzel znovu utáhni."]

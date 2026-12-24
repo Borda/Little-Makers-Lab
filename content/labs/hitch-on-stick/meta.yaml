@@ -1,0 +1,17 @@
+version: v1.0
+model: hitch-on-stick
+views:
+  preview: { position: [38, -150, 78], target: [0, 0, 32], scale: 142, size: [1440, 880] }
+  lab: { position: [24, -150, 62], target: [0, 0, 35], scale: 174, size: [1440, 640] }
+minutes: 30
+age: 7–12
+next: sliding-tent-line
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 45 cm
+comparison: drawings/windings.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

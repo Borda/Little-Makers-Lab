@@ -1,0 +1,14 @@
+version: v1.0
+model: sponge-foam-mountain
+views:
+  preview: { position: [0, -58, 50], target: [0, 2.5, 6], scale: 77, size: [1440, 690] }
+  lab: { position: [0, -58, 50], target: [0, 2.5, 6], scale: 77, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: chickpea-foam
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 cm
+comparison: drawings/bubble-film.svg

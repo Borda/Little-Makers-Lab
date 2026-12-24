@@ -1,0 +1,14 @@
+version: v1.0
+model: bumpy-fridge-magnets
+views:
+  preview: { position: [0, -20, 26], target: [0, 0, 0], scale: 18, size: [1440, 690] }
+  lab: { position: [0, -20, 26], target: [0, 0, 0], scale: 18, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: pole-map
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 × 8 cm
+comparison: drawings/stripes.svg

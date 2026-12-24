@@ -1,0 +1,14 @@
+version: v1.0
+model: bristling-plastic-octopus
+views:
+  preview: { position: [8.5, -30, 48], target: [8.5, 0, 0.5], scale: 44, size: [1440, 630] }
+  lab: { position: [8.5, -30, 48], target: [8.5, 0, 0.5], scale: 44, size: [1440, 630] }
+minutes: 15
+age: 4–12
+next: charged-pendulum
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 15 cm
+comparison: drawings/charges.svg

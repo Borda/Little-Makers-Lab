@@ -1,0 +1,14 @@
+version: v1.0
+model: circling-paper-cup
+views:
+  preview: { position: [-75, -50, 26], target: [13, -5, 9], lens: 45, size: [1440, 610] }
+  lab: { position: [-75, -50, 26], target: [13, -5, 9], lens: 45, size: [1440, 610] }
+minutes: 15
+age: 4–12
+next: rail-wheels
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 m
+comparison: drawings/one-turn.svg

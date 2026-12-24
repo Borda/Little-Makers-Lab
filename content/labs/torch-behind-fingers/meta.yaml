@@ -1,0 +1,14 @@
+version: v1.0
+model: torch-behind-fingers
+views:
+  preview: { position: [-7, -44, 30], target: [2.5, 0, 7.6], scale: 41, size: [1440, 690] }
+  lab: { position: [-7, -44, 30], target: [2.5, 0, 7.6], scale: 41, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: colour-filters
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 3 cm
+comparison: drawings/compare.svg

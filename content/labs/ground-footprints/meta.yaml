@@ -1,0 +1,14 @@
+version: v1.0
+model: ground-footprints
+views:
+  preview: { position: [0, -92, 62], target: [0, -3, 4], scale: 100, size: [1440, 690] }
+  lab: { position: [0, -92, 62], target: [0, -3, 4], scale: 100, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: animal-tracks
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 90 × 60 cm
+comparison: drawings/crumbs.svg

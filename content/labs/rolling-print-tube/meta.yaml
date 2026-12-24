@@ -1,0 +1,14 @@
+version: v1.0
+model: rolling-print-tube
+views:
+  preview: { position: [-22, -62, 52], target: [-5, 0, 1], scale: 52, size: [1440, 690] }
+  lab: { position: [-22, -62, 52], target: [-5, 0, 1], scale: 52, size: [1440, 690] }
+minutes: 20
+age: 4–12
+next: wheel-size
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 28 cm
+comparison: drawings/turn.svg

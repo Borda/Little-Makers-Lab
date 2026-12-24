@@ -1,0 +1,14 @@
+version: v1.0
+model: teddy-picnic-shares
+views:
+  preview: { position: [0, -110, 66], target: [0, -11.5, 4], scale: 92, size: [1440, 690] }
+  lab: { position: [0, -110, 66], target: [0, -11.5, 4], scale: 92, size: [1440, 690] }
+minutes: 15
+age: 4–9
+next: paper-pizza
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 5 cm
+comparison: drawings/rounds.svg

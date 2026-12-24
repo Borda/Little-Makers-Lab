@@ -1,0 +1,14 @@
+version: v1.0
+model: bottle-hat-jump
+views:
+  preview: { position: [22, -90, 42], target: [4, 0, 16], scale: 76, size: [1440, 690] }
+  lab: { position: [22, -90, 42], target: [4, 0, 16], scale: 76, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: balloon-rocket
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 × 10 cm
+comparison: drawings/air.svg

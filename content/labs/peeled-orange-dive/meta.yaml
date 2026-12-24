@@ -1,0 +1,14 @@
+version: v1.0
+model: peeled-orange-dive
+views:
+  preview: { position: [0, -90, 36], target: [0, 0, 8.6], scale: 62, size: [1440, 690] }
+  lab: { position: [0, -90, 36], target: [0, 0, 8.6], scale: 62, size: [1440, 690] }
+minutes: 20
+age: 4–12
+next: floating-seeds
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 14 cm
+comparison: drawings/peel.svg

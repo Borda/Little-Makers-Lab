@@ -1,0 +1,17 @@
+version: v1.0
+model: lashed-tripod
+views:
+  preview: { position: [92, -34, 52], target: [0, -7, 15], scale: 72, size: [1440, 880] }
+  lab: { position: [92, -34, 46], target: [0, -7, 15], scale: 104, size: [1440, 640] }
+minutes: 30
+age: 7–12
+next: tarp-slope
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 cm
+comparison: drawings/windings.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

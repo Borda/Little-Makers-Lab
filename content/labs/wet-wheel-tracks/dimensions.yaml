@@ -1,0 +1,25 @@
+# Centimetres. The puddle ends at x = 0, the ride runs towards +x and the teddy sits at y = steps × step.
+puddle_length: 86
+puddle_width: 18
+puddle_depth: 0.4
+
+# The teddy marks the middle of the bend.
+steps: 3
+step: 50
+teddy_height: 36
+smallest_gap: 5 # The two tracks must lie this far apart in the bend.
+
+# A 12-inch balance bike for ages 3–6.
+wheel_diameter: 30
+tyre_width: 5
+wheelbase: 56
+seat_height: 38
+seat: [22, 10, 4]
+bar_height: 55
+bar_width: 46
+tube_radius: 1.6
+bike_start: -119
+
+bottles: [[-62, 62], [-46, 56]]
+bottle_radius: 4.5
+bottle_height: 31

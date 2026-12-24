@@ -1,0 +1,14 @@
+version: v1.0
+model: clucking-cup
+views:
+  preview: { position: [14, -60, 38], target: [11.2, 0, 1.4], scale: 45, size: [1440, 610] }
+  lab: { position: [14, -60, 38], target: [11.2, 0, 1.4], scale: 45, size: [1440, 610] }
+minutes: 15
+age: 4–12
+next: cup-telephone
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 30 cm
+comparison: drawings/shaking-path.svg

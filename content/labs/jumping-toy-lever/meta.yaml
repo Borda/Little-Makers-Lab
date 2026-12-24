@@ -1,0 +1,14 @@
+version: v1.0
+model: jumping-toy-lever
+views:
+  preview: { position: [14, -92, 40], target: [1, 0, 4.5], scale: 62, size: [1440, 640] }
+  lab: { position: [14, -92, 40], target: [1, 0, 4.5], scale: 62, size: [1440, 640] }
+minutes: 15
+age: 4–12
+next: ruler-seesaw
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/settings.svg

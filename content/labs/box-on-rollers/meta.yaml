@@ -1,0 +1,14 @@
+version: v1.0
+model: box-on-rollers
+views:
+  preview: { position: [75, -150, 88], target: [24, 9, 7], scale: 92, size: [1440, 690] }
+  lab: { position: [75, -150, 88], target: [24, 9, 7], scale: 92, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: turning-tray
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 32 cm
+comparison: drawings/rolling.svg

@@ -1,0 +1,14 @@
+version: v1.0
+model: rabbit-ears
+views:
+  preview: { position: [82, -420, 130], target: [102, 0, 57], scale: 292, size: [1440, 630] }
+  lab: { position: [82, -420, 130], target: [102, 0, 57], scale: 292, size: [1440, 630] }
+minutes: 10
+age: 4–12
+next: sound-direction
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 150 cm
+comparison: drawings/catch.svg

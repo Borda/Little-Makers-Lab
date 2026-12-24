@@ -1,0 +1,14 @@
+version: v1.0
+model: fuzzy-sock-walk
+views:
+  preview: { position: [4, -150, 38], target: [4, 0, 20], scale: 92, size: [1440, 690] }
+  lab: { position: [4, -150, 38], target: [4, 0, 20], scale: 92, size: [1440, 690] }
+minutes: 20
+age: 4–12
+next: windborne-seeds
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20
+comparison: drawings/hooks.svg

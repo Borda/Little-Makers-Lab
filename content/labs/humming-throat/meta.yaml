@@ -1,0 +1,14 @@
+version: v1.0
+model: humming-throat
+views:
+  preview: { position: [235, -225, 128], target: [26, 0, 94], scale: 126, size: [1440, 630] }
+  lab: { position: [235, -225, 128], target: [26, 0, 94], scale: 126, size: [1440, 630] }
+minutes: 10
+age: 4–12
+next: paper-kazoo
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: bzzz / sss
+comparison: drawings/folds.svg

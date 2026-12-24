@@ -1,0 +1,14 @@
+version: v1.0
+model: paper-cup-stage
+views:
+  preview: { position: [16, -92, 50], target: [5, 0, 4.5], scale: 72, size: [1440, 640] }
+  lab: { position: [16, -92, 50], target: [5, 0, 4.5], scale: 72, size: [1440, 640] }
+minutes: 15
+age: 4–12
+next: paper-columns
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12
+comparison: drawings/shares.svg

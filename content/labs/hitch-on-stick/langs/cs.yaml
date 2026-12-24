@@ -1,0 +1,68 @@
+title: Uzel na klacku
+question: 🔮 Odhadni – Kolik kolíčků udrží jablko, když šňůru přehodíš, otočíš, nebo uvážeš?
+materials:
+  - item: 🧶 Měkká šňůra
+    detail: 70 cm, tlustá 5 mm
+  - item: 🍎 Jablko 120 g a 🥔 brambora 60 g
+  - item: 🧦 Dětská ponožka a 🟨 páska
+tools:
+  - item: 🪵 Klacek, třeba tyč koštěte
+    detail: aspoň 90 cm
+  - item: 💺 2 stejné židle a 📚 knihy
+    detail: hromádka 9 cm
+  - item: 🧷 12 kolíčků, 🧵 utěrka a ✏️ tužka
+steps:
+  - Přilep klacek na dvě židle. Uvaž ponožku s jablkem a polož ji pod klacek na knihy.
+  - Zapiš tipy pro A, B i C. Pro A přehoď konec s páskou přes klacek.
+  - Podepři ponožku, odsuň knihy a dlaň pomalu spusť. Klouže? Zvedni ji a připni na konec s páskou kolíček. ✅ Visí? Zapiš počet kolíčků.
+  - Sundej kolíčky a stejně zkus B a uzel C.
+rows: [Šňůra, Můj tip, Kolíčky]
+variants: ["A · Přehozená", "B · Otočená navíc", "C · Uzel"]
+reason: Vyšel ti tip? Ponožka táhne šňůru dolů a tiskne ji ke klacku, a tak se o něj šňůra tře. Každé otočení přidá tření, proto stačí míň kolíčků. V uzlu šikmý kus šňůry ještě přimáčkne její konec. Tak se váže i těžký náklad na trám.
+help: Ustřihněte šňůru, jeden konec oviňte páskou. Buďte poblízku. Šňůra nesmí na krk ani tělo, na klacek se nikdo nevěší.
+easier: Zkus jen A a B. Uzel si nech na příště.
+next: Uzel máš v ruce! Teď uvaž uzel, který umí napnout lanko.
+challenges:
+  child: Vyměň jablko za bramboru a zopakuj A. O kolik kolíčků se liší?
+  teen: Vrať jablko. Klacek oviň utěrkou a přilep ji. Tipni kolíčky pro A a tip ověř.
+how: 🛠️ Zavěs jablko
+why: 💡 Pochop tření
+test: 🧪 Spočítej kolíčky
+improve: 🚀 Vylepši závěs
+gap: Výška sedáku
+construction:
+  - [
+      "Přilep klacek",
+      "Postav židle 50 cm od sebe. Polož klacek přes oba sedáky a na každém ho přelep páskou. Zkus klackem otočit. Nesmí se kutálet.",
+    ]
+  - [
+      "Uvaž ponožku",
+      "Dej jablko do špičky ponožky. Konec šňůry bez pásky obtoč nad jablkem a pevně ho zavaž na dva uzly. Druhý konec nech dlouhý. Postav ponožku na hromádku knih pod klacek.",
+    ]
+  - [
+      "A – přehoď konec",
+      "Vezmi konec s páskou. Veď ho zepředu nahoru, přes klacek a dozadu dolů. Ponožka zůstane na knihách, asi 24 cm pod klackem. Konec nech viset kousek vedle šňůry.",
+    ]
+  - [
+      "Spusť dlaň a přidávej kolíčky",
+      "Podepři ponožku dlaní a odsuň knihy. Dlaň pomalu spusť. Když ponožka klouže, zvedni ji, napni šňůru za konec s páskou a připni na něj další kolíček. Kolíčky míří pryč od ponožky. ⏳ Visí, než napočítáš do pěti? Zapiš počet. Když nestačí 12, zapiš 12+.",
+    ]
+  - [
+      "B – otoč ještě jednou",
+      "Vrať ponožku na knihy a sundej kolíčky. Začni jako u A. Pak veď konec pod klackem dopředu, vedle první otočky nahoru a zase dozadu dolů. Zkoušej jako u A.",
+    ]
+  - [
+      "C – udělej kříž",
+      "Vrať ponožku na knihy, sundej kolíčky a šňůru sundej z klacku. Přehoď konec přes klacek a pod ním ho vytáhni dopředu. Teď ho veď šikmo přes šňůru, která jde k ponožce. Vznikne kříž.",
+    ]
+  - ["Veď konec znovu dozadu", "Přehoď konec vedle kříže přes klacek a spusť ho vzadu dolů. Kříž zůstane vpředu."]
+  - [
+      "Prostrč a utáhni",
+      "Vytáhni konec pod klackem dopředu a prostrč ho zdola nahoru pod šikmým kusem šňůry. Pak táhni za konec nahoru a za šňůru k ponožce dolů, až se uzel stáhne. Konec nech viset a zkoušej jako u A. Šňůru si nikdy nedávej na krk a nakonec ji ukliď.",
+    ]
+checks:
+  - ["Konec leží přes šikmý kus", "Vytáhni konec zpátky. Prostrč ho zdola pod šikmým kusem šňůry a uzel znovu utáhni."]
+  - [
+      "Klacek se na židli kutálí",
+      "Podepři ponožku knihami. Přitiskni klacek k sedáku a přelep ho novou delší páskou. Zkoušku zopakuj.",
+    ]

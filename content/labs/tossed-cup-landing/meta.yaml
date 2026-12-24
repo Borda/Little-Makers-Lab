@@ -1,0 +1,14 @@
+version: v1.0
+model: tossed-cup-landing
+views:
+  preview: { position: [-70, -110, 42], target: [-14, -2, 6], lens: 34, size: [1440, 610] }
+  lab: { position: [-70, -110, 42], target: [-14, -2, 6], lens: 34, size: [1440, 610] }
+minutes: 15
+age: 4–12
+next: fortune-wheel
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 1 m
+comparison: drawings/tipping.svg

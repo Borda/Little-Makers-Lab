@@ -1,0 +1,14 @@
+version: v1.0
+model: sock-shoe-order
+views:
+  preview: { position: [0, -90, 105], target: [0, 0, 1.5], scale: 88, size: [1440, 610] }
+  lab: { position: [0, -90, 105], target: [0, 0, 1.5], scale: 88, size: [1440, 610] }
+minutes: 15
+age: 4–9
+next: dance-loop
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 10 × 10 cm
+comparison: drawings/order.svg

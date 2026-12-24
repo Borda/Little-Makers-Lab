@@ -1,0 +1,14 @@
+version: v1.0
+model: damp-sand-cakes
+views:
+  preview: { position: [0, -58, 33], target: [0, 0, 2.2], scale: 47, size: [1440, 690] }
+  lab: { position: [0, -58, 33], target: [0, 0, 2.2], scale: 47, size: [1440, 690] }
+minutes: 20
+age: 4–12
+next: sand-tunnel
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 40 × 30 cm
+comparison: drawings/bridges.svg

@@ -1,0 +1,14 @@
+version: v1.0
+model: bristly-magnet-bottle
+views:
+  preview: { position: [4, -46, 30], target: [0, -2.5, 1.6], scale: 29, size: [1440, 690] }
+  lab: { position: [4, -46, 30], target: [0, -2.5, 1.6], scale: 29, size: [1440, 690] }
+minutes: 20
+age: 4–12
+next: clip-chain
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 cm
+comparison: drawings/comparison.svg

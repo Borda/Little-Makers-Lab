@@ -1,0 +1,14 @@
+# Centimetres. The torch stands on a table at height zero with its glass on top.
+torch_length: 11
+glass_diameter: 3
+glass_limit: 3
+head_diameter: 3.6
+# One finger of a four-year-old, held against its neighbours.
+finger_width: 1.2
+fingers: 4
+finger_length: 5.5
+slip: 9
+slips: 10
+# Half the opening angle of the beam and the eyes of a seated child.
+beam_half_angle: 30
+eye: [0, -40, 35]

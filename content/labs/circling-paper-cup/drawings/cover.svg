@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A paper cup and a cardboard tube lie at the start, a teddy sits in front of them</title>
+  <rect x="0" y="0" width="720" height="300" rx="14" fill="#F3E3C8"/>
+  <path d="M0 75H720" fill="none" stroke="#DCC29A" stroke-width="1.6"/>
+  <path d="M0 150H720" fill="none" stroke="#DCC29A" stroke-width="1.6"/>
+  <path d="M0 225H720" fill="none" stroke="#DCC29A" stroke-width="1.6"/>
+  <g transform="translate(130 130)">
+    <path d="M-44.00 -37.86L-29.33 -90.28A29.90 21.14 0 0 1 29.33 -90.28L44.00 -37.86A44.85 31.71 0 1 1 -44.00 -37.86Z" fill="#E5614A"/>
+    <path d="M29.33 -90.28L44.00 -37.86L27.28 -50.06L18.19 -93.73Z" fill="#C9452F"/>
+    <path d="M-44.00 -37.86L-29.33 -90.28A29.90 21.14 0 0 1 29.33 -90.28L44.00 -37.86A44.85 31.71 0 1 1 -44.00 -37.86Z" fill="none" stroke="#9C2F22" stroke-width="3"/>
+    <ellipse cx="0" cy="-31.71" rx="44.85" ry="31.71" fill="#FFFFFF" stroke="#9C2F22" stroke-width="3"/>
+    <ellipse cx="0" cy="-31.71" rx="41.26" ry="29.17" fill="#F9E6DF" stroke="#9C2F22" stroke-width="1.8"/>
+    <ellipse cx="0" cy="-36.59" rx="24.15" ry="17.07" fill="#DDB3A6"/>
+  </g>
+  <g transform="translate(130 252)">
+    <path d="M-25.88 -18.29L-25.88 -95.53A25.88 18.29 0 0 1 25.88 -95.53L25.88 -18.29A25.88 18.29 0 1 1 -25.88 -18.29Z" fill="#D3A873"/>
+    <path d="M25.88 -95.53L25.88 -18.29L16.04 -30.49L16.04 -98.98Z" fill="#B98B57"/>
+    <path d="M-25.88 -18.29L-25.88 -95.53A25.88 18.29 0 0 1 25.88 -95.53L25.88 -18.29A25.88 18.29 0 1 1 -25.88 -18.29Z" fill="none" stroke="#8F4A26" stroke-width="3"/>
+    <ellipse cx="0" cy="-18.29" rx="25.88" ry="18.29" fill="#D3A873" stroke="#8F4A26" stroke-width="3"/>
+    <ellipse cx="0" cy="-18.29" rx="22.25" ry="15.73" fill="#8A6238" stroke="#8F4A26" stroke-width="1.8"/>
+  </g>
+  <g data-symbol="supplies/teddy" transform="translate(585 140) scale(2.5 2.5)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="14" cy="15" rx="10" ry="10" fill="#D99157" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="50" cy="15" rx="10" ry="10" fill="#C27B44" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="14.5" cy="15.5" rx="5.2" ry="5.2" fill="#F7DDB5"/>
+<ellipse cx="49.5" cy="15.5" rx="5.2" ry="5.2" fill="#F7DDB5"/>
+<path d="M5 34C5 18 16 7.5 32 7.5S59 18 59 34S47 59.5 32 59.5S5 50 5 34Z" fill="#D99157"/>
+<path d="M59 34C59 50 47 59.5 32 59.5Q25.5 59.5 20 57.4C40 57.5 54 48.5 59 34Z" fill="#C27B44"/>
+<path d="M5 34C5 18 16 7.5 32 7.5S59 18 59 34S47 59.5 32 59.5S5 50 5 34Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="32" cy="43" rx="14" ry="11" fill="#FFF1D8" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M21 27V29.4M43 27V29.4" fill="none" stroke="#153449" stroke-width="4"/>
+<path d="M32 40V45.2M25.5 45Q28.8 49 32 45.2Q35.2 49 38.5 45" fill="none" stroke="#153449" stroke-width="1.7"/>
+<path d="M27.6 35.5H36.4Q38 35.5 37 37.2Q35 40.6 32 40.6Q29 40.6 27 37.2Q26 35.5 27.6 35.5Z" fill="#153449"/>
+</g>
+</g>
+<!-- end supplies/teddy -->
+  </g>
+  <g data-role="dimension">
+    <path d="M130 274L585 274M130 268L130 280M585 268L585 280" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="358" y="260" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">1 m</text>
+  </g>
+</svg>

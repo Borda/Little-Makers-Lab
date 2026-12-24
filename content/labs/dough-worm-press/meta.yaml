@@ -1,0 +1,14 @@
+version: v1.0
+model: dough-worm-press
+views:
+  preview: { position: [10.5, -60, 27], target: [10.5, 0, 2.3], scale: 27, size: [1440, 690] }
+  lab: { position: [10.5, -60, 27], target: [10.5, 0, 2.3], scale: 27, size: [1440, 690] }
+minutes: 20
+age: 4–12
+next: ruler-seesaw
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 7 / 16 cm
+comparison: drawings/arms.svg

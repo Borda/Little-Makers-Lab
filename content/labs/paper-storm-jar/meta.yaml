@@ -1,0 +1,14 @@
+version: v1.0
+model: paper-storm-jar
+views:
+  preview: { position: [0, -60, 22], target: [0, 0, 6.4], scale: 42, size: [1440, 690] }
+  lab: { position: [0, -60, 22], target: [0, 0, 6.4], scale: 42, size: [1440, 690] }
+minutes: 15
+age: 4–12
+next: handmade-paper
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 12 cm
+comparison: drawings/fibres.svg

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two newspaper pages on a table, each with three snake heads marked by dots or crosses</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="300" rx="10" fill="#E9C793"/>
+  <path data-map="hide" d="M6 108H714M6 216H714" fill="none" stroke="#D8B179" stroke-width="2"/>
+  <path d="M66 64L278.8 64L278.8 276.8L66 276.8Z" fill="#F6F1E1" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M81.2 124.8H263.6" fill="none" stroke="#4A6273" stroke-width="11.4"/>
+  <rect x="81.2" y="147.6" width="83.6" height="53.2" rx="0" fill="#C3CCD1"/>
+  <path d="M180 147.6L263.6 147.6M180 162.8L263.6 162.8M180 178L263.6 178M180 193.2L263.6 193.2M180 208.4L263.6 208.4M180 223.6L263.6 223.6M180 238.8L263.6 238.8M180 254L263.6 254M81.2 216L164.8 216M81.2 231.2L164.8 231.2M81.2 246.4L164.8 246.4M81.2 261.6L164.8 261.6" fill="none" stroke="#A3AFB6" stroke-width="4.18"/>
+  <path d="M233.2 64V86.8" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <path d="M187.6 64V86.8" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <path d="M142 64V86.8" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <circle cx="256" cy="83.76" r="7.98" fill="#153449"/>
+  <circle cx="210.4" cy="83.76" r="7.98" fill="#153449"/>
+  <circle cx="164.8" cy="83.76" r="7.98" fill="#153449"/>
+  <path d="M372 64L584.8 64L584.8 276.8L372 276.8Z" fill="#F6F1E1" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M387.2 117.2V261.6" fill="none" stroke="#4A6273" stroke-width="11.4"/>
+  <rect x="410" y="178" width="53.2" height="83.6" rx="0" fill="#C3CCD1"/>
+  <path d="M410 117.2L410 162.8M425.2 117.2L425.2 162.8M440.4 117.2L440.4 162.8M455.6 117.2L455.6 162.8M478.4 117.2L478.4 261.6M493.6 117.2L493.6 261.6M508.8 117.2L508.8 261.6M524 117.2L524 261.6M545.3 117.2L545.3 261.6M558.2 117.2L558.2 261.6M569.6 117.2L569.6 261.6" fill="none" stroke="#A3AFB6" stroke-width="4.18"/>
+  <path d="M539.2 64V86.8" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <path d="M493.6 64V86.8" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <path d="M448 64V86.8" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <path d="M553.3 75L570.7 92.5M570.7 75L553.3 92.5" fill="none" stroke="#153449" stroke-width="6.555"/>
+  <path d="M507.7 75L525.1 92.5M525.1 75L507.7 92.5" fill="none" stroke="#153449" stroke-width="6.555"/>
+  <path d="M462.1 75L479.5 92.5M479.5 75L462.1 92.5" fill="none" stroke="#153449" stroke-width="6.555"/>
+  <g data-role="dimension">
+    <path d="M233.2 46L278.8 46M233.2 40L233.2 52M278.8 40L278.8 52" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="256" y="34" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">6 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M50 64L50 276.8M56 64L44 64M56 276.8L44 276.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="41" y="170.4" transform="rotate(-90 41 170.4)" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">28 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M598.8 64L598.8 86.8M604.8 64L592.8 64M604.8 86.8L592.8 86.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="610.8" y="94.8" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">3 cm</text>
+  </g>
+  <g data-symbol="supplies/toy-car" transform="translate(655 226) scale(1.35 1.35)">
+<g transform="translate(-32 -54)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 45V34Q5 30 10 29L16 28L22 17Q23.5 14.5 27 14.5H41Q44 14.5 45.5 17L51 28L55 29Q59 30 59 34V45Q59 47 57 47H7Q5 47 5 45Z" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M5.8 39H58.2V45Q58.2 46.2 57 46.2H7Q5.8 46.2 5.8 45Z" fill="#C5362C"/>
+<path d="M21 27.5L25.5 19.5H32V27.5Z" fill="#D9EEF8" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M36 19.5H41.5L46 27.5H36Z" fill="#D9EEF8" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M10.5 33.5Q12 31.5 16 31.3" fill="none" stroke="#FF9C8C" stroke-width="1.7"/>
+<path d="M36.5 33H40" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+<circle cx="18" cy="46.5" r="7.5" fill="#4A6273" stroke="#153449" stroke-width="1.7"/>
+<circle cx="18" cy="46.5" r="3" fill="#E6EEF2"/>
+<circle cx="46" cy="46.5" r="7.5" fill="#4A6273" stroke="#153449" stroke-width="1.7"/>
+<circle cx="46" cy="46.5" r="3" fill="#E6EEF2"/>
+</g>
+</g>
+<!-- end supplies/toy-car -->
+  </g>
+</svg>

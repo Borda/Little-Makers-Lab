@@ -1,0 +1,14 @@
+version: v1.0
+model: window-drop-race
+views:
+  preview: { position: [-154, -107, 80], target: [8, -12, 12.5], scale: 117, size: [1440, 610] }
+  lab: { position: [-154, -107, 80], target: [8, -12, 12.5], scale: 117, size: [1440, 610] }
+minutes: 15
+age: 4–12
+next: cold-lid-cloud
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 20 cm
+comparison: drawings/joining.svg

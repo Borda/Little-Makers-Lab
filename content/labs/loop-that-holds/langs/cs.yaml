@@ -1,0 +1,69 @@
+title: Smyčka, která drží
+question: 🔮 Odhadni – Kolik místa zbude ve smyčce, když zatáhneš za provázek?
+materials:
+  - item: 🧶 2 různé měkké provázky
+    detail: 120 cm × 5 mm
+  - item: 🟨 Lepicí páska
+tools:
+  - item: 🍼 Plná láhev s víčkem
+    detail: široká asi 7 cm
+  - item: 📏 Pravítko 30 cm a ✏️ tužka
+  - item: ✂️ Nůžky pro dospělého
+steps:
+  - Uvaž podle obrázků rychlou smyčku A a dračí smyčku B.
+  - Polož je vedle sebe. Táhni za dlouhý konec A, až jsou stejně dlouhé. Zapiš oba tipy.
+  - Postav láhev na stůl a navlékni na ni smyčku A. Láhev drž a druhou rukou pomalu táhni za dlouhý konec. Přestaň, když se provázek napne.
+  - ✅ Změř mezeru od lahve k uzlu a zapiš ji. Stejně zkus B. Pak smyčky zase vyrovnej a oba tahy zopakuj.
+rows: ["Mezera (cm)", "A · Rychlá", "B · Dračí"]
+variants: ["Můj tip", "1. tah", "2. tah"]
+reason: Vyšel ti tip? Tah protáhne dlouhý konec uzlem A, a tak se smyčka zmenší. V uzlu B tah utáhne malé očko. To stiskne dva kusy provázku a tření je drží. Dračí smyčkou se uvazuje loď ke sloupku.
+help: Ustřihněte provázky a jeden konec každého oviňte páskou. Buďte poblízku. Provázek nepatří na krk, ruku ani tělo.
+easier: Uvaž jen A, zatáhni a ukaž, kolik místa zbylo.
+next: Smyčku už umíš. Teď uvaž provázek na klacek!
+challenges:
+  child: Navlékni B a za provázek přitáhni láhev o 20 cm směrem k tobě. O kolik cm se mezera změní?
+  teen: Zvětši A zase na délku B. Tipni mezeru, když zatáhneš za konec s páskou. Pak to ověř.
+how: 🛠️ Uvaž dvě smyčky
+why: 💡 Pochop sílu očka
+test: 🧪 Změř mezeru
+improve: 🚀 Vyzkoušej víc
+gap: Délka provázku
+construction:
+  - [
+      "A – udělej malé očko",
+      "Vezmi první provázek a polož ho na stůl. Asi 10 cm od konce s páskou udělej malé očko. Dlouhý kus polož nahoru, přes konec s páskou.",
+    ]
+  - [
+      "A – protáhni přehyb",
+      "Dlouhý kus nad očkem ohni. Vznikne přehyb. Zasuň ho pod horní okraj očka a vytáhni dolů přes spodní okraj. Táhni, až je smyčka dlouhá asi 25 cm. Pak drž konec s páskou a smyčkou lehce škubni, ať se uzel stáhne. Úplně natvrdo ho neutahuj.",
+    ]
+  - [
+      "B – udělej dračí jeskyni",
+      "Vezmi druhý provázek. Dlouhý kus veď směrem od tebe, to je strom. V půlce provázku udělej malé očko, to je jeskyně. Kus, který jde ke konci s páskou, leží nahoře přes strom.",
+    ]
+  - [
+      "B – drak vyleze z jeskyně",
+      "Konec s páskou je drak. Prostrč ho očkem zespodu nahoru. Dole nech velkou smyčku, dlouhou asi 16 cm.",
+    ]
+  - ["B – drak obejde strom", "Veď konec s páskou za stromem na druhou stranu. Strom leží nahoře, drak projde pod ním."]
+  - [
+      "B – drak se vrátí do jeskyně",
+      "Ohni konec s páskou dopředu přes strom. Strč ho shora zpátky do stejného očka. Z očka ať vyčnívá aspoň 5 cm.",
+    ]
+  - [
+      "B – utáhni uzel",
+      "Jednou rukou chyť pod očkem konec s páskou i kus smyčky vedle něj. Druhou rukou chyť strom. Táhni pomalu od sebe, až se očko stáhne.",
+    ]
+  - [
+      "Drž láhev a táhni",
+      "Navlékni smyčku shora, ať leží dole kolem lahve. Nestrkej do ní prsty. Láhev drž nahoře a táhni pomalu po stole. Pak provázek pusť a nech ho ležet. Nulu pravítka přilož k lahvi a změř mezeru k uzlu. Dotýká se uzel lahve? Zapiš 0. Pak smyčku povol a sundej. Nakonec provázky rozvaž a ukliď.",
+    ]
+checks:
+  - [
+      "Smyčka A se nezmenšuje",
+      "Z uzlu vede nahoru krátký konec s páskou. Rozvaž ho. Přehyb udělej na dlouhém kusu, ne na konci s páskou.",
+    ]
+  - [
+      "Drak neobešel strom",
+      "Vytáhni konec s páskou z očka. Veď ho za stromem na druhou stranu a teprve pak zpátky do očka.",
+    ]

@@ -1,0 +1,17 @@
+version: v1.0
+model: loop-that-holds
+views:
+  preview: { position: [10, -62, 58], target: [16, 2, 2], scale: 66, size: [1440, 880] }
+  lab: { position: [10, -62, 52], target: [16, 2, 2], scale: 66, size: [1440, 600] }
+minutes: 30
+age: 7–12
+next: hitch-on-stick
+difficulty: medium
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 120 cm
+comparison: drawings/knots.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,0 +1,13 @@
+# Centimetres. A seated child of about five looks at a ball by the wall.
+eye_height: 58
+ball_distance: 330
+ball_diameter: 20
+thumb_width: 1.4
+arm_gap: 40
+bent_gap: 13
+# Limits for the check: the youngest and the oldest child, six short and six long steps, the listed balls.
+# Pupil of the open eye in a lit room, which blurs the edge of a near thumb.
+pupil: 0.4
+ball_range: [18, 22]
+youngest: { thumb: 1.2, arm: 36, bent: 11, distance: 300 }
+oldest: { thumb: 1.8, arm: 55, bent: 17, distance: 480 }

@@ -1,0 +1,19 @@
+pot_radius: 4.5
+pot_height: 9
+rim: 0.4
+soil_height: 8.4
+stem_top: 21
+stem_radius: 0.22
+# Each level lists its height, direction in degrees, stalk and blade length. The first leaf is the one to test.
+leaves:
+  - [13, 180, 2.5, 5]
+  - [13, 0, 2.5, 5]
+  - [16.5, 80, 1.6, 4.4]
+  - [16.5, 260, 1.6, 4.4]
+  - [19, 175, 1, 3.6]
+  - [19, -5, 1, 3.6]
+  - [21, 85, 0.3, 2.2]
+  - [21, 265, 0.3, 2.2]
+fingertip_width: 1.5
+finger_room: 1.2
+pencil_length: 14

@@ -1,0 +1,14 @@
+version: v1.0
+model: six-cup-flower
+views:
+  preview: { position: [0, -62, 56], target: [0, 0, 3.4], scale: 56, size: [1440, 640] }
+  lab: { position: [0, -62, 56], target: [0, 0, 3.4], scale: 56, size: [1440, 640] }
+minutes: 15
+age: 4–12
+next: gapless-mosaic
+difficulty: easy
+verification: geometry
+layout: card
+image: drawings/cover.svg
+caption: 8 / 16 cm
+comparison: drawings/rims.svg
